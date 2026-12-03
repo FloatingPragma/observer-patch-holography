@@ -11,7 +11,7 @@ import numpy as np
 import sympy as sp
 
 from model.experiments.joined_seam.replay import LOADS, charged_write
-from ...v3.thermal_probes.work.work_probe import observed
+from ...thermal_probes.work.work_probe import observed
 from .core_bookings import HERE, INPUT, INPUT_SHA256, SOURCE_RADIUS, layers, level202_rows, require
 from .herald import quiet_return
 

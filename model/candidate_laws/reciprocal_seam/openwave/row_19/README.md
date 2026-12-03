@@ -1,0 +1,35 @@
+# Weighing a correlation on Reciprocal Seam
+
+**OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
+
+| Observer comparison | What the tested records establish |
+| --- | --- |
+| Observer 13 compares the orientations of two prepared seams. | Moving the agreement probability from 1/2 to either 1/4 or 3/4 lowers joint entropy by the same 0.130812 nats. The driven work changes by −1/32 and +1/32 apparatus gap respectively. [Mirrored experiment and Lean bound](entropy_response/README.md) |
+| Stations 1 and 3 apply an inverse work stroke to the two local stocks. | Four ordinary product calibrations predict the driven response on the mixed local input. All three eligible one-swap separations register zero work in the two existing energy assignments. Proposed compression meters that match the single-stock and native-singlet calibrations still give all three signs for the connected response. Proper strain and undriven stress remain open. [Reversible controls and proof](resting_stress/README.md) |
+| Both ends of every contact compare their stock and boundary service readings. | The joint single-occupation probability can increase by 1/8 with zero mean change in every sum of separate exterior contact readings on the two-station region. A 16-station enclosing region has no strict stock crossings in any arm. Independent boundary forces, work and a proper survey would be needed for a conserved active mass. [Regional conservation test](regional_flux/README.md) |
+| A collective detector compares a three-colour group and a native two-stock weak pair. | A neutral comparison survives the available quiet services. The same transfer records admit zero and five gaps of excess energy above five vacancies. Binding, stability as one excitation and an independently positive rest energy remain open. [Neutrality, controls and energy ambiguity](CONNECTED_WORK_AND_NEUTRALITY.md) |
+
+All runs are simulations or exact finite detector expectations. The four source frequencies and added instruments are declared. The original four-word records are archived with the [ordinary boundary survey](../row_26/BOUNDARY_SURVEY.md). The earlier comparison of disjoint strict services records the calibrated local inventory and its fluctuations. [Service-pair measurements](OVERLAP_METER.md)
+
+## Reproduce the measurements
+
+From the research repository root use Python 3.12 with the repository's NumPy, SciPy and SymPy dependencies. The Atlas research download contains the source records, the six checks, their Python dependencies from this project and the three accompanying finite proofs.
+
+~~~sh
+ow=model.candidate_laws.reciprocal_seam.openwave.row_19
+python -B -m "$ow.overlap_meter" --verify
+python -B -m "$ow.connected_work" --verify
+python -B -m "$ow.neutral_cluster" --verify
+python -B -m "$ow.entropy_response.mixtures" --verify
+python -B -m "$ow.resting_stress.compression" --verify
+python -B -m "$ow.regional_flux.measure" --verify
+~~~
+
+Use the configured repository toolchain from the Lean directory for the three new proofs.
+
+~~~sh
+d=../model/candidate_laws/reciprocal_seam/openwave/row_19
+lake env lean "$d/entropy_response/EntropyResponse.lean"
+lake env lean "$d/resting_stress/CompressionContrast.lean"
+lake env lean "$d/regional_flux/BoundaryContrast.lean"
+~~~

@@ -2,7 +2,7 @@
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice **2582**. [Data](v3/runs/level202-central.json)
+Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice **2582**. [Data](runs/level202-central.json)
 
 Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.
 
@@ -122,9 +122,9 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) | Open |
+| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) | **Open**. Observer records · [A neighbour resolves two equal-mean charge preparations](openwave/row_01/crossing_charge/squared-charge.json) |
 | [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | Open |
-| [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) | Open |
+| [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) | **Open**. Observer records · [Weak quadratures distinguish attenuation from a driven phase turn](openwave/row_03/release-clock.json) |
 | [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Open**. Observer records · [Blind comparison locates released weak pairs](openwave/row_04/quiet-swap-meter.json) |
 | [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) | Open |
 | [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) | Open |
@@ -145,7 +145,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) | Open |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) | Open |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) | Open |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | Open |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Observer records · [Weighing a shared correlation and testing a neutral group](openwave/row_19/README.md) |
 
 ### FORCES
 
@@ -157,16 +157,16 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | Open |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | Open |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) | Open |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open.** On the complete 80-owner sphere, switching each source in turn changes 12 exterior transfers close to the source. The measured net exterior transfer contrast vanishes on every shell at ≥3 enrolled hops. Source active mass, a free-release comparison and the Einstein premises require further calibration on v3. [Source intervention](openwave/row_26/exterior-source-probe.json) · [Proper-radius and fixed-volume test](openwave/row_26/radial-area-test.json) |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open.** Across 32,900 third-party reports crossing a switched source, all routes and arrival versions agree. All 1,093 matched booked exterior clocks agree. [Native detector and clock control](openwave/row_26/exterior-source-probe.json) |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **HOLD for submission.** Two guide paths between the same Level 202 reflectors give distinct measured lengths. Both leave the echo shell. Its proper area remains undetermined. [Transverse guide replay](openwave/row_28/transverse_guide.md) · [Level 10 clock calibration predicts 32 Level 202 detector counts](v3/clocks/frequency-transfer.json) |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | Open |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | Open |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Observer records · [Level 10 clock calibration predicts 32 Level 202 detector counts](clocks/frequency-transfer.json) |
 
 ### WAVES + QUANTUM EMERGENCE
 
 | Requirement | Assessment |
 | --- | --- |
 | [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | Open |
-| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | Open |
+| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Open**. Observer records · [Shared repair decisions distinguish converging material routes](openwave/row_30/material-routes.json) |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | Open |
 
 ## Hypothetical gravitational particle

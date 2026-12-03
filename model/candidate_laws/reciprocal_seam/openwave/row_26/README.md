@@ -2,7 +2,13 @@
 
 On the complete 80-observer v3 sphere, observer 13's clocked agreements support **22 nondegenerate optical tetrahedra**. Their six fitted ranges predicted every four-leg itinerary that returned, **36 out of 36**. A fixed-proper-volume counterexample below shows that these timings leave the proper boundary-area response undetermined. This tests the regional ruler needed for Einstein premises G1 and G4. [Range and clock receipt](regional-ranges.json) · [G1–G6 and the finite gravity implication](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
+Separate endpoint challenges test whether the ranges inferred by observer 13 predict the return times read by observers A and B. [Gravity from shared range and area measurements](SHARED_GEOMETRY.md)
+
+Stations 1 and 3 also weighed a repair and surveyed its surroundings in 31 matched insertions. The site-work collector recovered one gap per repair. Eleven sets of timing triangles closed, and every one failed an exact proper-sphere consistency check. [Energy, regional entropy and the boundary on the same insertions](WEIGHED_SOURCE.md)
+
 ## What the observer measured
+
+The 80- and 320-observer surveys also tested where a clock could independently measure the interior of a fitted surface. Station 5 on the larger sphere retained its booking in all four source preparations and resolved 24 local appointments. Ranges to stations 2, 4 and 9 give a specific test of its proposed interior location. A finite control gives different proper boundary areas at exactly the same proper volume while preserving the measured optical paths and station clocks. [Interior ruler experiment and measured target distances](INTERIOR_RULER.md) · [Joint work and proper-area experiment](../row_19/GRAVITY_CHAIN.md#one-experiment-joining-strain-work-and-area)
 
 Observer 13 is the receiver in the two-seam entropy experiment. In each of four native preparations it decoded both sharp seam orientations. A portfolio with fair independent orientations yielded joint counts 4, 4, 4, 4. A portfolio with three-quarters agreement yielded 6, 2, 2, 6 at identical single-seam frequencies. The joint entropy fell by 0.130812 nats. All 6,400 receiver–origin arrival versions and ingress slots on the small sphere were identical across preparations. The preparation frequencies were controlled. [Four native source replays and word counts](https://floatingpragma.ai/experiments/data/rs3-fixed-route-entropy.json)
 
@@ -27,7 +33,7 @@ The ambiguity also holds for a **round proper ball**. The 32 radial echoes sampl
 
 ## What if the holographic guide already measures proper radial distance?
 
-On the 80-observer sphere, the added nine-site guide measured two source positions at each endpoint and predicted a third signed detector amplitude on independent samples. We reconstructed all four positions directly from the recorded amplitudes. Grant the guide its strongest radial interpretation for this comparison. Its length measures proper distance along a radius, its clock gives proper time, and its one-dimensional exchange and detector gains are held fixed. What proper boundary area does this determine? [Recorded range measurements](../../v3/spacetime/radial-acquisition.json) · [Independent reconstruction and area comparison](radial-area-test.json)
+On the 80-observer sphere, the added nine-site guide measured two source positions at each endpoint and predicted a third signed detector amplitude on independent samples. We reconstructed all four positions directly from the recorded amplitudes. Grant the guide its strongest radial interpretation for this comparison. Its length measures proper distance along a radius, its clock gives proper time, and its one-dimensional exchange and detector gains are held fixed. What proper boundary area does this determine? [Recorded range measurements](../../spacetime/radial-acquisition.json) · [Independent reconstruction and area comparison](radial-area-test.json)
 
 Use the same central proper time and radial proper coordinate in three static comparison geometries. For a chosen proper radius \(R>0\) and \(y=r/R\), set
 
@@ -55,3 +61,9 @@ python3 -S -B model/candidate_laws/reciprocal_seam/openwave/row_26/radial_area_t
 ## Source-switched exterior measurements
 
 All 80 sources on the complete sphere were switched individually, with a second cohort preserving total inventory. Reciprocal transfer receipts verify local inventory continuity at every observer. The single-source changes reached two enrolled hops. The same records exclude this finite material current as a nonzero shell-independent gravitational flux. [Experiment, shell contrasts and result replay](EXTERIOR_SOURCE.md)
+
+## A source region for the stationary gravity proof
+
+A bounded replay of one Level 13 source joins reversible support work to the optical area and volume fitted by the same marked stations across four source preparations. Eight of 25 nearby consent changes gave a change in optical volume. The signed support meter and the independent work measurement at the source distinguish the routing response from a source-dependent stress. [Level 13 strain measurements and reproduction](LEVEL13_STRAIN.md)
+
+On the four matched Level 1 histories, stations 1 and 3 jointly identify a 16-station region containing both prepared seams. Every arm has zero strict stock crossings through that cut. Ordinary product calibrations predict the driven energy reading; the undriven stress and proper volume remain open. The stationary gravity proof describes how force balance including the supports and a bound on the outer boundary traction could let two exterior clock shells test the independently weighed energy. [Regional accounting](../row_19/regional_flux/README.md) · [Measurement-to-gravity derivation](../row_19/GRAVITY_CHAIN.md#measuring-an-entire-supported-source)

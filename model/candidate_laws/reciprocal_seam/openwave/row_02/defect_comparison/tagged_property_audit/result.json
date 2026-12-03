@@ -1,0 +1,90 @@
+{
+  "law": "Reciprocal Seam v3",
+  "property_panel_sha256": "fee6bd7862d2d81f85c2f4112b372e6899bfa1163f4634e7cee3788a6f685f40",
+  "idle_chart_table_sha256": "f77434c078e4e4aa11d5e82106a3207a23b0224926883de3394b6fb55aebb248",
+  "antipodal_axis_representatives": [
+    0,
+    1,
+    4,
+    5,
+    8,
+    9
+  ],
+  "average_colour_dark_effect_gain": "4/15 - 2*sqrt(3)/15",
+  "strict_write_weak_singlet_orientations_verified": 2,
+  "bookings": [
+    {
+      "board": "l202",
+      "component": 4391485517,
+      "source_partner_receiver": [
+        1463828505,
+        1464008742,
+        1463828507
+      ],
+      "source_face_sums": [
+        -1,
+        1
+      ],
+      "receiver_face_sums": [
+        -1,
+        0,
+        -1
+      ],
+      "formation_rank": 18,
+      "archived_idle_ZZ_branch": "lower",
+      "receiver_inbox": 16,
+      "corrected_joint": 2,
+      "replica_code_charge_simultaneous95": [
+        -1.0432,
+        -0.9494
+      ],
+      "replica_colour_accepted": 65766,
+      "replica_colour_dark": 0,
+      "triplet_weight_simultaneous95_upper": 0.0030707
+    },
+    {
+      "board": "l202",
+      "component": 4293609368,
+      "source_partner_receiver": [
+        1431203122,
+        1431203134,
+        1431203123
+      ],
+      "source_face_sums": [
+        -1,
+        1
+      ],
+      "receiver_face_sums": [
+        0,
+        -1,
+        0
+      ],
+      "formation_rank": 9,
+      "archived_idle_ZZ_branch": "upper",
+      "receiver_inbox": 17,
+      "corrected_joint": 1,
+      "replica_code_charge_simultaneous95": [
+        -0.0375,
+        0.0328
+      ],
+      "replica_colour_accepted": 65483,
+      "replica_colour_dark": 0,
+      "triplet_weight_simultaneous95_upper": 0.003084
+    }
+  ],
+  "spin_test": {
+    "chart": 30,
+    "trial": 0,
+    "outward_joint_pauli_products": 9,
+    "same_path_max_exact_difference": 0,
+    "squared_half_turn_relative_signs": [
+      1,
+      -1
+    ],
+    "proposed_idle_vs_two_half_turn_interferometer_bright_probabilities": [
+      1,
+      0
+    ],
+    "physical_whole_excitation_rotation_record": null
+  }
+}

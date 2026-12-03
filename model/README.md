@@ -16,7 +16,7 @@ the axioms and finite theorem premises on one process, the patch-clock and field
 phenomena and the Standard Model particle inventory. Each law's scorecard records its assessment on those
 criteria. [Scorecard template](evaluation/SCORECARD.md) · [Candidate scorecards](candidate_laws/CANDIDATE.md)
 
-The main candidate is [Reciprocal Seam](candidate_laws/reciprocal_seam/README.md) v3. Each triangular cell of the sphere hosts one observer with twelve ports and three gateways. Where an enrolled gateway joins a double and a vacancy, a strict repair leaves two weak single loads that share a singlet and an oriented collar. Each observer renews a journal from its neighbours' previous versions and seals it at the first comparison that adds nothing, and every accepted schedule gives the same journals. On the complete level-10 sphere of 20,971,520 observers, observer 0 seals at version 6,144. [Specification](candidate_laws/reciprocal_seam/SPEC.md) · [Simulations and records](candidate_laws/reciprocal_seam/v3/RUNS.md)
+The main candidate is [Reciprocal Seam](candidate_laws/reciprocal_seam/README.md). Each triangular cell of the sphere hosts one observer with twelve ports and three gateways. Where an enrolled gateway joins a double and a vacancy, a strict repair leaves two weak single loads that share a singlet and an oriented collar. Each observer renews a journal from its neighbours' previous versions and seals it at the first comparison that adds nothing, and every accepted schedule gives the same journals. On the complete level-10 sphere of 20,971,520 observers, observer 0 seals at version 6,144. [Specification](candidate_laws/reciprocal_seam/SPEC.md) · [Simulations and records](candidate_laws/reciprocal_seam/RUNS.md)
 
 ## Cosmological carrier and calibrated postdictions
 
@@ -60,7 +60,7 @@ Evidence prepared for an OpenWave row, and every filing to OpenWave, follows the
 
 ```sh
 pip install -r model/requirements-tests.txt
-python -m model                                # Reciprocal Seam v3 on 320 observers, checked against the stored run
+python -m model                                # Reciprocal Seam on 320 observers, checked against the stored run
 python -m model --full                         # recompute the stored complete spheres of levels 1 to 4
 python -m model run --law reciprocal_seam --observer 3  # one observer's material record and sealed journal
 python -m model run --law interval_echo --full # Interval Echo on 20, 80 and 320 cells: reunion cohorts, patch records, port currents
@@ -80,7 +80,7 @@ python -m pytest -q model                      # every test
 | Agreed histories | Every observer's journal reaches the same sealed history under every accepted schedule. Eight dispatch orders on 320 observers give one journal of 7,540 productive updates and 320 seals. | [Reciprocal Seam](candidate_laws/reciprocal_seam/experiments/causal_order/VERSIONED_REPAIR.md) | |
 | Twelve current directions | The twelve port generators span su(3) ⊕ su(2) ⊕ u(1) on the five-level code. On the level-13 sphere, 34,524,431 signed detector exposures resolve all twelve directions. | [Reciprocal Seam](candidate_laws/reciprocal_seam/FINDINGS.md) | |
 | A paired weak state | The two partners of a strict repair read opposite signs in all 34,516 idle equal-axis comparisons on the level-13 sphere. The three Pauli correlations sum below −2.99787, against −1 for any separable pair. | [Reciprocal Seam](candidate_laws/reciprocal_seam/DEFECT_CATALOGUE.md) | |
-| A clock in every cell | Matched cosine and sine arrivals on the complete level-10 sphere give 1.381997 and 1.381940 for the gap (5 − √5)/2 = 1.381966 of two cell modes. | [Reciprocal Seam](candidate_laws/reciprocal_seam/v3/CLOCKS.md) | |
+| A clock in every cell | Matched cosine and sine arrivals on the complete level-10 sphere give 1.381997 and 1.381940 for the gap (5 − √5)/2 = 1.381966 of two cell modes. | [Reciprocal Seam](candidate_laws/reciprocal_seam/CLOCKS.md) | |
 | A clock carried by a patch | Both owners read a travelling nine-bit elapsed word and a home word on the same signed seam at reunion. The patch derives each handoff interval from its own repair record. | [Interval Echo](candidate_laws/interval_echo/SPEC.md) | finite guided comparison |
 | Particle stability | A signed reading from five local queries on a two-tip spectroscopy guide persists at every fresh first read. All 32 simulated launches have projector weight above 0.9999994989 after the numerical allowance. The signed detector clicks with one eighth of that weight. Changing one physical tip during flight lowers every signed return below 0.515 at exposure 37. | [Interval Echo spectroscopy preparation](candidate_laws/interval_echo/openwave/review_packets/row_04/spectroscopy_release/METHOD_NOTE.md) | `ow-04-particle-stability`, Partial on the submitted pair |
 | A clock inside an object | After a pulse the seam record of a cage swings at one line with no drive. An observer reads the line at 4.8990 of its own reference and reads the level difference of the two modes separately at the same value. | scalar channel | `ow-03-de-broglie-clock`, partial on a prepared clock |

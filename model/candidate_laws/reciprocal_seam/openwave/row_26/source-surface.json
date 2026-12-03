@@ -1,0 +1,1817 @@
+{
+  "law": "Reciprocal Seam v3, Level 1",
+  "ends": [
+    1,
+    3
+  ],
+  "named_archive_sha256": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+  "reference_records_sha256": "bdba37f4e4dfd166bb087c7811bc92d3e6ab7c03eea43e62459d180b4e76f38f",
+  "matched_insertions": 31,
+  "named_shot": {
+    "seed": 2026120113,
+    "centers": [
+      {
+        "center": 1,
+        "first_arrival": [
+          {
+            "depth": 1,
+            "stations": 3,
+            "triangles": 1,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": false,
+            "three_gateway_triangles": [
+              {
+                "stations": [
+                  3,
+                  18,
+                  25
+                ],
+                "gateway_slots": [
+                  1,
+                  2,
+                  0
+                ],
+                "reciprocal_half_return_versions": [
+                  2.0,
+                  2.0,
+                  2.0
+                ],
+                "optical_area_in_squared_versions": 1.7320508075688772,
+                "booked_in_both_arms": [
+                  25
+                ]
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "stations": 4,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 3,
+            "stations": 5,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 4,
+            "stations": 9,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 5,
+            "stations": 10,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 6,
+            "stations": 11,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 7,
+            "stations": 11,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 8,
+            "stations": 10,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 9,
+            "stations": 10,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 10,
+            "stations": 4,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 11,
+            "stations": 2,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          }
+        ],
+        "central_round_trip": [
+          {
+            "depth": 2,
+            "stations": 3,
+            "triangles": 1,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": false,
+            "faces_passing_diameter_and_unique_antipode": 0,
+            "closed_dimension_after_proper_sphere_checks": 0
+          },
+          {
+            "depth": 4,
+            "stations": 4,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 6,
+            "stations": 4,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 8,
+            "stations": 8,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 10,
+            "stations": 6,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 11,
+            "stations": 3,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          }
+        ]
+      },
+      {
+        "center": 3,
+        "first_arrival": [
+          {
+            "depth": 1,
+            "stations": 2,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": false
+          },
+          {
+            "depth": 2,
+            "stations": 4,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 3,
+            "stations": 6,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 4,
+            "stations": 6,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 5,
+            "stations": 10,
+            "triangles": 1,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 6,
+            "stations": 11,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 7,
+            "stations": 12,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 8,
+            "stations": 10,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 9,
+            "stations": 11,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 10,
+            "stations": 6,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 11,
+            "stations": 1,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          }
+        ],
+        "central_round_trip": [
+          {
+            "depth": 2,
+            "stations": 2,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": false
+          },
+          {
+            "depth": 4,
+            "stations": 3,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 6,
+            "stations": 5,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 8,
+            "stations": 6,
+            "triangles": 0,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true
+          },
+          {
+            "depth": 10,
+            "stations": 10,
+            "triangles": 1,
+            "closed_chains_dimension": 0,
+            "partner_at_lower_depth": true,
+            "faces_passing_diameter_and_unique_antipode": 1,
+            "closed_dimension_after_proper_sphere_checks": 0
+          }
+        ]
+      }
+    ]
+  },
+  "portfolio": {
+    "first_arrival": {
+      "rings": 703,
+      "triangles": 169,
+      "rings_with_closed_chains": 11,
+      "rings_outside_both_depth_readings": 641,
+      "triangles_on_those_rings": 138,
+      "rings_with_cycle_outside_both_depth_readings": 11,
+      "distinct_matched_insertions_with_a_closed_chain": 8
+    },
+    "central_round_trip": {
+      "rings": 350,
+      "triangles": 162,
+      "rings_with_closed_chains": 11,
+      "rings_outside_both_depth_readings": 288,
+      "triangles_on_those_rings": 131,
+      "rings_with_cycle_outside_both_depth_readings": 11,
+      "faces_passing_proper_sphere_checks": 26,
+      "rings_with_remaining_closed_chains": 0,
+      "distinct_matched_insertions_with_a_closed_chain": 8
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 2026221092,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026221952,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 12,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 10,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 4,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026222206,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 8,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 14,
+          "triangles": 8,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 12,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 5,
+          "triangles": 5,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              4,
+              16,
+              2.0
+            ],
+            [
+              4,
+              18,
+              4.0
+            ],
+            [
+              4,
+              24,
+              4.0
+            ],
+            [
+              4,
+              25,
+              4.0
+            ],
+            [
+              16,
+              18,
+              2.0
+            ],
+            [
+              16,
+              24,
+              4.0
+            ],
+            [
+              16,
+              25,
+              4.0
+            ],
+            [
+              18,
+              25,
+              2.0
+            ],
+            [
+              24,
+              25,
+              4.0
+            ]
+          ],
+          "equilateral_diameter_face_on_a_cycle": {
+            "stations": [
+              4,
+              24,
+              25
+            ],
+            "central_half_range": 2.0,
+            "all_lateral_half_ranges": 4,
+            "euclidean_common_absolute_error_lower_bound": 0.19615242270663197
+          },
+          "center": 3
+        }
+      ]
+    },
+    {
+      "seed": 2026222324,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 17,
+          "rings_with_closed_chains": 2,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 15,
+          "rings_with_cycle_outside_both_depth_readings": 2,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 16,
+          "rings_with_closed_chains": 2,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 14,
+          "rings_with_cycle_outside_both_depth_readings": 2,
+          "faces_passing_proper_sphere_checks": 4,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 6,
+          "triangles": 9,
+          "closed_chains_dimension": 2,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 4,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              0,
+              2,
+              2.0
+            ],
+            [
+              0,
+              19,
+              2.0
+            ],
+            [
+              0,
+              27,
+              4.0
+            ],
+            [
+              0,
+              28,
+              4.0
+            ],
+            [
+              2,
+              19,
+              4.0
+            ],
+            [
+              2,
+              27,
+              3.0
+            ],
+            [
+              2,
+              28,
+              4.0
+            ],
+            [
+              19,
+              27,
+              4.0
+            ],
+            [
+              19,
+              28,
+              2.0
+            ],
+            [
+              19,
+              66,
+              3.0
+            ],
+            [
+              27,
+              28,
+              3.0
+            ],
+            [
+              27,
+              66,
+              2.0
+            ],
+            [
+              28,
+              66,
+              1.0
+            ]
+          ],
+          "center": 1
+        },
+        {
+          "depth": 4,
+          "stations": 5,
+          "triangles": 5,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              4,
+              5,
+              4.0
+            ],
+            [
+              4,
+              16,
+              2.0
+            ],
+            [
+              4,
+              18,
+              4.0
+            ],
+            [
+              4,
+              25,
+              4.0
+            ],
+            [
+              5,
+              16,
+              4.0
+            ],
+            [
+              5,
+              25,
+              4.0
+            ],
+            [
+              16,
+              18,
+              2.0
+            ],
+            [
+              16,
+              25,
+              4.0
+            ],
+            [
+              18,
+              25,
+              2.0
+            ]
+          ],
+          "equilateral_diameter_face_on_a_cycle": {
+            "stations": [
+              4,
+              5,
+              25
+            ],
+            "central_half_range": 2.0,
+            "all_lateral_half_ranges": 4,
+            "euclidean_common_absolute_error_lower_bound": 0.19615242270663197
+          },
+          "center": 3
+        }
+      ]
+    },
+    {
+      "seed": 2026222371,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 6,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 4,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 6,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 4,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 2,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026222483,
+      "counts": {
+        "first_arrival": {
+          "rings": 25,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 23,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 12,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 10,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026222521,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 8,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 7,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 8,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 7,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 1,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026223194,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 2,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 1,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 1,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026223791,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026224324,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 9,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 8,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 9,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 8,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "faces_passing_proper_sphere_checks": 1,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 4,
+          "triangles": 4,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              0,
+              2,
+              2.0
+            ],
+            [
+              0,
+              27,
+              4.0
+            ],
+            [
+              0,
+              66,
+              4.0
+            ],
+            [
+              2,
+              27,
+              4.0
+            ],
+            [
+              2,
+              66,
+              4.0
+            ],
+            [
+              27,
+              66,
+              2.0
+            ]
+          ],
+          "center": 1
+        }
+      ]
+    },
+    {
+      "seed": 2026224472,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 10,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 9,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 6,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 2,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026225147,
+      "counts": {
+        "first_arrival": {
+          "rings": 25,
+          "triangles": 8,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 23,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 15,
+          "triangles": 8,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 13,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 1,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026225594,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 11,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 9,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 11,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 9,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "faces_passing_proper_sphere_checks": 2,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 6,
+          "triangles": 9,
+          "closed_chains_dimension": 2,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 2,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              0,
+              2,
+              2.0
+            ],
+            [
+              0,
+              19,
+              2.0
+            ],
+            [
+              0,
+              27,
+              4.0
+            ],
+            [
+              0,
+              28,
+              4.0
+            ],
+            [
+              2,
+              19,
+              4.0
+            ],
+            [
+              2,
+              27,
+              4.0
+            ],
+            [
+              2,
+              28,
+              4.0
+            ],
+            [
+              19,
+              27,
+              4.0
+            ],
+            [
+              19,
+              28,
+              2.0
+            ],
+            [
+              19,
+              66,
+              3.0
+            ],
+            [
+              27,
+              28,
+              3.0
+            ],
+            [
+              27,
+              66,
+              2.0
+            ],
+            [
+              28,
+              66,
+              1.0
+            ]
+          ],
+          "equilateral_diameter_face_on_a_cycle": {
+            "stations": [
+              2,
+              19,
+              27
+            ],
+            "central_half_range": 2.0,
+            "all_lateral_half_ranges": 4,
+            "euclidean_common_absolute_error_lower_bound": 0.19615242270663197
+          },
+          "center": 1
+        }
+      ]
+    },
+    {
+      "seed": 2026225708,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 4,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 3,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 4,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 3,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026225934,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 1,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026226183,
+      "counts": {
+        "first_arrival": {
+          "rings": 31,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 29,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 19,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 17,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026226263,
+      "counts": {
+        "first_arrival": {
+          "rings": 23,
+          "triangles": 6,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 21,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 6,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 1,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026226338,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 4,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 3,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026226798,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 7,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 7,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 5,
+          "triangles": 5,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              4,
+              5,
+              2.0
+            ],
+            [
+              4,
+              16,
+              2.0
+            ],
+            [
+              4,
+              24,
+              4.0
+            ],
+            [
+              4,
+              25,
+              4.0
+            ],
+            [
+              5,
+              16,
+              4.0
+            ],
+            [
+              5,
+              24,
+              2.0
+            ],
+            [
+              16,
+              24,
+              4.0
+            ],
+            [
+              16,
+              25,
+              4.0
+            ],
+            [
+              24,
+              25,
+              4.0
+            ]
+          ],
+          "equilateral_diameter_face_on_a_cycle": {
+            "stations": [
+              4,
+              24,
+              25
+            ],
+            "central_half_range": 2.0,
+            "all_lateral_half_ranges": 4,
+            "euclidean_common_absolute_error_lower_bound": 0.19615242270663197
+          },
+          "center": 3
+        }
+      ]
+    },
+    {
+      "seed": 2026226851,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 2,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 2,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 2,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026227105,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 9,
+          "rings_with_closed_chains": 2,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 8,
+          "rings_with_cycle_outside_both_depth_readings": 2,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 9,
+          "rings_with_closed_chains": 2,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 8,
+          "rings_with_cycle_outside_both_depth_readings": 2,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 4,
+          "triangles": 4,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              0,
+              2,
+              2.0
+            ],
+            [
+              0,
+              19,
+              4.0
+            ],
+            [
+              0,
+              28,
+              4.0
+            ],
+            [
+              2,
+              19,
+              4.0
+            ],
+            [
+              2,
+              28,
+              4.0
+            ],
+            [
+              19,
+              28,
+              2.0
+            ]
+          ],
+          "center": 1
+        },
+        {
+          "depth": 4,
+          "stations": 4,
+          "triangles": 4,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              4,
+              5,
+              4.0
+            ],
+            [
+              4,
+              18,
+              4.0
+            ],
+            [
+              4,
+              24,
+              4.0
+            ],
+            [
+              5,
+              18,
+              4.0
+            ],
+            [
+              5,
+              24,
+              2.0
+            ],
+            [
+              18,
+              24,
+              4.0
+            ]
+          ],
+          "equilateral_diameter_face_on_a_cycle": {
+            "stations": [
+              4,
+              5,
+              18
+            ],
+            "central_half_range": 2.0,
+            "all_lateral_half_ranges": 4,
+            "euclidean_common_absolute_error_lower_bound": 0.19615242270663197
+          },
+          "center": 3
+        }
+      ]
+    },
+    {
+      "seed": 2026227303,
+      "counts": {
+        "first_arrival": {
+          "rings": 23,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 21,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 7,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 6,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 2,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026227645,
+      "counts": {
+        "first_arrival": {
+          "rings": 24,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 22,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 12,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 10,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026228062,
+      "counts": {
+        "first_arrival": {
+          "rings": 24,
+          "triangles": 1,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 22,
+          "triangles_on_those_rings": 1,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 12,
+          "triangles": 1,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 10,
+          "triangles_on_those_rings": 1,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026228200,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 13,
+          "rings_with_closed_chains": 2,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 11,
+          "rings_with_cycle_outside_both_depth_readings": 2,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 13,
+          "rings_with_closed_chains": 2,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 11,
+          "rings_with_cycle_outside_both_depth_readings": 2,
+          "faces_passing_proper_sphere_checks": 3,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 5,
+          "triangles": 7,
+          "closed_chains_dimension": 2,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 1,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              0,
+              2,
+              2.0
+            ],
+            [
+              0,
+              27,
+              4.0
+            ],
+            [
+              0,
+              28,
+              4.0
+            ],
+            [
+              2,
+              19,
+              4.0
+            ],
+            [
+              2,
+              27,
+              3.0
+            ],
+            [
+              2,
+              28,
+              4.0
+            ],
+            [
+              19,
+              27,
+              4.0
+            ],
+            [
+              19,
+              28,
+              2.0
+            ],
+            [
+              27,
+              28,
+              4.0
+            ]
+          ],
+          "equilateral_diameter_face_on_a_cycle": {
+            "stations": [
+              0,
+              27,
+              28
+            ],
+            "central_half_range": 2.0,
+            "all_lateral_half_ranges": 4,
+            "euclidean_common_absolute_error_lower_bound": 0.19615242270663197
+          },
+          "center": 1
+        },
+        {
+          "depth": 4,
+          "stations": 5,
+          "triangles": 4,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 2,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              5,
+              18,
+              4.0
+            ],
+            [
+              5,
+              24,
+              2.0
+            ],
+            [
+              5,
+              25,
+              4.0
+            ],
+            [
+              18,
+              24,
+              4.0
+            ],
+            [
+              18,
+              25,
+              2.0
+            ],
+            [
+              24,
+              25,
+              3.0
+            ]
+          ],
+          "center": 3
+        }
+      ]
+    },
+    {
+      "seed": 2026228279,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 11,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 9,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026228434,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 0,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026228495,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 1,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 1,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 0,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026228518,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 12,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 10,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    },
+    {
+      "seed": 2026228838,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 6,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 6,
+          "rings_with_closed_chains": 1,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 5,
+          "rings_with_cycle_outside_both_depth_readings": 1,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 1
+        }
+      },
+      "closed_echo_rings": [
+        {
+          "depth": 4,
+          "stations": 5,
+          "triangles": 5,
+          "closed_chains_dimension": 1,
+          "partner_at_lower_depth": true,
+          "faces_passing_diameter_and_unique_antipode": 0,
+          "closed_dimension_after_proper_sphere_checks": 0,
+          "lateral_readings": [
+            [
+              4,
+              5,
+              2.0
+            ],
+            [
+              4,
+              16,
+              2.0
+            ],
+            [
+              4,
+              24,
+              4.0
+            ],
+            [
+              4,
+              25,
+              4.0
+            ],
+            [
+              5,
+              16,
+              4.0
+            ],
+            [
+              5,
+              24,
+              2.0
+            ],
+            [
+              16,
+              24,
+              4.0
+            ],
+            [
+              16,
+              25,
+              4.0
+            ],
+            [
+              24,
+              25,
+              2.0
+            ]
+          ],
+          "center": 3
+        }
+      ]
+    },
+    {
+      "seed": 2026229118,
+      "counts": {
+        "first_arrival": {
+          "rings": 22,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 20,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        },
+        "central_round_trip": {
+          "rings": 10,
+          "triangles": 3,
+          "rings_with_closed_chains": 0,
+          "rings_outside_both_depth_readings": 8,
+          "triangles_on_those_rings": 2,
+          "rings_with_cycle_outside_both_depth_readings": 0,
+          "faces_passing_proper_sphere_checks": 0,
+          "rings_with_remaining_closed_chains": 0,
+          "distinct_matched_insertions_with_a_closed_chain": 0
+        }
+      },
+      "closed_echo_rings": []
+    }
+  ],
+  "synthetic_control": {
+    "complete_faces": 4,
+    "complete_closed_chains_dimension": 1,
+    "faces_after_one_edge_lost": 2,
+    "closed_chains_after_loss": 0,
+    "area_ratio_when_edges_grow_from_two_to_three": 2.25
+  },
+  "stationarity_of_pair_entropy_and_relay_geometry": {
+    "varied_parameter": "Probability of operating the registered switch on each eligible blank",
+    "uniform_portfolio_size": 7179,
+    "eligible_blanks": 31,
+    "blank_00_and_11_counts": [
+      96,
+      4595
+    ],
+    "entropy_slopes_at_zero_half_one_nats_per_unit_probability": [
+      -0.01670422776751365,
+      -0.017479156786766262,
+      -0.01841717199606744
+    ],
+    "mean_slope_over_full_switch": -0.017506132756118564,
+    "relay_record_distribution": "Identical for every switch probability. The remaining seeds are untouched and each switched seed has identical unmarked relay dependencies.",
+    "implication": "With the pair word as entropy and fixed functions of unmarked relay data as area and volume, generalized entropy has a strictly negative derivative at every interior probability, for every area conversion. None of these interior preparations can saturate a differentiable fixed-volume ceiling on this admitted path."
+  },
+  "scope": "Reciprocal challenges use supplier-certified events and count local versions. A nonzero closed triangle chain is necessary for a closed triangulated surface in this survey. Enclosure of a geodesic ball, proper area and fixed proper volume require independent geometric evidence."
+}

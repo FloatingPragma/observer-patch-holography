@@ -1,0 +1,72 @@
+{
+  "law": "Reciprocal Seam v3",
+  "release": "20261201-versioned-v3",
+  "scope": "Every reporting owner whose registered payload is a repair-formed weak half. A complete seam supplies two distinct station identities. Supplemental rows name every remaining reporting owner individually with its reciprocal partner.",
+  "terminal_status_definition": "coupled/row_schema.json column 22",
+  "tables_sha256": {
+    "seam-dispositions.csv.gz": "659e4d650ab09fe4405398174af1ae7e59ced8df592650f50b41cb86630a25ce",
+    "unlinked-formed-halves.csv.gz": "c8b19c620fc2a54d3da887a19c2b3f43d2794263d55da53d67391c05cf013dba",
+    "supplemental-third-contours.csv.gz": "962a5258617b3334abc14a445a31859baf466fb78220c16a9e835e9e56950c2e"
+  },
+  "boards": {
+    "l13": {
+      "reporting_formed_stations": 87537,
+      "distinct_named_stations_on_complete_seams": 87080,
+      "reporting_formed_stations_outside_complete_footprints": 457,
+      "complete_seam_dispositions": {
+        "original_partner": 6895,
+        "third_in_core": 5544,
+        "unacquired": 31101
+      },
+      "supplemental_station_dispositions": {
+        "exterior_participant": 12,
+        "original_partner": 29,
+        "passive_partner": 226,
+        "third_in_core": 30,
+        "unacquired": 160
+      },
+      "supplemental_third_forming_face_comparison": {
+        "coverage_partial": 30
+      },
+      "supplemental_stations_with_exterior_partner": 75,
+      "input_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+        "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+        "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+        "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+      }
+    },
+    "l202": {
+      "reporting_formed_stations": 1155860,
+      "distinct_named_stations_on_complete_seams": 1153996,
+      "reporting_formed_stations_outside_complete_footprints": 1864,
+      "complete_seam_dispositions": {
+        "original_partner": 90680,
+        "third_in_core": 74020,
+        "unacquired": 412298
+      },
+      "supplemental_station_dispositions": {
+        "exterior_participant": 71,
+        "original_partner": 108,
+        "passive_partner": 935,
+        "third_in_core": 87,
+        "unacquired": 663
+      },
+      "supplemental_third_forming_face_comparison": {
+        "coverage_partial": 84,
+        "shared_only": 3
+      },
+      "supplemental_stations_with_exterior_partner": 412,
+      "input_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+        "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+      }
+    }
+  }
+}

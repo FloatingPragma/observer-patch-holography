@@ -46,7 +46,7 @@ observers. This fixed size is one of the premises.
 
 The software is the repair law, the one local rule by which neighbouring
 observers settle their disagreements. The main candidate is the
-[reciprocal seam law](model/candidate_laws/reciprocal_seam/README.md). Each
+[Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md). Each
 observer holds zero, one or two units of material. Where a full cell meets an
 empty neighbour, the repair leaves one unit on each side, and the two units keep
 a shared quantum record that later readers find opposite. Each observer also
@@ -75,19 +75,23 @@ comparisons happen, every observer ends up with the same history.
   which collects 13.1 million readings in its first 3,000 rounds, exactly what
   it would collect on the full sphere.
   [Observer histories](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
-- **Particles that hold together.** A detector at both ends of a repaired pair,
-  read after every later contact, finds opposite signs in 45,696 of 45,696
-  comparisons on complete spheres and 42,240 of 42,240 in the level-202 slice.
-  Remove the shared record and agreement drops to one half.
-- **Lepton, Higgs and photon candidates.** A third observer that receives one
-  half of a pair reads it in the lower or upper slot of a weak doublet, with
-  measured charges of −1.004 and −0.005 and no colour, the charges of the
-  electron and its neutrino. A distant observer tells a formed pair from two
-  loose units from two reports alone, the kind of scalar signal a Higgs search
-  starts from. Every cell carries an electromagnetic direction its observers
-  measure, and a pulse changes what the neighbouring observer records. Spin,
-  mass and a photon that reaches a second distance are the next measurements.
-  [Particle catalogue](https://floatingpragma.ai/experiments/reciprocal-seam-particles.html)
+- **Fields from a screen.** Observers can fit effective holographic fields to
+  their shared records in a 3+1D continuum, with three dimensions of space and
+  one of time. In a calibrated radial test, two detector readings gave a
+  distance and predicted a third reading. The native journals alone do not
+  fix a unique physical geometry.
+  [Spacetime and field tests](model/candidate_laws/reciprocal_seam/spacetime/README.md)
+- **Excitations that hold together.** An observer comparing local detector
+  readings found all 20 weak pairs at their birth sites after release on a
+  small sphere. A control that swapped the material at quiet contacts left
+  only five there. This establishes local stability over the tested contacts.
+  [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
+- **Candidates across the Standard Model.** The Large Defect Collider lists
+  Level 202 candidates for leptons, quarks and bosons. Some are tagged defects
+  and others are test preparations based on catalogue footprints. Several
+  species can give the same readings, so these are candidate matches.
+  [Explore the collider](https://ldc.floatingpragma.ai/) ·
+  [Standard Model candidates](https://ldc.floatingpragma.ai/standard-model.html)
 - **The Standard Model's forces in every cell.** The twelve ports give twelve
   currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra of the strong,
   weak and electromagnetic forces. Observers on the 1.3-billion sphere resolve
@@ -129,10 +133,11 @@ Under stated premises, the finite theorems give:
 
 ## Research status
 
-The model runs with one fixed law and passes its agreement and gauge tests
-exactly. The particle candidates need their spin, mass and free travel measured
-on the same excitation, the photon a released signal caught at two distances,
-and gravity a survey of areas and volumes made by the observers themselves.
+Reciprocal Seam passes its finite agreement and gauge tests exactly. Identifying
+the persistent excitations as freely travelling particles in the reconstructed
+continuum calls for measurements of motion, spatial spin and rest energy on
+the same excitation. The photon needs a released signal caught at two distances,
+and gravity needs a survey of areas and volumes by the observers themselves.
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
 and the law is tested against the 31 criteria of
@@ -149,9 +154,8 @@ spacetime and a common time are effective descriptions that observers agree to
 use. The state of the program and its time parameter calculate those readouts.
 They are no second universe beside them.**
 
-A fixed law acts on neighbouring observers. Under the reciprocal seam law it
-repairs a full cell beside an empty one, booked detectors read what the
-observers carry, and journals pass every reading on with its source. Readers
+Reciprocal Seam repairs a full cell beside an empty one. Booked detectors read
+what the observers carry, and journals pass every reading on with its source. Readers
 keep every outcome, refusals included, and no common clock is used. The creator supplies the law and the preparation; simulated
 observers need not install their own interactions. The [executable hypothesis](docs/OPH_EXECUTABLE_HYPOTHESIS.md)
 states the physical test: a fully specified construction must reproduce
@@ -190,7 +194,7 @@ candidate laws, their evaluation and the experiments that observers run.
   is the main paper. Cite its released version, the
   [PhilPapers record](https://philpapers.org/rec/MUEFOC).
 - **[An Executable Observer](paper/executable_observer_construction.pdf)**
-  specifies the reciprocal seam law, proves that every observer reaches the same
+  specifies Reciprocal Seam, proves that every observer reaches the same
   history, and reports what its observers measure.
 - **The theorem library** holds the long proofs:
   [consensus](paper/reality_as_consensus_protocol.pdf),

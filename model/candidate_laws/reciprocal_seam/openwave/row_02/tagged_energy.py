@@ -14,7 +14,7 @@ import sympy as sp
 from model.experiments.joined_seam.replay import DOUBLE, VACANT
 from .common_port import strict_components
 from .herald import quiet_return, require
-from ...v3.thermal_probes.work.work_probe import INITIAL_WEIGHT, trial
+from ...thermal_probes.work.work_probe import INITIAL_WEIGHT, trial
 
 
 HERE = Path(__file__).resolve().parent
@@ -120,7 +120,7 @@ def run():
     a, b = charged_success
     success_count = [(1-a)*(1-b), a*(1-b) + (1-a)*b, a*b]
 
-    clock_path = HERE.parents[1] / "v3/clocks/frequency-transfer.json"
+    clock_path = HERE.parents[1] / "clocks/frequency-transfer.json"
     clock = json.loads(clock_path.read_text())
     return {
         "law": "Reciprocal Seam v3", "core_receipt_sha256": sha256(core_path.read_bytes()).hexdigest(),

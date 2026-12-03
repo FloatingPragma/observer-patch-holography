@@ -13,7 +13,7 @@ We rebuilt the incoming boundary of observer 13 from mutually agreed enrollment 
 | 3 | 1,280 | 1,278 | 45 | 6 |
 | 4 | 5,120 | 5,113 | 93 | 21 |
 
-On the Level 202 slice the central receiver accumulated 13,113,716 distinct origins by its last certified version, 3,000. That version added 8,754 origins. The first reachable halo owner lies at version 3,001. The certified prefix gives an exact accessible past for the recorded versions and a lower bound for the complete sphere. The horizon area in the cosmological implication is a proper area in an effective geometry. The named observer's final tag set or tag count alone supplies neither that area nor the clocked geometry of its cross section. [Extended Level 202 receipt](../../../v3/runs/level202-r3000/level202-central.json) · [Physical horizon premise](../../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L273)
+On the Level 202 slice the central receiver accumulated 13,113,716 distinct origins by its last certified version, 3,000. That version added 8,754 origins. The first reachable halo owner lies at version 3,001. The certified prefix gives an exact accessible past for the recorded versions and a lower bound for the complete sphere. The horizon area in the cosmological implication is a proper area in an effective geometry. The named observer's final tag set or tag count alone supplies neither that area nor the clocked geometry of its cross section. [Extended Level 202 receipt](../../../runs/level202-r3000/level202-central.json) · [Physical horizon premise](../../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L273)
 
 ## Does a controlled change reach precisely those journals?
 

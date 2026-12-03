@@ -1,0 +1,381 @@
+{
+  "schema": "reciprocal-seam-v3.moving-frame-compare.v1",
+  "native": {
+    "observers": [
+      1597151118,
+      1597151106
+    ],
+    "shared_events_through_version_16": 1811,
+    "shared_immediate_dependencies": 5433,
+    "selected_event_count": 19,
+    "ordered_pairs": 81,
+    "incomparable_pairs": 90,
+    "terminal_appointment_hands_on_selected_owners": [
+      {
+        "owner": 1597151106,
+        "clock_bits": 4,
+        "exposures": [
+          97,
+          181
+        ]
+      },
+      {
+        "owner": 1597151115,
+        "clock_bits": 14,
+        "exposures": [
+          98,
+          182
+        ]
+      }
+    ],
+    "proper_clock_samples_at_selected_production_event_keys": 0,
+    "independently_surveyed_physical_motion_of_frame_origin": null,
+    "input_archive_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "causal_order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649"
+  },
+  "conditional_chart_test": {
+    "scope": "Exact chart countermodels on the same authenticated events. Coordinates, the moving origin, and the local clock readings used for calibration are grants, not observations.",
+    "speed_grid_parameter_and_mismatches_each_sign": [
+      [
+        3,
+        [
+          15,
+          15,
+          32
+        ],
+        [
+          15,
+          15,
+          32
+        ]
+      ],
+      [
+        4,
+        [
+          11,
+          11,
+          13
+        ],
+        [
+          11,
+          11,
+          13
+        ]
+      ],
+      [
+        5,
+        [
+          10,
+          10,
+          13
+        ],
+        [
+          10,
+          10,
+          13
+        ]
+      ],
+      [
+        6,
+        [
+          6,
+          6,
+          13
+        ],
+        [
+          6,
+          6,
+          13
+        ]
+      ],
+      [
+        7,
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      [
+        8,
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      [
+        9,
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      [
+        10,
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        13,
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        14,
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        15,
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        16,
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "gamma": "257/255",
+    "origin_events_with_same_readings_in_both_models": [
+      [
+        1597151118,
+        0
+      ],
+      [
+        1597151118,
+        1
+      ],
+      [
+        1597151118,
+        2
+      ],
+      [
+        1597151118,
+        3
+      ],
+      [
+        1597151118,
+        4
+      ]
+    ],
+    "same_spatial_coordinates_in_both_models_at_all_event_keys": 19,
+    "held_same_a_time_event_keys": [
+      [
+        1597151113,
+        3
+      ],
+      [
+        1597151106,
+        3
+      ]
+    ],
+    "held_a_chart_separation_along_motion": "113",
+    "branches": [
+      {
+        "assigned_frame_origin_velocity_over_chart_cone_unit": "32/257",
+        "causal_mismatches_fixed_chart_lorentz_common_slice": [
+          0,
+          0,
+          0
+        ],
+        "same_time_values_on_all_local_origin_events_in_both_models": [
+          "-51000/257",
+          "-25500/257",
+          "0",
+          "25500/257",
+          "51000/257"
+        ],
+        "held_remote_time_differences_lorentz_and_common_slice": [
+          "-3616/255",
+          "0"
+        ]
+      },
+      {
+        "assigned_frame_origin_velocity_over_chart_cone_unit": "-32/257",
+        "causal_mismatches_fixed_chart_lorentz_common_slice": [
+          0,
+          0,
+          0
+        ],
+        "same_time_values_on_all_local_origin_events_in_both_models": [
+          "-51000/257",
+          "-25500/257",
+          "0",
+          "25500/257",
+          "51000/257"
+        ],
+        "held_remote_time_differences_lorentz_and_common_slice": [
+          "3616/255",
+          "0"
+        ]
+      }
+    ]
+  },
+  "motion_scale_as_fraction_of_granted_chart_cone_speed": "32/257",
+  "supplied_clock_controls": {
+    "scope": "Supplied timing laws drive calibrated two-mode phase probabilities. These are sensitivity checks, not physical clock readings or independent boost evidence.",
+    "copies_per_quadrature_and_head": 1048576,
+    "joint_99_counting_halfwidth": 0.002010435,
+    "held_remote_event_counts_for_both_motion_signs": [
+      {
+        "lorentz_counts": [
+          [
+            107055,
+            39095
+          ],
+          [
+            23871,
+            162852
+          ]
+        ],
+        "common_slice_counts": [
+          [
+            53785,
+            83295
+          ],
+          [
+            54551,
+            83106
+          ]
+        ]
+      },
+      {
+        "lorentz_counts": [
+          [
+            36809,
+            113556
+          ],
+          [
+            155618,
+            24748
+          ]
+        ],
+        "common_slice_counts": [
+          [
+            53990,
+            83400
+          ],
+          [
+            54311,
+            83903
+          ]
+        ]
+      }
+    ],
+    "reunion": {
+      "lorentz_elapsed_chart_units_stay_and_travel": [
+        "400",
+        "102000/257"
+      ],
+      "universal_tick_elapsed_chart_units_stay_and_travel": [
+        "400",
+        "400"
+      ],
+      "lorentz_counts": [
+        [
+          313262,
+          236167
+        ],
+        [
+          323224,
+          203814
+        ]
+      ],
+      "universal_tick_counts": [
+        [
+          313026,
+          237460
+        ],
+        [
+          313303,
+          235788
+        ]
+      ]
+    }
+  },
+  "native_frame_transform_selected": null
+}

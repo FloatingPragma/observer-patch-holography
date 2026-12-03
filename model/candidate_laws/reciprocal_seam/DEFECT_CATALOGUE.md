@@ -1,6 +1,6 @@
-# Reciprocal Seam v2 defect and excitation catalogue
+# Reciprocal Seam defect and excitation catalogue
 
-The [v3 observed-excitation catalogue](v3/OBSERVED_EXCITATIONS.md) traces each proposed field excitation to a named receiving observer and its controls. It includes the whole-Level-10 test of whether settled face winding accompanies the moving weak stock.
+The [v3 observed-excitation catalogue](OBSERVED_EXCITATIONS.md) traces each proposed field excitation to a named receiving observer and its controls. It includes the whole-Level-10 test of whether settled face winding accompanies the moving weak stock.
 
 The records establish a mobile, correlated weak internal degree of freedom. The union of all enabled primary terminal transport edges is a matching, so even pooled stock measurements supply only outward-and-back paths there. One authorized route takes the original stock to its neighbor and back, while its actual strict-write partner remains available for comparison. Identifying a protected material defect or a particle requires measurements on that same moved source.
 

@@ -1,0 +1,4886 @@
+{
+  "law": "Reciprocal Seam v3, complete 80-observer sphere, seed 2026120113",
+  "instrument": "Added named challenge and immediate acknowledgement relayed only along supplier-certified journal reads. One unit per productive version at the measuring observer. Each endpoint launches its own challenge. Absolute proper time and the bulk metric have no assigned value.",
+  "center": 13,
+  "tested_native_arms_with_identical_relay_dependencies": 320,
+  "center_selected_pairs": 208,
+  "possible_first_endpoint_returns": 416,
+  "first_returns_recorded": 414,
+  "first_returns_matching_prediction": 410,
+  "both_endpoints_recorded": 206,
+  "later_launches": {
+    "returned": 1886,
+    "matched": 1852,
+    "censored": 2711
+  },
+  "repeated_reciprocal_range_measurements": {
+    "later_minus_first_duration_counts": {
+      "0": 1852,
+      "1": 25,
+      "2": 6,
+      "3": 3
+    },
+    "second_difference_on_three_successive_launch_versions": {
+      "-3": 1,
+      "-1": 6,
+      "0": 1460,
+      "1": 18,
+      "2": 5,
+      "3": 2
+    },
+    "triple_witnesses": {
+      "0": {
+        "launching_owner": 0,
+        "reflector": 4,
+        "first_launch": 0,
+        "return_durations": [
+          2,
+          2,
+          2
+        ]
+      },
+      "3": {
+        "launching_owner": 6,
+        "reflector": 9,
+        "first_launch": 4,
+        "return_durations": [
+          2,
+          2,
+          5
+        ]
+      },
+      "-3": {
+        "launching_owner": 9,
+        "reflector": 6,
+        "first_launch": 4,
+        "return_durations": [
+          2,
+          5,
+          5
+        ]
+      },
+      "2": {
+        "launching_owner": 11,
+        "reflector": 6,
+        "first_launch": 2,
+        "return_durations": [
+          4,
+          4,
+          6
+        ]
+      },
+      "1": {
+        "launching_owner": 33,
+        "reflector": 8,
+        "first_launch": 0,
+        "return_durations": [
+          8,
+          8,
+          9
+        ]
+      },
+      "-1": {
+        "launching_owner": 74,
+        "reflector": 14,
+        "first_launch": 0,
+        "return_durations": [
+          8,
+          9,
+          9
+        ]
+      }
+    }
+  },
+  "control_enrollment_shared_pairs": 143,
+  "control_shared_pairs_with_changed_prediction": 10,
+  "owners_with_first_endpoint_return": 32,
+  "owners_inconsistent_with_a_single_clock_rescaling": [
+    {
+      "owner": 29,
+      "ratios_and_witnesses": {
+        "11/10": {
+          "peer": 10,
+          "observed_duration": 11,
+          "predicted_duration": 10
+        },
+        "1": {
+          "peer": 14,
+          "observed_duration": 4,
+          "predicted_duration": 4
+        }
+      }
+    },
+    {
+      "owner": 33,
+      "ratios_and_witnesses": {
+        "11/10": {
+          "peer": 4,
+          "observed_duration": 11,
+          "predicted_duration": 10
+        },
+        "1": {
+          "peer": 8,
+          "observed_duration": 8,
+          "predicted_duration": 8
+        }
+      }
+    },
+    {
+      "owner": 54,
+      "ratios_and_witnesses": {
+        "5/4": {
+          "peer": 33,
+          "observed_duration": 10,
+          "predicted_duration": 8
+        },
+        "1": {
+          "peer": 72,
+          "observed_duration": 2,
+          "predicted_duration": 2
+        }
+      }
+    },
+    {
+      "owner": 74,
+      "ratios_and_witnesses": {
+        "1": {
+          "peer": 8,
+          "observed_duration": 8,
+          "predicted_duration": 8
+        },
+        "11/10": {
+          "peer": 17,
+          "observed_duration": 11,
+          "predicted_duration": 10
+        }
+      }
+    }
+  ],
+  "pairs_with_a_measured_later_change_relative_to_own_first_return": 26,
+  "panel": [
+    {
+      "reflectors": [
+        0,
+        4
+      ],
+      "central_echoes": [
+        10,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        0,
+        8
+      ],
+      "central_echoes": [
+        10,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        0,
+        10
+      ],
+      "central_echoes": [
+        10,
+        2
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        0,
+        11
+      ],
+      "central_echoes": [
+        10,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        7
+      ],
+      "central_echoes": [
+        8,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        8
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        9
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        10
+      ],
+      "central_echoes": [
+        8,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 15
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        11
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        15
+      ],
+      "central_echoes": [
+        8,
+        2
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        null,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 21,
+        "returned": 1,
+        "matched": 1
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        33
+      ],
+      "central_echoes": [
+        8,
+        2
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        null,
+        11
+      ],
+      "later_endpoint_checks": {
+        "censored": 22
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        4,
+        36
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 19
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        6,
+        9
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 9,
+        "censored": 10
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 6,
+        "reflector": 9,
+        "launch_version": 6,
+        "return_duration": 5,
+        "first_duration": 2
+      }
+    },
+    {
+      "reflectors": [
+        6,
+        10
+      ],
+      "central_echoes": [
+        8,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 15
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        6,
+        11
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 8,
+        "censored": 13
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 11,
+        "reflector": 6,
+        "launch_version": 4,
+        "return_duration": 6,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        7,
+        8
+      ],
+      "central_echoes": [
+        10,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        7,
+        10
+      ],
+      "central_echoes": [
+        10,
+        2
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        7,
+        11
+      ],
+      "central_echoes": [
+        10,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        9
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        10
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        11
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 16,
+        "matched": 16,
+        "censored": 6
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        14
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 21,
+        "returned": 1,
+        "matched": 1
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        15
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        33
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 33,
+        "reflector": 8,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        8,
+        35
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 22
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        36
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        37
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 15
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        39
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        8,
+        74
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        10
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        11
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        14
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 21,
+        "returned": 1,
+        "matched": 1
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        15
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        33
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 33,
+        "reflector": 9,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        9,
+        35
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 22
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        36
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        37
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        38
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        39
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        74
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        9,
+        78
+      ],
+      "central_echoes": [
+        6,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 12,
+        "censored": 9
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 78,
+        "reflector": 9,
+        "launch_version": 6,
+        "return_duration": 5,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        10,
+        11
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 16,
+        "matched": 16,
+        "censored": 6
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        14
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        15
+      ],
+      "central_echoes": [
+        2,
+        2
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 14,
+        "matched": 14,
+        "censored": 8
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        17
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        29
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        11
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        32
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        33
+      ],
+      "central_echoes": [
+        2,
+        2
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 12,
+        "censored": 9
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 33,
+        "reflector": 10,
+        "launch_version": 6,
+        "return_duration": 5,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        10,
+        34
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        35
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        36
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 8
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        37
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        38
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        39
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        68
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        70
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 2,
+        "matched": 2,
+        "censored": 20
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        72
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 10,
+        "reflector": 72,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        10,
+        73
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 10,
+        "reflector": 73,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        10,
+        74
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 5,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 12,
+        "censored": 9
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 10,
+        "reflector": 74,
+        "launch_version": 6,
+        "return_duration": 5,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        10,
+        75
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 7,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 7,
+        "censored": 14
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 10,
+        "reflector": 75,
+        "launch_version": 4,
+        "return_duration": 7,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        10,
+        77
+      ],
+      "central_echoes": [
+        2,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        10,
+        78
+      ],
+      "central_echoes": [
+        2,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 78,
+        "reflector": 10,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        11,
+        14
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        15
+      ],
+      "central_echoes": [
+        4,
+        2
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        17
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 21,
+        "returned": 1,
+        "matched": 1
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        32
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 21,
+        "returned": 1,
+        "matched": 1
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        33
+      ],
+      "central_echoes": [
+        4,
+        2
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 7,
+        "censored": 14
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 33,
+        "reflector": 11,
+        "launch_version": 4,
+        "return_duration": 7,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        11,
+        34
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "censored": 22
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        35
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        36
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        37
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        38
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        39
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        74
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 7,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        75
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        11,
+        78
+      ],
+      "central_echoes": [
+        4,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 8,
+        "censored": 13
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 78,
+        "reflector": 11,
+        "launch_version": 4,
+        "return_duration": 7,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        14,
+        15
+      ],
+      "central_echoes": [
+        4,
+        2
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 18,
+        "matched": 18,
+        "censored": 4
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        17
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 18,
+        "matched": 18,
+        "censored": 4
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        29
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 12,
+        "censored": 9
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 29,
+        "reflector": 14,
+        "launch_version": 6,
+        "return_duration": 5,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        14,
+        31
+      ],
+      "central_echoes": [
+        4,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        32
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 16,
+        "matched": 16,
+        "censored": 6
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        33
+      ],
+      "central_echoes": [
+        4,
+        2
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        34
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        35
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        36
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        39
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        68
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        70
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        73
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        14,
+        74
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 3,
+        "censored": 17
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 74,
+        "reflector": 14,
+        "launch_version": 1,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        14,
+        75
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 2,
+        "matched": 2,
+        "censored": 20
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        17
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 14,
+        "matched": 14,
+        "censored": 8
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        29
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 8,
+        "censored": 13
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 29,
+        "reflector": 15,
+        "launch_version": 4,
+        "return_duration": 7,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        15,
+        31
+      ],
+      "central_echoes": [
+        2,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        32
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        33
+      ],
+      "central_echoes": [
+        2,
+        2
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        34
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        35
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        36
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        37
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        38
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 2,
+        "matched": 2,
+        "censored": 20
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        39
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        68
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        70
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        72
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        73
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 2,
+        "matched": 2,
+        "censored": 20
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        15,
+        74
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 7,
+        "censored": 13
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 74,
+        "reflector": 15,
+        "launch_version": 3,
+        "return_duration": 7,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        15,
+        75
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        29
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        31
+      ],
+      "central_echoes": [
+        6,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        32
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        33
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        34
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        35
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        36
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 3,
+        "matched": 3,
+        "censored": 20
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        70
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        17,
+        74
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        11
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        29,
+        31
+      ],
+      "central_echoes": [
+        8,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        29,
+        32
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        29,
+        33
+      ],
+      "central_echoes": [
+        8,
+        2
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        29,
+        34
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 11,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        29,
+        35
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        29,
+        70
+      ],
+      "central_echoes": [
+        8,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        31,
+        32
+      ],
+      "central_echoes": [
+        10,
+        6
+      ],
+      "reciprocal_central_tour": 11,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        31,
+        33
+      ],
+      "central_echoes": [
+        10,
+        2
+      ],
+      "reciprocal_central_tour": 11,
+      "predicted_endpoint_return": 10,
+      "endpoint_returns_at_launch_zero": [
+        10,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 1,
+        "matched": 1,
+        "censored": 21
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        31,
+        35
+      ],
+      "central_echoes": [
+        10,
+        4
+      ],
+      "reciprocal_central_tour": 11,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        31,
+        70
+      ],
+      "central_echoes": [
+        10,
+        8
+      ],
+      "reciprocal_central_tour": 11,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        33
+      ],
+      "central_echoes": [
+        6,
+        2
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        34
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        35
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        36
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 4,
+        "censored": 17
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 36,
+        "reflector": 32,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        32,
+        68
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        70
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        73
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        32,
+        74
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 7,
+        "censored": 14
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 74,
+        "reflector": 32,
+        "launch_version": 3,
+        "return_duration": 8,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        32,
+        75
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        34
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        35
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        36
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 5,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 14,
+        "matched": 12,
+        "censored": 9
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 36,
+        "reflector": 33,
+        "launch_version": 6,
+        "return_duration": 5,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        33,
+        37
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        38
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        39
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 7,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        53
+      ],
+      "central_echoes": [
+        2,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 6,
+        "matched": 6,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        54
+      ],
+      "central_echoes": [
+        2,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        10
+      ],
+      "later_endpoint_checks": {
+        "returned": 2,
+        "matched": 2,
+        "censored": 20
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        68
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        70
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        71
+      ],
+      "central_echoes": [
+        2,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 4,
+        "censored": 18
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        72
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        73
+      ],
+      "central_echoes": [
+        2,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        74
+      ],
+      "central_echoes": [
+        2,
+        4
+      ],
+      "reciprocal_central_tour": 4,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        33,
+        75
+      ],
+      "central_echoes": [
+        2,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        35
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 16,
+        "matched": 16,
+        "censored": 6
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        36
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 36,
+        "reflector": 34,
+        "launch_version": 2,
+        "return_duration": 9,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        34,
+        53
+      ],
+      "central_echoes": [
+        6,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        68
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        70
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        71
+      ],
+      "central_echoes": [
+        6,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        72
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        73
+      ],
+      "central_echoes": [
+        6,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        74
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        34,
+        75
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        36
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 7,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 8,
+        "censored": 13
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 36,
+        "reflector": 35,
+        "launch_version": 4,
+        "return_duration": 7,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        35,
+        39
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        53
+      ],
+      "central_echoes": [
+        4,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        68
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        70
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        71
+      ],
+      "central_echoes": [
+        4,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        72
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        73
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        35,
+        74
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 10,
+        "censored": 11
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 74,
+        "reflector": 35,
+        "launch_version": 5,
+        "return_duration": 6,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        35,
+        75
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        37
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        38
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        39
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 16,
+        "matched": 16,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        72
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        73
+      ],
+      "central_echoes": [
+        4,
+        8
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        74
+      ],
+      "central_echoes": [
+        4,
+        4
+      ],
+      "reciprocal_central_tour": 5,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 8
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        75
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 7,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        77
+      ],
+      "central_echoes": [
+        4,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        36,
+        78
+      ],
+      "central_echoes": [
+        4,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 7,
+        "matched": 7,
+        "censored": 16
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        37,
+        38
+      ],
+      "central_echoes": [
+        8,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        37,
+        39
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        37,
+        74
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        37,
+        78
+      ],
+      "central_echoes": [
+        8,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        38,
+        39
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        38,
+        74
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        38,
+        77
+      ],
+      "central_echoes": [
+        8,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        39,
+        74
+      ],
+      "central_echoes": [
+        6,
+        4
+      ],
+      "reciprocal_central_tour": 7,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        39,
+        75
+      ],
+      "central_echoes": [
+        6,
+        6
+      ],
+      "reciprocal_central_tour": 9,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 8,
+        "censored": 14
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        39,
+        77
+      ],
+      "central_echoes": [
+        6,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        39,
+        78
+      ],
+      "central_echoes": [
+        6,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 12,
+        "matched": 12,
+        "censored": 10
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        53,
+        73
+      ],
+      "central_echoes": [
+        10,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 15,
+        "matched": 15,
+        "censored": 7
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        53,
+        74
+      ],
+      "central_echoes": [
+        10,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 10,
+        "matched": 10,
+        "censored": 12
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        53,
+        75
+      ],
+      "central_echoes": [
+        10,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        54,
+        72
+      ],
+      "central_echoes": [
+        10,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        54,
+        74
+      ],
+      "central_echoes": [
+        10,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 4,
+        "censored": 17
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 54,
+        "reflector": 74,
+        "launch_version": 2,
+        "return_duration": 8,
+        "first_duration": 6
+      }
+    },
+    {
+      "reflectors": [
+        54,
+        75
+      ],
+      "central_echoes": [
+        10,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 8,
+        "matched": 7,
+        "censored": 14
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 54,
+        "reflector": 75,
+        "launch_version": 4,
+        "return_duration": 6,
+        "first_duration": 4
+      }
+    },
+    {
+      "reflectors": [
+        68,
+        71
+      ],
+      "central_echoes": [
+        8,
+        10
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        68,
+        73
+      ],
+      "central_echoes": [
+        8,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        68,
+        74
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 5,
+        "matched": 5,
+        "censored": 17
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        68,
+        75
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 6,
+      "endpoint_returns_at_launch_zero": [
+        6,
+        6
+      ],
+      "later_endpoint_checks": {
+        "returned": 9,
+        "matched": 9,
+        "censored": 13
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        70,
+        74
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 8,
+      "endpoint_returns_at_launch_zero": [
+        8,
+        8
+      ],
+      "later_endpoint_checks": {
+        "returned": 4,
+        "matched": 3,
+        "censored": 18
+      },
+      "first_observed_duration_shift": {
+        "launching_owner": 74,
+        "reflector": 70,
+        "launch_version": 1,
+        "return_duration": 10,
+        "first_duration": 8
+      }
+    },
+    {
+      "reflectors": [
+        72,
+        73
+      ],
+      "central_echoes": [
+        8,
+        8
+      ],
+      "reciprocal_central_tour": 10,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        72,
+        74
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 11,
+        "matched": 11,
+        "censored": 11
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        72,
+        75
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        73,
+        74
+      ],
+      "central_echoes": [
+        8,
+        4
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 4,
+      "endpoint_returns_at_launch_zero": [
+        4,
+        4
+      ],
+      "later_endpoint_checks": {
+        "returned": 13,
+        "matched": 13,
+        "censored": 9
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        73,
+        75
+      ],
+      "central_echoes": [
+        8,
+        6
+      ],
+      "reciprocal_central_tour": 8,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    },
+    {
+      "reflectors": [
+        74,
+        75
+      ],
+      "central_echoes": [
+        4,
+        6
+      ],
+      "reciprocal_central_tour": 6,
+      "predicted_endpoint_return": 2,
+      "endpoint_returns_at_launch_zero": [
+        2,
+        2
+      ],
+      "later_endpoint_checks": {
+        "returned": 17,
+        "matched": 17,
+        "censored": 5
+      },
+      "first_observed_duration_shift": null
+    }
+  ]
+}

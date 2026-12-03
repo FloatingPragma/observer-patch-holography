@@ -1,0 +1,383 @@
+{
+  "adjacent_control_mixed_difference_reading": {
+    "measured": -1.0084915161132812,
+    "simultaneous_99pct_interval": [
+      -1.8249817493221134,
+      -0.19200128290444896
+    ]
+  },
+  "adjacent_control_mixed_difference_units": "-1",
+  "arms": {
+    "adjacent_both": {
+      "down_stocks": 2,
+      "exact_exchange_mean": "5",
+      "exact_exchange_variance": "5/2",
+      "nonzero_clicks_by_seam_index": {
+        "0": 65259,
+        "1": 65618,
+        "104": 65446,
+        "105": 65612,
+        "106": 65296,
+        "107": 65494,
+        "2": 65429,
+        "3": 65397,
+        "4": 65822,
+        "99": 65636
+      },
+      "seams_with_nonzero_probability": 10,
+      "simultaneous_99pct_interval": [
+        4.793199524217323,
+        5.201444640821739
+      ],
+      "survey_exchange_units": 4.997322082519531,
+      "total_simulated_antisymmetric_records": 655009
+    },
+    "adjacent_left": {
+      "down_stocks": 1,
+      "exact_exchange_mean": "3",
+      "exact_exchange_variance": "3/2",
+      "nonzero_clicks_by_seam_index": {
+        "0": 65782,
+        "1": 65524,
+        "1380": 65603,
+        "2": 65250,
+        "3": 65483,
+        "4": 65980
+      },
+      "seams_with_nonzero_probability": 6,
+      "simultaneous_99pct_interval": [
+        2.7989749758774796,
+        3.2072200924818954
+      ],
+      "survey_exchange_units": 3.0030975341796875,
+      "total_simulated_antisymmetric_records": 393622
+    },
+    "adjacent_right": {
+      "down_stocks": 1,
+      "exact_exchange_mean": "3",
+      "exact_exchange_variance": "3/2",
+      "nonzero_clicks_by_seam_index": {
+        "104": 65739,
+        "105": 65438,
+        "106": 65648,
+        "107": 65410,
+        "1380": 65625,
+        "99": 65712
+      },
+      "seams_with_nonzero_probability": 6,
+      "simultaneous_99pct_interval": [
+        2.798593506150917,
+        3.206838622755333
+      ],
+      "survey_exchange_units": 3.002716064453125,
+      "total_simulated_antisymmetric_records": 393572
+    },
+    "converted_A": {
+      "down_stocks": 1,
+      "exact_exchange_mean": "3",
+      "exact_exchange_variance": "0",
+      "nonzero_clicks_by_seam_index": {
+        "1": 21817,
+        "10": 5404,
+        "11": 21694,
+        "12": 5367,
+        "14": 5412,
+        "15": 21608,
+        "17": 5446,
+        "18": 49059,
+        "2": 5592,
+        "20": 5332,
+        "21": 49048,
+        "22": 21997,
+        "23": 49320,
+        "24": 21688,
+        "25": 49021,
+        "26": 5390,
+        "28": 5410,
+        "29": 5392,
+        "3": 5438,
+        "5": 21793,
+        "6": 5431,
+        "8": 5417
+      },
+      "seams_with_nonzero_probability": 22,
+      "simultaneous_99pct_interval": [
+        2.787179931932167,
+        3.195425048536583
+      ],
+      "survey_exchange_units": 2.991302490234375,
+      "total_simulated_antisymmetric_records": 392076
+    },
+    "converted_A_and_B": {
+      "down_stocks": 2,
+      "exact_exchange_mean": "6",
+      "exact_exchange_variance": "0",
+      "nonzero_clicks_by_seam_index": {
+        "1": 21701,
+        "10": 5393,
+        "11": 21616,
+        "12": 5421,
+        "14": 5440,
+        "15": 21921,
+        "17": 5502,
+        "18": 48956,
+        "2": 5435,
+        "20": 5398,
+        "21": 49167,
+        "22": 21933,
+        "23": 49025,
+        "24": 21739,
+        "25": 48980,
+        "26": 5453,
+        "28": 5491,
+        "29": 5561,
+        "3": 5324,
+        "301": 21940,
+        "302": 5373,
+        "304": 5499,
+        "305": 21890,
+        "306": 5532,
+        "307": 5440,
+        "310": 5549,
+        "311": 21771,
+        "313": 5301,
+        "314": 5476,
+        "315": 21876,
+        "316": 5304,
+        "318": 49301,
+        "319": 5566,
+        "321": 21705,
+        "322": 49392,
+        "323": 49347,
+        "324": 49254,
+        "325": 21955,
+        "327": 5436,
+        "328": 5509,
+        "329": 5528,
+        "5": 21986,
+        "6": 5544,
+        "8": 5451
+      },
+      "seams_with_nonzero_probability": 44,
+      "simultaneous_99pct_interval": [
+        5.795488342576698,
+        6.203733459181114
+      ],
+      "survey_exchange_units": 5.999610900878906,
+      "total_simulated_antisymmetric_records": 786381
+    },
+    "converted_B": {
+      "down_stocks": 1,
+      "exact_exchange_mean": "3",
+      "exact_exchange_variance": "0",
+      "nonzero_clicks_by_seam_index": {
+        "301": 21839,
+        "302": 5462,
+        "304": 5497,
+        "305": 21731,
+        "306": 5443,
+        "307": 5437,
+        "310": 5538,
+        "311": 21947,
+        "313": 5564,
+        "314": 5419,
+        "315": 21787,
+        "316": 5244,
+        "318": 49078,
+        "319": 5448,
+        "321": 21748,
+        "322": 49126,
+        "323": 49027,
+        "324": 48836,
+        "325": 22078,
+        "327": 5466,
+        "328": 5488,
+        "329": 5662
+      },
+      "seams_with_nonzero_probability": 22,
+      "simultaneous_99pct_interval": [
+        2.7931995242173233,
+        3.201444640821739
+      ],
+      "survey_exchange_units": 2.9973220825195312,
+      "total_simulated_antisymmetric_records": 392865
+    },
+    "untreated_A": {
+      "down_stocks": 1,
+      "exact_exchange_mean": "7/2",
+      "exact_exchange_variance": "5/4",
+      "nonzero_clicks_by_seam_index": {
+        "0": 32665,
+        "1": 33124,
+        "104": 32634,
+        "105": 32688,
+        "106": 32772,
+        "107": 32845,
+        "1380": 131072,
+        "2": 32771,
+        "3": 32592,
+        "4": 32835,
+        "99": 32710
+      },
+      "seams_with_nonzero_probability": 11,
+      "simultaneous_99pct_interval": [
+        3.295541748338417,
+        3.703786864942833
+      ],
+      "survey_exchange_units": 3.499664306640625,
+      "total_simulated_antisymmetric_records": 458708
+    },
+    "untreated_A_and_B": {
+      "down_stocks": 2,
+      "exact_exchange_mean": "7",
+      "exact_exchange_variance": "5/2",
+      "nonzero_clicks_by_seam_index": {
+        "0": 32665,
+        "1": 32821,
+        "104": 32627,
+        "105": 32613,
+        "106": 32658,
+        "107": 32680,
+        "1380": 131072,
+        "1391": 131072,
+        "159": 32826,
+        "160": 32889,
+        "161": 32928,
+        "162": 32751,
+        "163": 32571,
+        "2": 32549,
+        "3": 32365,
+        "300": 32541,
+        "305": 32605,
+        "306": 32931,
+        "307": 32817,
+        "308": 32735,
+        "4": 32788,
+        "99": 32625
+      },
+      "seams_with_nonzero_probability": 22,
+      "simultaneous_99pct_interval": [
+        6.785387024217323,
+        7.193632140821739
+      ],
+      "survey_exchange_units": 6.989509582519531,
+      "total_simulated_antisymmetric_records": 916129
+    },
+    "untreated_B": {
+      "down_stocks": 1,
+      "exact_exchange_mean": "7/2",
+      "exact_exchange_variance": "5/4",
+      "nonzero_clicks_by_seam_index": {
+        "1391": 131072,
+        "159": 32764,
+        "160": 32939,
+        "161": 32898,
+        "162": 32764,
+        "163": 33014,
+        "300": 32809,
+        "305": 32534,
+        "306": 32623,
+        "307": 32852,
+        "308": 32814
+      },
+      "seams_with_nonzero_probability": 11,
+      "simultaneous_99pct_interval": [
+        3.298402771287636,
+        3.7066478878920517
+      ],
+      "survey_exchange_units": 3.5025253295898438,
+      "total_simulated_antisymmetric_records": 459083
+    },
+    "upper_blank": {
+      "down_stocks": 0,
+      "exact_exchange_mean": "0",
+      "exact_exchange_variance": "0",
+      "nonzero_clicks_by_seam_index": {},
+      "seams_with_nonzero_probability": 0,
+      "simultaneous_99pct_interval": [
+        0.0,
+        0.20412255830220807
+      ],
+      "survey_exchange_units": 0.0,
+      "total_simulated_antisymmetric_records": 0
+    }
+  },
+  "cells": 46,
+  "conditional_anchor_keV_per_exchange_unit": "511/3",
+  "conditional_two_copy_prediction_keV": 1022,
+  "criterion_url": "https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion",
+  "domain": "All-time localization and additivity hold on the accepted homogeneous weak-upper material preparation. Compact admission of either untouched birth under this generator has probability zero at all exposures. The archive's unmodified primary repair schedule has no such inward swap, compact projector, or equal-time survey of all chart seams in this experiment.",
+  "double_yes_probability_per_independent_pair_of_births": "1/36",
+  "inputs_sha256": {
+    "catalogue-birth-coverage.json": "12350e1bf28dd99cf006a826e5fcd067e017b1067d7d316ca0f792d3cd0287a9",
+    "compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+    "compact-exchange-audit.json": "baea1e8e14209018c383a418ccd75e11d5eb570649bc29db4dfe54a194e92235"
+  },
+  "joined_seams": 1437,
+  "level_202_archive_sha256": "23dc932926f8f27597a0d994c1ee0c0c80d0b40765f646ec27d46b3f137d8abf",
+  "observation": "Measure (I-SWAP)/2 separately on each seam on fresh preparations of the complete arm. The joint arm carries two stocks on the same interacting graph.",
+  "ordinary_native_formation_electron_identification": null,
+  "ordinary_native_formation_rest_energy_keV": null,
+  "physical_material_ports": 552,
+  "replica_protocol": "Two independent strict writes at archived mouths, all other stocks weak-upper, collars blank. One inward swap per source and a local compact yes on each. Reopen every chart seam with equal homogeneous exposure.",
+  "review_url": "https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md#5-the-three-rows",
+  "schema": "reciprocal-seam.two-strict-source-exchange-benchmark/v1",
+  "seam_order": "Cell-index order, lexicographic internal seams, then the fixture gateway order.",
+  "seed": 4293383343,
+  "separated_mixed_difference_reading": {
+    "measured": 0.010986328125,
+    "simultaneous_99pct_interval": [
+      -0.8055039050838323,
+      0.8274765613338323
+    ]
+  },
+  "separated_mixed_difference_units": "0",
+  "single_stock_cell_compact_subspace_dimension": 92,
+  "sources": [
+    {
+      "accepted_integer_amplitudes_by_local_port": {
+        "10": -1,
+        "4": -1,
+        "5": 2,
+        "6": 2,
+        "7": -1,
+        "9": -1
+      },
+      "birth_sign": 1,
+      "footprint": 4293383343,
+      "partner": 1431127797,
+      "partner_gateway": 3,
+      "source": 1431127786,
+      "source_cell_hops_from_first": 0,
+      "source_gateway": 0,
+      "strict_rank": 1,
+      "swap_destination": 5,
+      "swapped_source_compact_probability_per_birth": "1/6",
+      "unaltered_birth_source_compact_probability": "0"
+    },
+    {
+      "accepted_integer_amplitudes_by_local_port": {
+        "11": -1,
+        "4": -1,
+        "5": 2,
+        "6": 2,
+        "7": -1,
+        "8": -1
+      },
+      "birth_sign": -1,
+      "footprint": 4293383102,
+      "partner": 1431127784,
+      "partner_gateway": 2,
+      "source": 1431127700,
+      "source_cell_hops_from_first": 3,
+      "source_gateway": 1,
+      "strict_rank": 35,
+      "swap_destination": 5,
+      "swapped_source_compact_probability_per_birth": "1/6",
+      "unaltered_birth_source_compact_probability": "0"
+    }
+  ],
+  "trials_per_seam_per_arm": 131072,
+  "uncertainty": "Hoeffding for the sum of independent bounded seam readings with a Bonferroni union over arms.",
+  "untreated_birth_probability_in_these_modes_at_every_free_exposure": "0"
+}

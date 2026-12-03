@@ -11,7 +11,7 @@ from .read_beacon_evidence import read as read_beacon, require
 
 
 HERE = Path(__file__).resolve().parent
-CLOCKS = HERE.parents[1] / "v3/clocks"
+CLOCKS = HERE.parents[1] / "clocks"
 RESULT = HERE / "clock-curvature-test.json"
 
 

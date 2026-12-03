@@ -17,10 +17,10 @@ from model.experiments.joined_seam.replay import (
 )
 from ..row_04.exact_release import verify as verify_native_columns
 from ..row_30.cross_level import level202_rows
-from ...v3.thermal_probes.work.work_probe import observed
+from ...thermal_probes.work.work_probe import observed
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3/runs"
+RUNS = HERE.parents[1] / "runs"
 ARCHIVES = {
     1: "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
     2: "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",

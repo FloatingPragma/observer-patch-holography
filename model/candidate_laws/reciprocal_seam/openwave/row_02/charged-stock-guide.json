@@ -1,0 +1,2997 @@
+{
+  "fixture_sha256": "08200e3c53f2e8310a29a9514dabb49aace12af0e599a5e8997f91b15da64bc8",
+  "input_shards_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+  },
+  "two_booked_guides": [
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "alternative_release_from_the_charged_compact_tag": {
+        "tagged_inward_port": 5,
+        "mouth": 0,
+        "issued": 131072,
+        "accepted_address_tags_for_swap_back_to_mouth": 43265,
+        "address_probability": "1/3"
+      },
+      "contact_receipts_station_port_station_port_rank_q_p_decision": [
+        [
+          1014049,
+          2,
+          1014060,
+          1,
+          33,
+          1,
+          1,
+          0
+        ],
+        [
+          1014060,
+          10,
+          1014054,
+          8,
+          32,
+          1,
+          2,
+          0
+        ],
+        [
+          1014054,
+          0,
+          1002009,
+          3,
+          35,
+          2,
+          1,
+          0
+        ],
+        [
+          1002009,
+          1,
+          1002014,
+          2,
+          36,
+          1,
+          0,
+          0
+        ],
+        [
+          1002014,
+          8,
+          1002002,
+          10,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          1002002,
+          3,
+          1014049,
+          0,
+          8,
+          2,
+          0,
+          1
+        ]
+      ],
+      "guide_coordinates": [
+        [
+          1014049,
+          0
+        ],
+        [
+          1014049,
+          10
+        ],
+        [
+          1014049,
+          2
+        ],
+        [
+          1014060,
+          1
+        ],
+        [
+          1014060,
+          0
+        ],
+        [
+          1014060,
+          10
+        ],
+        [
+          1014054,
+          8
+        ],
+        [
+          1014054,
+          1
+        ],
+        [
+          1014054,
+          0
+        ],
+        [
+          1002009,
+          3
+        ],
+        [
+          1002009,
+          8
+        ],
+        [
+          1002009,
+          1
+        ],
+        [
+          1002014,
+          2
+        ],
+        [
+          1002014,
+          3
+        ],
+        [
+          1002014,
+          8
+        ],
+        [
+          1002002,
+          10
+        ],
+        [
+          1002002,
+          2
+        ],
+        [
+          1002002,
+          3
+        ]
+      ],
+      "held_neutral_park_station_from_to": [
+        1002002,
+        3,
+        4
+      ],
+      "observations": {
+        "ring_ports": 18,
+        "target_sector_acceptance_given_lower": "1/18",
+        "shots_per_binary_comparison": 131072,
+        "contrast_count_per_complete_measurement": 2,
+        "frequency_exposure": "1/8",
+        "rest_current": 0,
+        "registered_mode_1_c_squared": 15.868044544,
+        "measured_mode_1_c_squared": 16.200695429,
+        "measured_mode_1_c_squared_joint_99_bounds": [
+          15.553146705,
+          16.866650381
+        ],
+        "momentum_panels": [
+          {
+            "j": -8,
+            "k": -2.7925268032,
+            "registered_energy": 17.9396926208,
+            "measured_energy_from_edge_counts": 17.937828064,
+            "pooled_edge_energy_99_joint": [
+              17.924647939990383,
+              17.951062947230408
+            ],
+            "registered_group_velocity": -0.3420201433,
+            "translation_bright_xy": [
+              3946,
+              43501
+            ],
+            "translation_angle_read": -2.798013406,
+            "exchange_projector_brights_per_edge": [
+              14179,
+              14014,
+              14020,
+              14297,
+              14243,
+              14140,
+              14214,
+              14179,
+              14023,
+              13887,
+              13982,
+              14170,
+              14256,
+              14090,
+              14072,
+              14045,
+              14254,
+              13930
+            ],
+            "controlled_exposure_bright_xy": [
+              24269,
+              14187
+            ],
+            "phase_frequency_read": 17.982106962
+          },
+          {
+            "j": -7,
+            "k": -2.4434609528,
+            "registered_energy": 17.7660444431,
+            "measured_energy_from_edge_counts": 17.764007568,
+            "pooled_edge_energy_99_joint": [
+              17.751366223086766,
+              17.776705021699765
+            ],
+            "registered_group_velocity": -0.6427876097,
+            "translation_bright_xy": [
+              15406,
+              23394
+            ],
+            "translation_angle_read": -2.442549334,
+            "exchange_projector_brights_per_edge": [
+              12952,
+              12818,
+              12851,
+              12880,
+              12767,
+              12754,
+              12870,
+              12721,
+              12672,
+              12809,
+              12995,
+              12924,
+              12773,
+              12865,
+              12881,
+              12792,
+              12803,
+              13085
+            ],
+            "controlled_exposure_bright_xy": [
+              25557,
+              13483
+            ],
+            "phase_frequency_read": 17.805968022
+          },
+          {
+            "j": -6,
+            "k": -2.0943951024,
+            "registered_energy": 17.5,
+            "measured_energy_from_edge_counts": 17.504402161,
+            "pooled_edge_energy_99_joint": [
+              17.49263773499247,
+              17.51622470922233
+            ],
+            "registered_group_velocity": -0.8660254038,
+            "translation_bright_xy": [
+              32691,
+              9002
+            ],
+            "translation_angle_read": -2.097111491,
+            "exchange_projector_brights_per_edge": [
+              10942,
+              11091,
+              10995,
+              11071,
+              11071,
+              10879,
+              11108,
+              10927,
+              10945,
+              11024,
+              10979,
+              10763,
+              10791,
+              11003,
+              10992,
+              10815,
+              10975,
+              10814
+            ],
+            "controlled_exposure_bright_xy": [
+              27547,
+              12030
+            ],
+            "phase_frequency_read": 17.505591903
+          },
+          {
+            "j": -5,
+            "k": -1.745329252,
+            "registered_energy": 17.1736481777,
+            "measured_energy_from_edge_counts": 17.174217224,
+            "pooled_edge_energy_99_joint": [
+              17.163724185956376,
+              17.184770948967117
+            ],
+            "registered_group_velocity": -0.984807753,
+            "translation_bright_xy": [
+              54179,
+              1013
+            ],
+            "translation_angle_read": -1.745026424,
+            "exchange_projector_brights_per_edge": [
+              8685,
+              8612,
+              8585,
+              8517,
+              8403,
+              8518,
+              8617,
+              8548,
+              8498,
+              8672,
+              8527,
+              8451,
+              8565,
+              8671,
+              8524,
+              8442,
+              8460,
+              8612
+            ],
+            "controlled_exposure_bright_xy": [
+              29639,
+              10631
+            ],
+            "phase_frequency_read": 17.198717441
+          },
+          {
+            "j": -4,
+            "k": -1.3962634016,
+            "registered_energy": 16.8263518223,
+            "measured_energy_from_edge_counts": 16.828811646,
+            "pooled_edge_energy_99_joint": [
+              16.819911302433567,
+              16.83777535967226
+            ],
+            "registered_group_velocity": -0.984807753,
+            "translation_bright_xy": [
+              77048,
+              1009
+            ],
+            "translation_angle_read": -1.394247851,
+            "exchange_projector_brights_per_edge": [
+              6086,
+              5928,
+              6017,
+              6002,
+              5965,
+              5997,
+              6119,
+              5998,
+              6039,
+              6026,
+              6144,
+              6037,
+              6031,
+              5925,
+              6122,
+              6136,
+              5969,
+              6093
+            ],
+            "controlled_exposure_bright_xy": [
+              32110,
+              9041
+            ],
+            "phase_frequency_read": 16.840504893
+          },
+          {
+            "j": -3,
+            "k": -1.0471975512,
+            "registered_energy": 16.5,
+            "measured_energy_from_edge_counts": 16.501480103,
+            "pooled_edge_energy_99_joint": [
+              16.4944984882008,
+              16.508527637625928
+            ],
+            "registered_group_velocity": -0.8660254038,
+            "translation_bright_xy": [
+              98336,
+              8792
+            ],
+            "translation_angle_read": -1.046684394,
+            "exchange_projector_brights_per_edge": [
+              3745,
+              3638,
+              3721,
+              3511,
+              3642,
+              3743,
+              3565,
+              3764,
+              3739,
+              3706,
+              3643,
+              3552,
+              3585,
+              3557,
+              3648,
+              3684,
+              3641,
+              3646
+            ],
+            "controlled_exposure_bright_xy": [
+              34648,
+              7781
+            ],
+            "phase_frequency_read": 16.495226035
+          },
+          {
+            "j": -2,
+            "k": -0.6981317008,
+            "registered_energy": 16.2339555569,
+            "measured_energy_from_edge_counts": 16.230751038,
+            "pooled_edge_energy_99_joint": [
+              16.225988909837977,
+              16.23558121062522
+            ],
+            "registered_group_velocity": -0.6427876097,
+            "translation_bright_xy": [
+              115689,
+              23310
+            ],
+            "translation_angle_read": -0.699798306,
+            "exchange_projector_brights_per_edge": [
+              1601,
+              1636,
+              1730,
+              1623,
+              1719,
+              1682,
+              1694,
+              1660,
+              1737,
+              1732,
+              1698,
+              1643,
+              1710,
+              1657,
+              1723,
+              1724,
+              1678,
+              1598
+            ],
+            "controlled_exposure_bright_xy": [
+              36353,
+              6722
+            ],
+            "phase_frequency_read": 16.251139222
+          },
+          {
+            "j": -1,
+            "k": -0.3490658504,
+            "registered_energy": 16.0603073792,
+            "measured_energy_from_edge_counts": 16.059371948,
+            "pooled_edge_energy_99_joint": [
+              16.05696017172978,
+              16.06185317545771
+            ],
+            "registered_group_velocity": -0.3420201433,
+            "translation_bright_xy": [
+              127050,
+              43443
+            ],
+            "translation_angle_read": -0.344806453,
+            "exchange_projector_brights_per_edge": [
+              457,
+              417,
+              431,
+              424,
+              370,
+              432,
+              461,
+              407,
+              426,
+              463,
+              436,
+              444,
+              476,
+              433,
+              433,
+              430,
+              417,
+              425
+            ],
+            "controlled_exposure_bright_xy": [
+              38164,
+              6045
+            ],
+            "phase_frequency_read": 16.016161985
+          },
+          {
+            "j": 0,
+            "k": 0.0,
+            "registered_energy": 16.0,
+            "measured_energy_from_edge_counts": 16.0,
+            "pooled_edge_energy_99_joint": [
+              16.0,
+              16.000067762905783
+            ],
+            "registered_group_velocity": 0.0,
+            "translation_bright_xy": [
+              131072,
+              65216
+            ],
+            "translation_angle_read": -0.004882774,
+            "exchange_projector_brights_per_edge": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "controlled_exposure_bright_xy": [
+              38119,
+              6017
+            ],
+            "phase_frequency_read": 16.019723941
+          },
+          {
+            "j": 1,
+            "k": 0.3490658504,
+            "registered_energy": 16.0603073792,
+            "measured_energy_from_edge_counts": 16.061569214,
+            "pooled_edge_energy_99_joint": [
+              16.059112795155905,
+              16.064095063458858
+            ],
+            "registered_group_velocity": 0.3420201433,
+            "translation_bright_xy": [
+              127157,
+              87915
+            ],
+            "translation_angle_read": 0.348360498,
+            "exchange_projector_brights_per_edge": [
+              456,
+              409,
+              472,
+              460,
+              479,
+              467,
+              424,
+              446,
+              433,
+              425,
+              454,
+              460,
+              499,
+              437,
+              435,
+              424,
+              405,
+              485
+            ],
+            "controlled_exposure_bright_xy": [
+              37649,
+              6119
+            ],
+            "phase_frequency_read": 16.076956785
+          },
+          {
+            "j": 2,
+            "k": 0.6981317008,
+            "registered_energy": 16.2339555569,
+            "measured_energy_from_edge_counts": 16.233146667,
+            "pooled_edge_energy_99_joint": [
+              16.228360043156663,
+              16.23800131808953
+            ],
+            "registered_group_velocity": 0.6427876097,
+            "translation_bright_xy": [
+              115868,
+              107738
+            ],
+            "translation_angle_read": 0.697763596,
+            "exchange_projector_brights_per_edge": [
+              1667,
+              1678,
+              1656,
+              1749,
+              1648,
+              1696,
+              1685,
+              1705,
+              1657,
+              1748,
+              1724,
+              1661,
+              1752,
+              1699,
+              1708,
+              1727,
+              1692,
+              1707
+            ],
+            "controlled_exposure_bright_xy": [
+              36515,
+              6677
+            ],
+            "phase_frequency_read": 16.231010277
+          },
+          {
+            "j": 3,
+            "k": 1.0471975512,
+            "registered_energy": 16.5,
+            "measured_energy_from_edge_counts": 16.502479553,
+            "pooled_edge_energy_99_joint": [
+              16.495491152738754,
+              16.509533866652944
+            ],
+            "registered_group_velocity": 0.8660254038,
+            "translation_bright_xy": [
+              98232,
+              122328
+            ],
+            "translation_angle_read": 1.048424955,
+            "exchange_projector_brights_per_edge": [
+              3604,
+              3605,
+              3535,
+              3729,
+              3691,
+              3637,
+              3732,
+              3644,
+              3611,
+              3712,
+              3550,
+              3610,
+              3654,
+              3653,
+              3786,
+              3678,
+              3719,
+              3711
+            ],
+            "controlled_exposure_bright_xy": [
+              34696,
+              7672
+            ],
+            "phase_frequency_read": 16.483790017
+          },
+          {
+            "j": 4,
+            "k": 1.3962634016,
+            "registered_energy": 16.8263518223,
+            "measured_energy_from_edge_counts": 16.826942444,
+            "pooled_edge_energy_99_joint": [
+              16.818051696067545,
+              16.835896577256282
+            ],
+            "registered_group_velocity": 0.984807753,
+            "translation_bright_xy": [
+              76963,
+              130061
+            ],
+            "translation_angle_read": 1.395519463,
+            "exchange_projector_brights_per_edge": [
+              6120,
+              6102,
+              6088,
+              5976,
+              5830,
+              6021,
+              5934,
+              5959,
+              6036,
+              6088,
+              6032,
+              6044,
+              6106,
+              5983,
+              5987,
+              6043,
+              5963,
+              6077
+            ],
+            "controlled_exposure_bright_xy": [
+              32591,
+              9061
+            ],
+            "phase_frequency_read": 16.791098315
+          },
+          {
+            "j": 5,
+            "k": 1.745329252,
+            "registered_energy": 17.1736481777,
+            "measured_energy_from_edge_counts": 17.168266296,
+            "pooled_edge_energy_99_joint": [
+              17.157798116214668,
+              17.178795209462752
+            ],
+            "registered_group_velocity": 0.984807753,
+            "translation_bright_xy": [
+              53940,
+              130089
+            ],
+            "translation_angle_read": 1.748536025,
+            "exchange_projector_brights_per_edge": [
+              8518,
+              8397,
+              8618,
+              8454,
+              8639,
+              8549,
+              8373,
+              8457,
+              8491,
+              8484,
+              8455,
+              8473,
+              8532,
+              8526,
+              8496,
+              8620,
+              8472,
+              8573
+            ],
+            "controlled_exposure_bright_xy": [
+              29820,
+              10513
+            ],
+            "phase_frequency_read": 17.172367165
+          },
+          {
+            "j": 6,
+            "k": 2.0943951024,
+            "registered_energy": 17.5,
+            "measured_energy_from_edge_counts": 17.504829407,
+            "pooled_edge_energy_99_joint": [
+              17.49306345813916,
+              17.516653474946686
+            ],
+            "registered_group_velocity": 0.8660254038,
+            "translation_bright_xy": [
+              32922,
+              122247
+            ],
+            "translation_angle_read": 2.092699182,
+            "exchange_projector_brights_per_edge": [
+              10922,
+              10940,
+              10955,
+              10769,
+              11068,
+              10997,
+              11048,
+              10844,
+              10892,
+              11079,
+              11082,
+              10913,
+              11040,
+              11006,
+              10901,
+              11028,
+              10882,
+              10875
+            ],
+            "controlled_exposure_bright_xy": [
+              27587,
+              12101
+            ],
+            "phase_frequency_read": 17.506627965
+          },
+          {
+            "j": 7,
+            "k": 2.4434609528,
+            "registered_energy": 17.7660444431,
+            "measured_energy_from_edge_counts": 17.762733459,
+            "pooled_edge_energy_99_joint": [
+              17.750096197235578,
+              17.775426839664874
+            ],
+            "registered_group_velocity": 0.6427876097,
+            "translation_bright_xy": [
+              15305,
+              107453
+            ],
+            "translation_angle_read": 2.446175278,
+            "exchange_projector_brights_per_edge": [
+              12933,
+              12924,
+              12803,
+              12956,
+              12724,
+              12696,
+              12920,
+              12863,
+              12751,
+              12844,
+              12689,
+              12859,
+              12861,
+              12893,
+              12817,
+              12733,
+              12865,
+              12914
+            ],
+            "controlled_exposure_bright_xy": [
+              25637,
+              13420
+            ],
+            "phase_frequency_read": 17.793557545
+          },
+          {
+            "j": 8,
+            "k": 2.7925268032,
+            "registered_energy": 17.9396926208,
+            "measured_energy_from_edge_counts": 17.933547974,
+            "pooled_edge_energy_99_joint": [
+              17.920380698667923,
+              17.946770041098336
+            ],
+            "registered_group_velocity": 0.3420201433,
+            "translation_bright_xy": [
+              3962,
+              87967
+            ],
+            "translation_angle_read": 2.792241496,
+            "exchange_projector_brights_per_edge": [
+              13979,
+              14049,
+              13961,
+              13992,
+              13973,
+              13982,
+              13957,
+              14288,
+              13932,
+              14162,
+              13939,
+              14042,
+              14201,
+              14224,
+              14124,
+              14208,
+              14114,
+              14307
+            ],
+            "controlled_exposure_bright_xy": [
+              24695,
+              14275
+            ],
+            "phase_frequency_read": 17.948304617
+          },
+          {
+            "j": 9,
+            "k": 3.1415926536,
+            "registered_energy": 18.0,
+            "measured_energy_from_edge_counts": 17.997901917,
+            "pooled_edge_energy_99_joint": [
+              17.984543555698963,
+              18.01131457049352
+            ],
+            "registered_group_velocity": 0.0,
+            "translation_bright_xy": [
+              0,
+              65882
+            ],
+            "translation_angle_read": 3.136313162,
+            "exchange_projector_brights_per_edge": [
+              14415,
+              14425,
+              14734,
+              14459,
+              14464,
+              14521,
+              14442,
+              14519,
+              14659,
+              14606,
+              14693,
+              14660,
+              14536,
+              14449,
+              14619,
+              14554,
+              14402,
+              14712
+            ],
+            "controlled_exposure_bright_xy": [
+              24190,
+              14586
+            ],
+            "phase_frequency_read": 18.020088971
+          }
+        ],
+        "held_out_graph_momentum_mass_shell": [
+          {
+            "j": 2,
+            "measured_minus_measured_first_mode_mass_shell": -0.01173014,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.23515984,
+              16.25486391
+            ],
+            "incompatible_at_joint_99": false,
+            "exact_minus_first_mode_mass_shell": -0.00593029
+          },
+          {
+            "j": 3,
+            "measured_minus_measured_first_mode_mass_shell": -0.04339759,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.52440419,
+              16.56793143
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.0348498
+          },
+          {
+            "j": 4,
+            "measured_minus_measured_first_mode_mass_shell": -0.13136201,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.92104194,
+              16.99654092
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.11282082
+          },
+          {
+            "j": 5,
+            "measured_minus_measured_first_mode_mass_shell": -0.30600452,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              17.41773792,
+              17.53222049
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.27160412
+          },
+          {
+            "j": 6,
+            "measured_minus_measured_first_mode_mass_shell": -0.58008702,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              18.00621381,
+              18.16550047
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.54452915
+          },
+          {
+            "j": 7,
+            "measured_minus_measured_first_mode_mass_shell": -1.01827491,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              18.67779657,
+              18.8865656
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.96201426
+          },
+          {
+            "j": 8,
+            "measured_minus_measured_first_mode_mass_shell": -1.61987524,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              19.42386782,
+              19.68577185
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -1.54728455
+          },
+          {
+            "j": 9,
+            "measured_minus_measured_first_mode_mass_shell": -2.39558859,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              20.23619048,
+              20.5540061
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -2.31283639
+          }
+        ],
+        "measured_by_edge_panels": "Shots per edge projector on separate replicas, two observed unequal-load bonds per accepted all-guide occupancy receipt; X and Y for the cyclic translation and a controlled 1/8 chamber exposure."
+      }
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "alternative_release_from_the_charged_compact_tag": {
+        "tagged_inward_port": 5,
+        "mouth": 1,
+        "issued": 131072,
+        "accepted_address_tags_for_swap_back_to_mouth": 43647,
+        "address_probability": "1/3"
+      },
+      "contact_receipts_station_port_station_port_rank_q_p_decision": [
+        [
+          1014051,
+          3,
+          1014050,
+          0,
+          22,
+          1,
+          1,
+          0
+        ],
+        [
+          1014050,
+          8,
+          1014241,
+          10,
+          23,
+          1,
+          1,
+          0
+        ],
+        [
+          1014241,
+          3,
+          1014252,
+          0,
+          32,
+          1,
+          1,
+          0
+        ],
+        [
+          1014252,
+          8,
+          1014255,
+          10,
+          33,
+          1,
+          0,
+          0
+        ],
+        [
+          1014255,
+          1,
+          1014254,
+          2,
+          30,
+          0,
+          1,
+          0
+        ],
+        [
+          1014254,
+          0,
+          1014242,
+          3,
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          1014242,
+          10,
+          1014243,
+          8,
+          4,
+          1,
+          1,
+          0
+        ],
+        [
+          1014243,
+          0,
+          1014240,
+          3,
+          29,
+          1,
+          0,
+          0
+        ],
+        [
+          1014240,
+          10,
+          1014048,
+          8,
+          11,
+          0,
+          1,
+          0
+        ],
+        [
+          1014048,
+          2,
+          1014051,
+          1,
+          10,
+          2,
+          0,
+          1
+        ]
+      ],
+      "guide_coordinates": [
+        [
+          1014051,
+          1
+        ],
+        [
+          1014051,
+          8
+        ],
+        [
+          1014051,
+          3
+        ],
+        [
+          1014050,
+          0
+        ],
+        [
+          1014050,
+          1
+        ],
+        [
+          1014050,
+          8
+        ],
+        [
+          1014241,
+          10
+        ],
+        [
+          1014241,
+          2
+        ],
+        [
+          1014241,
+          3
+        ],
+        [
+          1014252,
+          0
+        ],
+        [
+          1014252,
+          1
+        ],
+        [
+          1014252,
+          8
+        ],
+        [
+          1014255,
+          10
+        ],
+        [
+          1014255,
+          0
+        ],
+        [
+          1014255,
+          1
+        ],
+        [
+          1014254,
+          2
+        ],
+        [
+          1014254,
+          10
+        ],
+        [
+          1014254,
+          0
+        ],
+        [
+          1014242,
+          3
+        ],
+        [
+          1014242,
+          2
+        ],
+        [
+          1014242,
+          10
+        ],
+        [
+          1014243,
+          8
+        ],
+        [
+          1014243,
+          1
+        ],
+        [
+          1014243,
+          0
+        ],
+        [
+          1014240,
+          3
+        ],
+        [
+          1014240,
+          2
+        ],
+        [
+          1014240,
+          10
+        ],
+        [
+          1014048,
+          8
+        ],
+        [
+          1014048,
+          3
+        ],
+        [
+          1014048,
+          2
+        ]
+      ],
+      "held_neutral_park_station_from_to": [
+        1014048,
+        2,
+        4
+      ],
+      "observations": {
+        "ring_ports": 30,
+        "target_sector_acceptance_given_lower": "1/30",
+        "shots_per_binary_comparison": 131072,
+        "contrast_count_per_complete_measurement": 2,
+        "frequency_exposure": "1/8",
+        "rest_current": 0,
+        "registered_mode_1_c_squared": 15.952485254,
+        "measured_mode_1_c_squared": 15.940013794,
+        "measured_mode_1_c_squared_joint_99_bounds": [
+          14.842308824,
+          17.09246203
+        ],
+        "momentum_panels": [
+          {
+            "j": -14,
+            "k": -2.9321531434,
+            "registered_energy": 17.9781476007,
+            "measured_energy_from_edge_counts": 17.976570129,
+            "pooled_edge_energy_99_joint": [
+              17.96246860287629,
+              17.990736481652682
+            ],
+            "registered_group_velocity": -0.2079116908,
+            "translation_bright_xy": [
+              1423,
+              51769
+            ],
+            "translation_angle_read": -2.930074347,
+            "exchange_projector_brights_per_edge": [
+              8659,
+              8624,
+              8663,
+              8617,
+              8768,
+              8487,
+              8658,
+              8692,
+              8727,
+              8603,
+              8568,
+              8651,
+              8626,
+              8599,
+              8666,
+              8649,
+              8676,
+              8566,
+              8710,
+              8743,
+              8453,
+              8740,
+              8775,
+              8660,
+              8588,
+              8503,
+              8553,
+              8736,
+              8488,
+              8625
+            ],
+            "controlled_exposure_bright_xy": [
+              24654,
+              14530
+            ],
+            "phase_frequency_read": 17.971675861
+          },
+          {
+            "j": -13,
+            "k": -2.7227136331,
+            "registered_energy": 17.9135454576,
+            "measured_energy_from_edge_counts": 17.915344238,
+            "pooled_edge_energy_99_joint": [
+              17.901448244616823,
+              17.92930536281927
+            ],
+            "registered_group_velocity": -0.4067366431,
+            "translation_bright_xy": [
+              5661,
+              38996
+            ],
+            "translation_angle_read": -2.724360518,
+            "exchange_projector_brights_per_edge": [
+              8509,
+              8151,
+              8482,
+              8452,
+              8268,
+              8262,
+              8321,
+              8534,
+              8440,
+              8469,
+              8250,
+              8308,
+              8463,
+              8420,
+              8268,
+              8375,
+              8299,
+              8252,
+              8523,
+              8473,
+              8274,
+              8286,
+              8260,
+              8410,
+              8454,
+              8355,
+              8354,
+              8403,
+              8333,
+              8400
+            ],
+            "controlled_exposure_bright_xy": [
+              24781,
+              14158
+            ],
+            "phase_frequency_read": 17.931205535
+          },
+          {
+            "j": -12,
+            "k": -2.5132741229,
+            "registered_energy": 17.8090169944,
+            "measured_energy_from_edge_counts": 17.805458069,
+            "pooled_edge_energy_99_joint": [
+              17.79194126621948,
+              17.81904055005376
+            ],
+            "registered_group_velocity": -0.5877852523,
+            "translation_bright_xy": [
+              12454,
+              27303
+            ],
+            "translation_angle_read": -2.517396421,
+            "exchange_projector_brights_per_edge": [
+              7902,
+              7950,
+              7871,
+              7966,
+              8021,
+              7890,
+              7775,
+              7938,
+              7857,
+              7928,
+              7931,
+              7850,
+              7894,
+              7932,
+              7839,
+              7868,
+              7966,
+              7877,
+              7829,
+              7727,
+              7837,
+              7726,
+              7914,
+              8026,
+              7767,
+              7940,
+              7977,
+              7818,
+              7918,
+              7911
+            ],
+            "controlled_exposure_bright_xy": [
+              25683,
+              13553
+            ],
+            "phase_frequency_read": 17.798971023
+          },
+          {
+            "j": -11,
+            "k": -2.3038346126,
+            "registered_energy": 17.6691306064,
+            "measured_energy_from_edge_counts": 17.665107727,
+            "pooled_edge_energy_99_joint": [
+              17.65209608849271,
+              17.678185743850758
+            ],
+            "registered_group_velocity": -0.7431448255,
+            "translation_bright_xy": [
+              21667,
+              17057
+            ],
+            "translation_angle_read": -2.306316027,
+            "exchange_projector_brights_per_edge": [
+              7264,
+              7323,
+              7275,
+              7236,
+              7275,
+              7149,
+              7382,
+              7197,
+              7374,
+              7369,
+              7247,
+              7313,
+              7135,
+              7220,
+              7299,
+              7217,
+              7315,
+              7250,
+              7336,
+              7387,
+              7273,
+              7244,
+              7225,
+              7251,
+              7187,
+              7425,
+              7335,
+              7367,
+              7119,
+              7260
+            ],
+            "controlled_exposure_bright_xy": [
+              26471,
+              12875
+            ],
+            "phase_frequency_read": 17.672334844
+          },
+          {
+            "j": -10,
+            "k": -2.0943951024,
+            "registered_energy": 17.5,
+            "measured_energy_from_edge_counts": 17.499916077,
+            "pooled_edge_energy_99_joint": [
+              17.48753259803169,
+              17.51236675725307
+            ],
+            "registered_group_velocity": -0.8660254038,
+            "translation_bright_xy": [
+              32278,
+              8760
+            ],
+            "translation_angle_read": -2.100691107,
+            "exchange_projector_brights_per_edge": [
+              6486,
+              6656,
+              6576,
+              6623,
+              6747,
+              6521,
+              6477,
+              6556,
+              6487,
+              6486,
+              6541,
+              6482,
+              6525,
+              6540,
+              6470,
+              6602,
+              6468,
+              6598,
+              6548,
+              6554,
+              6584,
+              6577,
+              6533,
+              6704,
+              6643,
+              6592,
+              6507,
+              6631,
+              6346,
+              6537
+            ],
+            "controlled_exposure_bright_xy": [
+              27455,
+              12017
+            ],
+            "phase_frequency_read": 17.513811745
+          },
+          {
+            "j": -9,
+            "k": -1.8849555922,
+            "registered_energy": 17.3090169944,
+            "measured_energy_from_edge_counts": 17.309936523,
+            "pooled_edge_energy_99_joint": [
+              17.29832765413398,
+              17.321613542411814
+            ],
+            "registered_group_velocity": -0.9510565163,
+            "translation_bright_xy": [
+              45385,
+              3257
+            ],
+            "translation_angle_read": -1.883725343,
+            "exchange_projector_brights_per_edge": [
+              5700,
+              5786,
+              5615,
+              5724,
+              5711,
+              5611,
+              5666,
+              5764,
+              5653,
+              5677,
+              5660,
+              5665,
+              5904,
+              5760,
+              5582,
+              5841,
+              5780,
+              5785,
+              5674,
+              5727,
+              5823,
+              5760,
+              5732,
+              5699,
+              5663,
+              5803,
+              5790,
+              5684,
+              5692,
+              5765
+            ],
+            "controlled_exposure_bright_xy": [
+              28785,
+              11158
+            ],
+            "phase_frequency_read": 17.321000142
+          },
+          {
+            "j": -8,
+            "k": -1.6755160819,
+            "registered_energy": 17.1045284633,
+            "measured_energy_from_edge_counts": 17.106613159,
+            "pooled_edge_energy_99_joint": [
+              17.095908310801782,
+              17.117387172130044
+            ],
+            "registered_group_velocity": -0.9945218954,
+            "translation_bright_xy": [
+              58677,
+              364
+            ],
+            "translation_angle_read": -1.675654895,
+            "exchange_projector_brights_per_edge": [
+              4902,
+              4751,
+              4857,
+              4764,
+              4933,
+              4983,
+              4810,
+              4797,
+              4835,
+              4814,
+              4792,
+              4858,
+              4823,
+              4816,
+              4890,
+              4762,
+              4810,
+              4854,
+              4879,
+              4885,
+              4774,
+              4855,
+              4900,
+              4819,
+              4856,
+              4748,
+              4812,
+              4767,
+              4893,
+              4807
+            ],
+            "controlled_exposure_bright_xy": [
+              30445,
+              10232
+            ],
+            "phase_frequency_read": 17.089646749
+          },
+          {
+            "j": -7,
+            "k": -1.4660765717,
+            "registered_energy": 16.8954715367,
+            "measured_energy_from_edge_counts": 16.8960495,
+            "pooled_edge_energy_99_joint": [
+              16.88638525064751,
+              16.905783965040232
+            ],
+            "registered_group_velocity": -0.9945218954,
+            "translation_bright_xy": [
+              72444,
+              341
+            ],
+            "translation_angle_read": -1.465231176,
+            "exchange_projector_brights_per_edge": [
+              3888,
+              3797,
+              3937,
+              4020,
+              3915,
+              3953,
+              3900,
+              3912,
+              3857,
+              3963,
+              3948,
+              4011,
+              4018,
+              3941,
+              3886,
+              3949,
+              3863,
+              3885,
+              3893,
+              3916,
+              3829,
+              3854,
+              3925,
+              3884,
+              3940,
+              3874,
+              3948,
+              3818,
+              3952,
+              3971
+            ],
+            "controlled_exposure_bright_xy": [
+              31381,
+              9342
+            ],
+            "phase_frequency_read": 16.935480939
+          },
+          {
+            "j": -6,
+            "k": -1.2566370614,
+            "registered_energy": 16.6909830056,
+            "measured_energy_from_edge_counts": 16.693977356,
+            "pooled_edge_energy_99_joint": [
+              16.685447027277768,
+              16.70257891266016
+            ],
+            "registered_group_velocity": -0.9510565163,
+            "translation_bright_xy": [
+              85842,
+              3139
+            ],
+            "translation_angle_read": -1.256173466,
+            "exchange_projector_brights_per_edge": [
+              3092,
+              3048,
+              2963,
+              3029,
+              3043,
+              3047,
+              2975,
+              3042,
+              3104,
+              2967,
+              3024,
+              2966,
+              3070,
+              3046,
+              2950,
+              2998,
+              3025,
+              3038,
+              3074,
+              3133,
+              3061,
+              3059,
+              3017,
+              3051,
+              3047,
+              3004,
+              3054,
+              3034,
+              3082,
+              2918
+            ],
+            "controlled_exposure_bright_xy": [
+              33368,
+              8549
+            ],
+            "phase_frequency_read": 16.677506559
+          },
+          {
+            "j": -5,
+            "k": -1.0471975512,
+            "registered_energy": 16.5,
+            "measured_energy_from_edge_counts": 16.499305725,
+            "pooled_edge_energy_99_joint": [
+              16.492051313706288,
+              16.506632341858808
+            ],
+            "registered_group_velocity": -0.8660254038,
+            "translation_bright_xy": [
+              98156,
+              8836
+            ],
+            "translation_angle_read": -1.048730125,
+            "exchange_projector_brights_per_edge": [
+              2204,
+              2180,
+              2181,
+              2126,
+              2199,
+              2144,
+              2261,
+              2197,
+              2229,
+              2233,
+              2183,
+              2145,
+              2203,
+              2226,
+              2225,
+              2274,
+              2104,
+              2139,
+              2144,
+              2169,
+              2164,
+              2217,
+              2102,
+              2176,
+              2173,
+              2175,
+              2202,
+              2187,
+              2111,
+              2172
+            ],
+            "controlled_exposure_bright_xy": [
+              34352,
+              7652
+            ],
+            "phase_frequency_read": 16.519582688
+          },
+          {
+            "j": -4,
+            "k": -0.837758041,
+            "registered_energy": 16.3308693936,
+            "measured_energy_from_edge_counts": 16.329704285,
+            "pooled_edge_energy_99_joint": [
+              16.32379878191753,
+              16.335682849782582
+            ],
+            "registered_group_velocity": -0.7431448255,
+            "translation_bright_xy": [
+              109346,
+              16795
+            ],
+            "translation_angle_read": -0.838626569,
+            "exchange_projector_brights_per_edge": [
+              1501,
+              1513,
+              1483,
+              1371,
+              1494,
+              1442,
+              1428,
+              1493,
+              1431,
+              1429,
+              1459,
+              1424,
+              1417,
+              1449,
+              1416,
+              1439,
+              1420,
+              1442,
+              1418,
+              1485,
+              1450,
+              1394,
+              1400,
+              1397,
+              1427,
+              1452,
+              1428,
+              1455,
+              1415,
+              1443
+            ],
+            "controlled_exposure_bright_xy": [
+              35880,
+              7193
+            ],
+            "phase_frequency_read": 16.328522518
+          },
+          {
+            "j": -3,
+            "k": -0.6283185307,
+            "registered_energy": 16.1909830056,
+            "measured_energy_from_edge_counts": 16.191467285,
+            "pooled_edge_energy_99_joint": [
+              16.186964556927563,
+              16.196043785201155
+            ],
+            "registered_group_velocity": -0.5877852523,
+            "translation_bright_xy": [
+              118628,
+              27089
+            ],
+            "translation_angle_read": -0.626756109,
+            "exchange_projector_brights_per_edge": [
+              859,
+              821,
+              839,
+              844,
+              875,
+              840,
+              844,
+              764,
+              854,
+              848,
+              771,
+              861,
+              800,
+              789,
+              879,
+              815,
+              836,
+              849,
+              855,
+              822,
+              871,
+              848,
+              816,
+              827,
+              808,
+              896,
+              864,
+              810,
+              796,
+              895
+            ],
+            "controlled_exposure_bright_xy": [
+              36911,
+              6538
+            ],
+            "phase_frequency_read": 16.180180854
+          },
+          {
+            "j": -2,
+            "k": -0.4188790205,
+            "registered_energy": 16.0864545424,
+            "measured_energy_from_edge_counts": 16.087478638,
+            "pooled_edge_energy_99_joint": [
+              16.084440683720157,
+              16.090590924032586
+            ],
+            "registered_group_velocity": -0.4067366431,
+            "translation_bright_xy": [
+              125497,
+              38821
+            ],
+            "translation_angle_read": -0.41913847,
+            "exchange_projector_brights_per_edge": [
+              376,
+              386,
+              372,
+              360,
+              377,
+              362,
+              377,
+              368,
+              358,
+              404,
+              369,
+              381,
+              342,
+              391,
+              389,
+              369,
+              420,
+              408,
+              371,
+              382,
+              399,
+              367,
+              377,
+              410,
+              407,
+              408,
+              385,
+              398,
+              351,
+              402
+            ],
+            "controlled_exposure_bright_xy": [
+              37552,
+              6340
+            ],
+            "phase_frequency_read": 16.099157713
+          },
+          {
+            "j": -1,
+            "k": -0.2094395102,
+            "registered_energy": 16.0218523993,
+            "measured_energy_from_edge_counts": 16.022247314,
+            "pooled_edge_energy_99_joint": [
+              16.020730171436046,
+              16.023839243189478
+            ],
+            "registered_group_velocity": -0.2079116908,
+            "translation_bright_xy": [
+              129622,
+              51870
+            ],
+            "translation_angle_read": -0.210097812,
+            "exchange_projector_brights_per_edge": [
+              80,
+              109,
+              103,
+              90,
+              83,
+              100,
+              100,
+              98,
+              94,
+              95,
+              94,
+              79,
+              99,
+              101,
+              93,
+              95,
+              108,
+              99,
+              103,
+              96,
+              128,
+              90,
+              101,
+              107,
+              98,
+              85,
+              92,
+              100,
+              90,
+              106
+            ],
+            "controlled_exposure_bright_xy": [
+              37950,
+              6137
+            ],
+            "phase_frequency_read": 16.044606808
+          },
+          {
+            "j": 0,
+            "k": 0.0,
+            "registered_energy": 16.0,
+            "measured_energy_from_edge_counts": 16.0,
+            "pooled_edge_energy_99_joint": [
+              16.0,
+              16.000071660237968
+            ],
+            "registered_group_velocity": 0.0,
+            "translation_bright_xy": [
+              131072,
+              65530
+            ],
+            "translation_angle_read": -9.1553e-05,
+            "exchange_projector_brights_per_edge": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "controlled_exposure_bright_xy": [
+              38335,
+              5817
+            ],
+            "phase_frequency_read": 15.985605608
+          },
+          {
+            "j": 1,
+            "k": 0.2094395102,
+            "registered_energy": 16.0218523993,
+            "measured_energy_from_edge_counts": 16.021835327,
+            "pooled_edge_energy_99_joint": [
+              16.020332596968675,
+              16.02341284751269
+            ],
+            "registered_group_velocity": 0.2079116908,
+            "translation_bright_xy": [
+              129627,
+              79351
+            ],
+            "translation_angle_read": 0.212304558,
+            "exchange_projector_brights_per_edge": [
+              84,
+              98,
+              102,
+              107,
+              87,
+              101,
+              111,
+              91,
+              103,
+              101,
+              106,
+              90,
+              83,
+              90,
+              80,
+              98,
+              110,
+              91,
+              98,
+              101,
+              95,
+              103,
+              87,
+              91,
+              89,
+              85,
+              87,
+              117,
+              85,
+              91
+            ],
+            "controlled_exposure_bright_xy": [
+              38070,
+              6074
+            ],
+            "phase_frequency_read": 16.028072566
+          },
+          {
+            "j": 2,
+            "k": 0.4188790205,
+            "registered_energy": 16.0864545424,
+            "measured_energy_from_edge_counts": 16.086654663,
+            "pooled_edge_energy_99_joint": [
+              16.083631167003816,
+              16.089752496258157
+            ],
+            "registered_group_velocity": 0.4067366431,
+            "translation_bright_xy": [
+              125306,
+              92444
+            ],
+            "translation_angle_read": 0.423013918,
+            "exchange_projector_brights_per_edge": [
+              416,
+              402,
+              383,
+              348,
+              389,
+              364,
+              348,
+              373,
+              386,
+              356,
+              360,
+              405,
+              385,
+              381,
+              398,
+              376,
+              358,
+              351,
+              395,
+              379,
+              382,
+              347,
+              378,
+              360,
+              384,
+              428,
+              376,
+              386,
+              405,
+              359
+            ],
+            "controlled_exposure_bright_xy": [
+              37237,
+              6299
+            ],
+            "phase_frequency_read": 16.131725814
+          },
+          {
+            "j": 3,
+            "k": 0.6283185307,
+            "registered_energy": 16.1909830056,
+            "measured_energy_from_edge_counts": 16.191360474,
+            "pooled_edge_energy_99_joint": [
+              16.186859002855094,
+              16.195935716783463
+            ],
+            "registered_group_velocity": 0.5877852523,
+            "translation_bright_xy": [
+              118631,
+              103998
+            ],
+            "translation_angle_read": 0.626914576,
+            "exchange_projector_brights_per_edge": [
+              825,
+              835,
+              892,
+              846,
+              829,
+              761,
+              847,
+              880,
+              838,
+              773,
+              795,
+              813,
+              789,
+              831,
+              838,
+              854,
+              829,
+              814,
+              896,
+              856,
+              854,
+              870,
+              821,
+              872,
+              836,
+              784,
+              842,
+              859,
+              855,
+              848
+            ],
+            "controlled_exposure_bright_xy": [
+              37233,
+              6600
+            ],
+            "phase_frequency_read": 16.148043899
+          },
+          {
+            "j": 4,
+            "k": 0.837758041,
+            "registered_energy": 16.3308693936,
+            "measured_energy_from_edge_counts": 16.330238342,
+            "pooled_edge_energy_99_joint": [
+              16.324328084323177,
+              16.33622165989767
+            ],
+            "registered_group_velocity": 0.7431448255,
+            "translation_bright_xy": [
+              109352,
+              114312
+            ],
+            "translation_angle_read": 0.838915355,
+            "exchange_projector_brights_per_edge": [
+              1461,
+              1513,
+              1482,
+              1442,
+              1494,
+              1470,
+              1366,
+              1446,
+              1390,
+              1430,
+              1378,
+              1433,
+              1368,
+              1371,
+              1459,
+              1387,
+              1427,
+              1490,
+              1487,
+              1394,
+              1454,
+              1473,
+              1492,
+              1435,
+              1477,
+              1457,
+              1451,
+              1440,
+              1452,
+              1466
+            ],
+            "controlled_exposure_bright_xy": [
+              36102,
+              7180
+            ],
+            "phase_frequency_read": 16.303578139
+          },
+          {
+            "j": 5,
+            "k": 1.0471975512,
+            "registered_energy": 16.5,
+            "measured_energy_from_edge_counts": 16.504974365,
+            "pooled_edge_energy_99_joint": [
+              16.49767939784648,
+              16.512341509464836
+            ],
+            "registered_group_velocity": 0.8660254038,
+            "translation_bright_xy": [
+              98479,
+              122414
+            ],
+            "translation_angle_read": 1.045821075,
+            "exchange_projector_brights_per_edge": [
+              2235,
+              2173,
+              2258,
+              2210,
+              2245,
+              2175,
+              2191,
+              2170,
+              2227,
+              2250,
+              2245,
+              2200,
+              2152,
+              2196,
+              2183,
+              2178,
+              2186,
+              2152,
+              2194,
+              2184,
+              2222,
+              2195,
+              2184,
+              2152,
+              2200,
+              2253,
+              2239,
+              2291,
+              2225,
+              2223
+            ],
+            "controlled_exposure_bright_xy": [
+              34732,
+              7695
+            ],
+            "phase_frequency_read": 16.4812323
+          },
+          {
+            "j": 6,
+            "k": 1.2566370614,
+            "registered_energy": 16.6909830056,
+            "measured_energy_from_edge_counts": 16.690315247,
+            "pooled_edge_energy_99_joint": [
+              16.681807014319165,
+              16.698894725219866
+            ],
+            "registered_group_velocity": 0.9510565163,
+            "translation_bright_xy": [
+              85686,
+              127885
+            ],
+            "translation_angle_read": 1.258210706,
+            "exchange_projector_brights_per_edge": [
+              3071,
+              2936,
+              3015,
+              3016,
+              3021,
+              3026,
+              3087,
+              2951,
+              3031,
+              3056,
+              3079,
+              3070,
+              2974,
+              3017,
+              2825,
+              2982,
+              2993,
+              2970,
+              2999,
+              2965,
+              3122,
+              2991,
+              2924,
+              3082,
+              3066,
+              3147,
+              2950,
+              2981,
+              3137,
+              2997
+            ],
+            "controlled_exposure_bright_xy": [
+              33127,
+              8595
+            ],
+            "phase_frequency_read": 16.70589379
+          },
+          {
+            "j": 7,
+            "k": 1.4660765717,
+            "registered_energy": 16.8954715367,
+            "measured_energy_from_edge_counts": 16.898025513,
+            "pooled_edge_energy_99_joint": [
+              16.88835090382018,
+              16.90777032835472
+            ],
+            "registered_group_velocity": 0.9945218954,
+            "translation_bright_xy": [
+              72563,
+              130741
+            ],
+            "translation_angle_read": 1.463442836,
+            "exchange_projector_brights_per_edge": [
+              3848,
+              4038,
+              3960,
+              3902,
+              4000,
+              3843,
+              3895,
+              4078,
+              3881,
+              3836,
+              3937,
+              4004,
+              4006,
+              3885,
+              3909,
+              3949,
+              3987,
+              3866,
+              3992,
+              3861,
+              3863,
+              3890,
+              3913,
+              3947,
+              3883,
+              3912,
+              3927,
+              3941,
+              3899,
+              3854
+            ],
+            "controlled_exposure_bright_xy": [
+              31855,
+              9405
+            ],
+            "phase_frequency_read": 16.889978124
+          },
+          {
+            "j": 8,
+            "k": 1.6755160819,
+            "registered_energy": 17.1045284633,
+            "measured_energy_from_edge_counts": 17.10382843,
+            "pooled_edge_energy_99_joint": [
+              17.093136588276323,
+              17.114589450553673
+            ],
+            "registered_group_velocity": 0.9945218954,
+            "translation_bright_xy": [
+              58924,
+              130699
+            ],
+            "translation_angle_read": 1.671918851,
+            "exchange_projector_brights_per_edge": [
+              4773,
+              4859,
+              4774,
+              4841,
+              4755,
+              4953,
+              4703,
+              4746,
+              4846,
+              4774,
+              4858,
+              4880,
+              4794,
+              4767,
+              4928,
+              4807,
+              4746,
+              4858,
+              4771,
+              4806,
+              4878,
+              4805,
+              4885,
+              4893,
+              4866,
+              4870,
+              4868,
+              4842,
+              4821,
+              4714
+            ],
+            "controlled_exposure_bright_xy": [
+              30149,
+              10506
+            ],
+            "phase_frequency_read": 17.138157786
+          },
+          {
+            "j": 9,
+            "k": 1.8849555922,
+            "registered_energy": 17.3090169944,
+            "measured_energy_from_edge_counts": 17.303756714,
+            "pooled_edge_energy_99_joint": [
+              17.292174096408548,
+              17.315407511832763
+            ],
+            "registered_group_velocity": 0.9510565163,
+            "translation_bright_xy": [
+              45290,
+              127775
+            ],
+            "translation_angle_read": 1.885294504,
+            "exchange_projector_brights_per_edge": [
+              5741,
+              5565,
+              5666,
+              5678,
+              5636,
+              5702,
+              5773,
+              5655,
+              5733,
+              5686,
+              5579,
+              5740,
+              5715,
+              5714,
+              5602,
+              5680,
+              5674,
+              5785,
+              5705,
+              5619,
+              5721,
+              5783,
+              5706,
+              5644,
+              5766,
+              5787,
+              5793,
+              5663,
+              5703,
+              5672
+            ],
+            "controlled_exposure_bright_xy": [
+              28995,
+              11233
+            ],
+            "phase_frequency_read": 17.30486712
+          },
+          {
+            "j": 10,
+            "k": 2.0943951024,
+            "registered_energy": 17.5,
+            "measured_energy_from_edge_counts": 17.497413635,
+            "pooled_edge_energy_99_joint": [
+              17.485039977705075,
+              17.509854507247667
+            ],
+            "registered_group_velocity": 0.8660254038,
+            "translation_bright_xy": [
+              32988,
+              122409
+            ],
+            "translation_angle_read": 2.090593582,
+            "exchange_projector_brights_per_edge": [
+              6456,
+              6543,
+              6585,
+              6659,
+              6597,
+              6396,
+              6614,
+              6443,
+              6516,
+              6475,
+              6531,
+              6499,
+              6421,
+              6474,
+              6582,
+              6670,
+              6630,
+              6452,
+              6641,
+              6481,
+              6574,
+              6454,
+              6738,
+              6772,
+              6549,
+              6458,
+              6431,
+              6516,
+              6650,
+              6462
+            ],
+            "controlled_exposure_bright_xy": [
+              27631,
+              12194
+            ],
+            "phase_frequency_read": 17.508825541
+          },
+          {
+            "j": 11,
+            "k": 2.3038346126,
+            "registered_energy": 17.6691306064,
+            "measured_energy_from_edge_counts": 17.670951843,
+            "pooled_edge_energy_99_joint": [
+              17.657918672201728,
+              17.684051363426736
+            ],
+            "registered_group_velocity": 0.7431448255,
+            "translation_bright_xy": [
+              21809,
+              114085
+            ],
+            "translation_angle_read": 2.303985703,
+            "exchange_projector_brights_per_edge": [
+              7417,
+              7294,
+              7221,
+              7267,
+              7378,
+              7316,
+              7195,
+              7297,
+              7243,
+              7169,
+              7353,
+              7329,
+              7136,
+              7256,
+              7200,
+              7353,
+              7507,
+              7285,
+              7320,
+              7179,
+              7338,
+              7259,
+              7398,
+              7285,
+              7281,
+              7223,
+              7350,
+              7380,
+              7387,
+              7399
+            ],
+            "controlled_exposure_bright_xy": [
+              26464,
+              12892
+            ],
+            "phase_frequency_read": 17.674256816
+          },
+          {
+            "j": 12,
+            "k": 2.5132741229,
+            "registered_energy": 17.8090169944,
+            "measured_energy_from_edge_counts": 17.812286377,
+            "pooled_edge_energy_99_joint": [
+              17.798745609668302,
+              17.82589278877656
+            ],
+            "registered_group_velocity": 0.5877852523,
+            "translation_bright_xy": [
+              12566,
+              104145
+            ],
+            "translation_angle_read": 2.511743136,
+            "exchange_projector_brights_per_edge": [
+              7799,
+              8100,
+              8011,
+              7943,
+              7974,
+              7952,
+              7936,
+              7849,
+              7800,
+              7969,
+              7969,
+              7918,
+              7930,
+              7905,
+              7828,
+              7817,
+              7855,
+              7873,
+              7831,
+              7851,
+              7933,
+              8007,
+              8021,
+              7859,
+              7857,
+              8016,
+              7938,
+              7943,
+              8007,
+              7849
+            ],
+            "controlled_exposure_bright_xy": [
+              25427,
+              13518
+            ],
+            "phase_frequency_read": 17.821121343
+          },
+          {
+            "j": 13,
+            "k": 2.7227136331,
+            "registered_energy": 17.9135454576,
+            "measured_energy_from_edge_counts": 17.915397644,
+            "pooled_edge_energy_99_joint": [
+              17.901501469354717,
+              17.92935894933865
+            ],
+            "registered_group_velocity": 0.4067366431,
+            "translation_bright_xy": [
+              5679,
+              92480
+            ],
+            "translation_angle_read": 2.718622726,
+            "exchange_projector_brights_per_edge": [
+              8263,
+              8330,
+              8481,
+              8488,
+              8347,
+              8257,
+              8341,
+              8248,
+              8466,
+              8270,
+              8392,
+              8396,
+              8441,
+              8319,
+              8394,
+              8273,
+              8406,
+              8335,
+              8313,
+              8477,
+              8391,
+              8456,
+              8559,
+              8377,
+              8348,
+              8259,
+              8349,
+              8297,
+              8426,
+              8356
+            ],
+            "controlled_exposure_bright_xy": [
+              25036,
+              14238
+            ],
+            "phase_frequency_read": 17.912837656
+          },
+          {
+            "j": 14,
+            "k": 2.9321531434,
+            "registered_energy": 17.9781476007,
+            "measured_energy_from_edge_counts": 17.981826782,
+            "pooled_edge_energy_99_joint": [
+              17.967707792836165,
+              17.996010571160102
+            ],
+            "registered_group_velocity": 0.2079116908,
+            "translation_bright_xy": [
+              1456,
+              79222
+            ],
+            "translation_angle_read": 2.93117723,
+            "exchange_projector_brights_per_edge": [
+              8692,
+              8660,
+              8589,
+              8657,
+              8886,
+              8799,
+              8688,
+              8778,
+              8843,
+              8725,
+              8597,
+              8625,
+              8709,
+              8690,
+              8697,
+              8638,
+              8615,
+              8588,
+              8608,
+              8626,
+              8512,
+              8625,
+              8746,
+              8534,
+              8535,
+              8683,
+              8474,
+              8634,
+              8720,
+              8589
+            ],
+            "controlled_exposure_bright_xy": [
+              24660,
+              14527
+            ],
+            "phase_frequency_read": 17.970873247
+          },
+          {
+            "j": 15,
+            "k": 3.1415926536,
+            "registered_energy": 18.0,
+            "measured_energy_from_edge_counts": 17.99622345,
+            "pooled_edge_energy_99_joint": [
+              17.982056779588667,
+              18.010454847622846
+            ],
+            "registered_group_velocity": 0.0,
+            "translation_bright_xy": [
+              0,
+              65625
+            ],
+            "translation_angle_read": 3.140234622,
+            "exchange_projector_brights_per_edge": [
+              8830,
+              8665,
+              8618,
+              8855,
+              8646,
+              8618,
+              8781,
+              8698,
+              8732,
+              8617,
+              8825,
+              8724,
+              8671,
+              8718,
+              8681,
+              8686,
+              8713,
+              9011,
+              8728,
+              8664,
+              8784,
+              8644,
+              8737,
+              8720,
+              8749,
+              8697,
+              8835,
+              8674,
+              8622,
+              8706
+            ],
+            "controlled_exposure_bright_xy": [
+              24431,
+              14451
+            ],
+            "phase_frequency_read": 17.986877854
+          }
+        ],
+        "held_out_graph_momentum_mass_shell": [
+          {
+            "j": 2,
+            "measured_minus_measured_first_mode_mass_shell": -0.00050882,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.08117614,
+              16.09344702
+            ],
+            "incompatible_at_joint_99": false,
+            "exact_minus_first_mode_mass_shell": -0.00077695
+          },
+          {
+            "j": 3,
+            "measured_minus_measured_first_mode_mass_shell": -0.00409769,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.18207368,
+              16.20949825
+            ],
+            "incompatible_at_joint_99": false,
+            "exact_minus_first_mode_mass_shell": -0.00462716
+          },
+          {
+            "j": 4,
+            "measured_minus_measured_first_mode_mass_shell": -0.01562707,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.32228245,
+              16.37058791
+            ],
+            "incompatible_at_joint_99": false,
+            "exact_minus_first_mode_mass_shell": -0.01526375
+          },
+          {
+            "j": 5,
+            "measured_minus_measured_first_mode_mass_shell": -0.03226184,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.50080037,
+              16.57540292
+            ],
+            "incompatible_at_joint_99": false,
+            "exact_minus_first_mode_mass_shell": -0.0376497
+          },
+          {
+            "j": 6,
+            "measured_minus_measured_first_mode_mass_shell": -0.07785284,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.71640017,
+              16.82234627
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.07777231
+          },
+          {
+            "j": 7,
+            "measured_minus_measured_first_mode_mass_shell": -0.1390269,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              16.96766835,
+              17.10959394
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.14236756
+          },
+          {
+            "j": 8,
+            "measured_minus_measured_first_mode_mass_shell": -0.23829554,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              17.2530466,
+              17.43515397
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.23860492
+          },
+          {
+            "j": 9,
+            "measured_minus_measured_first_mode_mass_shell": -0.37775303,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              17.570873,
+              17.79692394
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.37374576
+          },
+          {
+            "j": 10,
+            "measured_minus_measured_first_mode_mass_shell": -0.55586099,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              17.91942108,
+              18.19274383
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.55478968
+          },
+          {
+            "j": 11,
+            "measured_minus_measured_first_mode_mass_shell": -0.78451013,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              18.29693523,
+              18.62044235
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -0.78812463
+          },
+          {
+            "j": 12,
+            "measured_minus_measured_first_mode_mass_shell": -1.07384196,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              18.70166138,
+              19.07787558
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -1.07919679
+          },
+          {
+            "j": 13,
+            "measured_minus_measured_first_mode_mass_shell": -1.42797395,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              19.13187266,
+              19.56295782
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -1.43221577
+          },
+          {
+            "j": 14,
+            "measured_minus_measured_first_mode_mass_shell": -1.84352618,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              19.58588975,
+              20.07368475
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -1.84990938
+          },
+          {
+            "j": 15,
+            "measured_minus_measured_first_mode_mass_shell": -2.33408964,
+            "fit_first_mode_only_predicted_energy_99_joint": [
+              20.06209651,
+              20.60814981
+            ],
+            "incompatible_at_joint_99": true,
+            "exact_minus_first_mode_mass_shell": -2.33334008
+          }
+        ],
+        "measured_by_edge_panels": "Shots per edge projector on separate replicas, two observed unequal-load bonds per accepted all-guide occupancy receipt; X and Y for the cyclic translation and a controlled 1/8 chamber exposure."
+      }
+    }
+  ],
+  "scope": "Source is replayed on the two registered births. A remote weak-upper herald, parked off guide, prepares the weak-lower stock on the receiving mouth. The independently supplied collider turn holds off-guide links, projects translation sectors, and supplies the clock exposure. The archived records supply the bookings, not the frequency measurements."
+}

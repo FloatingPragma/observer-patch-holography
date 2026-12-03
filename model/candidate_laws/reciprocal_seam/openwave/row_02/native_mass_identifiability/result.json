@@ -1,0 +1,40 @@
+{
+  "law": "Reciprocal Seam",
+  "scope": "An additive vacuum-referenced energy cannot be selected by the registered fixed-load records; this is not an exclusion of an independent physical inertial readout.",
+  "stock_load_counts": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "checked_native_write_columns": 49,
+  "checked_nonzero_write_outcomes": 102,
+  "max_absolute_error_bound": 1e-12,
+  "held_reference_plus_probabilities_compared": 904320,
+  "weak_sign_correlations_compared": 339120,
+  "coherent_comparison_control": {
+    "registered_analyzer": "22-33",
+    "idle_p_plus": "1/2",
+    "added_weak_only_quarter_phase_p_plus": "3/10",
+    "added_common_quarter_phase_p_plus": "1/2"
+  },
+  "compiler_sha256": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "anchor_degeneracy_examples": [
+    {
+      "one_copy_assigned": "3",
+      "two_copies_assigned": "6",
+      "511_anchor_scale": "511/3",
+      "two_copy_keV": "1022"
+    },
+    {
+      "one_copy_assigned": "5",
+      "two_copies_assigned": "10",
+      "511_anchor_scale": "511/5",
+      "two_copy_keV": "1022"
+    }
+  ],
+  "comparison": "Phase injection in a temporary compiler copy leaves the registered simulation unchanged. The control tests a relative phase on the existing detector; it does not commission an absolute sector clock."
+}

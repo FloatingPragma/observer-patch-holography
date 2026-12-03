@@ -1,0 +1,267 @@
+{
+  "scope": "Commissioned finite-shell exchange of one conserved charged tag between existing Level 13 compact and guide modes. The ancillary meter and reservoir update are supplied. This identifies an energy difference, not a native equilibrium, free mass, or an SI calibration.",
+  "receiver": 1014049,
+  "bath_bits": 1024,
+  "copies_per_panel": 524288,
+  "steps_each": 160,
+  "ancillary_offsets": [
+    0,
+    4,
+    9
+  ],
+  "mode_order": [
+    "zero_current_guide",
+    "opposite_edge_guide",
+    "compact_tag"
+  ],
+  "input_sha256": {
+    "compact-lepton-tag.json": "19420a657d058269cc22937d9ea07e6f2a6acf22cde24b889541b140b6b7c710",
+    "charged-stock-guide.json": "8b3826975a3541874cebcb292f336f78cdc875343f66aaafa59b6512530e2b53",
+    "level13-collider.json": "08200e3c53f2e8310a29a9514dabb49aace12af0e599a5e8997f91b15da64bc8"
+  },
+  "phase_gap_difference_independent_saved_readout": 26.940300398999998,
+  "edge_generator_gaps_from_guide_ground": [
+    0,
+    2,
+    27
+  ],
+  "panels": [
+    {
+      "panel": "train_cool",
+      "true_bath_shell_calibration_control": 486,
+      "raw_joint_counts_stock_mode_by_ancillary_level": [
+        [
+          145578,
+          94101,
+          50249
+        ],
+        [
+          118594,
+          74386,
+          37870
+        ],
+        [
+          2265,
+          935,
+          310
+        ]
+      ],
+      "exact_mixing_residual_bound": 2.507000683438232e-15,
+      "bath_shell_inferred_using_ancillary_only": [
+        485.7039028136727,
+        486.2494663226662,
+        486.79352296341557
+      ],
+      "ancillary_4_observed_odds_joint99": [
+        0.4208297277879921,
+        0.4363433519174687,
+        0.4518729809950635
+      ],
+      "ancillary_4_predicted_odds": [
+        0.42508811604648145,
+        0.4336052338153422,
+        0.442146927574413
+      ],
+      "second_guide_mode": {
+        "logodds_joint99": [
+          0.19049451672002457,
+          0.20500613038022522,
+          0.21952440025799824
+        ],
+        "finite_reservoir_gap_joint99": [
+          1.793427771654246,
+          1.9633649546059802,
+          2.138978953644103
+        ],
+        "constant_temperature_shortcut": 1.7345286176418628,
+        "empirical_insertion_epsilon": 0.034708499908447266,
+        "delta_S_nats": 0.002313434268586878,
+        "D_nats": 0.004802020988946339
+      },
+      "compact_tag": {
+        "logodds_joint99": [
+          4.085305287134383,
+          4.1631372665099,
+          4.242834210155558
+        ],
+        "finite_reservoir_gap_joint99": [
+          26.435118808436965,
+          27.088941934506796,
+          27.756357581688185
+        ],
+        "constant_temperature_shortcut": 35.223730697905424,
+        "empirical_insertion_epsilon": 0.034708499908447266,
+        "delta_S_nats": 0.09103665117185028,
+        "D_nats": 0.053459598261662016
+      }
+    },
+    {
+      "panel": "train_warm",
+      "true_bath_shell_calibration_control": 502,
+      "raw_joint_counts_stock_mode_by_ancillary_level": [
+        [
+          110103,
+          92044,
+          65968
+        ],
+        [
+          101632,
+          81418,
+          56790
+        ],
+        [
+          9087,
+          5102,
+          2144
+        ]
+      ],
+      "exact_mixing_residual_bound": 1.3747683547116196e-16,
+      "bath_shell_inferred_using_ancillary_only": [
+        501.3993431799891,
+        501.91950974398105,
+        502.4389698225092
+      ],
+      "ancillary_4_observed_odds_joint99": [
+        0.16257962879488047,
+        0.17914956772549115,
+        0.1957270973908639
+      ],
+      "ancillary_4_predicted_odds": [
+        0.18049634132785286,
+        0.1886093418765995,
+        0.19673376511627794
+      ],
+      "second_guide_mode": {
+        "logodds_joint99": [
+          0.06391740886923762,
+          0.08005784512920282,
+          0.0962015059292233
+        ],
+        "finite_reservoir_gap_joint99": [
+          1.4461790432220687,
+          1.862691164002272,
+          2.3010658701832787
+        ],
+        "constant_temperature_shortcut": 1.4065895707880793,
+        "empirical_insertion_epsilon": 0.026250600814819336,
+        "delta_S_nats": -0.0013142864261778686,
+        "D_nats": 0.003415852960759219
+      },
+      "compact_tag": {
+        "logodds_joint99": [
+          2.4542472084941322,
+          2.494571470600609,
+          2.5353270299070325
+        ],
+        "finite_reservoir_gap_joint99": [
+          26.399239478030218,
+          27.052811725795447,
+          27.715588741242097
+        ],
+        "constant_temperature_shortcut": 43.82878665381882,
+        "empirical_insertion_epsilon": 0.026250600814819336,
+        "delta_S_nats": 0.04983333162370887,
+        "D_nats": 0.01565066825506453
+      }
+    },
+    {
+      "panel": "held_reservoir",
+      "true_bath_shell_calibration_control": 495,
+      "raw_joint_counts_stock_mode_by_ancillary_level": [
+        [
+          126156,
+          93714,
+          59215
+        ],
+        [
+          109780,
+          79106,
+          47873
+        ],
+        [
+          5032,
+          2526,
+          886
+        ]
+      ],
+      "exact_mixing_residual_bound": 3.2395960913866872e-16,
+      "bath_shell_inferred_using_ancillary_only": [
+        494.4524647512249,
+        494.97840794416584,
+        495.5033113432
+      ],
+      "ancillary_4_observed_odds_joint99": [
+        0.28127447802566374,
+        0.29727164527805383,
+        0.3132805008169186
+      ],
+      "ancillary_4_predicted_odds": [
+        0.2888556372054154,
+        0.2970602837553997,
+        0.3052818096343799
+      ],
+      "second_guide_mode": {
+        "logodds_joint99": [
+          0.1237273873573849,
+          0.13904087325995107,
+          0.15435939529606646
+        ],
+        "finite_reservoir_gap_joint99": [
+          1.72158410639167,
+          1.9774509245110077,
+          2.2441397756521537
+        ],
+        "constant_temperature_shortcut": 1.6544948901965413,
+        "empirical_insertion_epsilon": 0.03007793426513672,
+        "delta_S_nats": 0.0001548686544207145,
+        "D_nats": 0.004027193591659355,
+        "prediction_from_two_other_reservoirs": {
+          "common_gap_CI": [
+            1.793427771654246,
+            2.138978953644103
+          ],
+          "predicted_logodds": 0.13820681482229702,
+          "propagated_logodds_interval": [
+            0.1217788015410406,
+            0.15546926428214647
+          ]
+        }
+      },
+      "compact_tag": {
+        "logodds_joint99": [
+          3.1686893137259475,
+          3.2217017169835547,
+          3.275530407600336
+        ],
+        "finite_reservoir_gap_joint99": [
+          26.379227366054977,
+          27.00702314283653,
+          27.644917013313485
+        ],
+        "constant_temperature_shortcut": 38.336130258051504,
+        "empirical_insertion_epsilon": 0.03007793426513672,
+        "delta_S_nats": 0.06870849956627441,
+        "D_nats": 0.028193632899035075,
+        "prediction_from_two_other_reservoirs": {
+          "common_gap_CI": [
+            26.435118808436965,
+            27.715588741242097
+          ],
+          "predicted_logodds": 3.233480403250269,
+          "propagated_logodds_interval": [
+            3.069489872944814,
+            3.4018447094035764
+          ]
+        }
+      }
+    }
+  ],
+  "absolute_energy_offset_identifiable_within_one_stock": false,
+  "unit_alternatives_not_measured": {
+    "P_from_CODATA_alpha_and_outer_relation": 1.6309682094039595,
+    "cell_square_root_area_over_Planck_length": 1.2770936572561777,
+    "kg_per_rad_per_pulse_Planck_time": 2.1764341200033354e-08,
+    "kg_per_rad_per_pulse_cell_area_crossing": 1.7042086988979187e-08,
+    "conditional_support_gap_mass_equivalent_kg_for_pi_over_6_Planck_pulse": 3.0768612490910897e-07
+  }
+}

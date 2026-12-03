@@ -1,0 +1,1001 @@
+{
+  "construction": "Fresh one-stock modes on commissioned closed rings using catalogue wiring; reference spinors are assigned instruments.",
+  "comparison": "For each circuit and instrument, seek all rest energies R >= 0 and one common positive squared momentum scale s with K_j^2 + 2 R K_j = j^2 s.",
+  "units": "K and R are in inverse exchange exposures. The momentum unit is fitted independently on each circuit.",
+  "coverage": "Two translation and four clock quadratures on all settings, simultaneous 99% Hoeffding budget under the registered sampling model.",
+  "verified_settings": 1584,
+  "receipt_sha256": "187325f8bbc5eab0368f96f0e80cf53706d1926e5522375223f48053320b1fcf",
+  "ring_counts": {
+    "exchange": {
+      "admissible": 0,
+      "excluded": 18
+    },
+    "dirac-zero": {
+      "admissible": 18,
+      "excluded": 0
+    },
+    "dirac-light": {
+      "admissible": 18,
+      "excluded": 0
+    },
+    "dirac-heavy": {
+      "admissible": 18,
+      "excluded": 0
+    }
+  },
+  "references_containing_assigned_mass": 54,
+  "cases": [
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 18,
+      "instrument": "dirac-heavy",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.149451,
+        1.481252
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 18,
+      "instrument": "dirac-light",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.415555,
+        0.48934
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 18,
+      "instrument": "dirac-zero",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008985
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 18,
+      "instrument": "exchange",
+      "settings": 16,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -8,
+        -7,
+        -2,
+        4
+      ],
+      "first_incompatible_absolute_mode_cutoff": 6
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 24,
+      "instrument": "dirac-heavy",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.131556,
+        1.473445
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 24,
+      "instrument": "dirac-light",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.41941,
+        0.487717
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 24,
+      "instrument": "dirac-zero",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008373
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 24,
+      "instrument": "exchange",
+      "settings": 22,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -10,
+        3,
+        6,
+        11
+      ],
+      "first_incompatible_absolute_mode_cutoff": 7
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 30,
+      "instrument": "dirac-heavy",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.15009,
+        1.468875
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 30,
+      "instrument": "dirac-light",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.41819,
+        0.485004
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 30,
+      "instrument": "dirac-zero",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008711
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "ports": 30,
+      "instrument": "exchange",
+      "settings": 28,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -13,
+        -7,
+        3,
+        14
+      ],
+      "first_incompatible_absolute_mode_cutoff": 9
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 18,
+      "instrument": "dirac-heavy",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.128771,
+        1.4933
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 18,
+      "instrument": "dirac-light",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.413633,
+        0.486027
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 18,
+      "instrument": "dirac-zero",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.009748
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 18,
+      "instrument": "exchange",
+      "settings": 16,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -8,
+        -7,
+        -4,
+        -2
+      ],
+      "first_incompatible_absolute_mode_cutoff": 6
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 24,
+      "instrument": "dirac-heavy",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.142032,
+        1.47399
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 24,
+      "instrument": "dirac-light",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.415685,
+        0.479994
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 24,
+      "instrument": "dirac-zero",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.009142
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 24,
+      "instrument": "exchange",
+      "settings": 22,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -10,
+        -3,
+        6,
+        11
+      ],
+      "first_incompatible_absolute_mode_cutoff": 8
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 30,
+      "instrument": "dirac-heavy",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.147429,
+        1.473833
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 30,
+      "instrument": "dirac-light",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.420679,
+        0.487206
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 30,
+      "instrument": "dirac-zero",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008224
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "ports": 30,
+      "instrument": "exchange",
+      "settings": 28,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        3,
+        7,
+        13,
+        14
+      ],
+      "first_incompatible_absolute_mode_cutoff": 9
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 18,
+      "instrument": "dirac-heavy",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.136376,
+        1.504945
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 18,
+      "instrument": "dirac-light",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.414813,
+        0.485682
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 18,
+      "instrument": "dirac-zero",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.00933
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 18,
+      "instrument": "exchange",
+      "settings": 16,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -4,
+        2,
+        7,
+        8
+      ],
+      "first_incompatible_absolute_mode_cutoff": 6
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 24,
+      "instrument": "dirac-heavy",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.145815,
+        1.476785
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 24,
+      "instrument": "dirac-light",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.414007,
+        0.485112
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 24,
+      "instrument": "dirac-zero",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.009349
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 24,
+      "instrument": "exchange",
+      "settings": 22,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -6,
+        3,
+        10,
+        11
+      ],
+      "first_incompatible_absolute_mode_cutoff": 7
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 30,
+      "instrument": "dirac-heavy",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.175159,
+        1.458105
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 30,
+      "instrument": "dirac-light",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.414976,
+        0.48081
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 30,
+      "instrument": "dirac-zero",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008428
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "ports": 30,
+      "instrument": "exchange",
+      "settings": 28,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -7,
+        -3,
+        13,
+        14
+      ],
+      "first_incompatible_absolute_mode_cutoff": 9
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 18,
+      "instrument": "dirac-heavy",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.127151,
+        1.48656
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 18,
+      "instrument": "dirac-light",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.419971,
+        0.488775
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 18,
+      "instrument": "dirac-zero",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.0088
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 18,
+      "instrument": "exchange",
+      "settings": 16,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -4,
+        -2,
+        7,
+        8
+      ],
+      "first_incompatible_absolute_mode_cutoff": 6
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 24,
+      "instrument": "dirac-heavy",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.154883,
+        1.483358
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 24,
+      "instrument": "dirac-light",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.418466,
+        0.480766
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 24,
+      "instrument": "dirac-zero",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.009194
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 24,
+      "instrument": "exchange",
+      "settings": 22,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -10,
+        3,
+        6,
+        11
+      ],
+      "first_incompatible_absolute_mode_cutoff": 8
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 30,
+      "instrument": "dirac-heavy",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.162961,
+        1.459849
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 30,
+      "instrument": "dirac-light",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.417317,
+        0.486754
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 30,
+      "instrument": "dirac-zero",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.007756
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "ports": 30,
+      "instrument": "exchange",
+      "settings": 28,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -4,
+        7,
+        13,
+        14
+      ],
+      "first_incompatible_absolute_mode_cutoff": 9
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 18,
+      "instrument": "dirac-heavy",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.129139,
+        1.481313
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 18,
+      "instrument": "dirac-light",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.412597,
+        0.486884
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 18,
+      "instrument": "dirac-zero",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008709
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 18,
+      "instrument": "exchange",
+      "settings": 16,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -2,
+        4,
+        7,
+        8
+      ],
+      "first_incompatible_absolute_mode_cutoff": 6
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 24,
+      "instrument": "dirac-heavy",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.157566,
+        1.484802
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 24,
+      "instrument": "dirac-light",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.419214,
+        0.486776
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 24,
+      "instrument": "dirac-zero",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008856
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 24,
+      "instrument": "exchange",
+      "settings": 22,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -6,
+        2,
+        10,
+        11
+      ],
+      "first_incompatible_absolute_mode_cutoff": 7
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 30,
+      "instrument": "dirac-heavy",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.16708,
+        1.459832
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 30,
+      "instrument": "dirac-light",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.417564,
+        0.481325
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 30,
+      "instrument": "dirac-zero",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.009128
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "ports": 30,
+      "instrument": "exchange",
+      "settings": 28,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -3,
+        7,
+        13,
+        14
+      ],
+      "first_incompatible_absolute_mode_cutoff": 9
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 18,
+      "instrument": "dirac-heavy",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.158101,
+        1.520423
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 18,
+      "instrument": "dirac-light",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.420152,
+        0.487299
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 18,
+      "instrument": "dirac-zero",
+      "settings": 16,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.009148
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 18,
+      "instrument": "exchange",
+      "settings": 16,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -7,
+        -4,
+        -2,
+        8
+      ],
+      "first_incompatible_absolute_mode_cutoff": 6
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 24,
+      "instrument": "dirac-heavy",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.151585,
+        1.468985
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 24,
+      "instrument": "dirac-light",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.414647,
+        0.484999
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 24,
+      "instrument": "dirac-zero",
+      "settings": 22,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008352
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 24,
+      "instrument": "exchange",
+      "settings": 22,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        3,
+        6,
+        10,
+        11
+      ],
+      "first_incompatible_absolute_mode_cutoff": 8
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 30,
+      "instrument": "dirac-heavy",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        1.163662,
+        1.472714
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 30,
+      "instrument": "dirac-light",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.422364,
+        0.481099
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 30,
+      "instrument": "dirac-zero",
+      "settings": 28,
+      "admits_common_mass": true,
+      "rest_energy_range_exchange_units": [
+        0.0,
+        0.008319
+      ],
+      "assigned_reference_in_exact_interval": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "ports": 30,
+      "instrument": "exchange",
+      "settings": 28,
+      "admits_common_mass": false,
+      "conflicting_signed_modes": [
+        -14,
+        -13,
+        3,
+        7
+      ],
+      "first_incompatible_absolute_mode_cutoff": 9
+    }
+  ]
+}

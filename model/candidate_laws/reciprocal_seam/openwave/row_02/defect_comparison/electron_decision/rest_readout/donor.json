@@ -1,0 +1,57 @@
+{
+  "fixture": 4293383343,
+  "native_donor_port": [
+    1431127697,
+    3
+  ],
+  "native_target_port": [
+    1431127699,
+    0
+  ],
+  "neutral_upper_gap_alternatives": [
+    1.0,
+    2.0
+  ],
+  "compared": [
+    {
+      "target_detuning": 0,
+      "clicks_per_65536": [
+        65536,
+        32673
+      ],
+      "click_law_by_energy_hypothesis": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "target_detuning": 0.3,
+      "clicks_per_65536": [
+        59808,
+        14243
+      ],
+      "click_law_by_energy_hypothesis": [
+        [
+          0.9126678074548391,
+          0.21767876330248231
+        ],
+        [
+          0.9126678074548391,
+          0.21767876330248231
+        ]
+      ]
+    }
+  ],
+  "dwell": 2,
+  "inputs_sha256": {
+    "chamber.json": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537",
+    "neutral-pair-threshold.json": "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221"
+  },
+  "scope": "Neutral calibration copies on the original custody edge. The donor loses one weak constituent whenever the target gains one; all interference reads the energy difference between donor and target."
+}

@@ -1,0 +1,1224 @@
+{
+  "fixture": 4293383343,
+  "sources": [
+    {
+      "station": 1431127786,
+      "port": 0,
+      "slot": 0
+    },
+    {
+      "station": 1431127797,
+      "port": 3,
+      "slot": 2
+    }
+  ],
+  "terminal_receiver": {
+    "station": 1431127805,
+    "port": 8,
+    "slot": 0
+  },
+  "seed": 202612024011,
+  "ring_ports": 24,
+  "mode_indices": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "units": "radians per homogeneous exchange exposure; momentum from measured guide translation character",
+  "coverage": "At least 99% jointly by Hoeffding and union bound on all conditional signed bins.",
+  "reference_rest_energy_revealed_after_fit": 1.7,
+  "arms": {
+    "partner_upper_original_lower": {
+      "records": {
+        "translation": {
+          "2": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2095806,
+                "detector_pass": 87455,
+                "plus": 81681,
+                "signed_reading": 0.8679549482591047,
+                "radius": 0.015747343964688177
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2097412,
+                "detector_pass": 87413,
+                "plus": 65855,
+                "signed_reading": 0.5067552881150401,
+                "radius": 0.015751126634428327
+              }
+            ],
+            "angle": 0.528459674881683,
+            "phase_radius": 0.022162451475856403,
+            "signed_mode": 2
+          },
+          "4": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2099326,
+                "detector_pass": 87901,
+                "plus": 65979,
+                "signed_reading": 0.5012115903118282,
+                "radius": 0.015707343014961322
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2098097,
+                "detector_pass": 87279,
+                "plus": 81492,
+                "signed_reading": 0.867390781287595,
+                "radius": 0.015763213399093198
+              }
+            ],
+            "angle": 1.0468316263394553,
+            "phase_radius": 0.022215181673840848,
+            "signed_mode": 4
+          },
+          "6": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2096612,
+                "detector_pass": 87761,
+                "plus": 44020,
+                "signed_reading": 0.0031790886612503844,
+                "radius": 0.015719866526120323
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2096154,
+                "detector_pass": 87247,
+                "plus": 87247,
+                "signed_reading": 1.0,
+                "radius": 0.015766103908708754
+              }
+            ],
+            "angle": 1.567617248843512,
+            "phase_radius": 0.022265694406007647,
+            "signed_mode": 6
+          },
+          "8": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2095909,
+                "detector_pass": 86939,
+                "plus": 22106,
+                "signed_reading": -0.4914595290951127,
+                "radius": 0.01579400661512442
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2096022,
+                "detector_pass": 87593,
+                "plus": 81782,
+                "signed_reading": 0.8673181646935257,
+                "radius": 0.015734934353944234
+              }
+            ],
+            "angle": 2.0863272124039844,
+            "phase_radius": 0.022365968130210894,
+            "signed_mode": 8
+          }
+        },
+        "lines": {
+          "4": {
+            "gap": 0.3660639440592412,
+            "interval": [
+              0.36557107915326864,
+              0.36655680896521375
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097821,
+                    "detector_pass": 174403,
+                    "plus": 87421,
+                    "signed_reading": 0.0025171585351169146,
+                    "radius": 0.011151227092466768
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098308,
+                    "detector_pass": 175343,
+                    "plus": 0,
+                    "signed_reading": -1.0,
+                    "radius": 0.011121296500000544
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2094386,
+                    "detector_pass": 174771,
+                    "plus": 56125,
+                    "signed_reading": -0.3577309736741221,
+                    "radius": 0.011139480824429542
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2095702,
+                    "detector_pass": 174449,
+                    "plus": 5725,
+                    "signed_reading": -0.9343647713658433,
+                    "radius": 0.01114975677659867
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097196,
+                    "detector_pass": 175369,
+                    "plus": 69330,
+                    "signed_reading": -0.20932433896526748,
+                    "radius": 0.01112047205432545
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096989,
+                    "detector_pass": 174967,
+                    "plus": 172984,
+                    "signed_reading": 0.9773328684837712,
+                    "radius": 0.011133239790307925
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2094597,
+                    "detector_pass": 174087,
+                    "plus": 173292,
+                    "signed_reading": 0.9908666356476934,
+                    "radius": 0.011161343270382923
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2095075,
+                    "detector_pass": 173607,
+                    "plus": 98606,
+                    "signed_reading": 0.1359680197227071,
+                    "radius": 0.011176762426081713
+                  }
+                ]
+              }
+            ]
+          },
+          "6": {
+            "gap": 0.866064830884286,
+            "interval": [
+              0.865572052537119,
+              0.866557609231453
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096570,
+                    "detector_pass": 174001,
+                    "plus": 0,
+                    "signed_reading": -1.0,
+                    "radius": 0.011164101176791296
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2099403,
+                    "detector_pass": 174517,
+                    "plus": 87066,
+                    "signed_reading": -0.002206088805102091,
+                    "radius": 0.011147584331131607
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098535,
+                    "detector_pass": 175320,
+                    "plus": 30937,
+                    "signed_reading": -0.647079625827059,
+                    "radius": 0.011122025970200372
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096801,
+                    "detector_pass": 174590,
+                    "plus": 153886,
+                    "signed_reading": 0.7628271951429062,
+                    "radius": 0.01114525355978668
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096478,
+                    "detector_pass": 174680,
+                    "plus": 17501,
+                    "signed_reading": -0.7996221662468515,
+                    "radius": 0.01114238201737645
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2095315,
+                    "detector_pass": 174514,
+                    "plus": 139783,
+                    "signed_reading": 0.6019688964782195,
+                    "radius": 0.011147680147539658
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2095927,
+                    "detector_pass": 174493,
+                    "plus": 49444,
+                    "signed_reading": -0.4332838566590064,
+                    "radius": 0.011148350931582793
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2099232,
+                    "detector_pass": 174685,
+                    "plus": 8612,
+                    "signed_reading": -0.9013996622491914,
+                    "radius": 0.011142222552314332
+                  }
+                ]
+              }
+            ]
+          },
+          "8": {
+            "gap": 1.3659936640602497,
+            "interval": [
+              1.3655018689048943,
+              1.366485459215605
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096614,
+                    "detector_pass": 174726,
+                    "plus": 87510,
+                    "signed_reading": 0.0016826345249132402,
+                    "radius": 0.01114091519700659
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096906,
+                    "detector_pass": 174852,
+                    "plus": 174852,
+                    "signed_reading": 1.0,
+                    "radius": 0.011136900349318801
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098040,
+                    "detector_pass": 174481,
+                    "plus": 172646,
+                    "signed_reading": 0.9789661911612153,
+                    "radius": 0.011148734291120684
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098534,
+                    "detector_pass": 174778,
+                    "plus": 105196,
+                    "signed_reading": 0.20376706450468585,
+                    "radius": 0.011139257749595923
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096916,
+                    "detector_pass": 174934,
+                    "plus": 232,
+                    "signed_reading": -0.9973475710839517,
+                    "radius": 0.011134289842293359
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2095809,
+                    "detector_pass": 174619,
+                    "plus": 81654,
+                    "signed_reading": -0.06477531081955568,
+                    "radius": 0.011144328042592704
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098130,
+                    "detector_pass": 174735,
+                    "plus": 42458,
+                    "signed_reading": -0.5140298165793917,
+                    "radius": 0.011140628278163986
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2099319,
+                    "detector_pass": 175614,
+                    "plus": 163221,
+                    "signed_reading": 0.8588609108613208,
+                    "radius": 0.011112712232889782
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "blind_inversion": {
+        "inferred_rest_units_before_holdout": 1.643368501703902,
+        "rest_simultaneous_99": [
+          1.6001058991030352,
+          1.6875586221092735
+        ],
+        "fourth_gap_prediction": 1.4382335749980173,
+        "fourth_gap_prediction_99": [
+          1.4320487316849486,
+          1.4444690146374195
+        ],
+        "fourth_gap_reading": 1.3659936640602497,
+        "fourth_gap_reading_99": [
+          1.3655018689048943,
+          1.366485459215605
+        ],
+        "fourth_consistent": false
+      }
+    },
+    "untreated_forming_pair": {
+      "records": {
+        "translation": {
+          "2": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 23602,
+                "plus": 22027,
+                "signed_reading": 0.8665367341750698,
+                "radius": 0.030312742675819182
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 23422,
+                "plus": 17459,
+                "signed_reading": 0.49082059602083516,
+                "radius": 0.030428997708565955
+              }
+            ],
+            "angle": 0.515359531908872,
+            "phase_radius": 0.04314174675529942,
+            "signed_mode": 2
+          },
+          "4": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 87323,
+                "plus": 65748,
+                "signed_reading": 0.5058575632994744,
+                "radius": 0.01575924154298768
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 87195,
+                "plus": 81279,
+                "signed_reading": 0.8643041458799243,
+                "radius": 0.01577080438011888
+              }
+            ],
+            "angle": 1.0412727137293827,
+            "phase_radius": 0.022264542247291092,
+            "signed_mode": 4
+          },
+          "6": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 174477,
+                "plus": 87593,
+                "signed_reading": 0.004063572849143382,
+                "radius": 0.011148862086421999
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 174724,
+                "plus": 174724,
+                "signed_reading": 1.0,
+                "radius": 0.011140978959759936
+              }
+            ],
+            "angle": 1.5667327763122822,
+            "phase_radius": 0.015761821235694494,
+            "signed_mode": 6
+          },
+          "8": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 261527,
+                "plus": 65619,
+                "signed_reading": -0.49818565578315055,
+                "radius": 0.009106287757138377
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 4194304,
+                "detector_pass": 262250,
+                "plus": 244694,
+                "signed_reading": 0.8661124880838895,
+                "radius": 0.00909372647957062
+              }
+            ],
+            "angle": 2.0927789492230975,
+            "phase_radius": 0.012880408940424666,
+            "signed_mode": 8
+          }
+        },
+        "lines": {
+          "4": {
+            "gap": 0.36597321116425896,
+            "interval": [
+              0.3652139878113176,
+              0.36673243451720033
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 110881,
+                    "plus": 43691,
+                    "signed_reading": -0.2119299068370596,
+                    "radius": 0.013985276875445892
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 110391,
+                    "plus": 11708,
+                    "signed_reading": -0.7878812584359232,
+                    "radius": 0.014016281205593792
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 111387,
+                    "plus": 29448,
+                    "signed_reading": -0.47124888900859163,
+                    "radius": 0.013953475116253297
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 111098,
+                    "plus": 18642,
+                    "signed_reading": -0.6644043997191669,
+                    "radius": 0.013971611964963918
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 110259,
+                    "plus": 57338,
+                    "signed_reading": 0.04006022184130087,
+                    "radius": 0.014024668710057949
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 110358,
+                    "plus": 100171,
+                    "signed_reading": 0.8153826636945214,
+                    "radius": 0.014018376670839593
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 110682,
+                    "plus": 100064,
+                    "signed_reading": 0.808135017437343,
+                    "radius": 0.013997843599351823
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 110557,
+                    "plus": 49751,
+                    "signed_reading": -0.09999366842443269,
+                    "radius": 0.014005754614263436
+                  }
+                ]
+              }
+            ]
+          },
+          "6": {
+            "gap": 0.8661213134608529,
+            "interval": [
+              0.8654059627539734,
+              0.8668366641677323
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 197732,
+                    "plus": 43537,
+                    "signed_reading": -0.5596362753626121,
+                    "radius": 0.010472760124278339
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 198993,
+                    "plus": 131551,
+                    "signed_reading": 0.3221671114059288,
+                    "radius": 0.010439524938608469
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 197948,
+                    "plus": 87449,
+                    "signed_reading": -0.11644472285650775,
+                    "radius": 0.010467044649439972
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 198299,
+                    "plus": 162223,
+                    "signed_reading": 0.6361454167696257,
+                    "radius": 0.010457776927773487
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 198435,
+                    "plus": 74223,
+                    "signed_reading": -0.25191624461410533,
+                    "radius": 0.010454192627029154
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 197650,
+                    "plus": 157642,
+                    "signed_reading": 0.5951631672147737,
+                    "radius": 0.010474932341021419
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 198064,
+                    "plus": 45951,
+                    "signed_reading": -0.5359984651425802,
+                    "radius": 0.010463979087278294
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 197790,
+                    "plus": 63052,
+                    "signed_reading": -0.36243490570807424,
+                    "radius": 0.010471224494004432
+                  }
+                ]
+              }
+            ]
+          },
+          "8": {
+            "gap": 1.3660580534252786,
+            "interval": [
+              1.3653563231539274,
+              1.3667597836966299
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285464,
+                    "plus": 198099,
+                    "signed_reading": 0.38790880811590944,
+                    "radius": 0.008716135283811712
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285045,
+                    "plus": 197918,
+                    "signed_reading": 0.3886789805118489,
+                    "radius": 0.008722539043900173
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285353,
+                    "plus": 208037,
+                    "signed_reading": 0.4581027709538712,
+                    "radius": 0.008717830371910068
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285579,
+                    "plus": 99760,
+                    "signed_reading": -0.3013491888409162,
+                    "radius": 0.008714380153904104
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 284554,
+                    "plus": 83314,
+                    "signed_reading": -0.414423975765584,
+                    "radius": 0.008730061202746105
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285407,
+                    "plus": 194061,
+                    "signed_reading": 0.35988956122309546,
+                    "radius": 0.008717005610937698
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285723,
+                    "plus": 162079,
+                    "signed_reading": 0.1345183971888857,
+                    "radius": 0.008712183920330139
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 4194304,
+                    "detector_pass": 285185,
+                    "plus": 218495,
+                    "signed_reading": 0.5323035924049302,
+                    "radius": 0.008720397792831357
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "blind_inversion": {
+        "inferred_rest_units_before_holdout": 1.649573661119358,
+        "rest_simultaneous_99": [
+          1.5841701922836584,
+          1.7171259625229416
+        ],
+        "fourth_gap_prediction": 1.4386714511628178,
+        "fourth_gap_prediction_99": [
+          1.4292823616363153,
+          1.4481779221201272
+        ],
+        "fourth_gap_reading": 1.3660580534252786,
+        "fourth_gap_reading_99": [
+          1.3653563231539274,
+          1.3667597836966299
+        ],
+        "fourth_consistent": false
+      }
+    },
+    "relativistic_reference": {
+      "records": {
+        "translation": {
+          "2": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2095661,
+                "detector_pass": 87377,
+                "plus": 81465,
+                "signed_reading": 0.8646783478489763,
+                "radius": 0.015754371093293897
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2097069,
+                "detector_pass": 87584,
+                "plus": 65660,
+                "signed_reading": 0.4993606138107416,
+                "radius": 0.015735742782260774
+              }
+            ],
+            "angle": 0.5237187572087271,
+            "phase_radius": 0.022301869502506413,
+            "signed_mode": 2
+          },
+          "4": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2096684,
+                "detector_pass": 87106,
+                "plus": 65265,
+                "signed_reading": 0.4985190457603379,
+                "radius": 0.015778859182558627
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2097088,
+                "detector_pass": 87262,
+                "plus": 81469,
+                "signed_reading": 0.8672274300382756,
+                "radius": 0.015764748784356228
+              }
+            ],
+            "angle": 1.0490805402372052,
+            "phase_radius": 0.022299809234537137,
+            "signed_mode": 4
+          },
+          "6": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2096970,
+                "detector_pass": 87867,
+                "plus": 43912,
+                "signed_reading": -0.0004893759887102389,
+                "radius": 0.01571038168710262
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2098453,
+                "detector_pass": 87697,
+                "plus": 87697,
+                "signed_reading": 1.0,
+                "radius": 0.015725601545394218
+              }
+            ],
+            "angle": 1.5712857027445402,
+            "phase_radius": 0.022230427831527882,
+            "signed_mode": 6
+          },
+          "8": {
+            "terminal_axes": [
+              {
+                "issued": 4194304,
+                "birth_pass": 2097342,
+                "detector_pass": 87151,
+                "plus": 21656,
+                "signed_reading": -0.503023487969157,
+                "radius": 0.015774784987515313
+              },
+              {
+                "issued": 4194304,
+                "birth_pass": 2096998,
+                "detector_pass": 87533,
+                "plus": 81637,
+                "signed_reading": 0.8652850924794078,
+                "radius": 0.015740326230908566
+              }
+            ],
+            "angle": 2.0973810669257427,
+            "phase_radius": 0.022266918506810483,
+            "signed_mode": 8
+          }
+        },
+        "lines": {
+          "4": {
+            "gap": 0.32392929899612266,
+            "interval": [
+              0.3234370920435582,
+              0.32442150594868713
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098258,
+                    "detector_pass": 174612,
+                    "plus": 87331,
+                    "signed_reading": 0.0002863491627149717,
+                    "radius": 0.011144551422184247
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097485,
+                    "detector_pass": 174831,
+                    "plus": 0,
+                    "signed_reading": -1.0,
+                    "radius": 0.011137569189183379
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096889,
+                    "detector_pass": 175144,
+                    "plus": 59899,
+                    "signed_reading": -0.31600283195541956,
+                    "radius": 0.011127612758947898
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098030,
+                    "detector_pass": 174943,
+                    "plus": 4491,
+                    "signed_reading": -0.9486575627490097,
+                    "radius": 0.011134003435013758
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098015,
+                    "detector_pass": 175005,
+                    "plus": 41851,
+                    "signed_reading": -0.5217165223850747,
+                    "radius": 0.011132031007472714
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096991,
+                    "detector_pass": 174683,
+                    "plus": 161928,
+                    "signed_reading": 0.8539640377140305,
+                    "radius": 0.011142286337517585
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097517,
+                    "detector_pass": 175332,
+                    "plus": 4241,
+                    "signed_reading": -0.9516232062601236,
+                    "radius": 0.011121645359144353
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097447,
+                    "detector_pass": 174967,
+                    "plus": 114228,
+                    "signed_reading": 0.3057090765687245,
+                    "radius": 0.011133239790307925
+                  }
+                ]
+              }
+            ]
+          },
+          "6": {
+            "gap": 0.7755974461097527,
+            "interval": [
+              0.7751042798457085,
+              0.7760906123737968
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096344,
+                    "detector_pass": 174512,
+                    "plus": 0,
+                    "signed_reading": -1.0,
+                    "radius": 0.011147744026517654
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096841,
+                    "detector_pass": 174361,
+                    "plus": 86788,
+                    "signed_reading": -0.004502153577921719,
+                    "radius": 0.01115257006290512
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096394,
+                    "detector_pass": 174699,
+                    "plus": 24998,
+                    "signed_reading": -0.7138163355256756,
+                    "radius": 0.01114177608656165
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096500,
+                    "detector_pass": 174887,
+                    "plus": 148588,
+                    "signed_reading": 0.6992457987157421,
+                    "radius": 0.01113578588393159
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097382,
+                    "detector_pass": 174608,
+                    "plus": 284,
+                    "signed_reading": -0.9967469989920279,
+                    "radius": 0.011144679073696168
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096943,
+                    "detector_pass": 174000,
+                    "plus": 80135,
+                    "signed_reading": -0.07890804597701151,
+                    "radius": 0.011164133257495714
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2099256,
+                    "detector_pass": 174612,
+                    "plus": 16950,
+                    "signed_reading": -0.8058552676791972,
+                    "radius": 0.011144551422184247
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097458,
+                    "detector_pass": 174184,
+                    "plus": 35732,
+                    "signed_reading": -0.5897212143480457,
+                    "radius": 0.011158235059908862
+                  }
+                ]
+              }
+            ]
+          },
+          "8": {
+            "gap": 1.2998986348259778,
+            "interval": [
+              1.299405968293336,
+              1.3003913013586195
+            ],
+            "arrivals": [
+              {
+                "exposure": 0,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096402,
+                    "detector_pass": 174479,
+                    "plus": 87260,
+                    "signed_reading": 0.00023498529909038446,
+                    "radius": 0.011148798188222012
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097596,
+                    "detector_pass": 174653,
+                    "plus": 174653,
+                    "signed_reading": 1.0,
+                    "radius": 0.01114324324703846
+                  }
+                ]
+              },
+              {
+                "exposure": 1,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097740,
+                    "detector_pass": 175014,
+                    "plus": 171877,
+                    "signed_reading": 0.9641514393134263,
+                    "radius": 0.01113174477446526
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096634,
+                    "detector_pass": 175441,
+                    "plus": 111305,
+                    "signed_reading": 0.2688596166232522,
+                    "radius": 0.011118189930555071
+                  }
+                ]
+              },
+              {
+                "exposure": 8,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2098290,
+                    "detector_pass": 175072,
+                    "plus": 15259,
+                    "signed_reading": -0.8256831475050265,
+                    "radius": 0.011129900691231612
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097111,
+                    "detector_pass": 174505,
+                    "plus": 38692,
+                    "signed_reading": -0.5565513882123722,
+                    "radius": 0.0111479676115887
+                  }
+                ]
+              },
+              {
+                "exposure": 64,
+                "quadratures": [
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2096921,
+                    "detector_pass": 174772,
+                    "plus": 174607,
+                    "signed_reading": 0.9981118256929027,
+                    "radius": 0.011139448955775644
+                  },
+                  {
+                    "issued": 4194304,
+                    "birth_pass": 2097168,
+                    "detector_pass": 174325,
+                    "plus": 92254,
+                    "signed_reading": 0.05841388211673593,
+                    "radius": 0.011153721566694783
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "blind_inversion": {
+        "inferred_rest_units_before_holdout": 1.7019972155460126,
+        "rest_simultaneous_99": [
+          1.6497736130734009,
+          1.7557475646196736
+        ],
+        "fourth_gap_prediction": 1.3000765025435759,
+        "fourth_gap_prediction_99": [
+          1.2936599823040853,
+          1.3065556811838408
+        ],
+        "fourth_gap_reading": 1.2998986348259778,
+        "fourth_gap_reading_99": [
+          1.299405968293336,
+          1.3003913013586195
+        ],
+        "fourth_consistent": true
+      }
+    }
+  }
+}

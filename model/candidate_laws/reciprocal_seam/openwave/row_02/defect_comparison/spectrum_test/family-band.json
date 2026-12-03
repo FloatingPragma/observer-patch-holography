@@ -1,0 +1,169 @@
+{
+  "carrier": "one registered 12-port cell, 30 seams",
+  "proper_rotations": 60,
+  "ordered_port_pair_orbit_sizes": [
+    12,
+    12,
+    60,
+    60
+  ],
+  "band_rank": 3,
+  "adjacency_on_band": "sqrt(5)",
+  "isotropic_operator_on_band": "scalar",
+  "probe": "Project the sum of the three equal, diagonal mouth occupancies onto the selected band.",
+  "material_ports_sha256": "8b5d5f4de59faa63cf13df56eb504d4cfe29d5d4247fe4679a9bc9e7a65aaaca",
+  "registered_mouths_by_slot": [
+    [
+      0,
+      2,
+      8
+    ],
+    [
+      1,
+      10,
+      3
+    ],
+    [
+      2,
+      8,
+      0
+    ],
+    [
+      3,
+      1,
+      10
+    ],
+    [
+      8,
+      0,
+      2
+    ],
+    [
+      10,
+      3,
+      1
+    ]
+  ],
+  "all_possible_three_mouths": [
+    {
+      "representative_ports": [
+        0,
+        1,
+        2
+      ],
+      "triples_in_rotation_orbit": 60,
+      "registered_frame_ids": [],
+      "dimensionless_response_levels": [
+        {
+          "value": "0",
+          "multiplicity": 1
+        },
+        {
+          "value": "3/8 - sqrt(65)/40",
+          "multiplicity": 1
+        },
+        {
+          "value": "sqrt(65)/40 + 3/8",
+          "multiplicity": 1
+        }
+      ],
+      "spacing_ratios_allowing_either_calibration_sign": [
+        "3*sqrt(65)/16 + 29/16",
+        "1/2 + 3*sqrt(65)/26"
+      ]
+    },
+    {
+      "representative_ports": [
+        0,
+        1,
+        4
+      ],
+      "triples_in_rotation_orbit": 60,
+      "registered_frame_ids": [],
+      "dimensionless_response_levels": [
+        {
+          "value": "1/4 - sqrt(5)/20",
+          "multiplicity": 2
+        },
+        {
+          "value": "sqrt(5)/10 + 1/4",
+          "multiplicity": 1
+        }
+      ],
+      "spacing_ratios_allowing_either_calibration_sign": []
+    },
+    {
+      "representative_ports": [
+        0,
+        1,
+        5
+      ],
+      "triples_in_rotation_orbit": 20,
+      "registered_frame_ids": [],
+      "dimensionless_response_levels": [
+        {
+          "value": "1/4 - sqrt(5)/20",
+          "multiplicity": 2
+        },
+        {
+          "value": "sqrt(5)/10 + 1/4",
+          "multiplicity": 1
+        }
+      ],
+      "spacing_ratios_allowing_either_calibration_sign": []
+    },
+    {
+      "representative_ports": [
+        0,
+        1,
+        8
+      ],
+      "triples_in_rotation_orbit": 60,
+      "registered_frame_ids": [],
+      "dimensionless_response_levels": [
+        {
+          "value": "1/4 - sqrt(5)/10",
+          "multiplicity": 1
+        },
+        {
+          "value": "sqrt(5)/20 + 1/4",
+          "multiplicity": 2
+        }
+      ],
+      "spacing_ratios_allowing_either_calibration_sign": []
+    },
+    {
+      "representative_ports": [
+        0,
+        2,
+        8
+      ],
+      "triples_in_rotation_orbit": 20,
+      "registered_frame_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "dimensionless_response_levels": [
+        {
+          "value": "1/4 - sqrt(5)/10",
+          "multiplicity": 1
+        },
+        {
+          "value": "sqrt(5)/20 + 1/4",
+          "multiplicity": 2
+        }
+      ],
+      "spacing_ratios_allowing_either_calibration_sign": []
+    }
+  ],
+  "max_nondegenerate_ratio_over_all_triples": "3*sqrt(65)/16 + 29/16",
+  "max_nondegenerate_ratio_decimal": 3.324173327805978,
+  "pdg_spacing_ratio_interval": [
+    16.89370691391632,
+    16.895419536009108
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "construction": "Six registered material stars. Spectral projectors are from the native cell; propagation is the commissioned homogeneous open exchange on the radius-one cut. All controls are exact or deterministic finite-matrix computations.",
+  "input_sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+  "tagged_native_spectroscopy_receipts": null,
+  "isolated_cell_control": {
+    "band_dimension": 3,
+    "minimal_source_cyclic_dimension": 3,
+    "independent_clock_lines": 1,
+    "clock_gap": "(5-sqrt(5))/2",
+    "receiver_transfer_residue_with_contacts_closed": 0
+  },
+  "source_aperture": "Three projected gateway launch vectors form a basis. When a tagged three-dimensional sector is closed, measure G=V†V and R(t)=V†U(t)V by coherent in-phase and quadrature comparisons. The eigenvalues of G^-1 R(t) are the three propagation eigenphases with their multiplicities, independent of the probe basis. Predict R(2t)=R(t)G^-1 R(t).",
+  "comparison_domain": "For a full unitary evolution, equality R(t)†G^-1R(t)=G tests closure of the sampled sector at that time. A transport test must include destinations or a controlled rest preparation. Use an independently bounded frequency window and a distinct clock duration to resolve phase winding. A pole's rest mass additionally requires momentum and a physical energy reference.",
+  "cases": [
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "source": 1431127786,
+      "outward_seams": [
+        [
+          0,
+          1431127797,
+          3
+        ],
+        [
+          2,
+          1431127787,
+          1
+        ],
+        [
+          8,
+          1431127789,
+          10
+        ]
+      ],
+      "projected_gateway_gram_determinant": "1/160 - sqrt(5)/800",
+      "outgoing_first_order_rank": 3,
+      "neighbour_band_fraction_of_leading_arrival_probability": "1/4",
+      "quarter_exposure_neighbour_band_fraction_range": [
+        0.25036958,
+        0.25039029
+      ],
+      "quarter_exposure_probability_outside_home_probe_sector_range": [
+        0.00078783,
+        0.00899974
+      ],
+      "quarter_to_half_exposure_home_return_prediction_operator_error": 0.00875617,
+      "source_cyclic_aperture": {
+        "booked_receiver": 1431127787,
+        "minimal_source_cyclic_dimension": 15,
+        "source_visible_distinct_frequencies": 9,
+        "distinct_frequencies_with_receiver_residue": 9,
+        "squarefree_spectral_factors": [
+          {
+            "minimal_factor_for_twice_exchange_energy": "x",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              0.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 - sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.618033989
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 + sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 3,
+            "source_residue_rank_per_root": 3,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              1.381966011
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 6",
+            "full_eigenspace_multiplicity_per_root": 17,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 184*x + 40",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 4,
+            "source_residue_rank_per_root": 1,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.125358375,
+              1.49002341,
+              3.193399086,
+              4.19121913
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+            "full_eigenspace_multiplicity_per_root": 2,
+            "source_cyclic_dimension": 8,
+            "source_residue_rank_per_root": 2,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.029046974,
+              1.600816686,
+              3.312853597,
+              4.057282743
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "source": 1430280585,
+      "outward_seams": [
+        [
+          0,
+          1430280966,
+          3
+        ],
+        [
+          2,
+          1430280590,
+          1
+        ],
+        [
+          8,
+          1430280587,
+          10
+        ]
+      ],
+      "projected_gateway_gram_determinant": "1/160 - sqrt(5)/800",
+      "outgoing_first_order_rank": 3,
+      "neighbour_band_fraction_of_leading_arrival_probability": "1/4",
+      "quarter_exposure_neighbour_band_fraction_range": [
+        0.25036958,
+        0.25039029
+      ],
+      "quarter_exposure_probability_outside_home_probe_sector_range": [
+        0.00078783,
+        0.00899974
+      ],
+      "quarter_to_half_exposure_home_return_prediction_operator_error": 0.00875617,
+      "source_cyclic_aperture": {
+        "booked_receiver": 1430280587,
+        "minimal_source_cyclic_dimension": 15,
+        "source_visible_distinct_frequencies": 9,
+        "distinct_frequencies_with_receiver_residue": 9,
+        "squarefree_spectral_factors": [
+          {
+            "minimal_factor_for_twice_exchange_energy": "x",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              0.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 - sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.618033989
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 + sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 3,
+            "source_residue_rank_per_root": 3,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              1.381966011
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 6",
+            "full_eigenspace_multiplicity_per_root": 17,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 184*x + 40",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 4,
+            "source_residue_rank_per_root": 1,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.125358375,
+              1.49002341,
+              3.193399086,
+              4.19121913
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+            "full_eigenspace_multiplicity_per_root": 2,
+            "source_cyclic_dimension": 8,
+            "source_residue_rank_per_root": 2,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.029046974,
+              1.600816686,
+              3.312853597,
+              4.057282743
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "source": 1463828505,
+      "outward_seams": [
+        [
+          1,
+          1463828507,
+          2
+        ],
+        [
+          3,
+          1463828510,
+          0
+        ],
+        [
+          10,
+          1464008742,
+          8
+        ]
+      ],
+      "projected_gateway_gram_determinant": "1/160 - sqrt(5)/800",
+      "outgoing_first_order_rank": 3,
+      "neighbour_band_fraction_of_leading_arrival_probability": "1/4",
+      "quarter_exposure_neighbour_band_fraction_range": [
+        0.25036958,
+        0.25039029
+      ],
+      "quarter_exposure_probability_outside_home_probe_sector_range": [
+        0.00078783,
+        0.00899974
+      ],
+      "quarter_to_half_exposure_home_return_prediction_operator_error": 0.00875617,
+      "source_cyclic_aperture": {
+        "booked_receiver": 1463828507,
+        "minimal_source_cyclic_dimension": 15,
+        "source_visible_distinct_frequencies": 9,
+        "distinct_frequencies_with_receiver_residue": 9,
+        "squarefree_spectral_factors": [
+          {
+            "minimal_factor_for_twice_exchange_energy": "x",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              0.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 - sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.618033989
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 + sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 3,
+            "source_residue_rank_per_root": 3,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              1.381966011
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 6",
+            "full_eigenspace_multiplicity_per_root": 17,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 184*x + 40",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 4,
+            "source_residue_rank_per_root": 1,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.125358375,
+              1.49002341,
+              3.193399086,
+              4.19121913
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+            "full_eigenspace_multiplicity_per_root": 2,
+            "source_cyclic_dimension": 8,
+            "source_residue_rank_per_root": 2,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.029046974,
+              1.600816686,
+              3.312853597,
+              4.057282743
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "source": 1430275750,
+      "outward_seams": [
+        [
+          0,
+          1430275751,
+          3
+        ],
+        [
+          2,
+          1430275756,
+          1
+        ],
+        [
+          8,
+          1430275929,
+          10
+        ]
+      ],
+      "projected_gateway_gram_determinant": "1/160 - sqrt(5)/800",
+      "outgoing_first_order_rank": 3,
+      "neighbour_band_fraction_of_leading_arrival_probability": "1/4",
+      "quarter_exposure_neighbour_band_fraction_range": [
+        0.25036958,
+        0.25039029
+      ],
+      "quarter_exposure_probability_outside_home_probe_sector_range": [
+        0.00078783,
+        0.00899974
+      ],
+      "quarter_to_half_exposure_home_return_prediction_operator_error": 0.00875617,
+      "source_cyclic_aperture": {
+        "booked_receiver": 1430275751,
+        "minimal_source_cyclic_dimension": 15,
+        "source_visible_distinct_frequencies": 9,
+        "distinct_frequencies_with_receiver_residue": 9,
+        "squarefree_spectral_factors": [
+          {
+            "minimal_factor_for_twice_exchange_energy": "x",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              0.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 - sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.618033989
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 + sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 3,
+            "source_residue_rank_per_root": 3,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              1.381966011
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 6",
+            "full_eigenspace_multiplicity_per_root": 17,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 184*x + 40",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 4,
+            "source_residue_rank_per_root": 1,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.125358375,
+              1.49002341,
+              3.193399086,
+              4.19121913
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+            "full_eigenspace_multiplicity_per_root": 2,
+            "source_cyclic_dimension": 8,
+            "source_residue_rank_per_root": 2,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.029046974,
+              1.600816686,
+              3.312853597,
+              4.057282743
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "source": 573049,
+      "outward_seams": [
+        [
+          0,
+          573002,
+          3
+        ],
+        [
+          2,
+          573054,
+          1
+        ],
+        [
+          8,
+          573051,
+          10
+        ]
+      ],
+      "projected_gateway_gram_determinant": "1/160 - sqrt(5)/800",
+      "outgoing_first_order_rank": 3,
+      "neighbour_band_fraction_of_leading_arrival_probability": "1/4",
+      "quarter_exposure_neighbour_band_fraction_range": [
+        0.25036958,
+        0.25039029
+      ],
+      "quarter_exposure_probability_outside_home_probe_sector_range": [
+        0.00078783,
+        0.00899974
+      ],
+      "quarter_to_half_exposure_home_return_prediction_operator_error": 0.00875617,
+      "source_cyclic_aperture": {
+        "booked_receiver": 573051,
+        "minimal_source_cyclic_dimension": 15,
+        "source_visible_distinct_frequencies": 9,
+        "distinct_frequencies_with_receiver_residue": 9,
+        "squarefree_spectral_factors": [
+          {
+            "minimal_factor_for_twice_exchange_energy": "x",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              0.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 - sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.618033989
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 + sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 3,
+            "source_residue_rank_per_root": 3,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              1.381966011
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 6",
+            "full_eigenspace_multiplicity_per_root": 17,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 184*x + 40",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 4,
+            "source_residue_rank_per_root": 1,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.125358375,
+              1.49002341,
+              3.193399086,
+              4.19121913
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+            "full_eigenspace_multiplicity_per_root": 2,
+            "source_cyclic_dimension": 8,
+            "source_residue_rank_per_root": 2,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.029046974,
+              1.600816686,
+              3.312853597,
+              4.057282743
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "source": 53926,
+      "outward_seams": [
+        [
+          0,
+          54105,
+          3
+        ],
+        [
+          2,
+          53927,
+          1
+        ],
+        [
+          8,
+          53932,
+          10
+        ]
+      ],
+      "projected_gateway_gram_determinant": "1/160 - sqrt(5)/800",
+      "outgoing_first_order_rank": 3,
+      "neighbour_band_fraction_of_leading_arrival_probability": "1/4",
+      "quarter_exposure_neighbour_band_fraction_range": [
+        0.25036958,
+        0.25039029
+      ],
+      "quarter_exposure_probability_outside_home_probe_sector_range": [
+        0.00078783,
+        0.00899974
+      ],
+      "quarter_to_half_exposure_home_return_prediction_operator_error": 0.00875617,
+      "source_cyclic_aperture": {
+        "booked_receiver": 53927,
+        "minimal_source_cyclic_dimension": 15,
+        "source_visible_distinct_frequencies": 9,
+        "distinct_frequencies_with_receiver_residue": 9,
+        "squarefree_spectral_factors": [
+          {
+            "minimal_factor_for_twice_exchange_energy": "x",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              0.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 - sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.618033989
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 5 + sqrt(5)",
+            "full_eigenspace_multiplicity_per_root": 9,
+            "source_cyclic_dimension": 3,
+            "source_residue_rank_per_root": 3,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              1.381966011
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x - 6",
+            "full_eigenspace_multiplicity_per_root": 17,
+            "source_cyclic_dimension": 0,
+            "source_residue_rank_per_root": 0,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": false,
+            "distinct_exchange_energies": [
+              3.0
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 184*x + 40",
+            "full_eigenspace_multiplicity_per_root": 1,
+            "source_cyclic_dimension": 4,
+            "source_residue_rank_per_root": 1,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.125358375,
+              1.49002341,
+              3.193399086,
+              4.19121913
+            ]
+          },
+          {
+            "minimal_factor_for_twice_exchange_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+            "full_eigenspace_multiplicity_per_root": 2,
+            "source_cyclic_dimension": 8,
+            "source_residue_rank_per_root": 2,
+            "booked_receiver_has_nonzero_transfer_residue_per_root": true,
+            "distinct_exchange_energies": [
+              0.029046974,
+              1.600816686,
+              3.312853597,
+              4.057282743
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "obstruction": "For a band launch in the home cell, its leading nonzero arrival intensity in the three neighbours has only one quarter in their corresponding bare bands. Three quarters reaches the orthogonal port modes; reopening the same raw band at each endpoint does not preserve a three-family matter code under this exchange.",
+  "prospective_observation": "Replicate the same charge-tagged, rest-selected excitation. Probe three independent projected gateways against a phase reference, verify closure or account for escaped channels, and predict a later-time return on withheld settings. Compare source and receiver line residues with handed current, spin and charge readouts. Separate elementary poles would then require both independent rest calibration and matter attachment."
+}

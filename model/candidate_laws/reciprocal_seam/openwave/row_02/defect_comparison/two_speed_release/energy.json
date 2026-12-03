@@ -1,0 +1,493 @@
+{
+  "scope": "Conditional on the specified commissioned one-stock exchange, H=L/2 in inverse exposures, at the original forming mouths. Fresh independently heralded preparations for each energy-clock setting.",
+  "tag": 4293383343,
+  "station_addresses": {
+    "component_id": 4293383343,
+    "source_offset": 1431127786,
+    "partner_offset": 1431127797,
+    "receiver_offset": 1431127787,
+    "formation_rank": 1,
+    "bond_work_half_gaps": 1,
+    "disposition": "third_in_core"
+  },
+  "input_sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+  "open_four_cell_line": 4.057282743,
+  "previous_line_receipt_sha256": "0be69893019644dc3d960029e08021a544fd21cf1b56bcd6ca55a0650b6516c9",
+  "line_clock_on_original_star": {
+    "zero": {
+      "line_acceptance": 0.456217442077,
+      "clock_registers": [
+        {
+          "dwell": 0.4,
+          "cosine": {
+            "accepted": 268435456,
+            "launched": 588358798,
+            "plus": 127238301
+          },
+          "sine": {
+            "accepted": 268435456,
+            "launched": 588425594,
+            "plus": 268254069
+          }
+        },
+        {
+          "dwell": 0.6,
+          "cosine": {
+            "accepted": 268435456,
+            "launched": 588398736,
+            "plus": 32189738
+          },
+          "sine": {
+            "accepted": 268435456,
+            "launched": 588419842,
+            "plus": 221425091
+          }
+        }
+      ],
+      "selected_line_energy_interval": [
+        4.0566168,
+        4.0578947
+      ],
+      "stationary_cell_probabilities": [
+        0.415422873526,
+        0.097429521079,
+        0.097429521079,
+        0.389718084316
+      ],
+      "third_cell_probability_at_every_delay": 0.097429521079
+    },
+    "quarter_turn": {
+      "line_acceptance": 0.229469327487,
+      "clock_registers": [
+        {
+          "dwell": 0.4,
+          "cosine": {
+            "accepted": 268435456,
+            "launched": 1169784657,
+            "plus": 127235653
+          },
+          "sine": {
+            "accepted": 268435456,
+            "launched": 1169811005,
+            "plus": 268251849
+          }
+        },
+        {
+          "dwell": 0.6,
+          "cosine": {
+            "accepted": 268435456,
+            "launched": 1169822220,
+            "plus": 32190040
+          },
+          "sine": {
+            "accepted": 268435456,
+            "launched": 1169744853,
+            "plus": 221426317
+          }
+        }
+      ],
+      "selected_line_energy_interval": [
+        4.0566027,
+        4.0578807
+      ],
+      "stationary_cell_probabilities": [
+        0.415422873526,
+        0.097429521079,
+        0.097429521079,
+        0.389718084316
+      ],
+      "third_cell_probability_at_every_delay": 0.097429521079
+    },
+    "half_turn": {
+      "line_acceptance": 0.002721212897,
+      "clock_registers": [
+        {
+          "dwell": 0.4,
+          "cosine": {
+            "accepted": 268435456,
+            "launched": 98642363345,
+            "plus": 127239581
+          },
+          "sine": {
+            "accepted": 268435456,
+            "launched": 98646429916,
+            "plus": 268253493
+          }
+        },
+        {
+          "dwell": 0.6,
+          "cosine": {
+            "accepted": 268435456,
+            "launched": 98645218669,
+            "plus": 32191886
+          },
+          "sine": {
+            "accepted": 268435456,
+            "launched": 98644500262,
+            "plus": 221424090
+          }
+        }
+      ],
+      "selected_line_energy_interval": [
+        4.0566089,
+        4.0578868
+      ],
+      "stationary_cell_probabilities": [
+        0.415422873526,
+        0.097429521079,
+        0.097429521079,
+        0.389718084316
+      ],
+      "third_cell_probability_at_every_delay": 0.097429521079
+    }
+  },
+  "selected_stationarity": "H P_E = E P_E; every accepted vector acquires a common phase during undisturbed free evolution. Its complete position law is constant at all times. A subsequent local start click generally mixes energies.",
+  "radius_three_line_exclusion": {
+    "factor_of_twice_line_energy": "x**4 - 18*x**3 + 102*x**2 - 178*x + 10",
+    "rank_mod_prime": 228,
+    "prime": 1009,
+    "nearest_larger_chart_exchange_energy": 4.0639724158
+  },
+  "clock_method": "Idle versus free controlled evolution Ramsey sine quadratures with four delays measure a uniformly bounded approximation to the energy mean, including broad preparations. Both quadratures at two delays read the line-selected return phase without winding ambiguity.",
+  "simultaneous_coverage": "99.5% Hoeffding over 48 conditional Ramsey registers with independent Bernoulli sampling. Mean intervals include the one-sided finite-difference error. Register counts are generated from binomial totals; original-launch totals are simulated negative-binomial counts.",
+  "radius_three_start_join": {
+    "cells": 19,
+    "original_facing_ports": [
+      0,
+      3
+    ],
+    "release_phase_on_partner_radians": [
+      0,
+      1.570796326795,
+      3.14159265359
+    ],
+    "flight_before_start_exposures": 4,
+    "start_observer": 1431127787,
+    "precise_start_port": 1,
+    "operator_norm_ceiling": 4.61803398875,
+    "arms": {
+      "zero": {
+        "before_start_detector": {
+          "acceptance_probability": 1.0,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 211977844
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 253079425
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 239236065
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 179538629
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            3.496532,
+            3.5044779
+          ],
+          "ideal_mean": 3.5,
+          "ideal_variance": 1.25
+        },
+        "after_whole_cell_yes": {
+          "acceptance_probability": 0.022050314275,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 12174079190,
+              "plus": 209523073
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 12174590989,
+              "plus": 253452240
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 12174810052,
+              "plus": 248855811
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 12173841841,
+              "plus": 200390943
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            3.3519587,
+            3.3599047
+          ],
+          "ideal_mean": 3.3555338955,
+          "ideal_variance": 0.8562316438
+        },
+        "after_precise_port_yes": {
+          "acceptance_probability": 0.013783252264,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 19476259653,
+              "plus": 201773958
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 19476948241,
+              "plus": 242483958
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 19472196110,
+              "plus": 241611876
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 19475711765,
+              "plus": 202785137
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            2.9968023,
+            3.0047483
+          ],
+          "ideal_mean": 3.0,
+          "ideal_variance": 1.5
+        }
+      },
+      "quarter_turn": {
+        "before_start_detector": {
+          "acceptance_probability": 1.0,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 201774053
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 242493686
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 241606543
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 202780417
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            2.9966321,
+            3.0045781
+          ],
+          "ideal_mean": 3.0,
+          "ideal_variance": 1.5
+        },
+        "after_whole_cell_yes": {
+          "acceptance_probability": 0.036125499159,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 7430174423,
+              "plus": 207721410
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 7430338843,
+              "plus": 251111232
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 7429937703,
+              "plus": 247855620
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 7430375352,
+              "plus": 202123695
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            3.2677324,
+            3.2756784
+          ],
+          "ideal_mean": 3.270574764,
+          "ideal_variance": 0.9899999381
+        },
+        "after_precise_port_yes": {
+          "acceptance_probability": 0.023893894289,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 11233327477,
+              "plus": 201768063
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 11235193710,
+              "plus": 242490233
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 11234315379,
+              "plus": 241602321
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 11234405548,
+              "plus": 202778377
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            2.9962799,
+            3.0042258
+          ],
+          "ideal_mean": 3.0,
+          "ideal_variance": 1.5
+        }
+      },
+      "half_turn": {
+        "before_start_detector": {
+          "acceptance_probability": 1.0,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 191576036
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 231908061
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 243979899
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 268435456,
+              "plus": 225999614
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            2.4971286,
+            2.5050745
+          ],
+          "ideal_mean": 2.5,
+          "ideal_variance": 1.25
+        },
+        "after_whole_cell_yes": {
+          "acceptance_probability": 0.018442713136,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 14554915586,
+              "plus": 201043692
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 14555107321,
+              "plus": 241851404
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 14554478736,
+              "plus": 242198562
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 14555426043,
+              "plus": 205178874
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            2.9600543,
+            2.9680003
+          ],
+          "ideal_mean": 2.9627846058,
+          "ideal_variance": 1.467644227
+        },
+        "after_precise_port_yes": {
+          "acceptance_probability": 0.011357582257,
+          "clock_registers": [
+            {
+              "dwell": 0.18,
+              "accepted": 268435456,
+              "launched": 23634191173,
+              "plus": 201777494
+            },
+            {
+              "dwell": 0.36,
+              "accepted": 268435456,
+              "launched": 23635116883,
+              "plus": 242490812
+            },
+            {
+              "dwell": 0.54,
+              "accepted": 268435456,
+              "launched": 23635149083,
+              "plus": 241611707
+            },
+            {
+              "dwell": 0.72,
+              "accepted": 268435456,
+              "launched": 23634467937,
+              "plus": 202781740
+            }
+          ],
+          "estimated_mean_exchange_energy_interval": [
+            2.9969235,
+            3.0048695
+          ],
+          "ideal_mean": 3.0,
+          "ideal_variance": 1.5
+        }
+      }
+    }
+  },
+  "physical_rest_energy": null
+}

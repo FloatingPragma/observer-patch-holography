@@ -1,0 +1,237 @@
+{
+  "illustrative_inertia_calibration": {
+    "seconds_per_exchange": 1.0296523313752218e-43,
+    "metres_per_guide_port_assumed": 1.6162551898151262e-35,
+    "kg_per_native_inertia_unit": 4.156682982148682e-08,
+    "readings": [
+      {
+        "ports": 18,
+        "native_99_low_est_high": [
+          0.9367088957708899,
+          0.9938842353919589,
+          1.0584523819144211
+        ],
+        "kg_99_low_est_high": [
+          3.893601926278141e-08,
+          4.1312616874796104e-08,
+          4.399651003318411e-08
+        ]
+      },
+      {
+        "ports": 30,
+        "native_99_low_est_high": [
+          0.8950425045045826,
+          0.9909447225551221,
+          1.109643109586784
+        ],
+        "kg_99_low_est_high": [
+          3.720407946773933e-08,
+          4.119043064494923e-08,
+          4.61243462987793e-08
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "support": "compact_1",
+      "measured_shared_hand": {
+        "exposure": 0.0625,
+        "shots_per_quadrature": 16777216,
+        "sin_count": 3005463,
+        "cos_count": 5205869,
+        "angular_frequency_per_exchange": 1.3859953948023536
+      },
+      "tagged_clock_frequency": 42.96002434,
+      "phase_in_hand_frequency_units": 30.99579154527148,
+      "thermometer_gap_99_low_est_high": [
+        41.25594712034179,
+        42.74665687034818,
+        44.32914765825857
+      ],
+      "regional_or_guide_gap": 43.033671778466655,
+      "mass_equivalents": {
+        "if_43_units_equal_the_electron_gap": {
+          "MeV_per_c_squared": 0.5113990958868448,
+          "kg": 9.116516949924125e-31,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            0.49027315553992523,
+            0.5079882978198467,
+            0.526794138101214
+          ]
+        },
+        "if_each_pi_over_6_pulse_lasts_one_Planck_time": {
+          "MeV_per_c_squared": 2.7509554878835462e+23,
+          "kg": 4.904023596343293e-07,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            2.6373132816272445e+23,
+            2.73260787300519e+23,
+            2.833769626990254e+23
+          ]
+        }
+      }
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "support": "guide_18",
+      "measured_shared_hand": {
+        "exposure": 0.0625,
+        "shots_per_quadrature": 16777216,
+        "sin_count": 3005463,
+        "cos_count": 5205869,
+        "angular_frequency_per_exchange": 1.3859953948023536
+      },
+      "tagged_clock_frequency": 16.019723941,
+      "phase_in_hand_frequency_units": 11.558280785835116,
+      "thermometer_gap_99_low_est_high": [
+        14.561575416020956,
+        15.900231026264196,
+        17.47626740317826
+      ],
+      "regional_or_guide_gap": 15.900231026264196,
+      "mass_equivalents": {
+        "if_43_units_equal_the_electron_gap": {
+          "MeV_per_c_squared": 0.18895352023603693,
+          "kg": 3.3684024548232943e-31,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            0.17304534320883744,
+            0.18895352023603693,
+            0.20768265825585913
+          ]
+        },
+        "if_each_pi_over_6_pulse_lasts_one_Planck_time": {
+          "MeV_per_c_squared": 1.0164326210761526e+23,
+          "kg": 1.8119557294928948e-07,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            9.308581895857995e+22,
+            1.0164326210761526e+23,
+            1.1171817726357765e+23
+          ]
+        }
+      }
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "support": "compact_2",
+      "measured_shared_hand": {
+        "exposure": 0.0625,
+        "shots_per_quadrature": 16777216,
+        "sin_count": 3004154,
+        "cos_count": 5207437,
+        "angular_frequency_per_exchange": 1.3764771160625904
+      },
+      "tagged_clock_frequency": 42.9506408,
+      "phase_in_hand_frequency_units": 31.203309011674826,
+      "thermometer_gap_99_low_est_high": [
+        42.08114154482642,
+        43.626790340081676,
+        45.26960835697369
+      ],
+      "regional_or_guide_gap": 42.87008618465896,
+      "mass_equivalents": {
+        "if_43_units_equal_the_electron_gap": {
+          "MeV_per_c_squared": 0.5094550943337348,
+          "kg": 9.081861974480977e-31,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            0.5000795156568296,
+            0.5184475368780086,
+            0.5379702876409492
+          ]
+        },
+        "if_each_pi_over_6_pulse_lasts_one_Planck_time": {
+          "MeV_per_c_squared": 2.740498172287968e+23,
+          "kg": 4.88538173802861e-07,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            2.6900643725007596e+23,
+            2.788870978117333e+23,
+            2.8938891894944168e+23
+          ]
+        }
+      }
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "support": "guide_30",
+      "measured_shared_hand": {
+        "exposure": 0.0625,
+        "shots_per_quadrature": 16777216,
+        "sin_count": 3004154,
+        "cos_count": 5207437,
+        "angular_frequency_per_exchange": 1.3764771160625904
+      },
+      "tagged_clock_frequency": 15.985605608,
+      "phase_in_hand_frequency_units": 11.613419083730784,
+      "thermometer_gap_99_low_est_high": [
+        14.128645067228762,
+        15.713445873190905,
+        17.645756216571257
+      ],
+      "regional_or_guide_gap": 15.713445873190905,
+      "mass_equivalents": {
+        "if_43_units_equal_the_electron_gap": {
+          "MeV_per_c_squared": 0.1867338221610387,
+          "kg": 3.328832742465194e-31,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            0.16790053032617078,
+            0.1867338221610387,
+            0.20969681187905717
+          ]
+        },
+        "if_each_pi_over_6_pulse_lasts_one_Planck_time": {
+          "MeV_per_c_squared": 1.0044922585491684e+23,
+          "kg": 1.7906700998856075e-07,
+          "independent_thermometer_99_MeV_per_c_squared": [
+            9.031828351560814e+22,
+            1.0044922585491684e+23,
+            1.1280164553869622e+23
+          ]
+        }
+      }
+    }
+  ],
+  "calibrations": {
+    "if_43_units_equal_the_electron_gap": {
+      "seconds_per_exchange": 5.5387812657289e-20,
+      "mass_unit_kg": 2.1184613288066858e-32,
+      "energy_unit_MeV": 0.01188369652767442
+    },
+    "if_each_pi_over_6_pulse_lasts_one_Planck_time": {
+      "seconds_per_exchange": 1.0296523313752218e-43,
+      "mass_unit_kg": 1.1395782404041075e-08,
+      "energy_unit_MeV": 6.392565110514412e+21
+    }
+  },
+  "SI_constants": {
+    "h_J_s": 6.62607015e-34,
+    "c_m_per_s": 299792458,
+    "joules_per_eV": 1.602176634e-19,
+    "nominal_Planck_time_s": 5.391247e-44,
+    "electron_reference_MeV": 0.51099895069
+  },
+  "scope": "Entropy and phase records come from the named Level 13 birth replicas. The clock hand is a fresh replica on the same declared exposure controller. Both SI conventions are supplied. A guide readout uses a coherent apparatus spanning the guide. The Planck-time convention refers to a pi/6 pulse."
+}

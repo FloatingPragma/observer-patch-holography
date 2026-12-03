@@ -6,7 +6,7 @@ import json
 
 import numpy as np
 
-from ...v3.engine import native_inputs, observer_journal
+from ...engine import native_inputs, observer_journal
 from . import free_meter as meter
 from .blind_localization import locate
 from .named_observer import arrivals

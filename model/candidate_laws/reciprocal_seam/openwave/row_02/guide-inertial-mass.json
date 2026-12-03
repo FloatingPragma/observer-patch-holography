@@ -1,0 +1,104 @@
+{
+  "guide_readings_sha256": "8b3826975a3541874cebcb292f336f78cdc875343f66aaafa59b6512530e2b53",
+  "level13_measured_guides": [
+    {
+      "ports": 18,
+      "minimum_angular_wave_number": 0.3490658503988659,
+      "recovered_energies_minus2_minus1_zero_plus1_plus2": [
+        16.230751037597656,
+        16.059371948242188,
+        16.0,
+        16.061569213867188,
+        16.23314666748047
+      ],
+      "registered_sector_phases_minus2_minus1_zero_plus1_plus2": [
+        -0.6981317007977318,
+        -0.3490658503988659,
+        0.0,
+        0.3490658503988659,
+        0.6981317007977318
+      ],
+      "measured_translation_phases_minus2_minus1_zero_plus1_plus2": [
+        -0.699798306,
+        -0.344806453,
+        -0.004882774,
+        0.348360498,
+        0.697763596
+      ],
+      "finite_inertial_mass_nearest_pair_interval_estimate_interval": [
+        0.9674368531298199,
+        1.0074896403301403,
+        1.0509716859870062
+      ],
+      "finite_inertial_mass_five_point_interval_estimate_interval": [
+        0.9367088957708899,
+        0.9938842353919589,
+        1.0584523819144211
+      ],
+      "required_speed_from_rest_gap_and_five_point_inertia_interval_estimate_interval": [
+        3.887982746736475,
+        4.012287920551461,
+        4.132935129435109
+      ],
+      "largest_measured_neighbor_secant_interval_estimate_interval": [
+        0.933774604166132,
+        0.9895140937407593,
+        1.0452458930503699
+      ],
+      "registered_max_group_speed_at_available_discrete_momenta": 0.984807753012208,
+      "registered_infinite_guide_inertial_mass": 1,
+      "registered_continuous_momentum_max_group_speed": 1,
+      "meter_mass_if_rest_and_speed_one": 16.0
+    },
+    {
+      "ports": 30,
+      "minimum_angular_wave_number": 0.20943951023931953,
+      "recovered_energies_minus2_minus1_zero_plus1_plus2": [
+        16.087478637695312,
+        16.022247314453125,
+        16.0,
+        16.021835327148438,
+        16.086654663085938
+      ],
+      "registered_sector_phases_minus2_minus1_zero_plus1_plus2": [
+        -0.41887902047863906,
+        -0.20943951023931953,
+        0.0,
+        0.20943951023931953,
+        0.41887902047863906
+      ],
+      "measured_translation_phases_minus2_minus1_zero_plus1_plus2": [
+        -0.41913847,
+        -0.210097812,
+        -9.1553e-05,
+        0.212304558,
+        0.423013918
+      ],
+      "finite_inertial_mass_nearest_pair_interval_estimate_interval": [
+        0.9283167749288316,
+        0.9950607961690583,
+        1.0719819222787639
+      ],
+      "finite_inertial_mass_five_point_interval_estimate_interval": [
+        0.8950425045045826,
+        0.9909447225551221,
+        1.109643109586784
+      ],
+      "required_speed_from_rest_gap_and_five_point_inertia_interval_estimate_interval": [
+        3.797242482283875,
+        4.018234487522483,
+        4.228040453162717
+      ],
+      "largest_measured_neighbor_secant_interval_estimate_interval": [
+        0.9077768829018998,
+        1.0053674181503036,
+        1.1029529300301346
+      ],
+      "registered_max_group_speed_at_available_discrete_momenta": 0.9945218953682734,
+      "registered_infinite_guide_inertial_mass": 1,
+      "registered_continuous_momentum_max_group_speed": 1,
+      "meter_mass_if_rest_and_speed_one": 16.0
+    }
+  ],
+  "units": "Dimensionless guide inertial mass is the reciprocal of the angular wave-number energy curvature. One mass unit is hbar*tau/a^2 for length a per guide port and time tau per unit of Hamiltonian exposure."
+}

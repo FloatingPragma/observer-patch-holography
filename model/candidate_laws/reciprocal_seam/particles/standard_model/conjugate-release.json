@@ -1,0 +1,1018 @@
+{
+  "birth": {
+    "component_id": 4293383343,
+    "source_offset": 1431127786,
+    "partner_offset": 1431127797,
+    "receiver_offset": 1431127787,
+    "formation_rank": 1,
+    "bond_work_half_gaps": 1,
+    "disposition": "third_in_core"
+  },
+  "bookings_station_port": {
+    "positive_colour_route": [
+      [
+        1431127786,
+        1
+      ],
+      [
+        1431127786,
+        0
+      ]
+    ],
+    "negative_lower_route": [
+      [
+        1431127786,
+        6
+      ],
+      [
+        1431127786,
+        3
+      ],
+      [
+        1431127786,
+        4
+      ],
+      [
+        1431127786,
+        5
+      ],
+      [
+        1431127786,
+        0
+      ]
+    ],
+    "minimal": [
+      [
+        1431127786,
+        3
+      ],
+      [
+        1431127786,
+        4
+      ],
+      [
+        1431127786,
+        5
+      ],
+      [
+        1431127786,
+        0
+      ],
+      [
+        1431127797,
+        3
+      ],
+      [
+        1431127797,
+        2
+      ],
+      [
+        1431127797,
+        4
+      ],
+      [
+        1431127797,
+        5
+      ]
+    ],
+    "guarded": [
+      [
+        1431127786,
+        6
+      ],
+      [
+        1431127786,
+        3
+      ],
+      [
+        1431127786,
+        4
+      ],
+      [
+        1431127786,
+        5
+      ],
+      [
+        1431127786,
+        0
+      ],
+      [
+        1431127797,
+        3
+      ],
+      [
+        1431127797,
+        2
+      ],
+      [
+        1431127797,
+        4
+      ],
+      [
+        1431127797,
+        5
+      ],
+      [
+        1431127797,
+        0
+      ]
+    ]
+  },
+  "held_filling_receipt_sha256": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
+  "seed": 2026120304,
+  "exchange_clock_times": [
+    1,
+    512,
+    4096
+  ],
+  "guides": {
+    "minimal": {
+      "positive_three_colours_and_upper": {
+        "sector_dimension": 280,
+        "loading_guide_means": [
+          10.0,
+          10.5
+        ],
+        "source_calorimeter": {
+          "attempts_per_bond_per_meter": 262144,
+          "accepted_contrast_and_odd_by_bond": [
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ]
+          ],
+          "contrast_and_odd_counts": [
+            [
+              0,
+              262144
+            ],
+            [
+              0,
+              131379
+            ],
+            [
+              0,
+              130857
+            ],
+            [
+              262144,
+              130795
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "energy_estimate": 10.499294281,
+          "joint_99_radius": 0.0099249034538
+        },
+        "source_vacancy_reference_energy": 0,
+        "complete_arrivals_with_held_gateway": 0,
+        "complete_arrivals_with_empty_source": 0,
+        "flight": [
+          {
+            "clock_exposure": 1,
+            "complete_remote_probability": 5.6693538083e-34,
+            "exact_remote_target_probability": 5.6693538083e-34,
+            "complete_probability_error_budget": 4.7669410573e-23,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                274107724753
+              ],
+              [
+                770155910,
+                14172
+              ],
+              [
+                12109,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "complete_target_on_one_trial": 0
+          },
+          {
+            "clock_exposure": 512,
+            "complete_remote_probability": 1.7821423572e-18,
+            "exact_remote_target_probability": 1.7821423572e-18,
+            "complete_probability_error_budget": 1.2521757512e-18,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                274327085963
+              ],
+              [
+                549442597,
+                192400
+              ],
+              [
+                1183192,
+                0
+              ],
+              [
+                2792,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "complete_target_on_one_trial": 0
+          },
+          {
+            "clock_exposure": 4096,
+            "complete_remote_probability": 6.8299005763e-16,
+            "exact_remote_target_probability": 6.8299005763e-16,
+            "complete_probability_error_budget": 1.7825117016e-16,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                274417802762
+              ],
+              [
+                457135469,
+                224683
+              ],
+              [
+                2732097,
+                2
+              ],
+              [
+                11931,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "complete_target_on_one_trial": 0
+          }
+        ],
+        "twice_H_first_target_order": 16,
+        "target_coefficients_by_weak_site": {
+          "7": 0,
+          "6": 24024,
+          "5": 0,
+          "4": 0
+        }
+      },
+      "negative_one_lower": {
+        "sector_dimension": 8,
+        "loading_guide_means": [
+          0,
+          8.5,
+          17.0,
+          17.0,
+          17.0
+        ],
+        "source_calorimeter": {
+          "attempts_per_bond_per_meter": 262144,
+          "accepted_contrast_and_odd_by_bond": [
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ]
+          ],
+          "contrast_and_odd_counts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              262144,
+              131149
+            ],
+            [
+              262144,
+              131260
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "energy_estimate": 17.001010895,
+          "joint_99_radius": 0.0099249034538
+        },
+        "source_vacancy_reference_energy": 0,
+        "complete_arrivals_with_held_gateway": 0,
+        "complete_arrivals_with_empty_source": 0,
+        "flight": [
+          {
+            "clock_exposure": 1,
+            "complete_remote_probability": 0.20723708529,
+            "exact_remote_target_probability": 0.19364601946,
+            "complete_probability_error_budget": 4.58864715e-12,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                217913086060
+              ],
+              [
+                0,
+                56964820884
+              ]
+            ],
+            "complete_target_on_one_trial": 53228935191
+          },
+          {
+            "clock_exposure": 512,
+            "complete_remote_probability": 0.53845968432,
+            "exact_remote_target_probability": 0.19708888966,
+            "complete_probability_error_budget": 3.4480269718e-11,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                126867215706
+              ],
+              [
+                0,
+                148010691238
+              ]
+            ],
+            "complete_target_on_one_trial": 54175151725
+          },
+          {
+            "clock_exposure": 4096,
+            "complete_remote_probability": 0.75817190614,
+            "exact_remote_target_probability": 0.45573356513,
+            "complete_probability_error_budget": 2.6631933922e-10,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                66473611677
+              ],
+              [
+                0,
+                208404295267
+              ]
+            ],
+            "complete_target_on_one_trial": 125270782156
+          }
+        ]
+      }
+    },
+    "guarded": {
+      "positive_three_colours_and_upper": {
+        "sector_dimension": 840,
+        "loading_guide_means": [
+          18.5,
+          19.0
+        ],
+        "source_calorimeter": {
+          "attempts_per_bond_per_meter": 262144,
+          "accepted_contrast_and_odd_by_bond": [
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ]
+          ],
+          "contrast_and_odd_counts": [
+            [
+              262144,
+              131273
+            ],
+            [
+              0,
+              262144
+            ],
+            [
+              0,
+              131354
+            ],
+            [
+              0,
+              131052
+            ],
+            [
+              262144,
+              130800
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "energy_estimate": 19.000728607,
+          "joint_99_radius": 0.011253782711
+        },
+        "source_vacancy_reference_energy": 0,
+        "complete_arrivals_with_held_gateway": 0,
+        "complete_arrivals_with_empty_source": 0,
+        "flight": [
+          {
+            "clock_exposure": 1,
+            "complete_remote_probability": 9.5418196851e-31,
+            "exact_remote_target_probability": 9.3712139975e-31,
+            "complete_probability_error_budget": 3.8195995035e-22,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                1692885768,
+                272414381436
+              ],
+              [
+                770625072,
+                2494
+              ],
+              [
+                12174,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "complete_target_on_one_trial": 0
+          },
+          {
+            "clock_exposure": 512,
+            "complete_remote_probability": 4.9331700704e-10,
+            "exact_remote_target_probability": 4.9117795416e-10,
+            "complete_probability_error_budget": 4.3267433949e-14,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                2110169348,
+                271944256290
+              ],
+              [
+                799412902,
+                665675
+              ],
+              [
+                22778675,
+                330
+              ],
+              [
+                623486,
+                93
+              ],
+              [
+                1,
+                144
+              ]
+            ],
+            "complete_target_on_one_trial": 144,
+            "independent_pade_complete_probability": 4.933170053e-10
+          },
+          {
+            "clock_exposure": 4096,
+            "complete_remote_probability": 1.1352077965e-09,
+            "exact_remote_target_probability": 1.1302941573e-09,
+            "complete_probability_error_budget": 5.1679034451e-13,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                1204376123,
+                272760305436
+              ],
+              [
+                898078205,
+                808149
+              ],
+              [
+                12939314,
+                917
+              ],
+              [
+                1398304,
+                175
+              ],
+              [
+                0,
+                321
+              ]
+            ],
+            "complete_target_on_one_trial": 321,
+            "charge_after_complete_remote_herald": {
+              "attempts_per_word": 17592186044416,
+              "accepted_by_word": [
+                20056,
+                19796,
+                20103,
+                19943,
+                20050,
+                20075,
+                19795,
+                20024,
+                19996,
+                20108,
+                20167,
+                20021
+              ],
+              "bright_by_word": [
+                10999,
+                10546,
+                10645,
+                10275,
+                10497,
+                10089,
+                11246,
+                10581,
+                10363,
+                11287,
+                10177,
+                10865
+              ],
+              "Q_over_e": 1.0376776099,
+              "joint_99_radius": 0.11306947472
+            },
+            "post_target_calorimeter": {
+              "attempts_per_bond_per_meter": 17592186044416,
+              "accepted_contrast_and_odd_by_bond": [
+                [
+                  20081,
+                  19855
+                ],
+                [
+                  19956,
+                  20019
+                ],
+                [
+                  19667,
+                  19904
+                ],
+                [
+                  19833,
+                  20063
+                ],
+                [
+                  20023,
+                  20167
+                ],
+                [
+                  20079,
+                  20141
+                ],
+                [
+                  19918,
+                  19673
+                ],
+                [
+                  19754,
+                  19633
+                ],
+                [
+                  19841,
+                  20232
+                ]
+              ],
+              "contrast_and_odd_counts": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  20023,
+                  10022
+                ],
+                [
+                  0,
+                  19150
+                ],
+                [
+                  0,
+                  10560
+                ],
+                [
+                  0,
+                  19240
+                ],
+                [
+                  19841,
+                  10213
+                ]
+              ],
+              "energy_estimate": 19.469300705,
+              "joint_99_radius": 0.040780609518
+            },
+            "post_target_exact_mean": 19.467584557,
+            "random_colour_pair_odd_after_complete_herald": [
+              19879,
+              19879
+            ],
+            "independent_pade_complete_probability": 1.1352078193e-09
+          }
+        ],
+        "twice_H_first_target_order": 16,
+        "target_coefficients_by_weak_site": {
+          "8": 0,
+          "7": 24024,
+          "6": 0,
+          "5": 0
+        }
+      },
+      "negative_one_lower": {
+        "sector_dimension": 10,
+        "loading_guide_means": [
+          8.5,
+          17.0,
+          17.0,
+          17.0,
+          17.0
+        ],
+        "source_calorimeter": {
+          "attempts_per_bond_per_meter": 262144,
+          "accepted_contrast_and_odd_by_bond": [
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ],
+            [
+              262144,
+              262144
+            ]
+          ],
+          "contrast_and_odd_counts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              262144,
+              131131
+            ],
+            [
+              262144,
+              131048
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "energy_estimate": 17.000133514,
+          "joint_99_radius": 0.011253782711
+        },
+        "source_vacancy_reference_energy": 0,
+        "complete_arrivals_with_held_gateway": 0,
+        "complete_arrivals_with_empty_source": 0,
+        "flight": [
+          {
+            "clock_exposure": 1,
+            "complete_remote_probability": 0.20723624806,
+            "exact_remote_target_probability": 0.193644514,
+            "complete_probability_error_budget": 4.5729444301e-12,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                217913352702
+              ],
+              [
+                0,
+                56964554242
+              ]
+            ],
+            "complete_target_on_one_trial": 53228492133
+          },
+          {
+            "clock_exposure": 512,
+            "complete_remote_probability": 0.6485525654,
+            "exact_remote_target_probability": 0.1233153785,
+            "complete_probability_error_budget": 2.4871047949e-11,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                96604964761
+              ],
+              [
+                0,
+                178272942183
+              ]
+            ],
+            "complete_target_on_one_trial": 33896916446
+          },
+          {
+            "clock_exposure": 4096,
+            "complete_remote_probability": 0.52084335116,
+            "exact_remote_target_probability": 0.15580987957,
+            "complete_probability_error_budget": 1.2776413077e-10,
+            "starts": 274877906944,
+            "by_remote_occupancy_noncontiguous_then_contiguous": [
+              [
+                0,
+                131709663953
+              ],
+              [
+                0,
+                143168242991
+              ]
+            ],
+            "complete_target_on_one_trial": 42828624991,
+            "charge_after_complete_remote_herald": {
+              "attempts_per_word": 17592186044416,
+              "accepted_by_word": [
+                9162771379565,
+                9162772261418,
+                9162775209132,
+                9162771915962,
+                9162772328387,
+                9162772612828,
+                9162772945926,
+                9162772540190,
+                9162777637655,
+                9162771710625,
+                9162772056477,
+                9162771830336
+              ],
+              "bright_by_word": [
+                2833895852880,
+                3436039709003,
+                3436042788908,
+                4038181579841,
+                3436038824209,
+                4410326473315,
+                2461749503812,
+                3436041094251,
+                4038185487407,
+                2461749609228,
+                4410328479266,
+                2833894923364
+              ],
+              "Q_over_e": -0.99999956918,
+              "joint_99_radius": 1.3204969964e-06
+            },
+            "post_target_calorimeter": {
+              "attempts_per_bond_per_meter": 17592186044416,
+              "accepted_contrast_and_odd_by_bond": [
+                [
+                  2741035695000,
+                  2741034554708
+                ],
+                [
+                  2741036571729,
+                  2741034641386
+                ],
+                [
+                  2741036288744,
+                  2741035496509
+                ],
+                [
+                  2741035113048,
+                  2741034653510
+                ],
+                [
+                  2741035524576,
+                  2741036056456
+                ],
+                [
+                  2741036707619,
+                  2741038363538
+                ],
+                [
+                  2741035316693,
+                  2741036143448
+                ],
+                [
+                  2741035539809,
+                  2741036872477
+                ],
+                [
+                  2741033466444,
+                  2741034775321
+                ]
+              ],
+              "contrast_and_odd_counts": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2741035524576,
+                  1370518085237
+                ],
+                [
+                  2741036707619,
+                  1370519100951
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "energy_estimate": 16.999999991,
+              "joint_99_radius": 3.4802555782e-06
+            },
+            "post_target_exact_mean": 17.0
+          }
+        ]
+      }
+    }
+  }
+}

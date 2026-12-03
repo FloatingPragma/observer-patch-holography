@@ -1,0 +1,131 @@
+{
+  "fixture": 4293383343,
+  "receiver": [
+    1431127787,
+    1
+  ],
+  "chamber": 1431127699,
+  "parked_port": 0,
+  "input_sha256": {
+    "birth-vacancy-recoil.json": "603ecce8885befcc205477cd68a28957db7790b53cf14a0d2a489620b4c3092a",
+    "birth-zero-exchange.json": "f06370d08cec00c41c31f4b0e6ddca05603443782bd5c867d925f668a6226af2",
+    "compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413"
+  },
+  "preparation": "Simulated matched copies conditional on custody of the original received stock. The opening mask, splitters, phased analyzers and independently prepared full-cell hand are experimental controls.",
+  "shots_per_terminal_quadrature": 262144,
+  "seed": 2026120217,
+  "probability_halfwidth": 0.003952048203910883,
+  "coverage": "99% simultaneous Hoeffding across 18 independently sampled click banks on the declared phase branch.",
+  "stock_clock": {
+    "active_bond": {
+      "panels": [
+        {
+          "exposure": 0.0,
+          "yes_XY": [
+            262144,
+            131351
+          ]
+        },
+        {
+          "exposure": 0.125,
+          "yes_XY": [
+            202020,
+            241333
+          ]
+        },
+        {
+          "exposure": 0.1875,
+          "yes_XY": [
+            140035,
+            261806
+          ]
+        }
+      ],
+      "rate_interval_per_exposure": [
+        7.952871550906608,
+        8.0721352019877
+      ],
+      "exact_rate_per_exposure": 8,
+      "active_ports": [
+        1,
+        5
+      ],
+      "phase_rate_per_hand_rate_interval": [
+        5.465917944772927,
+        6.0425016156894475
+      ],
+      "exact_phase_rate_per_hand_rate": 5.788854381999832
+    },
+    "active_triangle": {
+      "panels": [
+        {
+          "exposure": 0.0,
+          "yes_XY": [
+            262144,
+            130585
+          ]
+        },
+        {
+          "exposure": 0.125,
+          "yes_XY": [
+            76099,
+            250114
+          ]
+        },
+        {
+          "exposure": 0.1875,
+          "yes_XY": [
+            1318,
+            149284
+          ]
+        }
+      ],
+      "rate_interval_per_exposure": [
+        15.951805078828514,
+        16.071082403598535
+      ],
+      "exact_rate_per_exposure": 16,
+      "active_ports": [
+        1,
+        5,
+        9
+      ],
+      "phase_rate_per_hand_rate_interval": [
+        10.963493761187316,
+        12.030217403408944
+      ],
+      "exact_phase_rate_per_hand_rate": 11.577708763999665
+    }
+  },
+  "calibrating_hand": {
+    "panels": [
+      {
+        "exposure": 0.0,
+        "yes_XY": [
+          262144,
+          130603
+        ]
+      },
+      {
+        "exposure": 0.125,
+        "yes_XY": [
+          260160,
+          153808
+        ]
+      },
+      {
+        "exposure": 0.1875,
+        "yes_XY": [
+          257827,
+          165015
+        ]
+      }
+    ],
+    "rate_interval_per_exposure": [
+      1.3358929323292654,
+      1.4549928541301946
+    ],
+    "exact_rate_per_exposure": 1.381966011250105
+  },
+  "interpretation": "The beat against a parked stock changes with active contacts. A common one-stock energy cancels in this equal-exposure interferometer. A change to a total energy per stock would change the earlier occupied versus literal empty total-energy prediction. The earlier work instrument measures the declared seam generator. The experiment supplies no unequal proper-time reading or ambient vacuum-referred frequency of the original free defect in a decoded bulk frame."
+}

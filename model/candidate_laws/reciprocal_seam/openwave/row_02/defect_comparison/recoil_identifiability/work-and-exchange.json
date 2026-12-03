@@ -1,0 +1,534 @@
+{
+  "board": "l202",
+  "component": 4293383343,
+  "catalogue_database_sha256": "bbb185a7f505f5f80dd405e4c6b739e26a561f613df157f9d63a902d3e2bcd83",
+  "site_gap_per_strict_formation": 1,
+  "source_port": 0,
+  "partner_port": 3,
+  "original_catalogue": {
+    "footprint": {
+      "shape": "branched_component",
+      "edges": 3,
+      "positive_marked_seams": 2,
+      "site_work_gaps": 3,
+      "bond_work_half_gaps": 4
+    },
+    "seams": [
+      {
+        "first_offset": 1431127781,
+        "second_offset": 1431127789,
+        "formation_rank": 13,
+        "bond_work_half_gaps": 1
+      },
+      {
+        "first_offset": 1431127786,
+        "second_offset": 1431127797,
+        "formation_rank": 1,
+        "bond_work_half_gaps": 1
+      },
+      {
+        "first_offset": 1431127802,
+        "second_offset": 1431127805,
+        "formation_rank": 6,
+        "bond_work_half_gaps": 2
+      }
+    ],
+    "selected_formation": {
+      "component_id": 4293383343,
+      "source_offset": 1431127786,
+      "partner_offset": 1431127797,
+      "receiver_offset": 1431127787,
+      "formation_rank": 1,
+      "bond_work_half_gaps": 1,
+      "disposition": "third_in_core"
+    },
+    "delivery": {
+      "source_offset": 1431127786,
+      "partner_offset": 1431127797,
+      "receiver_offset": 1431127787,
+      "chart": 30,
+      "trial": 50,
+      "incoming_byte": 18
+    }
+  },
+  "material_exchange_energy": [
+    {
+      "id": "l202-4293383343-birth-3-open-birth-singlet-4",
+      "digest": "cab5cd8a33efdf759fa6ca663419092e608f4289bf8ca0a8d01eb188452b1c55",
+      "prep": "singlet",
+      "gate": "open",
+      "radius": 3,
+      "stations": 19,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8201,
+        8183
+      ],
+      "singlet_clicks": 16384,
+      "matching_counts": [
+        11513,
+        7968,
+        7217,
+        8546,
+        8670,
+        4507,
+        8873
+      ],
+      "exchange_gaps": 3.49694824,
+      "interval": [
+        3.45439535,
+        3.53950113
+      ],
+      "finite_prediction": 3.5
+    },
+    {
+      "id": "l202-4293383343-birth-5-open-birth-singlet-4",
+      "digest": "aa13360f3971d3b7049f5e3057fa4f4b66c9f6e39974d963d71b724369da132c",
+      "prep": "singlet",
+      "gate": "open",
+      "radius": 5,
+      "stations": 46,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8149,
+        8235
+      ],
+      "singlet_clicks": 16384,
+      "matching_counts": [
+        11530,
+        7976,
+        7252,
+        8669,
+        8713,
+        4533,
+        8839
+      ],
+      "exchange_gaps": 3.51025391,
+      "interval": [
+        3.46770102,
+        3.55280679
+      ],
+      "finite_prediction": 3.5
+    },
+    {
+      "id": "l202-4293383343-birth-5-external-cut-birth-singlet-4",
+      "digest": "7f6bbafeca87ccf82de97f4e81f6e6e4a1c1dc82310fb4477c6af38b0c5939fe",
+      "prep": "singlet",
+      "gate": "external-cut",
+      "radius": 5,
+      "stations": 46,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8298,
+        8086
+      ],
+      "singlet_clicks": 16384,
+      "matching_counts": [
+        8895,
+        6004,
+        5650,
+        6813,
+        6793,
+        990,
+        5897
+      ],
+      "exchange_gaps": 2.50500488,
+      "interval": [
+        2.462452,
+        2.54755777
+      ],
+      "finite_prediction": 2.5
+    },
+    {
+      "id": "l202-4293383343-birth-3-open-birth-marked-4",
+      "digest": "5e66250b964b3238e0c1a15cc74aa9eab09fd87f61c0b355a65118858dc94e71",
+      "prep": "marked",
+      "gate": "open",
+      "radius": 3,
+      "stations": 19,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8201,
+        8183
+      ],
+      "singlet_clicks": 8276,
+      "matching_counts": [
+        10162,
+        6850,
+        6474,
+        7713,
+        7668,
+        2751,
+        7297
+      ],
+      "exchange_gaps": 2.98553467,
+      "interval": [
+        2.94298178,
+        3.02808756
+      ],
+      "finite_prediction": 3
+    },
+    {
+      "id": "l202-4293383343-birth-5-open-birth-marked-4",
+      "digest": "c5202af1719763e6cfe0f62842a6c83873508666907fd33051f5f234d36ee708",
+      "prep": "marked",
+      "gate": "open",
+      "radius": 5,
+      "stations": 46,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8149,
+        8235
+      ],
+      "singlet_clicks": 8197,
+      "matching_counts": [
+        10183,
+        6924,
+        6511,
+        7705,
+        7727,
+        2731,
+        7304
+      ],
+      "exchange_gaps": 2.99591064,
+      "interval": [
+        2.95335776,
+        3.03846353
+      ],
+      "finite_prediction": 3
+    },
+    {
+      "id": "l202-4293383343-birth-5-external-cut-birth-marked-4",
+      "digest": "91cf6d90450c6fb08390a44a47f91220ee4b67fe561e3974385404414da16d3d",
+      "prep": "marked",
+      "gate": "external-cut",
+      "radius": 5,
+      "stations": 46,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8298,
+        8086
+      ],
+      "singlet_clicks": 8171,
+      "matching_counts": [
+        8802,
+        5949,
+        5797,
+        6931,
+        6747,
+        991,
+        5874
+      ],
+      "exchange_gaps": 2.50799561,
+      "interval": [
+        2.46544272,
+        2.55054849
+      ],
+      "finite_prediction": 2.5
+    },
+    {
+      "id": "l202-4293383343-birth-3-open-birth-symmetric-4",
+      "digest": "d301c0f8d999543d0c37cc9e6328c9e11d93f068c0f1746e7fad0b388c5974b4",
+      "prep": "symmetric",
+      "gate": "open",
+      "radius": 3,
+      "stations": 19,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8201,
+        8183
+      ],
+      "singlet_clicks": 0,
+      "matching_counts": [
+        8821,
+        6053,
+        5698,
+        6731,
+        6818,
+        951,
+        5843
+      ],
+      "exchange_gaps": 2.49725342,
+      "interval": [
+        2.45470053,
+        2.53980631
+      ],
+      "finite_prediction": 2.5
+    },
+    {
+      "id": "l202-4293383343-birth-5-open-birth-symmetric-4",
+      "digest": "fc3706d3650e36c5e662094132a247568cf43c7c53edd005d5adb76975b35a32",
+      "prep": "symmetric",
+      "gate": "open",
+      "radius": 5,
+      "stations": 46,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8149,
+        8235
+      ],
+      "singlet_clicks": 0,
+      "matching_counts": [
+        8935,
+        5793,
+        5804,
+        6672,
+        6734,
+        975,
+        5863
+      ],
+      "exchange_gaps": 2.48876953,
+      "interval": [
+        2.44621664,
+        2.53132242
+      ],
+      "finite_prediction": 2.5
+    },
+    {
+      "id": "l202-4293383343-birth-5-external-cut-birth-symmetric-4",
+      "digest": "2c0dbf05cfb27ebaef0520678a5ba3c3754c75ee61654bc1fc806b11e4b27808",
+      "prep": "symmetric",
+      "gate": "external-cut",
+      "radius": 5,
+      "stations": 46,
+      "exposures": 4,
+      "shots": 16384,
+      "initial_mouth_hits": [
+        8298,
+        8086
+      ],
+      "singlet_clicks": 0,
+      "matching_counts": [
+        8976,
+        5897,
+        5690,
+        6802,
+        6911,
+        963,
+        5915
+      ],
+      "exchange_gaps": 2.51184082,
+      "interval": [
+        2.46928793,
+        2.55439371
+      ],
+      "finite_prediction": 2.5
+    }
+  ],
+  "opposed_phase_kicks": [
+    {
+      "id": "l202-4293383343-birth-kick-singlet-open-0.4-0.25",
+      "digest": "f8a6f073db592de5cbaaa22737afdf70494b502014ada12c66606d9c573d5167",
+      "prep": "singlet",
+      "radius": 3,
+      "dwell": 0.25,
+      "shots_per_register": 131072,
+      "arms": [
+        {
+          "applied_phase": -0.4,
+          "reference_cosine": 125960,
+          "reference_sine": 40269,
+          "phase": -0.39606428,
+          "phase_error": 0.01542231,
+          "positive_current_clicks": 91013,
+          "current": 0.19437408,
+          "neutral_current_clicks": 0,
+          "forming_exchange_clicks": 125821,
+          "receiver_cell_clicks": 71349
+        },
+        {
+          "applied_phase": 0.4,
+          "reference_cosine": 125726,
+          "reference_sine": 90948,
+          "phase": 0.39949356,
+          "phase_error": 0.01545998,
+          "positive_current_clicks": 39843,
+          "current": -0.19602203,
+          "neutral_current_clicks": 0,
+          "forming_exchange_clicks": 125872,
+          "receiver_cell_clicks": 59140
+        }
+      ],
+      "phase_difference": 0.79555784,
+      "current_difference": -0.39039611,
+      "current_difference_interval": [
+        -0.40129393,
+        -0.37949829
+      ],
+      "differential_phase_per_current": -2.03782215,
+      "response_interval": [
+        -2.17771769,
+        -1.90552482
+      ],
+      "later_receiver_difference": -0.09314728,
+      "later_receiver_interval": [
+        -0.1040451,
+        -0.08224945
+      ],
+      "exact_current_difference": -0.38941834,
+      "physical_impulse": null,
+      "archived_particle_rest_mass": null
+    },
+    {
+      "id": "l202-4293383343-birth-kick-marked-open-0.4-0.25",
+      "digest": "1596a333533bbef3c247d0006f32484eeb2f3733173b7d5872973ab98836094a",
+      "prep": "marked",
+      "radius": 3,
+      "dwell": 0.25,
+      "shots_per_register": 131072,
+      "arms": [
+        {
+          "applied_phase": -0.4,
+          "reference_cosine": 125973,
+          "reference_sine": 39831,
+          "phase": -0.40214075,
+          "phase_error": 0.01537953,
+          "positive_current_clicks": 65738,
+          "current": 0.00154114,
+          "neutral_current_clicks": 0,
+          "forming_exchange_clicks": 65525,
+          "receiver_cell_clicks": 65487
+        },
+        {
+          "applied_phase": 0.4,
+          "reference_cosine": 125902,
+          "reference_sine": 90919,
+          "phase": 0.39804023,
+          "phase_error": 0.01542435,
+          "positive_current_clicks": 65376,
+          "current": -0.0012207,
+          "neutral_current_clicks": 0,
+          "forming_exchange_clicks": 65175,
+          "receiver_cell_clicks": 65751
+        }
+      ],
+      "phase_difference": 0.80018098,
+      "current_difference": -0.00276184,
+      "current_difference_interval": [
+        -0.01365966,
+        0.00813598
+      ],
+      "differential_phase_per_current": null,
+      "response_interval": null,
+      "later_receiver_difference": 0.00201416,
+      "later_receiver_interval": [
+        -0.00888366,
+        0.01291198
+      ],
+      "exact_current_difference": 0,
+      "physical_impulse": null,
+      "archived_particle_rest_mass": null
+    },
+    {
+      "id": "l202-4293383343-birth-kick-symmetric-open-0.4-0.25",
+      "digest": "9cc06907deb5893ec3f7a05343406c5c2be0713f4fc9798e8bb6fa8a0fac0ae1",
+      "prep": "symmetric",
+      "radius": 3,
+      "dwell": 0.25,
+      "shots_per_register": 131072,
+      "arms": [
+        {
+          "applied_phase": -0.4,
+          "reference_cosine": 125866,
+          "reference_sine": 39901,
+          "phase": -0.40179694,
+          "phase_error": 0.01540906,
+          "positive_current_clicks": 40008,
+          "current": -0.19476318,
+          "neutral_current_clicks": 0,
+          "forming_exchange_clicks": 5087,
+          "receiver_cell_clicks": 59789
+        },
+        {
+          "applied_phase": 0.4,
+          "reference_cosine": 125944,
+          "reference_sine": 91286,
+          "phase": 0.4029442,
+          "phase_error": 0.01538165,
+          "positive_current_clicks": 91064,
+          "current": 0.19476318,
+          "neutral_current_clicks": 0,
+          "forming_exchange_clicks": 5212,
+          "receiver_cell_clicks": 72076
+        }
+      ],
+      "phase_difference": 0.80474114,
+      "current_difference": 0.38952636,
+      "current_difference_interval": [
+        0.37862854,
+        0.40042418
+      ],
+      "differential_phase_per_current": 2.06594783,
+      "response_interval": [
+        1.93282639,
+        2.20673238
+      ],
+      "later_receiver_difference": 0.09374237,
+      "later_receiver_interval": [
+        0.08284455,
+        0.10464019
+      ],
+      "exact_current_difference": 0.38941834,
+      "physical_impulse": null,
+      "archived_particle_rest_mass": null
+    }
+  ],
+  "local_singlet_test": [
+    {
+      "prep": "singlet",
+      "source_singlet_click_fraction": 1,
+      "singlet_fraction_interval": [
+        0.9860279278375329,
+        1
+      ],
+      "predicted_exchange_gap_interval": [
+        3.486027927837533,
+        3.5
+      ],
+      "predicted_current_interval": [
+        -0.3894183423086505,
+        -0.37853637994840095
+      ]
+    },
+    {
+      "prep": "marked",
+      "source_singlet_click_fraction": 0.505126953125,
+      "singlet_fraction_interval": [
+        0.4911548809625329,
+        0.5190990252874671
+      ],
+      "predicted_exchange_gap_interval": [
+        2.991154880962533,
+        3.019099025287467
+      ],
+      "predicted_current_interval": [
+        -0.014875021534312869,
+        0.006888903186186247
+      ]
+    },
+    {
+      "prep": "symmetric",
+      "source_singlet_click_fraction": 0,
+      "singlet_fraction_interval": [
+        0,
+        0.013972072162467099
+      ],
+      "predicted_exchange_gap_interval": [
+        2.5,
+        2.513972072162467
+      ],
+      "predicted_current_interval": [
+        0.37853637994840095,
+        0.3894183423086505
+      ]
+    }
+  ]
+}

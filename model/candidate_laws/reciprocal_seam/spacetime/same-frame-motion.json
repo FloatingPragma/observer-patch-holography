@@ -1,0 +1,936 @@
+{
+  "schema": "reciprocal-seam-v3.same-frame-motion.v1",
+  "scope": "Certified Level 202 wiring and original records, then a separately commissioned one-stock exchange launch and local projective detectors with simulated exposure times. No reconstructed volume coordinates, proper time, or inertial frame are assumed.",
+  "archive_audit": {
+    "footprint": 4293383343,
+    "raw_inputs_sha256": {
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "ports.u8": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9"
+    },
+    "certified_cells": 46,
+    "certified_native_gateways": 57,
+    "reciprocally_enrolled_gateways": 51,
+    "formed_pair_source_partner_and_slots": [
+      1431127786,
+      1431127797,
+      0,
+      2
+    ],
+    "third_recipient_slots": [
+      1431127787,
+      1,
+      1
+    ],
+    "original_formed_pair_and_booked_recipient": [
+      {
+        "station": 1431127786,
+        "terminal_kind_byte": 1,
+        "terminal_witness_slot": 1,
+        "clock_reading_bits": 2,
+        "booked_outbound_and_return_exposure": [
+          98,
+          182
+        ],
+        "copy_bytes_by_inbound_gateway_slot": [
+          null,
+          null,
+          null
+        ],
+        "untouched_partner_axis_and_bits": [
+          null,
+          null
+        ]
+      },
+      {
+        "station": 1431127797,
+        "terminal_kind_byte": 3,
+        "terminal_witness_slot": 1,
+        "clock_reading_bits": null,
+        "booked_outbound_and_return_exposure": null,
+        "copy_bytes_by_inbound_gateway_slot": [
+          null,
+          null,
+          null
+        ],
+        "untouched_partner_axis_and_bits": [
+          1,
+          3
+        ]
+      },
+      {
+        "station": 1431127787,
+        "terminal_kind_byte": 7,
+        "terminal_witness_slot": 2,
+        "clock_reading_bits": null,
+        "booked_outbound_and_return_exposure": null,
+        "copy_bytes_by_inbound_gateway_slot": [
+          null,
+          18,
+          null
+        ],
+        "untouched_partner_axis_and_bits": [
+          null,
+          null
+        ]
+      }
+    ],
+    "candidate_detectors": [
+      {
+        "station": 1431127805,
+        "terminal_kind_byte": 3,
+        "terminal_witness_slot": 1,
+        "clock_reading_bits": null,
+        "booked_outbound_and_return_exposure": null,
+        "copy_bytes_by_inbound_gateway_slot": [
+          null,
+          null,
+          null
+        ],
+        "untouched_partner_axis_and_bits": [
+          null,
+          null
+        ]
+      },
+      {
+        "station": 1431127802,
+        "terminal_kind_byte": 7,
+        "terminal_witness_slot": 1,
+        "clock_reading_bits": null,
+        "booked_outbound_and_return_exposure": null,
+        "copy_bytes_by_inbound_gateway_slot": [
+          null,
+          null,
+          null
+        ],
+        "untouched_partner_axis_and_bits": [
+          null,
+          null
+        ]
+      },
+      {
+        "station": 1431127797,
+        "terminal_kind_byte": 3,
+        "terminal_witness_slot": 1,
+        "clock_reading_bits": null,
+        "booked_outbound_and_return_exposure": null,
+        "copy_bytes_by_inbound_gateway_slot": [
+          null,
+          null,
+          null
+        ],
+        "untouched_partner_axis_and_bits": [
+          1,
+          3
+        ]
+      }
+    ],
+    "second_clocked_detection_of_this_excitation": null
+  },
+  "detector_A_then_alternative_B_stations": [
+    1431127805,
+    1431127802,
+    1431127797
+  ],
+  "ordered_guide_stations_ports_gateway_slots": [
+    [
+      1431127789,
+      1,
+      2
+    ],
+    [
+      1431127789,
+      0,
+      null
+    ],
+    [
+      1431127789,
+      5,
+      null
+    ],
+    [
+      1431127789,
+      11,
+      null
+    ],
+    [
+      1431127789,
+      10,
+      0
+    ],
+    [
+      1431127786,
+      8,
+      2
+    ],
+    [
+      1431127786,
+      1,
+      null
+    ],
+    [
+      1431127786,
+      5,
+      null
+    ],
+    [
+      1431127786,
+      11,
+      null
+    ],
+    [
+      1431127786,
+      0,
+      0
+    ],
+    [
+      1431127797,
+      3,
+      2
+    ],
+    [
+      1431127797,
+      2,
+      null
+    ],
+    [
+      1431127797,
+      4,
+      null
+    ],
+    [
+      1431127797,
+      5,
+      null
+    ],
+    [
+      1431127797,
+      1,
+      0
+    ],
+    [
+      1431127805,
+      2,
+      2
+    ],
+    [
+      1431127805,
+      3,
+      null
+    ],
+    [
+      1431127805,
+      4,
+      null
+    ],
+    [
+      1431127805,
+      9,
+      null
+    ],
+    [
+      1431127805,
+      8,
+      0
+    ],
+    [
+      1431127802,
+      10,
+      2
+    ],
+    [
+      1431127802,
+      0,
+      null
+    ],
+    [
+      1431127802,
+      1,
+      1
+    ],
+    [
+      1431127802,
+      8,
+      null
+    ],
+    [
+      1431127802,
+      3,
+      0
+    ],
+    [
+      1431127781,
+      0,
+      2
+    ],
+    [
+      1431127781,
+      1,
+      null
+    ],
+    [
+      1431127781,
+      5,
+      null
+    ],
+    [
+      1431127781,
+      4,
+      null
+    ],
+    [
+      1431127781,
+      2,
+      0
+    ]
+  ],
+  "fixture_inputs_sha256": {
+    "compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+    "colour-routes.json": "27e0be495d0a889398fd740d5c5cf228dbf723b18070ceda8d9701b7f765b0e4"
+  },
+  "birth_herald_probability_with_archived_enrollment": 0.015477464622958055,
+  "joint_detectors_by_graph": {
+    "held_guide": {
+      "material_ports": 30,
+      "arms": {
+        "zero_phase": {
+          "A_exposure": 1,
+          "A_yes_probability": 0.49697590227148214,
+          "A_fine_head_probabilities_in_two_bases": [
+            [
+              0.17813416981,
+              0.15045851248,
+              0.103984546662,
+              0.052441317863,
+              0.011957355457
+            ],
+            [
+              0.328008900667,
+              0.000583781623,
+              0.103984546662,
+              0.052441317863,
+              0.011957355457
+            ]
+          ],
+          "B": [
+            {
+              "detector_exposure": 2,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.0027715454804083275,
+                  "joint_A_no_and_B_yes": 0.0025089338638230544,
+                  "B_yes_conditional_on_A_yes": 0.00557682066221054,
+                  "B_yes_with_A_query_outcome_unread": 0.005280479344231382,
+                  "B_yes_without_A_query": 0.007651993653647335,
+                  "interference_removed_by_A_query": 0.0023715143094159515,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.003232151181,
+                    0.003232236059
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.03653614298442974,
+                  "joint_A_no_and_B_yes": 0.4558117250082583,
+                  "B_yes_conditional_on_A_yes": 0.07351693073534822,
+                  "B_yes_with_A_query_outcome_unread": 0.49234786799268804,
+                  "B_yes_without_A_query": 0.49234798547418634,
+                  "interference_removed_by_A_query": 1.1748149817553122e-07,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.039001616646,
+                    0.03632199699
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": false
+            },
+            {
+              "detector_exposure": 4,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.010977967477818118,
+                  "joint_A_no_and_B_yes": 0.0022069985201276362,
+                  "B_yes_conditional_on_A_yes": 0.02208953679170787,
+                  "B_yes_with_A_query_outcome_unread": 0.013184965997945754,
+                  "B_yes_without_A_query": 0.016734204300117385,
+                  "interference_removed_by_A_query": 0.0035492383021716563,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.039219331519,
+                    0.039460566644
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.08573937656051842,
+                  "joint_A_no_and_B_yes": 0.3983620936436465,
+                  "B_yes_conditional_on_A_yes": 0.17252220111405264,
+                  "B_yes_with_A_query_outcome_unread": 0.48410147020416494,
+                  "B_yes_without_A_query": 0.48323066228114164,
+                  "interference_removed_by_A_query": -0.0008708079230231314,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.148857547787,
+                    0.147268533929
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": true
+            }
+          ]
+        },
+        "forward_guide_phase": {
+          "A_exposure": 1,
+          "A_yes_probability": 0.5871412644971615,
+          "A_fine_head_probabilities_in_two_bases": [
+            [
+              0.181817107973,
+              0.167758787413,
+              0.129343585097,
+              0.079691312253,
+              0.028530471761
+            ],
+            [
+              0.323849699845,
+              0.025726195541,
+              0.129343585097,
+              0.079691312253,
+              0.028530471761
+            ]
+          ],
+          "B": [
+            {
+              "detector_exposure": 2,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.009051337343905192,
+                  "joint_A_no_and_B_yes": 0.004139606191694458,
+                  "B_yes_conditional_on_A_yes": 0.015415944835110376,
+                  "B_yes_with_A_query_outcome_unread": 0.01319094353559965,
+                  "B_yes_without_A_query": 0.02113768193366878,
+                  "interference_removed_by_A_query": 0.007946738398069126,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.007047046384,
+                    0.007047089499
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.029018173027924383,
+                  "joint_A_no_and_B_yes": 0.3616542131155773,
+                  "B_yes_conditional_on_A_yes": 0.049422813184108384,
+                  "B_yes_with_A_query_outcome_unread": 0.3906723861435017,
+                  "B_yes_without_A_query": 0.31706195012649085,
+                  "interference_removed_by_A_query": -0.073610436017011,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.040010028213,
+                    0.038648869862
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": false
+            },
+            {
+              "detector_exposure": 4,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.0671906466617217,
+                  "joint_A_no_and_B_yes": 0.0033100003005299954,
+                  "B_yes_conditional_on_A_yes": 0.11443693489890375,
+                  "B_yes_with_A_query_outcome_unread": 0.0705006469622517,
+                  "B_yes_without_A_query": 0.07744042502721785,
+                  "interference_removed_by_A_query": 0.006939778064966096,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.059772033392,
+                    0.059894572874
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.04211433578973828,
+                  "joint_A_no_and_B_yes": 0.2288474850103083,
+                  "B_yes_conditional_on_A_yes": 0.07172777376804841,
+                  "B_yes_with_A_query_outcome_unread": 0.2709618208000466,
+                  "B_yes_without_A_query": 0.16653432967941242,
+                  "interference_removed_by_A_query": -0.10442749112063446,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.16012711431,
+                    0.159319947712
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": true
+            }
+          ]
+        },
+        "reverse_guide_phase": {
+          "A_exposure": 1,
+          "A_yes_probability": 0.4060417906341458,
+          "A_fine_head_probabilities_in_two_bases": [
+            [
+              0.166991161915,
+              0.128002684318,
+              0.077075080042,
+              0.030107605544,
+              0.003865258815
+            ],
+            [
+              0.272273452265,
+              0.022720393968,
+              0.077075080042,
+              0.030107605544,
+              0.003865258815
+            ]
+          ],
+          "B": [
+            {
+              "detector_exposure": 2,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.0006202018685003972,
+                  "joint_A_no_and_B_yes": 0.001508376613152234,
+                  "B_yes_conditional_on_A_yes": 0.0015274335864093732,
+                  "B_yes_with_A_query_outcome_unread": 0.002128578481652631,
+                  "B_yes_without_A_query": 0.002623446513711544,
+                  "interference_removed_by_A_query": 0.0004948680320589142,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.001241016067,
+                    0.00124113564
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.04357224144922221,
+                  "joint_A_no_and_B_yes": 0.5419955242897244,
+                  "B_yes_conditional_on_A_yes": 0.10730974607606815,
+                  "B_yes_with_A_query_outcome_unread": 0.5855677657389466,
+                  "B_yes_without_A_query": 0.6591768774143094,
+                  "interference_removed_by_A_query": 0.07360911167536313,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.036376563308,
+                    0.03260161084
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": false
+            },
+            {
+              "detector_exposure": 4,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.002023869813395136,
+                  "joint_A_no_and_B_yes": 0.0012840905928012522,
+                  "B_yes_conditional_on_A_yes": 0.004984387962220114,
+                  "B_yes_with_A_query_outcome_unread": 0.0033079604061963886,
+                  "B_yes_without_A_query": 0.0037225630331165593,
+                  "interference_removed_by_A_query": 0.00041460262692016376,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.024052734948,
+                    0.024392578376
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.17492365933414467,
+                  "joint_A_no_and_B_yes": 0.47075005820546106,
+                  "B_yes_conditional_on_A_yes": 0.4308021079824156,
+                  "B_yes_with_A_query_outcome_unread": 0.6456737175396057,
+                  "B_yes_without_A_query": 0.7522148455698857,
+                  "interference_removed_by_A_query": 0.10654112803028043,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.132234621714,
+                    0.129996075744
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": true
+            }
+          ]
+        }
+      },
+      "detector_ports_by_station": [
+        [
+          2,
+          3,
+          4,
+          9,
+          8
+        ],
+        [
+          10,
+          0,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          4,
+          5,
+          1
+        ]
+      ]
+    },
+    "side_links_open_as_archived": {
+      "material_ports": 552,
+      "arms": {
+        "zero_phase": {
+          "A_exposure": 1,
+          "A_yes_probability": 0.5143676105620913,
+          "A_fine_head_probabilities_in_two_bases": [
+            [
+              0.041748220458,
+              0.014045730348,
+              0.020529525944,
+              0.077574645579,
+              0.061375985647,
+              0.049616779507,
+              0.08997263938,
+              0.0341233592,
+              0.015698463429,
+              0.030287239148,
+              0.02701556254,
+              0.052379459381
+            ],
+            [
+              0.04918454456,
+              0.006609406246,
+              0.020529525944,
+              0.077574645579,
+              0.061375985647,
+              0.049616779507,
+              0.08997263938,
+              0.0341233592,
+              0.015698463429,
+              0.030287239148,
+              0.02701556254,
+              0.052379459381
+            ]
+          ],
+          "B": [
+            {
+              "detector_exposure": 2,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.0026347663534166815,
+                  "joint_A_no_and_B_yes": 0.0010763264359170514,
+                  "B_yes_conditional_on_A_yes": 0.005122341102577314,
+                  "B_yes_with_A_query_outcome_unread": 0.003711092789333733,
+                  "B_yes_without_A_query": 0.002904862596868976,
+                  "interference_removed_by_A_query": -0.0008062301924647406,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.004630268618,
+                    0.004716732427
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.000896876270977797,
+                  "joint_A_no_and_B_yes": 0.4711751299367635,
+                  "B_yes_conditional_on_A_yes": 0.001743648419070764,
+                  "B_yes_with_A_query_outcome_unread": 0.4720720062077413,
+                  "B_yes_without_A_query": 0.47663289064306974,
+                  "interference_removed_by_A_query": 0.004560884435329459,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.005824569571,
+                    0.005816716839
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": false
+            },
+            {
+              "detector_exposure": 4,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.0111192377177949,
+                  "joint_A_no_and_B_yes": 0.0012720763133679998,
+                  "B_yes_conditional_on_A_yes": 0.02161729760869664,
+                  "B_yes_with_A_query_outcome_unread": 0.012391314031162901,
+                  "B_yes_without_A_query": 0.009878973201922147,
+                  "interference_removed_by_A_query": -0.00251234082924134,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.026659936547,
+                    0.026935028485
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.020022625220156118,
+                  "joint_A_no_and_B_yes": 0.435649760344709,
+                  "B_yes_conditional_on_A_yes": 0.03892668358000957,
+                  "B_yes_with_A_query_outcome_unread": 0.4556723855648651,
+                  "B_yes_without_A_query": 0.47016514889855515,
+                  "interference_removed_by_A_query": 0.014492763333696354,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.024778805964,
+                    0.026013592081
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": true
+            }
+          ]
+        },
+        "forward_guide_phase": {
+          "A_exposure": 1,
+          "A_yes_probability": 0.5380994477044246,
+          "A_fine_head_probabilities_in_two_bases": [
+            [
+              0.031205493004,
+              0.070377167273,
+              0.012346152696,
+              0.022953989673,
+              0.091152797161,
+              0.084386248955,
+              0.036133698953,
+              0.03124856279,
+              0.036871275362,
+              0.093123488767,
+              0.001305190585,
+              0.026995382486
+            ],
+            [
+              0.093821895474,
+              0.007760764803,
+              0.012346152696,
+              0.022953989673,
+              0.091152797161,
+              0.084386248955,
+              0.036133698953,
+              0.03124856279,
+              0.036871275362,
+              0.093123488767,
+              0.001305190585,
+              0.026995382486
+            ]
+          ],
+          "B": [
+            {
+              "detector_exposure": 2,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.0017839522568351071,
+                  "joint_A_no_and_B_yes": 0.006546786952937459,
+                  "B_yes_conditional_on_A_yes": 0.0033152835678341435,
+                  "B_yes_with_A_query_outcome_unread": 0.008330739209772566,
+                  "B_yes_without_A_query": 0.00947253393658604,
+                  "interference_removed_by_A_query": 0.0011417947268134814,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.00782053454,
+                    0.007635354584
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.003903667912512271,
+                  "joint_A_no_and_B_yes": 0.44900014913888714,
+                  "B_yes_conditional_on_A_yes": 0.007254547331660776,
+                  "B_yes_with_A_query_outcome_unread": 0.4529038170513994,
+                  "B_yes_without_A_query": 0.43620826904127985,
+                  "interference_removed_by_A_query": -0.01669554801011932,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.003650275578,
+                    0.003657458311
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": false
+            },
+            {
+              "detector_exposure": 4,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.006367810300693195,
+                  "joint_A_no_and_B_yes": 0.0036525680222218764,
+                  "B_yes_conditional_on_A_yes": 0.011833891166138125,
+                  "B_yes_with_A_query_outcome_unread": 0.010020378322915071,
+                  "B_yes_without_A_query": 0.0123496166822098,
+                  "interference_removed_by_A_query": 0.002329238359294677,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.032824215561,
+                    0.032242998232
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.0488099893081993,
+                  "joint_A_no_and_B_yes": 0.39028107655689787,
+                  "B_yes_conditional_on_A_yes": 0.0907081200629858,
+                  "B_yes_with_A_query_outcome_unread": 0.43909106586509716,
+                  "B_yes_without_A_query": 0.4124265621459711,
+                  "interference_removed_by_A_query": -0.02666450371911855,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.027230485572,
+                    0.02265952254
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": true
+            }
+          ]
+        },
+        "reverse_guide_phase": {
+          "A_exposure": 1,
+          "A_yes_probability": 0.451847505467754,
+          "A_fine_head_probabilities_in_two_bases": [
+            [
+              0.016304477422,
+              0.000743205643,
+              0.085001732562,
+              0.072899018499,
+              0.018116317589,
+              0.006709446543,
+              0.087743746014,
+              0.026332833474,
+              0.015762565968,
+              0.001794209284,
+              0.059779241678,
+              0.060660710793
+            ],
+            [
+              0.007448369165,
+              0.0095993139,
+              0.085001732562,
+              0.072899018499,
+              0.018116317589,
+              0.006709446543,
+              0.087743746014,
+              0.026332833474,
+              0.015762565968,
+              0.001794209284,
+              0.059779241678,
+              0.060660710793
+            ]
+          ],
+          "B": [
+            {
+              "detector_exposure": 2,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.002102881448684457,
+                  "joint_A_no_and_B_yes": 0.0006164282243302016,
+                  "B_yes_conditional_on_A_yes": 0.00465396272688846,
+                  "B_yes_with_A_query_outcome_unread": 0.0027193096730146584,
+                  "B_yes_without_A_query": 0.004509202324327449,
+                  "interference_removed_by_A_query": 0.0017898926513128096,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.004145811653,
+                    0.004205594087
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.002425637974743396,
+                  "joint_A_no_and_B_yes": 0.525649618777895,
+                  "B_yes_conditional_on_A_yes": 0.005368266827615586,
+                  "B_yes_with_A_query_outcome_unread": 0.5280752567526383,
+                  "B_yes_without_A_query": 0.5222086436119638,
+                  "interference_removed_by_A_query": -0.005866613140675048,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.01511724389,
+                    0.015113531602
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": false
+            },
+            {
+              "detector_exposure": 4,
+              "readouts_in_station_order": [
+                {
+                  "joint_A_yes_and_B_yes": 0.016665778569062758,
+                  "joint_A_no_and_B_yes": 0.0003696925457774007,
+                  "B_yes_conditional_on_A_yes": 0.03688363522514148,
+                  "B_yes_with_A_query_outcome_unread": 0.017035471114840158,
+                  "B_yes_without_A_query": 0.01747463777729088,
+                  "interference_removed_by_A_query": 0.00043916666245077886,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.025741874385,
+                    0.025930660723
+                  ]
+                },
+                {
+                  "joint_A_yes_and_B_yes": 0.023549096394167076,
+                  "joint_A_no_and_B_yes": 0.49059971499873717,
+                  "B_yes_conditional_on_A_yes": 0.052117353994881474,
+                  "B_yes_with_A_query_outcome_unread": 0.5141488113929042,
+                  "B_yes_without_A_query": 0.5174557648977672,
+                  "interference_removed_by_A_query": 0.003306953504873776,
+                  "B_yes_and_A_yes_after_fine_meter_in_two_bases": [
+                    0.049373343257,
+                    0.05057041462
+                  ]
+                }
+              ],
+              "held_from_parameter_choices": true
+            }
+          ]
+        }
+      },
+      "detector_ports_by_station": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ]
+    }
+  },
+  "discriminants": {
+    "held_B_forward_station_joint_probabilities": {
+      "held_guide": {
+        "zero_phase": 0.010977967477818118,
+        "forward_guide_phase": 0.0671906466617217,
+        "reverse_guide_phase": 0.002023869813395136
+      },
+      "side_links_open_as_archived": {
+        "zero_phase": 0.0111192377177949,
+        "forward_guide_phase": 0.006367810300693195,
+        "reverse_guide_phase": 0.016665778569062758
+      }
+    },
+    "maximum_absolute_B_shift_queried_A_vs_sham": [
+      0.10654112803028043,
+      "held_guide",
+      "reverse_guide_phase",
+      4,
+      1431127797
+    ],
+    "maximum_absolute_joint_shift_rotating_fine_A_meter": [
+      0.004570963032000001,
+      "side_links_open_as_archived",
+      "forward_guide_phase",
+      4,
+      1431127797
+    ]
+  }
+}

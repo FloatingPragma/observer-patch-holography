@@ -3,7 +3,7 @@
  "candidate": "reciprocal_seam",
  "title": "Reciprocal Seam",
  "role": "main",
- "summary": "Reciprocal Seam v3 retains the coupled native measurements and lets each observer complete a versioned history from mutually enrolled neighbors’ prior readings.",
+ "summary": "Reciprocal Seam retains the coupled native measurements and lets each observer complete a versioned history from mutually enrolled neighbors’ prior readings.",
  "parameters": {
   "port_register": {
    "value": [
@@ -45,7 +45,7 @@
   "versioned_observation": {
    "value": "start with each owner’s first jointly read home load or isolated seal, append unseen readings from the previous local versions on enrolled gateways, select the lowest native slot for a duplicate, and seal after one empty update",
    "provenance": "designed",
-   "quantity": "v3 classical observer journal rule"
+   "quantity": "classical observer journal rule"
   }
  },
  "checks": {
@@ -122,8 +122,8 @@
     "SPEC.md",
     "experiments/causal_order/VERSIONED_REPAIR.md",
     "experiments/causal_order/versioned_peaks_results.json",
-    "v3/engine.py",
-    "v3/runs/manifest.json"
+    "engine.py",
+    "runs/manifest.json"
    ],
    "note": "On a fixed native primary preparation, v3 preserves the enrolled graph and sharp source readings. Every accepted local comparison appends an immutable, port-attributed version or a closure seal. A finite count of remaining versions and seals strictly decreases, concurrent appends commute with identical supplier records, and an unfinished component has an enabled update. Consistency is exactly complete, sealed component knowledge. These witnesses discharge the consensus theorem on the full classical journals from a fixed primary cut."
   },
@@ -1914,7 +1914,7 @@
   "label": "Boundary-certified productive local journal versions at the central observer of the v3 Level 202 slice",
   "value": 2582,
   "standard_error": null,
-  "source": "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json",
+  "source": "model/candidate_laws/reciprocal_seam/runs/level202-central.json",
   "pointer": "/last_exact_version",
   "error_pointer": null
  },
@@ -2037,9 +2037,9 @@
      "evidence": [
       "model/candidate_laws/reciprocal_seam/FINDINGS.md",
       "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "model/candidate_laws/reciprocal_seam/v3/engine.py",
-      "model/candidate_laws/reciprocal_seam/v3/runs/manifest.json",
-      "model/candidate_laws/reciprocal_seam/v3/runs/level202-central.json"
+      "model/candidate_laws/reciprocal_seam/engine.py",
+      "model/candidate_laws/reciprocal_seam/runs/manifest.json",
+      "model/candidate_laws/reciprocal_seam/runs/level202-central.json"
      ]
     },
     {
@@ -2103,8 +2103,8 @@
       "model/candidate_laws/reciprocal_seam/experiments/causal_order/VERSIONED_REPAIR.md",
       "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_peaks_results.json",
       "model/candidate_laws/reciprocal_seam/experiments/causal_order/versioned_repair_results.json",
-      "model/candidate_laws/reciprocal_seam/v3/engine.py",
-      "model/candidate_laws/reciprocal_seam/v3/runs/manifest.json"
+      "model/candidate_laws/reciprocal_seam/engine.py",
+      "model/candidate_laws/reciprocal_seam/runs/manifest.json"
      ],
      "full_credit": {
       "kind": "construction",
@@ -2632,8 +2632,31 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "At a Level 202 quiet contact, a vacant neighbour measures the charge on a weak stock selected by its partner’s reading. The native staged crossing predicts a mean of −½ and a mean square of ½. A calibrated sharp half response has the same mean and a mean square of ¼. The signed pointer records resolve this difference. In the complete primary-contact table all 49 inputs allow only whole-unit endpoint changes, unlike the quiet-swap control. On a separate one-cell extension, a noncontact seam detects the charge placement and nested cuts track the unit while the inner cut loses it. The extension supplies the field coupling and preserves sharp halves if supplied. Native indivisible topological charge is unproved.",
+     "demonstrated_measurement": {
+      "label": "A neighbour resolves two equal-mean charge preparations",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/squared-charge.json",
+      "observer": "Level 202 station 1597149967 selects the component of its partner at 1597149965. Vacant station 1597149962 probes the later crossing. All addresses are offsets from the recorded base.",
+      "instrument": "Added two-path pointer on simulated preparations, using one or two signed port commands and 4,096 draws per setting.",
+      "clock": "Native contact order, with the probe applied at the staged quiet write.",
+      "outcomes": "For the charged crossing and sharp half reference, mean charges are −0.4940 and −0.5090. Mean squares are 0.5043 and 0.2483. Simultaneous 99% halfwidths are 0.04804 for the means and 0.03923 for the squares."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/regional-moments.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/results.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/squared-charge.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/CrossingCharge.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/results.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/BoundaryTransfer.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/PRIMARY_CHARGE_TRANSPORT.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/result.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean"
+     ]
     },
     {
      "id": "OW-02",
@@ -2661,8 +2684,23 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Across nine later ordinary services on Level 1, 2 and 202 material histories, the two stocks retain a fixed relative weak phase. A mixed-load staged write halves the signal at the home address and the completed return restores it. One-end quarter-turns demonstrate phase sensitivity on the same meter. Establishing a self-starting, frequency-rigid internal cycle at an independently calibrated rest energy remains open.",
+     "demonstrated_measurement": {
+      "label": "Weak quadratures distinguish attenuation from a driven phase turn",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_03/release-clock.json",
+      "observer": "The two weak endpoints on each archived source. The Level 2 comparison is at stations 166 and 167.",
+      "instrument": "Added signed X, Y and Z meters on independent simulated copies. Both observers keep the outside-weak outcome and compare the complete joint records.",
+      "clock": "Birth and local cuts of the next ordinary primary services in dependency order. A proper frequency would require a separate clock calibration.",
+      "outcomes": "Completed unforced services have exact cosine and sine quadratures (1, 0). Calibrated quarter-turns drive them to (0, 1) and then (−1, 0) on the Level 2 control. Independent weak marginals give (0, 0)."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_03/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_03/release-clock.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_03/level202-contacts.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_03/release_clock.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean"
+     ]
     },
     {
      "id": "OW-04",
@@ -2683,7 +2721,7 @@
       "https://github.com/openwave-labs/openwave/pull/754"
      ],
      "status": "open",
-     "note": "The strict write and quiet restoration preserve a localized weak pair through every ordinary primary service after formation. Exchanging equal-load stocks preserves the correlations while dispersing most pairs. The effective particle identification and the independent origin of local restoration remain open for full credit.",
+     "note": "The strict write and quiet restoration preserve a localized weak pair through every ordinary primary service after formation. Exchanging equal-load stocks preserves the correlations while dispersing most pairs. On Level 2 the original owners jointly recover both five-level references with probability one. On those same loads, exchanging the stocks gives 1/25 and discarding colour/weak coherence gives 169/625. Two distinct vacant neighbours at eligible Level 4 and Level 202 formations can recognize the pair during staged writes. Two signed readings with both returns clean occur with probability 1/16, and the signs are always opposite on aligned X, Y and Z. Immediately after untouched returns both neighbours read vacancy. The effective particle identification and the independent origin of local restoration remain open for full credit. A different experiment follows a one-unit sharp-load difference across free contacts. On Level 1 it moved in six of 24 matched releases. In the two-edge case the source's five-level reference gives a certain return at the source and 1/25 at the receiver.",
      "demonstrated_measurement": {
       "label": "Blind comparison locates released weak pairs",
       "kind": "record",
@@ -2697,7 +2735,17 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_04/REVIEW.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_04/named-observer.json",
-      "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json"
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/results.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/AddressReturn.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/meter-laws.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/small-contacts.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/core-contacts.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/results.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/SharpFlight.lean"
      ]
     },
     {
@@ -2918,8 +2966,28 @@
       "https://github.com/openwave-labs/openwave/blob/1babc108a5abce02b770a443cda4c196d738dd9e/MODELS.md#L454"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A collective neutral five-stock comparison survived the available free services. The ordinary transfer records admit zero or five gaps above five vacancies. A separate 80-station correlation test found equal joint entropies at opposite orientation biases and driven work of 1/32 and 3/32 gap. Ordinary product controls predict that driven response. The existing undriven energy readings leave the sign of resting stress unresolved. A definite positive rest mass and stability as one excitation remain open.",
+     "demonstrated_measurement": {
+      "label": "Weighing a shared correlation and testing a neutral group",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_19/README.md",
+      "observer": "Observer 13 decodes two seam orientations; the owners of seam 1–3 compare work on the same four Level 1 preparations. Separate five-stock groups are tested at Levels 2 and 3.",
+      "instrument": "Paired native stock and contact receipts, reversible work meter with ordinary product controls, and a collective neutral comparison on independent copies.",
+      "clock": "Complete primary v3 contact sequence at the source stations; shared journal version 3 specifies the 16-station enclosure. Physical elapsed time and proper strain remain open.",
+      "outcomes": "Ordinary product controls account for the extra 1/32 gap paid by the driven meter. The 16-station cut has zero strict stock crossings in all four histories. The accepted neutral group survives the observed contacts; zero and five excess-energy gaps fit the same transfers."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/GRAVITY_CHAIN.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/CONNECTED_WORK_AND_NEUTRALITY.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/neutral-cluster.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/entropy_response/results.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/resting_stress/compression.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/regional_flux/readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/entropy_response/EntropyResponse.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/resting_stress/CompressionContrast.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_19/regional_flux/BoundaryContrast.lean"
+     ]
     },
     {
      "id": "OW-20",
@@ -3045,16 +3113,19 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",
-     "note": "On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon.",
+     "note": "On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon. A proper clock and two verified round-waist areas in any common unit determine the static radius. The two longer clocked Level 202 reflector counts give a ratio of 4.4, above the 99% upper bound of 4.14161 for the proposed area reader.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_28/BEACON_READBACK.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_28/clock-curvature-test.json",
-      "model/candidate_laws/reciprocal_seam/v3/clocks/frequency-transfer.json"
+      "model/candidate_laws/reciprocal_seam/clocks/frequency-transfer.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/shell-lapse.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/ShellLapse.lean"
      ],
      "demonstrated_measurement": {
       "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
       "kind": "record",
-      "source": "model/candidate_laws/reciprocal_seam/v3/clocks/frequency-transfer.json",
+      "source": "model/candidate_laws/reciprocal_seam/clocks/frequency-transfer.json",
       "observer": "Booked material sources on the Level 10 sphere and the Level 202 slice.",
       "instrument": "Source clock-hand cosine and sine click counts binned by registered exposure.",
       "clock": "Turns of the native phase hand per booked π/6 pulse.",
@@ -3089,8 +3160,24 @@
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On two complete spheres the destination load changes after free material encounters. Each of 272 pairs of distinct same-sign launches ending at the same station left a distinguishing native guard record. Finite induction excludes interference between these launches in the terminal sharp-load probabilities. A physically ranged, clocked dispersion measurement on a freely propagating matter mode remains open.",
+     "demonstrated_measurement": {
+      "label": "Shared repair decisions distinguish converging material routes",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_30/material-routes.json",
+      "observer": "Each end of an enrolled contact on the 80- and 320-station spheres, including the receiving station.",
+      "instrument": "Native strict/quiet records and each owner's initial and settled load in matched sharp preparations.",
+      "clock": "Local primary contact order. The booked material clock parks during primary staging.",
+      "outcomes": "Of 679 signed launches, 272 unordered same-sign pairs ended at a common site. All 272 pairs differed on an enrolled guard. The two-site phase control gave left-load probabilities 0 and 1 under symmetric half exchange."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/material-routes.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/material_routes.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/MaterialRoutes.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/arrival-reader.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/reconstruction/results.json"
+     ]
     },
     {
      "id": "OW-31",

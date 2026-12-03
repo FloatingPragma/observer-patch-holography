@@ -1,0 +1,2351 @@
+{
+  "birth": {
+    "component_id": 4293383343,
+    "source_offset": 1431127786,
+    "partner_offset": 1431127797,
+    "receiver_offset": 1431127787,
+    "formation_rank": 1,
+    "bond_work_half_gaps": 1,
+    "disposition": "third_in_core"
+  },
+  "eight_port_path": [
+    [
+      1431127786,
+      3
+    ],
+    [
+      1431127786,
+      4
+    ],
+    [
+      1431127786,
+      5
+    ],
+    [
+      1431127786,
+      0
+    ],
+    [
+      1431127797,
+      3
+    ],
+    [
+      1431127797,
+      2
+    ],
+    [
+      1431127797,
+      4
+    ],
+    [
+      1431127797,
+      5
+    ]
+  ],
+  "source_ports": [
+    [
+      1431127786,
+      3
+    ],
+    [
+      1431127786,
+      4
+    ]
+  ],
+  "remote_pair": [
+    [
+      1431127797,
+      4
+    ],
+    [
+      1431127797,
+      5
+    ]
+  ],
+  "seed": 2026120305,
+  "energy_unit": "native exchange",
+  "equal_placement_reference_control": {
+    "coherent_placements": 70,
+    "accepted_probability": "1/70",
+    "detector_starts_follow_this_herald": true
+  },
+  "reference_energy": {
+    "accepted": [
+      33554432,
+      33554432,
+      33554432,
+      33554432,
+      33554432,
+      33554432,
+      33554432
+    ],
+    "odd_clicks_by_bond": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mean": 0.0,
+    "simultaneous_99_radius": 0.0010635152
+  },
+  "reference_readout": {
+    "issued": 33554432,
+    "source_pair_heralds": 33554432,
+    "accepted": 33554432,
+    "receiver_by_lower_count_then_even_odd": [
+      [
+        480033,
+        0
+      ],
+      [
+        7669334,
+        0
+      ],
+      [
+        17253064,
+        0
+      ],
+      [
+        7672275,
+        0
+      ],
+      [
+        479726,
+        0
+      ]
+    ],
+    "mean_regional_Q": -2.00006935,
+    "ideal_regional_Q": -2.0,
+    "odd_fraction": 0.0,
+    "ideal_odd_fraction": 0.0
+  },
+  "branches": {
+    "-1": {
+      "global_excess_Q": -1,
+      "source_energy": {
+        "accepted": [
+          3598362,
+          3594596,
+          3594509,
+          3598177,
+          3594662,
+          3594641,
+          3593707
+        ],
+        "odd_clicks_by_bond": [
+          3598362,
+          897274,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.2496174814,
+        "simultaneous_99_radius": 0.0032489104
+      },
+      "matched_sham_energy": {
+        "accepted": [
+          3590876,
+          3594768,
+          3594927,
+          3596315,
+          3591478,
+          3595041,
+          3594033
+        ],
+        "odd_clicks_by_bond": [
+          0,
+          1199795,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.3337614555,
+        "simultaneous_99_radius": 0.0032496346
+      },
+      "free": [
+        {
+          "clock": 0,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191794,
+            "accepted": 3595975,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1437407,
+                0
+              ],
+              [
+                1918028,
+                0
+              ],
+              [
+                240540,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6671648162,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7186835,
+            "accepted": 3594208,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1437056,
+                0
+              ],
+              [
+                1917267,
+                0
+              ],
+              [
+                239885,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6669166058,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0002482104,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069468779
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6670954662,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051680671
+          }
+        },
+        {
+          "clock": 1,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189719,
+            "accepted": 3596419,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                157,
+                0
+              ],
+              [
+                1437325,
+                0
+              ],
+              [
+                1918846,
+                0
+              ],
+              [
+                240091,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6670165517,
+            "ideal_regional_Q": -2.6665991396,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 1.62e-08
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190268,
+            "accepted": 3595170,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                277,
+                0
+              ],
+              [
+                1419889,
+                0
+              ],
+              [
+                1929340,
+                0
+              ],
+              [
+                245664,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6732340891,
+            "ideal_regional_Q": -2.6736580243,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 2.09e-08
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0062175374,
+            "ideal_Q": 0.0070588847,
+            "simultaneous_99_radius": 0.0069461987
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6669472017,
+            "ideal_Q": -0.6665991396,
+            "simultaneous_99_radius": 0.0051677789
+          }
+        },
+        {
+          "clock": 2,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189671,
+            "accepted": 3595979,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                6772,
+                2
+              ],
+              [
+                1439037,
+                24
+              ],
+              [
+                1908087,
+                19
+              ],
+              [
+                242038,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6633542632,
+            "ideal_regional_Q": -2.663153945,
+            "odd_fraction": 1.2514e-05,
+            "ideal_odd_fraction": 1.45586e-05
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189618,
+            "accepted": 3595940,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                11497,
+                2
+              ],
+              [
+                1246858,
+                44
+              ],
+              [
+                2033388,
+                10
+              ],
+              [
+                304141,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.7314307247,
+            "ideal_regional_Q": -2.7310582165,
+            "odd_fraction": 1.55731e-05,
+            "ideal_odd_fraction": 1.69138e-05
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0680764615,
+            "ideal_Q": 0.0679042715,
+            "simultaneous_99_radius": 0.0069460393
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6632849132,
+            "ideal_Q": -0.663153945,
+            "simultaneous_99_radius": 0.0051680645
+          }
+        },
+        {
+          "clock": 4,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7187421,
+            "accepted": 3596640,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                143529,
+                2082
+              ],
+              [
+                1486972,
+                16611
+              ],
+              [
+                1689482,
+                12561
+              ],
+              [
+                245403,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.5692084835,
+            "ideal_regional_Q": -2.5693633675,
+            "odd_fraction": 0.0086897771,
+            "ideal_odd_fraction": 0.0086378798
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7187470,
+            "accepted": 3594194,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                175,
+                0
+              ],
+              [
+                127016,
+                1478
+              ],
+              [
+                1002628,
+                12947
+              ],
+              [
+                2076215,
+                8447
+              ],
+              [
+                365288,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.7474259876,
+            "ideal_regional_Q": -2.7474708008,
+            "odd_fraction": 0.0063635964,
+            "ideal_odd_fraction": 0.006389937
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.1782175041,
+            "ideal_Q": 0.1781074333,
+            "simultaneous_99_radius": 0.0069465637
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.5691391335,
+            "ideal_Q": -0.5693633675,
+            "simultaneous_99_radius": 0.0051676355
+          }
+        },
+        {
+          "clock": 8,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189379,
+            "accepted": 3594119,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                50714,
+                178093
+              ],
+              [
+                454641,
+                1429639
+              ],
+              [
+                389026,
+                1073245
+              ],
+              [
+                18761,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.3536293595,
+            "ideal_regional_Q": -2.3531114125,
+            "odd_fraction": 0.7459344001,
+            "ideal_odd_fraction": 0.7458605276
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7193331,
+            "accepted": 3594852,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                10984,
+                0
+              ],
+              [
+                206586,
+                23106
+              ],
+              [
+                1113224,
+                59946
+              ],
+              [
+                1769825,
+                21050
+              ],
+              [
+                390131,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6452218339,
+            "ideal_regional_Q": -2.6458998288,
+            "odd_fraction": 0.0289586331,
+            "ideal_odd_fraction": 0.028887407
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.2915924744,
+            "ideal_Q": 0.2927884163,
+            "simultaneous_99_radius": 0.0069474633
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.3535600095,
+            "ideal_Q": -0.3531114125,
+            "simultaneous_99_radius": 0.0051692722
+          }
+        },
+        {
+          "clock": 16,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7194147,
+            "accepted": 3597444,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                48831,
+                9858
+              ],
+              [
+                1441235,
+                78218
+              ],
+              [
+                1754634,
+                58719
+              ],
+              [
+                205949,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6022503755,
+            "ideal_regional_Q": -2.6021717147,
+            "odd_fraction": 0.0408053607,
+            "ideal_odd_fraction": 0.0407902963
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7194111,
+            "accepted": 3597895,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                55432,
+                0
+              ],
+              [
+                424769,
+                24793
+              ],
+              [
+                1465797,
+                85322
+              ],
+              [
+                1294881,
+                54330
+              ],
+              [
+                192571,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.3262816174,
+            "ideal_regional_Q": -2.3262280858,
+            "odd_fraction": 0.0457058919,
+            "ideal_odd_fraction": 0.0456409618
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.2759687581,
+            "ideal_Q": -0.2759436289,
+            "simultaneous_99_radius": 0.0069443883
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6021810255,
+            "ideal_Q": -0.6021717147,
+            "simultaneous_99_radius": 0.0051671139
+          }
+        },
+        {
+          "clock": 32,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7194895,
+            "accepted": 3598290,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                13838,
+                27044
+              ],
+              [
+                1302272,
+                216765
+              ],
+              [
+                1675904,
+                162367
+              ],
+              [
+                200100,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6107314863,
+            "ideal_regional_Q": -2.6103607176,
+            "odd_fraction": 0.1128802848,
+            "ideal_odd_fraction": 0.1129045255
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189122,
+            "accepted": 3595215,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                250255,
+                0
+              ],
+              [
+                1714831,
+                6660
+              ],
+              [
+                1375702,
+                2151
+              ],
+              [
+                230146,
+                8785
+              ],
+              [
+                6685,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.4521329044,
+            "ideal_regional_Q": -1.4518521165,
+            "odd_fraction": 0.0048942831,
+            "ideal_odd_fraction": 0.0049246649
+          },
+          "active_minus_matched_sham": {
+            "Q": -1.1585985819,
+            "ideal_Q": -1.1585086011,
+            "simultaneous_99_radius": 0.0069452741
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6106621363,
+            "ideal_Q": -0.6103607176,
+            "simultaneous_99_radius": 0.0051665653
+          }
+        }
+      ],
+      "parked_gateway": [
+        {
+          "clock": 0,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7194725,
+            "accepted": 3597895,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1439758,
+                0
+              ],
+              [
+                1917825,
+                0
+              ],
+              [
+                240312,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6666256241,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189657,
+            "accepted": 3595422,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1436483,
+                0
+              ],
+              [
+                1918857,
+                0
+              ],
+              [
+                240082,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6672432332,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0006176091,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069453647
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6665562741,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051668214
+          }
+        },
+        {
+          "clock": 1,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7192336,
+            "accepted": 3593697,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1436541,
+                0
+              ],
+              [
+                1917694,
+                0
+              ],
+              [
+                239462,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6668948439,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189731,
+            "accepted": 3596248,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1437840,
+                0
+              ],
+              [
+                1919119,
+                0
+              ],
+              [
+                239289,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6667218167,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0001730272,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069469931
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6668254939,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051695463
+          }
+        },
+        {
+          "clock": 2,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190269,
+            "accepted": 3594934,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1438758,
+                0
+              ],
+              [
+                1916220,
+                0
+              ],
+              [
+                239956,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6665301783,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189299,
+            "accepted": 3594734,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1438367,
+                0
+              ],
+              [
+                1916049,
+                0
+              ],
+              [
+                240318,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6667210981,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0001909198,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069471265
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6664608283,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051687429
+          }
+        },
+        {
+          "clock": 4,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7185024,
+            "accepted": 3590159,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1435828,
+                0
+              ],
+              [
+                1915361,
+                0
+              ],
+              [
+                238970,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6666281354,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191039,
+            "accepted": 3595741,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1437250,
+                0
+              ],
+              [
+                1917703,
+                0
+              ],
+              [
+                240788,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6672557896,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0006276542,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069489498
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6665587854,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051718466
+          }
+        },
+        {
+          "clock": 8,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7185753,
+            "accepted": 3593494,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1437118,
+                0
+              ],
+              [
+                1916646,
+                0
+              ],
+              [
+                239730,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6667900378,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7193645,
+            "accepted": 3599185,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1439298,
+                0
+              ],
+              [
+                1920349,
+                0
+              ],
+              [
+                239538,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6666578684,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0001321694,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069456745
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6667206878,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051696782
+          }
+        },
+        {
+          "clock": 16,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190731,
+            "accepted": 3595426,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1438263,
+                0
+              ],
+              [
+                1917093,
+                0
+              ],
+              [
+                240070,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6667451924,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190686,
+            "accepted": 3596508,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1439255,
+                0
+              ],
+              [
+                1918491,
+                0
+              ],
+              [
+                238762,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.666205942,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0005392504,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069460321
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6666758424,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051684234
+          }
+        },
+        {
+          "clock": 32,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190107,
+            "accepted": 3595022,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1436635,
+                0
+              ],
+              [
+                1918679,
+                0
+              ],
+              [
+                239708,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6670598956,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189979,
+            "accepted": 3593303,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1435678,
+                0
+              ],
+              [
+                1918511,
+                0
+              ],
+              [
+                239114,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.6670016417,
+            "ideal_regional_Q": -2.6666666667,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -5.82539e-05,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069477757
+          },
+          "active_minus_stationary_reference": {
+            "Q": -0.6669905456,
+            "ideal_Q": -0.6666666667,
+            "simultaneous_99_radius": 0.0051686857
+          }
+        }
+      ]
+    },
+    "1": {
+      "global_excess_Q": 1,
+      "source_energy": {
+        "accepted": [
+          3595274,
+          3595688,
+          3594639,
+          3593896,
+          3594606,
+          3594235,
+          3595824
+        ],
+        "odd_clicks_by_bond": [
+          3595274,
+          898624,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.249917123,
+        "simultaneous_99_radius": 0.0032492001
+      },
+      "matched_sham_energy": {
+        "accepted": [
+          3595007,
+          3599234,
+          3589657,
+          3591574,
+          3596042,
+          3594131,
+          3595329
+        ],
+        "odd_clicks_by_bond": [
+          0,
+          1201340,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.3337765758,
+        "simultaneous_99_radius": 0.0032494069
+      },
+      "free": [
+        {
+          "clock": 0,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191196,
+            "accepted": 3596054,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239278,
+                0
+              ],
+              [
+                1917597,
+                0
+              ],
+              [
+                1439179,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3336715745,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7193404,
+            "accepted": 3593925,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239606,
+                0
+              ],
+              [
+                1916353,
+                0
+              ],
+              [
+                1437966,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3334404586,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0002311159,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069469766
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6663977755,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051680158
+          }
+        },
+        {
+          "clock": 1,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7192304,
+            "accepted": 3596203,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                240230,
+                0
+              ],
+              [
+                1917006,
+                0
+              ],
+              [
+                1438824,
+                0
+              ],
+              [
+                143,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.333373839,
+            "ideal_regional_Q": -1.3334008604,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 1.62e-08
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7186913,
+            "accepted": 3592405,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                245452,
+                0
+              ],
+              [
+                1928838,
+                0
+              ],
+              [
+                1417840,
+                0
+              ],
+              [
+                275,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3265049459,
+            "ideal_regional_Q": -1.3263419757,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 2.09e-08
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0068688931,
+            "ideal_Q": -0.0070588847,
+            "simultaneous_99_radius": 0.0069476397
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.666695511,
+            "ideal_Q": 0.6665991396,
+            "simultaneous_99_radius": 0.0051679191
+          }
+        },
+        {
+          "clock": 2,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189418,
+            "accepted": 3593823,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                241403,
+                0
+              ],
+              [
+                1907305,
+                14
+              ],
+              [
+                1437978,
+                20
+              ],
+              [
+                7100,
+                3
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3369116954,
+            "ideal_regional_Q": -1.336846055,
+            "odd_fraction": 1.02954e-05,
+            "ideal_odd_fraction": 1.45586e-05
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7185904,
+            "accepted": 3592094,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                302767,
+                0
+              ],
+              [
+                2031096,
+                23
+              ],
+              [
+                1246664,
+                28
+              ],
+              [
+                11511,
+                5
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.2691903386,
+            "ideal_regional_Q": -1.2689417835,
+            "odd_fraction": 1.55898e-05,
+            "ideal_odd_fraction": 1.69138e-05
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0677213568,
+            "ideal_Q": -0.0679042715,
+            "simultaneous_99_radius": 0.0069489397
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6631576546,
+            "ideal_Q": 0.663153945,
+            "simultaneous_99_radius": 0.0051694644
+          }
+        },
+        {
+          "clock": 4,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7193020,
+            "accepted": 3595979,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                245736,
+                0
+              ],
+              [
+                1689220,
+                12423
+              ],
+              [
+                1486118,
+                16677
+              ],
+              [
+                143636,
+                2169
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.4306668643,
+            "ideal_regional_Q": -1.4306366325,
+            "odd_fraction": 0.0086955458,
+            "ideal_odd_fraction": 0.0086378798
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191454,
+            "accepted": 3594625,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                365769,
+                0
+              ],
+              [
+                2075481,
+                8856
+              ],
+              [
+                1002342,
+                12928
+              ],
+              [
+                127523,
+                1540
+              ],
+              [
+                186,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.2526508328,
+            "ideal_regional_Q": -1.2525291992,
+            "odd_fraction": 0.0064885767,
+            "ideal_odd_fraction": 0.006389937
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.1780160315,
+            "ideal_Q": -0.1781074333,
+            "simultaneous_99_radius": 0.0069466745
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.5694024857,
+            "ideal_Q": 0.5693633675,
+            "simultaneous_99_radius": 0.0051680645
+          }
+        },
+        {
+          "clock": 8,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7188652,
+            "accepted": 3594819,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                18517,
+                0
+              ],
+              [
+                390446,
+                1073328
+              ],
+              [
+                453397,
+                1429215
+              ],
+              [
+                51151,
+                178765
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.6464656496,
+            "ideal_regional_Q": -1.6468885875,
+            "odd_fraction": 0.7458812252,
+            "ideal_odd_fraction": 0.7458605276
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7188807,
+            "accepted": 3594425,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                390511,
+                0
+              ],
+              [
+                1771549,
+                21074
+              ],
+              [
+                1111064,
+                59811
+              ],
+              [
+                206402,
+                22791
+              ],
+              [
+                11223,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3539979273,
+            "ideal_regional_Q": -1.3541001712,
+            "odd_fraction": 0.0288435563,
+            "ideal_odd_fraction": 0.028887407
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.2924677223,
+            "ideal_Q": -0.2927884163,
+            "simultaneous_99_radius": 0.0069473314
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.3536037004,
+            "ideal_Q": 0.3531114125,
+            "simultaneous_99_radius": 0.0051688175
+          }
+        },
+        {
+          "clock": 16,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7188691,
+            "accepted": 3595718,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                205190,
+                0
+              ],
+              [
+                1753701,
+                58399
+              ],
+              [
+                1441268,
+                78632
+              ],
+              [
+                48785,
+                9743
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3981863984,
+            "ideal_regional_Q": -1.3978282853,
+            "odd_fraction": 0.0408191076,
+            "ideal_odd_fraction": 0.0407902963
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190488,
+            "accepted": 3596481,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                192904,
+                0
+              ],
+              [
+                1294246,
+                54678
+              ],
+              [
+                1465308,
+                85475
+              ],
+              [
+                423561,
+                24824
+              ],
+              [
+                55485,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.6731869291,
+            "ideal_regional_Q": -1.6737719142,
+            "odd_fraction": 0.0458717841,
+            "ideal_odd_fraction": 0.0456409618
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.2750005307,
+            "ideal_Q": 0.2759436289,
+            "simultaneous_99_radius": 0.0069459041
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6018829516,
+            "ideal_Q": 0.6021717147,
+            "simultaneous_99_radius": 0.0051682339
+          }
+        },
+        {
+          "clock": 32,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191625,
+            "accepted": 3596082,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                199518,
+                0
+              ],
+              [
+                1674315,
+                162445
+              ],
+              [
+                1302479,
+                216553
+              ],
+              [
+                13908,
+                26864
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3896067998,
+            "ideal_regional_Q": -1.3896392824,
+            "odd_fraction": 0.1128622762,
+            "ideal_odd_fraction": 0.1129045255
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7193108,
+            "accepted": 3596487,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                6762,
+                0
+              ],
+              [
+                230174,
+                9022
+              ],
+              [
+                1376174,
+                2137
+              ],
+              [
+                1714471,
+                6720
+              ],
+              [
+                251027,
+                0
+              ]
+            ],
+            "mean_regional_Q": -2.5479027173,
+            "ideal_regional_Q": -2.5481478835,
+            "odd_fraction": 0.00497124,
+            "ideal_odd_fraction": 0.0049246649
+          },
+          "active_minus_matched_sham": {
+            "Q": 1.1582959175,
+            "ideal_Q": 1.1585086011,
+            "simultaneous_99_radius": 0.0069457254
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6104625502,
+            "ideal_Q": 0.6103607176,
+            "simultaneous_99_radius": 0.0051679976
+          }
+        }
+      ],
+      "parked_gateway": [
+        {
+          "clock": 0,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7188409,
+            "accepted": 3594472,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                240028,
+                0
+              ],
+              [
+                1915966,
+                0
+              ],
+              [
+                1438478,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3334147547,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7188784,
+            "accepted": 3594974,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                238981,
+                0
+              ],
+              [
+                1918220,
+                0
+              ],
+              [
+                1437773,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3334633296,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 4.85749e-05,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069472338
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6666545953,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051690429
+          }
+        },
+        {
+          "clock": 1,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7182571,
+            "accepted": 3592312,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                238972,
+                0
+              ],
+              [
+                1916656,
+                0
+              ],
+              [
+                1436684,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3334097929,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7192383,
+            "accepted": 3596229,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239846,
+                0
+              ],
+              [
+                1916931,
+                0
+              ],
+              [
+                1439452,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3335733069,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.000163514,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069476721
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6666595571,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051704464
+          }
+        },
+        {
+          "clock": 2,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191784,
+            "accepted": 3593684,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239082,
+                0
+              ],
+              [
+                1915992,
+                0
+              ],
+              [
+                1438610,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3337878344,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189917,
+            "accepted": 3596461,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                240479,
+                0
+              ],
+              [
+                1918202,
+                0
+              ],
+              [
+                1437780,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.332910881,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -0.0008769534,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069468966
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6662815156,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051695547
+          }
+        },
+        {
+          "clock": 4,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7185652,
+            "accepted": 3592880,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                240379,
+                0
+              ],
+              [
+                1916044,
+                0
+              ],
+              [
+                1436457,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3329022957,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191084,
+            "accepted": 3595696,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239185,
+                0
+              ],
+              [
+                1918546,
+                0
+              ],
+              [
+                1437965,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3333930343,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0004907386,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069476547
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6671670543,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051700772
+          }
+        },
+        {
+          "clock": 8,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190330,
+            "accepted": 3593978,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                240179,
+                0
+              ],
+              [
+                1915214,
+                0
+              ],
+              [
+                1438585,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3334483405,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7190869,
+            "accepted": 3595507,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239412,
+                0
+              ],
+              [
+                1917863,
+                0
+              ],
+              [
+                1438232,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3334216843,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -2.66562e-05,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069472151
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6666210095,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051693638
+          }
+        },
+        {
+          "clock": 16,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189275,
+            "accepted": 3594615,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239849,
+                0
+              ],
+              [
+                1917218,
+                0
+              ],
+              [
+                1437548,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3331925672,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7189147,
+            "accepted": 3594841,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                240052,
+                0
+              ],
+              [
+                1917051,
+                0
+              ],
+              [
+                1437738,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3331680038,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": -2.45634e-05,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.006947229
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6668767828,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.00516895
+          }
+        },
+        {
+          "clock": 32,
+          "active": {
+            "issued": 33554432,
+            "source_pair_heralds": 7191604,
+            "accepted": 3594346,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239197,
+                0
+              ],
+              [
+                1917802,
+                0
+              ],
+              [
+                1437347,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3333429781,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "matched_sham": {
+            "issued": 33554432,
+            "source_pair_heralds": 7188635,
+            "accepted": 3593262,
+            "receiver_by_lower_count_then_even_odd": [
+              [
+                239139,
+                0
+              ],
+              [
+                1915578,
+                0
+              ],
+              [
+                1438545,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "mean_regional_Q": -1.3337930827,
+            "ideal_regional_Q": -1.3333333333,
+            "odd_fraction": 0.0,
+            "ideal_odd_fraction": 0.0
+          },
+          "active_minus_matched_sham": {
+            "Q": 0.0004501046,
+            "ideal_Q": 0.0,
+            "simultaneous_99_radius": 0.0069481221
+          },
+          "active_minus_stationary_reference": {
+            "Q": 0.6667263719,
+            "ideal_Q": 0.6666666667,
+            "simultaneous_99_radius": 0.0051691247
+          }
+        }
+      ]
+    }
+  },
+  "relative_orbital": {
+    "clock_energies": [
+      0.0,
+      0.0761204675,
+      0.2928932188,
+      0.6173165676,
+      1.0,
+      1.3826834324,
+      1.7071067812,
+      1.9238795325
+    ],
+    "prepared_spectral_weights": [
+      0.0,
+      0.0027868961,
+      0.0366116524,
+      0.1317281623,
+      0.25,
+      0.295048533,
+      0.2133883476,
+      0.0704364086
+    ]
+  }
+}

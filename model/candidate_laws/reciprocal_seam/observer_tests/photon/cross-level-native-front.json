@@ -1,0 +1,112 @@
+{
+  "scope": "Matched idle and non-idle terminal-word replays on original registered formed optical leads. Same booking, settings, preparations and random draws. A reference partner's correlated bit is not a local signal. Only sharp home readings are redistributed in the versioned journal. Terminal bookings are written once and no downstream detector feeds another booking.",
+  "l13_shard_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+  },
+  "l202_native_input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "geometry.json": "5f512b4d197127669271746f5c74f458588433e4cfdba8af4623b736096a376f",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "summary.json": "a5df07b548dd697dbea92515ab6fb1f1181b36b6bb52e309d2109e5667d5eda6"
+  },
+  "native_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "comparisons": [
+    {
+      "board": "l13",
+      "footprint": 7796,
+      "source_partner_booked": [
+        2598,
+        2604,
+        2599
+      ],
+      "source_original_partner_slots": [
+        2,
+        0
+      ],
+      "source_booked_receiver_slots": [
+        1,
+        1
+      ],
+      "source_booked_receiver_mouths": [
+        1,
+        2
+      ],
+      "test_words": 156,
+      "changed_records": {
+        "source_hand_or_exposure": 156,
+        "reference_partner": 72,
+        "booked_receiver": 0,
+        "journal_inputs": 0
+      },
+      "untimed_booked_receiver_byte": 18,
+      "enrolled_shell_sizes": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "held_stock_receiver_control": {
+        "source": 2530,
+        "receiver": 2531,
+        "receiver_slot": 1,
+        "nonidle_word": 3,
+        "idle_and_changed_copy_bytes": [
+          8,
+          9
+        ]
+      },
+      "clock_at_native_arrival": null,
+      "carrier_free_native_arrival": null
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "source_partner_booked": [
+        1430275750,
+        1430275929,
+        1430275751
+      ],
+      "source_original_partner_slots": [
+        0,
+        2
+      ],
+      "source_booked_receiver_slots": [
+        1,
+        1
+      ],
+      "source_booked_receiver_mouths": [
+        0,
+        3
+      ],
+      "test_words": 156,
+      "changed_records": {
+        "source_hand_or_exposure": 156,
+        "reference_partner": 48,
+        "booked_receiver": 0,
+        "journal_inputs": 0
+      },
+      "untimed_booked_receiver_byte": 18,
+      "enrolled_shell_sizes": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "held_stock_receiver_control": {
+        "source": 1430275828,
+        "receiver": 1430275831,
+        "receiver_slot": 2,
+        "nonidle_word": 9,
+        "idle_and_changed_copy_bytes": [
+          10,
+          11
+        ]
+      },
+      "clock_at_native_arrival": null,
+      "carrier_free_native_arrival": null
+    }
+  ]
+}

@@ -7,12 +7,12 @@ import json
 import numpy as np
 from scipy.special import j0
 
-from model.candidate_laws.reciprocal_seam.v3.clocks.audit import likelihood_fit, pulse_probabilities
-from model.candidate_laws.reciprocal_seam.v3.observer_tests.geometry.matched_material_disk import read_shard, verify_file
+from model.candidate_laws.reciprocal_seam.clocks.audit import likelihood_fit, pulse_probabilities
+from model.candidate_laws.reciprocal_seam.observer_tests.geometry.matched_material_disk import read_shard, verify_file
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[2] / "v3/runs"
+RUNS = HERE.parents[2] / "runs"
 LIMIT = 160
 WAVELENGTHS = (48, 96, 160, 224)
 L13_CENTER = 1048575

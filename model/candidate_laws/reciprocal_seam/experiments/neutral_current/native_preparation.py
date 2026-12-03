@@ -16,7 +16,7 @@ import numpy as np
 CANDIDATE = Path(__file__).resolve().parents[2]
 RER = CANDIDATE.parents[2]
 sys.path.insert(0, str(RER))
-from model.candidate_laws.reciprocal_seam.replay import topology
+from model.candidate_laws.reciprocal_seam.coupled.geometry import pilot_geometry, topology
 
 TABLE_HASH = "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a"
 
@@ -72,7 +72,7 @@ class NativePreparation:
             raise ValueError("Response table differs from the production v2 table")
         producer = CANDIDATE / "coupled"
         pilot = json.loads((producer / "pilot-audit.json").read_text())
-        wiring = json.loads((CANDIDATE / "replay/pilot.json").read_text())
+        wiring = pilot_geometry()
         graph, reverse, ports, _ = topology(level, wiring["native_root"])
         self.graph, self.reverse, self.ports = graph, reverse, ports
         self.seed = pilot["seed"] if seed is None else seed

@@ -1,0 +1,403 @@
+{
+  "model": "Reciprocal Seam v3, registered closed terminal service",
+  "untreated_material_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952",
+  "inherited_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "native_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "separately_supplied_two_custody_rounds": {
+    "booked_reference_reads": {
+      "launch_0": {
+        "idle": {
+          "match": "1/68719476736",
+          "opposite": "0",
+          "first_refusal": "68719476735/68719476736"
+        },
+        "direct": {
+          "match": "0",
+          "opposite": "1/68719476736",
+          "first_refusal": "68719476735/68719476736"
+        },
+        "swapped": {
+          "match": "1/68719476736",
+          "opposite": "0",
+          "first_refusal": "68719476735/68719476736"
+        },
+        "tied_on": {
+          "match": "0",
+          "opposite": "1/68719476736",
+          "first_refusal": "68719476735/68719476736"
+        }
+      },
+      "launch_1": {
+        "idle": {
+          "match": "1/68719476736",
+          "opposite": "0",
+          "first_refusal": "68719476735/68719476736"
+        },
+        "direct": {
+          "match": "1/68719476736",
+          "opposite": "0",
+          "first_refusal": "68719476735/68719476736"
+        },
+        "swapped": {
+          "match": "0",
+          "opposite": "1/68719476736",
+          "first_refusal": "68719476735/68719476736"
+        },
+        "tied_on": {
+          "match": "0",
+          "opposite": "1/68719476736",
+          "first_refusal": "68719476735/68719476736"
+        }
+      }
+    },
+    "elapsed_pi_units": 42,
+    "tied_rank": 12,
+    "independent_rank": 24,
+    "arm_maps_by_launch_address": {
+      "tied": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "independent": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "declared_one_code_service": {
+    "exact_rank": 12,
+    "signed_charts_checked": 120,
+    "minimum_smallest_signed_response_singular_value": 0.1182071964
+  },
+  "native_reservation_test": {
+    "sphere_level": 1,
+    "owners": 80,
+    "seed": 2026120113,
+    "same_star": {
+      "granted_owner": 0,
+      "refused_owner": 3,
+      "arms": {
+        "1/1": {
+          "granted": {
+            "owner": 0,
+            "peer": 3,
+            "status": 1,
+            "owner_gateway_slot": 1,
+            "peer_gateway_slot": 2,
+            "owner_and_peer_mouths": [
+              1,
+              2
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              30,
+              1,
+              5
+            ],
+            "owner_plus_raw_and_corrected": [
+              0,
+              1
+            ],
+            "peer_comparison_byte": 9,
+            "clock_ticks_raw_and_corrected": [
+              97,
+              181
+            ]
+          },
+          "refused": {
+            "owner": 3,
+            "peer": 0,
+            "status": 7,
+            "owner_gateway_slot": 2,
+            "peer_gateway_slot": 1,
+            "owner_and_peer_mouths": [
+              2,
+              1
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              255,
+              255,
+              255
+            ],
+            "owner_plus_raw_and_corrected": [
+              255,
+              255
+            ],
+            "peer_comparison_byte": 255,
+            "clock_ticks_raw_and_corrected": [
+              65535,
+              65535
+            ]
+          }
+        },
+        "1/7": {
+          "granted": {
+            "owner": 0,
+            "peer": 3,
+            "status": 1,
+            "owner_gateway_slot": 1,
+            "peer_gateway_slot": 2,
+            "owner_and_peer_mouths": [
+              1,
+              2
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              30,
+              1,
+              5
+            ],
+            "owner_plus_raw_and_corrected": [
+              0,
+              1
+            ],
+            "peer_comparison_byte": 9,
+            "clock_ticks_raw_and_corrected": [
+              97,
+              181
+            ]
+          },
+          "refused": {
+            "owner": 3,
+            "peer": 0,
+            "status": 7,
+            "owner_gateway_slot": 2,
+            "peer_gateway_slot": 1,
+            "owner_and_peer_mouths": [
+              2,
+              1
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              255,
+              255,
+              255
+            ],
+            "owner_plus_raw_and_corrected": [
+              255,
+              255
+            ],
+            "peer_comparison_byte": 255,
+            "clock_ticks_raw_and_corrected": [
+              65535,
+              65535
+            ]
+          }
+        },
+        "7/1": {
+          "granted": {
+            "owner": 0,
+            "peer": 3,
+            "status": 1,
+            "owner_gateway_slot": 1,
+            "peer_gateway_slot": 2,
+            "owner_and_peer_mouths": [
+              1,
+              2
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              30,
+              7,
+              5
+            ],
+            "owner_plus_raw_and_corrected": [
+              0,
+              1
+            ],
+            "peer_comparison_byte": 9,
+            "clock_ticks_raw_and_corrected": [
+              97,
+              181
+            ]
+          },
+          "refused": {
+            "owner": 3,
+            "peer": 0,
+            "status": 7,
+            "owner_gateway_slot": 2,
+            "peer_gateway_slot": 1,
+            "owner_and_peer_mouths": [
+              2,
+              1
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              255,
+              255,
+              255
+            ],
+            "owner_plus_raw_and_corrected": [
+              255,
+              255
+            ],
+            "peer_comparison_byte": 255,
+            "clock_ticks_raw_and_corrected": [
+              65535,
+              65535
+            ]
+          }
+        },
+        "7/7": {
+          "granted": {
+            "owner": 0,
+            "peer": 3,
+            "status": 1,
+            "owner_gateway_slot": 1,
+            "peer_gateway_slot": 2,
+            "owner_and_peer_mouths": [
+              1,
+              2
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              30,
+              7,
+              5
+            ],
+            "owner_plus_raw_and_corrected": [
+              0,
+              1
+            ],
+            "peer_comparison_byte": 9,
+            "clock_ticks_raw_and_corrected": [
+              97,
+              181
+            ]
+          },
+          "refused": {
+            "owner": 3,
+            "peer": 0,
+            "status": 7,
+            "owner_gateway_slot": 2,
+            "peer_gateway_slot": 1,
+            "owner_and_peer_mouths": [
+              2,
+              1
+            ],
+            "owner_signed_chart_trial_analyzer": [
+              255,
+              255,
+              255
+            ],
+            "owner_plus_raw_and_corrected": [
+              255,
+              255
+            ],
+            "peer_comparison_byte": 255,
+            "clock_ticks_raw_and_corrected": [
+              65535,
+              65535
+            ]
+          }
+        }
+      },
+      "probability_of_corrected_plus_by_accepted_trial": {
+        "1": 0.41949354310757225,
+        "7": 0.5805064568924277
+      },
+      "fresh_table_detector_bank": {
+        "trials_per_arm": 32768,
+        "seed": 2026120301,
+        "arms": {
+          "1/1": {
+            "plus": 13823,
+            "minus": 18945,
+            "frequency_99_familywise": [
+              0.41174502,
+              0.43194394
+            ]
+          },
+          "1/7": {
+            "plus": 13874,
+            "minus": 18894,
+            "frequency_99_familywise": [
+              0.41330142,
+              0.43350034
+            ]
+          },
+          "7/1": {
+            "plus": 19027,
+            "minus": 13741,
+            "frequency_99_familywise": [
+              0.5705585,
+              0.59075742
+            ]
+          },
+          "7/7": {
+            "plus": 18976,
+            "minus": 13792,
+            "frequency_99_familywise": [
+              0.5690021,
+              0.58920102
+            ]
+          }
+        }
+      },
+      "loser_settings_with_byte_identical_owner_and_peer_registers": 3768
+    },
+    "exact_priority_audit": {
+      "stars": 20,
+      "grants": 20,
+      "maximum_simultaneous_grants_per_star": 1
+    },
+    "same_v3_journal_sha256_in_all_four_arms_under_both_schedules": "2a8ed539d6f4e914336e2186adfe759e505ec661d6efd6652542a3c127474990",
+    "disjoint_star_control": {
+      "separate_owner": 5,
+      "trial_low": {
+        "owner": 5,
+        "peer": 7,
+        "status": 1,
+        "owner_gateway_slot": 1,
+        "peer_gateway_slot": 0,
+        "owner_and_peer_mouths": [
+          2,
+          0
+        ],
+        "owner_signed_chart_trial_analyzer": [
+          20,
+          1,
+          5
+        ],
+        "owner_plus_raw_and_corrected": [
+          1,
+          1
+        ],
+        "peer_comparison_byte": 11,
+        "clock_ticks_raw_and_corrected": [
+          97,
+          181
+        ]
+      },
+      "trial_high": {
+        "owner": 5,
+        "peer": 7,
+        "status": 1,
+        "owner_gateway_slot": 1,
+        "peer_gateway_slot": 0,
+        "owner_and_peer_mouths": [
+          2,
+          0
+        ],
+        "owner_signed_chart_trial_analyzer": [
+          20,
+          7,
+          5
+        ],
+        "owner_plus_raw_and_corrected": [
+          1,
+          1
+        ],
+        "peer_comparison_byte": 11,
+        "clock_ticks_raw_and_corrected": [
+          97,
+          181
+        ]
+      }
+    }
+  }
+}

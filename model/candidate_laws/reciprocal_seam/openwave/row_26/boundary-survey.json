@@ -1,0 +1,1474 @@
+{
+  "law": "Reciprocal Seam v3",
+  "sphere_level": 1,
+  "observers": 80,
+  "seed": 2026120113,
+  "reader": 13,
+  "seams": [
+    [
+      0,
+      16
+    ],
+    [
+      1,
+      25
+    ]
+  ],
+  "word_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "material_sha256_00_01_10_11": [
+    "98072fdd3cd87c92d46a8a439cbf156c1cec69c1f51149a6e602135e55380a1b",
+    "6dccfc14c3141fd572d819529ccd01e95f520b48785672ade031718bcf1cbda6",
+    "65902ec615e27c8bf1044ab63cfc92d734819c6868c8dbc1cf3a84cc41cc78cf",
+    "b4a8fb029b48ce9498f434b6785ac5c6dc8738d2503b41c63442d379b89afc23"
+  ],
+  "journals_sha256_00_01_10_11": [
+    "ebf91452e2ceb30ac4f75bf7a30d1df610b4e15866479d1e20ef600d439799ae",
+    "dd506abae3045451ddde32cb737a8dfc61139fbb02b88eab6e96aadfe9b5a639",
+    "18e487eccde636d4eabb81c22325b23750846baf176dfbeb04a64d74d3cf4b30",
+    "a48fbd040d10c085f4e7c6271dd54a55330e4bf5d31c2e3dd809511e5481d257"
+  ],
+  "outside_sites_and_reader": 75,
+  "readout_census": {
+    "complete_local_material": {
+      "any_word_dependence": [
+        3,
+        4,
+        12,
+        15,
+        18,
+        27,
+        66
+      ],
+      "distribution_changes_at_fixed_marginals": [
+        {
+          "observer": 3,
+          "total_variation": 0.25
+        }
+      ]
+    },
+    "reciprocal_seam_words": {
+      "any_word_dependence": [
+        3,
+        4,
+        12,
+        15,
+        18,
+        27,
+        66
+      ],
+      "distribution_changes_at_fixed_marginals": [
+        {
+          "observer": 3,
+          "total_variation": 0.25
+        }
+      ]
+    },
+    "settled_stock_and_partner": {
+      "any_word_dependence": [
+        3,
+        12,
+        66
+      ],
+      "distribution_changes_at_fixed_marginals": []
+    },
+    "terminal_booking": {
+      "any_word_dependence": [
+        3,
+        12,
+        66
+      ],
+      "distribution_changes_at_fixed_marginals": []
+    },
+    "terminal_setting_and_outputs": {
+      "any_word_dependence": [
+        3,
+        12,
+        27,
+        66
+      ],
+      "distribution_changes_at_fixed_marginals": []
+    },
+    "staged_hand": {
+      "any_word_dependence": [],
+      "distribution_changes_at_fixed_marginals": []
+    },
+    "reciprocal_terminal_copies": {
+      "any_word_dependence": [
+        27
+      ],
+      "distribution_changes_at_fixed_marginals": []
+    }
+  },
+  "observer_3_native_seam_peers": [
+    1,
+    2,
+    0
+  ],
+  "observer_3_seam_words": [
+    [
+      0,
+      52,
+      4
+    ],
+    [
+      4,
+      52,
+      4
+    ],
+    [
+      1,
+      52,
+      24
+    ],
+    [
+      5,
+      52,
+      24
+    ]
+  ],
+  "disjoint_exterior_strict_coincidences_with_moving_mean": [
+    {
+      "observers": [
+        3,
+        66
+      ],
+      "recorded_enrolled_hops": 3,
+      "individual_strict_00_01_10_11": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "coincidence": {
+        "values_00_01_10_11": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fair_mean": 0.25,
+        "three_quarters_mean": 0.125,
+        "total_variation": 0.125
+      },
+      "strict_partners_00_01_10_11": [
+        [
+          null,
+          25
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          null
+        ]
+      ]
+    },
+    {
+      "observers": [
+        12,
+        66
+      ],
+      "recorded_enrolled_hops": 6,
+      "individual_strict_00_01_10_11": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "coincidence": {
+        "values_00_01_10_11": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fair_mean": 0.25,
+        "three_quarters_mean": 0.125,
+        "total_variation": 0.125
+      },
+      "strict_partners_00_01_10_11": [
+        [
+          null,
+          25
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          16,
+          null
+        ]
+      ]
+    }
+  ],
+  "joint_entropy_drop_nats": 0.1308120359411371,
+  "common_booked_hands": [
+    0,
+    5,
+    14,
+    23,
+    34,
+    43,
+    46,
+    52,
+    58,
+    60,
+    67,
+    69,
+    74,
+    76
+  ],
+  "changed_common_quadrature_words": [],
+  "regional_optical_tetrahedra_and_matched_native_hands": [
+    {
+      "vertices": [
+        13,
+        4,
+        9,
+        36
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        8,
+        9,
+        36
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        8,
+        9,
+        74
+      ],
+      "four_arm_booked_hands": [
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        8,
+        39,
+        74
+      ],
+      "four_arm_booked_hands": [
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        10,
+        72,
+        73
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        11,
+        38,
+        74
+      ],
+      "four_arm_booked_hands": [
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        11,
+        39,
+        74
+      ],
+      "four_arm_booked_hands": [
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        11,
+        39,
+        75
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        14,
+        68,
+        73
+      ],
+      "four_arm_booked_hands": [
+        14
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        32,
+        34,
+        36
+      ],
+      "four_arm_booked_hands": [
+        34
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        32,
+        34,
+        74
+      ],
+      "four_arm_booked_hands": [
+        34,
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        32,
+        36,
+        75
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        32,
+        68,
+        73
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        32,
+        68,
+        74
+      ],
+      "four_arm_booked_hands": [
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        32,
+        68,
+        75
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        33,
+        37,
+        38
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        34,
+        70,
+        74
+      ],
+      "four_arm_booked_hands": [
+        34,
+        74
+      ]
+    },
+    {
+      "vertices": [
+        13,
+        35,
+        36,
+        72
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        35,
+        36,
+        75
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        35,
+        39,
+        75
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        36,
+        72,
+        73
+      ],
+      "four_arm_booked_hands": []
+    },
+    {
+      "vertices": [
+        13,
+        37,
+        38,
+        74
+      ],
+      "four_arm_booked_hands": [
+        74
+      ]
+    }
+  ],
+  "receiver_boundaries": [
+    {
+      "radius_in_journal_hops": 0,
+      "inside_observers": 1,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "fair_mean": 3.0,
+          "three_quarters_mean": 3.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 1,
+      "inside_observers": 4,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "fair_mean": 5.0,
+          "three_quarters_mean": 5.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 2,
+      "inside_observers": 9,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fair_mean": 8.0,
+          "three_quarters_mean": 8.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fair_mean": 8.0,
+          "three_quarters_mean": 8.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 3,
+      "inside_observers": 16,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "fair_mean": 12.0,
+          "three_quarters_mean": 12.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "fair_mean": 15.0,
+          "three_quarters_mean": 15.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "fair_mean": 3.0,
+          "three_quarters_mean": 3.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 4,
+      "inside_observers": 26,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fair_mean": 10.0,
+          "three_quarters_mean": 10.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "fair_mean": 26.0,
+          "three_quarters_mean": 26.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "fair_mean": 3.0,
+          "three_quarters_mean": 3.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 5,
+      "inside_observers": 35,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "fair_mean": 14.0,
+          "three_quarters_mean": 14.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "fair_mean": 4.0,
+          "three_quarters_mean": 4.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            36,
+            36,
+            36,
+            36
+          ],
+          "fair_mean": 36.0,
+          "three_quarters_mean": 36.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "fair_mean": 3.0,
+          "three_quarters_mean": 3.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "fair_mean": 4.0,
+          "three_quarters_mean": 4.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 6,
+      "inside_observers": 46,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "fair_mean": 12.0,
+          "three_quarters_mean": 12.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "fair_mean": 0.5,
+          "three_quarters_mean": 0.5,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "fair_mean": -0.5,
+          "three_quarters_mean": -0.5,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "fair_mean": 2.0,
+          "three_quarters_mean": 2.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            45,
+            45,
+            46,
+            46
+          ],
+          "fair_mean": 45.5,
+          "three_quarters_mean": 45.5,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "fair_mean": 4.5,
+          "three_quarters_mean": 4.5,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "fair_mean": 7.0,
+          "three_quarters_mean": 7.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 7,
+      "inside_observers": 57,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "fair_mean": 12.0,
+          "three_quarters_mean": 12.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            55,
+            55,
+            55,
+            55
+          ],
+          "fair_mean": 55.0,
+          "three_quarters_mean": 55.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            5,
+            5,
+            7,
+            7
+          ],
+          "fair_mean": 6.0,
+          "three_quarters_mean": 6.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            9,
+            9,
+            9,
+            9
+          ],
+          "fair_mean": 9.0,
+          "three_quarters_mean": 9.0,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 8,
+      "inside_observers": 66,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fair_mean": 10.0,
+          "three_quarters_mean": 10.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            3,
+            2,
+            3,
+            2
+          ],
+          "fair_mean": 2.5,
+          "three_quarters_mean": 2.5,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fair_mean": 64.0,
+          "three_quarters_mean": 64.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            6,
+            6,
+            8,
+            8
+          ],
+          "fair_mean": 7.0,
+          "three_quarters_mean": 7.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            13,
+            12,
+            13,
+            12
+          ],
+          "fair_mean": 12.5,
+          "three_quarters_mean": 12.5,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 9,
+      "inside_observers": 74,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "fair_mean": 5.0,
+          "three_quarters_mean": 5.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            73,
+            73,
+            73,
+            73
+          ],
+          "fair_mean": 73.0,
+          "three_quarters_mean": 73.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            6,
+            6,
+            8,
+            8
+          ],
+          "fair_mean": 7.0,
+          "three_quarters_mean": 7.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            13,
+            12,
+            13,
+            12
+          ],
+          "fair_mean": 12.5,
+          "three_quarters_mean": 12.5,
+          "total_variation": 0.0
+        }
+      }
+    },
+    {
+      "radius_in_journal_hops": 10,
+      "inside_observers": 78,
+      "counts": {
+        "mutual_seam_count": {
+          "values_00_01_10_11": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "fair_mean": 3.0,
+          "three_quarters_mean": 3.0,
+          "total_variation": 0.0
+        },
+        "strict_crossing_count": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "signed_outward_units": {
+          "values_00_01_10_11": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fair_mean": 0.0,
+          "three_quarters_mean": 0.0,
+          "total_variation": 0.0
+        },
+        "booked_signal_crossings": {
+          "values_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "fair_mean": 1.0,
+          "three_quarters_mean": 1.0,
+          "total_variation": 0.0
+        },
+        "inside_settled_load": {
+          "values_00_01_10_11": [
+            77,
+            77,
+            77,
+            77
+          ],
+          "fair_mean": 77.0,
+          "three_quarters_mean": 77.0,
+          "total_variation": 0.0
+        },
+        "inside_strict_endpoint_count": {
+          "values_00_01_10_11": [
+            6,
+            6,
+            8,
+            8
+          ],
+          "fair_mean": 7.0,
+          "three_quarters_mean": 7.0,
+          "total_variation": 0.0
+        },
+        "inside_bookings": {
+          "values_00_01_10_11": [
+            14,
+            13,
+            14,
+            13
+          ],
+          "fair_mean": 13.5,
+          "three_quarters_mean": 13.5,
+          "total_variation": 0.0
+        }
+      }
+    }
+  ],
+  "whole_sphere_records": {
+    "total_prepared_load": {
+      "values_00_01_10_11": [
+        79,
+        79,
+        79,
+        79
+      ],
+      "fair_mean": 79.0,
+      "three_quarters_mean": 79.0,
+      "total_variation": 0.0
+    },
+    "total_settled_load": {
+      "values_00_01_10_11": [
+        79,
+        79,
+        79,
+        79
+      ],
+      "fair_mean": 79.0,
+      "three_quarters_mean": 79.0,
+      "total_variation": 0.0
+    },
+    "strict_two_ended_services": {
+      "values_00_01_10_11": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "fair_mean": 3.5,
+      "three_quarters_mean": 3.5,
+      "total_variation": 0.0
+    },
+    "booked_terminals": {
+      "values_00_01_10_11": [
+        15,
+        14,
+        15,
+        14
+      ],
+      "fair_mean": 14.5,
+      "three_quarters_mean": 14.5,
+      "total_variation": 0.0
+    },
+    "total_booked_outbound_exposure": {
+      "values_00_01_10_11": [
+        1441,
+        1344,
+        1441,
+        1344
+      ],
+      "fair_mean": 1392.5,
+      "three_quarters_mean": 1392.5,
+      "total_variation": 0.0
+    },
+    "total_booked_return_exposure": {
+      "values_00_01_10_11": [
+        2665,
+        2484,
+        2665,
+        2484
+      ],
+      "fair_mean": 2574.5,
+      "three_quarters_mean": 2574.5,
+      "total_variation": 0.0
+    }
+  },
+  "covariance_with_strict_service_count": {
+    "booked_terminals": {
+      "fair": 0.0,
+      "three_quarters": -0.125
+    },
+    "total_booked_outbound_exposure": {
+      "fair": 0.0,
+      "three_quarters": -12.125
+    },
+    "total_booked_return_exposure": {
+      "fair": 0.0,
+      "three_quarters": -22.625
+    }
+  }
+}

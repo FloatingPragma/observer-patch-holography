@@ -1,0 +1,337 @@
+{
+  "law": "Reciprocal Seam v3",
+  "seed": 2026120219,
+  "quiet_identity_columns": 47,
+  "native_record_scope": "Sharp loads and mutually confirmed contact histories of the stated spheres.",
+  "added_instrument_scope": "Matched replicas, independent I5/5 for each originally single stock, common port frame, three colour filters, collective nondestructive S3 sign comparison and a common controlled-word X readout.",
+  "probabilities": {
+    "all_three_colour": "27/125",
+    "sign_given_all_colour": "1/27",
+    "sign_per_preparation": "1/125",
+    "sign_repeat_given_sign": "1"
+  },
+  "gauge_challenge": {
+    "signed_ports": 24,
+    "pulse_lengths_each": [
+      1,
+      6
+    ],
+    "selected_collective_X_plus": "1",
+    "rejected_collective_X_plus_after_six": "6/13",
+    "largest_operator_residual_below": "1e-12",
+    "three_times_Q_per_stock": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      -3
+    ]
+  },
+  "sphere_panels": [
+    {
+      "level": 1,
+      "observers": 80,
+      "archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "eligible_overlapping_windows": 0
+    },
+    {
+      "level": 2,
+      "observers": 320,
+      "archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "eligible_overlapping_windows": 59,
+      "selected": {
+        "strict_pair": [
+          17,
+          28
+        ],
+        "formation_rank": 2,
+        "three_initial_singles": [
+          2,
+          9,
+          14
+        ],
+        "internal_enrolled_seams": [
+          [
+            2,
+            14
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            17,
+            28
+          ]
+        ],
+        "subsequent_quiet_contacts_by_owner": {
+          "17": [
+            {
+              "dependency_rank": 16,
+              "peer": 2,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 45,
+              "peer": 19,
+              "own_load": 1,
+              "peer_load": 2
+            }
+          ],
+          "28": [
+            {
+              "dependency_rank": 3,
+              "peer": 31,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ],
+          "2": [
+            {
+              "dependency_rank": 16,
+              "peer": 17,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 17,
+              "peer": 14,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ],
+          "9": [
+            {
+              "dependency_rank": 15,
+              "peer": 22,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 18,
+              "peer": 11,
+              "own_load": 1,
+              "peer_load": 0
+            },
+            {
+              "dependency_rank": 19,
+              "peer": 14,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ],
+          "14": [
+            {
+              "dependency_rank": 17,
+              "peer": 2,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 19,
+              "peer": 9,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 46,
+              "peer": 15,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ]
+        }
+      },
+      "passive_selected_and_rejected_half_units": {
+        "site": [
+          0,
+          0
+        ],
+        "bond": [
+          0,
+          0
+        ]
+      },
+      "simulated_added_meter_counts": {
+        "preparations": 25000,
+        "all_three_colour": 5348,
+        "sign_herald": 189,
+        "selected_repeat_yes_after_registered_quiet_contacts": 189,
+        "six_turn_X_plus_given_sign_herald": 189,
+        "six_turn_X_plus_given_colour_and_rejection": 2343,
+        "six_turn_X_trials_given_colour_and_rejection": 5159
+      }
+    },
+    {
+      "level": 3,
+      "observers": 1280,
+      "archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+      "eligible_overlapping_windows": 195,
+      "selected": {
+        "strict_pair": [
+          17,
+          28
+        ],
+        "formation_rank": 3,
+        "three_initial_singles": [
+          21,
+          29,
+          31
+        ],
+        "internal_enrolled_seams": [
+          [
+            17,
+            28
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ]
+        ],
+        "subsequent_quiet_contacts_by_owner": {
+          "17": [
+            {
+              "dependency_rank": 21,
+              "peer": 402,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 30,
+              "peer": 19,
+              "own_load": 1,
+              "peer_load": 2
+            }
+          ],
+          "28": [
+            {
+              "dependency_rank": 4,
+              "peer": 31,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ],
+          "21": [
+            {
+              "dependency_rank": 14,
+              "peer": 23,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 24,
+              "peer": 54,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 25,
+              "peer": 29,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ],
+          "29": [
+            {
+              "dependency_rank": 12,
+              "peer": 26,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 25,
+              "peer": 21,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 29,
+              "peer": 31,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ],
+          "31": [
+            {
+              "dependency_rank": 4,
+              "peer": 28,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 29,
+              "peer": 29,
+              "own_load": 1,
+              "peer_load": 1
+            },
+            {
+              "dependency_rank": 31,
+              "peer": 30,
+              "own_load": 1,
+              "peer_load": 1
+            }
+          ]
+        }
+      },
+      "passive_selected_and_rejected_half_units": {
+        "site": [
+          0,
+          0
+        ],
+        "bond": [
+          0,
+          0
+        ]
+      },
+      "simulated_added_meter_counts": {
+        "preparations": 25000,
+        "all_three_colour": 5452,
+        "sign_herald": 187,
+        "selected_repeat_yes_after_registered_quiet_contacts": 187,
+        "six_turn_X_plus_given_sign_herald": 187,
+        "six_turn_X_plus_given_colour_and_rejection": 2413,
+        "six_turn_X_trials_given_colour_and_rejection": 5265
+      }
+    }
+  ],
+  "energy": {
+    "native_blank_seam_columns_conserving_total_load": 49,
+    "site_meter_completions": [
+      {
+        "uniform_extra_energy_per_load_in_gaps": 0,
+        "load_0_1_2_energies": [
+          0,
+          0,
+          1
+        ],
+        "formation_weight_gain_in_gaps": 1,
+        "neutral_region_minus_five_vacancies_in_gaps": 0
+      },
+      {
+        "uniform_extra_energy_per_load_in_gaps": 1,
+        "load_0_1_2_energies": [
+          0,
+          1,
+          3
+        ],
+        "formation_weight_gain_in_gaps": 1,
+        "neutral_region_minus_five_vacancies_in_gaps": 5
+      }
+    ]
+  }
+}

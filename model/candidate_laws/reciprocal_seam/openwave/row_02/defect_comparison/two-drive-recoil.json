@@ -1,0 +1,89 @@
+{
+  "units": "One reference gap for kinetic and rest energies. Squared cp differences use gap squared.",
+  "domain": "Two separately stopped recoiling carriers with the same two rest energies on all releases. A closed two-body release at rest ensures equal momentum magnitudes on each shot. Any invisible, radiative, actuator, or background momentum contribution must be independently excluded or bounded. Each stopping reading is a calibrated kinetic-energy difference. Absolute momentum and a vacuum production threshold do not enter the inversion.",
+  "training_kinetic_pairs": [
+    [
+      "2/3",
+      "1/3"
+    ],
+    [
+      "5/4",
+      "3/4"
+    ]
+  ],
+  "difference_of_products_by_two_drives": "-1/12",
+  "reference_rest_energies": [
+    "1/2",
+    "3/2"
+  ],
+  "inferred_rest_energies": [
+    "1/2",
+    "3/2"
+  ],
+  "simultaneous_absolute_stop_error": "1/10000",
+  "per_shot_squared_cp_mismatch_bound": "1/10000",
+  "difference_of_products_interval": [
+    "-2509/30000",
+    "-2491/30000"
+  ],
+  "certified_rest_energy_intervals": [
+    [
+      "955481/1930000",
+      "12578753/24910000"
+    ],
+    [
+      "37373753/25090000",
+      "37626253/24910000"
+    ]
+  ],
+  "finite_interval_proof": "Independent endpoint arithmetic on closed rational intervals encloses every admissible value of each expression; division is used only when the entire determinant interval excludes zero. Training requires a controlled rank-two response. The 64 error-box corners are also replayed.",
+  "third_release": {
+    "measured_minus_stopping_work": "9/5",
+    "predicted_plus_stopping_work": "6/5",
+    "held_plus_stopping_work": "6/5",
+    "held_squared_cp_difference_interval": [
+      "-105593973/2403815000",
+      "2243909/51145000"
+    ],
+    "sham_plus_work": "11/10",
+    "sham_squared_cp_difference_interval": [
+      "5867591181/12019075000",
+      "1900809801/3324425000"
+    ],
+    "sham_exceeds_allowed_momentum_mismatch": true
+  },
+  "singular_controls": {
+    "equal_mass_reads": [
+      "1/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "compatible_equal_mass_values": [
+      "1/2",
+      "3/2"
+    ],
+    "incompatible_proportional_rows": [
+      "1",
+      "2",
+      "2",
+      "4"
+    ],
+    "near_equal_reference": [
+      "1",
+      "1001/1000"
+    ],
+    "near_equal_reads": [
+      "1501/3001",
+      "1500/3001",
+      "4002/4001",
+      "4000/4001"
+    ],
+    "near_equal_determinant_interval": [
+      "-46021003/120070010000",
+      "26021003/120070010000"
+    ],
+    "near_equal_certified_energies": null
+  },
+  "Reciprocal_Seam_v3_native_rest_energies": null
+}

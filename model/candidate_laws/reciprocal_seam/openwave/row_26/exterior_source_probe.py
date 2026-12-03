@@ -228,10 +228,10 @@ def derive(bundle):
 
 def acquire(work, table):
     from ...experiments.neutral_current.native_preparation import CANDIDATE, NativePreparation, TABLE_HASH, build_table
-    from ...v3.particles.source_intervention import journals
-    from ...v3.spacetime.radial_acquisition import selected_route
+    from ...particles.source_intervention import journals
+    from ...spacetime.radial_acquisition import selected_route
 
-    runs = CANDIDATE / "v3/runs"
+    runs = CANDIDATE / "runs"
     archive = runs / "level1-seed2026120113.npz"
     table = table or build_table(work)
     with np.load(archive, allow_pickle=False) as saved:

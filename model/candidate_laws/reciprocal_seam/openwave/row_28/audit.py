@@ -15,7 +15,7 @@ from model.executable_model.spherical_carrier import SphericalCarrier
 HERE = Path(__file__).resolve().parent
 CANDIDATES = HERE.parents[2]
 SKY = CANDIDATES / "mamenas_visser/openwave/gravity_geometry/row28_level"
-SLICE = HERE.parents[1] / "v3/runs/level202-r3000"
+SLICE = HERE.parents[1] / "runs/level202-r3000"
 
 
 def journal_coverage():

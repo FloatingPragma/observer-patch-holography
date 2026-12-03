@@ -28,7 +28,7 @@ def check_file(path, digest):
 
 
 def read13(folder):
-    identity = json.loads((LAW / "v3/runs/level13-material-identity.json").read_text())
+    identity = json.loads((LAW / "runs/level13-material-identity.json").read_text())
     if not identity["passed"] or identity["owners_compared_exhaustively"] != 20 * 4**13:
         raise ValueError("Incomplete Level 13 material identification")
     check_file(folder / "manifest.json", identity["archived_manifest_sha256"])
@@ -84,7 +84,7 @@ def quiet_faces(owners, neighbors, reverse, rows, core):
 
 
 def read202(folder, contract):
-    receipt = json.loads((LAW / "v3/runs/level202-r3000/level202-central.json").read_text())
+    receipt = json.loads((LAW / "runs/level202-r3000/level202-central.json").read_text())
     n = receipt["buffered_owners"]
     pins = {}
     def load(name, dtype, shape):

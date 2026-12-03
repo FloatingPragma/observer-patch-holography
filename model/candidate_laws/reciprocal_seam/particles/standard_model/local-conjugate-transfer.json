@@ -1,0 +1,1061 @@
+{
+  "birth_geometry": {
+    "component_id": 4293383343,
+    "source_offset": 1431127786,
+    "partner_offset": 1431127797,
+    "receiver_offset": 1431127787,
+    "formation_rank": 1,
+    "bond_work_half_gaps": 1,
+    "disposition": "third_in_core"
+  },
+  "source_mouth": [
+    1431127786,
+    0
+  ],
+  "paid_spectator_port": [
+    1431127786,
+    1
+  ],
+  "guide_reference": "independent fair upper/lower draws with one weak stock per port",
+  "source_enrollment_probability_each_original_tag": 0.5,
+  "charge_upper_lower": [
+    0,
+    -1
+  ],
+  "signed_excess": "swap minus hold on the same original tag; negative excess reverses every positive entry",
+  "seed": 2026120307,
+  "guides": {
+    "minimal": {
+      "station_ports": [
+        [
+          1431127786,
+          3
+        ],
+        [
+          1431127786,
+          4
+        ],
+        [
+          1431127786,
+          5
+        ],
+        [
+          1431127786,
+          0
+        ],
+        [
+          1431127797,
+          3
+        ],
+        [
+          1431127797,
+          2
+        ],
+        [
+          1431127797,
+          4
+        ],
+        [
+          1431127797,
+          5
+        ]
+      ],
+      "gateway_live": {
+        "guide_mean_energy_both_enrolled_signs": 1.75,
+        "second_derivative_of_positive_excess_at_zero": [
+          0.0,
+          0.0,
+          0.5,
+          -1.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clock_records": [
+          {
+            "clock": 0,
+            "positive_excess_charge_by_port": [
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": 0.0
+          },
+          {
+            "clock": 1,
+            "positive_excess_charge_by_port": [
+              0.0003817069,
+              0.0126595306,
+              0.1862104606,
+              0.6014977891,
+              0.186204771,
+              0.0126711142,
+              0.0003685536,
+              6.074e-06
+            ],
+            "positive_excess_charge_at_partner": 0.1992505127
+          },
+          {
+            "clock": 4,
+            "positive_excess_charge_by_port": [
+              0.2091639668,
+              0.0775414539,
+              0.1175630582,
+              0.1868347998,
+              0.1171236995,
+              0.1245396854,
+              0.0950545502,
+              0.0721787862
+            ],
+            "positive_excess_charge_at_partner": 0.4088967212
+          },
+          {
+            "clock": 8,
+            "positive_excess_charge_by_port": [
+              0.1689929429,
+              0.1142898567,
+              0.1907128835,
+              0.0698117753,
+              0.1035570811,
+              0.0635382834,
+              0.1833807704,
+              0.1057164066
+            ],
+            "positive_excess_charge_at_partner": 0.4561925415
+          },
+          {
+            "clock": 512,
+            "positive_excess_charge_by_port": [
+              0.084121844,
+              0.1188273235,
+              0.1270292522,
+              0.2155200466,
+              0.1084811198,
+              0.1540170376,
+              0.1040510196,
+              0.0879523567
+            ],
+            "positive_excess_charge_at_partner": 0.4545015337
+          },
+          {
+            "clock": 4096,
+            "positive_excess_charge_by_port": [
+              0.1112978055,
+              0.1134313769,
+              0.1178870118,
+              0.1248069323,
+              0.2083949041,
+              0.1315210401,
+              0.0834085808,
+              0.1092523485
+            ],
+            "positive_excess_charge_at_partner": 0.5325768734
+          }
+        ],
+        "simulated_single_trial_censuses_at_clock_4": [
+          {
+            "initial_source_tag": "lower",
+            "spectator_before_swap": "upper",
+            "guide_charge_change_at_loading": 1,
+            "spectator_charge_change": -1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 131570,
+              "upper_counts_by_port": [
+                79485,
+                70822,
+                73504,
+                77927,
+                73095,
+                74220,
+                72212,
+                70789
+              ],
+              "by_number_of_uppers_at_partner": [
+                4524,
+                26446,
+                49803,
+                38924,
+                11873
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 131049,
+              "upper_counts_by_port": [
+                51484,
+                60356,
+                57874,
+                53260,
+                57687,
+                57654,
+                59165,
+                60547
+              ],
+              "by_number_of_uppers_at_partner": [
+                11741,
+                39382,
+                48903,
+                26227,
+                4796
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              0.2112663949,
+              0.0777232496,
+              0.1170473164,
+              0.1858726069,
+              0.1153656522,
+              0.1241680479,
+              0.0973761717,
+              0.0760149625
+            ],
+            "observed_excess_charge_at_partner": 0.4129248342,
+            "simultaneous_99_port_radius": 0.0086283091,
+            "simultaneous_99_partner_total_radius": 0.0345132365
+          },
+          {
+            "initial_source_tag": "upper",
+            "spectator_before_swap": "lower",
+            "guide_charge_change_at_loading": -1,
+            "spectator_charge_change": 1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 131354,
+              "upper_counts_by_port": [
+                51683,
+                61007,
+                58298,
+                53238,
+                58340,
+                57476,
+                59194,
+                60771
+              ],
+              "by_number_of_uppers_at_partner": [
+                11808,
+                39172,
+                49180,
+                26527,
+                4667
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 131180,
+              "upper_counts_by_port": [
+                78979,
+                70364,
+                73373,
+                77411,
+                73458,
+                73662,
+                71878,
+                70315
+              ],
+              "by_number_of_uppers_at_partner": [
+                4683,
+                26407,
+                49231,
+                38992,
+                11867
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              -0.2086023986,
+              -0.0719455238,
+              -0.1155071299,
+              -0.1848111183,
+              -0.1158353479,
+              -0.1239681081,
+              -0.0972893139,
+              -0.0733686629
+            ],
+            "observed_excess_charge_at_partner": -0.4104614328,
+            "simultaneous_99_port_radius": 0.0086296907,
+            "simultaneous_99_partner_total_radius": 0.0345187628
+          }
+        ]
+      },
+      "gateway_held": {
+        "guide_mean_energy_both_enrolled_signs": 1.5,
+        "second_derivative_of_positive_excess_at_zero": [
+          0.0,
+          0.0,
+          0.5,
+          -0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clock_records": [
+          {
+            "clock": 0,
+            "positive_excess_charge_by_port": [
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": 0.0
+          },
+          {
+            "clock": 1,
+            "positive_excess_charge_by_port": [
+              0.0003950844,
+              0.01339169,
+              0.2070405048,
+              0.7791727209,
+              -0.0,
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 4,
+            "positive_excess_charge_by_port": [
+              0.369176366,
+              0.1920886178,
+              0.2651687221,
+              0.1735662941,
+              0.0,
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 8,
+            "positive_excess_charge_by_port": [
+              0.267190684,
+              0.4480758204,
+              0.0872402397,
+              0.1974932558,
+              -0.0,
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 512,
+            "positive_excess_charge_by_port": [
+              0.1722036959,
+              0.2974745834,
+              0.3379672176,
+              0.1923545031,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 4096,
+            "positive_excess_charge_by_port": [
+              0.1525858385,
+              0.1354852315,
+              0.2259076526,
+              0.4860212775,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          }
+        ],
+        "simulated_single_trial_censuses_at_clock_4": [
+          {
+            "initial_source_tag": "lower",
+            "spectator_before_swap": "upper",
+            "guide_charge_change_at_loading": 1,
+            "spectator_charge_change": -1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 131057,
+              "upper_counts_by_port": [
+                89755,
+                78274,
+                83181,
+                76899,
+                65753,
+                65754,
+                65357,
+                65539
+              ],
+              "by_number_of_uppers_at_partner": [
+                8076,
+                32770,
+                49204,
+                32803,
+                8204
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 131096,
+              "upper_counts_by_port": [
+                41447,
+                53029,
+                47888,
+                54285,
+                65235,
+                65971,
+                65713,
+                65344
+              ],
+              "by_number_of_uppers_at_partner": [
+                8147,
+                32850,
+                49134,
+                32715,
+                8250
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              0.3686970566,
+              0.1927464821,
+              0.2694037426,
+              0.1726740987,
+              0.0041005584,
+              -0.0015060177,
+              -0.0025672106,
+              0.0016362294
+            ],
+            "observed_excess_charge_at_partner": 0.0016635595,
+            "simultaneous_99_port_radius": 0.0086359576,
+            "simultaneous_99_partner_total_radius": 0.0345438304
+          },
+          {
+            "initial_source_tag": "upper",
+            "spectator_before_swap": "lower",
+            "guide_charge_change_at_loading": -1,
+            "spectator_charge_change": 1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 131005,
+              "upper_counts_by_port": [
+                41324,
+                52736,
+                47887,
+                54173,
+                65424,
+                65468,
+                65741,
+                65563
+              ],
+              "by_number_of_uppers_at_partner": [
+                8210,
+                32632,
+                49120,
+                32848,
+                8195
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 130838,
+              "upper_counts_by_port": [
+                89589,
+                78169,
+                82662,
+                77029,
+                65254,
+                65112,
+                65240,
+                65115
+              ],
+              "by_number_of_uppers_at_partner": [
+                8321,
+                32922,
+                49090,
+                32401,
+                8104
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              -0.3692939223,
+              -0.1948992324,
+              -0.2662532632,
+              -0.1752171204,
+              0.0006618877,
+              0.0020830644,
+              0.0031886453,
+              0.0027852984
+            ],
+            "observed_excess_charge_at_partner": 0.0087188958,
+            "simultaneous_99_port_radius": 0.0086410699,
+            "simultaneous_99_partner_total_radius": 0.0345642795
+          }
+        ]
+      }
+    },
+    "guarded": {
+      "station_ports": [
+        [
+          1431127786,
+          6
+        ],
+        [
+          1431127786,
+          3
+        ],
+        [
+          1431127786,
+          4
+        ],
+        [
+          1431127786,
+          5
+        ],
+        [
+          1431127786,
+          0
+        ],
+        [
+          1431127797,
+          3
+        ],
+        [
+          1431127797,
+          2
+        ],
+        [
+          1431127797,
+          4
+        ],
+        [
+          1431127797,
+          5
+        ],
+        [
+          1431127797,
+          0
+        ]
+      ],
+      "gateway_live": {
+        "guide_mean_energy_both_enrolled_signs": 2.25,
+        "second_derivative_of_positive_excess_at_zero": [
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          -1.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clock_records": [
+          {
+            "clock": 0,
+            "positive_excess_charge_by_port": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": 0.0
+          },
+          {
+            "clock": 1,
+            "positive_excess_charge_by_port": [
+              6.074e-06,
+              0.0003685536,
+              0.0126711148,
+              0.1862048092,
+              0.6014988905,
+              0.1862048478,
+              0.0126710154,
+              0.0003687015,
+              5.9318e-06,
+              6.16e-08
+            ],
+            "positive_excess_charge_at_partner": 0.199250558
+          },
+          {
+            "clock": 4,
+            "positive_excess_charge_by_port": [
+              0.0722048014,
+              0.0951850257,
+              0.1252118649,
+              0.1172702938,
+              0.1806602166,
+              0.1175430165,
+              0.1180106774,
+              0.1148396612,
+              0.0444021736,
+              0.0146722691
+            ],
+            "positive_excess_charge_at_partner": 0.4094677977
+          },
+          {
+            "clock": 8,
+            "positive_excess_charge_by_port": [
+              0.1192937916,
+              0.1563733516,
+              0.0994438832,
+              0.0800833778,
+              0.0815642618,
+              0.1098529059,
+              0.0725609801,
+              0.0662642133,
+              0.1063327054,
+              0.1082305293
+            ],
+            "positive_excess_charge_at_partner": 0.463241334
+          },
+          {
+            "clock": 512,
+            "positive_excess_charge_by_port": [
+              0.0987330157,
+              0.1058695259,
+              0.1032686056,
+              0.0960211472,
+              0.1143438842,
+              0.0805506422,
+              0.1051143046,
+              0.0910248713,
+              0.0949328688,
+              0.1101411346
+            ],
+            "positive_excess_charge_at_partner": 0.4817638214
+          },
+          {
+            "clock": 4096,
+            "positive_excess_charge_by_port": [
+              0.0883280684,
+              0.0937239122,
+              0.0872828341,
+              0.09202099,
+              0.1262411586,
+              0.130345818,
+              0.0980293423,
+              0.1050854138,
+              0.0926714377,
+              0.0862710247
+            ],
+            "positive_excess_charge_at_partner": 0.5124030366
+          }
+        ],
+        "simulated_single_trial_censuses_at_clock_4": [
+          {
+            "initial_source_tag": "lower",
+            "spectator_before_swap": "upper",
+            "guide_charge_change_at_loading": 1,
+            "spectator_charge_change": -1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 130944,
+              "upper_counts_by_port": [
+                70013,
+                71718,
+                73734,
+                73013,
+                77071,
+                72857,
+                73349,
+                72884,
+                68468,
+                66443
+              ],
+              "by_number_of_uppers_at_partner": [
+                2340,
+                15483,
+                37766,
+                44207,
+                25375,
+                5773
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 131132,
+              "upper_counts_by_port": [
+                61256,
+                59416,
+                57639,
+                57817,
+                53660,
+                58027,
+                58108,
+                57867,
+                62722,
+                64516
+              ],
+              "by_number_of_uppers_at_partner": [
+                5774,
+                25430,
+                44141,
+                37924,
+                15559,
+                2304
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              0.0675465915,
+              0.0945990876,
+              0.1235462129,
+              0.1166826314,
+              0.17937386,
+              0.1138898427,
+              0.1170294759,
+              0.1153161823,
+              0.0445680798,
+              0.0154225825
+            ],
+            "observed_excess_charge_at_partner": 0.4062261632,
+            "simultaneous_99_port_radius": 0.0086372283,
+            "simultaneous_99_partner_total_radius": 0.0431861415
+          },
+          {
+            "initial_source_tag": "upper",
+            "spectator_before_swap": "lower",
+            "guide_charge_change_at_loading": -1,
+            "spectator_charge_change": 1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 131053,
+              "upper_counts_by_port": [
+                60735,
+                59638,
+                57191,
+                57901,
+                53892,
+                57399,
+                57610,
+                58118,
+                62588,
+                64543
+              ],
+              "by_number_of_uppers_at_partner": [
+                5860,
+                25735,
+                44085,
+                37505,
+                15502,
+                2366
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 130964,
+              "upper_counts_by_port": [
+                69992,
+                71668,
+                73722,
+                73314,
+                77543,
+                73171,
+                73352,
+                73053,
+                68590,
+                66251
+              ],
+              "by_number_of_uppers_at_partner": [
+                2292,
+                15561,
+                37728,
+                44098,
+                25319,
+                5966
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              -0.0709984883,
+              -0.0921665575,
+              -0.1265220919,
+              -0.1179890765,
+              -0.1808710702,
+              -0.1207276847,
+              -0.1204997082,
+              -0.1143403438,
+              -0.0461539387,
+              -0.01337644
+            ],
+            "observed_excess_charge_at_partner": -0.4150981153,
+            "simultaneous_99_port_radius": 0.008638199,
+            "simultaneous_99_partner_total_radius": 0.0431909948
+          }
+        ]
+      },
+      "gateway_held": {
+        "guide_mean_energy_both_enrolled_signs": 2.0,
+        "second_derivative_of_positive_excess_at_zero": [
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          -0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clock_records": [
+          {
+            "clock": 0,
+            "positive_excess_charge_by_port": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": 0.0
+          },
+          {
+            "clock": 1,
+            "positive_excess_charge_by_port": [
+              6.2177e-06,
+              0.0003815561,
+              0.0134037899,
+              0.2070343327,
+              0.7791741035,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 4,
+            "positive_excess_charge_by_port": [
+              0.1063465844,
+              0.1798622478,
+              0.3195598675,
+              0.2067199154,
+              0.187511385,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 8,
+            "positive_excess_charge_by_port": [
+              0.3047003675,
+              0.2911674169,
+              0.1160034513,
+              0.1783148794,
+              0.1098138849,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 512,
+            "positive_excess_charge_by_port": [
+              0.4423756935,
+              0.1081225111,
+              0.0734818261,
+              0.1596145728,
+              0.2164053965,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          },
+          {
+            "clock": 4096,
+            "positive_excess_charge_by_port": [
+              0.3064835113,
+              0.2665688216,
+              0.2344888017,
+              0.1718991589,
+              0.0205597064,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "positive_excess_charge_at_partner": -0.0
+          }
+        ],
+        "simulated_single_trial_censuses_at_clock_4": [
+          {
+            "initial_source_tag": "lower",
+            "spectator_before_swap": "upper",
+            "guide_charge_change_at_loading": 1,
+            "spectator_charge_change": -1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 130969,
+              "upper_counts_by_port": [
+                72473,
+                77302,
+                86738,
+                78869,
+                77552,
+                65543,
+                65576,
+                65395,
+                65545,
+                65311
+              ],
+              "by_number_of_uppers_at_partner": [
+                4029,
+                20339,
+                41257,
+                40924,
+                20355,
+                4065
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 130957,
+              "upper_counts_by_port": [
+                58696,
+                53464,
+                44414,
+                51531,
+                53120,
+                65588,
+                65715,
+                65070,
+                65687,
+                65279
+              ],
+              "by_number_of_uppers_at_partner": [
+                4115,
+                20516,
+                40828,
+                41030,
+                20263,
+                4205
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              0.1051517649,
+              0.181975131,
+              0.3231293681,
+              0.2087003646,
+              0.1865107961,
+              -0.0003894817,
+              -0.0011072977,
+              0.0024359767,
+              -0.0011301843,
+              0.0001986598
+            ],
+            "observed_excess_charge_at_partner": 7.6728e-06,
+            "simultaneous_99_port_radius": 0.0086396989,
+            "simultaneous_99_partner_total_radius": 0.0431984946
+          },
+          {
+            "initial_source_tag": "upper",
+            "spectator_before_swap": "lower",
+            "guide_charge_change_at_loading": -1,
+            "spectator_charge_change": 1,
+            "swap": {
+              "attempts": 262144,
+              "enrolled": 131293,
+              "upper_counts_by_port": [
+                58620,
+                53788,
+                44574,
+                52084,
+                53187,
+                65710,
+                65514,
+                65804,
+                65749,
+                65670
+              ],
+              "by_number_of_uppers_at_partner": [
+                4218,
+                20334,
+                40801,
+                41380,
+                20429,
+                4131
+              ]
+            },
+            "hold_source": {
+              "attempts": 262144,
+              "enrolled": 130996,
+              "upper_counts_by_port": [
+                72365,
+                76980,
+                86373,
+                79014,
+                77681,
+                65057,
+                65208,
+                65508,
+                65292,
+                65118
+              ],
+              "by_number_of_uppers_at_partner": [
+                4194,
+                20662,
+                41059,
+                40876,
+                20250,
+                3955
+              ]
+            },
+            "observed_excess_charge_by_port": [
+              -0.1059391527,
+              -0.1779724167,
+              -0.319855809,
+              -0.2064782135,
+              -0.1879012731,
+              0.0038501661,
+              0.0012046149,
+              0.0011232688,
+              0.0023532637,
+              0.0030798409
+            ],
+            "observed_excess_charge_at_partner": 0.0116111544,
+            "simultaneous_99_port_radius": 0.0086337238,
+            "simultaneous_99_partner_total_radius": 0.0431686191
+          }
+        ]
+      }
+    }
+  }
+}

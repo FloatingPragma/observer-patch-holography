@@ -1,0 +1,128 @@
+{
+  "scope": "One archive, one registered blade, all certified Level 202 reporting owners. On compensated returns fit idle and 24 signed one-port settings, then test 132 ordered two-port settings. Independently compare the reconstructed spectrum to the original outward-chart registers on fresh matched cohorts.",
+  "phase_model": "A constant relative weak-minus-colour phase per booked pulse on the active held-code leg; the held reference defines phase. Broad-band free particle proper-time evolution and transport are separate premises.",
+  "analytic_test": "For total booked exposure t and excess phase rate w, each stock/reference outcome has probability C+A*cos(t*w)+B*sin(t*w). Average the known coefficients on the actual acquired chart and pulse settings. Intersect every periodic solution of the eight count inequalities on [-pi, pi], using a two-sided Hoeffding union bound conditional on registered settings and simulated independent draws. Integer exposure times repeat the result every 2*pi.",
+  "native_blade": "22-33",
+  "held_code_bookings": 94309,
+  "formed_bookings_in_same_menu_with_absent_held_code_meter": 6804,
+  "idle_probability": "1/2 + sin(relative phase)/5",
+  "formed_weak_stock_prediction": "A whole weak block phase multiplies the two original weak-spin amplitude branches equally. Every original one-path joint Pauli probability is invariant for every rate.",
+  "cohorts": [
+    {
+      "role": "fit_idle_or_single_port",
+      "clock_exposure_pulses": 180,
+      "cohort": 606,
+      "original_plus": 304,
+      "mean_probability_constant_cosine_sine": [
+        0.5,
+        0.0,
+        0.2
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0780208935
+    },
+    {
+      "role": "fit_idle_or_single_port",
+      "clock_exposure_pulses": 181,
+      "cohort": 7151,
+      "original_plus": 4131,
+      "mean_probability_constant_cosine_sine": [
+        0.500006972399,
+        0.078803273858,
+        0.169959572095
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0227124426
+    },
+    {
+      "role": "fit_idle_or_single_port",
+      "clock_exposure_pulses": 191,
+      "cohort": 7263,
+      "original_plus": 3038,
+      "mean_probability_constant_cosine_sine": [
+        0.499932355966,
+        -0.078927634249,
+        0.169905295201
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0225366422
+    },
+    {
+      "role": "withheld_two_port",
+      "clock_exposure_pulses": 182,
+      "cohort": 79289,
+      "original_plus": 50285,
+      "mean_probability_constant_cosine_sine": [
+        0.500056218411,
+        0.13571697553,
+        0.114424594155
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0068208855
+    },
+    {
+      "role": "withheld_outward_chart",
+      "clock_exposure_pulses": 96,
+      "cohort": 606,
+      "original_plus": 291,
+      "mean_probability_constant_cosine_sine": [
+        0.5,
+        -0.017088147736,
+        -0.0
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0780208935
+    },
+    {
+      "role": "withheld_outward_chart",
+      "clock_exposure_pulses": 97,
+      "cohort": 7151,
+      "original_plus": 3437,
+      "mean_probability_constant_cosine_sine": [
+        0.500088968383,
+        -0.014059591609,
+        0.00677022383
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0227124426
+    },
+    {
+      "role": "withheld_outward_chart",
+      "clock_exposure_pulses": 98,
+      "cohort": 79289,
+      "original_plus": 38865,
+      "mean_probability_constant_cosine_sine": [
+        0.499977501945,
+        -0.009675765924,
+        0.011609156739
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0068208855
+    },
+    {
+      "role": "withheld_outward_chart",
+      "clock_exposure_pulses": 107,
+      "cohort": 7263,
+      "original_plus": 3474,
+      "mean_probability_constant_cosine_sine": [
+        0.50004766232,
+        -0.014267361743,
+        -0.007047534433
+      ],
+      "simultaneous_99_probability_halfwidth": 0.0225366422
+    }
+  ],
+  "search_unit": "radians per booked exposure pulse",
+  "admissible_band_counts_by_stage": {
+    "fit_idle_or_single_port": 16,
+    "withheld_two_port": 2,
+    "withheld_outward_chart": 1
+  },
+  "fundamental_period": "2*pi",
+  "admissible_bands_within_minus_pi_plus_pi": [
+    [
+      -0.000387263,
+      0.000259288
+    ]
+  ],
+  "admissible_fraction_of_one_alias_period": 0.0001029,
+  "input_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "tables.bin": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5"
+  }
+}

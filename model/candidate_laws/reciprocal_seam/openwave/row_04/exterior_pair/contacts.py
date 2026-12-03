@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from ....v3.thermal_probes.work.work_probe import observed
+from ....thermal_probes.work.work_probe import observed
 from ...row_30.cross_level import RUNS, check_digest, level202_rows, require
 
 

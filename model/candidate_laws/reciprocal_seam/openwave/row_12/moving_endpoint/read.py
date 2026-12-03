@@ -10,12 +10,12 @@ import numpy as np
 
 from model.candidate_laws.reciprocal_seam.openwave.row_09.witnessed_pair import read_inputs, require
 from model.candidate_laws.reciprocal_seam.openwave.row_12.relative_charge import check_file, native_weights
-from model.candidate_laws.reciprocal_seam.v3.observer_tests.scalar.search import response_tables
-from model.candidate_laws.reciprocal_seam.openwave.row_01.charge_contours import contour
+from model.candidate_laws.reciprocal_seam.observer_tests.scalar.search import response_tables
+from model.candidate_laws.reciprocal_seam_history.openwave.row_01.charge_contours import contour
 from model.experiments.joined_seam.replay import charged_write, VACANT, DOUBLE, WEAK_UP, WEAK_DOWN
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[2] / "v3/runs"
+RUNS = HERE.parents[2] / "runs"
 PANELS = ("all", "same_nonzero", "same_nonzero_rigid", "both_zero_rigid")
 
 

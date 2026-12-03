@@ -10,7 +10,7 @@ import numpy as np
 
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT
 from ..row_04.free_meter import SIZE
-from ...v3.thermal_probes.work.work_probe import before, instrument, observed, step
+from ...thermal_probes.work.work_probe import before, instrument, observed, step
 from .core_bookings import HERE, INPUT, INPUT_SHA256, level202_rows, require
 from .herald import quiet_return, single_pair_laws
 

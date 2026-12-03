@@ -1,0 +1,191 @@
+{
+  "law": "Reciprocal Seam v3, release 20261201-versioned-v3",
+  "scope": "Every complete footprint with at least one corrected Z third-observer delivery in the two published cuts. A mixed footprint is enumerated independently for each observed branch.",
+  "boards": {
+    "l13": {
+      "complete_footprints": 39823,
+      "original_deliveries_checked": 5544,
+      "corrected_Z_observations": 1881,
+      "footprint_classes": {
+        "neither": 37947,
+        "upper": 981,
+        "lower": 891,
+        "lower+upper": 4
+      },
+      "footprints_enumerated": 1876,
+      "branch_specific_mass_trials": {
+        "upper": 2955,
+        "lower": 2685
+      },
+      "conserved_offset_trials_reproducing_both_meter_readings": 5640,
+      "independently_weighed_native_tags": 0
+    },
+    "l202": {
+      "complete_footprints": 528330,
+      "original_deliveries_checked": 74020,
+      "corrected_Z_observations": 24700,
+      "footprint_classes": {
+        "neither": 503711,
+        "upper": 12323,
+        "lower": 12253,
+        "lower+upper": 43
+      },
+      "footprints_enumerated": 24619,
+      "branch_specific_mass_trials": {
+        "upper": 37098,
+        "lower": 36888
+      },
+      "conserved_offset_trials_reproducing_both_meter_readings": 73986,
+      "independently_weighed_native_tags": 0
+    }
+  },
+  "reference": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+  "hypotheses_by_observed_branch": {
+    "lower": [
+      {
+        "id": "electron_reference",
+        "trial_mass_eV_over_c2": "510998.95069000000",
+        "prospective_free_shell": [
+          {
+            "pc_eV": "1000000",
+            "total_E_eV": "1122995.960636672",
+            "E_minus_E0_eV": "611997.0099466717"
+          },
+          {
+            "pc_eV": "2000000",
+            "total_E_eV": "2064248.029575487",
+            "E_minus_E0_eV": "1553249.078885487"
+          }
+        ]
+      },
+      {
+        "id": "muon_reference",
+        "trial_mass_eV_over_c2": "105658375.5000000",
+        "prospective_free_shell": [
+          {
+            "pc_eV": "1000000",
+            "total_E_eV": "105663107.6265458",
+            "E_minus_E0_eV": "4732.126545795485"
+          },
+          {
+            "pc_eV": "2000000",
+            "total_E_eV": "105677302.7347831",
+            "E_minus_E0_eV": "18927.23478312169"
+          }
+        ]
+      },
+      {
+        "id": "tau_reference",
+        "trial_mass_eV_over_c2": "1776930000.00",
+        "prospective_free_shell": [
+          {
+            "pc_eV": "1000000",
+            "total_E_eV": "1776930281.384163",
+            "E_minus_E0_eV": "281.3841628040927"
+          },
+          {
+            "pc_eV": "2000000",
+            "total_E_eV": "1776931125.536384",
+            "E_minus_E0_eV": "1125.536383866514"
+          }
+        ]
+      }
+    ],
+    "upper": [
+      {
+        "id": "neutral_zero",
+        "trial_mass_eV_over_c2": "0",
+        "prospective_free_shell": [
+          {
+            "pc_eV": "0.01",
+            "total_E_eV": "0.01",
+            "E_minus_E0_eV": "0.01"
+          },
+          {
+            "pc_eV": "0.02",
+            "total_E_eV": "0.02",
+            "E_minus_E0_eV": "0.02"
+          }
+        ]
+      },
+      {
+        "id": "neutral_0p01",
+        "trial_mass_eV_over_c2": "0.01",
+        "prospective_free_shell": [
+          {
+            "pc_eV": "0.01",
+            "total_E_eV": "0.01414213562373095",
+            "E_minus_E0_eV": "0.004142135623730950"
+          },
+          {
+            "pc_eV": "0.02",
+            "total_E_eV": "0.02236067977499790",
+            "E_minus_E0_eV": "0.01236067977499790"
+          }
+        ]
+      },
+      {
+        "id": "neutral_0p05",
+        "trial_mass_eV_over_c2": "0.05",
+        "prospective_free_shell": [
+          {
+            "pc_eV": "0.01",
+            "total_E_eV": "0.05099019513592785",
+            "E_minus_E0_eV": "0.0009901951359278483"
+          },
+          {
+            "pc_eV": "0.02",
+            "total_E_eV": "0.05385164807134504",
+            "E_minus_E0_eV": "0.003851648071345040"
+          }
+        ]
+      }
+    ]
+  },
+  "neutral_trial_choice": "Illustrative null, one reference scale and five times that scale at 0.01 eV. No flavour association or absolute neutrino-mass input.",
+  "signature_units": "For each trial mass the proposed free relativistic shell specifies E and E-E0 in eV at two independently prescribed nonzero momenta, expressed as pc in eV. These momenta were not applied to the original native tags. Under the zero-mass trial E=pc; an initially at-rest massive-target recoil protocol is inapplicable to this limit.",
+  "original_native_mass_readouts": {
+    "recoil-readiness.json": null,
+    "phase-weighing.json": null,
+    "two-drive-recoil.json": null
+  },
+  "statuses": {
+    "untested_missing_same_tag_mass_readout": 79626
+  },
+  "conserved_offset_control": {
+    "finite_certificate": {
+      "source": "../../neutral-pair-threshold.json",
+      "sha256": "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221",
+      "native_input_columns": 49,
+      "nonzero_output_branches": 102,
+      "strict_before": 2,
+      "strict_after": 2
+    },
+    "model": "Add a trial energy offset alpha per weak constituent to each storage assignment, using an arbitrary common conversion of the trial rest energy to apparatus units. Vacancy and colour carry zero, either weak single carries one, and the determinant double carries two.",
+    "readout": "Repair-work payout is the pre-minus-post storage change. For each trial row the additive offset gain is N_before - N_after, exactly zero both for the site and bond assignments. Unchanged exterior stocks cancel. The final CSV columns give the offset-augmented predictions in the original units and can be compared directly to the archived payouts.",
+    "footprint_scope": "The two constituent totals are sums over e forming repairs on separate matched replicas. Both equal 2e. They do not assert a joint simultaneous work balance on the entire footprint.",
+    "interpretation": "All enumerated offsets reproduce both work readings. Every nonnegative offset, including values between the grid points, has the same exact coefficient. This tests sensitivity of the archived formation-work readouts to this specified additive term. It supplies no free-tag rest mass."
+  },
+  "mass_test": "No per-tag vacuum-referenced free spatial mass-shell or calibrated momentum/stopping-work record is available. The reversible formation payouts, terminal Z records and separate apparatus energies carry no inferred mass value in this enumeration. No hypothesis is scored as passing.",
+  "trial_fields": "One row per board, footprint, observed weak branch and mass hypothesis. Addresses, inbox byte, trial and chart give the lexicographically first original receipt witnessing that branch. The matched property-panel flag refers to the same footprint and observed branch. Blank measured mass denotes an absent reading. Source and receiver addresses are native offsets.",
+  "evidence": {
+    "catalogue_work": "../DATA_DICTIONARY.md",
+    "matched_receivers": "../candidate_identifiability/README.md",
+    "recoil_and_exchange_energy": "../recoil_identifiability/README.md",
+    "withheld_bond_prediction": "../spectrum_test/bond-panel.json"
+  },
+  "inputs_sha256": {
+    "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "../neutral-pair-threshold.json": "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221",
+    "candidate_identifiability/results.json": "d3c6ee43757d72ab1a7a9f030c2f2de3ab60c05f4e1277df1e5f325308f0f6c7",
+    "spectrum_test/bond-panel.json": "fc4b5805c7190fc9f2e017002a07d1e296a5d8d2d7ee43de026133d193600e52",
+    "recoil-readiness.json": "3dad582ab1a3b9e2561db3bae2dfbdafb990472a64575bfd5bca39f779a41872",
+    "phase-weighing.json": "f378390291b978856ee99aa615f87985681ecf73a54406f1821f8e872e4c1617",
+    "two-drive-recoil.json": "de117f28187c4a2d1728eb5455b85aa6b365a508dd1011c3c986295480d2f7cc",
+    "l13-work-entropy.csv.gz": "65cd760fc2a2175b26db1ba76fb086097c2af9a0e040bb9f2ef056bff4fd85f2",
+    "l13-receipts.csv.gz": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324",
+    "l202-work-entropy.csv.gz": "73b633790c2f075e940d153d04147cd1eccaec07aeb1fe78e396ff058ea14d63",
+    "l202-receipts.csv.gz": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810"
+  },
+  "mass_trials_csv_gz_sha256": "35d09371237c3eee5858060c538df2863e7068660f9c02bb62d08c66c07f6ffb"
+}

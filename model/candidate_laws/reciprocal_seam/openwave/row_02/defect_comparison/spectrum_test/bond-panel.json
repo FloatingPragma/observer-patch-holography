@@ -1,0 +1,115 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 202,
+  "domain": "Single-seam dipole, one site gap, one third receipt, corrected lower Z and held Z.",
+  "selection": "Match all listed native settings and readings. Maximise the endpoint bond span; break ties by lowest sorted original addresses. Fit the endpoint payouts only.",
+  "eligible_zz_receipts": 3608,
+  "input_sha256": {
+    "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "l202-work-entropy.csv.gz": "73b633790c2f075e940d153d04147cd1eccaec07aeb1fe78e396ff058ea14d63",
+    "l202-receipts.csv.gz": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+    "particle_catalogue/transport-topology.csv.gz": "1afac9e72c3f6e4f06b0338cf5ae94bcb55f478a6e5f1164bf14d9862e407411"
+  },
+  "fixed_receipt": {
+    "seam_sign": -1,
+    "chart": 30,
+    "trial": 45,
+    "active_axis": "Z",
+    "partner_axis": "Z",
+    "source_seam_slot": 0,
+    "source_route_slot": 1,
+    "receiver_slot": 0,
+    "raw_active": 1,
+    "raw_partner": 0,
+    "corrected_active": 0,
+    "corrected_partner": 1,
+    "incoming_byte": 18
+  },
+  "site_work_gaps": 1,
+  "bookings": [
+    {
+      "bond_work_half_gaps": 1,
+      "role": "fit",
+      "component_id": 4717998063,
+      "source_offset": 1572666021,
+      "partner_offset": 1572666029,
+      "receiver_offset": 1572666023,
+      "enclosing_face_receipt": {
+        "source_curls": [
+          -1,
+          1
+        ],
+        "receiver_curls": [
+          0,
+          1,
+          0
+        ],
+        "comparison": "shared_only"
+      },
+      "calibrated_free_tag_momentum": null,
+      "stopping_work": null,
+      "rest_energy": null
+    },
+    {
+      "bond_work_half_gaps": 2,
+      "role": "withheld",
+      "component_id": 4644033891,
+      "source_offset": 1548011297,
+      "partner_offset": 1548011308,
+      "receiver_offset": 1548011299,
+      "enclosing_face_receipt": {
+        "source_curls": [
+          -1,
+          1
+        ],
+        "receiver_curls": [
+          0,
+          1,
+          0
+        ],
+        "comparison": "shared_only"
+      },
+      "calibrated_free_tag_momentum": null,
+      "stopping_work": null,
+      "rest_energy": null
+    },
+    {
+      "bond_work_half_gaps": 5,
+      "role": "fit",
+      "component_id": 4643798175,
+      "source_offset": 1547932725,
+      "partner_offset": 1547932733,
+      "receiver_offset": 1547932727,
+      "enclosing_face_receipt": {
+        "source_curls": [
+          -1,
+          1
+        ],
+        "receiver_curls": [
+          0,
+          1,
+          0
+        ],
+        "comparison": "shared_only"
+      },
+      "calibrated_free_tag_momentum": null,
+      "stopping_work": null,
+      "rest_energy": null
+    }
+  ],
+  "prospective_affine_prediction": {
+    "observable": "Independently weighed rest energy of each free, reidentified tag, in one calibration.",
+    "hypothesis": "E0(B) = a + b B within this matched preparation class.",
+    "withheld_work": 2,
+    "endpoint_work": [
+      1,
+      5
+    ],
+    "endpoint_coefficients_numerators": [
+      3,
+      1
+    ],
+    "common_denominator": 4,
+    "test": "Compare the weighted endpoint estimate with the separately measured held-out rest energy. Propagate the shared calibration and all three measurement uncertainties."
+  }
+}

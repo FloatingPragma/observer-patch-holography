@@ -1,0 +1,104 @@
+{
+  "board": "l202",
+  "footprint": 4293383343,
+  "circuit_ports": 18,
+  "construction": "Commissioned single-stock, coherent ring exchange; heavy Dirac spinor is a separately assigned positive control.",
+  "units": "Energy differences are inverse exchange exposures, momentum is the registered translation mode times an unknown positive scale.",
+  "confidence": "At least 99% simultaneous coverage under the registered independent Bernoulli sampling model. Retrospective comparison budgets all 9,504 quadratures in the 1,584-entry register; it replays only six entries.",
+  "results": {
+    "exchange": {
+      "training_modes": [
+        2,
+        4
+      ],
+      "reserved_mode": 6,
+      "replays": [
+        {
+          "case": "l202-4293383343-momentum-18-exchange-2",
+          "measurement_sha256": "8c46d2feea670f0bab7e062eb3caa278235edc06b1e508fce7bd0f0cafe87a44",
+          "clock_interval": [
+            0.227704,
+            0.242555
+          ]
+        },
+        {
+          "case": "l202-4293383343-momentum-18-exchange-4",
+          "measurement_sha256": "7188f33744c8a69c5a6157cda9fc8fae62f76d268a06d0838127a281ef4e8eaa",
+          "clock_interval": [
+            0.820915,
+            0.835753
+          ]
+        },
+        {
+          "case": "l202-4293383343-momentum-18-exchange-6",
+          "measurement_sha256": "76451efdc59669df062f4e7822195790ff1f8df7463537153d51b0590162b0e4",
+          "clock_interval": [
+            1.492621,
+            1.507499
+          ]
+        }
+      ],
+      "rest_interval_from_training": [
+        1.46874,
+        3.27106
+      ],
+      "predicted_held_clock_interval": [
+        1.547744,
+        1.686107
+      ],
+      "observed_held_clock_interval": [
+        1.492621,
+        1.507499
+      ],
+      "heldout_intersects": false,
+      "positive_mass_shell_admits_all_three": false
+    },
+    "dirac-heavy": {
+      "training_modes": [
+        2,
+        4
+      ],
+      "reserved_mode": 6,
+      "replays": [
+        {
+          "case": "l202-4293383343-momentum-18-dirac-heavy-2",
+          "measurement_sha256": "ad73ab9c0fae639bdd0c227751bc2a8706dde67ddeb594db5ddba901635ab144",
+          "clock_interval": [
+            0.107043,
+            0.121901
+          ]
+        },
+        {
+          "case": "l202-4293383343-momentum-18-dirac-heavy-4",
+          "measurement_sha256": "91f6bfd6fc0541124a66c5839d8e417ed0c1180459ca70066eeeccdb208f31ab",
+          "clock_interval": [
+            0.406551,
+            0.421414
+          ]
+        },
+        {
+          "case": "l202-4293383343-momentum-18-dirac-heavy-6",
+          "measurement_sha256": "7da68efec2f9727bd26bd873f1e166411cb29d61bed7fe8592a3171cba46a698",
+          "clock_interval": [
+            0.814437,
+            0.829278
+          ]
+        }
+      ],
+      "rest_interval_from_training": [
+        0.652959,
+        9.746866
+      ],
+      "predicted_held_clock_interval": [
+        0.758714,
+        0.924805
+      ],
+      "observed_held_clock_interval": [
+        0.814437,
+        0.829278
+      ],
+      "heldout_intersects": true,
+      "positive_mass_shell_admits_all_three": true
+    }
+  }
+}

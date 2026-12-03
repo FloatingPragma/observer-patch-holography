@@ -1,0 +1,334 @@
+{
+  "source_reader": 13,
+  "source_seams": [
+    [
+      0,
+      64
+    ],
+    [
+      1,
+      12
+    ]
+  ],
+  "resource_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+  "native_clock_rows_sha256": "6da22741f4609f07858bce6d10c1920a1aa439e80a683c5234fd6838b943100f",
+  "four_journal_sha256": [
+    "c4714c6c82b20a0be33585127ad4cd19abb5186e556692c889538002083b0961",
+    "0f451d9aa57dda4208f153cb522353695bb59b1cbd74736be667e293413cb1be",
+    "7c87bf44d4f4476180460c3bf60f9c591187def77de69f224525653b260a432a",
+    "c3b7e728cc5883bf81f4e7f3051311a139797e18e008a166fd31e79607264e81"
+  ],
+  "base_selection": "All stations receiving observer 13 by version 3, including 13.",
+  "base_stations": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    97,
+    99,
+    102,
+    103
+  ],
+  "reachable_candidate_owners": 317,
+  "matched_terminal_hand_stations_in_base": [
+    5,
+    14,
+    99
+  ],
+  "range_panels": {
+    "at_tag": {
+      "reciprocal_edges": 756,
+      "faces": {
+        "positive_simplex_bases": 168,
+        "complete_range_assignments": 5731,
+        "off_hull_or_inconsistent": 5686,
+        "on_boundary_or_outside": 45,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            2,
+            4,
+            9
+          ],
+          "relay": 5,
+          "strict_interior_weights": [
+            "8/55",
+            "113/165",
+            "28/165"
+          ],
+          "measured_half_returns": [
+            5.0,
+            2.0,
+            4.0
+          ],
+          "proposed_projected_lengths": [
+            5.007267446,
+            2.018099916,
+            4.009080602
+          ],
+          "largest_change_for_this_fixed_projection": 0.018099916
+        }
+      },
+      "tetrahedra": {
+        "positive_simplex_bases": 127,
+        "complete_range_assignments": 3842,
+        "off_hull_or_inconsistent": 3839,
+        "on_boundary_or_outside": 3,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            4,
+            8,
+            9,
+            97
+          ],
+          "relay": 5,
+          "strict_interior_weights": [
+            "121/199",
+            "20/199",
+            "20/199",
+            "38/199"
+          ],
+          "measured_half_returns": [
+            2.0,
+            4.0,
+            4.0,
+            3.0
+          ],
+          "proposed_projected_lengths": [
+            2.078847767,
+            4.040000995,
+            4.040000995,
+            3.053130859
+          ],
+          "largest_change_for_this_fixed_projection": 0.078847767
+        }
+      }
+    },
+    "version_zero": {
+      "reciprocal_edges": 1537,
+      "faces": {
+        "positive_simplex_bases": 164,
+        "complete_range_assignments": 10315,
+        "off_hull_or_inconsistent": 10243,
+        "on_boundary_or_outside": 72,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            7,
+            8,
+            9
+          ],
+          "relay": 5,
+          "strict_interior_weights": [
+            "19/24",
+            "5/48",
+            "5/48"
+          ],
+          "measured_half_returns": [
+            1.0,
+            4.0,
+            4.0
+          ],
+          "proposed_projected_lengths": [
+            1.020620726,
+            4.005204947,
+            4.005204947
+          ],
+          "largest_change_for_this_fixed_projection": 0.020620726
+        }
+      },
+      "tetrahedra": {
+        "positive_simplex_bases": 132,
+        "complete_range_assignments": 6713,
+        "off_hull_or_inconsistent": 6709,
+        "on_boundary_or_outside": 4,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            4,
+            8,
+            9,
+            97
+          ],
+          "relay": 5,
+          "strict_interior_weights": [
+            "121/199",
+            "20/199",
+            "20/199",
+            "38/199"
+          ],
+          "measured_half_returns": [
+            2.0,
+            4.0,
+            4.0,
+            3.0
+          ],
+          "proposed_projected_lengths": [
+            2.078847767,
+            4.040000995,
+            4.040000995,
+            3.053130859
+          ],
+          "largest_change_for_this_fixed_projection": 0.078847767
+        }
+      }
+    }
+  },
+  "added_stationary_hand": {
+    "owner": 5,
+    "arrival": 1,
+    "native_status_across_words": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sampler": "Independent Ramsey preparations. One commanded pulse per locally productive version; identical version-dependent law on each source word.",
+    "acquisition": {
+      "preparations_per_axis": 65536,
+      "click_counts_by_version": [
+        [
+          20420,
+          10845
+        ],
+        [
+          17772,
+          17076
+        ],
+        [
+          12028,
+          20204
+        ],
+        [
+          5587,
+          18770
+        ],
+        [
+          1767,
+          13067
+        ],
+        [
+          2487,
+          6652
+        ],
+        [
+          7429,
+          2107
+        ],
+        [
+          14373,
+          2014
+        ],
+        [
+          19229,
+          6429
+        ],
+        [
+          20043,
+          12924
+        ],
+        [
+          16560,
+          18596
+        ],
+        [
+          10093,
+          20252
+        ],
+        [
+          3991,
+          17108
+        ],
+        [
+          1536,
+          10957
+        ],
+        [
+          3701,
+          4700
+        ],
+        [
+          9537,
+          1545
+        ],
+        [
+          16061,
+          3098
+        ],
+        [
+          20053,
+          8521
+        ],
+        [
+          19525,
+          15153
+        ],
+        [
+          14406,
+          19470
+        ],
+        [
+          7796,
+          19838
+        ],
+        [
+          2701,
+          15778
+        ],
+        [
+          1641,
+          8793
+        ],
+        [
+          5311,
+          3277
+        ]
+      ],
+      "nominal_gap_per_native_exposure": 1.381966011250105,
+      "measured_pulse_equivalents": [
+        0.0,
+        1.02281,
+        2.01831,
+        3.00735,
+        4.035,
+        5.0006,
+        6.00232,
+        7.03442,
+        8.00925,
+        8.99311,
+        9.98976,
+        10.98798,
+        12.02936,
+        13.03117,
+        14.01913,
+        15.00431,
+        16.01006,
+        17.0224,
+        18.00949,
+        19.01388,
+        20.01483,
+        20.98229,
+        22.03121,
+        23.01531
+      ],
+      "maximum_absolute_pulse_error": 0.035
+    }
+  }
+}

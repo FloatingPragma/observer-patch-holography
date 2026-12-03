@@ -1,12 +1,16 @@
 # Row 1 · Quantized electric charge
 
+**Closed-cut replay.** [A six-seam and a seven-seam boundary read −1 inside and 0 after the same tagged stock crossed out](closed_cut/README.md). The blank reads zero and a prepared third passes as a sensitivity control. This is a one-register-per-seam extension on native Level 202 wiring. The registered law alone supplies no such reading. HOLD remains.
+
+**Latest bounded test.** [One unit against three measured thirds](fragmentation/README.md) compares an authenticated Level 202 birth under native completed primary repair with a same-spectrum interaction that creates three distinct regional deficits. It proves a dynamical exclusion on the native primary domain. The spatial enclosing premise and the submission remain on HOLD.
+
 The OpenWave test asks for integer topological electric charge and an obstruction to separating one unit into two half-charged excitations. A receiver can distinguish the two charges of the registered weak doublet. Showing that a spatially separated daughter must carry an allowed charge requires a measurement or a theorem covering that daughter. [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Maintainer review](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md)
 
 ## What the charge measurements establish
 
 The chart-corrected weak Z instrument distinguishes the upper and lower components. In the five-level code their charges are respectively 0 and −1 in units of the chosen charge reference. An added coherent phase comparator reads the signed response to twelve port operations. Its two calibrators were a reunited Level 2 singlet assigned −1 and a Level 3 upper reference assigned zero. On separate repetitions of the Level 13 candidate preparations it measured −1.004 [−1.052, −0.959] and −0.005 [−0.040, +0.032], with simultaneous 95% intervals. These are code-charge measurements on those preparations. The native weak-pair probabilities by themselves are insensitive to an additive shift of both weak charges, since a common unitary phase cancels in the pair effects. The phase comparator uses a separate coherent reference to resolve that ambiguity on its code. [Charge calibration and measurements](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/candidate-charge-spin-20261202.json)
 
-In the Level 202 radius-3,000 core we verified each receiving copy and its original partner's measurement. For the 53 idle, chart-corrected Z/Z comparisons at distinct third stations, the receiver read the charged component 24 times and its original partner read it 29 times. Every trial gave one −1 and one zero. In an ideal singlet each marginal charge expectation is −½ while the two separated projective readings always sum to −1. This is an exact consequence on the two-component code. The native apparatus admits other joint outcomes under a relative drive. In 1,270 single-port Z/Z comparisons it recorded 28 lower/lower and 25 upper/upper pairs. A drive acts on the stock; this control tests sensitivity of the recorded correlation. [Safe-zone counts](results.json)
+In the Level 202 radius-3,000 core we verified each receiving copy and its original partner's measurement. For the 53 idle, chart-corrected Z/Z comparisons at distinct third stations, the receiver read the charged component 24 times and its original partner read it 29 times. Every trial gave one −1 and one zero. In an ideal singlet each marginal charge expectation is −½ while the two separated projective readings always sum to −1. This is an exact consequence on the two-component code. The native apparatus admits other joint outcomes under a relative drive. In 1,270 single-port Z/Z comparisons it recorded 28 lower/lower and 25 upper/upper pairs. A drive acts on the stock; this control tests sensitivity of the recorded correlation. [Safe-zone counts](../../../reciprocal_seam_history/openwave/row_01/results.json)
 
 ## Does the measured winding identify the charge?
 
@@ -51,14 +55,30 @@ For any finite set of stocks with this additive regional charge, multiply each b
 
 The outstanding topological premise can be tested with a spatial enclosure that reads the same electric charge under deformations of its boundary. On the split protocol, localizing the lower component at either output leaves the other stocks outside both output sites with identical joint readings at primary release. The strict source supplies its own pair factor. The two swaps permute whole stocks and each later quiet return is the identity on the singles. Tracing over the two output stocks therefore removes the difference for any meter confined to the other stocks, even if that meter acts jointly on a whole rim. The two sharp alternatives have different charge at an enclosed output. A distinct field-sensitive preparation, a boundary record acquired during coupling, or a finite identity attaching another measured flux to the charge could decide this premise. [Release and exterior calculation](regional_moments.py) · [Isolated-sphere contour survey](isolated_pair.json)
 
-A field-sensitive boundary meter could compare a calibrated electromagnetic 2π turn with an idle path. An integer eigencharge gives a +1 return phase and a half eigencharge gives −1. A reference with a controlled half phase tests this sensitivity. Agreement between each boundary and its enclosed stock, retained as the envelope is deformed across quiet areas or follows a separating component, is the missing measurement. Full OW-01 remains open on Reciprocal Seam v3.
+### Following the transferred charge to release
+
+On the isolated 80-station repair, four closed cuts separating the original double at 14 from the vacancy at 17 share one strict crossing. A pointer operating across that service reads a clockwise unit winding of the calibrated electric response when the partner selects the charged component. Its winding is zero for the neutral component, for either bypass and when a comparison law retains the double and vacancy. Conservation carries the measured charge difference to the released, unprobed stock and through deformations adding quiet spectators. The complete finite-stock spectrum excludes a pair of sharp half charges for the additive meter. [Boundary transfer, proof and counts](boundary_transfer/README.md)
+
+On the charged branch, adding station 14 to the 17 enclosure leaves its final charge at −1 and changes the winding from −1 to zero. Station 14 is neutral at release and carried the charged double initially. Adding each region’s measured transfer to its initial code charge gives the same released unit. The instrument also winds once for a rotated weak herald with mean charge −0.95153. It winds zero on a pure colour stock of sharp charge +⅓. These controls delimit the relation between the probe-angle winding and electric charge. Full OW-01 requires a configuration class that fixes the charge of an independently separable electron excitation or a law that confines the possible daughters to a dynamically selected unit. [Scope of the winding](boundary_transfer/README.md#which-topology-does-the-winding-measure)
+
+## Regional transfer under the native primary law
+
+Across the 49 complete primary input columns, every endpoint change is a whole unit on the calibrated charge meter. A quiet-swap control with the same charge alphabet and sharp load records transfers fractional charge on 12 inputs. The regional implication covers completed undriven primary services. It supplies no boundary index for the released configuration. [All inputs, finite implication and required enclosing test](PRIMARY_CHARGE_TRANSPORT.md)
+
+## Charge echo after release
+
+An active detector attached to the original Level 202 route reads winding \(-3\) for the original charged stock on a \(6\pi\) electromagnetic calibration cycle. A second detector two gateways away gives zero through completed native quiet service, even though a commanded material relay restores the signal there. This separates direct charge access from a spatial enclosing invariant. [Row audit, controls and replay](closure_audit/README.md)
+
+## A one-cell seam-field comparison
+
+With a declared electric seam update, a receiver on a seam disjoint from both birth ports resolves opposite charge placements, whereas a curl-off comparison is null. Nested cuts distinguish crossing the inner boundary from moving within the outer boundary. The added update and detector are not part of the unmodified law. [Seam-field comparison and replay](seam_field/README.md)
 
 ## Reproduction
 
-With Python 3.11 or later and NumPy, run the following command from this directory. The replay checks the public digests of the material rows, oriented graph, reciprocal slots, native keys and reporting mask. The input receipt can be supplied with `--receipt`. [Run register](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
+The [original contour survey](../../../reciprocal_seam_history/openwave/row_01/results.json) and [its replay](../../../reciprocal_seam_history/openwave/row_01/charge_contours.py) are archived. From the RER root, with Python 3.11 or later and NumPy, the replay checks the public digests of the material rows, oriented graph, reciprocal slots, native keys and reporting mask. The input receipt can be supplied with `--receipt`. [Run register](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
 
 ~~~sh
-python3 -B charge_contours.py /path/to/level202-r3000/material --verify
+python3 -B -m model.candidate_laws.reciprocal_seam_history.openwave.row_01.charge_contours /path/to/level202-r3000/material --verify
 ~~~
 
 From the RER root, reproduce the isolated pair with `python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.isolated_pair --verify`. The replay rebuilds the authenticated calibration table or accepts the registered binary via `--table`.

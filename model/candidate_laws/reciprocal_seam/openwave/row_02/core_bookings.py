@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from ..row_30.cross_level import RUNS, level202_rows, require
-from ...v3.thermal_probes.work.work_probe import observed
+from ...thermal_probes.work.work_probe import observed
 
 
 HERE = Path(__file__).resolve().parent

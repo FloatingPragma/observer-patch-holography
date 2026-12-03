@@ -1,0 +1,161 @@
+{
+  "law": "Reciprocal Seam v3",
+  "scope": "Both facing stations inside reporting core. Strict origins checked at both ends against buffered material. An unknown complete-footprint ID is null. Quiet service counted once by lower facing address.",
+  "rank": "Native Book dependency depth. Both births strictly precede the mutual contact at both stations.",
+  "slot": "slot_a and slot_b are the facing ports. birth_slot_a and birth_slot_b point to their formation partners.",
+  "boards": {
+    "l13": {
+      "reporting_formed_halves": 87537,
+      "mutual_services": 1117,
+      "corroborating_endpoint_receipts": 2234,
+      "by_kind": {
+        "different": 516,
+        "incomplete": 8,
+        "same": 593
+      },
+      "examples": {
+        "incomplete": {
+          "offset_a": 86,
+          "partner_a": 217,
+          "component_a": null,
+          "rank_a": 32,
+          "slot_a": 1,
+          "offset_b": 87,
+          "partner_b": 84,
+          "component_b": null,
+          "rank_b": 37,
+          "slot_b": 1,
+          "contact_rank": 38,
+          "kind": "incomplete",
+          "birth_slot_a": 0,
+          "birth_slot_b": 2,
+          "partner_a_in_core": true,
+          "partner_b_in_core": true
+        },
+        "different": {
+          "offset_a": 844,
+          "partner_a": 838,
+          "component_a": 2516,
+          "rank_a": 6,
+          "slot_a": 1,
+          "offset_b": 847,
+          "partner_b": 846,
+          "component_b": 2539,
+          "rank_b": 5,
+          "slot_b": 2,
+          "contact_rank": 29,
+          "kind": "different",
+          "birth_slot_a": 0,
+          "birth_slot_b": 1,
+          "partner_a_in_core": true,
+          "partner_b_in_core": true
+        },
+        "same": {
+          "offset_a": 2598,
+          "partner_a": 2604,
+          "component_a": 7796,
+          "rank_a": 40,
+          "slot_a": 0,
+          "offset_b": 3353,
+          "partner_b": 3358,
+          "component_b": 7796,
+          "rank_b": 26,
+          "slot_b": 2,
+          "contact_rank": 44,
+          "kind": "same",
+          "birth_slot_a": 2,
+          "birth_slot_b": 0,
+          "partner_a_in_core": true,
+          "partner_b_in_core": true
+        }
+      },
+      "file": "encounters-l13.json.gz",
+      "sha256": "e1aa8bbe5fc5b8d7643ed194e6adbb407948dd4d89f092334faebde6e4e48214",
+      "input_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+        "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+        "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+        "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+      }
+    },
+    "l202": {
+      "reporting_formed_halves": 1155860,
+      "mutual_services": 15471,
+      "corroborating_endpoint_receipts": 30942,
+      "by_kind": {
+        "different": 7814,
+        "incomplete": 32,
+        "same": 7625
+      },
+      "examples": {
+        "same": {
+          "offset_a": 1430259174,
+          "partner_a": 1430259180,
+          "component_a": 4290777520,
+          "rank_a": 29,
+          "slot_a": 1,
+          "offset_b": 1430259175,
+          "partner_b": 1430259173,
+          "component_b": 4290777520,
+          "rank_b": 13,
+          "slot_b": 1,
+          "contact_rank": 36,
+          "kind": "same",
+          "birth_slot_a": 2,
+          "birth_slot_b": 0,
+          "partner_a_in_core": true,
+          "partner_b_in_core": true
+        },
+        "different": {
+          "offset_a": 1430260310,
+          "partner_a": 1430260441,
+          "component_a": 4290780930,
+          "rank_a": 33,
+          "slot_a": 1,
+          "offset_b": 1430260311,
+          "partner_b": 1430260309,
+          "component_b": 4290780928,
+          "rank_b": 26,
+          "slot_b": 1,
+          "contact_rank": 34,
+          "kind": "different",
+          "birth_slot_a": 0,
+          "birth_slot_b": 0,
+          "partner_a_in_core": true,
+          "partner_b_in_core": true
+        },
+        "incomplete": {
+          "offset_a": 1430351008,
+          "partner_a": 1430351760,
+          "component_a": null,
+          "rank_a": 35,
+          "slot_a": 2,
+          "offset_b": 1430351056,
+          "partner_b": 1430351059,
+          "component_b": 4291053169,
+          "rank_b": 5,
+          "slot_b": 0,
+          "contact_rank": 37,
+          "kind": "incomplete",
+          "birth_slot_a": 0,
+          "birth_slot_b": 1,
+          "partner_a_in_core": true,
+          "partner_b_in_core": true
+        }
+      },
+      "file": "encounters-l202.json.gz",
+      "sha256": "a3444172b1864e3082351f2e2ce6df22ae21947708d82f911cae8b9ecde4afe9",
+      "input_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+        "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+      }
+    }
+  },
+  "collision_laws_sha256": "7010d6a8198b4051f23b9d7a6a15ecdaef8d895174fdadc995c47e83bd5c903e"
+}

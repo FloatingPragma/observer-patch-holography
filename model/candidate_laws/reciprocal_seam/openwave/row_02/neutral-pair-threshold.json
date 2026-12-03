@@ -1,0 +1,602 @@
+{
+  "law": "Reciprocal Seam v3",
+  "seed": 202612020231,
+  "trials_per_signed_word": 8192,
+  "inputs_sha256": {
+    "core-bookings.json": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+    "herald.json": "e2391653c096c37f157e7fdc1edb71e457b1215f76833cc5a5b87a32df8e9f57",
+    "regional-moments.json": "bf511800d91fe6ac356a411f286aa56ccb6ee0978d5b4782e2d4d073c57e6ce7",
+    "transfer-weight.json": "e9fad815cdda778e9329e71548ccef66ac85360e8643d0fb27df766753fa258f"
+  },
+  "scope": "Two registered Level 202 births. The original sharp contacts are archived. The early herald, independent signed Y comparisons and three-colour determinant reference are instruments on matched copies. No positive composite is identified in the original release.",
+  "three_times_stock_charge": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "charge_order_search": [
+    {
+      "sites": 0,
+      "positive_unit_basis_words": 0,
+      "positive_unit_basis_words_with_odd_weak_single_count": 0
+    },
+    {
+      "sites": 1,
+      "positive_unit_basis_words": 0,
+      "positive_unit_basis_words_with_odd_weak_single_count": 0
+    },
+    {
+      "sites": 2,
+      "positive_unit_basis_words": 0,
+      "positive_unit_basis_words_with_odd_weak_single_count": 0
+    },
+    {
+      "sites": 3,
+      "positive_unit_basis_words": 27,
+      "positive_unit_basis_words_with_odd_weak_single_count": 0
+    },
+    {
+      "sites": 4,
+      "positive_unit_basis_words": 216,
+      "positive_unit_basis_words_with_odd_weak_single_count": 108
+    }
+  ],
+  "signed_port_words_tested": 24,
+  "determinant_and_dual_action_below_tolerance": true,
+  "operator_tolerance": 1e-12,
+  "native_repair_columns_with_weak_and_colour_count_conservation": 49,
+  "births": [
+    {
+      "candidate_and_partner": [
+        1597149965,
+        1597149967
+      ],
+      "formation_loads": [
+        2,
+        0
+      ],
+      "readings": [
+        {
+          "early_herald": "partner_upper",
+          "branch_probability": "1/2",
+          "candidate": {
+            "signed_y_plus_counts": [
+              2449,
+              5641,
+              3080,
+              5090,
+              3058,
+              5097,
+              3610,
+              4579,
+              3033,
+              5101,
+              3861,
+              4172,
+              2262,
+              5892,
+              3142,
+              5161,
+              3575,
+              4627,
+              2165,
+              5988,
+              3924,
+              4260,
+              2562,
+              5668
+            ],
+            "estimated_Q_over_e": -0.9901783,
+            "expected_Q_over_e": -1.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_with_colour_reference": {
+            "signed_y_plus_counts": [
+              5665,
+              2562,
+              5102,
+              3043,
+              5100,
+              3094,
+              4585,
+              3559,
+              5080,
+              3155,
+              4227,
+              3994,
+              5984,
+              2160,
+              5036,
+              3098,
+              4624,
+              3576,
+              6061,
+              2184,
+              4236,
+              3970,
+              5625,
+              2505
+            ],
+            "estimated_Q_over_e": 1.0039863,
+            "expected_Q_over_e": 1.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_without_reference_control": {
+            "signed_y_plus_counts": [
+              3630,
+              4686,
+              3077,
+              5204,
+              3092,
+              5121,
+              2530,
+              5692,
+              3068,
+              5090,
+              2210,
+              5974,
+              3921,
+              4305,
+              3037,
+              5098,
+              2536,
+              5652,
+              3915,
+              4244,
+              2272,
+              5982,
+              3661,
+              4511
+            ],
+            "estimated_Q_over_e": -0.0093742,
+            "expected_Q_over_e": 0.0,
+            "joint_99pct_halfwidth": 0.0355921
+          }
+        },
+        {
+          "early_herald": "partner_lower",
+          "branch_probability": "1/2",
+          "candidate": {
+            "signed_y_plus_counts": [
+              3647,
+              4593,
+              3049,
+              5175,
+              3111,
+              5120,
+              2539,
+              5639,
+              3077,
+              5132,
+              2188,
+              5969,
+              3957,
+              4207,
+              3045,
+              5137,
+              2521,
+              5693,
+              3898,
+              4266,
+              2163,
+              5947,
+              3519,
+              4518
+            ],
+            "estimated_Q_over_e": -0.002626,
+            "expected_Q_over_e": 0.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_with_colour_reference": {
+            "signed_y_plus_counts": [
+              4621,
+              3734,
+              5167,
+              3032,
+              5132,
+              3154,
+              5684,
+              2527,
+              5157,
+              3028,
+              6013,
+              2139,
+              4272,
+              3957,
+              5186,
+              3052,
+              5690,
+              2590,
+              4217,
+              3909,
+              6018,
+              2174,
+              4536,
+              3573
+            ],
+            "estimated_Q_over_e": -0.0047362,
+            "expected_Q_over_e": 0.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_without_reference_control": {
+            "signed_y_plus_counts": [
+              2606,
+              5655,
+              3016,
+              5163,
+              3099,
+              5106,
+              3615,
+              4598,
+              3021,
+              5128,
+              4009,
+              4199,
+              2283,
+              5979,
+              3104,
+              5050,
+              3619,
+              4658,
+              2277,
+              5967,
+              3895,
+              4228,
+              2554,
+              5670
+            ],
+            "estimated_Q_over_e": -0.983711,
+            "expected_Q_over_e": -1.0,
+            "joint_99pct_halfwidth": 0.0355921
+          }
+        }
+      ]
+    },
+    {
+      "candidate_and_partner": [
+        1597173462,
+        1597173463
+      ],
+      "formation_loads": [
+        0,
+        2
+      ],
+      "readings": [
+        {
+          "early_herald": "partner_upper",
+          "branch_probability": "1/2",
+          "candidate": {
+            "signed_y_plus_counts": [
+              2510,
+              5699,
+              3050,
+              5181,
+              3117,
+              5081,
+              3557,
+              4567,
+              3013,
+              5129,
+              3948,
+              4238,
+              2172,
+              6006,
+              3069,
+              5103,
+              3625,
+              4508,
+              2176,
+              6000,
+              3890,
+              4166,
+              2560,
+              5621
+            ],
+            "estimated_Q_over_e": -1.008754,
+            "expected_Q_over_e": -1.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_with_colour_reference": {
+            "signed_y_plus_counts": [
+              5723,
+              2532,
+              5027,
+              3124,
+              5195,
+              3068,
+              4593,
+              3746,
+              5169,
+              3106,
+              4276,
+              3848,
+              5971,
+              2215,
+              5104,
+              3116,
+              4597,
+              3656,
+              5998,
+              2216,
+              4232,
+              3902,
+              5634,
+              2577
+            ],
+            "estimated_Q_over_e": 0.9918115,
+            "expected_Q_over_e": 1.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_without_reference_control": {
+            "signed_y_plus_counts": [
+              3575,
+              4557,
+              3129,
+              5113,
+              3071,
+              5049,
+              2402,
+              5671,
+              3116,
+              5085,
+              2137,
+              6009,
+              3921,
+              4108,
+              3128,
+              5036,
+              2583,
+              5663,
+              3966,
+              4236,
+              2162,
+              6017,
+              3627,
+              4651
+            ],
+            "estimated_Q_over_e": 0.0208424,
+            "expected_Q_over_e": 0.0,
+            "joint_99pct_halfwidth": 0.0355921
+          }
+        },
+        {
+          "early_herald": "partner_lower",
+          "branch_probability": "1/2",
+          "candidate": {
+            "signed_y_plus_counts": [
+              3605,
+              4634,
+              2964,
+              5153,
+              3072,
+              5170,
+              2616,
+              5665,
+              3073,
+              5109,
+              2112,
+              6044,
+              3953,
+              4231,
+              3097,
+              5155,
+              2485,
+              5640,
+              3890,
+              4238,
+              2206,
+              6038,
+              3671,
+              4534
+            ],
+            "estimated_Q_over_e": 0.0030455,
+            "expected_Q_over_e": 0.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_with_colour_reference": {
+            "signed_y_plus_counts": [
+              4595,
+              3550,
+              5090,
+              3028,
+              5104,
+              3092,
+              5718,
+              2551,
+              5122,
+              3068,
+              6016,
+              2215,
+              4274,
+              3888,
+              5131,
+              3080,
+              5698,
+              2524,
+              4277,
+              3920,
+              5965,
+              2125,
+              4572,
+              3664
+            ],
+            "estimated_Q_over_e": 0.006773,
+            "expected_Q_over_e": 0.0,
+            "joint_99pct_halfwidth": 0.0355921
+          },
+          "partner_without_reference_control": {
+            "signed_y_plus_counts": [
+              2505,
+              5617,
+              3004,
+              5087,
+              3113,
+              5094,
+              3512,
+              4679,
+              2992,
+              5137,
+              3877,
+              4202,
+              2225,
+              6012,
+              3105,
+              5114,
+              3557,
+              4552,
+              2151,
+              6008,
+              3997,
+              4242,
+              2605,
+              5631
+            ],
+            "estimated_Q_over_e": -0.9980353,
+            "expected_Q_over_e": -1.0,
+            "joint_99pct_halfwidth": 0.0355921
+          }
+        }
+      ]
+    }
+  ],
+  "work_completions_in_apparatus_gaps": [
+    {
+      "weak_constituent_offset_in_gaps": "3/2",
+      "vacuum_referenced_stock_energies": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "3"
+      ],
+      "charged_endpoint": "1",
+      "oppositely_charged_region": "1",
+      "prepared_neutral_reference": "3",
+      "neutral_two_region_output_above_five_vacancies": "2",
+      "work_delivered_on_formation_from_actual_reference": "1",
+      "reverse_transfer_cost_on_success": "1"
+    },
+    {
+      "weak_constituent_offset_in_gaps": "5/2",
+      "vacuum_referenced_stock_energies": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "2",
+        "5"
+      ],
+      "charged_endpoint": "2",
+      "oppositely_charged_region": "2",
+      "prepared_neutral_reference": "5",
+      "neutral_two_region_output_above_five_vacancies": "4",
+      "work_delivered_on_formation_from_actual_reference": "1",
+      "reverse_transfer_cost_on_success": "1"
+    }
+  ],
+  "withheld_work_receiver": 1597149962,
+  "withheld_storage_comparisons": [
+    {
+      "stock": "charged",
+      "bias_in_gaps": "0",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "stock": "neutral",
+      "bias_in_gaps": "0",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "stock": "empty",
+      "bias_in_gaps": "0",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "stock": "charged",
+      "bias_in_gaps": "-1",
+      "recorded_weight_gain_in_gaps": "1",
+      "secondary_load_click": 1,
+      "two_predictions": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "stock": "neutral",
+      "bias_in_gaps": "-1",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "stock": "empty",
+      "bias_in_gaps": "-1",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "stock": "charged",
+      "bias_in_gaps": "1",
+      "recorded_weight_gain_in_gaps": "-1",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "-1",
+        "-1"
+      ]
+    },
+    {
+      "stock": "neutral",
+      "bias_in_gaps": "1",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "stock": "empty",
+      "bias_in_gaps": "1",
+      "recorded_weight_gain_in_gaps": "0",
+      "secondary_load_click": 0,
+      "two_predictions": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "weak_constituents_five_vacancy_blank_vs_loaded_reference_and_output": [
+    0,
+    2,
+    2
+  ]
+}

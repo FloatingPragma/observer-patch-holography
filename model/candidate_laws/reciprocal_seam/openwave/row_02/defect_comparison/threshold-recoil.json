@@ -1,0 +1,148 @@
+{
+  "law": "Reciprocal Seam v3",
+  "input_sha256": {
+    "neutral-pair-threshold.json": "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221",
+    "transfer-weight.json": "e9fad815cdda778e9329e71548ccef66ac85360e8643d0fb27df766753fa258f",
+    "recoil.json": "16e2f04800d959ea7202bac7be21abf06c1174fbf58566fabe52d889feb91d6d"
+  },
+  "registered_level_202_candidate_and_partner": [
+    [
+      1597149965,
+      1597149967
+    ],
+    [
+      1597173462,
+      1597173463
+    ]
+  ],
+  "four_following_contacts_with_zero_signed_marker_delivery": 4,
+  "neutral_basis_composition_rank": [
+    {
+      "at_most_stocks": 1,
+      "distinct_nonempty_neutral_compositions": 1,
+      "rank_in_six_nonvacancy_energies": 1
+    },
+    {
+      "at_most_stocks": 2,
+      "distinct_nonempty_neutral_compositions": 2,
+      "rank_in_six_nonvacancy_energies": 1
+    },
+    {
+      "at_most_stocks": 3,
+      "distinct_nonempty_neutral_compositions": 3,
+      "rank_in_six_nonvacancy_energies": 1
+    },
+    {
+      "at_most_stocks": 4,
+      "distinct_nonempty_neutral_compositions": 24,
+      "rank_in_six_nonvacancy_energies": 5
+    }
+  ],
+  "remaining_additive_offset_direction_in_thirds_of_charge": [
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "neutral_threshold_countermodels_in_apparatus_gaps": [
+    {
+      "lambda_in_gaps_per_charge_unit": "0",
+      "rest_energies_above_vacancy_by_stock": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "3"
+      ],
+      "source_above_empty": "3",
+      "negative_endpoint": "1",
+      "positive_comparator": "1",
+      "total_threshold": "2",
+      "formation_work": "1",
+      "native_columns": 49,
+      "nonzero_output_branches_checked": 102,
+      "held_tagged_work_comparisons": 9
+    },
+    {
+      "lambda_in_gaps_per_charge_unit": "1/2",
+      "rest_energies_above_vacancy_by_stock": [
+        "0",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1",
+        "1/2",
+        "5/2"
+      ],
+      "source_above_empty": "3",
+      "negative_endpoint": "1/2",
+      "positive_comparator": "3/2",
+      "total_threshold": "2",
+      "formation_work": "1",
+      "native_columns": 49,
+      "nonzero_output_branches_checked": 102,
+      "held_tagged_work_comparisons": 9
+    }
+  ],
+  "two_body_recoil_calibration": [
+    {
+      "lambda": "0",
+      "total_kinetic_gaps": "1",
+      "negative_and_positive_kinetic_gaps": [
+        "1/2",
+        "1/2"
+      ],
+      "recovered_negative_rest_gaps": "1",
+      "simultaneous_negative_rest_interval": [
+        "470399/490000",
+        "509699/490000"
+      ]
+    },
+    {
+      "lambda": "0",
+      "total_kinetic_gaps": "2",
+      "negative_and_positive_kinetic_gaps": [
+        "1",
+        "1"
+      ],
+      "recovered_negative_rest_gaps": "1",
+      "simultaneous_negative_rest_interval": [
+        "1925599/1980000",
+        "2034599/1980000"
+      ]
+    },
+    {
+      "lambda": "1/2",
+      "total_kinetic_gaps": "1",
+      "negative_and_positive_kinetic_gaps": [
+        "2/3",
+        "1/3"
+      ],
+      "recovered_negative_rest_gaps": "1/2",
+      "simultaneous_negative_rest_interval": [
+        "678647/1470000",
+        "791647/1470000"
+      ]
+    },
+    {
+      "lambda": "1/2",
+      "total_kinetic_gaps": "2",
+      "negative_and_positive_kinetic_gaps": [
+        "5/4",
+        "3/4"
+      ],
+      "recovered_negative_rest_gaps": "1/2",
+      "simultaneous_negative_rest_interval": [
+        "469037/990000",
+        "260531/495000"
+      ]
+    }
+  ],
+  "control_input_error_each_threshold_or_kinetic_read_gaps": "1/100",
+  "control_bound_on_difference_of_squared_cp_in_gaps_squared": "1/100",
+  "scope": "The rank exhausts additive, vacuum-subtracted, seven-stock energies on ideal neutral product compositions through four stocks. Both energy assignments also predict every total-charge-preserving work difference when the compensator is included. Kinetic partitions are exact positive calibration examples. The archived births have an added opposite-charge comparator and formation work, with no measured vacuum threshold, free two-body recoil, or separately stopped kinetic energies."
+}

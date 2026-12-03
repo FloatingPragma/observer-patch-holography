@@ -22,6 +22,34 @@
             "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
           ],
           "results": {
+            "reciprocal_seam": {
+              "status": "open",
+              "note": "At a Level 202 quiet contact, a vacant neighbour measures the charge on a weak stock selected by its partner’s reading. The native staged crossing predicts a mean of −½ and a mean square of ½. A calibrated sharp half response has the same mean and a mean square of ¼. The signed pointer records resolve this difference. In the complete primary-contact table all 49 inputs allow only whole-unit endpoint changes, unlike the quiet-swap control. On a separate one-cell extension, a noncontact seam detects the charge placement and nested cuts track the unit while the inner cut loses it. The extension supplies the field coupling and preserves sharp halves if supplied. Native indivisible topological charge is unproved.",
+              "demonstrated_measurement": {
+                "label": "A neighbour resolves two equal-mean charge preparations",
+                "kind": "record",
+                "source": "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/squared-charge.json",
+                "observer": "Level 202 station 1597149967 selects the component of its partner at 1597149965. Vacant station 1597149962 probes the later crossing. All addresses are offsets from the recorded base.",
+                "instrument": "Added two-path pointer on simulated preparations, using one or two signed port commands and 4,096 draws per setting.",
+                "clock": "Native contact order, with the probe applied at the staged quiet write.",
+                "outcomes": "For the charged crossing and sharp half reference, mean charges are −0.4940 and −0.5090. Mean squares are 0.5043 and 0.2483. Simultaneous 99% halfwidths are 0.04804 for the means and 0.03923 for the squares."
+              },
+              "evidence": [
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/regional-moments.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/results.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/squared-charge.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/CrossingCharge.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/results.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/BoundaryTransfer.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/PRIMARY_CHARGE_TRANSPORT.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/result.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean"
+              ]
+            },
             "interval_echo": {
               "status": "partial",
               "note": "The inserted integral load splits into two half-unit polarization walls on prepared material. Electric charge and its indivisibility remain unmeasured. Two compact vacancy modes share a single missing load over cells 5, 11 and 23 owner steps apart on three boards. Paired contact reads distinguish that state from independent preparations with the same local means on each board in a fresh precision replicate. At every free appointment the reduced state of the gateways and blank collars on either tested enclosing cut equals the filled host, even on a branch with the vacancy wholly inside. A single load and a doubled load also persist on empty hosts. The measurements select neither a topological electric unit nor an electric charge law excluding two half-charge daughters. One added port unit on an alternating ring produces two separated moving walls of the same sign. Independent probes read a half-unit polarization per wall displacement, while a sharp regional detector retains integer load readings. At time three, 1,789,126 of 4,194,304 starts on the fourteen-port native ring show both distant walls with the original pair gone; removing bulk contrast gives 66,814. The calibrated gradient, integral window and tapered detector distinguish sharp charge from material polarization. An indivisible topological electric charge identified by an independent electromagnetic response remains open. Independently mounted mobile probes read the whole local unit detuning on the separated walls. Counting the same probe over adjacent bonds doubles an ordinary test load. After whole-ring calibration each identical isolated wall contributes half of the inserted unit for every additive finite-window readout satisfying the two bulk calibrations. A separate compact source is visible to a penetrating probe, while a parked transmitting contact with the same diagonal interaction gives identical exterior observations for a vacancy, excess and uniform host. On the shared lowest three-arm winding line, the signed tip is resolved while the enclosing boundary has the idle law exactly. Three separate arm probes see at most one deposit and reject the independent mixture with the same marginals.",
@@ -284,6 +312,26 @@
             "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
           ],
           "results": {
+            "reciprocal_seam": {
+              "status": "open",
+              "note": "Across nine later ordinary services on Level 1, 2 and 202 material histories, the two stocks retain a fixed relative weak phase. A mixed-load staged write halves the signal at the home address and the completed return restores it. One-end quarter-turns demonstrate phase sensitivity on the same meter. Establishing a self-starting, frequency-rigid internal cycle at an independently calibrated rest energy remains open.",
+              "demonstrated_measurement": {
+                "label": "Weak quadratures distinguish attenuation from a driven phase turn",
+                "kind": "record",
+                "source": "model/candidate_laws/reciprocal_seam/openwave/row_03/release-clock.json",
+                "observer": "The two weak endpoints on each archived source. The Level 2 comparison is at stations 166 and 167.",
+                "instrument": "Added signed X, Y and Z meters on independent simulated copies. Both observers keep the outside-weak outcome and compare the complete joint records.",
+                "clock": "Birth and local cuts of the next ordinary primary services in dependency order. A proper frequency would require a separate clock calibration.",
+                "outcomes": "Completed unforced services have exact cosine and sine quadratures (1, 0). Calibrated quarter-turns drive them to (0, 1) and then (−1, 0) on the Level 2 control. Independent weak marginals give (0, 0)."
+              },
+              "evidence": [
+                "model/candidate_laws/reciprocal_seam/openwave/row_03/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_03/release-clock.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_03/level202-contacts.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_03/release_clock.py",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean"
+              ]
+            },
             "interval_echo": {
               "status": "partial",
               "note": "Loaded probes show no resolved line at the required rest frequency. A stronger line appears on the empty preparation. On ten- and twelve-dimer polar rings an independent host-relative clock reads 39.91317 at native contrast and 19.83014 at half contrast. The all-lower sham produces a stronger local line than either loaded launch. Over the complete orientation spaces on both rings at both contrasts, the ground and lowest mobile island are the unique pair at exactly the rest separation. Every excited-to-excited line misses it by at least 0.00000117 at native contrast. An independent census of 512 neutral-emission material histories finds an excited-to-excited line at the receiver formation frequency only when its two dimers are disconnected. On the complete 32-word crossing material the closest excited pair misses its lowest formation gap by at least 0.00644841. A self-starting internal rest clock on a mobile particle remains unresolved. A sharp vacancy with monitored gateways gives a free internal beat at 2.237 and 2.232 per independently timed exchange unit on 80 and 320 cells. Halving the contrast shifts its mean energy relative to the uniform host from 34.62 to 18.62 while leaving the beat at 2.234. The full blank one-vacancy spectrum is contained in [32,54] on all three boards, so an internal frequency equal to the separately measured 35-unit vacancy transfer is excluded in this sector. Even without monitoring, a sharp vacancy on each larger board contributes a cosine at √5 with coefficient at least 1/40 in its free return probability. The material timer and terminal reads are supplied apparatus. On the exposed 17- and 20-dimer closed strands, pair-transition spectroscopy gives a rest frequency near 15. On those free rings every energy difference, including differences between flip sectors, lies within 12.421 or 14.613 units respectively of a multiple of 32. A single-copy internal reading with a fixed detector therefore cannot oscillate at any frequency in the measured rest interval [14.99, 15.01]. The one-dimer record resolves a pair beat near 32 and a planted line at 15 on a changed law. On uniformly filled material with blank or zero-contrast memories, the primitive seam operations and sharp reads preserve the filled subspace under classical feedback. A prepared neutral pair can carry a 32-unit relative phase that those reads cannot detect. An external coherent analyzer resolves it. For an entire apparatus at fixed total excess load Q, a uniform energy shift λQ leaves every charge-preserving transcript invariant. The vacancy and excess energy assignments (35, 67) and (51, 51) both give neutral energy 102. These readings leave the individual rest energy undetermined. On a unit-filled host, one coin reading starts a free local beat on a written neutral seam. At native contrast eight, the even and odd preparations give angular frequencies 31.995 and 33.001 in independent dimer-clock units. A separate instrument resolves the excited formation lines at 32.007 and 32.990. The same preparations have mean energies 15.982 and 16.467 because half the weight is on the zero-energy branch. The mark has no free transfer between seams. This measures a stationary excitation gap; assigning a particle rest energy requires independent inertia. On the all-open 20-cell screen a bound pair of unequal loads carries its prepared ordering phase to detectors across three owner boundaries. The peak intact arrival probabilities are 0.48–1.25 per million launches. Fresh phase comparisons at each bridge exclude the isolated clock rate even with varying visibility and an arbitrary fixed phase origin. A separate energy read on these ordered-pair launches gives 212.988–213.010 in empty-host exchange units. The full two-amount sector has spectral width at most 44, excluding an internal beat at that formation energy. Its inertial mass needs an independent motional measurement. One occupied native write starts a signed core clock under free flight. On 20 and 320 cells its measured frequencies are 0.00510886 and 0.00510821 radians per exchange unit. The independent component instrument gives mean formation energy 42.25 relative to the empty host. Throughout the single unit-load, naturally writable one-core class the formation energy lies in [40,63] and every fixed internal detector frequency is at most 23. The inertial mass of this source remains unmeasured. An arriving wall starts a local readout on two open strands. The independently calibrated weak-kick mass times the squared propagation standard lies between 15.378 and 15.510. The native terminal records show rest-rate amplitudes below 0.000187, while a planted oscillation is resolved at unit amplitude. Readers of up to seven simultaneous wall bits have no spectral line between 14 and 18 at any strand length. On the enrolled 13-, 29- and 49-dimer sources the exact generator excludes a line at precisely 15 for any fixed terminal reader. A supplied coherent switch measures three energies of a collision daughter relative to a prepared ground on 8,249,494 one-quantum heralds, all retained at the terminal number read. Moving the reference to the middle mode moves all three frequencies by the corresponding energy. An initial free-end current read resolves formation energies even on the ordered sham. Under silent waiting the arriving one-quantum sector has only difference frequencies. An autonomous clock comparison also requires independently measured inertia.",
@@ -418,7 +466,7 @@
           "results": {
             "reciprocal_seam": {
               "status": "open",
-              "note": "The strict write and quiet restoration preserve a localized weak pair through every ordinary primary service after formation. Exchanging equal-load stocks preserves the correlations while dispersing most pairs. The effective particle identification and the independent origin of local restoration remain open for full credit.",
+              "note": "The strict write and quiet restoration preserve a localized weak pair through every ordinary primary service after formation. Exchanging equal-load stocks preserves the correlations while dispersing most pairs. On Level 2 the original owners jointly recover both five-level references with probability one. On those same loads, exchanging the stocks gives 1/25 and discarding colour/weak coherence gives 169/625. Two distinct vacant neighbours at eligible Level 4 and Level 202 formations can recognize the pair during staged writes. Two signed readings with both returns clean occur with probability 1/16, and the signs are always opposite on aligned X, Y and Z. Immediately after untouched returns both neighbours read vacancy. The effective particle identification and the independent origin of local restoration remain open for full credit. A different experiment follows a one-unit sharp-load difference across free contacts. On Level 1 it moved in six of 24 matched releases. In the two-edge case the source's five-level reference gives a certain return at the source and 1/25 at the receiver.",
               "demonstrated_measurement": {
                 "label": "Blind comparison locates released weak pairs",
                 "kind": "record",
@@ -432,7 +480,17 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/REVIEW.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean",
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/named-observer.json",
-                "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json"
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/results.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/AddressReturn.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/meter-laws.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/small-contacts.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/core-contacts.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/results.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/SharpFlight.lean"
               ]
             },
             "private_record_walk": {
@@ -1970,6 +2028,31 @@
             "https://github.com/openwave-labs/openwave/blob/1babc108a5abce02b770a443cda4c196d738dd9e/MODELS.md#L454"
           ],
           "results": {
+            "reciprocal_seam": {
+              "status": "open",
+              "note": "A collective neutral five-stock comparison survived the available free services. The ordinary transfer records admit zero or five gaps above five vacancies. A separate 80-station correlation test found equal joint entropies at opposite orientation biases and driven work of 1/32 and 3/32 gap. Ordinary product controls predict that driven response. The existing undriven energy readings leave the sign of resting stress unresolved. A definite positive rest mass and stability as one excitation remain open.",
+              "demonstrated_measurement": {
+                "label": "Weighing a shared correlation and testing a neutral group",
+                "kind": "record",
+                "source": "model/candidate_laws/reciprocal_seam/openwave/row_19/README.md",
+                "observer": "Observer 13 decodes two seam orientations; the owners of seam 1–3 compare work on the same four Level 1 preparations. Separate five-stock groups are tested at Levels 2 and 3.",
+                "instrument": "Paired native stock and contact receipts, reversible work meter with ordinary product controls, and a collective neutral comparison on independent copies.",
+                "clock": "Complete primary v3 contact sequence at the source stations; shared journal version 3 specifies the 16-station enclosure. Physical elapsed time and proper strain remain open.",
+                "outcomes": "Ordinary product controls account for the extra 1/32 gap paid by the driven meter. The 16-station cut has zero strict stock crossings in all four histories. The accepted neutral group survives the observed contacts; zero and five excess-energy gaps fit the same transfers."
+              },
+              "evidence": [
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/GRAVITY_CHAIN.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/CONNECTED_WORK_AND_NEUTRALITY.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/neutral-cluster.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/entropy_response/results.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/resting_stress/compression.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/regional_flux/readings.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/entropy_response/EntropyResponse.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/resting_stress/CompressionContrast.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_19/regional_flux/BoundaryContrast.lean"
+              ]
+            },
             "interval_echo": {
               "status": "demonstrated",
               "note": "A single local reversal on five prepared polar rings has the conserved internal charge of the unreversed host, a measured rest cost of 39.91317 native units and spatial recoil. At 64 exchange times another owner detects the upper dimer on 81.03–81.12% of original sharp launches, compared with 0.47–0.60% on the host. Written boundary seams decouple the exterior even for calibrated ordinary charges. This null cannot discriminate a physically dark particle. The modular-source and astronomical studies listed separately below test different preparations, source laws and spatial assignments. A cosmic species assignment requires evidence connecting them.",
@@ -3060,16 +3143,19 @@
           "results": {
             "reciprocal_seam": {
               "status": "open",
-              "note": "On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon.",
+              "note": "On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon. A proper clock and two verified round-waist areas in any common unit determine the static radius. The two longer clocked Level 202 reflector counts give a ratio of 4.4, above the 99% upper bound of 4.14161 for the proposed area reader.",
               "evidence": [
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/BEACON_READBACK.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/clock-curvature-test.json",
-                "model/candidate_laws/reciprocal_seam/v3/clocks/frequency-transfer.json"
+                "model/candidate_laws/reciprocal_seam/clocks/frequency-transfer.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/shell-lapse.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/ShellLapse.lean"
               ],
               "demonstrated_measurement": {
                 "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
                 "kind": "record",
-                "source": "model/candidate_laws/reciprocal_seam/v3/clocks/frequency-transfer.json",
+                "source": "model/candidate_laws/reciprocal_seam/clocks/frequency-transfer.json",
                 "observer": "Booked material sources on the Level 10 sphere and the Level 202 slice.",
                 "instrument": "Source clock-hand cosine and sine click counts binned by registered exposure.",
                 "clock": "Turns of the native phase hand per booked π/6 pulse.",
@@ -3592,6 +3678,27 @@
               "note": "The measured one-cell scalar bands agree with the square of the first-order seam operator, ω² = m² + λ. A multi-cell matter wave with independently reconstructed physical momentum and the third spatial direction remains open.",
               "evidence": [
                 "model/candidate_laws/scalar_channel/PROOF.md"
+              ]
+            },
+            "reciprocal_seam": {
+              "status": "open",
+              "note": "On two complete spheres the destination load changes after free material encounters. Each of 272 pairs of distinct same-sign launches ending at the same station left a distinguishing native guard record. Finite induction excludes interference between these launches in the terminal sharp-load probabilities. A physically ranged, clocked dispersion measurement on a freely propagating matter mode remains open.",
+              "demonstrated_measurement": {
+                "label": "Shared repair decisions distinguish converging material routes",
+                "kind": "record",
+                "source": "model/candidate_laws/reciprocal_seam/openwave/row_30/material-routes.json",
+                "observer": "Each end of an enrolled contact on the 80- and 320-station spheres, including the receiving station.",
+                "instrument": "Native strict/quiet records and each owner's initial and settled load in matched sharp preparations.",
+                "clock": "Local primary contact order. The booked material clock parks during primary staging.",
+                "outcomes": "Of 679 signed launches, 272 unordered same-sign pairs ended at a common site. All 272 pairs differed on an enrolled guard. The two-site phase control gave left-load probabilities 0 and 1 under symmetric half exchange."
+              },
+              "evidence": [
+                "model/candidate_laws/reciprocal_seam/openwave/row_30/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_30/material-routes.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_30/material_routes.py",
+                "model/candidate_laws/reciprocal_seam/openwave/row_30/MaterialRoutes.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_30/arrival-reader.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_30/reconstruction/results.json"
               ]
             }
           }

@@ -1,0 +1,130 @@
+{
+  "scope": "Local mean exchange energy of a freshly prepared original source pair on its marked gateway. Homogeneous open exchange, all other ports weak-upper. Sources within a footprint are separate preparations.",
+  "geometry_sha256": "12350e1bf28dd99cf006a826e5fcd067e017b1067d7d316ca0f792d3cd0287a9",
+  "energy_matrix_audit_sha256": "6ae83314e8d822e2c54c04b0a572fac3d7c8b8e54bd196bb36577e5eb9e37928",
+  "internal_neighbor_count_per_end": 5,
+  "distinct_incident_internal_seams": 10,
+  "conditional_mean_pair_exchange_gaps_by_preparation": {
+    "strict_birth": "7/2",
+    "recorded_end_control": "3",
+    "symmetric_control": "5/2"
+  },
+  "all_ports_upper_reference_exchange_gaps": 0,
+  "held_shared_contact_all_arms_exchange_gaps": "5/2",
+  "source_pairs_with_local_theorem_geometry": 621942,
+  "sources_covered_by_theorem_without_direct_birth_energy_campaign": 621936,
+  "direct_energy_campaign": {
+    "distinct_sources": 6,
+    "all_configurations": 864,
+    "configurations_whose_readout_interval_covers_finite_prediction": 864,
+    "new_acquisitions_in_this_scan": 0
+  },
+  "boards": {
+    "l13": {
+      "strict_sources": 43806,
+      "complete_footprints": 39823,
+      "supplemental_sources": 266,
+      "given_controlled_preparation": {
+        "neither_Z": {
+          "complete_footprints": 37947,
+          "forming_pairs_in_these_footprints": 41370,
+          "distinct_forming_sources_with_own_Z_receipt": 0
+        },
+        "lower_only": {
+          "complete_footprints": 891,
+          "forming_pairs_in_these_footprints": 1028,
+          "distinct_forming_sources_with_own_Z_receipt": 891
+        },
+        "upper_only": {
+          "complete_footprints": 981,
+          "forming_pairs_in_these_footprints": 1133,
+          "distinct_forming_sources_with_own_Z_receipt": 982
+        },
+        "both_Z": {
+          "complete_footprints": 4,
+          "forming_pairs_in_these_footprints": 9,
+          "distinct_forming_sources_with_own_Z_receipt": 8
+        }
+      },
+      "direct_energy_sources_in_birth_campaign": [
+        {
+          "footprint": 1719147,
+          "source": 573049,
+          "original_footprint_Z_label": "lower_only"
+        },
+        {
+          "footprint": 161780,
+          "source": 53926,
+          "original_footprint_Z_label": "both_Z"
+        }
+      ],
+      "work_sha256": "65cd760fc2a2175b26db1ba76fb086097c2af9a0e040bb9f2ef056bff4fd85f2",
+      "descriptor_sha256": "531ce4790fbf1130578021835e38d266e9304a1e2edb5f537462786ca5ba8e03",
+      "original_receipts_sha256": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324"
+    },
+    "l202": {
+      "strict_sources": 578136,
+      "complete_footprints": 528330,
+      "supplemental_sources": 1138,
+      "given_controlled_preparation": {
+        "neither_Z": {
+          "complete_footprints": 503711,
+          "forming_pairs_in_these_footprints": 548603,
+          "distinct_forming_sources_with_own_Z_receipt": 0
+        },
+        "lower_only": {
+          "complete_footprints": 12253,
+          "forming_pairs_in_these_footprints": 14095,
+          "distinct_forming_sources_with_own_Z_receipt": 12268
+        },
+        "upper_only": {
+          "complete_footprints": 12323,
+          "forming_pairs_in_these_footprints": 14204,
+          "distinct_forming_sources_with_own_Z_receipt": 12346
+        },
+        "both_Z": {
+          "complete_footprints": 43,
+          "forming_pairs_in_these_footprints": 96,
+          "distinct_forming_sources_with_own_Z_receipt": 86
+        }
+      },
+      "direct_energy_sources_in_birth_campaign": [
+        {
+          "footprint": 4293383343,
+          "source": 1431127786,
+          "original_footprint_Z_label": "lower_only"
+        },
+        {
+          "footprint": 4290841757,
+          "source": 1430280585,
+          "original_footprint_Z_label": "lower_only"
+        },
+        {
+          "footprint": 4391485517,
+          "source": 1463828505,
+          "original_footprint_Z_label": "lower_only"
+        },
+        {
+          "footprint": 4290827250,
+          "source": 1430275750,
+          "original_footprint_Z_label": "lower_only"
+        }
+      ],
+      "work_sha256": "73b633790c2f075e940d153d04147cd1eccaec07aeb1fe78e396ff058ea14d63",
+      "descriptor_sha256": "3d64b3c9b7b82ed1da9355fe67b6ad5a15c4eda114529592a925fad35da8a31f",
+      "original_receipts_sha256": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810"
+    }
+  },
+  "native_rest_energies_measured_in_this_scan": 0,
+  "offset_control": {
+    "operation": "Add one site-meter gap per conserved weak constituent to the energy assignment. The two neutral preparations and their charged outputs have the same constituent count, so their formation work and subsequent fixed-stock storage gains agree.",
+    "native_write_columns_preserving_weak_and_colour_counts": 49,
+    "alternative_charged_endpoint_energies_in_site_work_gaps": [
+      1,
+      2
+    ],
+    "formation_work_in_both_assignments_in_site_work_gaps": 1,
+    "held_out_storage_readings_reproduced_by_both": 9,
+    "source_result_sha256": "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221"
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "schema": "reciprocal-seam-v3.three-view-range.v1",
+  "footprint": 4290827250,
+  "ring_receipt_sha256": "11dc4620dae566b6d464ef83c4da517ee3a7c1db9dd053f9e591c07d1f43ac2c",
+  "viewers_A_B_holdout_C": [
+    1430275922,
+    1430275934,
+    1430275745
+  ],
+  "formed_tag_source_offset": 1430275750,
+  "native": {
+    "material_sha256": {
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "ports.u8": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9"
+    },
+    "closed_origin_relay_sequences_match": true,
+    "bounded_relay_first_receipt_count": 16,
+    "view_receipts": [
+      {
+        "viewer": 1430275922,
+        "sealed_tag": [
+          1430275750,
+          2
+        ],
+        "report_version": 3,
+        "first_supplier_slot": 0,
+        "first_supplier_mouth": 10,
+        "equally_early_slots": [
+          0,
+          2
+        ],
+        "terminal_receive_bytes": [
+          255,
+          255,
+          255
+        ],
+        "local_terminal_clock_present": false,
+        "direct_native_target_bearing": null
+      },
+      {
+        "viewer": 1430275934,
+        "sealed_tag": [
+          1430275750,
+          2
+        ],
+        "report_version": 2,
+        "first_supplier_slot": 2,
+        "first_supplier_mouth": 0,
+        "equally_early_slots": [
+          2
+        ],
+        "terminal_receive_bytes": [
+          255,
+          255,
+          255
+        ],
+        "local_terminal_clock_present": false,
+        "direct_native_target_bearing": null
+      },
+      {
+        "viewer": 1430275745,
+        "sealed_tag": [
+          1430275750,
+          2
+        ],
+        "report_version": 2,
+        "first_supplier_slot": 0,
+        "first_supplier_mouth": 0,
+        "equally_early_slots": [
+          0
+        ],
+        "terminal_receive_bytes": [
+          255,
+          255,
+          255
+        ],
+        "local_terminal_clock_present": true,
+        "direct_native_target_bearing": null
+      }
+    ],
+    "terminal_chart_parent_counts": {
+      "parents": 4,
+      "rows": 16,
+      "granted_edges": 3
+    },
+    "incident_parent_terminal_chart_edges_source_receiver_chart": [
+      [
+        1430275745,
+        1430275747,
+        30
+      ],
+      [
+        1430275750,
+        1430275751,
+        30
+      ],
+      [
+        1430275923,
+        1430275920,
+        31
+      ]
+    ],
+    "structural_terminal_chart_max_connected_component": 2,
+    "independent_physical_baseline": null,
+    "native_range": null
+  },
+  "supplied_control": {
+    "scope": "Simulated supplied stationary-tag instrument. Physical baselines, orientation and targets are stipulated controls, not acquired from native states or a graph distance.",
+    "control_triangle_positions_A_B_C": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0000000000004219,
+        -1.7455300083501025e-17,
+        1.113358935513667e-17
+      ],
+      [
+        -0.44721359549878925,
+        0.8944271910009722,
+        1.113358935513667e-17
+      ]
+    ],
+    "center_ranges_by_hypothesis": {
+      "chair": [
+        1.9734303106523605,
+        1.7013016167038273,
+        1.701301616703827
+      ],
+      "boat": [
+        1.894427191,
+        1.7013016167040922,
+        1.7013016167040922
+      ]
+    },
+    "separation_between_predicted_bearings_deg_A_B_C": [
+      47.16791149782796,
+      54.168026190600585,
+      54.168026190591924
+    ],
+    "separation_from_reflected_alternative_deg_A_B_C": [
+      16.267037325085294,
+      18.699407085093856,
+      18.699407085071954
+    ],
+    "minimum_bearing_separation_including_mirrors_deg_A_B_C": [
+      16.267037325085294,
+      18.699407085093856,
+      18.699407085071954
+    ],
+    "held_C_absolute_bearing_elevation_above_local_seam_plane_deg": {
+      "chair": 18.000000000093294,
+      "boat": 6.3611093629270335e-15
+    },
+    "conditional_99_percent_joint_binary_mean_error_radius": 0.002261713584195891,
+    "draw_seed": 202612030924,
+    "counts_per_channel": 4194304,
+    "cases": {
+      "chair": {
+        "raw_training_A_B": [
+          {
+            "calibration_brights": [
+              [
+                3354569,
+                2094411,
+                2096978
+              ],
+              [
+                2097168,
+                3355254,
+                2096919
+              ],
+              [
+                2097566,
+                2095973,
+                3355865
+              ],
+              [
+                2434003,
+                2769606,
+                3105246
+              ]
+            ],
+            "radial_brights": [
+              2924201,
+              3447526,
+              3464152
+            ],
+            "angular_brights": [
+              2516948,
+              2775280,
+              2318999,
+              2749089
+            ]
+          },
+          {
+            "calibration_brights": [
+              [
+                3355641,
+                2096353,
+                2096293
+              ],
+              [
+                2098657,
+                3356210,
+                2096016
+              ],
+              [
+                2097841,
+                2098295,
+                3354667
+              ],
+              [
+                2432983,
+                2770816,
+                3106910
+              ]
+            ],
+            "radial_brights": [
+              2715966,
+              3164563,
+              3312604
+            ],
+            "angular_brights": [
+              2097527,
+              2685773,
+              2290629,
+              2563484
+            ]
+          }
+        ],
+        "raw_held_C": {
+          "calibration_brights": [
+            [
+              2659175,
+              969776,
+              2096650
+            ],
+            [
+              3007328,
+              2551033,
+              2837305
+            ],
+            [
+              1435428,
+              1766803,
+              3115260
+            ],
+            [
+              2433859,
+              2768462,
+              3106982
+            ]
+          ],
+          "radial_brights": [
+            2759673,
+            3236387,
+            3397568
+          ],
+          "angular_brights": [
+            2094410,
+            2725946,
+            1892925,
+            2561894
+          ]
+        },
+        "prediction_bearing_gap_deg": 0.37589740889191914,
+        "prediction_plus_held_cone_deg": 6.924081927621181,
+        "alternative_nearest_mirror_gap_deg": 18.732590828253585,
+        "held_bearing_cone_deg": 1.3738407194299969,
+        "predicted_C_range_interval": [
+          1.5373733853093754,
+          1.866600847964795
+        ],
+        "held_C_range_interval": [
+          1.643909647620285,
+          1.7653717966927605
+        ],
+        "held_C_elevation_above_its_local_seam_plane_interval_deg": [
+          17.395018589985824,
+          18.52334887339483
+        ],
+        "two_view_fit_point": [
+          1.0024121385030011,
+          1.6125879896705695,
+          0.5287631263360142
+        ],
+        "two_view_fit_position_error_radius": 0.16461373132770993
+      },
+      "chair_mirror": {
+        "raw_training_A_B": [
+          {
+            "calibration_brights": [
+              [
+                3355853,
+                2097583,
+                2097511
+              ],
+              [
+                2096027,
+                3356183,
+                2098097
+              ],
+              [
+                2096332,
+                2097635,
+                3355919
+              ],
+              [
+                2431501,
+                2769448,
+                3106195
+              ]
+            ],
+            "radial_brights": [
+              2925514,
+              3445710,
+              3464811
+            ],
+            "angular_brights": [
+              2519949,
+              2775725,
+              1876506,
+              2394679
+            ]
+          },
+          {
+            "calibration_brights": [
+              [
+                3355565,
+                2097748,
+                2094991
+              ],
+              [
+                2097394,
+                3354983,
+                2098903
+              ],
+              [
+                2097175,
+                2098634,
+                3355774
+              ],
+              [
+                2435181,
+                2771561,
+                3107565
+              ]
+            ],
+            "radial_brights": [
+              2717081,
+              3163732,
+              3312083
+            ],
+            "angular_brights": [
+              2096081,
+              2684844,
+              1902601,
+              2258535
+            ]
+          }
+        ],
+        "raw_held_C": {
+          "calibration_brights": [
+            [
+              2658456,
+              971884,
+              2096909
+            ],
+            [
+              3007051,
+              2551099,
+              1357687
+            ],
+            [
+              2759270,
+              2427323,
+              3116235
+            ],
+            [
+              2433989,
+              2769904,
+              3107353
+            ]
+          ],
+          "radial_brights": [
+            2758819,
+            3237365,
+            3395406
+          ],
+          "angular_brights": [
+            2097021,
+            2727733,
+            2302504,
+            2233157
+          ]
+        },
+        "prediction_bearing_gap_deg": 0.5379700083574687,
+        "prediction_plus_held_cone_deg": 6.950986905980102,
+        "alternative_nearest_mirror_gap_deg": 18.714139239082282,
+        "held_bearing_cone_deg": 1.3751664271287591,
+        "predicted_C_range_interval": [
+          1.5242305390222421,
+          1.852304446243826
+        ],
+        "held_C_range_interval": [
+          1.631783452062438,
+          1.7543205263171116
+        ],
+        "held_C_elevation_above_its_local_seam_plane_interval_deg": [
+          17.519423102011277,
+          18.651834667537816
+        ],
+        "two_view_fit_point": [
+          0.9953747541842666,
+          1.5972999604873075,
+          -0.5245530001389359
+        ],
+        "two_view_fit_position_error_radius": 0.16403695361079193
+      },
+      "boat": {
+        "raw_training_A_B": [
+          {
+            "calibration_brights": [
+              [
+                3354038,
+                2097262,
+                2096724
+              ],
+              [
+                2098308,
+                3357221,
+                2097631
+              ],
+              [
+                2098554,
+                2095051,
+                3354599
+              ],
+              [
+                2433219,
+                2769775,
+                3107127
+              ]
+            ],
+            "radial_brights": [
+              2896213,
+              3422171,
+              3488830
+            ],
+            "angular_brights": [
+              2455993,
+              2674625,
+              1676667,
+              2165805
+            ]
+          },
+          {
+            "calibration_brights": [
+              [
+                3356873,
+                2097687,
+                2097895
+              ],
+              [
+                2096678,
+                3356425,
+                2097481
+              ],
+              [
+                2097633,
+                2097882,
+                3355458
+              ],
+              [
+                2432642,
+                2769872,
+                3106539
+              ]
+            ],
+            "radial_brights": [
+              2717116,
+              3163263,
+              3311477
+            ],
+            "angular_brights": [
+              2040593,
+              2596682,
+              1734017,
+              2059092
+            ]
+          }
+        ],
+        "raw_held_C": {
+          "calibration_brights": [
+            [
+              2659030,
+              971155,
+              2097542
+            ],
+            [
+              3006886,
+              2552634,
+              1356233
+            ],
+            [
+              2758936,
+              2428019,
+              3115427
+            ],
+            [
+              2433248,
+              2768691,
+              3106499
+            ]
+          ],
+          "radial_brights": [
+            2758147,
+            3237658,
+            3396701
+          ],
+          "angular_brights": [
+            2156106,
+            2756175,
+            2096848,
+            2020986
+          ]
+        },
+        "prediction_bearing_gap_deg": 0.3685923660549553,
+        "prediction_plus_held_cone_deg": 6.67833198808881,
+        "alternative_nearest_mirror_gap_deg": 18.729045074776103,
+        "held_bearing_cone_deg": 1.3756302294817768,
+        "predicted_C_range_interval": [
+          1.5371444575548736,
+          1.8501939405644663
+        ],
+        "held_C_range_interval": [
+          1.6245287536532569,
+          1.747744569248734
+        ],
+        "held_C_elevation_above_its_local_seam_plane_interval_deg": [
+          0.0,
+          0.4406595703180865
+        ],
+        "two_view_fit_point": [
+          0.8461826681952994,
+          1.3589411206454813,
+          -0.9898829577641041
+        ],
+        "two_view_fit_position_error_radius": 0.15652474150479637
+      },
+      "boat_mirror": {
+        "raw_training_A_B": [
+          {
+            "calibration_brights": [
+              [
+                3355376,
+                2096843,
+                2097309
+              ],
+              [
+                2096693,
+                3353963,
+                2096222
+              ],
+              [
+                2095385,
+                2098025,
+                3354899
+              ],
+              [
+                2432427,
+                2770652,
+                3106503
+              ]
+            ],
+            "radial_brights": [
+              2897488,
+              3422024,
+              3489514
+            ],
+            "angular_brights": [
+              2454967,
+              2676837,
+              2518246,
+              2839517
+            ]
+          },
+          {
+            "calibration_brights": [
+              [
+                3354528,
+                2098444,
+                2097924
+              ],
+              [
+                2097256,
+                3354271,
+                2096565
+              ],
+              [
+                2096818,
+                2095246,
+                3356143
+              ],
+              [
+                2433780,
+                2769789,
+                3106489
+              ]
+            ],
+            "radial_brights": [
+              2715480,
+              3162845,
+              3311381
+            ],
+            "angular_brights": [
+              2039824,
+              2596662,
+              2459740,
+              2640938
+            ]
+          }
+        ],
+        "raw_held_C": {
+          "calibration_brights": [
+            [
+              2660434,
+              972253,
+              2098318
+            ],
+            [
+              3006882,
+              2551766,
+              2836188
+            ],
+            [
+              1436076,
+              1767031,
+              3114969
+            ],
+            [
+              2434749,
+              2769233,
+              3106788
+            ]
+          ],
+          "radial_brights": [
+            2759395,
+            3236815,
+            3397041
+          ],
+          "angular_brights": [
+            2157155,
+            2757770,
+            2097622,
+            2641342
+          ]
+        },
+        "prediction_bearing_gap_deg": 0.1347267825267851,
+        "prediction_plus_held_cone_deg": 6.689977713459179,
+        "alternative_nearest_mirror_gap_deg": 18.71342393754652,
+        "held_bearing_cone_deg": 1.3750743395549583,
+        "predicted_C_range_interval": [
+          1.5355510946741535,
+          1.8490668510532615
+        ],
+        "held_C_range_interval": [
+          1.6394359698343262,
+          1.7612864861955728
+        ],
+        "held_C_elevation_above_its_local_seam_plane_interval_deg": [
+          0.0,
+          0.4542891325054599
+        ],
+        "two_view_fit_point": [
+          0.8414134619734844,
+          1.365201241565542,
+          0.9908187320092382
+        ],
+        "two_view_fit_position_error_radius": 0.15675787818955395
+      }
+    }
+  }
+}

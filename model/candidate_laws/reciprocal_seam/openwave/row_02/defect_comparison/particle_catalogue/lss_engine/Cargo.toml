@@ -1,0 +1,19 @@
+[package]
+name = "lss-engine"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "lss"
+path = "src/wasm.rs"
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "lss"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "s"
+panic = "abort"
+strip = "symbols"

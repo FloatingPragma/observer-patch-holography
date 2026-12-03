@@ -1,0 +1,2697 @@
+{
+  "construct": "Three nonnegative native mouth gains on the registered sqrt(5) band, with zero energy baseline",
+  "sample": "One canonical tagged lower-Z third-station receipt per compact footprint, no upper-Z. Native strict charges/physical spin/rest mass not imposed or inferred by this screen.",
+  "sha256": {
+    "mass-trials.csv.gz": "35d09371237c3eee5858060c538df2863e7068660f9c02bb62d08c66c07f6ffb",
+    "weighted-mouths.json": "2aa603e27e1c3ab746de5b5192c3ba0c85c621ca67bd3bdd43644a65a15acd1e",
+    "family-band.json": "47ab9a193c6deced1241eb140ae9ed1cf4c62a09a59c8ebcd7e6bfef68444ae5"
+  },
+  "gain_ratio_windows": {
+    "2_over_1": [
+      71.18330619944228,
+      71.18343753195391
+    ],
+    "3_over_2": [
+      13.153174728399497,
+      13.154554130346352
+    ],
+    "3_over_1": [
+      936.2881289456487,
+      936.3847172642963
+    ]
+  },
+  "record_label_convention": "Enriched integer label = 256 times reciprocal rank plus local primary comparison byte. Neighbour byte explicitly checked after owner/peer exchange.",
+  "catalogue": {
+    "l13": {
+      "source": {
+        "lower_only_footprints": 891,
+        "complete_reciprocal_footprints": 784,
+        "footprints_with_material_chart": 891,
+        "eligible": 784,
+        "unique_eligible_stations": 784,
+        "distinct_unordered_rank_triples": 315,
+        "linear_positive_gain_dynamic_range_bounds": {
+          "rank": 35.0,
+          "age": 39.0,
+          "interval": 40.0,
+          "own_plus_one": 2.0,
+          "peer_plus_one": 3.0,
+          "load_difference_plus_one": 3.0,
+          "decision_plus_one": 2.0
+        },
+        "rank_only_three_colouring": {
+          "distinct_labels": 46,
+          "pairs": 464,
+          "clique": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                1,
+                2
+              ],
+              "owner": 5700,
+              "component": 17102,
+              "frame": 3,
+              "ranks_by_slot": [
+                2,
+                4,
+                1
+              ],
+              "words_by_slot": [
+                5,
+                5,
+                24
+              ]
+            },
+            {
+              "edge": [
+                1,
+                3
+              ],
+              "owner": 6036,
+              "component": 18110,
+              "frame": 4,
+              "ranks_by_slot": [
+                3,
+                4,
+                1
+              ],
+              "words_by_slot": [
+                5,
+                5,
+                24
+              ]
+            },
+            {
+              "edge": [
+                1,
+                4
+              ],
+              "owner": 5700,
+              "component": 17102,
+              "frame": 3,
+              "ranks_by_slot": [
+                2,
+                4,
+                1
+              ],
+              "words_by_slot": [
+                5,
+                5,
+                24
+              ]
+            },
+            {
+              "edge": [
+                2,
+                3
+              ],
+              "owner": 15701,
+              "component": 47105,
+              "frame": 3,
+              "ranks_by_slot": [
+                1,
+                2,
+                3
+              ],
+              "words_by_slot": [
+                6,
+                6,
+                18
+              ]
+            },
+            {
+              "edge": [
+                2,
+                4
+              ],
+              "owner": 5700,
+              "component": 17102,
+              "frame": 3,
+              "ranks_by_slot": [
+                2,
+                4,
+                1
+              ],
+              "words_by_slot": [
+                5,
+                5,
+                24
+              ]
+            },
+            {
+              "edge": [
+                3,
+                4
+              ],
+              "owner": 6036,
+              "component": 18110,
+              "frame": 4,
+              "ranks_by_slot": [
+                3,
+                4,
+                1
+              ],
+              "words_by_slot": [
+                5,
+                5,
+                24
+              ]
+            }
+          ]
+        },
+        "complete_port_word_and_rank_three_colouring": {
+          "distinct_labels": 297,
+          "pairs": 1322,
+          "clique": [
+            260,
+            516,
+            772,
+            1048
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                260,
+                516
+              ],
+              "owner": 17697,
+              "component": 53091,
+              "frame": 3,
+              "ranks_by_slot": [
+                3,
+                1,
+                2
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                260,
+                772
+              ],
+              "owner": 453928,
+              "component": 1361784,
+              "frame": 5,
+              "ranks_by_slot": [
+                4,
+                3,
+                1
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                260,
+                1048
+              ],
+              "owner": 453928,
+              "component": 1361784,
+              "frame": 5,
+              "ranks_by_slot": [
+                4,
+                3,
+                1
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                516,
+                772
+              ],
+              "owner": 73238,
+              "component": 219714,
+              "frame": 2,
+              "ranks_by_slot": [
+                4,
+                3,
+                2
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                516,
+                1048
+              ],
+              "owner": 73238,
+              "component": 219714,
+              "frame": 2,
+              "ranks_by_slot": [
+                4,
+                3,
+                2
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                772,
+                1048
+              ],
+              "owner": 73238,
+              "component": 219714,
+              "frame": 2,
+              "ranks_by_slot": [
+                4,
+                3,
+                2
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        "site_scale_invariant_monotone_rank_conflict": {
+          "pair_count": 69,
+          "pair": [
+            2,
+            3
+          ],
+          "lower_middle": {
+            "owner": 73238,
+            "component": 219714,
+            "frame": 2,
+            "ranks_by_slot": [
+              4,
+              3,
+              2
+            ],
+            "words_by_slot": [
+              24,
+              4,
+              4
+            ]
+          },
+          "middle_upper": {
+            "owner": 15701,
+            "component": 47105,
+            "frame": 3,
+            "ranks_by_slot": [
+              1,
+              2,
+              3
+            ],
+            "words_by_slot": [
+              6,
+              6,
+              18
+            ]
+          }
+        }
+      },
+      "receiver": {
+        "lower_only_footprints": 891,
+        "complete_reciprocal_footprints": 597,
+        "footprints_with_material_chart": 891,
+        "eligible": 597,
+        "unique_eligible_stations": 597,
+        "distinct_unordered_rank_triples": 553,
+        "linear_positive_gain_dynamic_range_bounds": {
+          "rank": 31.0,
+          "age": 50.0,
+          "interval": 47.0,
+          "own_plus_one": 1.0,
+          "peer_plus_one": 3.0,
+          "load_difference_plus_one": 2.0,
+          "decision_plus_one": 1.0
+        },
+        "rank_only_three_colouring": {
+          "distinct_labels": 54,
+          "pairs": 762,
+          "clique": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                1,
+                3
+              ],
+              "owner": 995851,
+              "component": 2987549,
+              "frame": 3,
+              "ranks_by_slot": [
+                1,
+                3,
+                4
+              ],
+              "words_by_slot": [
+                10,
+                6,
+                6
+              ]
+            },
+            {
+              "edge": [
+                1,
+                4
+              ],
+              "owner": 309591,
+              "component": 928772,
+              "frame": 1,
+              "ranks_by_slot": [
+                9,
+                1,
+                4
+              ],
+              "words_by_slot": [
+                5,
+                1,
+                5
+              ]
+            },
+            {
+              "edge": [
+                1,
+                5
+              ],
+              "owner": 319863,
+              "component": 959588,
+              "frame": 0,
+              "ranks_by_slot": [
+                6,
+                1,
+                5
+              ],
+              "words_by_slot": [
+                5,
+                1,
+                5
+              ]
+            },
+            {
+              "edge": [
+                3,
+                4
+              ],
+              "owner": 995851,
+              "component": 2987549,
+              "frame": 3,
+              "ranks_by_slot": [
+                1,
+                3,
+                4
+              ],
+              "words_by_slot": [
+                10,
+                6,
+                6
+              ]
+            },
+            {
+              "edge": [
+                3,
+                5
+              ],
+              "owner": 651011,
+              "component": 1953032,
+              "frame": 1,
+              "ranks_by_slot": [
+                5,
+                3,
+                32
+              ],
+              "words_by_slot": [
+                5,
+                5,
+                9
+              ]
+            },
+            {
+              "edge": [
+                4,
+                5
+              ],
+              "owner": 340147,
+              "component": 1020440,
+              "frame": 2,
+              "ranks_by_slot": [
+                4,
+                1,
+                5
+              ],
+              "words_by_slot": [
+                5,
+                9,
+                5
+              ]
+            }
+          ]
+        },
+        "complete_port_word_and_rank_three_colouring": {
+          "distinct_labels": 282,
+          "pairs": 1486,
+          "clique": [
+            256,
+            5124,
+            5380,
+            5636
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                256,
+                5124
+              ],
+              "owner": 1023307,
+              "component": 3069920,
+              "frame": 3,
+              "ranks_by_slot": [
+                21,
+                1,
+                20
+              ],
+              "words_by_slot": [
+                4,
+                0,
+                4
+              ]
+            },
+            {
+              "edge": [
+                256,
+                5380
+              ],
+              "owner": 289579,
+              "component": 868734,
+              "frame": 5,
+              "ranks_by_slot": [
+                21,
+                1,
+                22
+              ],
+              "words_by_slot": [
+                4,
+                0,
+                4
+              ]
+            },
+            {
+              "edge": [
+                256,
+                5636
+              ],
+              "owner": 289579,
+              "component": 868734,
+              "frame": 5,
+              "ranks_by_slot": [
+                21,
+                1,
+                22
+              ],
+              "words_by_slot": [
+                4,
+                0,
+                4
+              ]
+            },
+            {
+              "edge": [
+                5124,
+                5380
+              ],
+              "owner": 541987,
+              "component": 1625954,
+              "frame": 0,
+              "ranks_by_slot": [
+                21,
+                20,
+                17
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                0
+              ]
+            },
+            {
+              "edge": [
+                5124,
+                5636
+              ],
+              "owner": 1018347,
+              "component": 3055035,
+              "frame": 5,
+              "ranks_by_slot": [
+                19,
+                22,
+                20
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                5380,
+                5636
+              ],
+              "owner": 289579,
+              "component": 868734,
+              "frame": 5,
+              "ranks_by_slot": [
+                21,
+                1,
+                22
+              ],
+              "words_by_slot": [
+                4,
+                0,
+                4
+              ]
+            }
+          ]
+        },
+        "site_scale_invariant_monotone_rank_conflict": {
+          "pair_count": 140,
+          "pair": [
+            4,
+            26
+          ],
+          "lower_middle": {
+            "owner": 989131,
+            "component": 2967390,
+            "frame": 4,
+            "ranks_by_slot": [
+              26,
+              4,
+              27
+            ],
+            "words_by_slot": [
+              5,
+              9,
+              5
+            ]
+          },
+          "middle_upper": {
+            "owner": 627143,
+            "component": 1881423,
+            "frame": 3,
+            "ranks_by_slot": [
+              1,
+              4,
+              26
+            ],
+            "words_by_slot": [
+              9,
+              5,
+              5
+            ]
+          }
+        }
+      }
+    },
+    "l202": {
+      "source": {
+        "lower_only_footprints": 12253,
+        "complete_reciprocal_footprints": 10661,
+        "footprints_with_material_chart": 12253,
+        "eligible": 10661,
+        "unique_eligible_stations": 10661,
+        "distinct_unordered_rank_triples": 2019,
+        "linear_positive_gain_dynamic_range_bounds": {
+          "rank": 51.0,
+          "age": 51.0,
+          "interval": 47.0,
+          "own_plus_one": 2.0,
+          "peer_plus_one": 3.0,
+          "load_difference_plus_one": 3.0,
+          "decision_plus_one": 2.0
+        },
+        "rank_only_three_colouring": {
+          "distinct_labels": 53,
+          "pairs": 962,
+          "clique": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                1,
+                2
+              ],
+              "owner": 1430273480,
+              "component": 4290820442,
+              "frame": 3,
+              "ranks_by_slot": [
+                2,
+                3,
+                1
+              ],
+              "words_by_slot": [
+                1,
+                9,
+                24
+              ]
+            },
+            {
+              "edge": [
+                1,
+                3
+              ],
+              "owner": 1430273480,
+              "component": 4290820442,
+              "frame": 3,
+              "ranks_by_slot": [
+                2,
+                3,
+                1
+              ],
+              "words_by_slot": [
+                1,
+                9,
+                24
+              ]
+            },
+            {
+              "edge": [
+                1,
+                4
+              ],
+              "owner": 1430435221,
+              "component": 4291305663,
+              "frame": 1,
+              "ranks_by_slot": [
+                5,
+                4,
+                1
+              ],
+              "words_by_slot": [
+                18,
+                6,
+                6
+              ]
+            },
+            {
+              "edge": [
+                2,
+                3
+              ],
+              "owner": 1430261857,
+              "component": 4290785571,
+              "frame": 4,
+              "ranks_by_slot": [
+                4,
+                2,
+                3
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                2,
+                4
+              ],
+              "owner": 1430261857,
+              "component": 4290785571,
+              "frame": 4,
+              "ranks_by_slot": [
+                4,
+                2,
+                3
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                3,
+                4
+              ],
+              "owner": 1430261857,
+              "component": 4290785571,
+              "frame": 4,
+              "ranks_by_slot": [
+                4,
+                2,
+                3
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        "complete_port_word_and_rank_three_colouring": {
+          "distinct_labels": 413,
+          "pairs": 6977,
+          "clique": [
+            256,
+            512,
+            768,
+            1028
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                256,
+                512
+              ],
+              "owner": 1451269142,
+              "component": 4353807411,
+              "frame": 5,
+              "ranks_by_slot": [
+                3,
+                1,
+                2
+              ],
+              "words_by_slot": [
+                24,
+                0,
+                0
+              ]
+            },
+            {
+              "edge": [
+                256,
+                768
+              ],
+              "owner": 1597774406,
+              "component": 4793323203,
+              "frame": 4,
+              "ranks_by_slot": [
+                4,
+                3,
+                1
+              ],
+              "words_by_slot": [
+                24,
+                0,
+                0
+              ]
+            },
+            {
+              "edge": [
+                256,
+                1028
+              ],
+              "owner": 1550879109,
+              "component": 4652637329,
+              "frame": 4,
+              "ranks_by_slot": [
+                1,
+                4,
+                5
+              ],
+              "words_by_slot": [
+                0,
+                4,
+                24
+              ]
+            },
+            {
+              "edge": [
+                512,
+                768
+              ],
+              "owner": 1594454825,
+              "component": 4783364454,
+              "frame": 4,
+              "ranks_by_slot": [
+                4,
+                2,
+                3
+              ],
+              "words_by_slot": [
+                24,
+                0,
+                0
+              ]
+            },
+            {
+              "edge": [
+                512,
+                1028
+              ],
+              "owner": 1594043025,
+              "component": 4782129075,
+              "frame": 1,
+              "ranks_by_slot": [
+                5,
+                4,
+                2
+              ],
+              "words_by_slot": [
+                24,
+                4,
+                0
+              ]
+            },
+            {
+              "edge": [
+                768,
+                1028
+              ],
+              "owner": 1548385314,
+              "component": 4645155944,
+              "frame": 1,
+              "ranks_by_slot": [
+                4,
+                3,
+                5
+              ],
+              "words_by_slot": [
+                4,
+                0,
+                24
+              ]
+            }
+          ]
+        },
+        "site_scale_invariant_monotone_rank_conflict": {
+          "pair_count": 476,
+          "pair": [
+            2,
+            3
+          ],
+          "lower_middle": {
+            "owner": 1430261857,
+            "component": 4290785571,
+            "frame": 4,
+            "ranks_by_slot": [
+              4,
+              2,
+              3
+            ],
+            "words_by_slot": [
+              24,
+              4,
+              4
+            ]
+          },
+          "middle_upper": {
+            "owner": 1430273480,
+            "component": 4290820442,
+            "frame": 3,
+            "ranks_by_slot": [
+              2,
+              3,
+              1
+            ],
+            "words_by_slot": [
+              1,
+              9,
+              24
+            ]
+          }
+        }
+      },
+      "receiver": {
+        "lower_only_footprints": 12253,
+        "complete_reciprocal_footprints": 8161,
+        "footprints_with_material_chart": 12253,
+        "eligible": 8161,
+        "unique_eligible_stations": 8161,
+        "distinct_unordered_rank_triples": 4775,
+        "linear_positive_gain_dynamic_range_bounds": {
+          "rank": 46.0,
+          "age": 56.0,
+          "interval": 48.0,
+          "own_plus_one": 1.0,
+          "peer_plus_one": 3.0,
+          "load_difference_plus_one": 2.0,
+          "decision_plus_one": 1.0
+        },
+        "rank_only_three_colouring": {
+          "distinct_labels": 60,
+          "pairs": 1250,
+          "clique": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                1,
+                3
+              ],
+              "owner": 1547716411,
+              "component": 4643149227,
+              "frame": 2,
+              "ranks_by_slot": [
+                1,
+                7,
+                3
+              ],
+              "words_by_slot": [
+                1,
+                5,
+                5
+              ]
+            },
+            {
+              "edge": [
+                1,
+                4
+              ],
+              "owner": 1430458647,
+              "component": 4291375937,
+              "frame": 4,
+              "ranks_by_slot": [
+                1,
+                5,
+                4
+              ],
+              "words_by_slot": [
+                1,
+                5,
+                5
+              ]
+            },
+            {
+              "edge": [
+                1,
+                5
+              ],
+              "owner": 1430458647,
+              "component": 4291375937,
+              "frame": 4,
+              "ranks_by_slot": [
+                1,
+                5,
+                4
+              ],
+              "words_by_slot": [
+                1,
+                5,
+                5
+              ]
+            },
+            {
+              "edge": [
+                3,
+                4
+              ],
+              "owner": 1430837611,
+              "component": 4292512824,
+              "frame": 0,
+              "ranks_by_slot": [
+                4,
+                27,
+                3
+              ],
+              "words_by_slot": [
+                9,
+                5,
+                5
+              ]
+            },
+            {
+              "edge": [
+                3,
+                5
+              ],
+              "owner": 1451626659,
+              "component": 4354879970,
+              "frame": 3,
+              "ranks_by_slot": [
+                16,
+                5,
+                3
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                4,
+                5
+              ],
+              "owner": 1430458647,
+              "component": 4291375937,
+              "frame": 4,
+              "ranks_by_slot": [
+                1,
+                5,
+                4
+              ],
+              "words_by_slot": [
+                1,
+                5,
+                5
+              ]
+            }
+          ]
+        },
+        "complete_port_word_and_rank_three_colouring": {
+          "distinct_labels": 361,
+          "pairs": 8078,
+          "clique": [
+            256,
+            772,
+            1284,
+            1540
+          ],
+          "edge_witnesses": [
+            {
+              "edge": [
+                256,
+                772
+              ],
+              "owner": 1600173607,
+              "component": 4800520814,
+              "frame": 2,
+              "ranks_by_slot": [
+                5,
+                3,
+                1
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                0
+              ]
+            },
+            {
+              "edge": [
+                256,
+                1284
+              ],
+              "owner": 1596429415,
+              "component": 4789288236,
+              "frame": 2,
+              "ranks_by_slot": [
+                4,
+                5,
+                1
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                0
+              ]
+            },
+            {
+              "edge": [
+                256,
+                1540
+              ],
+              "owner": 1595406579,
+              "component": 4786219731,
+              "frame": 4,
+              "ranks_by_slot": [
+                1,
+                6,
+                8
+              ],
+              "words_by_slot": [
+                0,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                772,
+                1284
+              ],
+              "owner": 1451626659,
+              "component": 4354879970,
+              "frame": 3,
+              "ranks_by_slot": [
+                16,
+                5,
+                3
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                772,
+                1540
+              ],
+              "owner": 1431259739,
+              "component": 4293779216,
+              "frame": 3,
+              "ranks_by_slot": [
+                18,
+                3,
+                6
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "edge": [
+                1284,
+                1540
+              ],
+              "owner": 1452066491,
+              "component": 4356199472,
+              "frame": 4,
+              "ranks_by_slot": [
+                34,
+                5,
+                6
+              ],
+              "words_by_slot": [
+                4,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        "site_scale_invariant_monotone_rank_conflict": {
+          "pair_count": 760,
+          "pair": [
+            3,
+            4
+          ],
+          "lower_middle": {
+            "owner": 1430837611,
+            "component": 4292512824,
+            "frame": 0,
+            "ranks_by_slot": [
+              4,
+              27,
+              3
+            ],
+            "words_by_slot": [
+              9,
+              5,
+              5
+            ]
+          },
+          "middle_upper": {
+            "owner": 1596607515,
+            "component": 4789817972,
+            "frame": 0,
+            "ranks_by_slot": [
+              1,
+              4,
+              3
+            ],
+            "words_by_slot": [
+              1,
+              5,
+              5
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nonlinear_gains": {
+    "source": {
+      "level13_muon_only_selected_model": "age_linear_decreasing",
+      "models": {
+        "rank_linear_decreasing": {
+          "slope": -8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.598492674115,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094602,
+            9251.809873700247
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_linear_increasing": {
+          "slope": 8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.59849267412,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094611,
+            9251.80987370025
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_log_decreasing": {
+          "slope": -10.938127335364698,
+          "level13": {
+            "median_muon_abs_log_error": 1.0539731850465885,
+            "median_tau_abs_log_error": 4.081800566827626,
+            "median_electron_normalized_levels_MeV": [
+              105.74328647963925,
+              105286.76502723749
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 1.0619235298465628,
+            "median_tau_abs_log_error": 4.081800566827626,
+            "median_electron_normalized_levels_MeV": [
+              85.73550821577344,
+              105286.76502723749
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 420129.73499028274,
+          "level202_common_unit_median_energy_MeV": [
+            0.5098690951521967,
+            85.5459408230945,
+            105053.96839553639
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_log_increasing": {
+          "slope": 6.97277683406719,
+          "level13": {
+            "median_muon_abs_log_error": 0.6550161537878982,
+            "median_tau_abs_log_error": 0.13067046554197145,
+            "median_electron_normalized_levels_MeV": [
+              105.69189377452136,
+              2024.9755404683444
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.6598985660981999,
+            "median_tau_abs_log_error": 0.13087289952533696,
+            "median_electron_normalized_levels_MeV": [
+              120.51496277602861,
+              2025.3855058272795
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 7970.021877092652,
+          "level202_common_unit_median_energy_MeV": [
+            0.5115997464475602,
+            120.65665558823613,
+            2025.177410001501
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_linear_decreasing": {
+          "slope": -8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.598492674115,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094602,
+            9251.809873700247
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_linear_increasing": {
+          "slope": 8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.59849267412,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094611,
+            9251.80987370025
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_log_decreasing": {
+          "slope": -11.516152298805537,
+          "level13": {
+            "median_muon_abs_log_error": 2.206013149927753e-12,
+            "median_tau_abs_log_error": 4.657536868824081,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550023309,
+              187246.14317456106
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.206013149927753e-12,
+            "median_tau_abs_log_error": 4.657536868824081,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550023309,
+              187246.14317456106
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 748878.3317900406,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550023308,
+            187246.14317456103
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_log_increasing": {
+          "slope": 6.762422906089341,
+          "level13": {
+            "median_muon_abs_log_error": 1.2317813435989514e-11,
+            "median_tau_abs_log_error": 0.0780619034666301,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549869853,
+              1643.495297252687
+            ],
+            "joint_count_within_factor_1_1": 432,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 1.2317813435989514e-11,
+            "median_tau_abs_log_error": 0.0780619034666301,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549869853,
+              1643.495297252687
+            ],
+            "joint_count_within_factor_1_1": 5540,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 6458.793010922859,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837549869852,
+            1643.4952972526867
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 5540
+        },
+        "interval_linear_decreasing": {
+          "slope": -4.724462318670703,
+          "level13": {
+            "median_muon_abs_log_error": 0.10921431402137295,
+            "median_tau_abs_log_error": 1.7623952410963581,
+            "median_electron_normalized_levels_MeV": [
+              105.65871937152413,
+              304.9803029555195
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.10921431402137295,
+            "median_tau_abs_log_error": 1.8103334726130844,
+            "median_electron_normalized_levels_MeV": [
+              98.41048569547195,
+              290.704986991607
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 842.9448255705755,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            117.8514968777642,
+            304.98030295551933
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "interval_linear_increasing": {
+          "median_muon_unattainable_within_bracket": [
+            0,
+            32
+          ]
+        },
+        "interval_log_decreasing": {
+          "slope": -5.3032302615756635,
+          "level13": {
+            "median_muon_abs_log_error": 0.6777945300258276,
+            "median_tau_abs_log_error": 1.1887211616416506,
+            "median_electron_normalized_levels_MeV": [
+              105.67774157657207,
+              541.271647286217
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.6777945300258276,
+            "median_tau_abs_log_error": 1.1887211616416506,
+            "median_electron_normalized_levels_MeV": [
+              80.11628505922978,
+              541.271647286217
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 1496.0380388058138,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            208.0972558985282,
+            541.2716472862168
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "interval_log_increasing": {
+          "median_muon_unattainable_within_bracket": [
+            0,
+            32
+          ]
+        },
+        "rank_order_decreasing": {
+          "slope": -8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.598492674115,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094602,
+            9251.809873700247
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_order_increasing": {
+          "slope": 8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.59849267412,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094611,
+            9251.80987370025
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        }
+      },
+      "target_scan": {
+        "log_spaced_tau_over_mu_range": [
+          2,
+          100
+        ],
+        "points": 2001,
+        "max_held_joint_count_over_all_models_at_PDG": 5540,
+        "grid_points_equalling_or_beating_that_count": 194,
+        "scope": "Descriptive look-elsewhere sensitivity across targets and fitted laws; adjacent targets share footprints."
+      }
+    },
+    "receiver": {
+      "level13_muon_only_selected_model": "rank_order_decreasing",
+      "models": {
+        "rank_linear_decreasing": {
+          "slope": -17.000553541030968,
+          "level13": {
+            "median_muon_abs_log_error": 2.7779240609931444,
+            "median_tau_abs_log_error": 10.147428344380312,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549986625,
+              45356805.051248625
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.718754850657969,
+            "median_tau_abs_log_error": 10.144714686114497,
+            "median_electron_normalized_levels_MeV": [
+              126.70333439155884,
+              45233889.03377264
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 180407331.92553574,
+          "level202_common_unit_median_energy_MeV": [
+            0.511804694858869,
+            126.90312046298699,
+            45101864.835223004
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_linear_increasing": {
+          "slope": 5.7384108440892305,
+          "level13": {
+            "median_muon_abs_log_error": 0.8961255242992883,
+            "median_tau_abs_log_error": 1.0144518906449405,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550160907,
+              644.3168089464601
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.8705476952160052,
+            "median_tau_abs_log_error": 1.0142792001403858,
+            "median_electron_normalized_levels_MeV": [
+              99.77564929496091,
+              644.4280859492544
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 2322.024421723711,
+          "level202_common_unit_median_energy_MeV": [
+            0.5107082892457606,
+            99.7188958822879,
+            612.0662725601428
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_log_decreasing": {
+          "slope": -22.520680879388237,
+          "level13": {
+            "median_muon_abs_log_error": 2.894982180030966,
+            "median_tau_abs_log_error": 15.66422370053248,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549981569,
+              11286420740.710468
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.844566112522986,
+            "median_tau_abs_log_error": 15.661853448627614,
+            "median_electron_normalized_levels_MeV": [
+              138.0702540684077,
+              11259700759.503468
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 45041725208.17375,
+          "level202_common_unit_median_energy_MeV": [
+            0.5121366006218483,
+            138.3776433789319,
+            11260431336.765879
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_log_increasing": {
+          "slope": 5.350237875973107,
+          "level13": {
+            "median_muon_abs_log_error": 0.6211039289344621,
+            "median_tau_abs_log_error": 1.374422943942899,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549819726,
+              449.5375965341053
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.6067710797553557,
+            "median_tau_abs_log_error": 1.3796289082411959,
+            "median_electron_normalized_levels_MeV": [
+              99.88656078093615,
+              447.2034009969134
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 1576.083148515229,
+          "level202_common_unit_median_energy_MeV": [
+            0.5107085174328823,
+            99.82978888512163,
+            430.1200536541231
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_linear_decreasing": {
+          "slope": -5.7384108440892305,
+          "level13": {
+            "median_muon_abs_log_error": 0.8961255242992883,
+            "median_tau_abs_log_error": 1.0144518906449391,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550160904,
+              644.3168089464609
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.8705476952160063,
+            "median_tau_abs_log_error": 1.0142792001403844,
+            "median_electron_normalized_levels_MeV": [
+              99.77564929496089,
+              644.4280859492552
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 2322.024421723712,
+          "level202_common_unit_median_energy_MeV": [
+            0.510708289245761,
+            99.71889588228792,
+            612.0662725601436
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_linear_increasing": {
+          "slope": 17.000553541030968,
+          "level13": {
+            "median_muon_abs_log_error": 2.777924060993141,
+            "median_tau_abs_log_error": 10.147428344380325,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549988478,
+              45356805.05124922
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.718754850657789,
+            "median_tau_abs_log_error": 10.144714686114497,
+            "median_electron_normalized_levels_MeV": [
+              126.70333439151021,
+              45233889.03377259
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 180407331.92556626,
+          "level202_common_unit_median_energy_MeV": [
+            0.5118046948590551,
+            126.90312046298442,
+            45101864.83523063
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_log_decreasing": {
+          "slope": -9.391258402407402,
+          "level13": {
+            "median_muon_abs_log_error": 2.1513221828837295,
+            "median_tau_abs_log_error": 2.5474190498786853,
+            "median_electron_normalized_levels_MeV": [
+              105.6583754988081,
+              22698.667130404694
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.1039358195967774,
+            "median_tau_abs_log_error": 2.5474190498786853,
+            "median_electron_normalized_levels_MeV": [
+              125.88263282363044,
+              22698.667130404694
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 89453.7205960211,
+          "level202_common_unit_median_energy_MeV": [
+            0.5117784207973216,
+            126.0746522968299,
+            22395.292740861176
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "age_log_increasing": {
+          "slope": 7.775758741569007,
+          "level13": {
+            "median_muon_abs_log_error": 1.7815280254972339,
+            "median_tau_abs_log_error": 0.963062358699982,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550069524,
+              4655.035397375882
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 1.7121068241134716,
+            "median_tau_abs_log_error": 0.9581587305850732,
+            "median_electron_normalized_levels_MeV": [
+              91.49507592178571,
+              4632.264710044536
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 17785.76062309991,
+          "level202_common_unit_median_energy_MeV": [
+            0.5102442301788028,
+            91.359942160007,
+            4469.981132737733
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "interval_linear_decreasing": {
+          "slope": -5.7384108440892305,
+          "level13": {
+            "median_muon_abs_log_error": 0.9229108889374038,
+            "median_tau_abs_log_error": 1.0142792001403844,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550160904,
+              644.4280859492552
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 0.9526124067422617,
+            "median_tau_abs_log_error": 1.0115431872089817,
+            "median_electron_normalized_levels_MeV": [
+              93.70606660644638,
+              646.1936637462217
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 2322.024421723712,
+          "level202_common_unit_median_energy_MeV": [
+            0.510370030163742,
+            93.5907362938418,
+            609.6484621719671
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "interval_linear_increasing": {
+          "slope": 17.000553541030968,
+          "level13": {
+            "median_muon_abs_log_error": 2.823960494120588,
+            "median_tau_abs_log_error": 10.151417145636358,
+            "median_electron_normalized_levels_MeV": [
+              105.65837549988478,
+              45538085.637967475
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.890324791592203,
+            "median_tau_abs_log_error": 10.149591790314641,
+            "median_electron_normalized_levels_MeV": [
+              154.56296102235993,
+              45455038.26954429
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 180407331.92556626,
+          "level202_common_unit_median_energy_MeV": [
+            0.5125305160477468,
+            155.02621691823398,
+            45101871.86624028
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "interval_log_decreasing": {
+          "slope": -8.37705010411446,
+          "level13": {
+            "median_muon_abs_log_error": 1.9150631105155047,
+            "median_tau_abs_log_error": 1.5500198332595336,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550033766,
+              8372.118756308499
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 1.945305685281293,
+            "median_tau_abs_log_error": 1.5542885924042091,
+            "median_electron_normalized_levels_MeV": [
+              82.35437774631475,
+              8407.933703114757
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 32446.42393118805,
+          "level202_common_unit_median_energy_MeV": [
+            0.5096169746638325,
+            82.13165365746552,
+            8132.515639275254
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "interval_log_increasing": {
+          "slope": 8.63841011110344,
+          "level13": {
+            "median_muon_abs_log_error": 1.9784422095053023,
+            "median_tau_abs_log_error": 1.8078226367041568,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550045427,
+              10834.221618572565
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 2.0225869232108757,
+            "median_tau_abs_log_error": 1.810198242320938,
+            "median_electron_normalized_levels_MeV": [
+              136.78890158050174,
+              10859.990052002007
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 42136.84109763932,
+          "level202_common_unit_median_energy_MeV": [
+            0.5121021109353904,
+            137.08420566680263,
+            10569.15804612023
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_order_decreasing": {
+          "slope": -8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.953282559747031e-12,
+            "median_tau_abs_log_error": 1.6499320382441476,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094601,
+              9251.809873700246
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.598492674115,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094602,
+            9251.809873700247
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        },
+        "rank_order_increasing": {
+          "slope": 8.505675122054527,
+          "level13": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level202": {
+            "median_muon_abs_log_error": 8.954392782771647e-12,
+            "median_tau_abs_log_error": 1.649932038244148,
+            "median_electron_normalized_levels_MeV": [
+              105.65837550094611,
+              9251.80987370025
+            ],
+            "joint_count_within_factor_1_1": 0,
+            "joint_count_within_factor_1_02": 0,
+            "joint_count_in_quoted_ratio_enclosures": 0
+          },
+          "level13_common_energy_unit_MeV": 36899.59849267412,
+          "level202_common_unit_median_energy_MeV": [
+            0.51099895069,
+            105.65837550094611,
+            9251.80987370025
+          ],
+          "level202_common_unit_all_three_within_factor_1_1": 0
+        }
+      },
+      "target_scan": {
+        "log_spaced_tau_over_mu_range": [
+          2,
+          100
+        ],
+        "points": 2001,
+        "max_held_joint_count_over_all_models_at_PDG": 0,
+        "grid_points_equalling_or_beating_that_count": 2001,
+        "scope": "Descriptive look-elsewhere sensitivity across targets and fitted laws; adjacent targets share footprints."
+      }
+    }
+  },
+  "compact_mode_clock_test": {
+    "board": "l13",
+    "stations": 38,
+    "frequency_intervals": 114,
+    "prepared_single_stock_port_occupation_trials": 31677480960,
+    "stations_also_lower_only_source_or_receiver": [],
+    "largest_interval_upper_bound_for_whole_to_either_adjacent_spacing": 3.703737543023305,
+    "smallest_PDG_whole_to_e_mu_spacing_in_quoted_box_conservative": 16.893706913913274,
+    "stations_still_compatible_under_either_affine_calibration_sign": 0,
+    "scope": "Pairwise differences of three prepared modes. All offsets and either calibration sign allowed. The archive intervals are simultaneous detector bounds; no population-level particle frequencies are assumed."
+  },
+  "native_wiring_manifest_sha256": "71f7a2678b1e0e7a4676ade9e3e733b526c781f83a830f26e84a1467de9d466e",
+  "material_ports_sha256": "8b5d5f4de59faa63cf13df56eb504d4cfe29d5d4247fe4679a9bc9e7a65aaaca",
+  "compact_clock_receipt_sha256": "9d275e3df987d89307b03630eceb0a5a3aab21e0df811fe6787269c49acc59ec",
+  "paired_transfer": {
+    "l13": {
+      "fully_covered_matched_footprints": 527,
+      "models_trained_at_l13_source": {
+        "rank_linear_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_linear_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_log_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_log_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_linear_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_linear_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_log_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_log_increasing": {
+          "source_hits_factor_1_1": 324,
+          "receiver_hits_factor_1_1": 17,
+          "same_footprint_hits_factor_1_1": 8,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 8,
+          "joint_fraction": 0.015180265654648957,
+          "first_three_joint_examples": [
+            {
+              "component": 802419,
+              "source": {
+                "owner": 267473,
+                "component": 802419,
+                "frame": 2,
+                "ranks_by_slot": [
+                  5,
+                  3,
+                  4
+                ],
+                "words_by_slot": [
+                  24,
+                  4,
+                  4
+                ]
+              },
+              "receiver": {
+                "owner": 267475,
+                "component": 802419,
+                "frame": 5,
+                "ranks_by_slot": [
+                  3,
+                  8,
+                  11
+                ],
+                "words_by_slot": [
+                  1,
+                  5,
+                  5
+                ]
+              },
+              "source_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ],
+              "receiver_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ]
+            },
+            {
+              "component": 905388,
+              "source": {
+                "owner": 301796,
+                "component": 905388,
+                "frame": 2,
+                "ranks_by_slot": [
+                  11,
+                  13,
+                  12
+                ],
+                "words_by_slot": [
+                  18,
+                  5,
+                  1
+                ]
+              },
+              "receiver": {
+                "owner": 301799,
+                "component": 905388,
+                "frame": 3,
+                "ranks_by_slot": [
+                  25,
+                  21,
+                  13
+                ],
+                "words_by_slot": [
+                  1,
+                  5,
+                  5
+                ]
+              },
+              "source_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ],
+              "receiver_common_unit_MeV": [
+                0.5108880066789913,
+                103.28395904052952,
+                1642.7950738035704
+              ]
+            },
+            {
+              "component": 1564520,
+              "source": {
+                "owner": 521506,
+                "component": 1564520,
+                "frame": 2,
+                "ranks_by_slot": [
+                  9,
+                  11,
+                  10
+                ],
+                "words_by_slot": [
+                  4,
+                  1,
+                  24
+                ]
+              },
+              "receiver": {
+                "owner": 521507,
+                "component": 1564520,
+                "frame": 1,
+                "ranks_by_slot": [
+                  31,
+                  11,
+                  38
+                ],
+                "words_by_slot": [
+                  0,
+                  4,
+                  4
+                ]
+              },
+              "source_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ],
+              "receiver_common_unit_MeV": [
+                0.5107753413011034,
+                100.97986628189825,
+                1642.1182551676714
+              ]
+            }
+          ],
+          "joint_count_expected_after_global_repairing": 10.451612903225806,
+          "joint_count_expected_after_matched_repairing": 8.5,
+          "repaired_strata_count": 437,
+          "repaired_strata_fields": [
+            "shape",
+            "source_material_frame",
+            "receiver_material_frame",
+            "source_ancestor_at_seven_refinement_levels"
+          ],
+          "source_hit_adjacent_rank_gaps_and_counts": [
+            [
+              1,
+              1,
+              324
+            ]
+          ]
+        },
+        "interval_linear_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "interval_log_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_order_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_order_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        }
+      }
+    },
+    "l202": {
+      "fully_covered_matched_footprints": 7086,
+      "models_trained_at_l13_source": {
+        "rank_linear_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_linear_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_log_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_log_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_linear_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_linear_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_log_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "age_log_increasing": {
+          "source_hits_factor_1_1": 4059,
+          "receiver_hits_factor_1_1": 226,
+          "same_footprint_hits_factor_1_1": 90,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 90,
+          "joint_fraction": 0.012701100762066046,
+          "first_three_joint_examples": [
+            {
+              "component": 4292909456,
+              "source": {
+                "owner": 1430969818,
+                "component": 4292909456,
+                "frame": 5,
+                "ranks_by_slot": [
+                  29,
+                  30,
+                  28
+                ],
+                "words_by_slot": [
+                  5,
+                  9,
+                  24
+                ]
+              },
+              "receiver": {
+                "owner": 1430969819,
+                "component": 4292909456,
+                "frame": 4,
+                "ranks_by_slot": [
+                  32,
+                  30,
+                  31
+                ],
+                "words_by_slot": [
+                  6,
+                  6,
+                  6
+                ]
+              },
+              "source_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ],
+              "receiver_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ]
+            },
+            {
+              "component": 4353819966,
+              "source": {
+                "owner": 1451273322,
+                "component": 4353819966,
+                "frame": 3,
+                "ranks_by_slot": [
+                  15,
+                  13,
+                  14
+                ],
+                "words_by_slot": [
+                  18,
+                  6,
+                  6
+                ]
+              },
+              "receiver": {
+                "owner": 1451273323,
+                "component": 4353819966,
+                "frame": 0,
+                "ranks_by_slot": [
+                  24,
+                  13,
+                  29
+                ],
+                "words_by_slot": [
+                  5,
+                  9,
+                  5
+                ]
+              },
+              "source_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ],
+              "receiver_common_unit_MeV": [
+                0.5110457641583501,
+                106.69347064841102,
+                1643.8014274031643
+              ]
+            },
+            {
+              "component": 4356646758,
+              "source": {
+                "owner": 1452215586,
+                "component": 4356646758,
+                "frame": 1,
+                "ranks_by_slot": [
+                  4,
+                  5,
+                  6
+                ],
+                "words_by_slot": [
+                  18,
+                  5,
+                  1
+                ]
+              },
+              "receiver": {
+                "owner": 1452215587,
+                "component": 4356646758,
+                "frame": 2,
+                "ranks_by_slot": [
+                  13,
+                  5,
+                  10
+                ],
+                "words_by_slot": [
+                  1,
+                  5,
+                  5
+                ]
+              },
+              "source_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ],
+              "receiver_common_unit_MeV": [
+                0.51099895069,
+                105.65837549869852,
+                1643.4952972526867
+              ]
+            }
+          ],
+          "joint_count_expected_after_global_repairing": 129.45723962743438,
+          "joint_count_expected_after_matched_repairing": 91.75,
+          "repaired_strata_count": 5972,
+          "repaired_strata_fields": [
+            "shape",
+            "source_material_frame",
+            "receiver_material_frame",
+            "source_ancestor_at_seven_refinement_levels"
+          ],
+          "source_hit_adjacent_rank_gaps_and_counts": [
+            [
+              1,
+              1,
+              4034
+            ],
+            [
+              5,
+              3,
+              6
+            ],
+            [
+              8,
+              4,
+              6
+            ],
+            [
+              11,
+              5,
+              1
+            ],
+            [
+              12,
+              5,
+              3
+            ],
+            [
+              14,
+              6,
+              2
+            ],
+            [
+              15,
+              6,
+              2
+            ],
+            [
+              16,
+              6,
+              1
+            ],
+            [
+              19,
+              7,
+              1
+            ],
+            [
+              22,
+              8,
+              1
+            ],
+            [
+              23,
+              8,
+              1
+            ],
+            [
+              24,
+              8,
+              1
+            ]
+          ]
+        },
+        "interval_linear_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "interval_log_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_order_decreasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        },
+        "rank_order_increasing": {
+          "source_hits_factor_1_1": 0,
+          "receiver_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_1": 0,
+          "same_footprint_hits_factor_1_02": 0,
+          "same_footprint_absolute_energies_factor_1_1": 0,
+          "joint_fraction": 0.0
+        }
+      }
+    }
+  }
+}

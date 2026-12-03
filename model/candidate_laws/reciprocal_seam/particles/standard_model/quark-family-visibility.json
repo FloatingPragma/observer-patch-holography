@@ -1,0 +1,137 @@
+{
+  "scope": "Commissioned coloured exterior fillings of one native five-level cell on two authenticated charts.",
+  "blocks": [
+    {
+      "colours": 1,
+      "weak_stocks": 0,
+      "six_hypercharge": 2,
+      "dimension": 3,
+      "weights_by_three_charge": {
+        "1": 3
+      }
+    },
+    {
+      "colours": 1,
+      "weak_stocks": 1,
+      "six_hypercharge": -1,
+      "dimension": 6,
+      "weights_by_three_charge": {
+        "-2": 3,
+        "1": 3
+      }
+    },
+    {
+      "colours": 1,
+      "weak_stocks": 2,
+      "six_hypercharge": -4,
+      "dimension": 3,
+      "weights_by_three_charge": {
+        "-2": 3
+      }
+    },
+    {
+      "colours": 2,
+      "weak_stocks": 0,
+      "six_hypercharge": 4,
+      "dimension": 3,
+      "weights_by_three_charge": {
+        "2": 3
+      }
+    },
+    {
+      "colours": 2,
+      "weak_stocks": 1,
+      "six_hypercharge": 1,
+      "dimension": 6,
+      "weights_by_three_charge": {
+        "-1": 3,
+        "2": 3
+      }
+    },
+    {
+      "colours": 2,
+      "weak_stocks": 2,
+      "six_hypercharge": -2,
+      "dimension": 3,
+      "weights_by_three_charge": {
+        "-1": 3
+      }
+    }
+  ],
+  "distinct_joint_cartan_weights": 24,
+  "commutant_dimension_on_all_coloured_fillings": 6,
+  "commutant_dimension_on_each_block": 1,
+  "reason": "Distinct joint Cartan weights force a commuting label to be diagonal. Each nonzero colour or weak root matrix element equates its two diagonal values. The six connected components therefore each carry one scalar and one copy of the corresponding gauge representation.",
+  "panels": [
+    {
+      "board": "l13",
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "filled_preparations": 24,
+      "pulse_settings_per_filling": 12,
+      "charge_changes": {
+        "singlet": 0,
+        "doublet": 421300
+      },
+      "shots_per_weak_sector": 9437184
+    },
+    {
+      "board": "l202",
+      "birth": {
+        "component_id": 4293383343,
+        "source_offset": 1431127786,
+        "partner_offset": 1431127797,
+        "receiver_offset": 1431127787,
+        "formation_rank": 1,
+        "bond_work_half_gaps": 1,
+        "disposition": "third_in_core"
+      },
+      "filled_preparations": 24,
+      "pulse_settings_per_filling": 12,
+      "charge_changes": {
+        "singlet": 0,
+        "doublet": 421341
+      },
+      "shots_per_weak_sector": 9437184
+    }
+  ],
+  "spectroscopy_join": {
+    "component": 4293383343,
+    "arms": {
+      "up_singlet": {
+        "weak_stocks": [],
+        "colour_weights_in_charge_chart": 3,
+        "whole_assembly_line": 18.967741935
+      },
+      "down_singlet": {
+        "weak_stocks": [
+          3,
+          4
+        ],
+        "colour_weights_in_charge_chart": 3,
+        "whole_assembly_line": 18.042363222
+      },
+      "up_doublet": {
+        "weak_stocks": [
+          3
+        ],
+        "colour_weights_in_charge_chart": 3,
+        "whole_assembly_line": 18.262373742
+      },
+      "down_doublet": {
+        "weak_stocks": [
+          4
+        ],
+        "colour_weights_in_charge_chart": 3,
+        "whole_assembly_line": 18.262373742
+      }
+    },
+    "meaning": "Every mass arm joins the held chart by authenticated geometry, two-colour candidate and exact weak filling before adding the spectator. In each arm its three source weights form one colour representation. The energy meter reads a newly prepared colour-neutral assembly and has no production or daughter tag that distinguishes generations."
+  },
+  "observable_scope": "The archived prepared charge fillings and weak-pulse counts join on the same board, source geometry, interior ports and filling. Colour components and weak partners account for all 24 weights. They provide no independent generation tag or named weak daughter of a weighed assembly. Extra material or family-sensitive interactions require their own records."
+}

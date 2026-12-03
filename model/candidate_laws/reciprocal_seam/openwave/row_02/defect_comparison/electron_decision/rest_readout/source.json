@@ -1,0 +1,465 @@
+{
+  "fixture": 4293383343,
+  "source_port": [
+    1431127786,
+    0
+  ],
+  "receiver_port": [
+    1431127787,
+    1
+  ],
+  "geometry_sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+  "active_seams": 1437,
+  "ports": 552,
+  "apparatus": "Reproduce the strict birth on an all-upper chart, read the partner upper on half of all births, apply a calibrated three-stroke weak turn to the source lower, evolve all 1437 homogeneous seam exchanges without guide pulses, read calibrated weak X/Y at the third port on separate cohorts. Collect the spatially uniform amplitude at the same port on separate cohorts; calibrate the collection relative to the all-upper arm using the zero-delay input.",
+  "relative_zero_momentum_line_weight_for_source_lower": "1/552",
+  "exact_uniform_exchange_gap_against_full_upper": 0,
+  "receiver_point_probability_after_four_exposures_for_lower_launch": 0.017892380301233125,
+  "absolute_weak_number_blind_phase": "Both Ramsey alternatives contain 552 occupied weak constituents; adding \u03bb per weak constituent multiplies them by the same phase.",
+  "frequency_branch": "The terminal estimate uses the no-wrap branch |4 \u03c9| < \u03c0, appropriate to the declared generator and control. Data at commensurate delays alone do not exclude arbitrarily large aliases.",
+  "registers": {
+    "unmodified_exchange": {
+      "source_word_port": 1,
+      "word_strokes": 3,
+      "banks": [
+        {
+          "exposure": 0,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194113,
+                  "plus": 2098401
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4192115,
+                  "plus": 2095671
+                }
+              ],
+              "coherence_real_imag": [
+                0.0001802108,
+                -0.0006423251
+              ],
+              "certified_radius": 0.00289144
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4193737,
+                  "plus": 2142430
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194130,
+                  "plus": 2171858
+                }
+              ],
+              "coherence_real_imag": [
+                0.0417622099,
+                0.0002672537
+              ],
+              "certified_radius": 0.0028911574,
+              "phase_interval": [
+                -0.06288370266984099,
+                0.07568235569585656
+              ]
+            }
+          }
+        },
+        {
+          "exposure": 0.125,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4192962,
+                  "plus": 2098410
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194951,
+                  "plus": 2096437
+                }
+              ],
+              "coherence_real_imag": [
+                6.25588e-05,
+                -0.0010429946
+              ],
+              "certified_radius": 0.0028911495
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195290,
+                  "plus": 2145941
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4193588,
+                  "plus": 2173669
+                }
+              ],
+              "coherence_real_imag": [
+                0.043291897,
+                -0.0003103715
+              ],
+              "certified_radius": 0.0028909832,
+              "phase_interval": [
+                -0.07399601651961128,
+                0.05965771292737247
+              ]
+            }
+          }
+        },
+        {
+          "exposure": 1,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4196013,
+                  "plus": 2039177
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4193946,
+                  "plus": 2085612
+                }
+              ],
+              "coherence_real_imag": [
+                -0.0193505146,
+                0.0210045044
+              ],
+              "certified_radius": 0.002890797,
+              "phase_interval": [
+                2.2138368060830755,
+                2.416626075086585
+              ]
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195695,
+                  "plus": 2143650
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194954,
+                  "plus": 2173357
+                }
+              ],
+              "coherence_real_imag": [
+                0.0422521581,
+                0.0004469294
+              ],
+              "certified_radius": 0.002890678,
+              "phase_interval": [
+                -0.05788729112976469,
+                0.07904184404686858
+              ]
+            }
+          }
+        },
+        {
+          "exposure": 4,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4193787,
+                  "plus": 2258748
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4193979,
+                  "plus": 1867959
+                }
+              ],
+              "coherence_real_imag": [
+                -0.0523269849,
+                -0.1230795023
+              ],
+              "certified_radius": 0.0028911748,
+              "phase_interval": [
+                -1.9944115772584883,
+                -1.9511728066690177
+              ]
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4196241,
+                  "plus": 2144817
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195989,
+                  "plus": 2172921
+                }
+              ],
+              "coherence_real_imag": [
+                0.0420804804,
+                -0.0001567391
+              ],
+              "certified_radius": 0.0028904057,
+              "phase_interval": [
+                -0.07246594275983397,
+                0.06501648411317311
+              ]
+            }
+          }
+        }
+      ],
+      "relative_frequency_simultaneous99": [
+        -0.031975046695753524,
+        0.03703707461392263
+      ],
+      "relative_frequency_estimate": 0.0025310139590845535
+    },
+    "lower_only_bias_control": {
+      "source_word_port": 1,
+      "word_strokes": 3,
+      "banks": [
+        {
+          "exposure": 0,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195320,
+                  "plus": 2097813
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195011,
+                  "plus": 2098455
+                }
+              ],
+              "coherence_real_imag": [
+                0.0004234191,
+                0.0001759431
+              ],
+              "certified_radius": 0.0028907328
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195458,
+                  "plus": 2145891
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4196542,
+                  "plus": 2173559
+                }
+              ],
+              "coherence_real_imag": [
+                0.0425924973,
+                -0.0006664466
+              ],
+              "certified_radius": 0.0028904454,
+              "phase_interval": [
+                -0.0835524197332421,
+                0.0522608878762634
+              ]
+            }
+          }
+        },
+        {
+          "exposure": 0.125,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194581,
+                  "plus": 2099089
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195287,
+                  "plus": 2099161
+                }
+              ],
+              "coherence_real_imag": [
+                0.0010662199,
+                -0.0003491327
+              ],
+              "certified_radius": 0.0028908126
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4191888,
+                  "plus": 2145732
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4192435,
+                  "plus": 2170501
+                }
+              ],
+              "coherence_real_imag": [
+                0.0426329021,
+                -0.0015764499
+              ],
+              "certified_radius": 0.0028917683,
+              "phase_interval": [
+                -0.10479565399896251,
+                0.03087471820017395
+              ]
+            }
+          }
+        },
+        {
+          "exposure": 1,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4192938,
+                  "plus": 2034260
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194759,
+                  "plus": 2104175
+                }
+              ],
+              "coherence_real_imag": [
+                -0.0128440338,
+                0.0269449207
+              ],
+              "certified_radius": 0.0028911867,
+              "phase_interval": [
+                1.918601749928244,
+                2.11262295244408
+              ]
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4195340,
+                  "plus": 2165261
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4193611,
+                  "plus": 2153839
+                }
+              ],
+              "coherence_real_imag": [
+                0.0400779375,
+                -0.0131096364
+              ],
+              "certified_radius": 0.0028909706,
+              "phase_interval": [
+                -0.38474625628542286,
+                -0.24752040022302285
+              ]
+            }
+          }
+        },
+        {
+          "exposure": 4,
+          "panels": {
+            "unfiltered_port": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4191615,
+                  "plus": 1942494
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4197680,
+                  "plus": 1866210
+                }
+              ],
+              "coherence_real_imag": [
+                -0.1327424672,
+                0.0039565322
+              ],
+              "certified_radius": 0.002890912,
+              "phase_interval": [
+                3.090024995139665,
+                3.1335658013490844
+              ]
+            },
+            "uniform_collection": {
+              "xy": [
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4194333,
+                  "plus": 2184616
+                },
+                {
+                  "strict_births": 8388608,
+                  "upper_partner_heralds": 4196252,
+                  "plus": 2081893
+                }
+              ],
+              "coherence_real_imag": [
+                0.0153409961,
+                -0.0395387196
+              ],
+              "certified_radius": 0.0028906891,
+              "phase_interval": [
+                -1.2688905061154316,
+                -1.1324654594485142
+              ]
+            }
+          }
+        }
+      ],
+      "relative_frequency_simultaneous99": [
+        0.26222825992881804,
+        0.33028784849792375
+      ],
+      "relative_frequency_estimate": 0.2962580542133709
+    }
+  },
+  "work_sensitivity": {
+    "material_source_columns": 49,
+    "nonzero_outcomes": 102,
+    "flat_site_energy_rank_after_granting_all_intrablock_splittings": 5,
+    "invisible_additive_energies_by_native_stock": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "rank_after_neutral_weak_to_vacancy_calibration": 6,
+    "remaining_invisible_target_energy_after_that_calibration": 0,
+    "qualification": "Rank concerns additive on-site work ledgers only. Measuring an absolute neutral weak level needs a reader with response to total weak-constituent count, and accounting for binding and all ancillas."
+  },
+  "scope": "Simulated neutral-reference coherence and lower-tag propagation on the specified homogeneous exchange chart. The exact spatially constant excitation is extended over the patch, with zero native exchange excitation energy above all-upper. This does not attach that energy difference to a continuum proper-time rest clock, a literal-vacancy particle energy, or SI mass."
+}

@@ -14,12 +14,12 @@ import numpy as np
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import (
     NativePreparation, build_table)
 from model.candidate_laws.reciprocal_seam.openwave.row_28.horizon_readout import slice_journal
-from model.candidate_laws.reciprocal_seam.v3.engine import native_inputs
-from model.candidate_laws.reciprocal_seam.v3.particles.source_intervention import journals
+from model.candidate_laws.reciprocal_seam.engine import native_inputs
+from model.candidate_laws.reciprocal_seam.particles.source_intervention import journals
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[2] / "v3" / "runs"
+RUNS = HERE.parents[2] / "runs"
 ABSENT = 65535
 OWNER = 13
 

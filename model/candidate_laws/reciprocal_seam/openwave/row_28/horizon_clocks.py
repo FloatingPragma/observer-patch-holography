@@ -6,11 +6,11 @@ from pathlib import Path
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam.v3.observer_tests.geometry.matched_material_disk import read_shard, verify_file
+from model.candidate_laws.reciprocal_seam.observer_tests.geometry.matched_material_disk import read_shard, verify_file
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3/runs"
+RUNS = HERE.parents[1] / "runs"
 
 
 def clock_audit(rows, neighbors, keys=None, core=None):

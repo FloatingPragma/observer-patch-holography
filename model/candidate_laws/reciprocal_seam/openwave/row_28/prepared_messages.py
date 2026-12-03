@@ -13,13 +13,13 @@ import numpy as np
 
 from model.cosmology import PIXEL_AREA
 from ...experiments.neutral_current.native_preparation import NativePreparation, build_table
-from ...v3.engine import native_inputs
-from ...v3.particles.source_intervention import journals
+from ...engine import native_inputs
+from ...particles.source_intervention import journals
 from ..row_30.cross_level import central_reads, enrolled_graph, level202_rows
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3/runs"
+RUNS = HERE.parents[1] / "runs"
 WORDS = tuple(product(range(3), repeat=5))
 
 

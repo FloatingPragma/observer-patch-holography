@@ -1,0 +1,741 @@
+{
+  "charge_panel_sha256": "fee6bd7862d2d81f85c2f4112b372e6899bfa1163f4634e7cee3788a6f685f40",
+  "l13_material_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+  "l202_material_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "geometry.json": "5f512b4d197127669271746f5c74f458588433e4cfdba8af4623b736096a376f",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "summary.json": "a5df07b548dd697dbea92515ab6fb1f1181b36b6bb52e309d2109e5667d5eda6"
+  },
+  "boards": {
+    "l13": {
+      "metered_footprints": 7,
+      "source": {
+        "later_services": 12,
+        "later_services_per_stock_histogram": {
+          "1": 2,
+          "2": 5
+        }
+      },
+      "partner": {
+        "later_services": 10,
+        "later_services_per_stock_histogram": {
+          "1": 4,
+          "2": 3
+        }
+      }
+    },
+    "l202": {
+      "metered_footprints": 9,
+      "source": {
+        "later_services": 9,
+        "later_services_per_stock_histogram": {
+          "0": 3,
+          "1": 3,
+          "2": 3
+        }
+      },
+      "partner": {
+        "later_services": 13,
+        "later_services_per_stock_histogram": {
+          "0": 1,
+          "1": 3,
+          "2": 5
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "board": "l13",
+      "component_id": 1719147,
+      "source_partner_receiver_offsets": [
+        573049,
+        573054,
+        573051
+      ],
+      "formation_rank": 1,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 573051,
+            "service_rank": 2,
+            "pre_service_loads": [
+              1,
+              0
+            ]
+          },
+          {
+            "peer_offset": 573002,
+            "service_rank": 3,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 573042,
+            "service_rank": 13,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 573055,
+            "service_rank": 15,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 6,
+      "terminal_exposure_counts": [
+        96,
+        180
+      ]
+    },
+    {
+      "board": "l13",
+      "component_id": 128787,
+      "source_partner_receiver_offsets": [
+        42929,
+        42940,
+        42931
+      ],
+      "formation_rank": 4,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 42906,
+            "service_rank": 11,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 42931,
+            "service_rank": 21,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 42934,
+            "service_rank": 5,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 0,
+      "terminal_exposure_counts": [
+        96,
+        180
+      ]
+    },
+    {
+      "board": "l13",
+      "component_id": 18110,
+      "source_partner_receiver_offsets": [
+        6036,
+        6120,
+        6039
+      ],
+      "formation_rank": 1,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 6068,
+            "service_rank": 3,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 6039,
+            "service_rank": 4,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 6132,
+            "service_rank": 2,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 0,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l13",
+      "component_id": 11631,
+      "source_partner_receiver_offsets": [
+        3877,
+        3885,
+        3879
+      ],
+      "formation_rank": 4,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 3879,
+            "service_rank": 5,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 3898,
+            "service_rank": 10,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 3882,
+            "service_rank": 20,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 6,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l13",
+      "component_id": 7796,
+      "source_partner_receiver_offsets": [
+        2598,
+        2604,
+        2599
+      ],
+      "formation_rank": 40,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 3353,
+            "service_rank": 44,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 2599,
+            "service_rank": 46,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 2607,
+            "service_rank": 41,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          },
+          {
+            "peer_offset": 2593,
+            "service_rank": 42,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 1,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l13",
+      "component_id": 61464,
+      "source_partner_receiver_offsets": [
+        20488,
+        204804,
+        20491
+      ],
+      "formation_rank": 14,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 20491,
+            "service_rank": 15,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 204848,
+            "service_rank": 16,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 0,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l13",
+      "component_id": 1268796,
+      "source_partner_receiver_offsets": [
+        423112,
+        423160,
+        423115
+      ],
+      "formation_rank": 6,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 422932,
+            "service_rank": 7,
+            "pre_service_loads": [
+              1,
+              0
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 423140,
+            "service_rank": 28,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 423163,
+            "service_rank": 30,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 1,
+      "terminal_exposure_counts": [
+        96,
+        180
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4391485517,
+      "source_partner_receiver_offsets": [
+        1463828505,
+        1464008742,
+        1463828507
+      ],
+      "formation_rank": 18,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 1463828507,
+            "service_rank": 19,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 1464008743,
+            "service_rank": 27,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 1,
+      "terminal_exposure_counts": [
+        96,
+        180
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4293609368,
+      "source_partner_receiver_offsets": [
+        1431203122,
+        1431203134,
+        1431203123
+      ],
+      "formation_rank": 9,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 1431203077,
+            "service_rank": 10,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 1431203129,
+            "service_rank": 28,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          },
+          {
+            "peer_offset": 1431203135,
+            "service_rank": 29,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 0,
+      "terminal_exposure_counts": [
+        96,
+        180
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4290841757,
+      "source_partner_receiver_offsets": [
+        1430280585,
+        1430280966,
+        1430280587
+      ],
+      "formation_rank": 11,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 1430280587,
+            "service_rank": 12,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 1430280972,
+            "service_rank": 35,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 1430280967,
+            "service_rank": 38,
+            "pre_service_loads": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 2,
+      "terminal_exposure_counts": [
+        97,
+        181
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4290795087,
+      "source_partner_receiver_offsets": [
+        1430265029,
+        1430265037,
+        1430265031
+      ],
+      "formation_rank": 3,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 1430265074,
+            "service_rank": 4,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 1430265031,
+            "service_rank": 5,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 1430265034,
+            "service_rank": 42,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 6,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4290827250,
+      "source_partner_receiver_offsets": [
+        1430275750,
+        1430275929,
+        1430275751
+      ],
+      "formation_rank": 13,
+      "later_ordinary_services": {
+        "source": [],
+        "partner": [
+          {
+            "peer_offset": 1430275931,
+            "service_rank": 15,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 1430275934,
+            "service_rank": 34,
+            "pre_service_loads": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 0,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4645980392,
+      "source_partner_receiver_offsets": [
+        1548660137,
+        1548660182,
+        1548660139
+      ],
+      "formation_rank": 9,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 1548660139,
+            "service_rank": 16,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          },
+          {
+            "peer_offset": 1548660142,
+            "service_rank": 17,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 1548660188,
+            "service_rank": 10,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 1548660183,
+            "service_rank": 11,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 1,
+      "terminal_exposure_counts": [
+        96,
+        180
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4293383343,
+      "source_partner_receiver_offsets": [
+        1431127786,
+        1431127797,
+        1431127787
+      ],
+      "formation_rank": 1,
+      "later_ordinary_services": {
+        "source": [
+          {
+            "peer_offset": 1431127789,
+            "service_rank": 2,
+            "pre_service_loads": [
+              1,
+              2
+            ]
+          },
+          {
+            "peer_offset": 1431127787,
+            "service_rank": 3,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ],
+        "partner": [
+          {
+            "peer_offset": 1431127805,
+            "service_rank": 4,
+            "pre_service_loads": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 2,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4648674870,
+      "source_partner_receiver_offsets": [
+        1549558290,
+        1549582625,
+        1549558291
+      ],
+      "formation_rank": 24,
+      "later_ordinary_services": {
+        "source": [],
+        "partner": []
+      },
+      "terminal_sender_hand_quadratures": 2,
+      "terminal_exposure_counts": [
+        98,
+        182
+      ]
+    },
+    {
+      "board": "l202",
+      "component_id": 4826270652,
+      "source_partner_receiver_offsets": [
+        1608756904,
+        1608756948,
+        1608756907
+      ],
+      "formation_rank": 10,
+      "later_ordinary_services": {
+        "source": [],
+        "partner": [
+          {
+            "peer_offset": 1608756980,
+            "service_rank": 17,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          },
+          {
+            "peer_offset": 1608756951,
+            "service_rank": 26,
+            "pre_service_loads": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "terminal_sender_hand_quadratures": 0,
+      "terminal_exposure_counts": [
+        107,
+        191
+      ]
+    }
+  ],
+  "ordinary_post_formation_services_transmitting_a_local_internal_kick_marker": 0,
+  "source_of_inference": "Every later enrolled contact on either end is quiet. The verified native write-guard-unwrite equals identity on all 47 quiet input columns, including arbitrary single-stock weak superpositions. A local nondestructive marker on that stock stays there through these ordinary services. The terminal reservation transports the original stock to the named third receiver by a separate programmed operation.",
+  "native_proper_momentum_recoil_or_stopping_work_reading": null,
+  "record_scope": "The 48-byte material encoder stores native loads, reciprocal service appointments, reservation, pulse and chart settings, detector clicks, copied outcomes and booked clock exposures. It supplies neither calibrated actuator impulse nor kinetic energy from stopping a freely released stock. The marker is an internal signed pulse; the result concerns ordinary primary contacts on these named histories."
+}

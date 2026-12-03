@@ -1,0 +1,1115 @@
+{
+  "scope": "Commissioned local rotations, readouts and packet deliveries on a weak tag from a registered Level 202 booking. This is a two-qubit simulation, not an archived Bell run or a proof of native spacelike separation.",
+  "source": {
+    "receipt_sha256": "4dd2549b0c8f84ae144fa23cc1786796eded33339a11ef95d12493488f7ec87b",
+    "footprint": 4293383343,
+    "mobile_launch": [
+      1431127786,
+      0
+    ],
+    "observer_A_retained": [
+      1431127797,
+      2
+    ],
+    "observer_B_capture": [
+      1431127802,
+      3
+    ],
+    "herald_exposure": 12,
+    "herald_probability": 0.15253739908206274,
+    "archived_native_inputs": {
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "ports.u8": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9"
+    }
+  },
+  "local_axis_angles_in_radians": [
+    [
+      0.0,
+      1.5707963267948966
+    ],
+    [
+      0.7853981633974483,
+      -0.7853981633974483
+    ]
+  ],
+  "click_encoding": [
+    "plus",
+    "minus"
+  ],
+  "local_packet_fields": [
+    "trial_id",
+    "setting",
+    "click"
+  ],
+  "seed": 202612031020,
+  "by_preparation": {
+    "coherent": {
+      "exact": {
+        "correlations": [
+          [
+            -0.7071067811865474,
+            -0.7071067811865474
+          ],
+          [
+            -0.7071067811865472,
+            0.7071067811865472
+          ]
+        ],
+        "absolute_CHSH": 2.828427124746189,
+        "local_marginals_all_settings": [
+          0.5,
+          0.5
+        ],
+        "same_Z_both_controls_probability_of_opposite_clicks": 0.9999999999999998
+      },
+      "readings": [
+        {
+          "simulation_factorization": "A_first",
+          "prepared_starts": 524288,
+          "heralded_trials": 79538,
+          "no_herald": 444750,
+          "local_A_before_copy": [
+            [
+              19936,
+              20038
+            ],
+            [
+              19794,
+              19770
+            ]
+          ],
+          "local_B_before_copy": [
+            [
+              19873,
+              20010
+            ],
+            [
+              19654,
+              20001
+            ]
+          ],
+          "joined_X_Y_A_B_counts": [
+            [
+              [
+                [
+                  1503,
+                  8515
+                ],
+                [
+                  8529,
+                  1504
+                ]
+              ],
+              [
+                [
+                  1411,
+                  8507
+                ],
+                [
+                  8498,
+                  1507
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  1477,
+                  8509
+                ],
+                [
+                  8364,
+                  1482
+                ]
+              ],
+              [
+                [
+                  8329,
+                  1479
+                ],
+                [
+                  1416,
+                  8508
+                ]
+              ]
+            ]
+          ],
+          "examples_from_protocol": [
+            {
+              "event": 9,
+              "A_private": [
+                1,
+                0
+              ],
+              "B_private": [
+                0,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 24,
+              "A_private": [
+                0,
+                0
+              ],
+              "B_private": [
+                1,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 27,
+              "A_private": [
+                1,
+                0
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 38,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 51,
+              "A_private": [
+                1,
+                1
+              ],
+              "B_private": [
+                1,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 52,
+              "A_private": [
+                1,
+                1
+              ],
+              "B_private": [
+                0,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ],
+          "separate_sorted_packet_sha256": [
+            "c8b1e1cf1846b2426755781a86b5af49c79ab49b77f92bb5739d549df568010c",
+            "dfc70c77375d3c42f3cd07580767c771573531d06d83ce4ab07a34a5807e0db2"
+          ],
+          "same_join_at_both_observers_after_independently_shuffled_delivery": true,
+          "correlations": [
+            [
+              -0.7000648346715874,
+              -0.7070722280781007
+            ],
+            [
+              -0.7015933844292053,
+              0.7065680113521184
+            ]
+          ],
+          "CHSH": 2.8152984585310117,
+          "CHSH_joint_99_interval": [
+            2.6831968908542096,
+            2.9474000262078137
+          ],
+          "marginal_A_plus_by_joint_setting": [
+            [
+              0.4996259538177647,
+              0.4978165938864629
+            ],
+            [
+              0.5035296490520371,
+              0.49706061220352726
+            ]
+          ],
+          "marginal_B_plus_by_joint_setting": [
+            [
+              0.5003241733579372,
+              0.49736485469055863
+            ],
+            [
+              0.49621823315853164,
+              0.4938678289073586
+            ]
+          ],
+          "max_A_plus_difference_by_remote_choice": 0.006469036848509857,
+          "max_B_plus_difference_by_remote_choice": 0.004105940199405578,
+          "record_probability_radius_by_joint_setting": [
+            [
+              0.016443778633378155,
+              0.016496517522605444
+            ],
+            [
+              0.016534321702039088,
+              0.01657616598037831
+            ]
+          ],
+          "B_local_plus_at_Y0_before_copy": 0.4982824762430108,
+          "B_plus_given_X1_Y0_Aplus_after_copy": 0.147907069897857,
+          "B_conditioned_probability_joint_99_radius": 0.0233009624123223
+        },
+        {
+          "simulation_factorization": "B_first",
+          "prepared_starts": 524288,
+          "heralded_trials": 79642,
+          "no_herald": 444646,
+          "local_A_before_copy": [
+            [
+              19975,
+              19924
+            ],
+            [
+              19907,
+              19836
+            ]
+          ],
+          "local_B_before_copy": [
+            [
+              19761,
+              20052
+            ],
+            [
+              19877,
+              19952
+            ]
+          ],
+          "joined_X_Y_A_B_counts": [
+            [
+              [
+                [
+                  1344,
+                  8673
+                ],
+                [
+                  8625,
+                  1458
+                ]
+              ],
+              [
+                [
+                  1551,
+                  8407
+                ],
+                [
+                  8405,
+                  1436
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  1480,
+                  8468
+                ],
+                [
+                  8312,
+                  1453
+                ]
+              ],
+              [
+                [
+                  8466,
+                  1493
+                ],
+                [
+                  1455,
+                  8616
+                ]
+              ]
+            ]
+          ],
+          "examples_from_protocol": [
+            {
+              "event": 21,
+              "A_private": [
+                1,
+                0
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 22,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                0,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 24,
+              "A_private": [
+                0,
+                0
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 47,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 50,
+              "A_private": [
+                0,
+                0
+              ],
+              "B_private": [
+                1,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 54,
+              "A_private": [
+                0,
+                0
+              ],
+              "B_private": [
+                1,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            }
+          ],
+          "separate_sorted_packet_sha256": [
+            "05fec65d66b6261dc70ebd5e77a935ad5e9b76ea9bc9ba5fd686e863580e45e9",
+            "c2f8c49ccf58eeff4b27bde492fdb3a02737aa537f674e2094587b11af22939c"
+          ],
+          "same_join_at_both_observers_after_independently_shuffled_delivery": true,
+          "correlations": [
+            [
+              -0.7211940298507462,
+              -0.6982675892721855
+            ],
+            [
+              -0.7024298686146198,
+              0.7056415376934597
+            ]
+          ],
+          "CHSH": 2.827533025431011,
+          "CHSH_joint_99_interval": [
+            2.6955162913307347,
+            2.959549759531287
+          ],
+          "marginal_A_plus_by_joint_setting": [
+            [
+              0.49835820895522387,
+              0.5029546946815495
+            ],
+            [
+              0.5046416070613301,
+              0.49720419370943586
+            ]
+          ],
+          "marginal_B_plus_by_joint_setting": [
+            [
+              0.49597014925373134,
+              0.5028536794787616
+            ],
+            [
+              0.49672804748135746,
+              0.49530703944083876
+            ]
+          ],
+          "max_A_plus_difference_by_remote_choice": 0.00743741335189424,
+          "max_B_plus_difference_by_remote_choice": 0.007546640037922825,
+          "record_probability_radius_by_joint_setting": [
+            [
+              0.016423722991186676,
+              0.016548095262497668
+            ],
+            [
+              0.016584152367564983,
+              0.01645239642888871
+            ]
+          ],
+          "B_local_plus_at_Y0_before_copy": 0.49634541481425665,
+          "B_plus_given_X1_Y0_Aplus_after_copy": 0.14877362283876155,
+          "B_conditioned_probability_joint_99_radius": 0.023345423239680772
+        }
+      ]
+    },
+    "dephased_control": {
+      "exact": {
+        "correlations": [
+          [
+            -0.7071067811865474,
+            -0.7071067811865474
+          ],
+          [
+            -2.7755575615628914e-17,
+            -2.7755575615628914e-17
+          ]
+        ],
+        "absolute_CHSH": 1.4142135623730947,
+        "local_marginals_all_settings": [
+          0.5,
+          0.5
+        ],
+        "same_Z_both_controls_probability_of_opposite_clicks": 0.9999999999999998
+      },
+      "readings": [
+        {
+          "simulation_factorization": "A_first",
+          "prepared_starts": 524288,
+          "heralded_trials": 79499,
+          "no_herald": 444789,
+          "local_A_before_copy": [
+            [
+              19874,
+              19989
+            ],
+            [
+              19676,
+              19960
+            ]
+          ],
+          "local_B_before_copy": [
+            [
+              20045,
+              19677
+            ],
+            [
+              19903,
+              19874
+            ]
+          ],
+          "joined_X_Y_A_B_counts": [
+            [
+              [
+                [
+                  1462,
+                  8359
+                ],
+                [
+                  8628,
+                  1408
+                ]
+              ],
+              [
+                [
+                  1484,
+                  8569
+                ],
+                [
+                  8494,
+                  1459
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  5020,
+                  4890
+                ],
+                [
+                  4935,
+                  5020
+                ]
+              ],
+              [
+                [
+                  4921,
+                  4845
+                ],
+                [
+                  5004,
+                  5001
+                ]
+              ]
+            ]
+          ],
+          "examples_from_protocol": [
+            {
+              "event": 21,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 27,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                0,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 34,
+              "A_private": [
+                1,
+                1
+              ],
+              "B_private": [
+                1,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 45,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                1,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 69,
+              "A_private": [
+                1,
+                0
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 72,
+              "A_private": [
+                1,
+                0
+              ],
+              "B_private": [
+                0,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ],
+          "separate_sorted_packet_sha256": [
+            "205e304cf0c3ae5b81413c972e4387deffc64d50d2b3d70b5f370bf707568339",
+            "8ea485b127729717ea83640fcb78edde82a6b34fde2de97dec3c21f8343caa2b"
+          ],
+          "same_join_at_both_observers_after_independently_shuffled_delivery": true,
+          "correlations": [
+            [
+              -0.7109331721810948,
+              -0.7057882635209437
+            ],
+            [
+              0.010823055625472033,
+              0.0036922765666886903
+            ]
+          ],
+          "CHSH": 1.409590656643255,
+          "CHSH_joint_99_interval": [
+            1.2774575297812276,
+            1.5417237835052824
+          ],
+          "marginal_A_plus_by_joint_setting": [
+            [
+              0.49458629198771215,
+              0.5024992502249325
+            ],
+            [
+              0.49886735464384596,
+              0.49395579383946187
+            ]
+          ],
+          "marginal_B_plus_by_joint_setting": [
+            [
+              0.508133152037065,
+              0.49875037488753377
+            ],
+            [
+              0.5011326453561541,
+              0.5019978756764959
+            ]
+          ],
+          "max_A_plus_difference_by_remote_choice": 0.007912958237220324,
+          "max_B_plus_difference_by_remote_choice": 0.007000506680910901,
+          "record_probability_radius_by_joint_setting": [
+            [
+              0.016523910053019775,
+              0.016462261948321483
+            ],
+            [
+              0.016520582477080478,
+              0.016559808952591983
+            ]
+          ],
+          "B_local_plus_at_Y0_before_copy": 0.5046321937465384,
+          "B_plus_given_X1_Y0_Aplus_after_copy": 0.5065590312815338,
+          "B_conditioned_probability_joint_99_radius": 0.023390139550785647
+        },
+        {
+          "simulation_factorization": "B_first",
+          "prepared_starts": 524288,
+          "heralded_trials": 79886,
+          "no_herald": 444402,
+          "local_A_before_copy": [
+            [
+              19858,
+              19809
+            ],
+            [
+              20075,
+              20144
+            ]
+          ],
+          "local_B_before_copy": [
+            [
+              19912,
+              19979
+            ],
+            [
+              20071,
+              19924
+            ]
+          ],
+          "joined_X_Y_A_B_counts": [
+            [
+              [
+                [
+                  1438,
+                  8497
+                ],
+                [
+                  8452,
+                  1414
+                ]
+              ],
+              [
+                [
+                  1506,
+                  8417
+                ],
+                [
+                  8512,
+                  1431
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  4988,
+                  5064
+                ],
+                [
+                  5034,
+                  5004
+                ]
+              ],
+              [
+                [
+                  5008,
+                  5015
+                ],
+                [
+                  5045,
+                  5061
+                ]
+              ]
+            ]
+          ],
+          "examples_from_protocol": [
+            {
+              "event": 4,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                0,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 10,
+              "A_private": [
+                0,
+                0
+              ],
+              "B_private": [
+                0,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "event": 14,
+              "A_private": [
+                1,
+                1
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 34,
+              "A_private": [
+                1,
+                1
+              ],
+              "B_private": [
+                1,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 41,
+              "A_private": [
+                0,
+                1
+              ],
+              "B_private": [
+                0,
+                0
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "event": 47,
+              "A_private": [
+                1,
+                1
+              ],
+              "B_private": [
+                0,
+                1
+              ],
+              "after_copy_A_and_B_agree": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "separate_sorted_packet_sha256": [
+            "2549371d25a02cad07e660690798afd48ddaefe4bee9cde266eb593bec704196",
+            "ca571cd03a8c5bf261ee9cd4697367d85aaab42be6dcc902524036002cd688d4"
+          ],
+          "same_join_at_both_observers_after_independently_shuffled_delivery": true,
+          "correlations": [
+            [
+              -0.7119337407201656,
+              -0.7043189368770764
+            ],
+            [
+              -0.005276256844201077,
+              0.000447116101147671
+            ]
+          ],
+          "CHSH": 1.4219760505425907,
+          "CHSH_joint_99_interval": [
+            1.290161802444385,
+            1.5537902986407963
+          ],
+          "marginal_A_plus_by_joint_setting": [
+            [
+              0.5017423362456441,
+              0.4994966274036041
+            ],
+            [
+              0.5003484320557491,
+              0.4979382979780416
+            ]
+          ],
+          "marginal_B_plus_by_joint_setting": [
+            [
+              0.4994697237513257,
+              0.5042786670693647
+            ],
+            [
+              0.49885515181682427,
+              0.49942868498186693
+            ]
+          ],
+          "max_A_plus_difference_by_remote_choice": 0.00241013407770746,
+          "max_B_plus_difference_by_remote_choice": 0.004849982087497817,
+          "record_probability_radius_by_joint_setting": [
+            [
+              0.01654725952121472,
+              0.01652016667142301
+            ],
+            [
+              0.016427810019492117,
+              0.01641188783697298
+            ]
+          ],
+          "B_local_plus_at_Y0_before_copy": 0.4991602115765461,
+          "B_plus_given_X1_Y0_Aplus_after_copy": 0.49621965777954635,
+          "B_conditioned_probability_joint_99_radius": 0.023224341034047833
+        }
+      ]
+    }
+  }
+}

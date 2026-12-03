@@ -1,0 +1,1383 @@
+{
+  "inputs_sha256": {
+    "charged-stock-guide.json": "8b3826975a3541874cebcb292f336f78cdc875343f66aaafa59b6512530e2b53",
+    "guide-inertial-mass.json": "6489d6540cf8fe30cda8dda0be38a46ca956f137ef7297ac1f574cd95b87d97c"
+  },
+  "scope": "Uniform launches over every registered translation sector. The detector acquires independent occupied packets on fresh replicas for each random edge. Retain the comparison bundle only when none of these local odd pointers clicks. The number of pointer proposals is commissioned, then checked using an independently issued one-unit comparator.",
+  "guide_observations": [
+    {
+      "ports": 18,
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "guide_geometry": [
+        [
+          1014049,
+          0
+        ],
+        [
+          1014049,
+          10
+        ],
+        [
+          1014049,
+          2
+        ],
+        [
+          1014060,
+          1
+        ],
+        [
+          1014060,
+          0
+        ],
+        [
+          1014060,
+          10
+        ],
+        [
+          1014054,
+          8
+        ],
+        [
+          1014054,
+          1
+        ],
+        [
+          1014054,
+          0
+        ],
+        [
+          1002009,
+          3
+        ],
+        [
+          1002009,
+          8
+        ],
+        [
+          1002009,
+          1
+        ],
+        [
+          1002014,
+          2
+        ],
+        [
+          1002014,
+          3
+        ],
+        [
+          1002014,
+          8
+        ],
+        [
+          1002002,
+          10
+        ],
+        [
+          1002002,
+          2
+        ],
+        [
+          1002002,
+          3
+        ]
+      ],
+      "prior_bundles_per_sector": 4194304,
+      "issued_equal_prior_total": 75497472,
+      "zero_click_posterior_total": 18348733,
+      "prescribed_mean_random_edge_proposals_per_bundle": 54,
+      "control_click_histogram": [
+        207777,
+        627422,
+        940090,
+        941516,
+        704225,
+        421342,
+        211694,
+        90443,
+        33858,
+        11308,
+        3431,
+        903,
+        295
+      ],
+      "explicit_control_bundles": {
+        "issued": 4096,
+        "random_edge_probes": 221518,
+        "odd_clicks": 12126,
+        "retained_no_click": 192
+      },
+      "exposure_from_calibrator_lower_estimate_upper": [
+        2.99707161402113,
+        3.005017304146761,
+        3.0129848572631035
+      ],
+      "fresh_odd_click_panels": [
+        {
+          "j": -8,
+          "uniformly_chosen_edge_odd_probability": 0.10776070115477271,
+          "no_click_then_one_through_eleven_then_tail": [
+            12408,
+            72834,
+            210377,
+            408891,
+            595869,
+            693404,
+            672984,
+            557976,
+            406100,
+            263098,
+            151889,
+            80422,
+            68052
+          ],
+          "fraction_among_all_retained": 0.0006762319774340823
+        },
+        {
+          "j": -7,
+          "uniformly_chosen_edge_odd_probability": 0.09811358017327658,
+          "no_click_then_one_through_eleven_then_tail": [
+            20974,
+            110975,
+            293704,
+            520369,
+            688481,
+            730345,
+            644118,
+            487421,
+            322716,
+            190235,
+            101165,
+            48273,
+            35528
+          ],
+          "fraction_among_all_retained": 0.001143076200411222
+        },
+        {
+          "j": -6,
+          "uniformly_chosen_edge_odd_probability": 0.08333333333333336,
+          "no_click_then_one_through_eleven_then_tail": [
+            46720,
+            209719,
+            472799,
+            707618,
+            796915,
+            715136,
+            536973,
+            345789,
+            194293,
+            96978,
+            43525,
+            17749,
+            10090
+          ],
+          "fraction_among_all_retained": 0.002546224853781457
+        },
+        {
+          "j": -5,
+          "uniformly_chosen_edge_odd_probability": 0.0652026765370517,
+          "no_click_then_one_through_eleven_then_tail": [
+            124358,
+            436842,
+            769761,
+            901624,
+            793773,
+            560195,
+            327815,
+            164529,
+            72834,
+            28386,
+            9791,
+            3146,
+            1250
+          ],
+          "fraction_among_all_retained": 0.0067774706842156345
+        },
+        {
+          "j": -4,
+          "uniformly_chosen_edge_odd_probability": 0.04590843457405944,
+          "no_click_then_one_through_eleven_then_tail": [
+            352479,
+            870481,
+            1078539,
+            894210,
+            554216,
+            273377,
+            113525,
+            40289,
+            12501,
+            3575,
+            857,
+            204,
+            51
+          ],
+          "fraction_among_all_retained": 0.019209991229367174
+        },
+        {
+          "j": -3,
+          "uniformly_chosen_edge_odd_probability": 0.027777777777777783,
+          "no_click_then_one_through_eleven_then_tail": [
+            936079,
+            1405378,
+            1051415,
+            526543,
+            196952,
+            59312,
+            14843,
+            3091,
+            569,
+            106,
+            15,
+            1,
+            0
+          ],
+          "fraction_among_all_retained": 0.051016002031311916
+        },
+        {
+          "j": -2,
+          "uniformly_chosen_edge_odd_probability": 0.012997530937834558,
+          "no_click_then_one_through_eleven_then_tail": [
+            2079118,
+            1458759,
+            512203,
+            119853,
+            21052,
+            2942,
+            339,
+            34,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 221618,
+            "odd_clicks": 2971,
+            "retained_no_click": 1967
+          },
+          "fraction_among_all_retained": 0.11331125696798793
+        },
+        {
+          "j": -1,
+          "uniformly_chosen_edge_odd_probability": 0.0033504099563384233,
+          "no_click_then_one_through_eleven_then_tail": [
+            3500921,
+            632214,
+            57539,
+            3458,
+            164,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 220532,
+            "odd_clicks": 757,
+            "retained_no_click": 3395
+          },
+          "fraction_among_all_retained": 0.19079905953179438
+        },
+        {
+          "j": 0,
+          "uniformly_chosen_edge_odd_probability": 0.0,
+          "no_click_then_one_through_eleven_then_tail": [
+            4194304,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 220991,
+            "odd_clicks": 0,
+            "retained_no_click": 4096
+          },
+          "fraction_among_all_retained": 0.22858820824304327
+        },
+        {
+          "j": 1,
+          "uniformly_chosen_edge_odd_probability": 0.0033504099563384233,
+          "no_click_then_one_through_eleven_then_tail": [
+            3498543,
+            634466,
+            57713,
+            3402,
+            175,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 222173,
+            "odd_clicks": 755,
+            "retained_no_click": 3408
+          },
+          "fraction_among_all_retained": 0.19066945930272133
+        },
+        {
+          "j": 2,
+          "uniformly_chosen_edge_odd_probability": 0.012997530937834558,
+          "no_click_then_one_through_eleven_then_tail": [
+            2079833,
+            1459725,
+            510770,
+            119478,
+            21010,
+            3076,
+            379,
+            33,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 220596,
+            "odd_clicks": 2937,
+            "retained_no_click": 2012
+          },
+          "fraction_among_all_retained": 0.11335022423619114
+        },
+        {
+          "j": 3,
+          "uniformly_chosen_edge_odd_probability": 0.027777777777777783,
+          "no_click_then_one_through_eleven_then_tail": [
+            935930,
+            1404486,
+            1053366,
+            525997,
+            196909,
+            58918,
+            14837,
+            3181,
+            567,
+            94,
+            15,
+            3,
+            1
+          ],
+          "fraction_among_all_retained": 0.05100788157961642
+        },
+        {
+          "j": 4,
+          "uniformly_chosen_edge_odd_probability": 0.04590843457405944,
+          "no_click_then_one_through_eleven_then_tail": [
+            351607,
+            869980,
+            1080198,
+            895220,
+            551994,
+            274310,
+            113902,
+            40108,
+            12453,
+            3480,
+            804,
+            199,
+            49
+          ],
+          "fraction_among_all_retained": 0.019162467512062003
+        },
+        {
+          "j": 5,
+          "uniformly_chosen_edge_odd_probability": 0.0652026765370517,
+          "no_click_then_one_through_eleven_then_tail": [
+            124520,
+            438266,
+            768642,
+            900788,
+            793821,
+            559175,
+            328391,
+            165182,
+            72722,
+            28201,
+            10058,
+            3279,
+            1259
+          ],
+          "fraction_among_all_retained": 0.006786299631696641
+        },
+        {
+          "j": 6,
+          "uniformly_chosen_edge_odd_probability": 0.08333333333333336,
+          "no_click_then_one_through_eleven_then_tail": [
+            46973,
+            209486,
+            471654,
+            707175,
+            795879,
+            716465,
+            537760,
+            345621,
+            194520,
+            97156,
+            43827,
+            17783,
+            10005
+          ],
+          "fraction_among_all_retained": 0.0025600132717610528
+        },
+        {
+          "j": 7,
+          "uniformly_chosen_edge_odd_probability": 0.09811358017327658,
+          "no_click_then_one_through_eleven_then_tail": [
+            21253,
+            110962,
+            294154,
+            519328,
+            688703,
+            729342,
+            643815,
+            488727,
+            323081,
+            190568,
+            101031,
+            48435,
+            34905
+          ],
+          "fraction_among_all_retained": 0.0011582816099618431
+        },
+        {
+          "j": 8,
+          "uniformly_chosen_edge_odd_probability": 0.10776070115477271,
+          "no_click_then_one_through_eleven_then_tail": [
+            12488,
+            72679,
+            210670,
+            409075,
+            595304,
+            692588,
+            672044,
+            559226,
+            406003,
+            262776,
+            152153,
+            80703,
+            68595
+          ],
+          "fraction_among_all_retained": 0.0006805919514987765
+        },
+        {
+          "j": 9,
+          "uniformly_chosen_edge_odd_probability": 0.11111111111111113,
+          "no_click_then_one_through_eleven_then_tail": [
+            10225,
+            62372,
+            187748,
+            375244,
+            560922,
+            674263,
+            674769,
+            576148,
+            433425,
+            288045,
+            173020,
+            94092,
+            84031
+          ],
+          "fraction_among_all_retained": 0.0005572591851437372
+        }
+      ],
+      "kinetic_gaps_from_zero_click_odds_lower_estimate_upper": {
+        "-2": [
+          0.23231157608527167,
+          0.23353730711105822,
+          0.23476821644688342
+        ],
+        "-1": [
+          0.059705605633640586,
+          0.060133210337478905,
+          0.06056274175370276
+        ],
+        "1": [
+          0.05993057232897429,
+          0.06035932571639327,
+          0.060790010542694756
+        ],
+        "2": [
+          0.23219766493421293,
+          0.2334228862370199,
+          0.23465328374205593
+        ]
+      },
+      "nearest_mass_lower_estimate_upper": [
+        1.0040725538476358,
+        1.0112407947012227,
+        1.0184792759992667
+      ],
+      "five_point_mass_lower_estimate_upper": [
+        0.9898647159419542,
+        1.0008509919338209,
+        1.0120478831942827
+      ],
+      "independent_edge_meter_five_point_mass_lower_estimate_upper": [
+        0.9367088957708899,
+        0.9938842353919589,
+        1.0584523819144211
+      ]
+    },
+    {
+      "ports": 30,
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "guide_geometry": [
+        [
+          1014051,
+          1
+        ],
+        [
+          1014051,
+          8
+        ],
+        [
+          1014051,
+          3
+        ],
+        [
+          1014050,
+          0
+        ],
+        [
+          1014050,
+          1
+        ],
+        [
+          1014050,
+          8
+        ],
+        [
+          1014241,
+          10
+        ],
+        [
+          1014241,
+          2
+        ],
+        [
+          1014241,
+          3
+        ],
+        [
+          1014252,
+          0
+        ],
+        [
+          1014252,
+          1
+        ],
+        [
+          1014252,
+          8
+        ],
+        [
+          1014255,
+          10
+        ],
+        [
+          1014255,
+          0
+        ],
+        [
+          1014255,
+          1
+        ],
+        [
+          1014254,
+          2
+        ],
+        [
+          1014254,
+          10
+        ],
+        [
+          1014254,
+          0
+        ],
+        [
+          1014242,
+          3
+        ],
+        [
+          1014242,
+          2
+        ],
+        [
+          1014242,
+          10
+        ],
+        [
+          1014243,
+          8
+        ],
+        [
+          1014243,
+          1
+        ],
+        [
+          1014243,
+          0
+        ],
+        [
+          1014240,
+          3
+        ],
+        [
+          1014240,
+          2
+        ],
+        [
+          1014240,
+          10
+        ],
+        [
+          1014048,
+          8
+        ],
+        [
+          1014048,
+          3
+        ],
+        [
+          1014048,
+          2
+        ]
+      ],
+      "prior_bundles_per_sector": 4194304,
+      "issued_equal_prior_total": 125829120,
+      "zero_click_posterior_total": 30574736,
+      "prescribed_mean_random_edge_proposals_per_bundle": 90,
+      "control_click_histogram": [
+        209189,
+        626867,
+        939405,
+        939672,
+        704497,
+        422847,
+        211249,
+        90473,
+        34246,
+        11123,
+        3418,
+        986,
+        332
+      ],
+      "explicit_control_bundles": {
+        "issued": 4096,
+        "random_edge_probes": 369079,
+        "odd_clicks": 12430,
+        "retained_no_click": 203
+      },
+      "exposure_from_calibrator_lower_estimate_upper": [
+        2.990327094871999,
+        2.9982445437902854,
+        3.0061837165549474
+      ],
+      "fresh_odd_click_panels": [
+        {
+          "j": -14,
+          "uniformly_chosen_edge_odd_probability": 0.0659382533577935,
+          "no_click_then_one_through_eleven_then_tail": [
+            11004,
+            66089,
+            196046,
+            387360,
+            573425,
+            681347,
+            673208,
+            570194,
+            423728,
+            279399,
+            165717,
+            89135,
+            77652
+          ],
+          "fraction_among_all_retained": 0.00035990498822295635
+        },
+        {
+          "j": -13,
+          "uniformly_chosen_edge_odd_probability": 0.06378484858808671,
+          "no_click_then_one_through_eleven_then_tail": [
+            13481,
+            77400,
+            221548,
+            424568,
+            609697,
+            700332,
+            670097,
+            549556,
+            394913,
+            251067,
+            144267,
+            75429,
+            61949
+          ],
+          "fraction_among_all_retained": 0.0004409195879892471
+        },
+        {
+          "j": -12,
+          "uniformly_chosen_edge_odd_probability": 0.060300566479164916,
+          "no_click_then_one_through_eleven_then_tail": [
+            18360,
+            100258,
+            271185,
+            491403,
+            664691,
+            723931,
+            655088,
+            506746,
+            344209,
+            207813,
+            113042,
+            55660,
+            41918
+          ],
+          "fraction_among_all_retained": 0.0006004957818769065
+        },
+        {
+          "j": -11,
+          "uniformly_chosen_edge_odd_probability": 0.055637686878628606,
+          "no_click_then_one_through_eleven_then_tail": [
+            28409,
+            140596,
+            351983,
+            587569,
+            734676,
+            735559,
+            612949,
+            439462,
+            275346,
+            153227,
+            76460,
+            35297,
+            22771
+          ],
+          "fraction_among_all_retained": 0.0009291658315545226
+        },
+        {
+          "j": -10,
+          "uniformly_chosen_edge_odd_probability": 0.049999999999999975,
+          "no_click_then_one_through_eleven_then_tail": [
+            46851,
+            210176,
+            471849,
+            707221,
+            796578,
+            716192,
+            537421,
+            345201,
+            194004,
+            97208,
+            43723,
+            17780,
+            10100
+          ],
+          "fraction_among_all_retained": 0.0015323435662698772
+        },
+        {
+          "j": -9,
+          "uniformly_chosen_edge_odd_probability": 0.043633899812498225,
+          "no_click_then_one_through_eleven_then_tail": [
+            82082,
+            324531,
+            636136,
+            834218,
+            819117,
+            643184,
+            421997,
+            236277,
+            116022,
+            50699,
+            19829,
+            6978,
+            3234
+          ],
+          "fraction_among_all_retained": 0.0026846347912865055
+        },
+        {
+          "j": -8,
+          "uniformly_chosen_edge_odd_probability": 0.03681761544225511,
+          "no_click_then_one_through_eleven_then_tail": [
+            152330,
+            506231,
+            838947,
+            925292,
+            767097,
+            507348,
+            280674,
+            132289,
+            54817,
+            19841,
+            6756,
+            1955,
+            727
+          ],
+          "fraction_among_all_retained": 0.004982217998546251
+        },
+        {
+          "j": -7,
+          "uniformly_chosen_edge_odd_probability": 0.029849051224411553,
+          "no_click_then_one_through_eleven_then_tail": [
+            285604,
+            768175,
+            1031552,
+            923430,
+            619073,
+            333374,
+            148978,
+            57187,
+            19236,
+            5679,
+            1537,
+            368,
+            111
+          ],
+          "fraction_among_all_retained": 0.009341176322830718
+        },
+        {
+          "j": -6,
+          "uniformly_chosen_edge_odd_probability": 0.02303276685416842,
+          "no_click_then_one_through_eleven_then_tail": [
+            528053,
+            1095727,
+            1133000,
+            782489,
+            405559,
+            168813,
+            57687,
+            17171,
+            4501,
+            1057,
+            186,
+            46,
+            15
+          ],
+          "fraction_among_all_retained": 0.017270893197573318
+        },
+        {
+          "j": -5,
+          "uniformly_chosen_edge_odd_probability": 0.01666666666666666,
+          "no_click_then_one_through_eleven_then_tail": [
+            934860,
+            1403957,
+            1053437,
+            526660,
+            197635,
+            58848,
+            15082,
+            3130,
+            596,
+            79,
+            18,
+            2,
+            0
+          ],
+          "fraction_among_all_retained": 0.03057622476282379
+        },
+        {
+          "j": -4,
+          "uniformly_chosen_edge_odd_probability": 0.011028979788038056,
+          "no_click_then_one_through_eleven_then_tail": [
+            1553587,
+            1543576,
+            765958,
+            253340,
+            62977,
+            12575,
+            1980,
+            263,
+            46,
+            2,
+            0,
+            0,
+            0
+          ],
+          "fraction_among_all_retained": 0.05081276907836588
+        },
+        {
+          "j": -3,
+          "uniformly_chosen_edge_odd_probability": 0.006366100187501751,
+          "no_click_then_one_through_eleven_then_tail": [
+            2366059,
+            1354371,
+            387792,
+            74253,
+            10554,
+            1146,
+            120,
+            8,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "fraction_among_all_retained": 0.07738608110958015
+        },
+        {
+          "j": -2,
+          "uniformly_chosen_edge_odd_probability": 0.0028818180785799698,
+          "no_click_then_one_through_eleven_then_tail": [
+            3235789,
+            839524,
+            109198,
+            9152,
+            611,
+            29,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 368987,
+            "odd_clicks": 1054,
+            "retained_no_click": 3163
+          },
+          "fraction_among_all_retained": 0.10583211577035366
+        },
+        {
+          "j": -1,
+          "uniformly_chosen_edge_odd_probability": 0.0007284133088731452,
+          "no_click_then_one_through_eleven_then_tail": [
+            3928074,
+            257663,
+            8388,
+            178,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 368414,
+            "odd_clicks": 251,
+            "retained_no_click": 3849
+          },
+          "fraction_among_all_retained": 0.12847450260895138
+        },
+        {
+          "j": 0,
+          "uniformly_chosen_edge_odd_probability": 0.0,
+          "no_click_then_one_through_eleven_then_tail": [
+            4194304,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 369340,
+            "odd_clicks": 0,
+            "retained_no_click": 4096
+          },
+          "fraction_among_all_retained": 0.13718201851358586
+        },
+        {
+          "j": 1,
+          "uniformly_chosen_edge_odd_probability": 0.0007284133088731452,
+          "no_click_then_one_through_eleven_then_tail": [
+            3928110,
+            257638,
+            8360,
+            195,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 368834,
+            "odd_clicks": 294,
+            "retained_no_click": 3812
+          },
+          "fraction_among_all_retained": 0.12847568005166096
+        },
+        {
+          "j": 2,
+          "uniformly_chosen_edge_odd_probability": 0.0028818180785799698,
+          "no_click_then_one_through_eleven_then_tail": [
+            3236747,
+            838492,
+            108902,
+            9516,
+            598,
+            48,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "explicit_random_probe_check": {
+            "issued": 4096,
+            "random_edge_probes": 369897,
+            "odd_clicks": 1147,
+            "retained_no_click": 3104
+          },
+          "fraction_among_all_retained": 0.10586344882912481
+        },
+        {
+          "j": 3,
+          "uniformly_chosen_edge_odd_probability": 0.006366100187501751,
+          "no_click_then_one_through_eleven_then_tail": [
+            2365451,
+            1355697,
+            386918,
+            74234,
+            10686,
+            1197,
+            110,
+            10,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "fraction_among_all_retained": 0.07736619541048531
+        },
+        {
+          "j": 4,
+          "uniformly_chosen_edge_odd_probability": 0.011028979788038056,
+          "no_click_then_one_through_eleven_then_tail": [
+            1553444,
+            1543140,
+            766795,
+            253109,
+            63133,
+            12330,
+            2045,
+            283,
+            23,
+            2,
+            0,
+            0,
+            0
+          ],
+          "fraction_among_all_retained": 0.05080809201426956
+        },
+        {
+          "j": 5,
+          "uniformly_chosen_edge_odd_probability": 0.01666666666666666,
+          "no_click_then_one_through_eleven_then_tail": [
+            934776,
+            1404186,
+            1053323,
+            525887,
+            198148,
+            59188,
+            14786,
+            3293,
+            602,
+            99,
+            14,
+            2,
+            0
+          ],
+          "fraction_among_all_retained": 0.03057347739650148
+        },
+        {
+          "j": 6,
+          "uniformly_chosen_edge_odd_probability": 0.02303276685416842,
+          "no_click_then_one_through_eleven_then_tail": [
+            526696,
+            1095449,
+            1132388,
+            783263,
+            407350,
+            168069,
+            58139,
+            17166,
+            4479,
+            1051,
+            202,
+            45,
+            7
+          ],
+          "fraction_among_all_retained": 0.017226510148771194
+        },
+        {
+          "j": 7,
+          "uniformly_chosen_edge_odd_probability": 0.029849051224411553,
+          "no_click_then_one_through_eleven_then_tail": [
+            286524,
+            766906,
+            1030207,
+            924027,
+            619986,
+            333256,
+            148912,
+            57283,
+            19363,
+            5755,
+            1594,
+            390,
+            101
+          ],
+          "fraction_among_all_retained": 0.009371266525408428
+        },
+        {
+          "j": 8,
+          "uniformly_chosen_edge_odd_probability": 0.03681761544225511,
+          "no_click_then_one_through_eleven_then_tail": [
+            152703,
+            506153,
+            838640,
+            924522,
+            765674,
+            509000,
+            280028,
+            133144,
+            54761,
+            20180,
+            6661,
+            2070,
+            768
+          ],
+          "fraction_among_all_retained": 0.004994417613286996
+        },
+        {
+          "j": 9,
+          "uniformly_chosen_edge_odd_probability": 0.043633899812498225,
+          "no_click_then_one_through_eleven_then_tail": [
+            82721,
+            324646,
+            637195,
+            833327,
+            819468,
+            643944,
+            420238,
+            235696,
+            115780,
+            50685,
+            20148,
+            7113,
+            3343
+          ],
+          "fraction_among_all_retained": 0.0027055343993812406
+        },
+        {
+          "j": 10,
+          "uniformly_chosen_edge_odd_probability": 0.049999999999999975,
+          "no_click_then_one_through_eleven_then_tail": [
+            47091,
+            209008,
+            471644,
+            707718,
+            796509,
+            716954,
+            537066,
+            344684,
+            194127,
+            97483,
+            43904,
+            17977,
+            10139
+          ],
+          "fraction_among_all_retained": 0.0015401931843336276
+        },
+        {
+          "j": 11,
+          "uniformly_chosen_edge_odd_probability": 0.055637686878628606,
+          "no_click_then_one_through_eleven_then_tail": [
+            28056,
+            140456,
+            351338,
+            586315,
+            735369,
+            736152,
+            614445,
+            439728,
+            275089,
+            153289,
+            76209,
+            34900,
+            22958
+          ],
+          "fraction_among_all_retained": 0.0009176203516524231
+        },
+        {
+          "j": 12,
+          "uniformly_chosen_edge_odd_probability": 0.060300566479164916,
+          "no_click_then_one_through_eleven_then_tail": [
+            18649,
+            99886,
+            271585,
+            492548,
+            666838,
+            722943,
+            653982,
+            507253,
+            343939,
+            207092,
+            112402,
+            55385,
+            41802
+          ],
+          "fraction_among_all_retained": 0.0006099480302953393
+        },
+        {
+          "j": 13,
+          "uniformly_chosen_edge_odd_probability": 0.06378484858808671,
+          "no_click_then_one_through_eleven_then_tail": [
+            13397,
+            77418,
+            221475,
+            423286,
+            609482,
+            701406,
+            670297,
+            550441,
+            394451,
+            250588,
+            143842,
+            75331,
+            62890
+          ],
+          "fraction_among_all_retained": 0.00043817222166693445
+        },
+        {
+          "j": 14,
+          "uniformly_chosen_edge_odd_probability": 0.0659382533577935,
+          "no_click_then_one_through_eleven_then_tail": [
+            11186,
+            66389,
+            195367,
+            387654,
+            574027,
+            681669,
+            673571,
+            569554,
+            423192,
+            279362,
+            164819,
+            89556,
+            77958
+          ],
+          "fraction_among_all_retained": 0.0003658576152546338
+        },
+        {
+          "j": 15,
+          "uniformly_chosen_edge_odd_probability": 0.06666666666666665,
+          "no_click_then_one_through_eleven_then_tail": [
+            10338,
+            61988,
+            187311,
+            374524,
+            562107,
+            673318,
+            672395,
+            577340,
+            434109,
+            288592,
+            173342,
+            94515,
+            84425
+          ],
+          "fraction_among_all_retained": 0.000338122298096049
+        }
+      ],
+      "kinetic_gaps_from_zero_click_odds_lower_estimate_upper": {
+        "-2": [
+          0.08597785181010052,
+          0.08653551017945121,
+          0.08709562559601153
+        ],
+        "-1": [
+          0.021656786587064703,
+          0.021872193537951168,
+          0.022088634651917897
+        ],
+        "1": [
+          0.021653749304956112,
+          0.02186913683104715,
+          0.022085558436101903
+        ],
+        "2": [
+          0.08587959437354614,
+          0.08643677907818512,
+          0.08699641890479633
+        ]
+      },
+      "nearest_mass_lower_estimate_upper": [
+        0.9929985220529665,
+        1.0028252016855734,
+        1.012799946845436
+      ],
+      "five_point_mass_lower_estimate_upper": [
+        0.9840152028560389,
+        0.999031873396197,
+        1.0144588764174989
+      ],
+      "independent_edge_meter_five_point_mass_lower_estimate_upper": [
+        0.8950425045045826,
+        0.9909447225551221,
+        1.109643109586784
+      ]
+    }
+  ]
+}

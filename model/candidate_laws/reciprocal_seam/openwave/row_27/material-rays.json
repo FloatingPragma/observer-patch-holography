@@ -1,0 +1,149 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 1,
+  "seed": 2026120113,
+  "applied_source_seams": [
+    [
+      0,
+      16
+    ],
+    [
+      1,
+      25
+    ]
+  ],
+  "registered_entropy_reader": 13,
+  "observer_13_source_words": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "paired_minus_fair_joint_entropy_nats": -0.1308120359411371,
+  "material_kernel_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "inputs_sha256": {
+    "boundary-survey-records.npz": "81b4fd71fe848f60c6c093c2c1a1e569bb08cec6e8d54d75f4b9d56f7259eaae",
+    "exterior-source-observations.npz": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d"
+  },
+  "corroborated_readings_sha256": "db516b4e4f2f0273c53f059a256024109a897e78556b691d5009bed8450deec5",
+  "physical_rays": [
+    [
+      5,
+      7
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      23,
+      20
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      43,
+      40
+    ],
+    [
+      46,
+      47
+    ],
+    [
+      52,
+      55
+    ],
+    [
+      58,
+      59
+    ],
+    [
+      60,
+      63
+    ],
+    [
+      67,
+      64
+    ],
+    [
+      69,
+      71
+    ],
+    [
+      74,
+      75
+    ],
+    [
+      76,
+      79
+    ]
+  ],
+  "new_native_sphere_acquisitions": 15072,
+  "settings_per_ray_per_arm": 3768,
+  "four_arm_ray_settings": 48984,
+  "four_arm_ray_settings_with_a_changed_word": 0,
+  "minimum_receipt_distance_to_prepared_seams": 2,
+  "minimum_receipt_distance_to_independent_formation_witness_66": 1,
+  "staging_control_differences_from_idle": 1480,
+  "signed_pulse_controls": {
+    "pairs": 3744,
+    "changed": 198
+  },
+  "order_reversal_controls": {
+    "pairs": 20592,
+    "changed": 201
+  },
+  "distinct_incoming_recorded_ray_counts_per_receiver": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "single_site_and_relocation_archived_comparison": {
+    "single_source": {
+      "eligible_initial_single_senders": 4424,
+      "accepted_only_in_one_arm": 12,
+      "matched_transmissions": 1017,
+      "changed_source_or_receiver_mouth_chart_or_comparison_setting": 0,
+      "changed_corroborated_detector_word": 0,
+      "independent_ray_adjacent_to_a_switched_site": 47,
+      "changed_word_next_to_switched_site": 0,
+      "arrived_at_a_switched_site": 8,
+      "changed_word_at_switched_site": 0
+    },
+    "fixed_total_relocation": {
+      "eligible_initial_single_senders": 4377,
+      "accepted_only_in_one_arm": 20,
+      "matched_transmissions": 1003,
+      "changed_source_or_receiver_mouth_chart_or_comparison_setting": 0,
+      "changed_corroborated_detector_word": 0,
+      "independent_ray_adjacent_to_a_switched_site": 101,
+      "changed_word_next_to_switched_site": 0,
+      "arrived_at_a_switched_site": 15,
+      "changed_word_at_switched_site": 0
+    }
+  }
+}

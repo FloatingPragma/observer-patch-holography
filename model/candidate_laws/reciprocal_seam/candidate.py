@@ -1,4 +1,4 @@
-"""Register the Reciprocal Seam observer protocol and its versioned replays."""
+"""Register the Reciprocal Seam observer protocol."""
 
 from model.executable_model.carrier import CELL_SEAMS
 
@@ -8,7 +8,7 @@ from .evidence import JOINT, PREMISES
 NAME = 'reciprocal_seam'
 TITLE = 'Reciprocal Seam'
 ROLE = 'main'
-SUMMARY = ('Reciprocal Seam v3 retains the coupled native measurements and lets each observer '
+SUMMARY = ('Reciprocal Seam retains the coupled native measurements and lets each observer '
            'complete a versioned history from mutually enrolled neighbors’ prior readings.')
 LABELLING = CELL_SEAMS
 BOOKED_PROTOCOL = True
@@ -49,17 +49,11 @@ PARAMETERS = {
                  'append unseen readings from the previous local versions on enrolled gateways, '
                  'select the lowest native slot for a duplicate, and seal after one empty update',
         'provenance': 'designed',
-        'quantity': 'v3 classical observer journal rule',
+        'quantity': 'classical observer journal rule',
     },
 }
 
 
 def run(argv=None):
-    from argparse import ArgumentParser
-    from . import coupled, replay
-    from .v3 import runner
-
-    p = ArgumentParser(add_help=False)
-    p.add_argument('--version', choices=('v1', 'v2', 'v3'), default='v3')
-    args, rest = p.parse_known_args(argv)
-    return {'v1': replay.main, 'v2': coupled.main, 'v3': runner.main}[args.version](rest)
+    from . import runner
+    return runner.main(argv)

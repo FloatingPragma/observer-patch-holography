@@ -15,7 +15,7 @@ Any positive finite horizon area A_H therefore requires A(2T) < 4 A(T). A simple
 | Level 202 central observer | 1,523,685 | 6,107,011 | +12,271 | 7 of 7 |
 | Level 13 observer 0 | 1,270,389 | 5,090,142 | +8,586 | 6 of 7 |
 
-This specific area and clock assignment fails on both carriers. The result concerns accumulated origin reports. The proper area of a diamond requires measurements of its cross section, and a duration ratio requires the central observer's physical clock. Neither is reported by this first-arrival instrument. A level 13 material clock control did acquire a separate appointment, while observer 0 had zero paired clock samples at the journal updates. [Double-duration theorem and inverse](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L270) · [Clock audit](../../v3/runs/level13-observer0.json)
+This specific area and clock assignment fails on both carriers. The result concerns accumulated origin reports. The proper area of a diamond requires measurements of its cross section, and a duration ratio requires the central observer's physical clock. Neither is reported by this first-arrival instrument. A level 13 material clock control did acquire a separate appointment, while observer 0 had zero paired clock samples at the journal updates. [Double-duration theorem and inverse](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L270) · [Clock audit](../../runs/level13-observer0.json)
 
 ## What one receiver's incoming times leave free
 

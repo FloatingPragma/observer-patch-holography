@@ -1,0 +1,2155 @@
+{
+  "board": "l202",
+  "footprint": 4293383343,
+  "route_ports": 24,
+  "forming_mouths": [
+    {
+      "station": 1431127786,
+      "port": 0,
+      "slot": 0
+    },
+    {
+      "station": 1431127797,
+      "port": 3,
+      "slot": 2
+    }
+  ],
+  "detectors_A_B": [
+    {
+      "station": 1431127805,
+      "port": 8,
+      "slot": 0
+    },
+    {
+      "station": 1431127802,
+      "port": 3,
+      "slot": 0
+    }
+  ],
+  "timed_arc_material_links": 4,
+  "protocol": "Start from a re-prepared original facing singlet. An upper partner herald selects a single lower at the source. Split that conserved stock along the held cycle and then release. A and B independently timestamp the first upward passage of the local occupation above 1/24 on fresh matching releases. Separate Ramsey quadratures read the packet mean energy. No current reading enters the estimate.",
+  "distance_unit": "One material port-link on the registered cycle; there are four links between the apertures. The timed movement is an ensemble density pattern, not a same-trial trajectory or a physical continuum distance.",
+  "simulated_conditional_preparations_per_bank": 2097152,
+  "acquired_banks": 213,
+  "simultaneous_coverage": "At least 99% over all timing and clock banks, including adaptively placed times, by the stated fixed maximum number of banks. Timings use exact binomial bounds; energy uses a bounded-means interval for each signed quadrature.",
+  "signal_speed_control": {
+    "modes": [
+      1,
+      2
+    ],
+    "crossing_times_A_B": [
+      [
+        2.375,
+        2.625
+      ],
+      [
+        7.375,
+        7.625
+      ]
+    ],
+    "speed_links_per_exposure": [
+      0.761904,
+      0.842106
+    ],
+    "mean_exchange_clock_interval": [
+      0.310131,
+      0.31762
+    ],
+    "position_banks_A_B": [
+      [
+        {
+          "time": 0,
+          "hits": 43647,
+          "side": "below"
+        },
+        {
+          "time": 1,
+          "hits": 60301,
+          "side": "below"
+        },
+        {
+          "time": 2,
+          "hits": 78141,
+          "side": "below"
+        },
+        {
+          "time": 2.0625,
+          "hits": 79212,
+          "side": "below"
+        },
+        {
+          "time": 2.125,
+          "hits": 80301,
+          "side": "below"
+        },
+        {
+          "time": 2.1875,
+          "hits": 81344,
+          "side": "below"
+        },
+        {
+          "time": 2.25,
+          "hits": 82432,
+          "side": "below"
+        },
+        {
+          "time": 2.3125,
+          "hits": 83749,
+          "side": "below"
+        },
+        {
+          "time": 2.375,
+          "hits": 84589,
+          "side": "below"
+        },
+        {
+          "time": 2.4375,
+          "hits": 86171,
+          "side": "unresolved"
+        },
+        {
+          "time": 2.5,
+          "hits": 87227,
+          "side": "unresolved"
+        },
+        {
+          "time": 2.5625,
+          "hits": 87995,
+          "side": "unresolved"
+        },
+        {
+          "time": 2.625,
+          "hits": 89494,
+          "side": "above"
+        },
+        {
+          "time": 2.6875,
+          "hits": 91145,
+          "side": "above"
+        },
+        {
+          "time": 2.75,
+          "hits": 92238,
+          "side": "above"
+        },
+        {
+          "time": 2.8125,
+          "hits": 92746,
+          "side": "above"
+        },
+        {
+          "time": 2.875,
+          "hits": 94012,
+          "side": "above"
+        },
+        {
+          "time": 2.9375,
+          "hits": 95072,
+          "side": "above"
+        },
+        {
+          "time": 3,
+          "hits": 96385,
+          "side": "above"
+        }
+      ],
+      [
+        {
+          "time": 0,
+          "hits": 0,
+          "side": "below"
+        },
+        {
+          "time": 1,
+          "hits": 1833,
+          "side": "below"
+        },
+        {
+          "time": 2,
+          "hits": 7703,
+          "side": "below"
+        },
+        {
+          "time": 3,
+          "hits": 16475,
+          "side": "below"
+        },
+        {
+          "time": 4,
+          "hits": 28875,
+          "side": "below"
+        },
+        {
+          "time": 5,
+          "hits": 43527,
+          "side": "below"
+        },
+        {
+          "time": 6,
+          "hits": 60506,
+          "side": "below"
+        },
+        {
+          "time": 7,
+          "hits": 78388,
+          "side": "below"
+        },
+        {
+          "time": 7.0625,
+          "hits": 79318,
+          "side": "below"
+        },
+        {
+          "time": 7.125,
+          "hits": 80498,
+          "side": "below"
+        },
+        {
+          "time": 7.1875,
+          "hits": 81647,
+          "side": "below"
+        },
+        {
+          "time": 7.25,
+          "hits": 82410,
+          "side": "below"
+        },
+        {
+          "time": 7.3125,
+          "hits": 84574,
+          "side": "below"
+        },
+        {
+          "time": 7.375,
+          "hits": 85142,
+          "side": "below"
+        },
+        {
+          "time": 7.4375,
+          "hits": 86201,
+          "side": "unresolved"
+        },
+        {
+          "time": 7.5,
+          "hits": 87610,
+          "side": "unresolved"
+        },
+        {
+          "time": 7.5625,
+          "hits": 88430,
+          "side": "unresolved"
+        },
+        {
+          "time": 7.625,
+          "hits": 89369,
+          "side": "above"
+        },
+        {
+          "time": 7.6875,
+          "hits": 90803,
+          "side": "above"
+        },
+        {
+          "time": 7.75,
+          "hits": 91826,
+          "side": "above"
+        },
+        {
+          "time": 7.8125,
+          "hits": 92926,
+          "side": "above"
+        },
+        {
+          "time": 7.875,
+          "hits": 94395,
+          "side": "above"
+        },
+        {
+          "time": 7.9375,
+          "hits": 95260,
+          "side": "above"
+        },
+        {
+          "time": 8,
+          "hits": 97092,
+          "side": "above"
+        }
+      ]
+    ],
+    "clock_banks": [
+      {
+        "time": 0.5,
+        "real_imag_hits": [
+          2082712,
+          884759
+        ]
+      },
+      {
+        "time": 1.25,
+        "real_imag_hits": [
+          2009325,
+          651020
+        ]
+      }
+    ]
+  },
+  "assumed_signal_identification": "The timed massless reference tests the proposed calibration for this apparatus. The ordering reversal also excludes any other common positive calibration of pattern speed as timelike speed.",
+  "exchange_releases": [
+    {
+      "modes": [
+        1,
+        2
+      ],
+      "crossing_times_A_B": [
+        [
+          5.0625,
+          5.4375
+        ],
+        [
+          15.5625,
+          15.875
+        ]
+      ],
+      "speed_links_per_exposure": [
+        0.369942,
+        0.395062
+      ],
+      "mean_exchange_clock_interval": [
+        0.079693,
+        0.087134
+      ],
+      "position_banks_A_B": [
+        [
+          {
+            "time": 0,
+            "hits": 43680,
+            "side": "below"
+          },
+          {
+            "time": 1,
+            "hits": 51395,
+            "side": "below"
+          },
+          {
+            "time": 2,
+            "hits": 59408,
+            "side": "below"
+          },
+          {
+            "time": 3,
+            "hits": 67977,
+            "side": "below"
+          },
+          {
+            "time": 4,
+            "hits": 76014,
+            "side": "below"
+          },
+          {
+            "time": 5,
+            "hits": 85099,
+            "side": "below"
+          },
+          {
+            "time": 5.0625,
+            "hits": 85839,
+            "side": "below"
+          },
+          {
+            "time": 5.125,
+            "hits": 86549,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.1875,
+            "hits": 86988,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.25,
+            "hits": 87454,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.3125,
+            "hits": 87856,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.375,
+            "hits": 88602,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.4375,
+            "hits": 89375,
+            "side": "above"
+          },
+          {
+            "time": 5.5,
+            "hits": 89032,
+            "side": "above"
+          },
+          {
+            "time": 5.5625,
+            "hits": 90387,
+            "side": "above"
+          },
+          {
+            "time": 5.625,
+            "hits": 91241,
+            "side": "above"
+          },
+          {
+            "time": 5.6875,
+            "hits": 90950,
+            "side": "above"
+          },
+          {
+            "time": 5.75,
+            "hits": 91590,
+            "side": "above"
+          },
+          {
+            "time": 5.8125,
+            "hits": 92173,
+            "side": "above"
+          },
+          {
+            "time": 5.875,
+            "hits": 93132,
+            "side": "above"
+          },
+          {
+            "time": 5.9375,
+            "hits": 93811,
+            "side": "above"
+          },
+          {
+            "time": 6,
+            "hits": 93934,
+            "side": "above"
+          }
+        ],
+        [
+          {
+            "time": 0,
+            "hits": 0,
+            "side": "below"
+          },
+          {
+            "time": 1,
+            "hits": 447,
+            "side": "below"
+          },
+          {
+            "time": 2,
+            "hits": 1752,
+            "side": "below"
+          },
+          {
+            "time": 3,
+            "hits": 3956,
+            "side": "below"
+          },
+          {
+            "time": 4,
+            "hits": 6859,
+            "side": "below"
+          },
+          {
+            "time": 5,
+            "hits": 10802,
+            "side": "below"
+          },
+          {
+            "time": 6,
+            "hits": 15165,
+            "side": "below"
+          },
+          {
+            "time": 7,
+            "hits": 20190,
+            "side": "below"
+          },
+          {
+            "time": 8,
+            "hits": 26474,
+            "side": "below"
+          },
+          {
+            "time": 9,
+            "hits": 33042,
+            "side": "below"
+          },
+          {
+            "time": 10,
+            "hits": 39657,
+            "side": "below"
+          },
+          {
+            "time": 11,
+            "hits": 47844,
+            "side": "below"
+          },
+          {
+            "time": 12,
+            "hits": 55961,
+            "side": "below"
+          },
+          {
+            "time": 13,
+            "hits": 63638,
+            "side": "below"
+          },
+          {
+            "time": 14,
+            "hits": 72771,
+            "side": "below"
+          },
+          {
+            "time": 15,
+            "hits": 81381,
+            "side": "below"
+          },
+          {
+            "time": 15.0625,
+            "hits": 81838,
+            "side": "below"
+          },
+          {
+            "time": 15.125,
+            "hits": 82060,
+            "side": "below"
+          },
+          {
+            "time": 15.1875,
+            "hits": 82872,
+            "side": "below"
+          },
+          {
+            "time": 15.25,
+            "hits": 83512,
+            "side": "below"
+          },
+          {
+            "time": 15.3125,
+            "hits": 83605,
+            "side": "below"
+          },
+          {
+            "time": 15.375,
+            "hits": 84987,
+            "side": "below"
+          },
+          {
+            "time": 15.4375,
+            "hits": 84889,
+            "side": "below"
+          },
+          {
+            "time": 15.5,
+            "hits": 85108,
+            "side": "below"
+          },
+          {
+            "time": 15.5625,
+            "hits": 86096,
+            "side": "below"
+          },
+          {
+            "time": 15.625,
+            "hits": 86413,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.6875,
+            "hits": 86817,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.75,
+            "hits": 87462,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.8125,
+            "hits": 88164,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.875,
+            "hits": 88846,
+            "side": "above"
+          },
+          {
+            "time": 15.9375,
+            "hits": 88862,
+            "side": "above"
+          },
+          {
+            "time": 16,
+            "hits": 89964,
+            "side": "above"
+          }
+        ]
+      ],
+      "clock_banks": [
+        {
+          "time": 0.5,
+          "real_imag_hits": [
+            2095882,
+            1004235
+          ]
+        },
+        {
+          "time": 1.25,
+          "real_imag_hits": [
+            2089374,
+            939660
+          ]
+        }
+      ]
+    },
+    {
+      "modes": [
+        2,
+        3
+      ],
+      "crossing_times_A_B": [
+        [
+          3.1875,
+          3.4375
+        ],
+        [
+          9.75,
+          10
+        ]
+      ],
+      "speed_links_per_exposure": [
+        0.587155,
+        0.633664
+      ],
+      "mean_exchange_clock_interval": [
+        0.209476,
+        0.216938
+      ],
+      "position_banks_A_B": [
+        [
+          {
+            "time": 0,
+            "hits": 43946,
+            "side": "below"
+          },
+          {
+            "time": 1,
+            "hits": 56795,
+            "side": "below"
+          },
+          {
+            "time": 2,
+            "hits": 69368,
+            "side": "below"
+          },
+          {
+            "time": 3,
+            "hits": 83211,
+            "side": "below"
+          },
+          {
+            "time": 3.0625,
+            "hits": 84253,
+            "side": "below"
+          },
+          {
+            "time": 3.125,
+            "hits": 84624,
+            "side": "below"
+          },
+          {
+            "time": 3.1875,
+            "hits": 85152,
+            "side": "below"
+          },
+          {
+            "time": 3.25,
+            "hits": 86796,
+            "side": "unresolved"
+          },
+          {
+            "time": 3.3125,
+            "hits": 87362,
+            "side": "unresolved"
+          },
+          {
+            "time": 3.375,
+            "hits": 88233,
+            "side": "unresolved"
+          },
+          {
+            "time": 3.4375,
+            "hits": 89073,
+            "side": "above"
+          },
+          {
+            "time": 3.5,
+            "hits": 90023,
+            "side": "above"
+          },
+          {
+            "time": 3.5625,
+            "hits": 90932,
+            "side": "above"
+          },
+          {
+            "time": 3.625,
+            "hits": 92074,
+            "side": "above"
+          },
+          {
+            "time": 3.6875,
+            "hits": 93061,
+            "side": "above"
+          },
+          {
+            "time": 3.75,
+            "hits": 94002,
+            "side": "above"
+          },
+          {
+            "time": 3.8125,
+            "hits": 94530,
+            "side": "above"
+          },
+          {
+            "time": 3.875,
+            "hits": 95045,
+            "side": "above"
+          },
+          {
+            "time": 3.9375,
+            "hits": 95850,
+            "side": "above"
+          },
+          {
+            "time": 4,
+            "hits": 96950,
+            "side": "above"
+          }
+        ],
+        [
+          {
+            "time": 0,
+            "hits": 0,
+            "side": "below"
+          },
+          {
+            "time": 1,
+            "hits": 1054,
+            "side": "below"
+          },
+          {
+            "time": 2,
+            "hits": 4342,
+            "side": "below"
+          },
+          {
+            "time": 3,
+            "hits": 9688,
+            "side": "below"
+          },
+          {
+            "time": 4,
+            "hits": 17141,
+            "side": "below"
+          },
+          {
+            "time": 5,
+            "hits": 26146,
+            "side": "below"
+          },
+          {
+            "time": 6,
+            "hits": 36932,
+            "side": "below"
+          },
+          {
+            "time": 7,
+            "hits": 48634,
+            "side": "below"
+          },
+          {
+            "time": 8,
+            "hits": 61903,
+            "side": "below"
+          },
+          {
+            "time": 9,
+            "hits": 74609,
+            "side": "below"
+          },
+          {
+            "time": 9.0625,
+            "hits": 75691,
+            "side": "below"
+          },
+          {
+            "time": 9.125,
+            "hits": 77030,
+            "side": "below"
+          },
+          {
+            "time": 9.1875,
+            "hits": 77700,
+            "side": "below"
+          },
+          {
+            "time": 9.25,
+            "hits": 78679,
+            "side": "below"
+          },
+          {
+            "time": 9.3125,
+            "hits": 79648,
+            "side": "below"
+          },
+          {
+            "time": 9.375,
+            "hits": 80656,
+            "side": "below"
+          },
+          {
+            "time": 9.4375,
+            "hits": 81352,
+            "side": "below"
+          },
+          {
+            "time": 9.5,
+            "hits": 82324,
+            "side": "below"
+          },
+          {
+            "time": 9.5625,
+            "hits": 83402,
+            "side": "below"
+          },
+          {
+            "time": 9.625,
+            "hits": 83726,
+            "side": "below"
+          },
+          {
+            "time": 9.6875,
+            "hits": 84412,
+            "side": "below"
+          },
+          {
+            "time": 9.75,
+            "hits": 85856,
+            "side": "below"
+          },
+          {
+            "time": 9.8125,
+            "hits": 86493,
+            "side": "unresolved"
+          },
+          {
+            "time": 9.875,
+            "hits": 87737,
+            "side": "unresolved"
+          },
+          {
+            "time": 9.9375,
+            "hits": 87725,
+            "side": "unresolved"
+          },
+          {
+            "time": 10,
+            "hits": 88906,
+            "side": "above"
+          }
+        ]
+      ],
+      "clock_banks": [
+        {
+          "time": 0.5,
+          "real_imag_hits": [
+            2090168,
+            936839
+          ]
+        },
+        {
+          "time": 1.25,
+          "real_imag_hits": [
+            2055187,
+            773768
+          ]
+        }
+      ]
+    },
+    {
+      "modes": [
+        10,
+        11
+      ],
+      "crossing_times_A_B": [
+        [
+          5.0625,
+          5.4375
+        ],
+        [
+          15.5625,
+          15.875
+        ]
+      ],
+      "speed_links_per_exposure": [
+        0.369942,
+        0.395062
+      ],
+      "mean_exchange_clock_interval": [
+        1.911879,
+        1.919318
+      ],
+      "position_banks_A_B": [
+        [
+          {
+            "time": 0,
+            "hits": 43742,
+            "side": "below"
+          },
+          {
+            "time": 1,
+            "hits": 51754,
+            "side": "below"
+          },
+          {
+            "time": 2,
+            "hits": 59209,
+            "side": "below"
+          },
+          {
+            "time": 3,
+            "hits": 68530,
+            "side": "below"
+          },
+          {
+            "time": 4,
+            "hits": 76609,
+            "side": "below"
+          },
+          {
+            "time": 5,
+            "hits": 85395,
+            "side": "below"
+          },
+          {
+            "time": 5.0625,
+            "hits": 86119,
+            "side": "below"
+          },
+          {
+            "time": 5.125,
+            "hits": 86462,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.1875,
+            "hits": 86528,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.25,
+            "hits": 87602,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.3125,
+            "hits": 88114,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.375,
+            "hits": 88120,
+            "side": "unresolved"
+          },
+          {
+            "time": 5.4375,
+            "hits": 89062,
+            "side": "above"
+          },
+          {
+            "time": 5.5,
+            "hits": 89030,
+            "side": "above"
+          },
+          {
+            "time": 5.5625,
+            "hits": 89818,
+            "side": "above"
+          },
+          {
+            "time": 5.625,
+            "hits": 90592,
+            "side": "above"
+          },
+          {
+            "time": 5.6875,
+            "hits": 91214,
+            "side": "above"
+          },
+          {
+            "time": 5.75,
+            "hits": 92163,
+            "side": "above"
+          },
+          {
+            "time": 5.8125,
+            "hits": 92147,
+            "side": "above"
+          },
+          {
+            "time": 5.875,
+            "hits": 93167,
+            "side": "above"
+          },
+          {
+            "time": 5.9375,
+            "hits": 93529,
+            "side": "above"
+          },
+          {
+            "time": 6,
+            "hits": 93979,
+            "side": "above"
+          }
+        ],
+        [
+          {
+            "time": 0,
+            "hits": 0,
+            "side": "below"
+          },
+          {
+            "time": 1,
+            "hits": 436,
+            "side": "below"
+          },
+          {
+            "time": 2,
+            "hits": 1705,
+            "side": "below"
+          },
+          {
+            "time": 3,
+            "hits": 3996,
+            "side": "below"
+          },
+          {
+            "time": 4,
+            "hits": 6853,
+            "side": "below"
+          },
+          {
+            "time": 5,
+            "hits": 10670,
+            "side": "below"
+          },
+          {
+            "time": 6,
+            "hits": 15281,
+            "side": "below"
+          },
+          {
+            "time": 7,
+            "hits": 20637,
+            "side": "below"
+          },
+          {
+            "time": 8,
+            "hits": 26435,
+            "side": "below"
+          },
+          {
+            "time": 9,
+            "hits": 32858,
+            "side": "below"
+          },
+          {
+            "time": 10,
+            "hits": 40330,
+            "side": "below"
+          },
+          {
+            "time": 11,
+            "hits": 47480,
+            "side": "below"
+          },
+          {
+            "time": 12,
+            "hits": 55579,
+            "side": "below"
+          },
+          {
+            "time": 13,
+            "hits": 63700,
+            "side": "below"
+          },
+          {
+            "time": 14,
+            "hits": 72306,
+            "side": "below"
+          },
+          {
+            "time": 15,
+            "hits": 81337,
+            "side": "below"
+          },
+          {
+            "time": 15.0625,
+            "hits": 81924,
+            "side": "below"
+          },
+          {
+            "time": 15.125,
+            "hits": 81756,
+            "side": "below"
+          },
+          {
+            "time": 15.1875,
+            "hits": 81932,
+            "side": "below"
+          },
+          {
+            "time": 15.25,
+            "hits": 83565,
+            "side": "below"
+          },
+          {
+            "time": 15.3125,
+            "hits": 83895,
+            "side": "below"
+          },
+          {
+            "time": 15.375,
+            "hits": 84722,
+            "side": "below"
+          },
+          {
+            "time": 15.4375,
+            "hits": 85200,
+            "side": "below"
+          },
+          {
+            "time": 15.5,
+            "hits": 85153,
+            "side": "below"
+          },
+          {
+            "time": 15.5625,
+            "hits": 85950,
+            "side": "below"
+          },
+          {
+            "time": 15.625,
+            "hits": 86546,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.6875,
+            "hits": 87171,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.75,
+            "hits": 87749,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.8125,
+            "hits": 88114,
+            "side": "unresolved"
+          },
+          {
+            "time": 15.875,
+            "hits": 88617,
+            "side": "above"
+          },
+          {
+            "time": 15.9375,
+            "hits": 88685,
+            "side": "above"
+          },
+          {
+            "time": 16,
+            "hits": 89743,
+            "side": "above"
+          }
+        ]
+      ],
+      "clock_banks": [
+        {
+          "time": 0.5,
+          "real_imag_hits": [
+            1651504,
+            191150
+          ]
+        },
+        {
+          "time": 1.25,
+          "real_imag_hits": [
+            280608,
+            337296
+          ]
+        }
+      ]
+    }
+  ],
+  "exact_position_timing_control": {
+    "preparations": [
+      [
+        1,
+        2
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "spectral_reflection_for_each_mode": "j -> 12-j (mod 24)",
+    "exact_integer_generator_identity": "S (2H) S = 4I - 2H, S alternating on the two sublattices",
+    "propagation_identity": "U(t) S conjugate(psi) = exp(-2 i t) S conjugate(U(t) psi)",
+    "joint_positions": "Every real diagonal position projector commutes with S and conjugation. Inserting any sequence of such readouts preserves the reflected relation between unnormalised outcome branches. Every joint position record therefore has identical probability.",
+    "independently_checked_three_readout_branches": 8,
+    "clock_relation": "The two mean exchange energies sum to 2. They are different on these preparations."
+  },
+  "trial_rest_energy_from_first_two": [
+    0.17787,
+    0.608538
+  ],
+  "predicted_third_energy_increment_over_second": [
+    -0.418565,
+    -0.040115
+  ],
+  "measured_third_energy_increment_over_second": [
+    1.694941,
+    1.709841
+  ],
+  "measured_third_speed_increment_over_second": [
+    -0.263722,
+    -0.192094
+  ],
+  "massive_timing_control": {
+    "scope": "Separate commissioned Dirac spinor; both local position probabilities include its two components. The mass and mode labels are hidden from the timing and clock inversion.",
+    "validation_banks_including_common_signal_control": 210,
+    "coverage": "Separate simultaneous 99% register family including the signal-speed control.",
+    "assigned_mass_checked_after_fit": 1.3,
+    "two_speed_fit": [
+      0.845121,
+      2.044603
+    ],
+    "reserved_predicted_energy_increment": [
+      0.113199,
+      2.437703
+    ],
+    "reserved_observed_energy_increment": [
+      0.631645,
+      0.646576
+    ],
+    "arms": [
+      {
+        "modes": [
+          2,
+          3
+        ],
+        "position_banks_A_B": [
+          [
+            {
+              "time": 0,
+              "hits": 44415,
+              "side": "below"
+            },
+            {
+              "time": 1,
+              "hits": 49779,
+              "side": "below"
+            },
+            {
+              "time": 2,
+              "hits": 56031,
+              "side": "below"
+            },
+            {
+              "time": 3,
+              "hits": 62349,
+              "side": "below"
+            },
+            {
+              "time": 4,
+              "hits": 68514,
+              "side": "below"
+            },
+            {
+              "time": 5,
+              "hits": 75661,
+              "side": "below"
+            },
+            {
+              "time": 6,
+              "hits": 82260,
+              "side": "below"
+            },
+            {
+              "time": 6.0625,
+              "hits": 83006,
+              "side": "below"
+            },
+            {
+              "time": 6.125,
+              "hits": 83393,
+              "side": "below"
+            },
+            {
+              "time": 6.1875,
+              "hits": 83802,
+              "side": "below"
+            },
+            {
+              "time": 6.25,
+              "hits": 84392,
+              "side": "below"
+            },
+            {
+              "time": 6.3125,
+              "hits": 84107,
+              "side": "below"
+            },
+            {
+              "time": 6.375,
+              "hits": 84770,
+              "side": "below"
+            },
+            {
+              "time": 6.4375,
+              "hits": 85412,
+              "side": "below"
+            },
+            {
+              "time": 6.5,
+              "hits": 86245,
+              "side": "unresolved"
+            },
+            {
+              "time": 6.5625,
+              "hits": 86041,
+              "side": "below"
+            },
+            {
+              "time": 6.625,
+              "hits": 86710,
+              "side": "unresolved"
+            },
+            {
+              "time": 6.6875,
+              "hits": 87378,
+              "side": "unresolved"
+            },
+            {
+              "time": 6.75,
+              "hits": 87522,
+              "side": "unresolved"
+            },
+            {
+              "time": 6.8125,
+              "hits": 88517,
+              "side": "unresolved"
+            },
+            {
+              "time": 6.875,
+              "hits": 88609,
+              "side": "above"
+            },
+            {
+              "time": 6.9375,
+              "hits": 89150,
+              "side": "above"
+            },
+            {
+              "time": 7,
+              "hits": 89588,
+              "side": "above"
+            }
+          ],
+          [
+            {
+              "time": 0,
+              "hits": 231,
+              "side": "below"
+            },
+            {
+              "time": 1,
+              "hits": 464,
+              "side": "below"
+            },
+            {
+              "time": 2,
+              "hits": 1268,
+              "side": "below"
+            },
+            {
+              "time": 3,
+              "hits": 2576,
+              "side": "below"
+            },
+            {
+              "time": 4,
+              "hits": 4440,
+              "side": "below"
+            },
+            {
+              "time": 5,
+              "hits": 6819,
+              "side": "below"
+            },
+            {
+              "time": 6,
+              "hits": 9532,
+              "side": "below"
+            },
+            {
+              "time": 7,
+              "hits": 12988,
+              "side": "below"
+            },
+            {
+              "time": 8,
+              "hits": 16991,
+              "side": "below"
+            },
+            {
+              "time": 9,
+              "hits": 20885,
+              "side": "below"
+            },
+            {
+              "time": 10,
+              "hits": 25365,
+              "side": "below"
+            },
+            {
+              "time": 11,
+              "hits": 30495,
+              "side": "below"
+            },
+            {
+              "time": 12,
+              "hits": 35712,
+              "side": "below"
+            },
+            {
+              "time": 13,
+              "hits": 41256,
+              "side": "below"
+            },
+            {
+              "time": 14,
+              "hits": 47414,
+              "side": "below"
+            },
+            {
+              "time": 15,
+              "hits": 53551,
+              "side": "below"
+            },
+            {
+              "time": 16,
+              "hits": 59926,
+              "side": "below"
+            },
+            {
+              "time": 17,
+              "hits": 66468,
+              "side": "below"
+            },
+            {
+              "time": 18,
+              "hits": 73199,
+              "side": "below"
+            },
+            {
+              "time": 19,
+              "hits": 80029,
+              "side": "below"
+            },
+            {
+              "time": 19.125,
+              "hits": 80389,
+              "side": "below"
+            },
+            {
+              "time": 19.25,
+              "hits": 81458,
+              "side": "below"
+            },
+            {
+              "time": 19.375,
+              "hits": 82237,
+              "side": "below"
+            },
+            {
+              "time": 19.5,
+              "hits": 83208,
+              "side": "below"
+            },
+            {
+              "time": 19.625,
+              "hits": 83912,
+              "side": "below"
+            },
+            {
+              "time": 19.75,
+              "hits": 84609,
+              "side": "below"
+            },
+            {
+              "time": 19.875,
+              "hits": 85369,
+              "side": "below"
+            },
+            {
+              "time": 20,
+              "hits": 86269,
+              "side": "unresolved"
+            },
+            {
+              "time": 20.125,
+              "hits": 87068,
+              "side": "unresolved"
+            },
+            {
+              "time": 20.25,
+              "hits": 88529,
+              "side": "unresolved"
+            },
+            {
+              "time": 20.375,
+              "hits": 89631,
+              "side": "above"
+            },
+            {
+              "time": 20.5,
+              "hits": 89782,
+              "side": "above"
+            },
+            {
+              "time": 20.625,
+              "hits": 90601,
+              "side": "above"
+            },
+            {
+              "time": 20.75,
+              "hits": 91747,
+              "side": "above"
+            },
+            {
+              "time": 20.875,
+              "hits": 92647,
+              "side": "above"
+            },
+            {
+              "time": 21,
+              "hits": 93145,
+              "side": "above"
+            }
+          ]
+        ],
+        "crossing_times_A_B": [
+          [
+            6.5625,
+            6.875
+          ],
+          [
+            19.875,
+            20.375
+          ]
+        ],
+        "clock_banks": [
+          {
+            "time": 0.5,
+            "real_imag_hits": [
+              1848779,
+              370995
+            ]
+          },
+          {
+            "time": 1.25,
+            "real_imag_hits": [
+              855709,
+              19365
+            ]
+          }
+        ],
+        "speed": [
+          0.2895927601809955,
+          0.3076923076923077
+        ],
+        "energy": [
+          1.4011152800143938,
+          1.408550268717516
+        ]
+      },
+      {
+        "modes": [
+          5,
+          6
+        ],
+        "position_banks_A_B": [
+          [
+            {
+              "time": 0,
+              "hits": 43797,
+              "side": "below"
+            },
+            {
+              "time": 1,
+              "hits": 54348,
+              "side": "below"
+            },
+            {
+              "time": 2,
+              "hits": 66271,
+              "side": "below"
+            },
+            {
+              "time": 3,
+              "hits": 77366,
+              "side": "below"
+            },
+            {
+              "time": 3.0625,
+              "hits": 78587,
+              "side": "below"
+            },
+            {
+              "time": 3.125,
+              "hits": 79725,
+              "side": "below"
+            },
+            {
+              "time": 3.1875,
+              "hits": 80427,
+              "side": "below"
+            },
+            {
+              "time": 3.25,
+              "hits": 80963,
+              "side": "below"
+            },
+            {
+              "time": 3.3125,
+              "hits": 81846,
+              "side": "below"
+            },
+            {
+              "time": 3.375,
+              "hits": 82387,
+              "side": "below"
+            },
+            {
+              "time": 3.4375,
+              "hits": 83057,
+              "side": "below"
+            },
+            {
+              "time": 3.5,
+              "hits": 84095,
+              "side": "below"
+            },
+            {
+              "time": 3.5625,
+              "hits": 84872,
+              "side": "below"
+            },
+            {
+              "time": 3.625,
+              "hits": 85700,
+              "side": "below"
+            },
+            {
+              "time": 3.6875,
+              "hits": 86471,
+              "side": "unresolved"
+            },
+            {
+              "time": 3.75,
+              "hits": 86866,
+              "side": "unresolved"
+            },
+            {
+              "time": 3.8125,
+              "hits": 87261,
+              "side": "unresolved"
+            },
+            {
+              "time": 3.875,
+              "hits": 88560,
+              "side": "unresolved"
+            },
+            {
+              "time": 3.9375,
+              "hits": 88886,
+              "side": "above"
+            },
+            {
+              "time": 4,
+              "hits": 89915,
+              "side": "above"
+            }
+          ],
+          [
+            {
+              "time": 0,
+              "hits": 86,
+              "side": "below"
+            },
+            {
+              "time": 1,
+              "hits": 928,
+              "side": "below"
+            },
+            {
+              "time": 2,
+              "hits": 3419,
+              "side": "below"
+            },
+            {
+              "time": 3,
+              "hits": 7558,
+              "side": "below"
+            },
+            {
+              "time": 4,
+              "hits": 13094,
+              "side": "below"
+            },
+            {
+              "time": 5,
+              "hits": 20391,
+              "side": "below"
+            },
+            {
+              "time": 6,
+              "hits": 28715,
+              "side": "below"
+            },
+            {
+              "time": 7,
+              "hits": 38204,
+              "side": "below"
+            },
+            {
+              "time": 8,
+              "hits": 48631,
+              "side": "below"
+            },
+            {
+              "time": 9,
+              "hits": 59650,
+              "side": "below"
+            },
+            {
+              "time": 10,
+              "hits": 70908,
+              "side": "below"
+            },
+            {
+              "time": 11,
+              "hits": 83517,
+              "side": "below"
+            },
+            {
+              "time": 11.0625,
+              "hits": 83950,
+              "side": "below"
+            },
+            {
+              "time": 11.125,
+              "hits": 85393,
+              "side": "below"
+            },
+            {
+              "time": 11.1875,
+              "hits": 85578,
+              "side": "below"
+            },
+            {
+              "time": 11.25,
+              "hits": 86358,
+              "side": "unresolved"
+            },
+            {
+              "time": 11.3125,
+              "hits": 88031,
+              "side": "unresolved"
+            },
+            {
+              "time": 11.375,
+              "hits": 87648,
+              "side": "unresolved"
+            },
+            {
+              "time": 11.4375,
+              "hits": 88981,
+              "side": "above"
+            },
+            {
+              "time": 11.5,
+              "hits": 90132,
+              "side": "above"
+            },
+            {
+              "time": 11.5625,
+              "hits": 90127,
+              "side": "above"
+            },
+            {
+              "time": 11.625,
+              "hits": 91366,
+              "side": "above"
+            },
+            {
+              "time": 11.6875,
+              "hits": 91994,
+              "side": "above"
+            },
+            {
+              "time": 11.75,
+              "hits": 92411,
+              "side": "above"
+            },
+            {
+              "time": 11.8125,
+              "hits": 93320,
+              "side": "above"
+            },
+            {
+              "time": 11.875,
+              "hits": 94448,
+              "side": "above"
+            },
+            {
+              "time": 11.9375,
+              "hits": 94459,
+              "side": "above"
+            },
+            {
+              "time": 12,
+              "hits": 95508,
+              "side": "above"
+            }
+          ]
+        ],
+        "crossing_times_A_B": [
+          [
+            3.625,
+            3.9375
+          ],
+          [
+            11.1875,
+            11.4375
+          ]
+        ],
+        "clock_banks": [
+          {
+            "time": 0.5,
+            "real_imag_hits": [
+              1724386,
+              247619
+            ]
+          },
+          {
+            "time": 1.25,
+            "real_imag_hits": [
+              458312,
+              188230
+            ]
+          }
+        ],
+        "speed": [
+          0.512,
+          0.5517241379310345
+        ],
+        "energy": [
+          1.7339627496659573,
+          1.741424552347656
+        ]
+      },
+      {
+        "modes": [
+          9,
+          10
+        ],
+        "position_banks_A_B": [
+          [
+            {
+              "time": 0,
+              "hits": 43329,
+              "side": "below"
+            },
+            {
+              "time": 1,
+              "hits": 57471,
+              "side": "below"
+            },
+            {
+              "time": 2,
+              "hits": 71890,
+              "side": "below"
+            },
+            {
+              "time": 2.125,
+              "hits": 74582,
+              "side": "below"
+            },
+            {
+              "time": 2.25,
+              "hits": 75917,
+              "side": "below"
+            },
+            {
+              "time": 2.375,
+              "hits": 78281,
+              "side": "below"
+            },
+            {
+              "time": 2.5,
+              "hits": 80217,
+              "side": "below"
+            },
+            {
+              "time": 2.625,
+              "hits": 82110,
+              "side": "below"
+            },
+            {
+              "time": 2.75,
+              "hits": 83981,
+              "side": "below"
+            },
+            {
+              "time": 2.875,
+              "hits": 84910,
+              "side": "below"
+            },
+            {
+              "time": 3,
+              "hits": 86711,
+              "side": "unresolved"
+            },
+            {
+              "time": 3.125,
+              "hits": 89184,
+              "side": "above"
+            },
+            {
+              "time": 3.25,
+              "hits": 91800,
+              "side": "above"
+            },
+            {
+              "time": 3.375,
+              "hits": 93541,
+              "side": "above"
+            },
+            {
+              "time": 3.5,
+              "hits": 94929,
+              "side": "above"
+            },
+            {
+              "time": 3.625,
+              "hits": 97159,
+              "side": "above"
+            },
+            {
+              "time": 3.75,
+              "hits": 98520,
+              "side": "above"
+            },
+            {
+              "time": 3.875,
+              "hits": 100921,
+              "side": "above"
+            },
+            {
+              "time": 4,
+              "hits": 102705,
+              "side": "above"
+            }
+          ],
+          [
+            {
+              "time": 0,
+              "hits": 35,
+              "side": "below"
+            },
+            {
+              "time": 1,
+              "hits": 1390,
+              "side": "below"
+            },
+            {
+              "time": 2,
+              "hits": 5473,
+              "side": "below"
+            },
+            {
+              "time": 3,
+              "hits": 11856,
+              "side": "below"
+            },
+            {
+              "time": 4,
+              "hits": 20643,
+              "side": "below"
+            },
+            {
+              "time": 5,
+              "hits": 31461,
+              "side": "below"
+            },
+            {
+              "time": 6,
+              "hits": 43727,
+              "side": "below"
+            },
+            {
+              "time": 7,
+              "hits": 57924,
+              "side": "below"
+            },
+            {
+              "time": 8,
+              "hits": 73177,
+              "side": "below"
+            },
+            {
+              "time": 8.125,
+              "hits": 74568,
+              "side": "below"
+            },
+            {
+              "time": 8.25,
+              "hits": 76706,
+              "side": "below"
+            },
+            {
+              "time": 8.375,
+              "hits": 78925,
+              "side": "below"
+            },
+            {
+              "time": 8.5,
+              "hits": 80140,
+              "side": "below"
+            },
+            {
+              "time": 8.625,
+              "hits": 82202,
+              "side": "below"
+            },
+            {
+              "time": 8.75,
+              "hits": 83763,
+              "side": "below"
+            },
+            {
+              "time": 8.875,
+              "hits": 85811,
+              "side": "below"
+            },
+            {
+              "time": 9,
+              "hits": 88651,
+              "side": "above"
+            },
+            {
+              "time": 9.125,
+              "hits": 90093,
+              "side": "above"
+            },
+            {
+              "time": 9.25,
+              "hits": 91655,
+              "side": "above"
+            },
+            {
+              "time": 9.375,
+              "hits": 93446,
+              "side": "above"
+            },
+            {
+              "time": 9.5,
+              "hits": 94991,
+              "side": "above"
+            },
+            {
+              "time": 9.625,
+              "hits": 97468,
+              "side": "above"
+            },
+            {
+              "time": 9.75,
+              "hits": 99448,
+              "side": "above"
+            },
+            {
+              "time": 9.875,
+              "hits": 101041,
+              "side": "above"
+            },
+            {
+              "time": 10,
+              "hits": 103969,
+              "side": "above"
+            }
+          ]
+        ],
+        "crossing_times_A_B": [
+          [
+            2.875,
+            3.125
+          ],
+          [
+            8.875,
+            9
+          ]
+        ],
+        "clock_banks": [
+          {
+            "time": 0.5,
+            "real_imag_hits": [
+              1439053,
+              76566
+            ]
+          },
+          {
+            "time": 1.25,
+            "real_imag_hits": [
+              21274,
+              871611
+            ]
+          }
+        ],
+        "speed": [
+          0.6530612244897959,
+          0.6956521739130435
+        ],
+        "energy": [
+          2.3730697273798818,
+          2.380538190642052
+        ]
+      }
+    ]
+  },
+  "result": "The held-out release falsifies the common rest-energy assignment for these packet means and pattern speeds. The original free excitation's rest energy is unmeasured."
+}

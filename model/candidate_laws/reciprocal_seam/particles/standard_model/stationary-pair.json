@@ -1,0 +1,2179 @@
+{
+  "scope": "Commissioned coherent release of the two weak stocks on the actual strict-birth ports, and an exact support test for the same exchange/contrast generator. The full native topological footprint and reconstructed inertial position are separate observables.",
+  "seed": 202612031007,
+  "prime": 1009,
+  "panels": [
+    {
+      "board": "l13",
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "support_checks": [
+        {
+          "region": [
+            0
+          ],
+          "stocks": 1,
+          "weak_sector": "symmetric",
+          "physical_ports": 12,
+          "configuration_dimension": 12,
+          "open_boundary_contacts": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              10,
+              2,
+              8
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            3,
+            6,
+            9,
+            10,
+            10
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        },
+        {
+          "region": [
+            0
+          ],
+          "stocks": 2,
+          "weak_sector": "singlet",
+          "physical_ports": 12,
+          "configuration_dimension": 66,
+          "open_boundary_contacts": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              10,
+              2,
+              8
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            30,
+            51,
+            66
+          ],
+          "full_rank_obstruction_to_exact_support": true
+        },
+        {
+          "region": [
+            0
+          ],
+          "stocks": 2,
+          "weak_sector": "symmetric",
+          "physical_ports": 12,
+          "configuration_dimension": 66,
+          "open_boundary_contacts": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              10,
+              2,
+              8
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            30,
+            54,
+            66
+          ],
+          "full_rank_obstruction_to_exact_support": true
+        },
+        {
+          "region": [
+            0,
+            3
+          ],
+          "stocks": 1,
+          "weak_sector": "symmetric",
+          "physical_ports": 24,
+          "configuration_dimension": 24,
+          "open_boundary_contacts": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              10,
+              2,
+              8
+            ],
+            [
+              14,
+              9,
+              1
+            ],
+            [
+              20,
+              8,
+              10
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            4,
+            8,
+            12,
+            14,
+            16,
+            18,
+            20,
+            20
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        },
+        {
+          "region": [
+            0,
+            3
+          ],
+          "stocks": 2,
+          "weak_sector": "singlet",
+          "physical_ports": 24,
+          "configuration_dimension": 276,
+          "open_boundary_contacts": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              10,
+              2,
+              8
+            ],
+            [
+              14,
+              9,
+              1
+            ],
+            [
+              20,
+              8,
+              10
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            86,
+            156,
+            218,
+            255,
+            267,
+            272,
+            272
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        },
+        {
+          "region": [
+            0,
+            3
+          ],
+          "stocks": 2,
+          "weak_sector": "symmetric",
+          "physical_ports": 24,
+          "configuration_dimension": 276,
+          "open_boundary_contacts": [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              10,
+              2,
+              8
+            ],
+            [
+              14,
+              9,
+              1
+            ],
+            [
+              20,
+              8,
+              10
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            86,
+            160,
+            224,
+            260,
+            267,
+            272,
+            272
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        }
+      ],
+      "receipts": {
+        "original_occupied_ports": [
+          3,
+          12
+        ],
+        "observation_cells": [
+          1002002,
+          1014049,
+          1002003,
+          1002014,
+          1014051,
+          1014060
+        ],
+        "terminal_detector_trials_per_exposure": 16777216,
+        "coherent_two_stock_weak_singlet": {
+          "open": [
+            {
+              "material_exposure": 0,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 1,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16776793,
+                423,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                2.0917648850444924e-05,
+                3.0079413571708975e-05
+              ]
+            },
+            {
+              "material_exposure": 2,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16773699,
+                3514,
+                3
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0001967739636436712,
+                0.00022305312449199665
+              ]
+            },
+            {
+              "material_exposure": 4,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16757075,
+                20124,
+                17
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0011693964945977038,
+                0.001232163637380697
+              ]
+            },
+            {
+              "material_exposure": 8,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16760598,
+                16529,
+                89
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0009622802227262937,
+                0.0010193058977535764
+              ]
+            }
+          ],
+          "closed": [
+            {
+              "material_exposure": 0,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 1,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 2,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 4,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 8,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            }
+          ]
+        }
+      },
+      "four_stationary_two_cell_modes": {
+        "exact_confined_basis_dimension": 4,
+        "confined_integer_columns": [
+          {
+            "ports": [
+              4,
+              16
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              17
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              18
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              19
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              21
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              22
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              16
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              17
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              5,
+              18
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              5,
+              19
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              21
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              5,
+              22
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              16
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              6,
+              17
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              18
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              19
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              6,
+              21
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              22
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              7,
+              16
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              17
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              18
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              19
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              21
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              22
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              8,
+              16
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              8,
+              17
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              8,
+              18
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              8,
+              19
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              8,
+              21
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "ports": [
+              8,
+              22
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "ports": [
+              11,
+              16
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              11,
+              17
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              11,
+              18
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              11,
+              19
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              11,
+              21
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "ports": [
+              11,
+              22
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "unmodified_gateway_launch_exact_overlap_squared": 0,
+        "one_inward_swap_on_each_side_before_filtering": [
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            17
+          ]
+        ],
+        "inward_launch_confinement_filter_acceptance": 0.11111111111111113,
+        "energy_above_vacant_exchange_and_contrast_reference": {
+          "phase_energy": 85.99999998852469,
+          "radius": 3.1331448887550736e-07,
+          "xy_clicks": [
+            [
+              1284532,
+              2070562
+            ],
+            [
+              106588,
+              1508298
+            ],
+            [
+              1694137,
+              221801
+            ],
+            [
+              793659,
+              31508
+            ],
+            [
+              123976,
+              1542546
+            ],
+            [
+              1631357,
+              176540
+            ],
+            [
+              645951,
+              80390
+            ],
+            [
+              308199,
+              1791955
+            ],
+            [
+              1044695,
+              7
+            ],
+            [
+              30,
+              1058664
+            ],
+            [
+              2096985,
+              1031212
+            ],
+            [
+              2096475,
+              1011775
+            ],
+            [
+              2094557,
+              975906
+            ],
+            [
+              2086633,
+              900713
+            ],
+            [
+              2056082,
+              757384
+            ],
+            [
+              1936250,
+              489105
+            ],
+            [
+              1500915,
+              102584
+            ],
+            [
+              389116,
+              233157
+            ],
+            [
+              829415,
+              2073797
+            ],
+            [
+              91970,
+              618957
+            ],
+            [
+              1744705,
+              1833248
+            ]
+          ]
+        },
+        "receipts_conditional_on_a_successful_filter": [
+          {
+            "material_exposure": 0,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5591721,
+              1397334,
+              1397902,
+              5590994,
+              1400731,
+              0,
+              0,
+              1398534
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1399176,
+              5592522,
+              5589766,
+              1399298,
+              0,
+              1398896,
+              1397558,
+              0
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 1,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5594879,
+              1396633,
+              1397047,
+              5592721,
+              1397184,
+              0,
+              0,
+              1398752
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1396721,
+              5590426,
+              5594833,
+              1399758,
+              0,
+              1397079,
+              1398399,
+              0
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 2,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5594036,
+              1396944,
+              1398511,
+              5592448,
+              1396804,
+              0,
+              0,
+              1398473
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1398280,
+              5589651,
+              5593721,
+              1397620,
+              0,
+              1398122,
+              1399822,
+              0
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 4,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5591265,
+              1396931,
+              1399250,
+              5592340,
+              1398069,
+              0,
+              0,
+              1399361
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1399886,
+              5590732,
+              5594039,
+              1396571,
+              0,
+              1398081,
+              1397907,
+              0
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 8,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5589546,
+              1400312,
+              1397988,
+              5592693,
+              1398413,
+              0,
+              0,
+              1398264
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1398926,
+              5589891,
+              5591986,
+              1400163,
+              0,
+              1397664,
+              1398586,
+              0
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          }
+        ],
+        "terminal_trials_per_exposure": 16777216
+      }
+    },
+    {
+      "board": "l202",
+      "birth": {
+        "component_id": 4293383343,
+        "source_offset": 1431127786,
+        "partner_offset": 1431127797,
+        "receiver_offset": 1431127787,
+        "formation_rank": 1,
+        "bond_work_half_gaps": 1,
+        "disposition": "third_in_core"
+      },
+      "support_checks": [
+        {
+          "region": [
+            0
+          ],
+          "stocks": 1,
+          "weak_sector": "symmetric",
+          "physical_ports": 12,
+          "configuration_dimension": 12,
+          "open_boundary_contacts": [
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              8,
+              2,
+              10
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            3,
+            6,
+            9,
+            10,
+            10
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        },
+        {
+          "region": [
+            0
+          ],
+          "stocks": 2,
+          "weak_sector": "singlet",
+          "physical_ports": 12,
+          "configuration_dimension": 66,
+          "open_boundary_contacts": [
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              8,
+              2,
+              10
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            30,
+            51,
+            66
+          ],
+          "full_rank_obstruction_to_exact_support": true
+        },
+        {
+          "region": [
+            0
+          ],
+          "stocks": 2,
+          "weak_sector": "symmetric",
+          "physical_ports": 12,
+          "configuration_dimension": 66,
+          "open_boundary_contacts": [
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              8,
+              2,
+              10
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            30,
+            54,
+            66
+          ],
+          "full_rank_obstruction_to_exact_support": true
+        },
+        {
+          "region": [
+            0,
+            3
+          ],
+          "stocks": 1,
+          "weak_sector": "symmetric",
+          "physical_ports": 24,
+          "configuration_dimension": 24,
+          "open_boundary_contacts": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              8,
+              2,
+              10
+            ],
+            [
+              13,
+              9,
+              2
+            ],
+            [
+              22,
+              8,
+              8
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            4,
+            8,
+            12,
+            14,
+            16,
+            18,
+            20,
+            20
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        },
+        {
+          "region": [
+            0,
+            3
+          ],
+          "stocks": 2,
+          "weak_sector": "singlet",
+          "physical_ports": 24,
+          "configuration_dimension": 276,
+          "open_boundary_contacts": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              8,
+              2,
+              10
+            ],
+            [
+              13,
+              9,
+              2
+            ],
+            [
+              22,
+              8,
+              8
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            86,
+            156,
+            218,
+            255,
+            267,
+            272,
+            272
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        },
+        {
+          "region": [
+            0,
+            3
+          ],
+          "stocks": 2,
+          "weak_sector": "symmetric",
+          "physical_ports": 24,
+          "configuration_dimension": 276,
+          "open_boundary_contacts": [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              8,
+              2,
+              10
+            ],
+            [
+              13,
+              9,
+              2
+            ],
+            [
+              22,
+              8,
+              8
+            ]
+          ],
+          "observability_ranks_modulo_1009": [
+            86,
+            160,
+            224,
+            260,
+            267,
+            272,
+            272
+          ],
+          "full_rank_obstruction_to_exact_support": false
+        }
+      ],
+      "receipts": {
+        "original_occupied_ports": [
+          0,
+          15
+        ],
+        "observation_cells": [
+          1431127786,
+          1431127797,
+          1431127787,
+          1431127789,
+          1431127799,
+          1431127805
+        ],
+        "terminal_detector_trials_per_exposure": 16777216,
+        "coherent_two_stock_weak_singlet": {
+          "open": [
+            {
+              "material_exposure": 0,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 1,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16776791,
+                425,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                2.1026128387822998e-05,
+                3.0209340916424134e-05
+              ]
+            },
+            {
+              "material_exposure": 2,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16773643,
+                3568,
+                5
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.00020000790347937764,
+                0.00022649488685252
+              ]
+            },
+            {
+              "material_exposure": 4,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16757142,
+                20057,
+                17
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0011654551148041227,
+                0.0012281180005834272
+              ]
+            },
+            {
+              "material_exposure": 8,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16760624,
+                16480,
+                112
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0009607527704748541,
+                0.0010177339108957428
+              ]
+            }
+          ],
+          "closed": [
+            {
+              "material_exposure": 0,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 1,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 2,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 4,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            },
+            {
+              "material_exposure": 8,
+              "counts_by_number_of_stocks_outside_birth_pair": [
+                16777216,
+                0,
+                0
+              ],
+              "fraction_with_any_stock_outside_joint_99": [
+                0.0,
+                5.465457362934921e-07
+              ]
+            }
+          ]
+        }
+      },
+      "four_stationary_two_cell_modes": {
+        "exact_confined_basis_dimension": 4,
+        "confined_integer_columns": [
+          {
+            "ports": [
+              4,
+              16
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              17
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              18
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              19
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              20
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              23
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              16
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              17
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              5,
+              18
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              5,
+              19
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              20
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              5,
+              23
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              16
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              6,
+              17
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              18
+            ],
+            "coefficients": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              19
+            ],
+            "coefficients": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              6,
+              20
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              6,
+              23
+            ],
+            "coefficients": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              7,
+              16
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              17
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              18
+            ],
+            "coefficients": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              19
+            ],
+            "coefficients": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              20
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              7,
+              23
+            ],
+            "coefficients": [
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "ports": [
+              9,
+              16
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              9,
+              17
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              9,
+              18
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              9,
+              19
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              9,
+              20
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "ports": [
+              9,
+              23
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "ports": [
+              10,
+              16
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              10,
+              17
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              10,
+              18
+            ],
+            "coefficients": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "ports": [
+              10,
+              19
+            ],
+            "coefficients": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "ports": [
+              10,
+              20
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "ports": [
+              10,
+              23
+            ],
+            "coefficients": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "unmodified_gateway_launch_exact_overlap_squared": 0,
+        "one_inward_swap_on_each_side_before_filtering": [
+          [
+            0,
+            15
+          ],
+          [
+            5,
+            16
+          ]
+        ],
+        "inward_launch_confinement_filter_acceptance": 0.11111111111111113,
+        "energy_above_vacant_exchange_and_contrast_reference": {
+          "phase_energy": 85.99999998105321,
+          "radius": 3.1331448887550736e-07,
+          "xy_clicks": [
+            [
+              1284841,
+              2069890
+            ],
+            [
+              106578,
+              1508477
+            ],
+            [
+              1694266,
+              221247
+            ],
+            [
+              794780,
+              31396
+            ],
+            [
+              123958,
+              1543758
+            ],
+            [
+              1631372,
+              176471
+            ],
+            [
+              645144,
+              80374
+            ],
+            [
+              308388,
+              1791778
+            ],
+            [
+              1045144,
+              3
+            ],
+            [
+              43,
+              1056991
+            ],
+            [
+              2096975,
+              1031380
+            ],
+            [
+              2096558,
+              1012675
+            ],
+            [
+              2094485,
+              974468
+            ],
+            [
+              2086939,
+              902319
+            ],
+            [
+              2055875,
+              757339
+            ],
+            [
+              1935718,
+              489126
+            ],
+            [
+              1500518,
+              102610
+            ],
+            [
+              388961,
+              233304
+            ],
+            [
+              827901,
+              2073740
+            ],
+            [
+              92320,
+              618806
+            ],
+            [
+              1744945,
+              1833325
+            ]
+          ]
+        },
+        "receipts_conditional_on_a_successful_filter": [
+          {
+            "material_exposure": 0,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1397696,
+              5590384,
+              5594534,
+              1398018,
+              0,
+              1397858,
+              1398726,
+              0
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5589073,
+              1398817,
+              1397973,
+              5593356,
+              1397375,
+              0,
+              0,
+              1400622
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 1,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1398715,
+              5592892,
+              5588138,
+              1399009,
+              0,
+              1399247,
+              1399215,
+              0
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5591563,
+              1398925,
+              1395940,
+              5594518,
+              1398131,
+              0,
+              0,
+              1398139
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 2,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1399133,
+              5586793,
+              5596447,
+              1397386,
+              0,
+              1398044,
+              1399413,
+              0
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5594188,
+              1396215,
+              1397017,
+              5593451,
+              1396641,
+              0,
+              0,
+              1399704
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 4,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1397718,
+              5590477,
+              5593068,
+              1398593,
+              0,
+              1397488,
+              1399872,
+              0
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5591170,
+              1396852,
+              1398226,
+              5595955,
+              1397066,
+              0,
+              0,
+              1397947
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          },
+          {
+            "material_exposure": 8,
+            "cell0_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              1396931,
+              5590373,
+              5593804,
+              1397024,
+              0,
+              1400509,
+              1398575,
+              0
+            ],
+            "cell1_port_counts": [
+              0,
+              0,
+              0,
+              0,
+              5593128,
+              1400052,
+              1396694,
+              5589891,
+              1398332,
+              0,
+              0,
+              1399119
+            ],
+            "one_stock_at_each_original_cell": 16777216,
+            "counts_outside_birth_pair": 0
+          }
+        ],
+        "terminal_trials_per_exposure": 16777216
+      }
+    }
+  ]
+}

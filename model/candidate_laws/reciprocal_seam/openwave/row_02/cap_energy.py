@@ -94,8 +94,8 @@ def calibration():
 
 
 def candidate_inputs():
-    files = [HERE / "core-bookings.json", LAW / "v3/spacetime/range-native.json",
-             LAW / "v3/clocks/frequency-transfer.json", LAW / "v3/spacetime/rank-attachment.json"]
+    files = [HERE / "core-bookings.json", LAW / "spacetime/range-native.json",
+             LAW / "clocks/frequency-transfer.json", LAW / "spacetime/rank-attachment.json"]
     material, ranging, clocks, frame = [json.loads(f.read_bytes()) for f in files]
     require(material["level"] == 202 and len(material["selected_pairs"]) == 2
             and ranging["observer_offset"] == frame["observer_offset"] == material["center_offset"]

@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import NativePreparation, build_table
-from model.candidate_laws.reciprocal_seam.v3.particles.source_intervention import journals
+from model.candidate_laws.reciprocal_seam.particles.source_intervention import journals
 from model.candidate_laws.reciprocal_seam.openwave.row_12.moving_endpoint.read import HERE,RUNS,rim_witness,require
 
 

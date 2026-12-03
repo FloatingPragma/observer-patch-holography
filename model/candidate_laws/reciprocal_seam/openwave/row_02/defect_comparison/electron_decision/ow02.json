@@ -1,0 +1,236 @@
+{
+  "fixture": 4293383343,
+  "second_fixture": 4293383102,
+  "source": 1431127786,
+  "receiver": 1431127787,
+  "criterion_receipt_sha256": "566055f90ef98fafc182e54e4817a0fad850708f9c92bf89f5e8128e9e13dc1f",
+  "unit": "homogeneous weak-upper exchange units",
+  "seed": 2026120204293383343,
+  "arms": {
+    "blank": {
+      "mean": "0",
+      "variance": "0",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {},
+      "energy_reading": 0.0,
+      "simultaneous_99": [
+        0,
+        0.14090923788843648
+      ]
+    },
+    "held_A": {
+      "mean": "3",
+      "variance": "0",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {
+        "1": 43826,
+        "2": 11064,
+        "3": 10704,
+        "5": 43676,
+        "6": 11014,
+        "8": 10928,
+        "10": 10877,
+        "11": 43699,
+        "12": 10926,
+        "14": 10802,
+        "15": 43412,
+        "17": 11029,
+        "18": 98241,
+        "20": 10979,
+        "21": 98185,
+        "22": 43427,
+        "23": 98102,
+        "24": 43933,
+        "25": 98313,
+        "26": 10752,
+        "28": 10837,
+        "29": 10940
+      },
+      "energy_reading": 2.9970779418945312,
+      "simultaneous_99": [
+        2.8561687040060946,
+        3.137987179782968
+      ]
+    },
+    "held_B": {
+      "mean": "3",
+      "variance": "0",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {
+        "301": 43235,
+        "302": 10914,
+        "304": 11062,
+        "305": 43897,
+        "306": 10927,
+        "307": 10931,
+        "310": 10830,
+        "311": 43945,
+        "313": 11049,
+        "314": 11074,
+        "315": 43565,
+        "316": 10986,
+        "318": 98366,
+        "319": 10804,
+        "321": 44108,
+        "322": 98141,
+        "323": 97827,
+        "324": 98052,
+        "325": 43618,
+        "327": 11000,
+        "328": 10789,
+        "329": 10781
+      },
+      "energy_reading": 2.997974395751953,
+      "simultaneous_99": [
+        2.8570651578635164,
+        3.13888363364039
+      ]
+    },
+    "held_AB": {
+      "mean": "6",
+      "variance": "0",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {
+        "1": 43668,
+        "2": 10960,
+        "3": 11009,
+        "5": 43654,
+        "6": 10833,
+        "8": 10836,
+        "10": 11016,
+        "11": 43689,
+        "12": 10960,
+        "14": 10928,
+        "15": 43471,
+        "17": 11036,
+        "18": 98410,
+        "20": 11065,
+        "21": 98471,
+        "22": 43607,
+        "23": 97941,
+        "24": 43559,
+        "25": 98473,
+        "26": 11077,
+        "28": 10877,
+        "29": 10859,
+        "301": 43429,
+        "302": 10737,
+        "304": 10908,
+        "305": 43801,
+        "306": 10794,
+        "307": 10935,
+        "310": 10929,
+        "311": 43943,
+        "313": 11019,
+        "314": 11028,
+        "315": 43514,
+        "316": 10947,
+        "318": 98051,
+        "319": 11044,
+        "321": 43771,
+        "322": 97939,
+        "323": 98216,
+        "324": 98317,
+        "325": 43861,
+        "327": 10917,
+        "328": 10935,
+        "329": 10845
+      },
+      "energy_reading": 5.997768402099609,
+      "simultaneous_99": [
+        5.856859164211173,
+        6.138677639988046
+      ]
+    },
+    "unswapped_lower_A": {
+      "mean": "3",
+      "variance": "3/2",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {
+        "0": 130680,
+        "1": 130819,
+        "2": 131681,
+        "3": 131380,
+        "4": 131322,
+        "1380": 131171
+      },
+      "energy_reading": 3.002368927001953,
+      "simultaneous_99": [
+        2.8614596891135164,
+        3.14327816489039
+      ]
+    },
+    "unswapped_lower_B": {
+      "mean": "3",
+      "variance": "3/2",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {
+        "300": 130837,
+        "305": 131006,
+        "306": 130764,
+        "307": 130981,
+        "308": 131304,
+        "1391": 131088
+      },
+      "energy_reading": 2.9982757568359375,
+      "simultaneous_99": [
+        2.857366518947501,
+        3.139184994724374
+      ]
+    },
+    "unswapped_lower_AB": {
+      "mean": "6",
+      "variance": "3",
+      "accepted_copies_per_seam": 262144,
+      "positive_seam_counts": {
+        "0": 131065,
+        "1": 131513,
+        "2": 131209,
+        "3": 131353,
+        "4": 130778,
+        "300": 131401,
+        "305": 131176,
+        "306": 131202,
+        "307": 131373,
+        "308": 130911,
+        "1380": 131055,
+        "1391": 131071
+      },
+      "energy_reading": 6.004741668701172,
+      "simultaneous_99": [
+        5.863832430812735,
+        6.1456509065896086
+      ]
+    }
+  },
+  "seams": 1437,
+  "anchor_keV_assigned_once": 511,
+  "exact_predicted_joint_keV": 1022,
+  "joint_keV_using_exact_single": 1021.6198844909668,
+  "joint_99_using_exact_single": [
+    997.6183443039698,
+    1045.621424677964
+  ],
+  "joint_keV_using_measured_single": 1022.6159322154707,
+  "joint_99_using_measured_single": [
+    953.7499235796444,
+    1098.276957391939
+  ],
+  "terminal_cell_comparison_at_one_free_exposure": {
+    "held_A": {
+      "incoming_births": 262144,
+      "admissions": 43753,
+      "outside_source_cell_clicks": 0,
+      "conditional_outside_probability": 0
+    },
+    "unswapped_lower_A": {
+      "incoming_births": 262144,
+      "admissions": 131043,
+      "outside_source_cell_clicks": 19683,
+      "conditional_outside_probability": 0.14901682211315873
+    }
+  },
+  "native_primary_control": "../two_speed_release/native-release.json",
+  "native_formation_work_ambiguity": "../../neutral-pair-threshold.json",
+  "status": "Held instrument passes localization and additivity. Physical mass of the native weak-lower excitation is undetermined."
+}

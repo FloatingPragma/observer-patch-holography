@@ -1,0 +1,158 @@
+{
+  "preparation": "Fresh 12-port arrival-cell cycle. At slot 0 put the matched colour spectator, and at 1,2 the antisymmetric candidate colour pair. Couple all three into the normalized colour determinant. Put any weak stocks at successive slots from 3; two weak stocks form their own determinant. Other ports are vacant. Project onto the lowest K=0 line. Mode-selection probability is reported for the localized seed.",
+  "apparatus": {
+    "formation": {
+      "component_id": 4293383343,
+      "source_offset": 1431127786,
+      "partner_offset": 1431127797,
+      "receiver_offset": 1431127787,
+      "formation_rank": 1,
+      "bond_work_half_gaps": 1,
+      "disposition": "third_in_core"
+    },
+    "compact_geometry_sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+    "cycle_from_inlet": [
+      3,
+      9,
+      8,
+      6,
+      7,
+      10,
+      11,
+      0,
+      1,
+      5,
+      4,
+      2
+    ],
+    "sector": "Only these twelve ring links active. All other links held.",
+    "generator": "Whole-slot swap odd projector + 8 times occupancy contrast",
+    "kappa": 8
+  },
+  "detector": "Uniformly choose one ring edge per accepted replica. Count occupancy contrast and swap-odd on independent cohorts. Energy = 12*(8*p_boundary+p_odd), calibrated to empty reference. The reported line is the finite K=0 energy for the whole assembly.",
+  "shots_per_meter": 134217728,
+  "seed": 20261203081,
+  "simultaneous_99_energy_radius": 0.01839008,
+  "panels": {
+    "vacuum": {
+      "K0_line": 0.0,
+      "K0_dimension": 1,
+      "seed_to_filtered_mode_probability": 1.0,
+      "weak_labels": [],
+      "boundary_and_odd_clicks": [
+        0,
+        0
+      ],
+      "energy_estimate": 0.0
+    },
+    "one_spectator": {
+      "K0_line": 16.0,
+      "K0_dimension": 1,
+      "seed_to_filtered_mode_probability": 0.0833333333,
+      "weak_labels": [],
+      "boundary_and_odd_clicks": [
+        22376224,
+        0
+      ],
+      "energy_estimate": 16.0047226
+    },
+    "up_singlet": {
+      "K0_line": 18.967741935,
+      "K0_dimension": 19,
+      "seed_to_filtered_mode_probability": 0.0831599931,
+      "weak_labels": [],
+      "boundary_and_odd_clicks": [
+        22419983,
+        32815514
+      ],
+      "energy_estimate": 18.9699571,
+      "candidate_chart_charge_in_e": 0.666666667,
+      "one_colour_candidate_with_pair_spectator_charge_in_e": 0.333333333,
+      "whole_charge_in_e": 1
+    },
+    "up_doublet": {
+      "K0_line": 18.262373742,
+      "K0_dimension": 165,
+      "seed_to_filtered_mode_probability": 0.0060843316,
+      "weak_labels": [
+        3
+      ],
+      "boundary_and_odd_clicks": [
+        22409330,
+        24971370
+      ],
+      "energy_estimate": 18.2610163,
+      "candidate_chart_charge_in_e": 0.666666667,
+      "one_colour_candidate_with_pair_spectator_charge_in_e": 0.333333333,
+      "whole_charge_in_e": 1
+    },
+    "down_doublet": {
+      "K0_line": 18.262373742,
+      "K0_dimension": 165,
+      "seed_to_filtered_mode_probability": 0.0060843316,
+      "weak_labels": [
+        4
+      ],
+      "boundary_and_odd_clicks": [
+        22405449,
+        24967961
+      ],
+      "energy_estimate": 18.2579356,
+      "candidate_chart_charge_in_e": -0.333333333,
+      "one_colour_candidate_with_pair_spectator_charge_in_e": -0.666666667,
+      "whole_charge_in_e": 0
+    },
+    "down_singlet": {
+      "K0_line": 18.042363222,
+      "K0_dimension": 660,
+      "seed_to_filtered_mode_probability": 0.0001919621,
+      "weak_labels": [
+        3,
+        4
+      ],
+      "boundary_and_odd_clicks": [
+        22410745,
+        22528495
+      ],
+      "energy_estimate": 18.0436184,
+      "candidate_chart_charge_in_e": -0.333333333,
+      "one_colour_candidate_with_pair_spectator_charge_in_e": -0.666666667,
+      "whole_charge_in_e": 0
+    }
+  },
+  "comparison": {
+    "singlet": {
+      "whole_energy_ratio_down_over_up": {
+        "line_ratio": 0.951213027,
+        "read_ratio": 0.951168118,
+        "joint_99_interval": [
+          0.949278426,
+          0.953061478
+        ]
+      },
+      "down_minus_up_line": -0.92537871,
+      "read_difference": -0.9263387,
+      "joint_99_interval": [
+        -0.9631189,
+        -0.8895585
+      ]
+    },
+    "doublet": {
+      "whole_energy_ratio_down_over_up": {
+        "line_ratio": 1.0,
+        "read_ratio": 0.999831296,
+        "joint_99_interval": [
+          0.997819357,
+          1.001847292
+        ]
+      },
+      "down_minus_up_line": 0.0,
+      "read_difference": -0.0030807,
+      "joint_99_interval": [
+        -0.0398609,
+        0.0336995
+      ]
+    }
+  },
+  "scope": "Prepared internal colour and charge classes on a registered geometry. A common spectator does not remove preparation-dependent binding. Flavour tags, constituent rest masses and physical unit matching are open."
+}

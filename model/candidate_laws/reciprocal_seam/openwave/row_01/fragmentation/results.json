@@ -1,0 +1,233 @@
+{
+  "archive": {
+    "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+    "archive_release": "20261201-versioned-v3",
+    "authenticated_input_sha256": {
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509"
+    },
+    "connection_records": [
+      {
+        "observers": [
+          1430275750,
+          1430275929
+        ],
+        "paired_primary_bytes": [
+          18,
+          24
+        ],
+        "rank": 13,
+        "reciprocal_slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "observers": [
+          1430275750,
+          1430275751
+        ],
+        "paired_primary_bytes": [
+          6,
+          9
+        ],
+        "rank": 8,
+        "reciprocal_slots": [
+          1,
+          1
+        ]
+      },
+      {
+        "observers": [
+          1430275750,
+          1430275756
+        ],
+        "paired_primary_bytes": [
+          6,
+          9
+        ],
+        "rank": 12,
+        "reciprocal_slots": [
+          2,
+          0
+        ]
+      },
+      {
+        "observers": [
+          1430275756,
+          1430275745
+        ],
+        "paired_primary_bytes": [
+          5,
+          5
+        ],
+        "rank": 3,
+        "reciprocal_slots": [
+          2,
+          0
+        ]
+      }
+    ],
+    "later_quiet_contacts": [
+      {
+        "bytes": [
+          1,
+          4
+        ],
+        "observers": [
+          1430275929,
+          1430275934
+        ],
+        "rank": 34,
+        "slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "bytes": [
+          5,
+          5
+        ],
+        "observers": [
+          1430275929,
+          1430275931
+        ],
+        "rank": 15,
+        "slots": [
+          1,
+          0
+        ]
+      },
+      {
+        "bytes": [
+          1,
+          4
+        ],
+        "observers": [
+          1430275756,
+          1430275759
+        ],
+        "rank": 35,
+        "slots": [
+          1,
+          2
+        ]
+      }
+    ],
+    "run_receipt_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac"
+  },
+  "formation": [
+    1430275750,
+    1430275929
+  ],
+  "law": "Reciprocal Seam",
+  "local_meter_response_by_stock": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "local_spectral_meter_thirds": [
+    -3,
+    0,
+    1
+  ],
+  "measurement_sites": [
+    1430275750,
+    1430275751,
+    1430275756,
+    1430275745
+  ],
+  "observer_joint_records": {
+    "changed_law_four_site_exchange": [
+      {
+        "count": 16514,
+        "exact_joint_probability": 0.5,
+        "partner": "upper",
+        "regional_excess_thirds": [
+          0,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "count": 16254,
+        "exact_joint_probability": 0.5,
+        "partner": "lower",
+        "regional_excess_thirds": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "native_completed_quiet_services": [
+      {
+        "count": 16463,
+        "exact_joint_probability": 0.5,
+        "partner": "upper",
+        "regional_excess_thirds": [
+          -3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 16305,
+        "exact_joint_probability": 0.5,
+        "partner": "lower",
+        "regional_excess_thirds": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "prepared_reference_charges_in_thirds": [
+    0,
+    1,
+    1,
+    1
+  ],
+  "scope": "Fixed-preparation finite test of completed primary repair and a changed-law fragmentation control on the same calibrated code. No field or spatial index.",
+  "seed": 2026120301,
+  "shots_per_arm": 32768,
+  "support_audit": {
+    "completed_quiet_identity_columns": 47,
+    "primary_columns": 49,
+    "primary_lower_lower_unchanged_net_in_thirds": -6,
+    "strict_nonzero_coin_material_rows": 8
+  }
+}

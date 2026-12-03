@@ -1,0 +1,310 @@
+{
+  "fixture": 4293383343,
+  "receiver": [
+    1431127787,
+    1
+  ],
+  "chamber": 1431127699,
+  "entrance": 0,
+  "parked": [
+    1431127697,
+    3
+  ],
+  "parent_receipt_sha256": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537",
+  "shared_native_energy": 43,
+  "fixed_internal_code": "weak lower, calibrated unit negative",
+  "exact_Z_patterns": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-sqrt(3)/6",
+      "sqrt(3)/3",
+      "sqrt(3)/3",
+      "-sqrt(3)/6",
+      "0",
+      "-sqrt(3)/6",
+      "-sqrt(3)/6",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "0",
+      "0",
+      "1/2",
+      "0",
+      "-1/2",
+      "-1/2",
+      "0"
+    ]
+  ],
+  "analyzer_records": {
+    "Z+": {
+      "Z+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1803,
+        "compact_hits": 615,
+        "click_probability": "1",
+        "clicks": 615
+      },
+      "X+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1827,
+        "compact_hits": 598,
+        "click_probability": "1/2",
+        "clicks": 290
+      }
+    },
+    "Z-": {
+      "Z+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1752,
+        "compact_hits": 595,
+        "click_probability": "0",
+        "clicks": 0
+      },
+      "X+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1723,
+        "compact_hits": 554,
+        "click_probability": "1/2",
+        "clicks": 270
+      }
+    },
+    "X+": {
+      "Z+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1869,
+        "compact_hits": 633,
+        "click_probability": "1/2",
+        "clicks": 315
+      },
+      "X+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1753,
+        "compact_hits": 577,
+        "click_probability": "1",
+        "clicks": 577
+      }
+    },
+    "X-": {
+      "Z+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1806,
+        "compact_hits": 602,
+        "click_probability": "1/2",
+        "clicks": 304
+      },
+      "X+": {
+        "issued_births": 131072,
+        "named_receiver_hits": 1870,
+        "compact_hits": 650,
+        "click_probability": "0",
+        "clicks": 0
+      }
+    }
+  },
+  "geometric_half_turn_pulses": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        9,
+        1
+      ]
+    ]
+  ],
+  "order_fringe": {
+    "surveyed_perpendicular_half_turns": {
+      "issued_births": 131072,
+      "named_receiver_hits": 1822,
+      "compact_hits": 591,
+      "bright": 591,
+      "dark": 0,
+      "exact_bright_probability": 1
+    },
+    "programmed_pattern_reflections": {
+      "issued_births": 131072,
+      "named_receiver_hits": 1818,
+      "compact_hits": 625,
+      "bright": 0,
+      "dark": 625,
+      "exact_bright_probability": 0
+    },
+    "idle": {
+      "issued_births": 131072,
+      "named_receiver_hits": 1760,
+      "compact_hits": 568,
+      "bright": 568,
+      "dark": 0,
+      "exact_bright_probability": 1
+    }
+  },
+  "original_free_arrival": {
+    "receiver": 1431127787,
+    "free_exposure": 4,
+    "whole_cell_charge_probability": 0.022050317998966826,
+    "reader": "Controlled order on the full receiver cell after undriven flight, with a two-path reference.",
+    "compared_orders": {
+      "opposite_order": {
+        "incoming_strict_preparations": 131072,
+        "named_receiver_hits": 2846,
+        "bright": 2846,
+        "dark": 0,
+        "conditional_dark_probability": 0
+      },
+      "one_turn_omitted": {
+        "incoming_strict_preparations": 131072,
+        "named_receiver_hits": 2924,
+        "bright": 1160,
+        "dark": 1764,
+        "conditional_dark_probability": 0.6023210649560699
+      }
+    }
+  }
+}
