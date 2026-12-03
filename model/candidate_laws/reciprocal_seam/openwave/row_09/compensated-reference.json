@@ -1,0 +1,194 @@
+{
+  "source": "level202-r3000",
+  "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+  "source_partner_receiver": [
+    1569405423,
+    1569405422,
+    1569405421
+  ],
+  "encoded_words_receiver_partner_birth_flux_outward_flux": [
+    [
+      4,
+      5,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      0,
+      3
+    ]
+  ],
+  "closed_sector_census": {
+    "1": {
+      "words": 7,
+      "joint_sectors": 5,
+      "constraint_rank": 4,
+      "remaining_dimension": 3,
+      "basis": [
+        [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "2": {
+      "words": 49,
+      "joint_sectors": 14,
+      "constraint_rank": 5,
+      "remaining_dimension": 2,
+      "basis": [
+        [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "3": {
+      "words": 343,
+      "joint_sectors": 30,
+      "constraint_rank": 5,
+      "remaining_dimension": 2,
+      "basis": [
+        [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "4": {
+      "words": 2401,
+      "joint_sectors": 54,
+      "constraint_rank": 6,
+      "remaining_dimension": 1,
+      "basis": [
+        [
+          "0",
+          "-5/3",
+          "-5/3",
+          "-5/3",
+          "-1",
+          "1",
+          "0"
+        ]
+      ]
+    }
+  },
+  "anchored_K_in_seven_stock_order": [
+    "0",
+    "5/3",
+    "5/3",
+    "5/3",
+    "1",
+    "-1",
+    "0"
+  ],
+  "two_positive_energy_assignments": [
+    [
+      "0",
+      "701/600",
+      "701/600",
+      "701/600",
+      "1/1000",
+      "999/1000",
+      "1"
+    ],
+    [
+      "0",
+      "2",
+      "2",
+      "2",
+      "1/2",
+      "1/2",
+      "1"
+    ]
+  ],
+  "fixed_independent_zero_gap_reference_X_opposite_at_pi": {
+    "1/1000": 9.869572e-06,
+    "1/2": 1.0
+  },
+  "matched_full_exchange_via_vacant_source": "exchanges the two encoded words; return restores the delivery seam",
+  "coherent_controls": {
+    "zero": {
+      "joint_X_opposite": 1.0,
+      "joint_Z_opposite": 1.0,
+      "unread_link_X_opposite": 0.5
+    },
+    "quarter_turn": {
+      "joint_X_opposite": 0.5,
+      "joint_Z_opposite": 1.0,
+      "unread_link_X_opposite": 0.5
+    },
+    "half_turn": {
+      "joint_X_opposite": 0.0,
+      "joint_Z_opposite": 1.0,
+      "unread_link_X_opposite": 0.5
+    }
+  },
+  "weak_commands": 157,
+  "charge_changing_weak_commands": 144,
+  "clock_exposures": [
+    0.25,
+    1.0,
+    2.0
+  ],
+  "bias_settings_radians": [
+    0.0,
+    1.570796326795,
+    3.14159265359
+  ],
+  "two_dictionary_comparisons": 1413,
+  "maximum_probability_difference": 0.0
+}

@@ -1,0 +1,113 @@
+{
+  "run": "level202-r3000",
+  "cameraSHA256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "kernelSHA256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "face": [
+    1597173462,
+    1597173417,
+    1597173422,
+    1597173410,
+    1597173457,
+    1597173468
+  ],
+  "archivedRanks": [
+    29,
+    20,
+    19,
+    28,
+    31,
+    30
+  ],
+  "stockPairsChecked": 49,
+  "inputCount": 729,
+  "orders": 720,
+  "census": {
+    "active": 381600,
+    "quiet": 143280,
+    "secondSweepChanged": 0,
+    "orderSensitivePreparations": 212,
+    "visitsByStrictCount": [
+      143280,
+      259200,
+      115680,
+      6720
+    ]
+  },
+  "illustrativePreparation": {
+    "input": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "exits": [
+      {
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reads": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "births": [
+          0
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        "reads": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "births": [
+          5
+        ]
+      }
+    ]
+  },
+  "control": {
+    "repair": {
+      "loads": [
+        1,
+        0
+      ],
+      "transferThirds": 0
+    },
+    "exchange": {
+      "loads": [
+        0,
+        1
+      ],
+      "transferThirds": 0
+    },
+    "withhold": {
+      "loads": [
+        1,
+        0
+      ],
+      "transferThirds": 0
+    }
+  }
+}

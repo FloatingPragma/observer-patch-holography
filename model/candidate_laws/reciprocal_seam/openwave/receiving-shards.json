@@ -1,0 +1,50 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "inputs": [
+    {
+      "run": "level202-r2582",
+      "manifest": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r2582/manifest.json",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "input_sha256": {
+        "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
+        "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
+        "rows.u8": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96",
+        "electric.i8": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157",
+        "geometry.json": "5f313d298a9a05f35f3643f383bfd32752de3af42b6ab8f38953bee02e6bdac7",
+        "electric-summary.json": "6489f0256fe1642bb5485530987559dda9bbdce57179e2243aadf22229d63608"
+      },
+      "owners": 10761544,
+      "reporting": 10003960,
+      "seed": 2026120202,
+      "shot": 0
+    },
+    {
+      "run": "level202-r3000",
+      "manifest": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r3000/manifest.json",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "input_sha256": {
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+        "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+        "electric.i8": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+        "geometry.json": "5f512b4d197127669271746f5c74f458588433e4cfdba8af4623b736096a376f",
+        "electric-summary.json": "70a5f22b1fec4b247bb46376f1aa0bf66735b45c874134641fa82ba7666d5cc1"
+      },
+      "owners": 14382469,
+      "reporting": 13504501,
+      "seed": 2026120202,
+      "shot": 0
+    }
+  ],
+  "counts": {
+    "identical_reporting_rows_in_overlap": 10003960,
+    "disjoint_core_births": 116865,
+    "neutral_at_donor": 58409,
+    "births_with_later_neutral_contact": 76753,
+    "later_quiet_load_one_zero_flux_receipts": 110278
+  },
+  "selection": "Both birth endpoints report in the outer core. Neither occurs in the inner core or halo.",
+  "scope": "Disjoint spatial support within one preparation. Later primary contact order is recorded. Free-flight time, energy and spatial wave phase are unmeasured by these receipts."
+}
