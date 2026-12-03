@@ -1,0 +1,2518 @@
+{
+  "scope": "New simulated random-bond load and swap counts at zero momentum, compared with earlier momentum interferometry on the same uniform guide. The supplied vacant guide fixes zero creation cost. Speed inferences refer to guide lengths per exposure and assume that the guide coordinates calibrate energy and momentum in one common system.",
+  "input_momentum_sha256": "b434e430089e62bd915ee6505a9cd1550f199a6d28deb18ebd5c922ca429daa3",
+  "input_mixed_sha256": "c071addf73e6ce0e3df2911057ed8a1270bea1325cae2b07b0ebaffcf1739b80",
+  "seed": 2026120302,
+  "replicas_per_stationary_preparation": 134217728,
+  "joint_gap_and_momentum_coverage_at_least": 0.98,
+  "relative_shift_error": 4.7725972522313294e-09,
+  "held_out_pass_counts": {
+    "continuum_relativistic": 0,
+    "lattice_relativistic": 6,
+    "cosine_band": 15
+  },
+  "panels": [
+    {
+      "ports": 10,
+      "sector": "single",
+      "stocks": 1,
+      "single_bond_counts_even_odd_by_contrast": [
+        107366872,
+        0,
+        26850856,
+        0
+      ],
+      "zero_momentum_gap": 16.00435733795166,
+      "gap_simultaneous_99_interval": [
+        15.988814141634684,
+        16.019900534268636
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        1.001674555,
+        1.001674589,
+        1.001674623
+      ],
+      "implied_speed_using_same_layout": 3.9971991972334058,
+      "implied_speed_interval": [
+        3.9952576474107806,
+        3.9991398045812163
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.1909830053635,
+        "held_out_second_shift": [
+          0.6909830008429028,
+          0.6909830103880972
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.7508635520090405,
+            0.7508878126585018
+          ],
+          "lattice_relativistic": [
+            0.6806231848479576,
+            0.6806425021190314
+          ],
+          "cosine_band": [
+            0.6909829874113272,
+            0.6909830219461655
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.00435733795166,
+        "inertia": 1.001674589,
+        "binding_energy": 0.0,
+        "geometric_mean": 4.003892863039902
+      }
+    },
+    {
+      "ports": 10,
+      "sector": "triplet_pair",
+      "stocks": 2,
+      "single_bond_counts_even_odd_by_contrast": [
+        107279645,
+        0,
+        15047516,
+        11890567
+      ],
+      "zero_momentum_gap": 16.942264959216118,
+      "gap_simultaneous_99_interval": [
+        16.92672176289914,
+        16.957808155533094
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        34.056863096,
+        34.056902824,
+        34.056942553
+      ],
+      "implied_speed_using_same_layout": 0.7053150641199756,
+      "implied_speed_interval": [
+        0.70499104311434,
+        0.705638937084128
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.005617151557999999,
+        "held_out_second_shift": [
+          0.02032302645840275,
+          0.020323036003597254
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.022457417635190813,
+            0.022457476226526277
+          ],
+          "lattice_relativistic": [
+            0.020314210283502387,
+            0.020314260933379607
+          ],
+          "cosine_band": [
+            0.02032302798938435,
+            0.020323062524222495
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.942264959216118,
+        "inertia": 34.056902824,
+        "binding_energy": 15.066449716687202,
+        "geometric_mean": 24.020846599037338
+      }
+    },
+    {
+      "ports": 10,
+      "sector": "singlet_pair",
+      "stocks": 2,
+      "single_bond_counts_even_odd_by_contrast": [
+        93903489,
+        13373021,
+        15142586,
+        11798632
+      ],
+      "zero_momentum_gap": 17.933651581406593,
+      "gap_simultaneous_99_interval": [
+        17.918108385089617,
+        17.94919477772357
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        32.053595318,
+        32.053630511,
+        32.053665703
+      ],
+      "implied_speed_using_same_layout": 0.7479899294097856,
+      "implied_speed_interval": [
+        0.7476653051790076,
+        0.7483144135402526
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.0059682124845,
+        "held_out_second_shift": [
+          0.02159321188790275,
+          0.021593221433097252
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.023860919281762993,
+            0.023860978026904685
+          ],
+          "lattice_relativistic": [
+            0.021583774828528395,
+            0.02158382559985785
+          ],
+          "cosine_band": [
+            0.02159317835358338,
+            0.021593212888421524
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 17.933651581406593,
+        "inertia": 32.053630511,
+        "binding_energy": 14.075063094496727,
+        "geometric_mean": 23.97579282325024
+      }
+    },
+    {
+      "ports": 10,
+      "sector": "symmetric_triple",
+      "stocks": 3,
+      "single_bond_counts_even_odd_by_contrast": [
+        107322853,
+        0,
+        14277150,
+        12617725
+      ],
+      "zero_momentum_gap": 16.970688477158546,
+      "gap_simultaneous_99_interval": [
+        16.95514528084157,
+        16.986231673475523
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        1156.885915498,
+        1156.931760395,
+        1156.977608925
+      ],
+      "implied_speed_using_same_layout": 0.12111442143728661,
+      "implied_speed_interval": [
+        0.12105654662427259,
+        0.12117227300161613
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.0001653535305,
+        "held_out_second_shift": [
+          0.0005982491484027478,
+          0.0005982586935972522
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.0006613853569742353,
+            0.0006614235543420999
+          ],
+          "lattice_relativistic": [
+            0.0005982297894383857,
+            0.000598264337371738
+          ],
+          "cosine_band": [
+            0.0005982374260897191,
+            0.0005982719609278655
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": true,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.970688477158546,
+        "inertia": 1156.931760395,
+        "binding_energy": 31.042383536696434,
+        "geometric_mean": 140.12112080266195
+      }
+    },
+    {
+      "ports": 10,
+      "sector": "symmetric_quartet",
+      "stocks": 4,
+      "single_bond_counts_even_odd_by_contrast": [
+        107332031,
+        0,
+        14232846,
+        12652851
+      ],
+      "zero_momentum_gap": 16.967835053801537,
+      "gap_simultaneous_99_interval": [
+        16.95229185748456,
+        16.983378250118513
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        39216.852750631,
+        39269.602690146,
+        39322.494726935
+      ],
+      "implied_speed_using_same_layout": 0.020786671998326307,
+      "implied_speed_interval": [
+        0.02076317091558086,
+        0.02081017212447167
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 4.871606e-06,
+        "held_out_second_shift": [
+          1.7621873402747765e-05,
+          1.763141859725223e-05
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            1.9467325227685605e-05,
+            1.950550598819235e-05
+          ],
+          "lattice_relativistic": [
+            1.7608362051406574e-05,
+            1.7642896875730646e-05
+          ],
+          "cosine_band": [
+            1.760836866872473e-05,
+            1.7642903506871104e-05
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": true,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.967835053801537,
+        "inertia": 39269.602690146,
+        "binding_energy": 47.049594298005104,
+        "geometric_mean": 816.2843506246572
+      }
+    },
+    {
+      "ports": 18,
+      "sector": "single",
+      "stocks": 1,
+      "single_bond_counts_even_odd_by_contrast": [
+        119303703,
+        0,
+        14914025,
+        0
+      ],
+      "zero_momentum_gap": 16.001012921333313,
+      "gap_simultaneous_99_interval": [
+        15.973035167962756,
+        16.02899067470387
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        1.000163098,
+        1.000163209,
+        1.00016332
+      ],
+      "implied_speed_using_same_layout": 3.999800224782196,
+      "implied_speed_interval": [
+        3.9963016500065494,
+        4.0032957428473575
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.06030737907,
+        "held_out_second_shift": [
+          0.23395555239440274,
+          0.23395556193959727
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.23988359698739825,
+            0.2398882638633971
+          ],
+          "lattice_relativistic": [
+            0.23270214286125673,
+            0.23270649235421142
+          ],
+          "cosine_band": [
+            0.2339555378072917,
+            0.2339555748367784
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.001012921333313,
+        "inertia": 1.000163209,
+        "binding_energy": 0.0,
+        "geometric_mean": 4.000453028177083
+      }
+    },
+    {
+      "ports": 18,
+      "sector": "triplet_pair",
+      "stocks": 2,
+      "single_bond_counts_even_odd_by_contrast": [
+        119250830,
+        0,
+        8361440,
+        6605458
+      ],
+      "zero_momentum_gap": 16.943600445985794,
+      "gap_simultaneous_99_interval": [
+        16.915622692615237,
+        16.97157819935635
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        34.005465541,
+        34.005593874,
+        34.005722207
+      ],
+      "implied_speed_using_same_layout": 0.7058747857368638,
+      "implied_speed_interval": [
+        0.7052904338949589,
+        0.7064586586336249
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.0017737446905,
+        "held_out_second_shift": [
+          0.0068810412854027475,
+          0.006881050830597252
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.007093844193542504,
+            0.007093886038565523
+          ],
+          "lattice_relativistic": [
+            0.006879982099867076,
+            0.006880022540315997
+          ],
+          "cosine_band": [
+            0.006881020459898724,
+            0.006881057489385414
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.943600445985794,
+        "inertia": 34.005593874,
+        "binding_energy": 15.058425396680832,
+        "geometric_mean": 24.00369128966456
+      }
+    },
+    {
+      "ports": 18,
+      "sector": "singlet_pair",
+      "stocks": 2,
+      "single_bond_counts_even_odd_by_contrast": [
+        111820863,
+        7426325,
+        8416101,
+        6554439
+      ],
+      "zero_momentum_gap": 17.936613500118256,
+      "gap_simultaneous_99_interval": [
+        17.9086357467477,
+        17.964591253488813
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        32.005105755,
+        32.005219433,
+        32.005333112
+      ],
+      "implied_speed_using_same_layout": 0.7486172333242761,
+      "implied_speed_interval": [
+        0.748031825762807,
+        0.7492021876053263
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.0018846057235,
+        "held_out_second_shift": [
+          0.007311106111902748,
+          0.0073111156570972525
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.0075372143574159965,
+            0.007537256229478705
+          ],
+          "lattice_relativistic": [
+            0.007309985900726664,
+            0.007310026366346534
+          ],
+          "cosine_band": [
+            0.007311093115184331,
+            0.00731113014467102
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 17.936613500118256,
+        "inertia": 32.005219433,
+        "binding_energy": 14.06541234254837,
+        "geometric_mean": 23.959658823868818
+      }
+    },
+    {
+      "ports": 18,
+      "sector": "symmetric_triple",
+      "stocks": 3,
+      "single_bond_counts_even_odd_by_contrast": [
+        119277681,
+        0,
+        7932539,
+        7007508
+      ],
+      "zero_momentum_gap": 16.96871155500412,
+      "gap_simultaneous_99_interval": [
+        16.940733801633563,
+        16.996689308374677
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        1155.058769704,
+        1155.206851465,
+        1155.354971199
+      ],
+      "implied_speed_using_same_layout": 0.12119774952427395,
+      "implied_speed_interval": [
+        0.12109003101694057,
+        0.12130539797414946
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 5.2213552999999996e-05,
+        "held_out_second_shift": [
+          0.00020255416040274775,
+          0.00020256370559725224
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.00020883415622548342,
+            0.00020887233982978226
+          ],
+          "lattice_relativistic": [
+            0.00020253707354186086,
+            0.00020257410565940556
+          ],
+          "cosine_band": [
+            0.00020253797217488357,
+            0.0002025750016615721
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": true,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.96871155500412,
+        "inertia": 1155.206851465,
+        "binding_energy": 31.03432720899582,
+        "geometric_mean": 140.0084706325802
+      }
+    },
+    {
+      "ports": 18,
+      "sector": "symmetric_quartet",
+      "stocks": 4,
+      "single_bond_counts_even_odd_by_contrast": [
+        119274973,
+        0,
+        7912960,
+        7029795
+      ],
+      "zero_momentum_gap": 16.974605843424797,
+      "gap_simultaneous_99_interval": [
+        16.94662809005424,
+        17.002583596795354
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        39081.404589619,
+        39251.646220509,
+        39423.377511984
+      ],
+      "implied_speed_using_same_layout": 0.02079557395685774,
+      "implied_speed_interval": [
+        0.0207331235121127,
+        0.02085798628017483
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 1.536778e-06,
+        "held_out_second_shift": [
+          5.958172402747769e-06,
+          5.967717597252231e-06
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            6.128020780015251e-06,
+            6.166201550414942e-06
+          ],
+          "lattice_relativistic": [
+            5.943238375911038e-06,
+            5.98026785550819e-06
+          ],
+          "cosine_band": [
+            5.943239149427981e-06,
+            5.980268636116526e-06
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": true,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.974605843424797,
+        "inertia": 39251.646220509,
+        "binding_energy": 47.029445841908455,
+        "geometric_mean": 816.2605119070106
+      }
+    },
+    {
+      "ports": 30,
+      "sector": "single",
+      "stocks": 1,
+      "single_bond_counts_even_odd_by_contrast": [
+        125268633,
+        0,
+        8949095,
+        0
+      ],
+      "zero_momentum_gap": 16.00222885608673,
+      "gap_simultaneous_99_interval": [
+        15.955599267135801,
+        16.04885844503766
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        1.000020963,
+        1.000021272,
+        1.00002158
+      ],
+      "implied_speed_using_same_layout": 4.000236051024405,
+      "implied_speed_interval": [
+        3.994402953225165,
+        4.006060661032301
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.021852399642,
+        "held_out_second_shift": [
+          0.08645453712340274,
+          0.08645454666859724
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.08723098586438027,
+            0.08723205607939691
+          ],
+          "lattice_relativistic": [
+            0.08628044573149488,
+            0.08628148950146453
+          ],
+          "cosine_band": [
+            0.08645452496239353,
+            0.08645456272600074
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.00222885608673,
+        "inertia": 1.000021272,
+        "binding_energy": 0.0,
+        "geometric_mean": 4.0003211440456825
+      }
+    },
+    {
+      "ports": 30,
+      "sector": "triplet_pair",
+      "stocks": 2,
+      "single_bond_counts_even_odd_by_contrast": [
+        125237382,
+        0,
+        5016361,
+        3963985
+      ],
+      "zero_momentum_gap": 16.944129690527916,
+      "gap_simultaneous_99_interval": [
+        16.897500101576988,
+        16.990759279478844
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        34.000383786,
+        34.000740161,
+        34.001096543
+      ],
+      "implied_speed_using_same_layout": 0.7059361917991289,
+      "implied_speed_interval": [
+        0.7049604735144753,
+        0.7069105836823336
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.000642717396,
+        "held_out_second_shift": [
+          0.0025427758799027476,
+          0.002542785425097252
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.002570703838776496,
+            0.0025707428200625088
+          ],
+          "lattice_relativistic": [
+            0.0025426179283616567,
+            0.0025426564721983545
+          ],
+          "cosine_band": [
+            0.002542760867890951,
+            0.002542798631498166
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.944129690527916,
+        "inertia": 34.000740161,
+        "binding_energy": 15.060328021645546,
+        "geometric_mean": 24.002353027608045
+      }
+    },
+    {
+      "ports": 30,
+      "sector": "singlet_pair",
+      "stocks": 2,
+      "single_bond_counts_even_odd_by_contrast": [
+        120779480,
+        4454941,
+        5050202,
+        3933105
+      ],
+      "zero_momentum_gap": 17.938279062509537,
+      "gap_simultaneous_99_interval": [
+        17.89164947355861,
+        17.984908651460465
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        32.000347654,
+        32.000663335,
+        32.000979023
+      ],
+      "implied_speed_using_same_layout": 0.7487052829657588,
+      "implied_speed_interval": [
+        0.7477278520790995,
+        0.7496814586493438
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 0.0006828877775,
+        "held_out_second_shift": [
+          0.002701699820902748,
+          0.0027017093660972524
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            0.0027313756590639756,
+            0.0027314146461646918
+          ],
+          "lattice_relativistic": [
+            0.0027015343560991526,
+            0.0027015729056032644
+          ],
+          "cosine_band": [
+            0.002701686755460524,
+            0.002701724519067739
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": false,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 17.938279062509537,
+        "inertia": 32.000663335,
+        "binding_energy": 14.066178649663925,
+        "geometric_mean": 23.959065697323155
+      }
+    },
+    {
+      "ports": 30,
+      "sector": "symmetric_triple",
+      "stocks": 3,
+      "single_bond_counts_even_odd_by_contrast": [
+        125252537,
+        0,
+        4755864,
+        4209327
+      ],
+      "zero_momentum_gap": 16.9718686491251,
+      "gap_simultaneous_99_interval": [
+        16.92523906017417,
+        17.018498238076027
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        1154.600595688,
+        1155.011701288,
+        1155.423099746
+      ],
+      "implied_speed_using_same_layout": 0.12121926292822416,
+      "implied_speed_interval": [
+        0.12103107280476913,
+        0.12140727974360542
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 1.8919995e-05,
+        "held_out_second_shift": [
+          7.484779890274777e-05,
+          7.485734409725223e-05
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            7.566076277649101e-05,
+            7.569894412220304e-05
+          ],
+          "lattice_relativistic": [
+            7.483408000556639e-05,
+            7.487184416609302e-05
+          ],
+          "cosine_band": [
+            7.483420362668365e-05,
+            7.487196723389874e-05
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": true,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.9718686491251,
+        "inertia": 1155.011701288,
+        "binding_energy": 31.034817919135094,
+        "geometric_mean": 140.00966710360558
+      }
+    },
+    {
+      "ports": 30,
+      "sector": "symmetric_quartet",
+      "stocks": 4,
+      "single_bond_counts_even_odd_by_contrast": [
+        125255244,
+        0,
+        4744083,
+        4218401
+      ],
+      "zero_momentum_gap": 16.969056352972984,
+      "gap_simultaneous_99_interval": [
+        16.922426764022056,
+        17.015685941923913
+      ],
+      "inertia_simultaneous_99_interval_and_estimate": [
+        38755.843998782,
+        39224.473421024,
+        39704.574742584
+      ],
+      "implied_speed_using_same_layout": 0.02079937499576393,
+      "implied_speed_interval": [
+        0.02064481745879267,
+        0.020953478512920006
+      ],
+      "held_out_dispersion": {
+        "training_first_shift": 5.57078e-07,
+        "held_out_second_shift": [
+          2.198648902747769e-06,
+          2.208194097252231e-06
+        ],
+        "predicted_second_shift": {
+          "continuum_relativistic": [
+            2.2092215028359417e-06,
+            2.2474022776965562e-06
+          ],
+          "lattice_relativistic": [
+            2.1850831092206424e-06,
+            2.2228467133584754e-06
+          ],
+          "cosine_band": [
+            2.1850832146356334e-06,
+            2.2228468218507138e-06
+          ]
+        },
+        "matches": {
+          "continuum_relativistic": false,
+          "lattice_relativistic": true,
+          "cosine_band": true
+        }
+      },
+      "proxies": {
+        "creation_gap": 16.969056352972984,
+        "inertia": 39224.473421024,
+        "binding_energy": 47.03985907137394,
+        "geometric_mean": 815.8445316952533
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "ports": 10,
+      "singlet_minus_triplet_gap_interval": [
+        0.9603002295565233,
+        1.0224730148244277
+      ],
+      "singlet_minus_triplet_inertia_interval": [
+        -2.0033472349999997,
+        -2.0031973930000007
+      ],
+      "anchors_and_mass_rules": [
+        {
+          "anchor": "single",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 0.5409451584751626,
+            "singlet_pair": 0.5725988833308383,
+            "symmetric_triple": 0.5418526855652418,
+            "symmetric_quartet": 0.5417615793551943
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_quartet",
+            "tau": "singlet_pair",
+            "worst_factor": 3103.271857017083
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 17.37394738563673,
+            "singlet_pair": 16.351988696526643,
+            "symmetric_triple": 590.2025688522078,
+            "symmetric_quartet": 20033.178428446492
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "triplet_pair",
+            "tau": "symmetric_triple",
+            "worst_factor": 6.081426008423922
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "binding_energy",
+          "scalable": false
+        },
+        {
+          "anchor": "single",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 3.065673290137486,
+            "singlet_pair": 3.059923278101862,
+            "symmetric_triple": 17.8830323759723,
+            "symmetric_quartet": 104.17872328311373
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 17.056553814458407
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4827105363921476,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.540900355542712,
+            "symmetric_triple": 0.5118562379463653,
+            "symmetric_quartet": 0.5117701752891693
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_quartet",
+            "tau": "singlet_pair",
+            "worst_factor": 3285.133725262794
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015029395554757598,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.48094131288366543,
+            "symmetric_triple": 17.35891600704118,
+            "symmetric_quartet": 589.2117046690672
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 6.086692017931448
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.477374737076733,
+            "symmetric_triple": 1.052844280666824,
+            "symmetric_quartet": 1.5957504102670057
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1113.5388019124357
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08517539310086451,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5100405151886988,
+            "symmetric_triple": 2.9808169085321294,
+            "symmetric_quartet": 17.36493528294646
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.32862783802403
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4560259113453601,
+            "triplet_pair": 0.4827505194450955,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 0.48356041517534143,
+            "symmetric_quartet": 0.48347911013076156
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": null
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015968695456702833,
+            "triplet_pair": 0.5429351162216401,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 18.44380515270798,
+            "symmetric_quartet": 626.0359731104846
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 5.728664699349575
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.5469915086107893,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 1.1270020821697495,
+            "symmetric_quartet": 1.7081481734935327
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1040.2668969670199
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.085335449249649,
+            "triplet_pair": 0.51195918722197,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 2.9864182689396634,
+            "symmetric_quartet": 17.397566358238226
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.13669908829371
+          }
+        }
+      ],
+      "mixed_additions": [
+        {
+          "sector": "mixed_3_1",
+          "stocks": 3,
+          "weak_isospin": 0.5,
+          "hypercharge": -1.5,
+          "proxies": {
+            "creation_gap": 17.469210756,
+            "inertia": 1122.379173,
+            "binding_energy": 30.54386125785498,
+            "geometric_mean": 140.02527743690416
+          }
+        },
+        {
+          "sector": "mixed_3_2",
+          "stocks": 3,
+          "weak_isospin": 0.5,
+          "hypercharge": -1.5,
+          "proxies": {
+            "creation_gap": 18.468230701,
+            "inertia": 1056.267701,
+            "binding_energy": 29.54484131285498,
+            "geometric_mean": 139.66887836623766
+          }
+        },
+        {
+          "sector": "mixed_4_1",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 17.26329532,
+            "inertia": 38614.974399,
+            "binding_energy": 46.75413403180664,
+            "geometric_mean": 816.4690482952655
+          }
+        },
+        {
+          "sector": "mixed_4_2",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 17.969615702,
+            "inertia": 36986.102071,
+            "binding_energy": 46.04781364980664,
+            "geometric_mean": 815.246000009087
+          }
+        },
+        {
+          "sector": "mixed_4_3",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 18.676852604,
+            "inertia": 35459.27836,
+            "binding_energy": 45.34057674780664,
+            "geometric_mean": 813.7983259837334
+          }
+        }
+      ],
+      "anchors_and_mass_rules_with_mixed": [
+        {
+          "anchor": "single",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 0.5409451584751626,
+            "singlet_pair": 0.5725988833308383,
+            "symmetric_triple": 0.5418526855652418,
+            "symmetric_quartet": 0.5417615793551943,
+            "mixed_3_1": 0.5577698733663093,
+            "mixed_3_2": 0.5896673205948101,
+            "mixed_4_1": 0.5511952531235237,
+            "mixed_4_2": 0.5737471723559864,
+            "mixed_4_3": 0.5963283549164541
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_3",
+            "worst_factor": 2979.7845186297563
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 17.37394738563673,
+            "singlet_pair": 16.351988696526643,
+            "symmetric_triple": 590.2025688522078,
+            "symmetric_quartet": 20033.178428446492,
+            "mixed_3_1": 572.5757506256456,
+            "mixed_3_2": 538.8493356885374,
+            "mixed_4_1": 19699.2232961699,
+            "mixed_4_2": 18868.262763122,
+            "mixed_4_3": 18089.361787917554
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_2",
+            "tau": "mixed_3_1",
+            "worst_factor": 5.0999206938264665
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "binding_energy",
+          "scalable": false
+        },
+        {
+          "anchor": "single",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 3.065673290137486,
+            "singlet_pair": 3.059923278101862,
+            "symmetric_triple": 17.8830323759723,
+            "symmetric_quartet": 104.17872328311373,
+            "mixed_3_1": 17.87080031557305,
+            "mixed_3_2": 17.825314695111366,
+            "mixed_4_1": 104.20229542130626,
+            "mixed_4_2": 104.04620323496191,
+            "mixed_4_3": 103.86144306949255
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_1",
+            "worst_factor": 17.05269536352911
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4827105363921476,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.540900355542712,
+            "symmetric_triple": 0.5118562379463653,
+            "symmetric_quartet": 0.5117701752891693,
+            "mixed_3_1": 0.5268922654194804,
+            "mixed_3_2": 0.5570239004070259,
+            "mixed_4_1": 0.5206816098796121,
+            "mixed_4_2": 0.5419850763831637,
+            "mixed_4_3": 0.5633161862248062
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_3",
+            "worst_factor": 3154.4096254512183
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015029395554757598,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.48094131288366543,
+            "symmetric_triple": 17.35891600704118,
+            "symmetric_quartet": 589.2117046690672,
+            "mixed_3_1": 16.840479671426216,
+            "mixed_3_2": 15.848525323869854,
+            "mixed_4_1": 579.3894853205755,
+            "mixed_4_2": 554.9494458161782,
+            "mixed_4_3": 532.0405712704929
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_4_3",
+            "tau": "mixed_4_1",
+            "worst_factor": 5.035479381097364
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.477374737076733,
+            "symmetric_triple": 1.052844280666824,
+            "symmetric_quartet": 1.5957504102670057,
+            "mixed_3_1": 1.0359362256058215,
+            "mixed_3_2": 1.00205311756027,
+            "mixed_4_1": 1.5857294770785597,
+            "mixed_4_2": 1.5617736692512383,
+            "mixed_4_3": 1.5377867764127102
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1113.5388019124357
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08517539310086451,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5100405151886988,
+            "symmetric_triple": 2.9808169085321294,
+            "symmetric_quartet": 17.36493528294646,
+            "mixed_3_1": 2.978778018723192,
+            "mixed_3_2": 2.971196289645218,
+            "mixed_4_1": 17.36886438325883,
+            "mixed_4_2": 17.34284629982852,
+            "mixed_4_3": 17.31204972049703
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_1",
+            "worst_factor": 102.30547955183033
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4560259113453601,
+            "triplet_pair": 0.4827505194450955,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 0.48356041517534143,
+            "symmetric_quartet": 0.48347911013076156,
+            "mixed_3_1": 0.49776523900763264,
+            "mixed_3_2": 0.5262311730811293,
+            "mixed_4_1": 0.4918979134800213,
+            "mixed_4_2": 0.5120237072936563,
+            "mixed_4_3": 0.5321756162995133
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_2",
+            "tau": "mixed_4_3",
+            "worst_factor": 3338.9917643275276
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015968695456702833,
+            "triplet_pair": 0.5429351162216401,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 18.44380515270798,
+            "symmetric_quartet": 626.0359731104846,
+            "mixed_3_1": 17.892967833471698,
+            "mixed_3_2": 16.839018802363416,
+            "mixed_4_1": 615.5998894427455,
+            "mixed_4_2": 589.6324081575807,
+            "mixed_4_3": 565.2917858389368
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_4_3",
+            "tau": "mixed_4_1",
+            "worst_factor": 5.3501843385708385
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.5469915086107893,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 1.1270020821697495,
+            "symmetric_quartet": 1.7081481734935327,
+            "mixed_3_1": 1.1089030967745668,
+            "mixed_3_2": 1.0726334090164364,
+            "mixed_4_1": 1.6974214090744777,
+            "mixed_4_2": 1.6717782576633782,
+            "mixed_4_3": 1.6461018317472091
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1040.2668969670199
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.085335449249649,
+            "triplet_pair": 0.51195918722197,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 2.9864182689396634,
+            "symmetric_quartet": 17.397566358238226,
+            "mixed_3_1": 2.984375547779455,
+            "mixed_3_2": 2.976779571601313,
+            "mixed_4_1": 17.401502841864502,
+            "mixed_4_2": 17.375435866916572,
+            "mixed_4_3": 17.344581416623715
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_1",
+            "worst_factor": 102.11359421929149
+          }
+        }
+      ]
+    },
+    {
+      "ports": 18,
+      "singlet_minus_triplet_gap_interval": [
+        0.9370575473913476,
+        1.0489685608735755
+      ],
+      "singlet_minus_triplet_inertia_interval": [
+        -2.0006164519999956,
+        -2.000132428999997
+      ],
+      "anchors_and_mass_rules": [
+        {
+          "anchor": "single",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 0.5411008722620231,
+            "singlet_pair": 0.5728131539268064,
+            "symmetric_triple": 0.5419028058909822,
+            "symmetric_quartet": 0.542091042424059
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_quartet",
+            "tau": "singlet_pair",
+            "worst_factor": 3102.111024892867
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 17.373987196128,
+            "singlet_pair": 16.351964759049835,
+            "symmetric_triple": 590.213160828748,
+            "symmetric_quartet": 20054.276993041443
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "triplet_pair",
+            "tau": "symmetric_triple",
+            "worst_factor": 6.0814120735364225
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "binding_energy",
+          "scalable": false
+        },
+        {
+          "anchor": "single",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 3.0661180059635798,
+            "singlet_pair": 3.060493507023226,
+            "symmetric_triple": 17.884019904006035,
+            "symmetric_quartet": 104.2652574936573
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 17.042397848661093
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4825716257205296,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5409470499916085,
+            "symmetric_triple": 0.5117562720397293,
+            "symmetric_quartet": 0.5119340368074734
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_quartet",
+            "tau": "singlet_pair",
+            "worst_factor": 3284.8501531297097
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015029361116628125,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.48093950681951253,
+            "symmetric_triple": 17.35918775939545,
+            "symmetric_quartet": 589.8308997588425
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 6.086596732777067
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.47730162740977133,
+            "symmetric_triple": 1.0531319325500328,
+            "symmetric_quartet": 1.5959170260952065
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1113.422547002763
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08516303909321314,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5100615722032334,
+            "symmetric_triple": 2.9805491462792415,
+            "symmetric_quartet": 17.37683842208727
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.25853269956107
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.45585532702282666,
+            "triplet_pair": 0.4827088485099082,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 0.4834242427708673,
+            "symmetric_quartet": 0.4835921660635229
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": null
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.01596871883311556,
+            "triplet_pair": 0.5429371550968767,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 18.444163151709446,
+            "symmetric_quartet": 626.6962197688989
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 5.728553506652719
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.5470752928778625,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 1.1274826683320496,
+            "symmetric_quartet": 1.70858819432188
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1039.9989920949001
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08531954961089203,
+            "triplet_pair": 0.5119380518676637,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 2.9860267254593476,
+            "symmetric_quartet": 17.4087731440749
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.07094924462152
+          }
+        }
+      ],
+      "mixed_additions": [
+        {
+          "sector": "mixed_3_1",
+          "stocks": 3,
+          "weak_isospin": 0.5,
+          "hypercharge": -1.5,
+          "proxies": {
+            "creation_gap": 17.469210747,
+            "inertia": 1120.666441,
+            "binding_energy": 30.533828016999937,
+            "geometric_mean": 139.91839848611562
+          }
+        },
+        {
+          "sector": "mixed_3_2",
+          "stocks": 3,
+          "weak_isospin": 0.5,
+          "hypercharge": -1.5,
+          "proxies": {
+            "creation_gap": 18.468230703,
+            "inertia": 1054.673286,
+            "binding_energy": 29.53480806099994,
+            "geometric_mean": 139.56342487248978
+          }
+        },
+        {
+          "sector": "mixed_4_1",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 17.26329532,
+            "inertia": 38550.843297,
+            "binding_energy": 46.740756365333255,
+            "geometric_mean": 815.79077751048
+          }
+        },
+        {
+          "sector": "mixed_4_2",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 17.969615721,
+            "inertia": 36952.620439,
+            "binding_energy": 46.034435964333255,
+            "geometric_mean": 814.8769165786944
+          }
+        },
+        {
+          "sector": "mixed_4_3",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 18.676852591,
+            "inertia": 35363.482339,
+            "binding_energy": 45.32719909433325,
+            "geometric_mean": 812.6983122598047
+          }
+        }
+      ],
+      "anchors_and_mass_rules_with_mixed": [
+        {
+          "anchor": "single",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 0.5411008722620231,
+            "singlet_pair": 0.5728131539268064,
+            "symmetric_triple": 0.5419028058909822,
+            "symmetric_quartet": 0.542091042424059,
+            "mixed_3_1": 0.5578864541255326,
+            "mixed_3_2": 0.5897905686802899,
+            "mixed_4_1": 0.5513104599903366,
+            "mixed_4_2": 0.5738670934695042,
+            "mixed_4_3": 0.5964529947643807
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_3",
+            "worst_factor": 2979.1618377269565
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 17.373987196128,
+            "singlet_pair": 16.351964759049835,
+            "symmetric_triple": 590.213160828748,
+            "symmetric_quartet": 20054.276993041443,
+            "mixed_3_1": 572.5659275120335,
+            "mixed_3_2": 538.8489974607476,
+            "mixed_4_1": 19696.225871653332,
+            "mixed_4_2": 18879.668937687195,
+            "mixed_4_3": 18067.753547984532
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_2",
+            "tau": "mixed_3_1",
+            "worst_factor": 5.099917492681378
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "binding_energy",
+          "scalable": false
+        },
+        {
+          "anchor": "single",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 3.0661180059635798,
+            "singlet_pair": 3.060493507023226,
+            "symmetric_triple": 17.884019904006035,
+            "symmetric_quartet": 104.2652574936573,
+            "mixed_3_1": 17.87251451399005,
+            "mixed_3_2": 17.82717186334328,
+            "mixed_4_1": 104.20525584333434,
+            "mixed_4_2": 104.08852356978184,
+            "mixed_4_3": 103.8102389572442
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 17.042397848661093
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4825716257205296,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5409470499916085,
+            "symmetric_triple": 0.5117562720397293,
+            "symmetric_quartet": 0.5119340368074734,
+            "mixed_3_1": 0.5268507357427895,
+            "mixed_3_2": 0.5569799961005144,
+            "mixed_4_1": 0.5206405699953546,
+            "mixed_4_2": 0.5419423579425231,
+            "mixed_4_3": 0.5632717855108473
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_3",
+            "worst_factor": 3154.6582763566807
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015029361116628125,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.48093950681951253,
+            "symmetric_triple": 17.35918775939545,
+            "symmetric_quartet": 589.8308997588425,
+            "mixed_3_1": 16.84015216868013,
+            "mixed_3_2": 15.848479060935757,
+            "mixed_4_1": 579.2999982877352,
+            "mixed_4_2": 555.2836494942741,
+            "mixed_4_3": 531.4038165288401
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_4_3",
+            "tau": "mixed_4_1",
+            "worst_factor": 5.029452838112584
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.47730162740977133,
+            "symmetric_triple": 1.0531319325500328,
+            "symmetric_quartet": 1.5959170260952065,
+            "mixed_3_1": 1.0361477821363076,
+            "mixed_3_2": 1.0022466181177314,
+            "mixed_4_1": 1.5861205157882465,
+            "mixed_4_2": 1.562151941767121,
+            "mixed_4_3": 1.538152267900892
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1113.422547002763
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08516303909321314,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5100615722032334,
+            "symmetric_triple": 2.9805491462792415,
+            "symmetric_quartet": 17.37683842208727,
+            "mixed_3_1": 2.9786316590155386,
+            "mixed_3_2": 2.971074856943036,
+            "mixed_4_1": 17.36683855244916,
+            "mixed_4_2": 17.347383962253687,
+            "mixed_4_3": 17.301005073794947
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.25853269956107
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.45585532702282666,
+            "triplet_pair": 0.4827088485099082,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 0.4834242427708673,
+            "symmetric_quartet": 0.4835921660635229,
+            "mixed_3_1": 0.4976830415083995,
+            "mixed_3_2": 0.5261442752430174,
+            "mixed_4_1": 0.491816685123612,
+            "mixed_4_2": 0.5119391560549035,
+            "mixed_4_3": 0.5320877364130016
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_2",
+            "tau": "mixed_4_3",
+            "worst_factor": 3339.543233939081
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.01596871883311556,
+            "triplet_pair": 0.5429371550968767,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 18.444163151709446,
+            "symmetric_quartet": 626.6962197688989,
+            "mixed_3_1": 17.892687054475815,
+            "mixed_3_2": 16.839032883214234,
+            "mixed_4_1": 615.507121087565,
+            "mixed_4_2": 589.989714305948,
+            "mixed_4_3": 564.6173557973163
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_4_3",
+            "tau": "mixed_4_1",
+            "worst_factor": 5.343801219027036
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.5470752928778625,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 1.1274826683320496,
+            "symmetric_quartet": 1.70858819432188,
+            "mixed_3_1": 1.1092994430058056,
+            "mixed_3_2": 1.0730048689967597,
+            "mixed_4_1": 1.6981000539096065,
+            "mixed_4_2": 1.6724393071805457,
+            "mixed_4_3": 1.6467452649684988
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1039.9989920949001
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08531954961089203,
+            "triplet_pair": 0.5119380518676637,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 2.9860267254593476,
+            "symmetric_quartet": 17.4087731440749,
+            "mixed_3_1": 2.9841057142851843,
+            "mixed_3_2": 2.976535024509554,
+            "mixed_4_1": 17.39875489692478,
+            "mixed_4_2": 17.379264553566724,
+            "mixed_4_3": 17.33280043113889
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.07094924462152
+          }
+        }
+      ]
+    },
+    {
+      "ports": 30,
+      "singlet_minus_triplet_gap_interval": [
+        0.9008901940797642,
+        1.0874085498834773
+      ],
+      "singlet_minus_triplet_inertia_interval": [
+        -2.0007488890000005,
+        -1.9994047630000011
+      ],
+      "anchors_and_mass_rules": [
+        {
+          "anchor": "single",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 0.5410766568884341,
+            "singlet_pair": 0.5728228149068217,
+            "symmetric_triple": 0.5419624446661163,
+            "symmetric_quartet": 0.541872639652347
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_quartet",
+            "tau": "singlet_pair",
+            "worst_factor": 3102.058706039921
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 17.373972965801418,
+            "singlet_pair": 16.35195754672802,
+            "symmetric_triple": 590.197212717731,
+            "symmetric_quartet": 20043.238399743823
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "triplet_pair",
+            "tau": "symmetric_triple",
+            "worst_factor": 6.081417054577893
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "binding_energy",
+          "scalable": false
+        },
+        {
+          "anchor": "single",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 3.0660481420235173,
+            "singlet_pair": 3.060518640876672,
+            "symmetric_triple": 17.88476234786555,
+            "symmetric_quartet": 104.21555785414414
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 17.050525243907625
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4825932227568302,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5409803835042045,
+            "symmetric_triple": 0.5118354987450069,
+            "symmetric_quartet": 0.5117506858682755
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_quartet",
+            "tau": "singlet_pair",
+            "worst_factor": 3284.6477509774427
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015029373426576889,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.4809396886108262,
+            "symmetric_triple": 17.35873291575665,
+            "symmetric_quartet": 589.5067185184932
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 6.0867562173327245
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.47726732909572983,
+            "symmetric_triple": 1.0530155364969571,
+            "symmetric_quartet": 1.5960687304771703
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1113.3167175506019
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.0851649796450842,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.510077383528301,
+            "symmetric_triple": 2.9807408004584484,
+            "symmetric_quartet": 17.36895125002645
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.30496789478258
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4558476387654989,
+            "triplet_pair": 0.4826791055063305,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 0.48346929160428337,
+            "symmetric_quartet": 0.48338917910420726
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": null
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.01596872587640312,
+            "triplet_pair": 0.5429369498710219,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 18.44367290809598,
+            "symmetric_quartet": 626.3515399566345
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 5.7287057749555155
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.5471146078677132,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 1.1274390711589708,
+            "symmetric_quartet": 1.7088734065418592
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1039.8254155033417
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08531884894237547,
+            "triplet_pair": 0.5119221828657948,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 2.9861261653617848,
+            "symmetric_quartet": 17.40033208678195
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "symmetric_triple",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.12046477836095
+          }
+        }
+      ],
+      "mixed_additions": [
+        {
+          "sector": "mixed_3_1",
+          "stocks": 3,
+          "weak_isospin": 0.5,
+          "hypercharge": -1.5,
+          "proxies": {
+            "creation_gap": 17.469210734,
+            "inertia": 1120.537061,
+            "binding_energy": 30.537475834260192,
+            "geometric_mean": 139.91032147009747
+          }
+        },
+        {
+          "sector": "mixed_3_2",
+          "stocks": 3,
+          "weak_isospin": 0.5,
+          "hypercharge": -1.5,
+          "proxies": {
+            "creation_gap": 18.468230693,
+            "inertia": 1054.541246,
+            "binding_energy": 29.538455875260194,
+            "geometric_mean": 139.55468822799062
+          }
+        },
+        {
+          "sector": "mixed_4_1",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 17.263295329,
+            "inertia": 38467.099628,
+            "binding_energy": 46.74562009534692,
+            "geometric_mean": 814.9042283165735
+          }
+        },
+        {
+          "sector": "mixed_4_2",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 17.969615703,
+            "inertia": 36889.785712,
+            "binding_energy": 46.03929972134692,
+            "geometric_mean": 814.1838076323185
+          }
+        },
+        {
+          "sector": "mixed_4_3",
+          "stocks": 4,
+          "weak_isospin": 1.0,
+          "hypercharge": -2.0,
+          "proxies": {
+            "creation_gap": 18.676852594,
+            "inertia": 35403.422555,
+            "binding_energy": 45.33206283034693,
+            "geometric_mean": 813.157121584033
+          }
+        }
+      ],
+      "anchors_and_mass_rules_with_mixed": [
+        {
+          "anchor": "single",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 0.5410766568884341,
+            "singlet_pair": 0.5728228149068217,
+            "symmetric_triple": 0.5419624446661163,
+            "symmetric_quartet": 0.541872639652347,
+            "mixed_3_1": 0.5578440625201432,
+            "mixed_3_2": 0.5897457529258011,
+            "mixed_4_1": 0.5512685687666038,
+            "mixed_4_2": 0.5738234874101826,
+            "mixed_4_3": 0.5964076731783292
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_3",
+            "worst_factor": 2979.3882270671065
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 17.373972965801418,
+            "singlet_pair": 16.35195754672802,
+            "symmetric_triple": 590.197212717731,
+            "symmetric_quartet": 20043.238399743823,
+            "mixed_3_1": 572.581082435471,
+            "mixed_3_2": 538.858007577788,
+            "mixed_4_1": 19656.2294186835,
+            "mixed_4_2": 18850.240807688493,
+            "mixed_4_3": 18090.726950495988
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_2",
+            "tau": "mixed_3_1",
+            "worst_factor": 5.10000276861902
+          }
+        },
+        {
+          "anchor": "single",
+          "rule": "binding_energy",
+          "scalable": false
+        },
+        {
+          "anchor": "single",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.51099895069,
+            "triplet_pair": 3.0660481420235173,
+            "singlet_pair": 3.060518640876672,
+            "symmetric_triple": 17.88476234786555,
+            "symmetric_quartet": 104.21555785414414,
+            "mixed_3_1": 17.87207198810435,
+            "mixed_3_2": 17.826643581983113,
+            "mixed_4_1": 104.09544398764848,
+            "mixed_4_2": 104.0034178226348,
+            "mixed_4_3": 103.87226947867175
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 17.050525243907625
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4825932227568302,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.5409803835042045,
+            "symmetric_triple": 0.5118354987450069,
+            "symmetric_quartet": 0.5117506858682755,
+            "mixed_3_1": 0.5268342793343174,
+            "mixed_3_2": 0.5569625987045795,
+            "mixed_4_1": 0.5206243082229226,
+            "mixed_4_2": 0.5419254300012062,
+            "mixed_4_3": 0.5632541919849088
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "mixed_4_3",
+            "worst_factor": 3154.756813683171
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.015029373426576889,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.4809396886108262,
+            "symmetric_triple": 17.35873291575665,
+            "symmetric_quartet": 589.5067185184932,
+            "mixed_3_1": 16.840611694596,
+            "mixed_3_2": 15.84875704510182,
+            "mixed_4_1": 578.124107090543,
+            "mixed_4_2": 554.4185715001956,
+            "mixed_4_3": 532.0799397535114
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_4_3",
+            "tau": "mixed_4_1",
+            "worst_factor": 5.035851982728159
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.47726732909572983,
+            "symmetric_triple": 1.0530155364969571,
+            "symmetric_quartet": 1.5960687304771703,
+            "mixed_3_1": 1.0361406528198032,
+            "mixed_3_2": 1.002243771554425,
+            "mixed_4_1": 1.5860851625372288,
+            "mixed_4_2": 1.5621196174676775,
+            "mixed_4_3": 1.5381229748533314
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1113.3167175506019
+          }
+        },
+        {
+          "anchor": "triplet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.0851649796450842,
+            "triplet_pair": 0.51099895069,
+            "singlet_pair": 0.510077383528301,
+            "symmetric_triple": 2.9807408004584484,
+            "symmetric_quartet": 17.36895125002645,
+            "mixed_3_1": 2.9786257780512746,
+            "mixed_3_2": 2.9710545114617846,
+            "mixed_4_1": 17.34893262771542,
+            "mixed_4_2": 17.333595205868228,
+            "mixed_4_3": 17.31173753663228
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.30496789478258
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "creation_gap",
+          "mapped_MeV_per_c2": {
+            "single": 0.4558476387654989,
+            "triplet_pair": 0.4826791055063305,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 0.48346929160428337,
+            "symmetric_quartet": 0.48338917910420726,
+            "mixed_3_1": 0.4976368314568771,
+            "mixed_3_2": 0.5260954226622224,
+            "mixed_4_1": 0.491771020387753,
+            "mixed_4_2": 0.5118916221861327,
+            "mixed_4_3": 0.5320383323544212
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_2",
+            "tau": "mixed_4_3",
+            "worst_factor": 3339.853337515324
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "inertia",
+          "mapped_MeV_per_c2": {
+            "single": 0.01596872587640312,
+            "triplet_pair": 0.5429369498710219,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 18.44367290809598,
+            "symmetric_quartet": 626.3515399566345,
+            "mixed_3_1": 17.893168537978262,
+            "mixed_3_2": 16.83932187667963,
+            "mixed_4_1": 614.2575027342224,
+            "mixed_4_2": 589.0703449698022,
+            "mixed_4_3": 565.3355240499948
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_4_3",
+            "tau": "mixed_4_1",
+            "worst_factor": 5.350598297339852
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "binding_energy",
+          "mapped_MeV_per_c2": {
+            "single": 0.0,
+            "triplet_pair": 0.5471146078677132,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 1.1274390711589708,
+            "symmetric_quartet": 1.7088734065418592,
+            "mixed_3_1": 1.1093715284499832,
+            "mixed_3_2": 1.0730789316131328,
+            "mixed_4_1": 1.6981842341840563,
+            "mixed_4_2": 1.672524886399959,
+            "mixed_4_3": 1.6468322432030176
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 1039.8254155033417
+          }
+        },
+        {
+          "anchor": "singlet_pair",
+          "rule": "geometric_mean",
+          "mapped_MeV_per_c2": {
+            "single": 0.08531884894237547,
+            "triplet_pair": 0.5119221828657948,
+            "singlet_pair": 0.51099895069,
+            "symmetric_triple": 2.9861261653617848,
+            "symmetric_quartet": 17.40033208678195,
+            "mixed_3_1": 2.9840073217007,
+            "mixed_3_2": 2.9764223759501913,
+            "mixed_4_1": 17.38027729641968,
+            "mixed_4_2": 17.36491216414114,
+            "mixed_4_3": 17.343015004210546
+          },
+          "closest_ordered_pair_after_viewing_benchmarks": {
+            "muon": "mixed_3_1",
+            "tau": "symmetric_quartet",
+            "worst_factor": 102.12046477836095
+          }
+        }
+      ]
+    }
+  ],
+  "e_and_muon_fitted_power_checks": [
+    {
+      "electron_anchor": "single",
+      "muon_stocks": 2,
+      "tau_stocks": 3,
+      "power_fitted_using_electron_and_muon": 1.5119267363157733,
+      "predicted_tau_MeV_per_c2": 21818.233859739456,
+      "fraction_of_benchmark_tau": 12.278611909157624
+    },
+    {
+      "electron_anchor": "single",
+      "muon_stocks": 3,
+      "tau_stocks": 4,
+      "power_fitted_using_electron_and_muon": 0.7560561424002709,
+      "predicted_tau_MeV_per_c2": 1518.8103974772728,
+      "fraction_of_benchmark_tau": 0.854738451980254
+    },
+    {
+      "electron_anchor": "singlet_pair",
+      "muon_stocks": 3,
+      "tau_stocks": 4,
+      "power_fitted_using_electron_and_muon": 1.486731948487072,
+      "predicted_tau_MeV_per_c2": 19963.803729019954,
+      "fraction_of_benchmark_tau": 11.234997286904916
+    },
+    {
+      "electron_anchor": "singlet_pair",
+      "muon_stocks": 4,
+      "tau_stocks": 5,
+      "power_fitted_using_electron_and_muon": 0.7497030501673442,
+      "predicted_tau_MeV_per_c2": 1485.1705348604958,
+      "fraction_of_benchmark_tau": 0.8358070013227846
+    },
+    {
+      "electron_anchor": "triplet_pair",
+      "muon_stocks": 3,
+      "tau_stocks": 4,
+      "power_fitted_using_electron_and_muon": 1.5122978788331065,
+      "predicted_tau_MeV_per_c2": 21846.776089600717,
+      "fraction_of_benchmark_tau": 12.294674573337563
+    },
+    {
+      "electron_anchor": "triplet_pair",
+      "muon_stocks": 4,
+      "tau_stocks": 5,
+      "power_fitted_using_electron_and_muon": 0.7561490198049703,
+      "predicted_tau_MeV_per_c2": 1519.3077955618235,
+      "fraction_of_benchmark_tau": 0.8550183718896205
+    }
+  ],
+  "changed_guide_predictions": [
+    {
+      "stocks": 1,
+      "contrast_weight": 8,
+      "exchange_weight": 1,
+      "predicted_zero_momentum_bond_cost": 16.0,
+      "predicted_first_relative_phase_per_exposure": 0.021852399266,
+      "predicted_inertia_from_finite_differences": 1.000021,
+      "analytic_long_guide_inertia": 1.0
+    },
+    {
+      "stocks": 1,
+      "contrast_weight": 4,
+      "exchange_weight": 1,
+      "predicted_zero_momentum_bond_cost": 8.0,
+      "predicted_first_relative_phase_per_exposure": 0.021852399266,
+      "predicted_inertia_from_finite_differences": 1.000021,
+      "analytic_long_guide_inertia": 1.0
+    },
+    {
+      "stocks": 1,
+      "contrast_weight": 8,
+      "exchange_weight": 2,
+      "predicted_zero_momentum_bond_cost": 16.0,
+      "predicted_first_relative_phase_per_exposure": 0.043704798532,
+      "predicted_inertia_from_finite_differences": 0.500011,
+      "analytic_long_guide_inertia": 0.5
+    },
+    {
+      "stocks": 1,
+      "contrast_weight": 16,
+      "exchange_weight": 2,
+      "predicted_zero_momentum_bond_cost": 32.0,
+      "predicted_first_relative_phase_per_exposure": 0.043704798532,
+      "predicted_inertia_from_finite_differences": 0.500011,
+      "analytic_long_guide_inertia": 0.5
+    },
+    {
+      "stocks": 2,
+      "contrast_weight": 8,
+      "exchange_weight": 1,
+      "predicted_zero_momentum_bond_cost": 16.9411764706,
+      "predicted_first_relative_phase_per_exposure": 0.000642717626,
+      "predicted_inertia_from_finite_differences": 34.000724,
+      "analytic_long_guide_inertia": 34.0
+    },
+    {
+      "stocks": 2,
+      "contrast_weight": 4,
+      "exchange_weight": 1,
+      "predicted_zero_momentum_bond_cost": 8.8888888889,
+      "predicted_first_relative_phase_per_exposure": 0.001214022181,
+      "predicted_inertia_from_finite_differences": 18.000383,
+      "analytic_long_guide_inertia": 18.0
+    },
+    {
+      "stocks": 2,
+      "contrast_weight": 8,
+      "exchange_weight": 2,
+      "predicted_zero_momentum_bond_cost": 17.7777777778,
+      "predicted_first_relative_phase_per_exposure": 0.002428044363,
+      "predicted_inertia_from_finite_differences": 9.000192,
+      "analytic_long_guide_inertia": 9.0
+    },
+    {
+      "stocks": 2,
+      "contrast_weight": 16,
+      "exchange_weight": 2,
+      "predicted_zero_momentum_bond_cost": 33.8823529412,
+      "predicted_first_relative_phase_per_exposure": 0.001285435251,
+      "predicted_inertia_from_finite_differences": 17.000362,
+      "analytic_long_guide_inertia": 17.0
+    },
+    {
+      "stocks": 3,
+      "contrast_weight": 8,
+      "exchange_weight": 1,
+      "predicted_zero_momentum_bond_cost": 16.9696969697,
+      "predicted_first_relative_phase_per_exposure": 1.8919826e-05,
+      "predicted_inertia_from_finite_differences": 1155.024597,
+      "analytic_long_guide_inertia": 1155.0
+    },
+    {
+      "stocks": 3,
+      "contrast_weight": 4,
+      "exchange_weight": 1,
+      "predicted_zero_momentum_bond_cost": 8.9411764706,
+      "predicted_first_relative_phase_per_exposure": 6.7654487e-05,
+      "predicted_inertia_from_finite_differences": 323.006879,
+      "analytic_long_guide_inertia": 323.0
+    },
+    {
+      "stocks": 3,
+      "contrast_weight": 8,
+      "exchange_weight": 2,
+      "predicted_zero_momentum_bond_cost": 17.8823529412,
+      "predicted_first_relative_phase_per_exposure": 0.000135308974,
+      "predicted_inertia_from_finite_differences": 161.503439,
+      "analytic_long_guide_inertia": 161.5
+    },
+    {
+      "stocks": 3,
+      "contrast_weight": 16,
+      "exchange_weight": 2,
+      "predicted_zero_momentum_bond_cost": 33.9393939394,
+      "predicted_first_relative_phase_per_exposure": 3.7839652e-05,
+      "predicted_inertia_from_finite_differences": 577.512298,
+      "analytic_long_guide_inertia": 577.5
+    }
+  ]
+}

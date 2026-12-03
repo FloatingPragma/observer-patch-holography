@@ -1,0 +1,1056 @@
+{
+  "source_sha256": "3dad582ab1a3b9e2561db3bae2dfbdafb990472a64575bfd5bca39f779a41872",
+  "counts": {
+    "source_services": 21,
+    "staged_coin_entropy_1_bit": 13,
+    "partner_services": 23,
+    "staged_coin_entropy_0_bit": 31,
+    "source_had_earlier_quiet_service_with_eventual_receiver": 11
+  },
+  "cases": [
+    {
+      "board": "l13",
+      "component_id": 1719147,
+      "formation_rank": 1,
+      "forming_pair_offsets": [
+        573049,
+        573054
+      ],
+      "booked_receiver_offset": 573051,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 2,
+          "peer": 573051,
+          "incoming_loads": [
+            1,
+            0
+          ],
+          "staged_collar": {
+            "signed_contrast": 1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 3,
+          "peer": 573002,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 13,
+          "peer": 573042,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 15,
+          "peer": 573055,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l13",
+      "component_id": 128787,
+      "formation_rank": 4,
+      "forming_pair_offsets": [
+        42929,
+        42940
+      ],
+      "booked_receiver_offset": 42931,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 11,
+          "peer": 42906,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 21,
+          "peer": 42931,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 5,
+          "peer": 42934,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l13",
+      "component_id": 18110,
+      "formation_rank": 1,
+      "forming_pair_offsets": [
+        6036,
+        6120
+      ],
+      "booked_receiver_offset": 6039,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 3,
+          "peer": 6068,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 4,
+          "peer": 6039,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 2,
+          "peer": 6132,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l13",
+      "component_id": 11631,
+      "formation_rank": 4,
+      "forming_pair_offsets": [
+        3877,
+        3885
+      ],
+      "booked_receiver_offset": 3879,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 5,
+          "peer": 3879,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 10,
+          "peer": 3898,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 20,
+          "peer": 3882,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l13",
+      "component_id": 7796,
+      "formation_rank": 40,
+      "forming_pair_offsets": [
+        2598,
+        2604
+      ],
+      "booked_receiver_offset": 2599,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 44,
+          "peer": 3353,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 46,
+          "peer": 2599,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 41,
+          "peer": 2607,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 42,
+          "peer": 2593,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l13",
+      "component_id": 61464,
+      "formation_rank": 14,
+      "forming_pair_offsets": [
+        20488,
+        204804
+      ],
+      "booked_receiver_offset": 20491,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 15,
+          "peer": 20491,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 16,
+          "peer": 204848,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l13",
+      "component_id": 1268796,
+      "formation_rank": 6,
+      "forming_pair_offsets": [
+        423112,
+        423160
+      ],
+      "booked_receiver_offset": 423115,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 7,
+          "peer": 422932,
+          "incoming_loads": [
+            1,
+            0
+          ],
+          "staged_collar": {
+            "signed_contrast": 1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 28,
+          "peer": 423140,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 30,
+          "peer": 423163,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": false
+    },
+    {
+      "board": "l202",
+      "component_id": 4391485517,
+      "formation_rank": 18,
+      "forming_pair_offsets": [
+        1463828505,
+        1464008742
+      ],
+      "booked_receiver_offset": 1463828507,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 19,
+          "peer": 1463828507,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 27,
+          "peer": 1464008743,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l202",
+      "component_id": 4293609368,
+      "formation_rank": 9,
+      "forming_pair_offsets": [
+        1431203122,
+        1431203134
+      ],
+      "booked_receiver_offset": 1431203123,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 10,
+          "peer": 1431203077,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 28,
+          "peer": 1431203129,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 29,
+          "peer": 1431203135,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": false
+    },
+    {
+      "board": "l202",
+      "component_id": 4290841757,
+      "formation_rank": 11,
+      "forming_pair_offsets": [
+        1430280585,
+        1430280966
+      ],
+      "booked_receiver_offset": 1430280587,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 12,
+          "peer": 1430280587,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 35,
+          "peer": 1430280972,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 38,
+          "peer": 1430280967,
+          "incoming_loads": [
+            1,
+            0
+          ],
+          "staged_collar": {
+            "signed_contrast": 1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l202",
+      "component_id": 4290795087,
+      "formation_rank": 3,
+      "forming_pair_offsets": [
+        1430265029,
+        1430265037
+      ],
+      "booked_receiver_offset": 1430265031,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 4,
+          "peer": 1430265074,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 5,
+          "peer": 1430265031,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 42,
+          "peer": 1430265034,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l202",
+      "component_id": 4290827250,
+      "formation_rank": 13,
+      "forming_pair_offsets": [
+        1430275750,
+        1430275929
+      ],
+      "booked_receiver_offset": 1430275751,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "partner",
+          "rank": 15,
+          "peer": 1430275931,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 34,
+          "peer": 1430275934,
+          "incoming_loads": [
+            1,
+            0
+          ],
+          "staged_collar": {
+            "signed_contrast": 1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": false
+    },
+    {
+      "board": "l202",
+      "component_id": 4645980392,
+      "formation_rank": 9,
+      "forming_pair_offsets": [
+        1548660137,
+        1548660182
+      ],
+      "booked_receiver_offset": 1548660139,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 16,
+          "peer": 1548660139,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 17,
+          "peer": 1548660142,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 10,
+          "peer": 1548660188,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 11,
+          "peer": 1548660183,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l202",
+      "component_id": 4293383343,
+      "formation_rank": 1,
+      "forming_pair_offsets": [
+        1431127786,
+        1431127797
+      ],
+      "booked_receiver_offset": 1431127787,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "source",
+          "rank": 2,
+          "peer": 1431127789,
+          "incoming_loads": [
+            1,
+            2
+          ],
+          "staged_collar": {
+            "signed_contrast": -1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "source",
+          "rank": 3,
+          "peer": 1431127787,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 4,
+          "peer": 1431127805,
+          "incoming_loads": [
+            1,
+            0
+          ],
+          "staged_collar": {
+            "signed_contrast": 1,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1/2",
+            "staged_coin_entropy_bits": 1
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": true
+    },
+    {
+      "board": "l202",
+      "component_id": 4648674870,
+      "formation_rank": 24,
+      "forming_pair_offsets": [
+        1549558290,
+        1549582625
+      ],
+      "booked_receiver_offset": 1549558291,
+      "ordinary_contacts_after_formation": [],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": false
+    },
+    {
+      "board": "l202",
+      "component_id": 4826270652,
+      "formation_rank": 10,
+      "forming_pair_offsets": [
+        1608756904,
+        1608756948
+      ],
+      "booked_receiver_offset": 1608756907,
+      "ordinary_contacts_after_formation": [
+        {
+          "end": "partner",
+          "rank": 17,
+          "peer": 1608756980,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        },
+        {
+          "end": "partner",
+          "rank": 26,
+          "peer": 1608756951,
+          "incoming_loads": [
+            1,
+            1
+          ],
+          "staged_collar": {
+            "signed_contrast": 0,
+            "strict_guard": 0,
+            "staged_coin_X_plus": "1",
+            "staged_coin_entropy_bits": 0
+          },
+          "site_work_and_bond_work_in_gaps_at_return": [
+            0,
+            0
+          ]
+        }
+      ],
+      "eventual_receiver_had_earlier_quiet_contact_with_sender": false
+    }
+  ],
+  "scope": "The archived records fix the ordinary primary contacts and the distinct programmed terminal transfer. Staged coin entropies are calculated for the specified local tap on fresh replicas. Each zero work entry is the net sharp site/bond work of that single quiet return with exterior loads fixed. Total microscopic expenditure, a free spatial path, proper transit duration and vacuum-subtracted rest energy are unmeasured."
+}

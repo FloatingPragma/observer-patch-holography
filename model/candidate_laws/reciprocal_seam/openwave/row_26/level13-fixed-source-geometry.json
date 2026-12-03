@@ -1,0 +1,361 @@
+{
+  "level": 13,
+  "source_reader": 1014049,
+  "source_sites": [
+    1002002,
+    1002014,
+    1014048,
+    1014240
+  ],
+  "source_words": {
+    "10": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "11": [
+      2,
+      0,
+      2,
+      0
+    ],
+    "00": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "01": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  "shard_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+  "sphere_material_manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+  "native_acquisition_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "response_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "halo": 30,
+  "halo_owners": 1396,
+  "range_anchors": 17,
+  "range_receivers": 44,
+  "terminal_acquisitions": {
+    "owners": 44,
+    "certified_source_sensitive_terminal_owner_superset": [
+      1002000,
+      1002001,
+      1002002,
+      1002003,
+      1002012,
+      1002013,
+      1002014,
+      1002015,
+      1014048,
+      1014049,
+      1014050,
+      1014051,
+      1014240,
+      1014241,
+      1014242,
+      1014243
+    ],
+    "reported_owners": [
+      1002000,
+      1002001,
+      1002002,
+      1002003,
+      1002005,
+      1002006,
+      1002008,
+      1002009,
+      1002010,
+      1002011,
+      1002012,
+      1002013,
+      1002014,
+      1002015,
+      1002080,
+      1002176,
+      1002179,
+      1014048,
+      1014049,
+      1014050,
+      1014051,
+      1014052,
+      1014053,
+      1014054,
+      1014055,
+      1014057,
+      1014058,
+      1014059,
+      1014060,
+      1014061,
+      1014062,
+      1014063,
+      1014069,
+      1014072,
+      1014074,
+      1014160,
+      1014163,
+      1014240,
+      1014241,
+      1014242,
+      1014243,
+      1014246,
+      1014252,
+      1014255
+    ],
+    "acquired_in_all_words": [
+      1002000,
+      1002013,
+      1014048,
+      1014052,
+      1014058,
+      1014069,
+      1014242
+    ],
+    "changed_terminal_status_00_01_10_11": {
+      "1002014": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "1014049": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "1014051": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "1014240": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    "changed_terminal_acquisitions": [],
+    "changed_clock_or_chart_records": [],
+    "changed_terminal_material_fields": [
+      {
+        "station": 1014051,
+        "fields": [
+          45,
+          46
+        ]
+      },
+      {
+        "station": 1014240,
+        "fields": [
+          45,
+          46
+        ]
+      }
+    ],
+    "complete_native_core_readings_sha256": {
+      "00": "9bc533f31adfc6b2b81387d43019f365efa51261f30c8f49f9259e117336449b",
+      "01": "e62410856daaebdf136905622862b2d3a3c7b8413d995e5ab39116ac04de1a04",
+      "10": "23bd9223dda8b6f9cda64875bf4b003f1073ae6feb918169df966ca4d1ac21af",
+      "11": "fe0b632b8e31c314b6d6e44f258301e21070d34c0c8f3ef4853502e230433890"
+    },
+    "primary_halo_radius": 70,
+    "primary_halo_owners": 7456
+  },
+  "source_information": {
+    "readout": "Variation of information in bits across the four controlled source preparations.",
+    "portfolio_weights_eighths": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        1,
+        3
+      ]
+    ],
+    "appointments": [
+      {
+        "version": 0,
+        "represented_source_partitions": 3,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 328,
+        "source_dependent_information_distance_pairs": 4,
+        "observers_with_all_four_words_distinct": 0
+      },
+      {
+        "version": 1,
+        "represented_source_partitions": 3,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 190,
+        "source_dependent_information_distance_pairs": 26,
+        "observers_with_all_four_words_distinct": 0
+      },
+      {
+        "version": 2,
+        "represented_source_partitions": 4,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 137,
+        "source_dependent_information_distance_pairs": 129,
+        "observers_with_all_four_words_distinct": 2
+      },
+      {
+        "version": 3,
+        "represented_source_partitions": 4,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 118,
+        "source_dependent_information_distance_pairs": 249,
+        "observers_with_all_four_words_distinct": 6
+      },
+      {
+        "version": 4,
+        "represented_source_partitions": 4,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 119,
+        "source_dependent_information_distance_pairs": 321,
+        "observers_with_all_four_words_distinct": 13
+      },
+      {
+        "version": 5,
+        "represented_source_partitions": 4,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 231,
+        "source_dependent_information_distance_pairs": 229,
+        "observers_with_all_four_words_distinct": 25
+      },
+      {
+        "version": 6,
+        "represented_source_partitions": 2,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 379,
+        "source_dependent_information_distance_pairs": 81,
+        "observers_with_all_four_words_distinct": 37
+      },
+      {
+        "version": 7,
+        "represented_source_partitions": 1,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 460,
+        "source_dependent_information_distance_pairs": 0,
+        "observers_with_all_four_words_distinct": 44
+      },
+      {
+        "version": 8,
+        "represented_source_partitions": 1,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 460,
+        "source_dependent_information_distance_pairs": 0,
+        "observers_with_all_four_words_distinct": 44
+      },
+      {
+        "version": 9,
+        "represented_source_partitions": 1,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 460,
+        "source_dependent_information_distance_pairs": 0,
+        "observers_with_all_four_words_distinct": 44
+      },
+      {
+        "version": 10,
+        "represented_source_partitions": 1,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 460,
+        "source_dependent_information_distance_pairs": 0,
+        "observers_with_all_four_words_distinct": 44
+      },
+      {
+        "version": 11,
+        "represented_source_partitions": 1,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 460,
+        "source_dependent_information_distance_pairs": 0,
+        "observers_with_all_four_words_distinct": 44
+      },
+      {
+        "version": 12,
+        "represented_source_partitions": 1,
+        "independently_ranged_pairs": 460,
+        "zero_information_distance_pairs": 460,
+        "source_dependent_information_distance_pairs": 0,
+        "observers_with_all_four_words_distinct": 44
+      }
+    ],
+    "largest_decrease": {
+      "stations": [
+        1002002,
+        1014048
+      ],
+      "version": 0,
+      "source_partitions": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "independent_bits": 2.0,
+      "correlated_bits": 1.622556248918,
+      "decrease_in_bits": 0.377443751082,
+      "measured_reciprocal_half_return": 3.0
+    },
+    "different_nonzero_half_returns_with_zero_distance": {
+      "1.0": [
+        2,
+        1014049,
+        1014051
+      ],
+      "2.0": [
+        3,
+        1002002,
+        1014051
+      ],
+      "3.0": [
+        3,
+        1002002,
+        1014048
+      ],
+      "4.0": [
+        4,
+        1002000,
+        1002002
+      ],
+      "5.0": [
+        4,
+        1002000,
+        1002014
+      ],
+      "6.0": [
+        5,
+        1002000,
+        1002009
+      ]
+    }
+  },
+  "fixed_volume_area_ambiguity": {
+    "stationary_observers": 44,
+    "disjoint_support_candidates_per_location": 45,
+    "ball_volume_moment_in_pi_radius_cubed": "64/315",
+    "compensating_interior_weight": "1/2",
+    "exact_volume_change_in_pi_radius_cubed": "0",
+    "boundary_area_slope_in_pi_radius_squared": "1/6",
+    "assumptions": "Optical null paths and finite stationary clocks in one static metric completion. Euclidean tetrahedron for the displayed coefficients. Optical paths remain conformally invariant. Proper geometry outside clock locations is independently adjustable in this class."
+  }
+}

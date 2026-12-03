@@ -1,0 +1,3739 @@
+{
+  "level13_collider_receipt_sha256": "08200e3c53f2e8310a29a9514dabb49aace12af0e599a5e8997f91b15da64bc8",
+  "projectors_sha256": "baea1e8e14209018c383a418ccd75e11d5eb570649bc29db4dfe54a194e92235",
+  "wasm_sha256": "b8c0194fa0318be4c373d70b116053d1f71bab0c5eabc65ca867e342145cc3d6",
+  "shots_per_readout": 65536,
+  "results": [
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "registered_partner_compact_classifications": [
+        0,
+        5433,
+        27335
+      ],
+      "registered_source_only_compact_classifications": [
+        5547,
+        0,
+        27221
+      ],
+      "identified_receiver": 1014049,
+      "eigenvalues": {
+        "internal": 3,
+        "gateway": 0,
+        "other": 0
+      },
+      "controls": {
+        "internal": {
+          "matching_counts": [
+            32955,
+            32749,
+            32869,
+            32968,
+            32610,
+            0,
+            0
+          ],
+          "mean": 2.504745483,
+          "simultaneous_error": 0.071345926
+        },
+        "gateway": {
+          "matching_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            32701,
+            0
+          ],
+          "mean": 0.498977661,
+          "simultaneous_error": 0.071345926
+        }
+      },
+      "arms": {
+        "internal": {
+          "mode": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 2.25,
+                  "support_pointer": 152
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": -0.75,
+              "work_on_mode_up": 0.75,
+              "max_departure_from_original_ray": 2.331e-15
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 2.25,
+                  "support_pointer": 152
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": -0.75,
+              "work_on_mode_up": 0.75,
+              "max_departure_from_original_ray": 4.885e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                54631,
+                27351,
+                27316,
+                5421,
+                5500,
+                21735,
+                54596
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 2.99911499,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32828
+                ],
+                [
+                  56728,
+                  10375
+                ],
+                [
+                  35167,
+                  85
+                ],
+                [
+                  11999,
+                  7283
+                ],
+                [
+                  305,
+                  28146
+                ]
+              ],
+              "frequency": 3.001996757,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54684,
+                  26998,
+                  27467,
+                  5404,
+                  5538,
+                  21745,
+                  54802
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 3.000457764,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32623
+                  ],
+                  [
+                    56859,
+                    10412
+                  ],
+                  [
+                    35019,
+                    90
+                  ],
+                  [
+                    12429,
+                    7409
+                  ],
+                  [
+                    329,
+                    28133
+                  ]
+                ],
+                "frequency": 2.995244684,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  40815,
+                  20463,
+                  20706,
+                  4095,
+                  4040,
+                  16301,
+                  41008
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.249572754,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32669
+                  ],
+                  [
+                    60551,
+                    15246
+                  ],
+                  [
+                    46869,
+                    3134
+                  ],
+                  [
+                    29162,
+                    215
+                  ],
+                  [
+                    12378,
+                    7287
+                  ]
+                ],
+                "frequency": 2.242640461,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "remote": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.772e-16
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 5.218e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32866
+                ],
+                [
+                  65536,
+                  32820
+                ],
+                [
+                  65536,
+                  32687
+                ],
+                [
+                  65536,
+                  32790
+                ],
+                [
+                  65536,
+                  32708
+                ]
+              ],
+              "frequency": 0.004821766,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54642,
+                  27274,
+                  27249,
+                  5520,
+                  5428,
+                  21977,
+                  54545
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 3.000411987,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32867
+                  ],
+                  [
+                    56664,
+                    10394
+                  ],
+                  [
+                    35145,
+                    68
+                  ],
+                  [
+                    12227,
+                    7261
+                  ],
+                  [
+                    299,
+                    28410
+                  ]
+                ],
+                "frequency": 3.011190947,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  54605,
+                  27210,
+                  27244,
+                  5507,
+                  5287,
+                  22013,
+                  54509
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.996444702,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32679
+                  ],
+                  [
+                    56745,
+                    10498
+                  ],
+                  [
+                    35121,
+                    73
+                  ],
+                  [
+                    12057,
+                    7223
+                  ],
+                  [
+                    310,
+                    28350
+                  ]
+                ],
+                "frequency": 3.003593613,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "uniform": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32918
+                ],
+                [
+                  65536,
+                  32633
+                ],
+                [
+                  65536,
+                  32724
+                ],
+                [
+                  65536,
+                  32753
+                ],
+                [
+                  65536,
+                  32962
+                ]
+              ],
+              "frequency": -0.001342736,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32703
+                  ],
+                  [
+                    65536,
+                    32885
+                  ],
+                  [
+                    65536,
+                    32976
+                  ],
+                  [
+                    65536,
+                    33027
+                  ],
+                  [
+                    65536,
+                    32899
+                  ]
+                ],
+                "frequency": -0.005981421,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32783
+                  ],
+                  [
+                    65536,
+                    32725
+                  ],
+                  [
+                    65536,
+                    32749
+                  ],
+                  [
+                    65536,
+                    32784
+                  ],
+                  [
+                    65536,
+                    32839
+                  ]
+                ],
+                "frequency": -0.001708981,
+                "frequency_error": 0.057664204
+              }
+            }
+          }
+        },
+        "gateway": {
+          "mode": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 8.882e-16
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 5.773e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32868
+                ],
+                [
+                  65536,
+                  32740
+                ],
+                [
+                  65536,
+                  32877
+                ],
+                [
+                  65536,
+                  32843
+                ],
+                [
+                  65536,
+                  32658
+                ]
+              ],
+              "frequency": 0.006408669,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54802,
+                  27463,
+                  27234,
+                  5545,
+                  5420,
+                  21771,
+                  54626
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 3.003860474,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32567
+                  ],
+                  [
+                    56687,
+                    10408
+                  ],
+                  [
+                    35118,
+                    95
+                  ],
+                  [
+                    12243,
+                    7394
+                  ],
+                  [
+                    316,
+                    28207
+                  ]
+                ],
+                "frequency": 2.995827255,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  54830,
+                  27280,
+                  27042,
+                  5593,
+                  5407,
+                  21778,
+                  54536
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.997833252,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32542
+                  ],
+                  [
+                    56800,
+                    10546
+                  ],
+                  [
+                    35175,
+                    90
+                  ],
+                  [
+                    12188,
+                    7408
+                  ],
+                  [
+                    376,
+                    28377
+                  ]
+                ],
+                "frequency": 2.999958931,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "remote": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.772e-16
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 6.439e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32621
+                ],
+                [
+                  65536,
+                  32592
+                ],
+                [
+                  65536,
+                  32942
+                ],
+                [
+                  65536,
+                  32794
+                ],
+                [
+                  65536,
+                  32686
+                ]
+              ],
+              "frequency": -0.001983618,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54558,
+                  27357,
+                  27036,
+                  5514,
+                  5450,
+                  21881,
+                  54685
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.998062134,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32830
+                  ],
+                  [
+                    56654,
+                    10391
+                  ],
+                  [
+                    35031,
+                    82
+                  ],
+                  [
+                    12120,
+                    7325
+                  ],
+                  [
+                    342,
+                    28062
+                  ]
+                ],
+                "frequency": 2.999360557,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  54454,
+                  27437,
+                  27337,
+                  5464,
+                  5411,
+                  21695,
+                  54645
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.9974823,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32686
+                  ],
+                  [
+                    56751,
+                    10539
+                  ],
+                  [
+                    35222,
+                    83
+                  ],
+                  [
+                    12094,
+                    7313
+                  ],
+                  [
+                    321,
+                    28102
+                  ]
+                ],
+                "frequency": 2.996265619,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "uniform": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32813
+                ],
+                [
+                  65536,
+                  32640
+                ],
+                [
+                  65536,
+                  32864
+                ],
+                [
+                  65536,
+                  32769
+                ],
+                [
+                  65536,
+                  32817
+                ]
+              ],
+              "frequency": -0.00012207,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32570
+                  ],
+                  [
+                    65536,
+                    32662
+                  ],
+                  [
+                    65536,
+                    32720
+                  ],
+                  [
+                    65536,
+                    32660
+                  ],
+                  [
+                    65536,
+                    32723
+                  ]
+                ],
+                "frequency": -0.004669117,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32734
+                  ],
+                  [
+                    65536,
+                    32584
+                  ],
+                  [
+                    65536,
+                    32920
+                  ],
+                  [
+                    65536,
+                    32785
+                  ],
+                  [
+                    65536,
+                    32476
+                  ]
+                ],
+                "frequency": 0.0078733,
+                "frequency_error": 0.057664204
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "registered_partner_compact_classifications": [
+        0,
+        5398,
+        27370
+      ],
+      "registered_source_only_compact_classifications": [
+        5489,
+        0,
+        27279
+      ],
+      "identified_receiver": 1014051,
+      "eigenvalues": {
+        "internal": 3,
+        "gateway": 0,
+        "other": 0
+      },
+      "controls": {
+        "internal": {
+          "matching_counts": [
+            32828,
+            32692,
+            32726,
+            32988,
+            32694,
+            0,
+            0
+          ],
+          "mean": 2.501342773,
+          "simultaneous_error": 0.071345926
+        },
+        "gateway": {
+          "matching_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            32825,
+            0
+          ],
+          "mean": 0.500869751,
+          "simultaneous_error": 0.071345926
+        }
+      },
+      "arms": {
+        "internal": {
+          "mode": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 2.25,
+                  "support_pointer": 152
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": -0.75,
+              "work_on_mode_up": 0.75,
+              "max_departure_from_original_ray": 1.887e-15
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 2.25,
+                  "support_pointer": 152
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 2.34375,
+                  "support_pointer": 149
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 2.4375,
+                  "support_pointer": 146
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 2.53125,
+                  "support_pointer": 143
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 2.625,
+                  "support_pointer": 140
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 2.71875,
+                  "support_pointer": 137
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 2.8125,
+                  "support_pointer": 134
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 2.90625,
+                  "support_pointer": 131
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": -0.75,
+              "work_on_mode_up": 0.75,
+              "max_departure_from_original_ray": 5.107e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                54501,
+                27351,
+                27352,
+                5511,
+                5401,
+                54627,
+                21686
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 2.997268677,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32764
+                ],
+                [
+                  56908,
+                  10353
+                ],
+                [
+                  35072,
+                  89
+                ],
+                [
+                  12390,
+                  7172
+                ],
+                [
+                  329,
+                  28293
+                ]
+              ],
+              "frequency": 3.004384589,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54617,
+                  27097,
+                  27196,
+                  5304,
+                  5392,
+                  54669,
+                  21849
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.992614746,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32931
+                  ],
+                  [
+                    56658,
+                    10422
+                  ],
+                  [
+                    34918,
+                    88
+                  ],
+                  [
+                    12212,
+                    7155
+                  ],
+                  [
+                    335,
+                    28231
+                  ]
+                ],
+                "frequency": 3.007580507,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  40830,
+                  20358,
+                  20783,
+                  4126,
+                  4105,
+                  40928,
+                  16296
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.249542236,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32736
+                  ],
+                  [
+                    60482,
+                    15186
+                  ],
+                  [
+                    46928,
+                    3255
+                  ],
+                  [
+                    28833,
+                    243
+                  ],
+                  [
+                    12235,
+                    7410
+                  ]
+                ],
+                "frequency": 2.250462362,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "remote": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.772e-16
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 5.163e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32889
+                ],
+                [
+                  65536,
+                  32785
+                ],
+                [
+                  65536,
+                  33103
+                ],
+                [
+                  65536,
+                  32749
+                ],
+                [
+                  65536,
+                  32962
+                ]
+              ],
+              "frequency": -0.002227731,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54524,
+                  27340,
+                  27451,
+                  5440,
+                  5513,
+                  54605,
+                  21874
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 3.002120972,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32808
+                  ],
+                  [
+                    56699,
+                    10374
+                  ],
+                  [
+                    34865,
+                    77
+                  ],
+                  [
+                    12001,
+                    7265
+                  ],
+                  [
+                    300,
+                    27984
+                  ]
+                ],
+                "frequency": 2.996520915,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  54563,
+                  27294,
+                  27070,
+                  5441,
+                  5426,
+                  54778,
+                  21769
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.995925903,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32872
+                  ],
+                  [
+                    56849,
+                    10543
+                  ],
+                  [
+                    35128,
+                    69
+                  ],
+                  [
+                    12317,
+                    7306
+                  ],
+                  [
+                    339,
+                    28282
+                  ]
+                ],
+                "frequency": 3.007305883,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "uniform": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32582
+                ],
+                [
+                  65536,
+                  32694
+                ],
+                [
+                  65536,
+                  32853
+                ],
+                [
+                  65536,
+                  32561
+                ],
+                [
+                  65536,
+                  32500
+                ]
+              ],
+              "frequency": 0.00250232,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32914
+                  ],
+                  [
+                    65536,
+                    33054
+                  ],
+                  [
+                    65536,
+                    32814
+                  ],
+                  [
+                    65536,
+                    32685
+                  ],
+                  [
+                    65536,
+                    32804
+                  ]
+                ],
+                "frequency": 0.003356905,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32787
+                  ],
+                  [
+                    65536,
+                    33244
+                  ],
+                  [
+                    65536,
+                    32546
+                  ],
+                  [
+                    65536,
+                    32671
+                  ],
+                  [
+                    65536,
+                    32662
+                  ]
+                ],
+                "frequency": 0.003814686,
+                "frequency_error": 0.057664204
+              }
+            }
+          }
+        },
+        "gateway": {
+          "mode": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 8.882e-16
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 6.717e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32867
+                ],
+                [
+                  65536,
+                  32745
+                ],
+                [
+                  65536,
+                  32967
+                ],
+                [
+                  65536,
+                  32730
+                ],
+                [
+                  65536,
+                  32548
+                ]
+              ],
+              "frequency": 0.009734997,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54717,
+                  27401,
+                  27279,
+                  5433,
+                  5497,
+                  54508,
+                  21706
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.998977661,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32890
+                  ],
+                  [
+                    56821,
+                    10330
+                  ],
+                  [
+                    35013,
+                    90
+                  ],
+                  [
+                    12175,
+                    7368
+                  ],
+                  [
+                    351,
+                    28165
+                  ]
+                ],
+                "frequency": 3.004265298,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  54727,
+                  27250,
+                  27360,
+                  5334,
+                  5479,
+                  54525,
+                  21897
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 2.999450684,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32868
+                  ],
+                  [
+                    56744,
+                    10477
+                  ],
+                  [
+                    35002,
+                    87
+                  ],
+                  [
+                    12165,
+                    7404
+                  ],
+                  [
+                    349,
+                    28205
+                  ]
+                ],
+                "frequency": 3.004812175,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "remote": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 6.661e-16
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 3,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 5.218e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32863
+                ],
+                [
+                  65536,
+                  32944
+                ],
+                [
+                  65536,
+                  32813
+                ],
+                [
+                  65536,
+                  32665
+                ],
+                [
+                  65536,
+                  32600
+                ]
+              ],
+              "frequency": 0.00802607,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  54716,
+                  27652,
+                  27212,
+                  5384,
+                  5349,
+                  54685,
+                  21904
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 3.004486084,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32793
+                  ],
+                  [
+                    56660,
+                    10483
+                  ],
+                  [
+                    35063,
+                    88
+                  ],
+                  [
+                    12361,
+                    7288
+                  ],
+                  [
+                    327,
+                    28043
+                  ]
+                ],
+                "frequency": 2.99772357,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  54711,
+                  27420,
+                  27421,
+                  5374,
+                  5402,
+                  54632,
+                  21896
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 3.00378418,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32985
+                  ],
+                  [
+                    56728,
+                    10431
+                  ],
+                  [
+                    34888,
+                    85
+                  ],
+                  [
+                    12108,
+                    7211
+                  ],
+                  [
+                    330,
+                    27991
+                  ]
+                ],
+                "frequency": 3.002000266,
+                "frequency_error": 0.057664204
+              }
+            }
+          },
+          "uniform": {
+            "cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 0.25,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "slower_cycle": {
+              "path": [
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.75,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.78125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.8125,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.84375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.90625,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.9375,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 0.96875,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                },
+                {
+                  "setting": 1,
+                  "exchange_energy": 0,
+                  "support_pointer": 128
+                }
+              ],
+              "dwell_exposures_per_setting": 1,
+              "work_on_mode_down": 0,
+              "work_on_mode_up": 0,
+              "max_departure_from_original_ray": 7.105e-15
+            },
+            "generalized_force_readers": {
+              "matching_counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "expected_energy_error": 0.071345926,
+              "seam_energy": 0,
+              "clock_xy_counts": [
+                [
+                  65536,
+                  32646
+                ],
+                [
+                  65536,
+                  32674
+                ],
+                [
+                  65536,
+                  32803
+                ],
+                [
+                  65536,
+                  32897
+                ],
+                [
+                  65536,
+                  32776
+                ]
+              ],
+              "frequency": -0.003967268,
+              "frequency_error": 0.057664204
+            },
+            "endpoint_readers": {
+              "1": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    32612
+                  ],
+                  [
+                    65536,
+                    32970
+                  ],
+                  [
+                    65536,
+                    32761
+                  ],
+                  [
+                    65536,
+                    32795
+                  ],
+                  [
+                    65536,
+                    33041
+                  ]
+                ],
+                "frequency": -0.013091812,
+                "frequency_error": 0.057664204
+              },
+              "0.75": {
+                "matching_counts": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "expected_energy_error": 0.071345926,
+                "seam_energy": 0,
+                "clock_xy_counts": [
+                  [
+                    65536,
+                    33011
+                  ],
+                  [
+                    65536,
+                    32764
+                  ],
+                  [
+                    65536,
+                    32730
+                  ],
+                  [
+                    65536,
+                    32831
+                  ],
+                  [
+                    65536,
+                    32830
+                  ]
+                ],
+                "frequency": 0.005523548,
+                "frequency_error": 0.057664204
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "scope": "Fresh conditional partner modes and equal-stock uniform controls. Controller settings are dimensionless multipliers of the LDC exchange Hamiltonian. Its finite support pointer is a supplied reversible ledger. Neither a proper-volume strain nor an independent physical-gravity coupling is measured."
+}

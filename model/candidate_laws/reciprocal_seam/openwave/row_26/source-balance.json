@@ -1,0 +1,309 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 1,
+  "seed": 2026120113,
+  "donor_receiver": [
+    1,
+    3
+  ],
+  "selection": {
+    "isolated_native_births": 14,
+    "tested_source_locations": 80
+  },
+  "input_sha256": {
+    "exterior-source-observations.npz": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+    "regional-insertion-records.npz": "bdba37f4e4dfd166bb087c7811bc92d3e6ab7c03eea43e62459d180b4e76f38f",
+    "regional-insertion.json": "e8f0ddfe04576eebbe0fa91ac4641c6e2d5a58aa7094b9096ba973d51c416160"
+  },
+  "region": "Owners 1 and 3, the collector, and the optional ballast at 1. In the bond completion the region includes the full three crossing interactions once; the complement excludes them. This is a material region without a calibrated proper-ball identification.",
+  "units": "One apparatus gap is two half-units. All reported energies and feeder/weight readings are in half-units unless labelled as bits or gaps. The two load-energy models are distinct completions. Conversion of the gap to joules and identification with physical stress-energy are open.",
+  "source_arms": {
+    "blank": {
+      "service_rank": 36,
+      "enrolled_incident_bonds": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          25
+        ]
+      ],
+      "registered_loads": {
+        "preparation": {
+          "0": 0,
+          "1": 0,
+          "3": 0,
+          "18": 1,
+          "25": 2
+        },
+        "before_source_service": {
+          "0": 0,
+          "1": 0,
+          "3": 0,
+          "18": 1,
+          "25": 1
+        },
+        "release": {
+          "0": 0,
+          "1": 0,
+          "3": 0,
+          "18": 1,
+          "25": 1
+        }
+      },
+      "energy_parts_in_half_gaps": {
+        "preparation": {
+          "site": 2,
+          "internal_bond": 0,
+          "crossing_bonds": 1
+        },
+        "before_source_service": {
+          "site": 2,
+          "internal_bond": 0,
+          "crossing_bonds": 0
+        },
+        "release": {
+          "site": 2,
+          "internal_bond": 0,
+          "crossing_bonds": 0
+        }
+      },
+      "meters": {
+        "site": {
+          "source_material": {
+            "preparation": 2,
+            "before_source_service": 2,
+            "release": 2
+          },
+          "work_weight_before_then_after_service": [
+            0,
+            0
+          ],
+          "work_weight_after_unloading": 0,
+          "inside_secondary_excited": 0,
+          "release_material_plus_retained_storage": 2
+        },
+        "bond": {
+          "source_material": {
+            "preparation": 1,
+            "before_source_service": 0,
+            "release": 0
+          },
+          "work_weight_before_then_after_service": [
+            0,
+            0
+          ],
+          "work_weight_after_unloading": 0,
+          "inside_secondary_excited": 0,
+          "release_material_plus_retained_storage": 0
+        }
+      }
+    },
+    "formed": {
+      "service_rank": 36,
+      "enrolled_incident_bonds": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          25
+        ]
+      ],
+      "registered_loads": {
+        "preparation": {
+          "0": 0,
+          "1": 2,
+          "3": 0,
+          "18": 1,
+          "25": 2
+        },
+        "before_source_service": {
+          "0": 0,
+          "1": 2,
+          "3": 0,
+          "18": 1,
+          "25": 1
+        },
+        "release": {
+          "0": 0,
+          "1": 1,
+          "3": 1,
+          "18": 1,
+          "25": 1
+        }
+      },
+      "energy_parts_in_half_gaps": {
+        "preparation": {
+          "site": 2,
+          "internal_bond": 1,
+          "crossing_bonds": 0
+        },
+        "before_source_service": {
+          "site": 2,
+          "internal_bond": 1,
+          "crossing_bonds": 0
+        },
+        "release": {
+          "site": 0,
+          "internal_bond": 0,
+          "crossing_bonds": 0
+        }
+      },
+      "meters": {
+        "site": {
+          "source_material": {
+            "preparation": 2,
+            "before_source_service": 2,
+            "release": 0
+          },
+          "work_weight_before_then_after_service": [
+            0,
+            2
+          ],
+          "work_weight_after_unloading": 0,
+          "inside_secondary_excited": 1,
+          "release_material_plus_retained_storage": 2
+        },
+        "bond": {
+          "source_material": {
+            "preparation": 1,
+            "before_source_service": 1,
+            "release": 0
+          },
+          "work_weight_before_then_after_service": [
+            0,
+            1
+          ],
+          "work_weight_after_unloading": 1,
+          "inside_secondary_excited": 0,
+          "release_material_plus_retained_storage": 1
+        }
+      }
+    }
+  },
+  "formed_minus_blank_in_half_gaps": {
+    "site": {
+      "preparation": 0,
+      "before_source_service": 0,
+      "release": -2,
+      "release_including_internal_collector": 0
+    },
+    "bond": {
+      "preparation": 0,
+      "before_source_service": 1,
+      "release": 0,
+      "release_including_internal_collector": 1
+    }
+  },
+  "conserved_load_offset_control": {
+    "formed_minus_blank_load_units": 2,
+    "examples": [
+      {
+        "half_units_per_load": 0,
+        "formed_minus_blank_material_plus_collector": 0
+      },
+      {
+        "half_units_per_load": 1,
+        "formed_minus_blank_material_plus_collector": 2
+      }
+    ],
+    "interpretation": "Adding a fixed energy per unit of sharp load leaves every load-conserving repair work stroke unchanged. A way to weigh the two additional prepared units against the blank, or to couple them to physical stress-energy, is needed to fix this offset."
+  },
+  "earlier_boundary": "While the donor waits, exterior station 25 changes from a double to a single. The complementary crossing bond (1,25) initially contributes one half-unit to the blank and zero to the formation. Both contributions vanish before the source service. The complete incident-bond excess changes by one half-unit before the source fires.",
+  "added_work_instrument": "On matched sharp histories a reversible transducer puts the formation energy change of the chosen load-energy rule in an inside weight. A second load accepts a complete gap; a half-gap stays in the weight. The unreversed native repair has no archived work pointer.",
+  "independent_deposit_control": {
+    "protocol": "After the final source contact at rank 36, unload a separate equal-gap feeder at station 25 into a two-level receiver at station 1 or into a matched dummy at 25. The feeder loses the same one-gap quantum in both arms. Read both receivers and the retained inside quantum by transferring it to a fresh test weight on an independent replica. The outside path is the matched sham. The storage registers and transfers are added apparatus.",
+    "receipts": {
+      "blank_to_outside": {
+        "outside_feeder_before_then_after": [
+          2,
+          0
+        ],
+        "outside_dummy_excited": 1,
+        "inside_ballast_excited": 0,
+        "net_half_gaps_imported": 0,
+        "fresh_readback_weight_on_replica": 0,
+        "inside_total_with_ballast": {
+          "site": 2,
+          "bond": 0
+        }
+      },
+      "blank_to_inside": {
+        "outside_feeder_before_then_after": [
+          2,
+          0
+        ],
+        "outside_dummy_excited": 0,
+        "inside_ballast_excited": 1,
+        "net_half_gaps_imported": 2,
+        "fresh_readback_weight_on_replica": 2,
+        "inside_total_with_ballast": {
+          "site": 4,
+          "bond": 2
+        }
+      },
+      "formed_to_outside": {
+        "outside_feeder_before_then_after": [
+          2,
+          0
+        ],
+        "outside_dummy_excited": 1,
+        "inside_ballast_excited": 0,
+        "net_half_gaps_imported": 0,
+        "fresh_readback_weight_on_replica": 0,
+        "inside_total_with_ballast": {
+          "site": 2,
+          "bond": 1
+        }
+      },
+      "formed_to_inside": {
+        "outside_feeder_before_then_after": [
+          2,
+          0
+        ],
+        "outside_dummy_excited": 0,
+        "inside_ballast_excited": 1,
+        "net_half_gaps_imported": 2,
+        "fresh_readback_weight_on_replica": 2,
+        "inside_total_with_ballast": {
+          "site": 4,
+          "bond": 3
+        }
+      }
+    },
+    "scope": "At fixed native preparation this imports exactly one gap above the exterior-dummy control into the stated region. The ballast is parked after delivery. The native repair and geometry readers have no calibrated stress coupling to this attached load."
+  },
+  "matched_entropy_ensemble": {
+    "reference_start_seed": 2026221000,
+    "enrolled_preparations": 7179,
+    "treated_preparations": 31,
+    "per_treated_site_collector_gain_gaps": 1,
+    "per_treated_material_change_gaps": -1,
+    "mean_treatment_minus_blank_gain_in_apparatus_gaps": "31/7179",
+    "site_material_plus_collector_mean_contrast": 0,
+    "joint_record_entropy_change_nats": -0.017506132756118564,
+    "finite_modular_change_nats": -0.01670422776751365,
+    "relative_entropy_remainder_nats": 0.0008019049886049288,
+    "scope": "The 31 treated seeds have the same terminal site-work balance as the named shot and make up the reported fraction of enrolled trials. They belong to a separate ensemble. No per-seed bond work or per-seed curvature measurement is asserted here."
+  }
+}

@@ -14,7 +14,7 @@ seals it at the first comparison that adds nothing, so every accepted schedule g
 
 The hypothesis is that the agreed records of its observers reproduce the observable physics of our Universe. The
 [specification](../model/candidate_laws/reciprocal_seam/SPEC.md), the
-[simulations and records](../model/candidate_laws/reciprocal_seam/v3/RUNS.md) and the
+[simulations and records](../model/candidate_laws/reciprocal_seam/RUNS.md) and the
 [executable-model paper](../paper/executable_observer_construction.pdf) state the law and what its observers read.
 The [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html) publishes the observer
 histories, particle and force measurements and the defect census.

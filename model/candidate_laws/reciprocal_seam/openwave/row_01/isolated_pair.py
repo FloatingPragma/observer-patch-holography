@@ -11,12 +11,12 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from ...experiments.neutral_current.native_preparation import NativePreparation, build_table
-from ...v3.particles.source_intervention import journals
+from ...particles.source_intervention import journals
 from .charge_contours import check, contour
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3/runs"
+RUNS = HERE.parents[1] / "runs"
 SOURCE, PARTNER, RECEIVER = 14, 17, 15
 SEED = 2026120113
 

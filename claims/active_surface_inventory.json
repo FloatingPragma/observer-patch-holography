@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4299,
+  "surface_count": 4421,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -15136,6 +15136,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/CLOCKS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/DEFECT_CATALOGUE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -15146,7 +15151,17 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/OBSERVED_EXCITATIONS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/RUNS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15161,12 +15176,17 @@
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/coupled/spin_test/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/clocks/UNITS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/experiments/PHOTON_AND_HIGGS.md",
+      "path": "model/candidate_laws/reciprocal_seam/cloud/reader.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/coupled/spin_test/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15181,7 +15201,92 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/CUSTODY_MENU.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/causality/ORDER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/matter/ELECTRON_SEARCH.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/matter/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/CARRIER_SIDEBANDS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/FLIGHT_BASELINE_TEST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/IDENTIFICATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/NATIVE_FLIGHT_TIMING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/PHOTON_SEARCH.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/photon/TRANSVERSE_HELICITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/release/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/scalar/ELECTROWEAK_STIFFNESS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/scalar/HIGGS_SEARCH.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/observer_tests/scalar/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/ROW_PROGRAM.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15191,12 +15296,27 @@
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/openwave/prior_rows.md",
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/COLLIDER_FIELD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/PRIMARY_CHARGE_TRANSPORT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15211,7 +15331,22 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/closure_audit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/closure_audit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15226,7 +15361,77 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/COMPACT_LEPTON_TAG.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/COMPACT_THERMAL_WEIGHT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/ENTROPY_MASS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/FINITE_RESERVOIR_MASS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/GUIDE_ENTROPY_INERTIA.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/GUIDE_INERTIAL_MASS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/NATIVE_ENTROPY_REFERENCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/NEUTRAL_PAIR_THRESHOLD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/OBSERVER_MASS_UNITS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/QUIET_RECORD_WEIGHING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/VACANCY_INTERFEROMETER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/VACUUM_THRESHOLD_SCAN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15242,6 +15447,106 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/compact_selection/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/DATA_DICTIONARY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/blind_spectroscopy/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/candidate_identifiability/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/rest_readout/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/mass_hypothesis_scan/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/ENCOUNTERS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/MINING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/REPLAY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/TOPOLOGY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/lss_engine/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/photon-recoil.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/recoil_identifiability/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/spectrum_test/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/spectrum_test/RECORDED_GAIN_SEARCH.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/tagged_property_audit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/threshold-recoil.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/two_speed_release/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15291,6 +15596,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/ATTACHMENTS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -15331,6 +15641,21 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/exterior_pair/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/material_flight/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -15346,12 +15671,112 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/CONNECTED_WORK_AND_NEUTRALITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/GRAVITY_CHAIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/LEVEL13_DISPLACEMENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/LEVEL13_MASS_AND_GEOMETRY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/LEVEL13_PAIR_ENERGY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/LEVEL13_TRANSPORT_STRESS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/OVERLAP_METER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/entropy_response/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/regional_flux/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/resting_stress/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_25/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/BOUNDARY_SURVEY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/EXTERIOR_SOURCE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/INTERIOR_RULER.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/LEVEL13_FIXED_SOURCE_GEOMETRY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/LEVEL13_STRAIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/LEVEL13_STRAIN_RANGING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/SHARED_GEOMETRY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/WEIGHED_SOURCE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15372,6 +15797,21 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/free_probe/sharp_response.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/overlap_lens.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/BUNDLE_APERTURE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/MATERIAL_RAYS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15456,177 +15896,347 @@
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/replay/V1_SPEC.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/BIRTH_ENERGY_REGISTER.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/terminal_records/PROTOCOL.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/CATALOGUE_WEIGHING.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/terminal_records/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/COLOUR_BINDING.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/CLOCKS.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/COLOUR_RELEASE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/OBSERVED_EXCITATIONS.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/ENTROPY_THERMOMETER.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/RUNS.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/FAMILY_ENTROPY.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/clocks/UNITS.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/FLAVOUR_TRANSPORT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/cloud/reader.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/LOCAL_GUIDE_REGISTER.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/causality/ORDER.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/WEIGHING.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/matter/ELECTRON_SEARCH.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/individual_readout.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/matter/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/BALANCED_CONJUGATES.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/photon/IDENTIFICATION.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/BOSONS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/photon/PHOTON_SEARCH.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/BOUND_PAIR_COLLISION.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/photon/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/COMPOSITES.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/release/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/CONJUGATE_RELEASE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/scalar/HIGGS_SEARCH.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/FORCING_AUDIT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/observer_tests/scalar/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/GAUGE_AND_MASS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/particles/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/HELD_VIEW_MOTION.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/particles/individual_readout.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/IMPULSE_SHELL_BENCH.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/refined_patch/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/INDEPENDENT_COMPOSITE_CHECK.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/runs/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/LEPTONS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/spacetime/RADIAL_FIELD_EXPERIMENT.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/LOCAL_REST_WEIGHING.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/spacetime/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/LOW_MOMENTUM_LEDGER.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_history/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/MASS_ASSIGNMENT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_history/heat/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/MASS_CAPTURE_EVENT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_history/plasma/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/MATCHED_TAG_OBSERVABLES.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_history/scale/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/NARROW_OPEN_RELEASE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_probes/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/OBSERVER_ENTANGLEMENT_SUITE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_probes/birth/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/OBSERVER_MEASUREMENT_SUITE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_probes/charge/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/OBSERVER_MOTION_SUITE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_probes/clock/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/OBSERVER_ORDER_SUITE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_probes/material/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/OBSERVER_WEIGHING_SUITE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/thermal_probes/work/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
-      "path": "model/candidate_laws/reciprocal_seam/v3/transport/README.md",
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_SPECTROSCOPY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/RELEASED_PAIR_ECHO.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/REST_ENERGY_RELEASE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/STATIONARY_PAIR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/SUPPORT_RECOIL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/WEAK_PARTNERS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/refined_patch/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/runs/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/DISTANCE_RECOIL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/MOVING_FRAME_COMPARE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/RADAR_STATIONARITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/RADIAL_FIELD_EXPERIMENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/RELATIVE_MOTION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/SAME_FRAME_MOTION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/STATIONARY_TAG.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/spacetime/THREE_VIEW_RANGE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_history/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_history/heat/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_history/plasma/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_history/scale/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_probes/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_probes/birth/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_probes/charge/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_probes/clock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_probes/material/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/thermal_probes/work/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/transport/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam_history/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam_history/experiments/PHOTON_AND_HIGGS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam_history/openwave/prior_rows.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam_history/replay/V1_SPEC.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam_history/terminal_records/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam_history/terminal_records/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

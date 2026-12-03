@@ -38,7 +38,7 @@ are distinct modulo five. In each simulated start the source and the three
 regional observers read their own charge and compare those records with the
 partner's record. The phase reader is identical in both arms.
 
-| Arm | Original partner | Regional excess in thirds | Starts |
+| Arm | Original partner | Measured regional excess (thirds) | Starts |
 | --- | --- | --- | ---: |
 | Native, through completed subsequent primary service | Upper | $[-3,0,0,0]$ | 16,463 |
 | Native | Lower | $[0,0,0,0]$ | 16,305 |

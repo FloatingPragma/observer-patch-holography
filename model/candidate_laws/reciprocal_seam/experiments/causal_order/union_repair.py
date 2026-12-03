@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 CANDIDATE = HERE.parents[1]
 sys.path.insert(0, str(CANDIDATE.parents[2]))
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import NativePreparation, build_table
-from model.candidate_laws.reciprocal_seam.replay import topology
+from model.candidate_laws.reciprocal_seam.coupled.geometry import pilot_geometry, topology
 
 
 def digest(item):
@@ -35,7 +35,7 @@ def members(mask):
 
 
 def source(rows):
-    pilot = json.loads((CANDIDATE / "replay/pilot.json").read_text())
+    pilot = pilot_geometry()
     graph, back, _, _ = topology(2, pilot["native_root"])
     primary = json.loads((CANDIDATE / "coupled/pilot-audit.json").read_text())
     if sha256(rows.tobytes()).hexdigest() != primary["full_row_digest"]:

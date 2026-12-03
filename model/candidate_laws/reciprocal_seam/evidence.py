@@ -8,7 +8,7 @@ PREMISES = {
     "PR-01": {
         "status": "fulfilled",
         "note": "On a fixed native primary preparation, v3 preserves the enrolled graph and sharp source readings. Every accepted local comparison appends an immutable, port-attributed version or a closure seal. A finite count of remaining versions and seals strictly decreases, concurrent appends commute with identical supplier records, and an unfinished component has an enabled update. Consistency is exactly complete, sealed component knowledge. These witnesses discharge the consensus theorem on the full classical journals from a fixed primary cut.",
-        "evidence": [SPEC, "experiments/causal_order/VERSIONED_REPAIR.md", "experiments/causal_order/versioned_peaks_results.json", "v3/engine.py", "v3/runs/manifest.json"],
+        "evidence": [SPEC, "experiments/causal_order/VERSIONED_REPAIR.md", "experiments/causal_order/versioned_peaks_results.json", "engine.py", "runs/manifest.json"],
     },
     "PR-02": {
         "status": "partial",

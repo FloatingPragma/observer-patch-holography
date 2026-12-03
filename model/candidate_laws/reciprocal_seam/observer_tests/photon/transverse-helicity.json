@@ -1,0 +1,220 @@
+{
+  "schema": "reciprocal-seam-v3.transverse-helicity.v1",
+  "footprint": 4290827250,
+  "formed_pair": {
+    "source": 1430275750,
+    "original_partner": 1430275929,
+    "booked_receiver": 1430275751,
+    "chart": 30,
+    "original_word": 136,
+    "original_active_and_partner_axes": [
+      2,
+      2
+    ],
+    "original_joint_bytes": [
+      1,
+      0
+    ],
+    "received_active_copy_byte": 18,
+    "terminal_word_count_including_idle": 157,
+    "axis_pairs_per_word": 9,
+    "native_arms": 2,
+    "native_word_axis_pair_arm_conditions": 2826,
+    "local_single_read_probabilities_for_sign_zero_and_one_at_either_end": [
+      0.5,
+      0.5
+    ],
+    "conditioned_booked_copy_bytes_16_to_19_probabilities": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "joint_weak_spin_matrix_ranks_at_all_words_and_arms": {
+      "3": 314
+    },
+    "strongest_joint_control": {
+      "word_vs_idle": 51,
+      "active_axis": 1,
+      "partner_axis": 1,
+      "arm": 0,
+      "absolute_change_in_signed_correlation": 0.839405703874
+    },
+    "max_orthogonality_error": 4.6e-15,
+    "same_pulse_receiver_spatial_rotation_measured": false,
+    "same_pulse_carrier_free_arrival_measured": false,
+    "input_sha256": {
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "native_response_table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a"
+    }
+  },
+  "single_carrier_guide": {
+    "port_count": 24,
+    "authenticated_guide_ports": [
+      {
+        "station": 1430275750,
+        "port": 2,
+        "slot": 2
+      },
+      {
+        "station": 1430275750,
+        "port": 3,
+        "slot": null
+      },
+      {
+        "station": 1430275750,
+        "port": 6,
+        "slot": null
+      },
+      {
+        "station": 1430275750,
+        "port": 8,
+        "slot": 0
+      },
+      {
+        "station": 1430275929,
+        "port": 10,
+        "slot": 2
+      },
+      {
+        "station": 1430275929,
+        "port": 2,
+        "slot": null
+      },
+      {
+        "station": 1430275929,
+        "port": 4,
+        "slot": null
+      },
+      {
+        "station": 1430275929,
+        "port": 3,
+        "slot": 0
+      },
+      {
+        "station": 1430275934,
+        "port": 0,
+        "slot": 2
+      },
+      {
+        "station": 1430275934,
+        "port": 5,
+        "slot": null
+      },
+      {
+        "station": 1430275934,
+        "port": 4,
+        "slot": null
+      },
+      {
+        "station": 1430275934,
+        "port": 2,
+        "slot": 0
+      },
+      {
+        "station": 1430275922,
+        "port": 1,
+        "slot": 2
+      },
+      {
+        "station": 1430275922,
+        "port": 0,
+        "slot": null
+      },
+      {
+        "station": 1430275922,
+        "port": 7,
+        "slot": null
+      },
+      {
+        "station": 1430275922,
+        "port": 10,
+        "slot": 0
+      },
+      {
+        "station": 1430275745,
+        "port": 8,
+        "slot": 2
+      },
+      {
+        "station": 1430275745,
+        "port": 1,
+        "slot": null
+      },
+      {
+        "station": 1430275745,
+        "port": 5,
+        "slot": null
+      },
+      {
+        "station": 1430275745,
+        "port": 0,
+        "slot": 0
+      },
+      {
+        "station": 1430275756,
+        "port": 3,
+        "slot": 2
+      },
+      {
+        "station": 1430275756,
+        "port": 4,
+        "slot": null
+      },
+      {
+        "station": 1430275756,
+        "port": 5,
+        "slot": null
+      },
+      {
+        "station": 1430275756,
+        "port": 1,
+        "slot": 0
+      }
+    ],
+    "signed_lattice_momentum_labels": 24,
+    "independent_complex_amplitudes_at_each_signed_lattice_momentum": 1,
+    "quarter_carrier_and_reversed_momentum_mode_indices": [
+      6,
+      18
+    ],
+    "compared_word_signs": [
+      1,
+      -1
+    ],
+    "quarter_carrier_port_epoch_comparisons": 216,
+    "max_abs_density_difference": 0.0,
+    "max_abs_even_Ramsey_quadrature_difference": 0.0,
+    "max_abs_odd_Ramsey_quadrature_sum": 0.0,
+    "max_abs_nonzero_odd_Ramsey_quadrature": 0.041666666667,
+    "replayed_complex_amplitudes": 15552,
+    "max_Fourier_to_native_engine_absolute_error": 0.0,
+    "wasm_sha256": "b8c0194fa0318be4c373d70b116053d1f71bab0c5eabc65ca867e342145cc3d6"
+  },
+  "spatial_analyzer_positive_control": {
+    "supplied_only": true,
+    "circular_signs_for_two_opposite_phases": [
+      1,
+      -1
+    ],
+    "linear_powers_at_all_three_angles_for_both_hands": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "longitudinal_powers": [
+      0,
+      0
+    ],
+    "longitudinal_sensitivity_control": 1,
+    "held_out_active_rotation": "pi/3",
+    "phase_shifts_in_units_of_rotation": [
+      -1,
+      1
+    ]
+  },
+  "native_helicities_measured": null,
+  "scope": "Authenticated native weak detector and commissioned single-carrier guide on the LDC lead. The actual readouts constrain weak-spin correlations and scalar sideband phase. The two-helicity spatial analyzer is a supplied sensitivity control only."
+}

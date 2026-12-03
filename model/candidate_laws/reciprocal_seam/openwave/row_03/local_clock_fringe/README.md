@@ -47,7 +47,7 @@ complement. All partner signs and both hand records are included in
 each bank. Local hand calibration uses the material phase convention
 already tested in both Level 10 and Level 202. No shared spacetime
 time coordinate enters the fit.
-[Material hand comparison](../../../v3/clocks/UNITS.md) ·
+[Material hand comparison](../../../clocks/UNITS.md) ·
 [Measured joint distributions](results.json)
 
 ## Result

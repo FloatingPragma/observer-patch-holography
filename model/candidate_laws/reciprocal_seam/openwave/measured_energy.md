@@ -1,4 +1,4 @@
-# Energy, range and composite readouts on Reciprocal Seam v3
+# Energy, range and composite readouts on Reciprocal Seam
 
 ## Two measured detector separations
 
@@ -14,7 +14,7 @@ Across all 157 common chart and pulse settings, the recorded outbound and return
 
 ## Which energies can this appointment distinguish?
 
-On the registered formed half, the measured joint probabilities depend on the carried operation W through WσW†. On the held-code stock, each binary return probability uses the product of one trace amplitude with another conjugated amplitude of the same operation. Both probability laws cancel a common phase exactly, on both the raw and corrected arms. This includes any phase φ(r) that a proposed *scalar* interaction adds on a booked route of separation r. The arm's timing hand is a separately prepared clock. If that clock, the signed controls, route and booking probabilities stay fixed, the observations are identical for all such φ(r). Offsets that change internal level differences, paths, rates, interference with a separate propagation arm, or recoil can change the observer records. The test places no bound on such mechanisms. [Detector probability laws](../coupled/make_tables.py) · [Meter and clock fields](../coupled/row_schema.json) · [Mobility and rest-energy audit](../v3/observer_tests/matter/ELECTRON_SEARCH.md)
+On the registered formed half, the measured joint probabilities depend on the carried operation W through WσW†. On the held-code stock, each binary return probability uses the product of one trace amplitude with another conjugated amplitude of the same operation. Both probability laws cancel a common phase exactly, on both the raw and corrected arms. This includes any phase φ(r) that a proposed *scalar* interaction adds on a booked route of separation r. The arm's timing hand is a separately prepared clock. If that clock, the signed controls, route and booking probabilities stay fixed, the observations are identical for all such φ(r). Offsets that change internal level differences, paths, rates, interference with a separate propagation arm, or recoil can change the observer records. The test places no bound on such mechanisms. [Detector probability laws](../coupled/make_tables.py) · [Meter and clock fields](../coupled/row_schema.json) · [Mobility and rest-energy audit](../observer_tests/matter/ELECTRON_SEARCH.md)
 
 ## Reassessment of the earlier partial routes
 

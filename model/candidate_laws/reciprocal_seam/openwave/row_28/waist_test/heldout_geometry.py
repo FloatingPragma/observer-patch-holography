@@ -12,14 +12,14 @@ from scipy.stats import binomtest
 
 from ..clocked_waist_ambiguity import STOP, closed_paths, inventory, relay, transcript_digest
 from ...row_30.cross_level import RUNS, central_reads, enrolled_graph, level202_rows, require
-from ....v3.clocks.audit import GAP, UNIT
+from ....clocks.audit import GAP, UNIT
 
 
 HERE = Path(__file__).resolve().parent
 
 
-def clock_intervals(panel):
-    """Joint 99% binomial intervals, propagated through the material hand."""
+def phase_intervals(panel):
+    """Joint 99% binomial intervals for the unwrapped material hand phases."""
     counts = panel["click_counts_by_version"]
     copies = panel["preparations_per_axis"]
     coverage = 1 - 0.01 / (2 * len(counts))
@@ -37,6 +37,12 @@ def clock_intervals(panel):
         if angles:
             require(lo > angles[-1][2] and hi - angles[-1][0] < pi, "Unresolved phase branch")
         angles.append((lo, center, hi))
+    return angles
+
+
+def clock_intervals(panel):
+    """Durations from the reference reading, in pulses."""
+    angles = phase_intervals(panel)
     lo0, center0, hi0 = angles[0]
     step = GAP * UNIT
     return [(0.0, 0.0, 0.0)] + [((lo - hi0)/step, (center - center0)/step, (hi - lo0)/step)

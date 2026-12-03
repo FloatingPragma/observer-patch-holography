@@ -47,7 +47,7 @@ from ...v3.thermal_probes.work.work_probe import (
 )
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3" / "runs"
+RUNS = HERE.parents[1] / "runs"
 STOCK_REFLECTION = (DOUBLE, 1, 2, 3, WEAK_DOWN, WEAK_UP, VACANT)
 MODELS = ("site", "bond")
 

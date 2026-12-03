@@ -1,0 +1,27 @@
+{
+  "domain": "Two single-photon transitions between the same two isolated, stable-enough tagged preparations. Initial lower object at rest for absorption; separately prepared upper object at rest for emission. No other energy carriers, supports or binding changes.",
+  "units": "One common, independently calibrated photon-energy unit. No species names or tabulated masses in the inverse.",
+  "arbitrary_control_input_absorbed_emitted": [
+    "3",
+    "2"
+  ],
+  "lower_upper_inferred_rest_energies": [
+    "24/5",
+    "36/5"
+  ],
+  "per_line_absolute_error_control": "1/100",
+  "lower_upper_exact_bounds": [
+    [
+      "11919901/2550000",
+      "12079899/2450000"
+    ],
+    [
+      "18029599/2550000",
+      "17969601/2450000"
+    ]
+  ],
+  "additional_control": "Absorb A on the resting lower tag, then measure the backward photon on return to lower. Free two-body kinematics gives D^2/A.",
+  "backward_photon_energy_from_independent_boost": "4/3",
+  "native_matched_line_pair": null,
+  "native_scope": "No reciprocal pair of calibrated free-tag emission and absorption energies was recorded in the published v3 photon and tag assays. A resonance of a bound preparation weighs that preparation. The constituent comparison needs binding and partner energies."
+}

@@ -15,7 +15,7 @@ else:
 
 
 HERE = Path(__file__).resolve().parent
-RANK = HERE / "../../v3/spacetime/rank-attachment.json"
+RANK = HERE / "../../spacetime/rank-attachment.json"
 CARRIER = HERE / "../../../../executable_model/carrier.py"
 RESULT = HERE / "staggered-chords.json"
 

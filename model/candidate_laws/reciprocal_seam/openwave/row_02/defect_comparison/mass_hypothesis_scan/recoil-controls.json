@@ -1,0 +1,152 @@
+{
+  "construction": "Exact elastic-scattering calibration controls with assigned charged-lepton masses and a rounded photon-energy detector. No native collision or scattering count is used.",
+  "premises": "Initially free target at rest, same rest shell after recoil, single incident and single returned null quantum, energy and momentum conservation, independent energy and angle calibration, and coincident identification of the tagged target.",
+  "reference": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+  "fit_incident_MeV": 1,
+  "held_out_incident_MeV": 2,
+  "instrument": {
+    "assumed_absolute_error_per_energy_key_keV": 0.1,
+    "digital_bin_width_keV": 0.2,
+    "maximum_backscatter_miss_rad": 0.02,
+    "scope": "Prospective detector requirements; intervals use worst corners regardless of correlation."
+  },
+  "cases": {
+    "electron": {
+      "reference_rest_energy_interval_MeV": [
+        "0.510998950530",
+        "0.510998950850"
+      ],
+      "ideal_returned_photon_energies_MeV_at_fit_and_holdout": [
+        0.20350424700479547,
+        0.2265568918440284
+      ],
+      "measured_control_bins_MeV_at_fit_and_holdout": [
+        0.2036,
+        0.2266
+      ],
+      "inferred_rest_energy_from_fit_bin_MeV": [
+        "0.510921410",
+        "0.511629315"
+      ],
+      "holdout_receipt_predicted_from_fit_only_MeV": [
+        "0.226425124",
+        "0.226926074"
+      ],
+      "prospective_readout_windows_using_PDG_box_and_apparatus_bounds_MeV": [
+        [
+          "0.203400105",
+          "0.203624600"
+        ],
+        [
+          "0.226455608",
+          "0.226678267"
+        ]
+      ]
+    },
+    "muon": {
+      "reference_rest_energy_interval_MeV": [
+        "105.658373200000",
+        "105.658377800000"
+      ],
+      "ideal_returned_photon_energies_MeV_at_fit_and_holdout": [
+        0.9814227180123111,
+        1.9270461561780112
+      ],
+      "measured_control_bins_MeV_at_fit_and_holdout": [
+        0.9814,
+        1.927
+      ],
+      "inferred_rest_energy_from_fit_bin_MeV": [
+        "104.393615977",
+        "106.674114131"
+      ],
+      "holdout_receipt_predicted_from_fit_only_MeV": [
+        "1.926002159",
+        "1.927915578"
+      ],
+      "prospective_readout_windows_using_PDG_box_and_apparatus_bounds_MeV": [
+        [
+          "0.981226398",
+          "0.981620861"
+        ],
+        [
+          "1.926853316",
+          "1.927246026"
+        ]
+      ]
+    },
+    "tau": {
+      "reference_rest_energy_interval_MeV": [
+        "1776.840000000000",
+        "1777.020000000000"
+      ],
+      "ideal_returned_photon_energies_MeV_at_fit_and_holdout": [
+        0.9988757286683568,
+        1.9955079649396663
+      ],
+      "measured_control_bins_MeV_at_fit_and_holdout": [
+        0.9988,
+        1.9956
+      ],
+      "inferred_rest_energy_from_fit_bin_MeV": [
+        "1426.714271447",
+        "1997.600220000"
+      ],
+      "holdout_receipt_predicted_from_fit_only_MeV": [
+        "1.994208945",
+        "1.996203198"
+      ],
+      "prospective_readout_windows_using_PDG_box_and_apparatus_bounds_MeV": [
+        [
+          "0.998675896",
+          "0.999075674"
+        ],
+        [
+          "1.995308186",
+          "1.995708192"
+        ]
+      ]
+    }
+  },
+  "fit_predictions_vs_heldout_control_bins": {
+    "electron": {
+      "electron": true,
+      "muon": false,
+      "tau": false
+    },
+    "muon": {
+      "electron": false,
+      "muon": true,
+      "tau": false
+    },
+    "tau": {
+      "electron": false,
+      "muon": false,
+      "tau": true
+    }
+  },
+  "resolution": [
+    {
+      "incident_MeV": 1,
+      "closest_pair": [
+        "muon",
+        "tau"
+      ],
+      "true_output_gap_lower_bound_keV": "17.255035650",
+      "per_outgoing_key_error_strictly_below_keV_for_disjoint_windows": "8.627517825",
+      "per_outgoing_key_error_strictly_below_keV_sufficient_to_resolve_positive_loss_for_every_allowed_readout": "0.462163432"
+    },
+    {
+      "incident_MeV": 2,
+      "closest_pair": [
+        "muon",
+        "tau"
+      ],
+      "true_output_gap_lower_bound_keV": "68.262161446",
+      "per_outgoing_key_error_strictly_below_keV_for_disjoint_windows": "34.131080723",
+      "per_outgoing_key_error_strictly_below_keV_sufficient_to_resolve_positive_loss_for_every_allowed_readout": "2.145904267"
+    }
+  ],
+  "native_candidate_mass_from_these_controls": null,
+  "native_scope": "No calibrated incident/scattered photon coincidence at a tagged catalogue stock is present. Without that observation the controls alone cannot exclude any strictly positive candidate rest energy."
+}

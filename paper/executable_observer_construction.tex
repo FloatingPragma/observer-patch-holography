@@ -60,19 +60,20 @@ Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
 \begin{abstract}
 We construct finite observers whose records are stored on overlapping patches
 of a spherical federation. Each triangular cell of the sphere holds one
-observer with twelve ports and three gateways to its neighbours. The law that
-runs them, the reciprocal seam law, turns a double load facing an empty
+observer with twelve ports and three gateways to its neighbours. Reciprocal
+Seam turns a double load facing an empty
 neighbour into two single loads that form a weak singlet pair. Every observer
 keeps a journal: it compares its previous version with its neighbours'
 previous versions, copies the readings it lacks and seals at the first
-comparison that adds nothing. We prove that every order of service gives
-every observer the same complete history. On complete spheres of up to
-1,342,177,280 observers and on a slice of the far larger sphere that the
-design pins to our universe, observers resolve twelve current directions of
-the Standard Model's Lie type, find the paired loads opposite on every axis
-and read their cell clock at the frequency the cell's geometry fixes. These
-results connect overlap repair to matter, clocks and conservation through
-records that finite observers can compare.
+comparison that adds nothing. On a fixed enrolled component, every maximal
+admissible order gives the same complete journal. A complete sphere of
+1,342,177,280 observers resolves the twelve current directions of the
+Standard Model's Lie type. A separate run uses the native wiring of a minute
+patch of level 202, the design for our Universe. Its central observer reads
+13,113,716 origins through journal version 3,000. This is an opening window
+from a specified preparation, with no measured duration or cosmic date.
+Pair and clock readers distinguish opposite weak outcomes and recover the
+frequency fixed by the cell geometry.
 \end{abstract}
 
 
@@ -86,7 +87,7 @@ proposal concrete. It names a carrier, the local observers on it and the
 records they hold, a law that is specified before any run, the preparations,
 and complete instruments: every outcome of a reading belongs to the model,
 including the outcomes that count against a claim. This paper specifies the
-law of the executable model, the reciprocal seam law, proves its central
+repair law of the executable model, Reciprocal Seam, proves its central
 properties and reports what its observers measure on complete spheres of up
 to $1{,}342{,}177{,}280$ observers and on a slice of the level-202 sphere of
 the pinned design.
@@ -171,14 +172,12 @@ controls that separate competing explanations are collected in
 Section~\ref{sec:controls}.
 
 \paragraph{Boundary.}
-The law is a candidate executable observer, and its specification may
-change. Physical spin, coupling to an independently calibrated field, rest
-energy, generations, free travel of a released excitation, a photon detected
-at two ranges, a Higgs resonance, the physical global gauge group, the six
-premises of the Einstein tower on one source and a smooth
-$(3+1)$-dimensional description built from these records each require a
-measurement on the same excitation or region that these runs do not record
-(Section~\ref{sec:scope}).
+The native records establish local persistence and internal charge readings.
+The tests with added apparatus distinguish candidate responses, with their
+own preparation and calibration. The remaining identifications require
+measurements on the same excitation or region, including free rest energy,
+spatial spin, propagation, and the geometry that would connect these records
+in one effective $(3+1)$-dimensional description (Section~\ref{sec:scope}).
 
 Section~\ref{sec:carrier} fixes the carrier and the pinned level-202 design,
 Section~\ref{sec:law} specifies the law and Section~\ref{sec:theorems} proves
@@ -334,7 +333,7 @@ horizon premises or an independent local measurement of the vacuum
 acceleration.
 
 
-\section{The reciprocal seam law}
+\section{Reciprocal Seam}
 \label{sec:law}
 
 The law acts on one sealed preparation in four parts: a material repair
@@ -941,8 +940,8 @@ entries are blind to a gap \cite{atlasfield}.
 \section{The runs}
 \label{sec:runs}
 
-Every run uses the law of Section~\ref{sec:law} without change. The spheres of
-levels 1 to 15 use the seed $2026120113$ and the level-202 slice the seed
+The native archive runs use the law of Section~\ref{sec:law} without change.
+The complete spheres and the level-15 patch use the seed $2026120113$ and the level-202 slice the seed
 $2026120202$. On each complete sphere the selected observer has native
 address $0$; on the level-202 slice the selected observer is the centre, at
 native key offset $1{,}597{,}151{,}118$. Table~\ref{tab:histories} and
@@ -1027,21 +1026,62 @@ those of the archived level-13 material run on all $1{,}342{,}177{,}280$
 observers, so every detector measurement on that archive is a measurement on
 this preparation \cite{atlashistory,lss202data}.
 
-\paragraph{The level-202 slice.}
-The slice is the ball of $3{,}000$ gateway hops around the centre of the
-level-202 sphere. It holds $13{,}504{,}501=1+3\cdot3000\cdot3001/2$ reporting
-observers, the honeycomb count of Section~\ref{sec:carrier}, inside a halo of
-$96$ further rings, $14{,}382{,}469$ simulated observers in all. Every path
-that contributes to a version up to $3{,}000$ stays inside the certified core,
-so the centre's journal through version $3{,}000$ is exact for any exterior
-completion that keeps those records. Through version $3{,}000$ the centre
-holds $13{,}113{,}716$ origins, $97.1\%$ of the core, and $8{,}754$ of them
-arrive at version $3{,}000$, against $9{,}000$ observers at gateway distance
-$3{,}000$ in the honeycomb. An earlier run of radius $2{,}582$ on the same
-preparation gave $9{,}710{,}871$ origins, and every one of them matched in
-address, value, arrival version and supplying slot; independent forward
-executions reproduced every handoff on the $3{,}000$-link route
-\cite{atlashistory}.
+\subsection{Running the level-202 slice}
+\label{sec:level202-slice}
+
+Choose one native observer on the \emph{surface} of the level-202 screen.
+Generate its neighbourhood from the level-202 addresses and ordered
+gateways, without enumerating the rest of the sphere. The reporting core is
+the ball of $3{,}000$ hops in the carrier graph, before enrollment. It
+contains $13{,}504{,}501=1+3\cdot3000\cdot3001/2$ cells. The program
+includes $96$ further rings as a buffer, for $14{,}382{,}469$ simulated cells
+in all (Figure~\ref{fig:executable-level202}). The seed and native addresses
+fix the preparation. The program runs the same material repair and booked
+readout as on the complete spheres. It keeps the native gateway slots and
+marks the core separately from the buffer \cite{lss202data,rsmodel}.
+
+\begin{figure}[!htb]
+\centering
+\input{tex_fragments/figures/FIG_LEVEL202_SLICE.tex}
+\caption{Schematic of a patch on the surface of the level-202 carrier.
+The buffer is simulated and excluded from the reporting core. The central
+observer $O$ is a cell on the screen. A hop measures adjacency, and the
+figure assigns no proper distance or volume in reconstructed spacetime.}
+\label{fig:executable-level202}
+\end{figure}
+
+The certification has two parts. The material audit tracks possible
+dependence on exterior gateways through booking and terminal reads. It
+finds zero dependent reporting cells for this preparation and instrument.
+For the journal, first arrivals are shortest paths on the \emph{enrolled}
+graph (Theorem~\ref{thm:closure}). The first enrolled path from the central
+observer into the buffer has length $3{,}001$. Therefore every path used
+through version $3{,}000$ remains inside the certified core, and exterior
+completions that preserve these core records give the same prefix. No
+closure seal is certified. At version $3{,}000$ the observer holds
+$13{,}113{,}716$ origins ($97.1\%$ of the core), including $8{,}754$ first
+arrivals at that version. On the same seed the radius-$2{,}582$ run gives
+$9{,}710{,}871$ arrivals, all matched in origin, value, arrival version and
+supplying slot by the larger run. Two independent dispatch orders reproduce
+all $3{,}000$ handoffs on the selected route \cite{rs202prefix,atlashistory}.
+
+\paragraph{Spatial and temporal scope.}
+The reporting core contains $1.63\times10^{-116}$ of the cells on the full
+level-202 screen. With the equal cell-area calibration of
+Section~\ref{sec:level202}, this is also its fraction of screen area,
+about $5.75\times10^{-63}$~m$^2$ for the core. It does not give a fraction
+of the proper three-volume. The run begins with the specified initial
+preparation and follows the opening of the observer's record history.
+If that preparation is taken as a model of a local region at the start of
+our Universe, the run represents a tiny region and its first recorded
+comparisons. Journal version zero is the observer's first home reading, not
+a cosmic time origin. The native archive supplies neither a physical
+identification of that primordial preparation nor a running hand that
+times its journal updates. Assigning one Planck-time pulse to every
+productive update would give $3{,}000t_P\simeq1.62\times10^{-40}$~s; this
+requires both a pulse cadence and a proper-time calibration. The number is
+a conditional scale, not a measured duration or age of the Universe
+\cite{rsclockunits,ophvacuum}.
 
 \paragraph{A level-15 patch.}
 A patch of $8{,}326$ observers of the level-15 sphere, with $901$ reporting
@@ -1336,8 +1376,12 @@ for $24{,}321$ of $75{,}088$ level-10 pairs, so an occupancy reader alone
 cannot tell a formed pair from two quiet singles
 \cite{atlasstability,rsmodel}.
 The pair correlation survives every later ordinary service on the available
-primary history, which holds at most four later services per pair; free
-travel and lifetime are the next measurements on the same pair.
+primary history, which holds at most four later services per pair. On the
+level-2 sphere a search using only unreserved weak readings recovered all 20
+formation pairs at their birth seams. A quiet-swap control preserved the 20
+correlations and left only five at those seams. Local persistence in the
+native release does not identify a freely travelling particle or measure
+its lifetime in proper time \cite{atlasstability}.
 
 \subsection{Charges, colour and spin on the code}
 \label{sec:charges}
@@ -1451,8 +1495,9 @@ collar's phase is read locally: on the held-code cohort of the
 $10{,}003{,}960$-observer level-202 archive, reversing the launch phase changed
 the local reunion frequency by $1.000$ and the chart-corrected receiver's by
 $-0.00037$ ($-0.00251$ to $+0.00176$, 95\%). A photon in the effective description
-requires a released transverse signal that independent detectors register at
-two ranges with clocked arrival \cite{rsmodel,atlasforces}.
+requires a released carrier-free signal with two transverse helicities and
+independent detections at surveyed ranges with clocked arrival
+\cite{rsmodel,atlasforces}.
 
 \emph{Material response.} A changed initial load is a different preparation,
 and it can reach further than a pulse. Changing one observer's initial load
@@ -1483,6 +1528,27 @@ Proposition~\ref{prop:singlet} the correlation matrices are rotated negative
 identities with no radial magnitude, and the cell clock ignores formation. A
 scalar resonance requires a radial response at fixed weak orientation or a
 released scalar oscillation \cite{rsmodel}.
+
+\subsection{Readouts on prepared level-202 circuits}
+\label{sec:prepared-slice-readouts}
+
+The slice supplies registered addresses and port charts for controlled
+preparations. These comparisons use added source and detector operations.
+Reusing the wiring does not turn an imposed preparation into a native birth.
+On such preparations, observers resolve the four quark-like charge channels
+and distinguish conjugate colour responses. An exchange comparison separates
+two colour preparations with the same charge and centre response. These
+readings classify internal particle-family candidates. They do not identify
+generations or spins in reconstructed space \cite{ophparticles,rsfamilyslice}.
+
+On exchange circuits from levels 13 and 202, the signed translation, clock
+and current readings agree with a cosine band across 396 settings, with
+inverse curvature $0.99709$ to $1.00294$ in ring units. Interpreting the
+translation and current by the declared momentum and velocity calibration,
+the records reject a common relativistic rest energy and speed for those
+modes. A separate two-charge packet shows directed motion after a phase
+kick with complete work readings consistent with zero. Neither comparison
+measures the intrinsic rest energy of a free defect \cite{rsapparatus}.
 
 \subsection{Causal order, geometry and expansion}
 \label{sec:expansion}
@@ -2039,8 +2105,8 @@ overall phase, and the weak axes are no spatial spin axes
 calibrated field, rest energy and generations.
 \item Free travel and lifetime of a released excitation. The pair correlation
 survives every later ordinary service on the available primary history.
-\item A photon: a released transverse signal registered by independent
-detectors at two ranges with clocked arrival.
+\item A photon: a carrier-free signal with two transverse helicities, timed
+by independent detectors at surveyed ranges.
 \item A Higgs resonance: a radial response at fixed weak orientation or a
 released scalar oscillation.
 \item The physical global gauge group, which needs a same-source response to
@@ -2050,7 +2116,8 @@ federation.
 regional modular response, stress and its conservation, fixed-volume
 stationarity, ten frames with error control, and universal coupling.
 \item An expansion history, a horizon area and a temperature of the
-simulated observers, and a rate per journal update in seconds.
+simulated observers. The level-202 journal prefix is not calibrated in
+proper time and has no identified cosmological epoch.
 \item A refinement map that preserves seams. The port-ancestry map between the
 levels of the federation does not preserve seam adjacency \cite{ophmicro}.
 The test of a refinement is agreement of the distributions of admissible
@@ -2090,19 +2157,22 @@ group $S(U(3)\times U(2))$, and every isolated collar is a dipole.
 
 Its observers read those structures on complete spheres of up to
 $1{,}342{,}177{,}280$ observers and on a slice of the level-202 sphere. Observer
-0 of the level-13 sphere seals at the version registered before the run. All
-twelve current directions are resolved, the electric direction reads
+0 of the level-13 sphere seals at the version registered before the run,
+and the full sphere resolves all twelve current directions. The electric direction reads
 $0.18861$ against $0.18928$, formed pairs read opposite on every equal axis,
 the pair correlation survives every later ordinary service, the code charges
 read $-1$, $0$ and $1/3$, and the cell clock runs at the frequency the cell
 fixes. The searches find no pulse response two gateways away, no face winding
 that travels with the weak half and no expansion history in the first
-arrivals. The pinned level-202 design fixes the cosmological constant and the
-vacuum rate, with a vacuum amplitude $4.28$ posterior
+arrivals. The level-202 run gives the initial 3,000 updates of one observer
+in a tiny patch of the screen. Those records do not date the patch to a
+physical epoch. Under the calibrated horizon identification, the level-202
+design fixes the cosmological constant and the vacuum rate, with a vacuum amplitude $4.28$ posterior
 standard deviations below the flat fit of baryon acoustic oscillations and
-the cosmic microwave background. Physical spin, free travel, a photon at two
-ranges and the six Einstein premises on one source are the measurements that
-these records leave to the next experiments.
+the cosmic microwave background. Added instruments resolve particle-family
+signatures and distinguish guide response from a relativistic dispersion.
+Physical spin, free rest energy and propagation require joined measurements
+on the same freely released excitation.
 
 
 \section{Reproducibility}
@@ -2134,15 +2204,28 @@ floating values are compared within declared tolerances, and sampled readings
 use fixed seeds. The proofs of Section~\ref{sec:theorems} are given in full
 in the text and do not depend on the computations.
 
+To read the end of the certified level-202 prefix without rebuilding its
+material records, run the archived journal reader from the repository root.
+It checks the archive digest and reads the selected version. Recomputing the
+prefix uses the buffered native rows, gateway topology and reporting mask
+from the data register \cite{rs202prefix,lss202data}.
+\begin{small}
+\begin{verbatim}
+law=model/candidate_laws/reciprocal_seam
+python3 -B -m model.candidate_laws.reciprocal_seam.runs.read_selected \
+  "$law/runs/level202-r3000/level202-central.json" --version 3000 --limit 3
+\end{verbatim}
+\end{small}
+
 For Section~\ref{sec:radial-readout}, the experiment record
-\path{model/candidate_laws/reciprocal_seam/v3/spacetime/RADIAL_FIELD_EXPERIMENT.md}
+\path{model/candidate_laws/reciprocal_seam/spacetime/RADIAL_FIELD_EXPERIMENT.md}
 links the sphere archive, calibrated readings, control acquisitions and
 their uncertainties. From the repository root the following commands check
 the Lean implications and reproduce the three numerical comparisons.
 \begin{small}
 \begin{verbatim}
 (cd Lean && lake build Geometry.ObserverReceiptShells Geometry.RadialModeReadout)
-p=model.candidate_laws.reciprocal_seam.v3.spacetime
+p=model.candidate_laws.reciprocal_seam.spacetime
 python3 -B -m "$p.radial_wave_experiment" --verify
 python3 -B -m "$p.radial_acquisition" --verify
 python3 -B -m "$p.radial_timing_alias" --verify
@@ -2194,6 +2277,26 @@ executable, runs, receipts and replay programs.
 FloatingPragma (2026). \emph{Observer Patch Holography simulation data}: run
 archives, downloads, programming interface and checksums.
 \url{https://floatingpragma.ai/experiments/lss202-data.html}
+
+\bibitem{rs202prefix}
+Pragma Research (2026). Native boundary audit, nested core comparison and
+central journal on the radius-3,000 level-202 slice.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/2d416b49ebfaa6d8cb43bc3e8fff8d90560e40dd/model/candidate_laws/reciprocal_seam/v3/runs/level202-r3000/level202-central.json}{Archived run receipt}.
+
+\bibitem{rsclockunits}
+Pragma Research (2026). Observer clock readings and the conditions for an SI
+scale on a journal interval.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/2d416b49ebfaa6d8cb43bc3e8fff8d90560e40dd/model/candidate_laws/reciprocal_seam/v3/clocks/UNITS.md}{Clock calibration and alternative assignments}.
+
+\bibitem{rsfamilyslice}
+Pragma Research (2026). Electric and colour quadratures on registered port charts.
+\url{https://ldc.floatingpragma.ai/LSS/data/quark-channels.json}
+
+\bibitem{rsapparatus}
+Pragma Research (2026). Translation, clock, current and energy readings on
+registered exchange circuits.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/2d416b49ebfaa6d8cb43bc3e8fff8d90560e40dd/model/candidate_laws/reciprocal_seam/openwave/row_02/collider_dispersion}{Clock and current records}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/2d416b49ebfaa6d8cb43bc3e8fff8d90560e40dd/model/candidate_laws/reciprocal_seam/openwave/row_02/pair_inertia}{Two-charge energy and motion records}.
 
 \bibitem{atlasoverview}
 FloatingPragma (2026). \emph{Observer Patch Holography simulation: the

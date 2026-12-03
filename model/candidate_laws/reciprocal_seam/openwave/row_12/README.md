@@ -1,6 +1,6 @@
 # Row 12 · Fractional electric response on the colour code
 
-Mamenas–Visser measured a fractional impulse and independently read a five-port holonomy. Interval Echo tested fractional polarization on a prepared winding guide. For Reciprocal Seam v3 we asked whether observers could recover a fractional electric response from their own returned detector readings and whether the measured response requires a local signed seam increment. The OpenWave row asks for fractional electric charge carried by the partial winding of a quark string. [Mamenas–Visser experiment](../../../mamenas_visser/openwave/row_12/README.md) · [Interval Echo experiment](../../../interval_echo/openwave/row_12_charge/README.md) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion)
+Mamenas–Visser measured a fractional impulse and independently read a five-port holonomy. Interval Echo tested fractional polarization on a prepared winding guide. For Reciprocal Seam we asked whether observers could recover a fractional electric response from their own returned detector readings and whether the measured response requires a local signed seam increment. The OpenWave row asks for fractional electric charge carried by the partial winding of a quark string. [Mamenas–Visser experiment](../../../mamenas_visser/openwave/row_12/README.md) · [Interval Echo experiment](../../../interval_echo/openwave/row_12_charge/README.md) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion)
 
 ## Measurement and unit
 
@@ -25,7 +25,7 @@ A test of the full row would have a physically formed string segment with identi
 
 ## Reproduction
 
-Use Python 3.11 or later, NumPy and SymPy in the RER checkout. The Level 13 directory contains the original manifest, tables.json and detector-counts.npz. An exhaustive v3 material identity receipt binds these data to the Level 13 v3 observer preparations. The Level 202 directory contains rows.u8, core-mask.u8, neighbors.u32 and reverse.u8 from the radius-3,000 release. [Level 13 manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json) · [Level 13 material identity](../../v3/runs/level13-material-identity.json) · [Level 202 inputs](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
+Use Python 3.11 or later, NumPy and SymPy in the RER checkout. The Level 13 directory contains the original manifest, tables.json and detector-counts.npz. An exhaustive v3 material identity receipt binds these data to the Level 13 v3 observer preparations. The Level 202 directory contains rows.u8, core-mask.u8, neighbors.u32 and reverse.u8 from the radius-3,000 release. [Level 13 manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json) · [Level 13 material identity](../../runs/level13-material-identity.json) · [Level 202 inputs](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
 
 ~~~sh
 python3 -B model/candidate_laws/reciprocal_seam/openwave/row_12/relative_charge.py /path/to/level13 /path/to/level202-r3000/material --verify

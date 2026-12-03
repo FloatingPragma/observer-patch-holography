@@ -167,7 +167,7 @@ LANES: tuple[Lane, ...] = (
          "python -m pytest -q -W error code/carrier_selection_reduction code/finite_instrument_calibration",
          env={**CODE, **BLAS1}),
     lane("reciprocal_seam_v3_transport", "push", "model", 0.5,
-         "python -OB -W error -m model.candidate_laws.reciprocal_seam.v3.transport.replay --full --check", env=BLAS1),
+         "python -OB -W error -m model.candidate_laws.reciprocal_seam.transport.replay --full --check", env=BLAS1),
     lane("screen_coherence", "push", "model", 0.5,
          "python -m pytest -q -W error code/cosmology/screen_coherence", env=BLAS1),
 )

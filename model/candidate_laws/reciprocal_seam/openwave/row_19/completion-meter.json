@@ -1,0 +1,2479 @@
+{
+  "level": 1,
+  "observer": 13,
+  "source_sites": [
+    0,
+    16,
+    1,
+    25
+  ],
+  "meter_sites": [
+    1,
+    3
+  ],
+  "seed": 2026120113,
+  "input_sha256": "81b4fd71fe848f60c6c093c2c1a1e569bb08cec6e8d54d75f4b9d56f7259eaae",
+  "work_sha256": "f2bd3c686630bb6b620afe3a3e926db40f5eac6406c5e81f97e43251e1e8cfc4",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "changed_arrival_versions_or_ingress": 0,
+  "receiver_origin_pairs_per_release": 6400,
+  "commits_per_release": [
+    898
+  ],
+  "connected_driven_cost_apparatus_gaps": "1/32",
+  "reference_comparisons": {
+    "ordinary_four_site_preparation": {
+      "source_columns": 2401,
+      "apertures": {
+        "input": {
+          "word_multiplicities_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "exp_eight_times_connected_modular_contrast": "1",
+          "connected_modular_contrast_nats": 0.0,
+          "implied_gain_nats_per_apparatus_gap": 0.0,
+          "fixed_optical_geometry_entropy_tangent_nats": 0.0,
+          "two_sided_probability_step": "1/38416",
+          "entropy_changes_minus_plus_nats": [
+            -3.2559742719606016e-06,
+            -3.2559742719606016e-06
+          ]
+        },
+        "release": {
+          "word_multiplicities_00_01_10_11": [
+            294,
+            1512,
+            49,
+            504
+          ],
+          "exp_eight_times_connected_modular_contrast": "1/2",
+          "connected_modular_contrast_nats": -0.08664339756999316,
+          "implied_gain_nats_per_apparatus_gap": -2.772588722239781,
+          "fixed_optical_geometry_entropy_tangent_nats": -0.6931471805599453,
+          "two_sided_probability_step": "1/38416",
+          "entropy_changes_minus_plus_nats": [
+            1.802167644096575e-05,
+            -1.8064716827692617e-05
+          ]
+        },
+        "birth_record": {
+          "word_multiplicities_00_01_10_11": [
+            294,
+            42,
+            49,
+            7
+          ],
+          "exp_eight_times_connected_modular_contrast": "1",
+          "connected_modular_contrast_nats": 0.0,
+          "implied_gain_nats_per_apparatus_gap": 0.0,
+          "fixed_optical_geometry_entropy_tangent_nats": 0.0,
+          "two_sided_probability_step": "1/38416",
+          "entropy_changes_minus_plus_nats": [
+            -1.5527631469849923e-07,
+            -1.5461751690440395e-07
+          ]
+        }
+      }
+    },
+    "fixed_sharp_source_total_four": {
+      "source_columns": 931,
+      "apertures": {
+        "input": {
+          "word_multiplicities_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "exp_eight_times_connected_modular_contrast": "1",
+          "connected_modular_contrast_nats": 0.0,
+          "implied_gain_nats_per_apparatus_gap": 0.0,
+          "fixed_optical_geometry_entropy_tangent_nats": 0.0,
+          "two_sided_probability_step": "1/14896",
+          "entropy_changes_minus_plus_nats": [
+            -8.39698628032036e-06,
+            -8.39698628032036e-06
+          ]
+        },
+        "release": {
+          "word_multiplicities_00_01_10_11": [
+            51,
+            751,
+            27,
+            102
+          ],
+          "exp_eight_times_connected_modular_contrast": "2253/578",
+          "connected_modular_contrast_nats": 0.17005550896998337,
+          "implied_gain_nats_per_apparatus_gap": 5.441776287039468,
+          "fixed_optical_geometry_entropy_tangent_nats": 1.360444071759867,
+          "two_sided_probability_step": "1/14896",
+          "entropy_changes_minus_plus_nats": [
+            -9.14716452651565e-05,
+            9.118725516765736e-05
+          ]
+        },
+        "birth_record": {
+          "word_multiplicities_00_01_10_11": [
+            51,
+            26,
+            27,
+            1
+          ],
+          "exp_eight_times_connected_modular_contrast": "234/17",
+          "connected_modular_contrast_nats": 0.3277634714126857,
+          "implied_gain_nats_per_apparatus_gap": 10.488431085205942,
+          "fixed_optical_geometry_entropy_tangent_nats": 2.6221077713014855,
+          "two_sided_probability_step": "1/14896",
+          "entropy_changes_minus_plus_nats": [
+            -0.0001783700608435669,
+            0.00017377252394303825
+          ]
+        }
+      }
+    },
+    "two_complementary_seams": {
+      "source_columns": 4,
+      "apertures": {
+        "input": {
+          "word_multiplicities_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "exp_eight_times_connected_modular_contrast": "1",
+          "connected_modular_contrast_nats": 0.0,
+          "implied_gain_nats_per_apparatus_gap": 0.0,
+          "fixed_optical_geometry_entropy_tangent_nats": 0.0,
+          "two_sided_probability_step": "1/64",
+          "entropy_changes_minus_plus_nats": [
+            -0.0019543985567443967,
+            -0.0019543985567443967
+          ]
+        },
+        "release": {
+          "word_multiplicities_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "exp_eight_times_connected_modular_contrast": "1",
+          "connected_modular_contrast_nats": 0.0,
+          "implied_gain_nats_per_apparatus_gap": 0.0,
+          "fixed_optical_geometry_entropy_tangent_nats": 0.0,
+          "two_sided_probability_step": "1/64",
+          "entropy_changes_minus_plus_nats": [
+            -0.0019543985567443967,
+            -0.0019543985567443967
+          ]
+        },
+        "birth_record": {
+          "word_multiplicities_00_01_10_11": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "exp_eight_times_connected_modular_contrast": "1",
+          "connected_modular_contrast_nats": 0.0,
+          "implied_gain_nats_per_apparatus_gap": 0.0,
+          "fixed_optical_geometry_entropy_tangent_nats": 0.0,
+          "two_sided_probability_step": "1/64",
+          "entropy_changes_minus_plus_nats": [
+            -0.0019543985567443967,
+            -0.0019543985567443967
+          ]
+        }
+      }
+    }
+  },
+  "native_birth_remote_herald_control": {
+    "remote_partners": [
+      25,
+      0
+    ],
+    "unconditioned_local_weak_reference": "I4/4",
+    "modular_generator_on_conditional_support": "log(4) I4",
+    "opposite_herald_fraction_half_to_three_quarters": {
+      "connected_change_of_driven_cost_gaps": "1/8",
+      "modular_change_nats": "0"
+    },
+    "paired_replay_seed": 2026120245,
+    "panels": {
+      "matched_Z": {
+        "source_word_11_heralded_trials": [
+          16278,
+          16499,
+          16328,
+          16431
+        ],
+        "gap_spent": [
+          0,
+          8252,
+          8265,
+          0
+        ],
+        "probability_per_herald": [
+          "0",
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      },
+      "matched_X": {
+        "source_word_11_heralded_trials": [
+          16386,
+          16405,
+          16301,
+          16444
+        ],
+        "gap_spent": [
+          0,
+          8257,
+          8188,
+          0
+        ],
+        "probability_per_herald": [
+          "0",
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      },
+      "crossed_ZX": {
+        "source_word_11_heralded_trials": [
+          16491,
+          16509,
+          16395,
+          16141
+        ],
+        "gap_spent": [
+          4081,
+          4145,
+          4099,
+          4062
+        ],
+        "probability_per_herald": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ]
+      }
+    },
+    "scope": "Separate matched-copy Z or X detectors at the two remote birth partners. Portfolios are conditioned on their reports, with each individual sign kept balanced. Summing over both reports restores the same undriven local ensemble."
+  },
+  "scope": "Counts of equally weighted input slots with 76 spectator preparations, native ballots and enrollment fixed. Sharp material settlement sees the input loads. The count is a preparation reference, not a proof of a physical Gibbs or vacuum reference.",
+  "base_kernel": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "registrations": [
+    {
+      "input": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": 0,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": 1,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "input_multiplicity": 625,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        0
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        0
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": 2,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": 3,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        2,
+        1
+      ],
+      "birth_record": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        2,
+        1
+      ],
+      "birth_record": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "input_multiplicity": 125,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        2,
+        1
+      ],
+      "birth_record": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        2,
+        1
+      ],
+      "birth_record": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        0,
+        1
+      ],
+      "birth_record": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "input_multiplicity": 25,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        1,
+        1
+      ],
+      "birth_record": [
+        [
+          1,
+          2,
+          25,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "input_multiplicity": 5,
+      "release": [
+        2,
+        1
+      ],
+      "birth_record": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    },
+    {
+      "input": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "input_multiplicity": 1,
+      "release": [
+        2,
+        1
+      ],
+      "birth_record": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "registered_word": null,
+      "commits": 898
+    }
+  ]
+}

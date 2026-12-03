@@ -1,0 +1,177 @@
+{
+  "law": "Reciprocal Seam v3",
+  "observers": 80,
+  "registered_source_arms": 4,
+  "material": {
+    "matched_independent_rays": 13,
+    "distinct_senders": 13,
+    "distinct_receivers": 13,
+    "receivers_with_own_booked_terminal_hand": [],
+    "reciprocally_ranged_sender_pairs_at_version_zero": 28,
+    "reciprocally_ranged_receiver_pairs_at_version_zero": 27,
+    "distinct_receiver_triples": 286,
+    "nondegenerate_reciprocal_receiver_triangles": 12,
+    "matched_emitter_and_receiver_triangles": 4,
+    "matched_triangle_records": [
+      {
+        "receivers": [
+          15,
+          35,
+          75
+        ],
+        "receiver_half_return_durations": [
+          3.0,
+          4.0,
+          3.0
+        ],
+        "receiver_Heron_area_in_squared_versions": 4.47213595499958,
+        "emitters": [
+          14,
+          34,
+          74
+        ],
+        "sender_half_return_durations_in_sorted_pair_order": [
+          3.0,
+          4.0,
+          3.0
+        ],
+        "sender_Heron_area_in_squared_versions": 4.47213595499958,
+        "receiver_to_sender_optical_area_ratio": 1.0
+      },
+      {
+        "receivers": [
+          35,
+          55,
+          71
+        ],
+        "receiver_half_return_durations": [
+          4.0,
+          3.0,
+          5.0
+        ],
+        "receiver_Heron_area_in_squared_versions": 6.0,
+        "emitters": [
+          34,
+          52,
+          69
+        ],
+        "sender_half_return_durations_in_sorted_pair_order": [
+          4.0,
+          3.0,
+          4.0
+        ],
+        "sender_Heron_area_in_squared_versions": 5.562148865321747,
+        "receiver_to_sender_optical_area_ratio": 1.0787197799411874
+      },
+      {
+        "receivers": [
+          35,
+          55,
+          75
+        ],
+        "receiver_half_return_durations": [
+          4.0,
+          3.0,
+          3.0
+        ],
+        "receiver_Heron_area_in_squared_versions": 4.47213595499958,
+        "emitters": [
+          34,
+          52,
+          74
+        ],
+        "sender_half_return_durations_in_sorted_pair_order": [
+          4.0,
+          3.0,
+          5.0
+        ],
+        "sender_Heron_area_in_squared_versions": 6.0,
+        "receiver_to_sender_optical_area_ratio": 0.7453559924999299
+      },
+      {
+        "receivers": [
+          59,
+          63,
+          79
+        ],
+        "receiver_half_return_durations": [
+          4.0,
+          3.0,
+          4.0
+        ],
+        "receiver_Heron_area_in_squared_versions": 5.562148865321747,
+        "emitters": [
+          58,
+          60,
+          76
+        ],
+        "sender_half_return_durations_in_sorted_pair_order": [
+          4.0,
+          1.0,
+          4.0
+        ],
+        "sender_Heron_area_in_squared_versions": 1.984313483298443,
+        "receiver_to_sender_optical_area_ratio": 2.8030595529069404
+      }
+    ]
+  },
+  "named_tag": {
+    "emitter": 13,
+    "all_four_source_arms_identical_relay_events_and_ingresses": true,
+    "lateral_pairs_with_reciprocal_equal_returns_at_recorded_arrivals": 233,
+    "candidate_receiver_triples": 79079,
+    "nondegenerate_reciprocal_triangles_at_reception": 129,
+    "same_arrival_version_triangles": 6,
+    "same_arrival_version_and_three_launch_gateways": 3,
+    "all_vertices_have_local_terminal_hands": 0,
+    "same_arrival_version_three_launch_gateways_and_three_staged_hands": 0,
+    "examples": {
+      "any": {
+        "receivers": [
+          0,
+          7,
+          8
+        ],
+        "arrival_versions": [
+          5,
+          5,
+          3
+        ],
+        "source_gateway_slots": [
+          2,
+          2,
+          2
+        ],
+        "reciprocal_half_return_durations": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "Heron_area_in_squared_versions": 1.7320508075688772
+      },
+      "same_shell_three_ports": {
+        "receivers": [
+          10,
+          15,
+          33
+        ],
+        "arrival_versions": [
+          1,
+          1,
+          1
+        ],
+        "source_gateway_slots": [
+          2,
+          1,
+          0
+        ],
+        "reciprocal_half_return_durations": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "Heron_area_in_squared_versions": 1.7320508075688772
+      }
+    }
+  }
+}

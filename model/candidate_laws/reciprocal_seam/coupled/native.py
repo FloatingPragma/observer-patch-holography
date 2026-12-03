@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from ..experiments.neutral_current.native_preparation import TABLE_HASH, build_table
-from ..replay import topology
+from .geometry import pilot_geometry, topology
 from .coupled_decode import decode_record
 
 
@@ -79,7 +79,7 @@ def prepared_sphere(level, seed=PILOT_SEED, *, table=None):
     if (sha256(kernel_file.read_bytes()).hexdigest() != KERNEL_HASH
             or sha256((HERE / "boundary_closure.hpp").read_bytes()).hexdigest() != BOUNDARY_HASH):
         raise ValueError("Native kernel or boundary header differs from the coupled release")
-    fixture = json.loads((HERE.parent / "replay/pilot.json").read_text())
+    fixture = pilot_geometry()
     graph, reverse, ports = native_geometry(level, fixture)
     arrays = (graph, reverse, ports)
     geometry_digest = {name: sha256(array).hexdigest() for name, array in zip(GEOMETRY, arrays, strict=True)}

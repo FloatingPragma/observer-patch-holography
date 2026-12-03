@@ -11,7 +11,7 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-V3 = HERE.parents[1] / "v3"
+V3 = HERE.parents[1]
 ARCHIVE = V3 / "runs/level2-seed2026120113.npz"
 BIRTH = V3 / "thermal_probes/birth/results.json"
 PINS = {

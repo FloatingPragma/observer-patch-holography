@@ -1,0 +1,199 @@
+{
+  "panel_sha256": "d3c6ee43757d72ab1a7a9f030c2f2de3ab60c05f4e1277df1e5f325308f0f6c7",
+  "field_assay_sha256": "7584342c7196f05ef7e64a32ff9651c2128e83d2043321372fe091ceb5c59d3e",
+  "native_sha256": {
+    "l13": {
+      "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+      "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+    },
+    "l202": {
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298"
+    }
+  },
+  "tagged_panel_bookings": 16,
+  "original_lower_bookings": 7,
+  "passing_same_nonzero_rims": 0,
+  "separate_field_emitter_matches": 4,
+  "field_scope": "Matches the forming ports. The separate remote assay prepares its own species and electric pulse.",
+  "readings": [
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "source_partner_receiver_offsets": [
+        573049,
+        573054,
+        573051
+      ],
+      "incoming_byte": 18,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.0450248714631458,
+        -0.9513280040583009
+      ],
+      "source_receiver_rim_sums": [
+        0,
+        -1
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        true,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": false
+    },
+    {
+      "board": "l13",
+      "footprint": 18110,
+      "source_partner_receiver_offsets": [
+        6036,
+        6120,
+        6039
+      ],
+      "incoming_byte": 18,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.0468271012682246,
+        -0.9529202605493139
+      ],
+      "source_receiver_rim_sums": [
+        -1,
+        -1
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        false,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": false
+    },
+    {
+      "board": "l13",
+      "footprint": 7796,
+      "source_partner_receiver_offsets": [
+        2598,
+        2604,
+        2599
+      ],
+      "incoming_byte": 18,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.0490014963011296,
+        -0.9550101463918292
+      ],
+      "source_receiver_rim_sums": [
+        -1,
+        1
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        false,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": false
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "source_partner_receiver_offsets": [
+        1463828505,
+        1464008742,
+        1463828507
+      ],
+      "incoming_byte": 16,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.0431798432789345,
+        -0.9494432343161809
+      ],
+      "source_receiver_rim_sums": [
+        0,
+        -2
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        false,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "source_partner_receiver_offsets": [
+        1430280585,
+        1430280966,
+        1430280587
+      ],
+      "incoming_byte": 16,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.0477083474390665,
+        -0.9537477655305837
+      ],
+      "source_receiver_rim_sums": [
+        -1,
+        0
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        false,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "source_partner_receiver_offsets": [
+        1430275750,
+        1430275929,
+        1430275751
+      ],
+      "incoming_byte": 18,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.040954606621304,
+        -0.9474300366590314
+      ],
+      "source_receiver_rim_sums": [
+        -1,
+        -2
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        false,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": true
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "source_partner_receiver_offsets": [
+        1431127786,
+        1431127797,
+        1431127787
+      ],
+      "incoming_byte": 18,
+      "corrected_weak_Z_branch": "lower",
+      "matched_replica_charge_interval_95_code_units": [
+        -1.0450137311853291,
+        -0.951144465781758
+      ],
+      "source_receiver_rim_sums": [
+        -2,
+        -2
+      ],
+      "source_receiver_preserved_by_all_one_face_enlargements": [
+        false,
+        false
+      ],
+      "same_nonzero_rim_after_all_enlargements": false,
+      "emitter_pair_used_in_separate_field_assay": true
+    }
+  ]
+}

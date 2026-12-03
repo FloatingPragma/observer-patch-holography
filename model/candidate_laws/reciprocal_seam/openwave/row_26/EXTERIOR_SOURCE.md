@@ -1,6 +1,6 @@
 # What changes outside a switched material source?
 
-**Reciprocal Seam v3, complete 80-observer sphere, seed 2026120113.** Each observer took a turn as the source. Other observers reported the inserted inventory at every distance reached by the journal. Some also reported a different local material transfer. The transfers affected by a single source switched within two enrolled hops of that source.
+**Reciprocal Seam, complete 80-observer sphere, seed 2026120113.** Each observer took a turn as the source. Other observers reported the inserted inventory at every distance reached by the journal. Some also reported a different local material transfer. The transfers affected by a single source switched within two enrolled hops of that source.
 
 ## The measurement
 
@@ -44,7 +44,7 @@ The finite shell theorem gives a quantitative way to identify the required new m
 F(r)\,4\pi r^2=q,\qquad F(r)=\frac{q}{4\pi r^2}.
 \]
 
-For ordinary attractive acceleration, the sign is inward and the normalization is fixed by the source mass and Newton coupling. The flux calculation tested a concrete candidate for the left side. Calibrated proper radii, an independent freely responding probe or the complete regional Einstein premises, and a coupling connecting the independently measured material to the same response remain necessary to claim row 26. The previously ranged coherent guide uses an additional exchange operation and has a separate instrument calibration. For its selected native source 5, receivers 7 and 64 acquired the changed sharp fact at versions 1 and 7 respectively under both preparations. Neither receiver booked a terminal clock in either arm. These data cannot turn the two guide distances into a gravitational strength measurement. [Lean shell normalization and inverse-square theorem](../../../../../Lean/Geometry/InverseSquareShellLaw.lean) · [Guide preparations and calibration](../../v3/spacetime/radial-acquisition.json) · [Fixed-volume ranging](README.md)
+For ordinary attractive acceleration, the sign is inward and the normalization is fixed by the source mass and Newton coupling. The flux calculation tested a concrete candidate for the left side. Calibrated proper radii, an independent freely responding probe or the complete regional Einstein premises, and a coupling connecting the independently measured material to the same response remain necessary to claim row 26. The previously ranged coherent guide uses an additional exchange operation and has a separate instrument calibration. For its selected native source 5, receivers 7 and 64 acquired the changed sharp fact at versions 1 and 7 respectively under both preparations. Neither receiver booked a terminal clock in either arm. These data cannot turn the two guide distances into a gravitational strength measurement. [Lean shell normalization and inverse-square theorem](../../../../../Lean/Geometry/InverseSquareShellLaw.lean) · [Guide preparations and calibration](../../spacetime/radial-acquisition.json) · [Fixed-volume ranging](README.md)
 
 ## Can the full boundary readout weigh a relocated source?
 

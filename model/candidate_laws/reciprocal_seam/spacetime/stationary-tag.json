@@ -1,0 +1,552 @@
+{
+  "scope": "Commissioned, calibrated one-source reader on a 10-unit radial guide, with an externally supplied persistent tag. These simulated controls impose the signal response. They do not attach it to a native free stock.",
+  "shot_count_per_setting": 4194304,
+  "joint_99_signed_mean_radius": 0.002218559782163962,
+  "guide_length": 10,
+  "lamp_response": 0.6,
+  "independent_fourth_head": [
+    0.2672612419124244,
+    0.5345224838248488,
+    0.8017837257372732
+  ],
+  "partial_reader_reflection_alias": [
+    "all radial modes",
+    "first and second signed angular channels"
+  ],
+  "native_level202_material_audit": {
+    "sha256": "4af1e2ba1bc0be6fe925f351b4e4507faf2cbb310ea832c276ef8e5f4a183dea",
+    "central_owner": 1597151118,
+    "clocked_source_bookings": 58,
+    "second_material_endpoint_with_clock": 0
+  },
+  "panels": {
+    "parked_brightness_changes": {
+      "before": {
+        "calibration_brights": [
+          [
+            3355526,
+            2096928,
+            2098181
+          ],
+          [
+            2096205,
+            3356145,
+            2097143
+          ],
+          [
+            2097559,
+            2097526,
+            3354990
+          ],
+          [
+            2434327,
+            2770914,
+            3105469
+          ]
+        ],
+        "radial_brights": [
+          3026731,
+          3068937,
+          2184048
+        ],
+        "angular_brights": [
+          2654495,
+          2654162,
+          2589993,
+          2939120
+        ]
+      },
+      "after": {
+        "calibration_brights": [
+          [
+            3355521,
+            2097166,
+            2097970
+          ],
+          [
+            2095832,
+            3355289,
+            2095676
+          ],
+          [
+            2098578,
+            2099034,
+            3355164
+          ],
+          [
+            2434501,
+            2770874,
+            3106424
+          ]
+        ],
+        "radial_brights": [
+          2704344,
+          2732512,
+          2153198
+        ],
+        "angular_brights": [
+          2462408,
+          2461961,
+          2418116,
+          2647849
+        ]
+      },
+      "fits": [
+        {
+          "radius": 3.249241689329526,
+          "radius_interval": [
+            3.2299975301321724,
+            3.2682241500909135
+          ],
+          "bearing": [
+            0.5994603619077905,
+            0.5995888299231914,
+            0.5302268472387258
+          ],
+          "bearing_cone_degrees": 1.4240194347107924,
+          "radial_ratio": 1.045403349258105,
+          "held_third_predicted_interval": [
+            0.03192903033156519,
+            0.05049296095854183
+          ],
+          "held_third_read": 0.04143524169921875,
+          "held_fourth_prediction": 0.9061831159862701,
+          "held_fourth_radius": 0.03126392783641042,
+          "held_fourth_measured_interval": [
+            0.8962609397426726,
+            0.915338462969298
+          ]
+        },
+        {
+          "radius": 3.2473982811861193,
+          "radius_interval": [
+            3.2178029114879023,
+            3.276379349937116
+          ],
+          "bearing": [
+            0.6006105652905839,
+            0.6015828306247216,
+            0.526654580117626
+          ],
+          "bearing_cone_degrees": 1.8468162391486949,
+          "radial_ratio": 1.0463905980315946,
+          "held_third_predicted_interval": [
+            0.0182661501486438,
+            0.036848631069128945
+          ],
+          "held_third_read": 0.026724815368652344,
+          "held_fourth_prediction": 0.9063883579731031,
+          "held_fourth_radius": 0.03866278637786831,
+          "held_fourth_measured_interval": [
+            0.8924558490350516,
+            0.9216819841123112
+          ]
+        }
+      ],
+      "signed_radial_displacement_interval": [
+        -0.050421238603011176,
+        0.046381819804943714
+      ],
+      "angular_displacement_interval_degrees": [
+        0.0,
+        3.5143267351338685
+      ]
+    },
+    "parked_detector_axes_move": {
+      "before": {
+        "calibration_brights": [
+          [
+            3353824,
+            2096959,
+            2097444
+          ],
+          [
+            2097209,
+            3355314,
+            2096750
+          ],
+          [
+            2096623,
+            2097238,
+            3355925
+          ],
+          [
+            2432750,
+            2769810,
+            3105102
+          ]
+        ],
+        "radial_brights": [
+          3027800,
+          3070087,
+          2184332
+        ],
+        "angular_brights": [
+          2657168,
+          2656883,
+          2589561,
+          2937032
+        ]
+      },
+      "after": {
+        "calibration_brights": [
+          [
+            3355555,
+            2097612,
+            2098254
+          ],
+          [
+            2096341,
+            2850971,
+            3104124
+          ],
+          [
+            2098986,
+            1090656,
+            2851898
+          ],
+          [
+            2433394,
+            2769765,
+            3104450
+          ]
+        ],
+        "radial_brights": [
+          2702716,
+          2732082,
+          2150856
+        ],
+        "angular_brights": [
+          2459696,
+          2572476,
+          1997383,
+          2647793
+        ]
+      },
+      "fits": [
+        {
+          "radius": 3.2491765662909446,
+          "radius_interval": [
+            3.2299540930951336,
+            3.268137928927642
+          ],
+          "bearing": [
+            0.6010117124690273,
+            0.6001662846875285,
+            0.5278118530304298
+          ],
+          "bearing_cone_degrees": 1.4242957095714037,
+          "radial_ratio": 1.0454382322854614,
+          "held_third_predicted_interval": [
+            0.03200836713505106,
+            0.05057292989119794
+          ],
+          "held_third_read": 0.04157066345214844,
+          "held_fourth_prediction": 0.9061628652743536,
+          "held_fourth_radius": 0.031242940789757197,
+          "held_fourth_measured_interval": [
+            0.8930041228875655,
+            0.9120268946764613
+          ]
+        },
+        {
+          "radius": 3.243469265033832,
+          "radius_interval": [
+            3.2137400417507047,
+            3.2725790145856783
+          ],
+          "bearing": [
+            0.5972550855957304,
+            0.6032084625787623,
+            0.5286075230295181
+          ],
+          "bearing_cone_degrees": 1.8196235047358296,
+          "radial_ratio": 1.0484936356850802,
+          "held_third_predicted_interval": [
+            0.01944582966306485,
+            0.03806652983765868
+          ],
+          "held_third_read": 0.025608062744140625,
+          "held_fourth_prediction": 0.906260912040942,
+          "held_fourth_radius": 0.03812560434047432,
+          "held_fourth_measured_interval": [
+            0.894745065669851,
+            0.9240858300159779
+          ]
+        }
+      ],
+      "signed_radial_displacement_interval": [
+        -0.0543978871769375,
+        0.042624921490544754
+      ],
+      "angular_displacement_interval_degrees": [
+        0.0,
+        3.5246114108556217
+      ]
+    },
+    "radial_motion": {
+      "before": {
+        "calibration_brights": [
+          [
+            3356145,
+            2097887,
+            2096873
+          ],
+          [
+            2097228,
+            3355016,
+            2098515
+          ],
+          [
+            2095337,
+            2095616,
+            3355523
+          ],
+          [
+            2432344,
+            2768664,
+            3105519
+          ]
+        ],
+        "radial_brights": [
+          3027396,
+          3068184,
+          2183897
+        ],
+        "angular_brights": [
+          2653386,
+          2653998,
+          2588922,
+          2938966
+        ]
+      },
+      "after": {
+        "calibration_brights": [
+          [
+            3355564,
+            2097794,
+            2099394
+          ],
+          [
+            2098667,
+            3356441,
+            2096278
+          ],
+          [
+            2096545,
+            2097480,
+            3354409
+          ],
+          [
+            2433261,
+            2768698,
+            3106011
+          ]
+        ],
+        "radial_brights": [
+          2785107,
+          2460232,
+          1601213
+        ],
+        "angular_brights": [
+          2509016,
+          2508630,
+          2461453,
+          2720078
+        ]
+      },
+      "fits": [
+        {
+          "radius": 3.252147223223717,
+          "radius_interval": [
+            3.232942413257577,
+            3.2710912897885787
+          ],
+          "bearing": [
+            0.5986329049761748,
+            0.5994502352854094,
+            0.5313172879702424
+          ],
+          "bearing_cone_degrees": 1.4225013069581514,
+          "radial_ratio": 1.0438465606873035,
+          "held_third_predicted_interval": [
+            0.030529762499657942,
+            0.04906544461945883
+          ],
+          "held_third_read": 0.04136323928833008,
+          "held_fourth_prediction": 0.9032666064520809,
+          "held_fourth_radius": 0.0312040280701185,
+          "held_fourth_measured_interval": [
+            0.8954586975705079,
+            0.9145144491280794
+          ]
+        },
+        {
+          "radius": 4.1499653858374606,
+          "radius_interval": [
+            4.132787827264408,
+            4.166887342584865
+          ],
+          "bearing": [
+            0.5989828129817879,
+            0.5989034796423072,
+            0.5315394734398953
+          ],
+          "bearing_cone_degrees": 1.7029007118794164,
+          "radial_ratio": 0.5277670777885182,
+          "held_third_predicted_interval": [
+            -0.24181366754511302,
+            -0.23145663621162257
+          ],
+          "held_third_read": -0.2364821434020996,
+          "held_fourth_prediction": 0.9033665104857749,
+          "held_fourth_radius": 0.036106664199090525,
+          "held_fourth_measured_interval": [
+            0.8926747150305855,
+            0.9184494442187152
+          ]
+        }
+      ],
+      "signed_radial_displacement_interval": [
+        0.861696537475829,
+        0.9339449293272883
+      ],
+      "angular_displacement_interval_degrees": [
+        0.0,
+        3.1647130931243534
+      ]
+    },
+    "angle_reflects_at_fixed_radius": {
+      "before": {
+        "calibration_brights": [
+          [
+            3355505,
+            2096082,
+            2096782
+          ],
+          [
+            2099337,
+            3355362,
+            2098310
+          ],
+          [
+            2095389,
+            2095628,
+            3354923
+          ],
+          [
+            2432536,
+            2770288,
+            3106700
+          ]
+        ],
+        "radial_brights": [
+          3023996,
+          3068608,
+          2183422
+        ],
+        "angular_brights": [
+          2655872,
+          2655876,
+          2588621,
+          2940061
+        ]
+      },
+      "after": {
+        "calibration_brights": [
+          [
+            3355051,
+            2097005,
+            2097640
+          ],
+          [
+            2097409,
+            3354304,
+            2095938
+          ],
+          [
+            2096600,
+            2097669,
+            3356548
+          ],
+          [
+            2431777,
+            2769388,
+            3105782
+          ]
+        ],
+        "radial_brights": [
+          3027177,
+          3067769,
+          2180381
+        ],
+        "angular_brights": [
+          2655477,
+          2653691,
+          1604547,
+          2148851
+        ]
+      },
+      "fits": [
+        {
+          "radius": 3.2441427982774704,
+          "radius_interval": [
+            3.2247964577846555,
+            3.2632248620347197
+          ],
+          "bearing": [
+            0.6008095201342639,
+            0.5986863038107967,
+            0.5297193881154454
+          ],
+          "bearing_cone_degrees": 1.4278492662716769,
+          "radial_ratio": 1.0481332349348973,
+          "held_third_predicted_interval": [
+            0.03430919997458609,
+            0.052922718909053035
+          ],
+          "held_third_read": 0.041136741638183594,
+          "held_fourth_prediction": 0.9094068076974802,
+          "held_fourth_radius": 0.03133420417434192,
+          "held_fourth_measured_interval": [
+            0.8999026851471216,
+            0.9190735345709579
+          ]
+        },
+        {
+          "radius": 3.2525211659126954,
+          "radius_interval": [
+            3.233315082029296,
+            3.271466458250002
+          ],
+          "bearing": [
+            0.6011017621002973,
+            0.598626152045828,
+            -0.52945575989569
+          ],
+          "bearing_cone_degrees": 1.4236734344710371,
+          "radial_ratio": 1.0436461385446627,
+          "held_third_predicted_interval": [
+            0.03033668436165954,
+            0.048868731613850414
+          ],
+          "held_third_read": 0.03968667984008789,
+          "held_fourth_prediction": 0.0552347186030962,
+          "held_fourth_radius": 0.0312332813637049,
+          "held_fourth_measured_interval": [
+            0.05033429713349067,
+            0.060896197639459096
+          ]
+        }
+      ],
+      "signed_radial_displacement_interval": [
+        -0.02990978000542377,
+        0.04667000046534664
+      ],
+      "angular_displacement_interval_degrees": [
+        61.1036663379224,
+        66.80671173940783
+      ]
+    }
+  }
+}

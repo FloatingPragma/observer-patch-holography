@@ -1,0 +1,198 @@
+{
+  "native": {
+    "boards": {
+      "l13": {
+        "meetings_by_number_of_facing_stocks_with_Z_receipt": {
+          "0": 1106,
+          "1": 11,
+          "2": 0
+        },
+        "fully_tagged_services": [],
+        "encounter_digest": "e1aa8bbe5fc5b8d7643ed194e6adbb407948dd4d89f092334faebde6e4e48214",
+        "receiver_digest": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324"
+      },
+      "l202": {
+        "meetings_by_number_of_facing_stocks_with_Z_receipt": {
+          "0": 15319,
+          "1": 150,
+          "2": 2
+        },
+        "fully_tagged_services": [
+          {
+            "two_facing_source_partner_component_keys": [
+              [
+                1594603298,
+                1594603310,
+                4783809896
+              ],
+              [
+                1594603489,
+                1594603500,
+                4783809896
+              ]
+            ],
+            "third_receiver_and_corrected_Z_at_each_source": [
+              [
+                [
+                  1594603299,
+                  0
+                ]
+              ],
+              [
+                [
+                  1594603491,
+                  0
+                ]
+              ]
+            ],
+            "native_service_rank": 11,
+            "footprint_relation": "same"
+          },
+          {
+            "two_facing_source_partner_component_keys": [
+              [
+                1596010986,
+                1596010989,
+                4788032960
+              ],
+              [
+                1596010997,
+                1596011005,
+                4788032960
+              ]
+            ],
+            "third_receiver_and_corrected_Z_at_each_source": [
+              [
+                [
+                  1596010987,
+                  0
+                ]
+              ],
+              [
+                [
+                  1596010999,
+                  1
+                ]
+              ]
+            ],
+            "native_service_rank": 7,
+            "footprint_relation": "same"
+          }
+        ],
+        "encounter_digest": "a3444172b1864e3082351f2e2ce6df22ae21947708d82f911cae8b9ecde4afe9",
+        "receiver_digest": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810"
+      }
+    },
+    "quiet_return_verified_columns": 47,
+    "face_tag_selection": "Original third-station corrected Z for each exact facing address, forming partner and footprint, on the separately booked terminal channel.",
+    "native_optical_observations": {
+      "central_trial_receiver": 1597151118,
+      "core_received_material_copies_by_enrolled_range": {
+        "one_hop": 2438101,
+        "other": 0
+      },
+      "central_writes_under_emission_trial": 0,
+      "native_photon_speed_reading": null,
+      "matched_incident_and_scattered_frequency_pair_at_tagged_stock": null
+    },
+    "beta_control_pairs": [
+      [
+        1597149965,
+        1597149967
+      ],
+      [
+        1597173462,
+        1597173463
+      ]
+    ],
+    "beta_control_scope": "The charged spectator was present before formation. This control supplies a three-charge ledger without a neutron conversion, identified antineutrino or parity measurement. Agreement of the local weight distributions constrains only this meter. The preparation apparatus, total stress-energy and an independent gravitational readout are unmeasured.",
+    "native_event_four_momentum": null,
+    "reason": "These meetings enact the quiet identity. Their ledgers record facing ports and dependency order. No coincident calibrated two-photon four-vector or independently ranged track velocities were measured on these meetings."
+  },
+  "optical_control": {
+    "protocol": "Select a closed exclusive two-massive-track to two-photon event or its inverse. Measure both free tag velocities in a common frame and both photon energies and directions. Rest energies are fit without optical mass reference labels.",
+    "control_scope": "Exact rational, artificial detector records in optical energy units. No physical particle data entered the control.",
+    "inputs_training_photons_E_pxc_pyc_pzc": [
+      [
+        "14/3",
+        "14/3",
+        "0",
+        "0"
+      ],
+      [
+        "9/2",
+        "-9/2",
+        "0",
+        "0"
+      ]
+    ],
+    "inputs_training_track_four_velocities": [
+      [
+        "5/4",
+        "3/4",
+        "0",
+        "0"
+      ],
+      [
+        "13/12",
+        "-5/12",
+        "0",
+        "0"
+      ]
+    ],
+    "recovered_rest_energies": [
+      "3",
+      "5"
+    ],
+    "assumed_training_error_each_Q_and_U_time_or_x_component": "1/1000",
+    "error_boxes_for_recovered_rest_energies": [
+      [
+        "5983753/2005253",
+        "6016253/1994753"
+      ],
+      [
+        "9983000/2005253",
+        "10017000/1994753"
+      ]
+    ],
+    "heldout_track_four_velocities": [
+      [
+        "5/3",
+        "0",
+        "4/3",
+        "0"
+      ],
+      [
+        "17/15",
+        "0",
+        "-8/15",
+        "0"
+      ]
+    ],
+    "predicted_heldout_total_E_pxc_pyc_pzc": [
+      "32/3",
+      "0",
+      "4/3",
+      "0"
+    ],
+    "heldout_photon_records": [
+      [
+        "6",
+        "0",
+        "6",
+        "0"
+      ],
+      [
+        "14/3",
+        "0",
+        "-14/3",
+        "0"
+      ]
+    ],
+    "heldout_closure": true,
+    "heldout_out_of_plane_photon_mutation_rejected": true,
+    "co_moving_tracks_are_degenerate": true,
+    "scope_of_closure": "Bound photons outside the aperture, other daughters, recoil on supports and binding or excitation changes. An invisible contribution inside the two-velocity span can bias inferred energies even when vector closure holds. A second independent event tests these effects.",
+    "identity": "Blind stable mass clusters need independent charge, spin/statistics and interaction signatures on the same tracked excitations. Invisible neutral emission requires separate, constrained event kinematics and independent weak-response evidence."
+  }
+}

@@ -1,0 +1,2646 @@
+{
+  "law": "Reciprocal Seam v3",
+  "sphere_observers": 80,
+  "seed": 2026120113,
+  "input_sha256": "81b4fd71fe848f60c6c093c2c1a1e569bb08cec6e8d54d75f4b9d56f7259eaae",
+  "work_receipt_sha256": "f2bd3c686630bb6b620afe3a3e926db40f5eac6406c5e81f97e43251e1e8cfc4",
+  "ordinary_forward_control_secondary_gaps": 1,
+  "reader": 13,
+  "source_words": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "independent_counts": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "correlated_counts": [
+    6,
+    2,
+    2,
+    6
+  ],
+  "region": [
+    1,
+    3
+  ],
+  "wire_count": 120,
+  "rank_26_conditional_pickup": [
+    {
+      "native_input_at_3_and_0": [
+        0,
+        1
+      ],
+      "all_incident_enrolled_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "exterior_sites": [
+        1,
+        4,
+        16
+      ],
+      "exterior_loads": [
+        0,
+        1,
+        1
+      ],
+      "native_exterior": {
+        "site": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        }
+      },
+      "held_double_at_1": {
+        "site": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        }
+      }
+    },
+    {
+      "native_input_at_3_and_0": [
+        0,
+        1
+      ],
+      "all_incident_enrolled_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "exterior_sites": [
+        1,
+        4,
+        16
+      ],
+      "exterior_loads": [
+        1,
+        1,
+        1
+      ],
+      "native_exterior": {
+        "site": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        }
+      },
+      "held_double_at_1": {
+        "site": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        }
+      }
+    },
+    {
+      "native_input_at_3_and_0": [
+        0,
+        2
+      ],
+      "all_incident_enrolled_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "exterior_sites": [
+        1,
+        4,
+        16
+      ],
+      "exterior_loads": [
+        0,
+        1,
+        1
+      ],
+      "native_exterior": {
+        "site": {
+          "weight_half_units": [
+            0,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            1
+          ],
+          "net_gap_units": 0.5,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 1
+        }
+      },
+      "held_double_at_1": {
+        "site": {
+          "weight_half_units": [
+            0,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        }
+      }
+    },
+    {
+      "native_input_at_3_and_0": [
+        0,
+        2
+      ],
+      "all_incident_enrolled_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "exterior_sites": [
+        1,
+        4,
+        16
+      ],
+      "exterior_loads": [
+        1,
+        1,
+        1
+      ],
+      "native_exterior": {
+        "site": {
+          "weight_half_units": [
+            0,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            1
+          ],
+          "net_gap_units": 0.5,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 1
+        }
+      },
+      "held_double_at_1": {
+        "site": {
+          "weight_half_units": [
+            0,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        }
+      }
+    }
+  ],
+  "mixed_single_edge_records": [
+    [
+      1,
+      3
+    ]
+  ],
+  "work_seam_records": [
+    [
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      4,
+      36,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      4,
+      1,
+      36,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      5,
+      5,
+      36,
+      2,
+      0,
+      1,
+      1
+    ]
+  ],
+  "boundary_record_fields": [
+    "lower_endpoint_word",
+    "upper_endpoint_word",
+    "agreed_contact_depth",
+    "initial_lower",
+    "initial_upper",
+    "final_lower",
+    "final_upper"
+  ],
+  "boundary_records": [
+    {
+      "endpoints": [
+        0,
+        3
+      ],
+      "words": [
+        [
+          1,
+          4,
+          26,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          26,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          18,
+          24,
+          26,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          24,
+          26,
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "reciprocal_echoes": [
+        2,
+        2
+      ]
+    },
+    {
+      "endpoints": [
+        1,
+        25
+      ],
+      "words": [
+        [
+          4,
+          1,
+          9,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          18,
+          24,
+          9,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          9,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          18,
+          24,
+          9,
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "reciprocal_echoes": [
+        2,
+        2
+      ]
+    },
+    {
+      "endpoints": [
+        1,
+        18
+      ],
+      "words": [
+        [
+          4,
+          1,
+          35,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          5,
+          5,
+          35,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          35,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          5,
+          5,
+          35,
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "reciprocal_echoes": [
+        2,
+        2
+      ]
+    },
+    {
+      "endpoints": [
+        2,
+        3
+      ],
+      "words": [
+        [
+          49,
+          52,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          49,
+          52,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          49,
+          52,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          49,
+          52,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "reciprocal_echoes": [
+        10,
+        10
+      ]
+    }
+  ],
+  "ordinary_forward_pickups": {
+    "by_arm_and_boundary": [
+      [
+        0,
+        0,
+        0,
+        null
+      ],
+      [
+        0,
+        1,
+        0,
+        null
+      ],
+      [
+        1,
+        0,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        0,
+        null
+      ]
+    ],
+    "sum_of_separate_clicks": {
+      "values": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "independent_mean": "1",
+      "correlated_mean": "1",
+      "difference": "0",
+      "independent_variance": "1/2",
+      "correlated_variance": "3/4"
+    }
+  },
+  "source_patch_boundary_account": {
+    "incoming": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "outgoing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "internal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "final": [
+      0,
+      1,
+      1,
+      2
+    ]
+  },
+  "signed_inward_stock": {
+    "values": [
+      0,
+      -1,
+      1,
+      0
+    ],
+    "independent_mean": "0",
+    "correlated_mean": "0",
+    "difference": "0",
+    "independent_variance": "1/2",
+    "correlated_variance": "1/4"
+  },
+  "time_resolved_pair_readout": [
+    {
+      "through_contact_depth": 0,
+      "local_loads": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "both_single": {
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "independent_mean": "0",
+        "correlated_mean": "0",
+        "difference": "0",
+        "independent_variance": "0",
+        "correlated_variance": "0"
+      }
+    },
+    {
+      "through_contact_depth": 9,
+      "local_loads": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "both_single": {
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "independent_mean": "0",
+        "correlated_mean": "0",
+        "difference": "0",
+        "independent_variance": "0",
+        "correlated_variance": "0"
+      }
+    },
+    {
+      "through_contact_depth": 26,
+      "local_loads": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "both_single": {
+        "values": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "independent_mean": "1/4",
+        "correlated_mean": "3/8",
+        "difference": "1/8",
+        "independent_variance": "3/16",
+        "correlated_variance": "15/64"
+      }
+    }
+  ],
+  "change_in_ordinary_site_assignment_in_half_gaps": {
+    "values": [
+      0,
+      -1,
+      -1,
+      -2
+    ],
+    "independent_mean": "-1",
+    "correlated_mean": "-1",
+    "difference": "0",
+    "independent_variance": "1/2",
+    "correlated_variance": "3/4"
+  },
+  "control_quiet_identity_at_all_contacts": {
+    "terminal_patch_loads": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "both_single": {
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "independent_mean": "0",
+      "correlated_mean": "0",
+      "difference": "0",
+      "independent_variance": "0",
+      "correlated_variance": "0"
+    },
+    "net_stock": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "cuts": {
+    "pair_union": [
+      {
+        "maximum_arrival_version": 0,
+        "owners": [
+          1,
+          3
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "outgoing": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "internal": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "initial": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "final": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "maximum_arrival_version": 1,
+        "owners": [
+          0,
+          1,
+          3,
+          18,
+          25
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "outgoing": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "internal": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "initial": [
+          3,
+          3,
+          5,
+          5
+        ],
+        "final": [
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "maximum_arrival_version": 2,
+        "owners": [
+          0,
+          1,
+          3,
+          4,
+          16,
+          18,
+          25,
+          27,
+          28,
+          66
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "initial": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "final": [
+          7,
+          7,
+          8,
+          8
+        ]
+      },
+      {
+        "maximum_arrival_version": 3,
+        "owners": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          8,
+          12,
+          16,
+          18,
+          24,
+          25,
+          27,
+          28,
+          31,
+          66,
+          67
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          2,
+          2,
+          3,
+          3
+        ],
+        "initial": [
+          13,
+          13,
+          13,
+          13
+        ],
+        "final": [
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      {
+        "maximum_arrival_version": 4,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          16,
+          18,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          62,
+          64,
+          65,
+          66,
+          67
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          2,
+          2,
+          3,
+          3
+        ],
+        "initial": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "final": [
+          22,
+          22,
+          22,
+          22
+        ]
+      },
+      {
+        "maximum_arrival_version": 5,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          20,
+          21,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          45,
+          46,
+          62,
+          64,
+          65,
+          66,
+          67,
+          69,
+          70
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          34,
+          34,
+          34,
+          34
+        ],
+        "final": [
+          34,
+          34,
+          34,
+          34
+        ]
+      },
+      {
+        "maximum_arrival_version": 6,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          36,
+          37,
+          45,
+          46,
+          47,
+          49,
+          60,
+          62,
+          64,
+          65,
+          66,
+          67,
+          69,
+          70,
+          71,
+          78
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          47,
+          47,
+          47,
+          47
+        ],
+        "final": [
+          47,
+          47,
+          47,
+          47
+        ]
+      },
+      {
+        "maximum_arrival_version": 7,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          39,
+          42,
+          44,
+          45,
+          46,
+          47,
+          49,
+          51,
+          60,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          74,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          57,
+          57,
+          57,
+          57
+        ],
+        "final": [
+          57,
+          57,
+          57,
+          57
+        ]
+      },
+      {
+        "maximum_arrival_version": 8,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          67,
+          67,
+          67,
+          67
+        ],
+        "final": [
+          67,
+          67,
+          67,
+          67
+        ]
+      },
+      {
+        "maximum_arrival_version": 9,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          56,
+          57,
+          58,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          76,
+          76,
+          76,
+          76
+        ],
+        "final": [
+          76,
+          76,
+          76,
+          76
+        ]
+      },
+      {
+        "maximum_arrival_version": 10,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          79,
+          79,
+          79,
+          79
+        ],
+        "final": [
+          79,
+          79,
+          79,
+          79
+        ]
+      }
+    ],
+    "reader_13": [
+      {
+        "maximum_arrival_version": 0,
+        "owners": [
+          13
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "initial": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "final": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "maximum_arrival_version": 1,
+        "owners": [
+          10,
+          13,
+          15,
+          33
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "internal": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "initial": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "final": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "maximum_arrival_version": 2,
+        "owners": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          33,
+          35,
+          36,
+          74
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "final": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "maximum_arrival_version": 3,
+        "owners": [
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          32,
+          33,
+          34,
+          35,
+          36,
+          39,
+          74,
+          75
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "final": [
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "maximum_arrival_version": 4,
+        "owners": [
+          4,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          19,
+          29,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          68,
+          70,
+          72,
+          73,
+          74,
+          75
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": [
+          26,
+          26,
+          26,
+          26
+        ],
+        "final": [
+          26,
+          26,
+          26,
+          26
+        ]
+      },
+      {
+        "maximum_arrival_version": 5,
+        "owners": [
+          0,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          19,
+          20,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          53,
+          54,
+          68,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          77,
+          78
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "internal": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": [
+          35,
+          35,
+          37,
+          37
+        ],
+        "final": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "maximum_arrival_version": 6,
+        "owners": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          23,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          50,
+          53,
+          54,
+          55,
+          57,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "initial": [
+          45,
+          45,
+          45,
+          45
+        ],
+        "final": [
+          45,
+          45,
+          46,
+          46
+        ]
+      },
+      {
+        "maximum_arrival_version": 7,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          57,
+          59,
+          66,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": false,
+        "incoming": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "outgoing": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "internal": [
+          2,
+          2,
+          3,
+          3
+        ],
+        "initial": [
+          54,
+          56,
+          54,
+          56
+        ],
+        "final": [
+          55,
+          55,
+          55,
+          55
+        ]
+      },
+      {
+        "maximum_arrival_version": 8,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          46,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          62,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "final": [
+          64,
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "maximum_arrival_version": 9,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          44,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          73,
+          73,
+          73,
+          73
+        ],
+        "final": [
+          73,
+          73,
+          73,
+          73
+        ]
+      },
+      {
+        "maximum_arrival_version": 10,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          77,
+          77,
+          77,
+          77
+        ],
+        "final": [
+          77,
+          77,
+          77,
+          77
+        ]
+      },
+      {
+        "maximum_arrival_version": 11,
+        "owners": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "encloses_both_source_seams": true,
+        "incoming": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outgoing": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "internal": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "initial": [
+          79,
+          79,
+          79,
+          79
+        ],
+        "final": [
+          79,
+          79,
+          79,
+          79
+        ]
+      }
+    ]
+  },
+  "time_reference": "Two-ended contact depths order local primary services. Echoes use local journal versions.",
+  "inference": "The four complete exterior contact marginals have zero mixed difference. Every fixed additive tariff on these boundary records has zero change in ensemble mean, including tariffs using measured address and depth. A joint-occupation storage term requires a separate connected contribution to a regional first law."
+}

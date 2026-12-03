@@ -1,0 +1,660 @@
+{
+  "law": "Reciprocal Seam v3",
+  "release": "20261201-versioned-v3",
+  "level": 1,
+  "source_seed": 2026120113,
+  "pointer_seed": 202612020151,
+  "initial_double_vacancy": [
+    14,
+    17
+  ],
+  "shots_per_port_step_axis": 16384,
+  "sharp_rows_sha256": "f53dcafd2a3314d772102358ddde93fcc934d2ea13be5706ea088256f4ee7cb5",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "cuts": {
+    "17": {
+      "crossings_address_pair_depth_receipt_at_first": [
+        [
+          14,
+          17,
+          34,
+          18
+        ],
+        [
+          17,
+          29,
+          31,
+          4
+        ],
+        [
+          17,
+          19,
+          33,
+          4
+        ]
+      ],
+      "meter_panel": "formation"
+    },
+    "17,19": {
+      "crossings_address_pair_depth_receipt_at_first": [
+        [
+          14,
+          17,
+          34,
+          18
+        ],
+        [
+          16,
+          19,
+          0,
+          53
+        ],
+        [
+          17,
+          29,
+          31,
+          4
+        ],
+        [
+          18,
+          19,
+          0,
+          53
+        ]
+      ],
+      "meter_panel": "formation"
+    },
+    "17,29": {
+      "crossings_address_pair_depth_receipt_at_first": [
+        [
+          14,
+          17,
+          34,
+          18
+        ],
+        [
+          17,
+          19,
+          33,
+          4
+        ],
+        [
+          29,
+          70,
+          28,
+          5
+        ],
+        [
+          29,
+          31,
+          32,
+          5
+        ]
+      ],
+      "meter_panel": "formation"
+    },
+    "17,19,29": {
+      "crossings_address_pair_depth_receipt_at_first": [
+        [
+          14,
+          17,
+          34,
+          18
+        ],
+        [
+          16,
+          19,
+          0,
+          53
+        ],
+        [
+          18,
+          19,
+          0,
+          53
+        ],
+        [
+          29,
+          70,
+          28,
+          5
+        ],
+        [
+          29,
+          31,
+          32,
+          5
+        ]
+      ],
+      "meter_panel": "formation"
+    },
+    "19": {
+      "crossings_address_pair_depth_receipt_at_first": [
+        [
+          16,
+          19,
+          0,
+          53
+        ],
+        [
+          17,
+          19,
+          33,
+          4
+        ],
+        [
+          18,
+          19,
+          0,
+          53
+        ]
+      ],
+      "meter_panel": "idle"
+    },
+    "14,17": {
+      "crossings_address_pair_depth_receipt_at_first": [
+        [
+          14,
+          15,
+          36,
+          5
+        ],
+        [
+          14,
+          32,
+          35,
+          5
+        ],
+        [
+          17,
+          29,
+          31,
+          4
+        ],
+        [
+          17,
+          19,
+          33,
+          4
+        ]
+      ],
+      "meter_panel": "idle"
+    }
+  },
+  "same_released_charge_upper_herald": {
+    "17": {
+      "initial_charge_thirds": 0,
+      "release_charge_thirds": -3,
+      "measured_transfer_winding": -1
+    },
+    "14,17": {
+      "initial_charge_thirds": -3,
+      "release_charge_thirds": -3,
+      "measured_transfer_winding": 0
+    }
+  },
+  "curves": {
+    "charged": {
+      "weighted_xy": [
+        [
+          1.0,
+          -0.0106896
+        ],
+        [
+          0.8635101,
+          -0.5034561
+        ],
+        [
+          0.49513,
+          -0.8657542
+        ],
+        [
+          0.0021055,
+          -1.0088812
+        ],
+        [
+          -0.5043541,
+          -0.8679155
+        ],
+        [
+          -0.8634733,
+          -0.5046932
+        ],
+        [
+          -0.9990024,
+          0.0033147
+        ],
+        [
+          -0.8690892,
+          0.4893905
+        ],
+        [
+          -0.4963016,
+          0.8752555
+        ],
+        [
+          -0.012192,
+          0.9988155
+        ],
+        [
+          0.4977632,
+          0.8607558
+        ],
+        [
+          0.8668327,
+          0.5078129
+        ],
+        [
+          1.0,
+          0.0014074
+        ]
+      ],
+      "min_heralds": 8014,
+      "simultaneous_99_component_error": 0.0295578,
+      "minimum_polygon_modulus": 0.9609224,
+      "continuous_tube_radius_if_periodic": 0.4894035,
+      "certified_winding_if_periodic": -1
+    },
+    "neutral": {
+      "weighted_xy": [
+        [
+          1.0,
+          0.0079691
+        ],
+        [
+          0.9990163,
+          -0.0042796
+        ],
+        [
+          1.0003855,
+          0.0060744
+        ],
+        [
+          0.9976156,
+          -0.0021388
+        ],
+        [
+          0.9990378,
+          0.0074786
+        ],
+        [
+          1.0024883,
+          -0.0021869
+        ],
+        [
+          0.9950592,
+          -0.000866
+        ],
+        [
+          1.0052919,
+          0.0021369
+        ],
+        [
+          1.0080081,
+          -0.0001249
+        ],
+        [
+          0.9983442,
+          0.0058368
+        ],
+        [
+          0.9980314,
+          -0.0047038
+        ],
+        [
+          0.9996824,
+          0.0018033
+        ],
+        [
+          1.0,
+          0.004452
+        ]
+      ],
+      "min_heralds": 8016,
+      "simultaneous_99_component_error": 0.0295541,
+      "minimum_polygon_modulus": 0.9950596,
+      "continuous_tube_radius_if_periodic": 0.4893983,
+      "certified_winding_if_periodic": 0
+    },
+    "unconditioned": {
+      "weighted_xy": [
+        [
+          1.0,
+          -0.0013133
+        ],
+        [
+          0.9314597,
+          -0.2538893
+        ],
+        [
+          0.7491404,
+          -0.4291053
+        ],
+        [
+          0.5001467,
+          -0.5046336
+        ],
+        [
+          0.2493998,
+          -0.4301478
+        ],
+        [
+          0.0755182,
+          -0.2524614
+        ],
+        [
+          -0.0052004,
+          0.0012088
+        ],
+        [
+          0.0701599,
+          0.2465838
+        ],
+        [
+          0.2557764,
+          0.4365076
+        ],
+        [
+          0.4905971,
+          0.5017441
+        ],
+        [
+          0.7473643,
+          0.4296104
+        ],
+        [
+          0.9333734,
+          0.25554
+        ],
+        [
+          1.0,
+          0.0029549
+        ]
+      ],
+      "min_heralds": 16384,
+      "simultaneous_99_component_error": 0.0206722,
+      "minimum_polygon_modulus": 0.0045891,
+      "continuous_tube_radius_if_periodic": 0.4768373,
+      "certified_winding_if_periodic": null
+    },
+    "bypass": {
+      "weighted_xy": [
+        [
+          1.0,
+          -0.0043103
+        ],
+        [
+          1.0,
+          -0.0071869
+        ],
+        [
+          1.0,
+          -0.006323
+        ],
+        [
+          1.0,
+          3.18e-05
+        ],
+        [
+          1.0,
+          0.009011
+        ],
+        [
+          1.0,
+          -0.0010794
+        ],
+        [
+          1.0,
+          0.0075386
+        ],
+        [
+          1.0,
+          0.0059734
+        ],
+        [
+          1.0,
+          -0.0010277
+        ],
+        [
+          1.0,
+          0.0014422
+        ],
+        [
+          1.0,
+          -0.0033685
+        ],
+        [
+          1.0,
+          -0.0015588
+        ],
+        [
+          1.0,
+          -0.0102302
+        ]
+      ],
+      "min_heralds": 16384,
+      "simultaneous_99_component_error": 0.0206722,
+      "minimum_polygon_modulus": 1.0,
+      "continuous_tube_radius_if_periodic": 0.4768373,
+      "certified_winding_if_periodic": 0
+    },
+    "bypass_charged_herald": {
+      "weighted_xy": [
+        [
+          1.0,
+          -0.0058876
+        ],
+        [
+          1.0,
+          -0.0037376
+        ],
+        [
+          1.0,
+          -0.0038781
+        ],
+        [
+          1.0,
+          0.0022274
+        ],
+        [
+          1.0,
+          0.0049891
+        ],
+        [
+          1.0,
+          -0.0027174
+        ],
+        [
+          1.0,
+          0.0062929
+        ],
+        [
+          1.0,
+          0.0104945
+        ],
+        [
+          1.0,
+          -0.0047721
+        ],
+        [
+          1.0,
+          0.0052801
+        ],
+        [
+          1.0,
+          -0.0071915
+        ],
+        [
+          1.0,
+          0.0051246
+        ],
+        [
+          1.0,
+          -0.00989
+        ]
+      ],
+      "min_heralds": 8016,
+      "simultaneous_99_component_error": 0.0295541,
+      "minimum_polygon_modulus": 1.0,
+      "continuous_tube_radius_if_periodic": 0.4893983,
+      "certified_winding_if_periodic": 0
+    },
+    "retained_inputs": {
+      "weighted_xy": [
+        [
+          1.0,
+          -0.0014815
+        ],
+        [
+          1.0,
+          0.0083824
+        ],
+        [
+          1.0,
+          0.0036868
+        ],
+        [
+          1.0,
+          0.0059586
+        ],
+        [
+          1.0,
+          -0.0006473
+        ],
+        [
+          1.0,
+          -0.0019977
+        ],
+        [
+          1.0,
+          0.0045165
+        ],
+        [
+          1.0,
+          -0.0025317
+        ],
+        [
+          1.0,
+          -0.007254
+        ],
+        [
+          1.0,
+          -0.0042244
+        ],
+        [
+          1.0,
+          0.0081058
+        ],
+        [
+          1.0,
+          0.0044814
+        ],
+        [
+          1.0,
+          -0.0004027
+        ]
+      ],
+      "min_heralds": 16384,
+      "simultaneous_99_component_error": 0.0206722,
+      "minimum_polygon_modulus": 1.0,
+      "continuous_tube_radius_if_periodic": 0.4768373,
+      "certified_winding_if_periodic": 0
+    },
+    "sharp_half_reference": {
+      "weighted_xy": [
+        [
+          1.0,
+          -0.0036046
+        ],
+        [
+          0.9665612,
+          -0.2674354
+        ],
+        [
+          0.867039,
+          -0.5047716
+        ],
+        [
+          0.7099534,
+          -0.7130278
+        ],
+        [
+          0.5027968,
+          -0.8663914
+        ],
+        [
+          0.2525838,
+          -0.9664104
+        ],
+        [
+          -0.0053597,
+          -1.0
+        ],
+        [
+          -0.2605273,
+          -0.9653403
+        ],
+        [
+          -0.5014657,
+          -0.8657171
+        ],
+        [
+          -0.7073302,
+          -0.7103888
+        ],
+        [
+          -0.8676908,
+          -0.497011
+        ],
+        [
+          -0.9675809,
+          -0.2584001
+        ],
+        [
+          -1.0,
+          0.003119
+        ]
+      ],
+      "min_heralds": 16384,
+      "simultaneous_99_component_error": 0.0206722,
+      "minimum_polygon_modulus": 0.1319993,
+      "continuous_tube_radius_if_periodic": null,
+      "certified_winding_if_periodic": null
+    }
+  },
+  "additive_stock_charge_thirds": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "pure_colour_weighted_return": {
+    "centre": "2/3",
+    "radius": "1/3",
+    "winding": 0,
+    "sharp_charge_in_weak_units": "1/3"
+  },
+  "rotated_donor_upper_herald": {
+    "turn": "one positive registered port-0 pulse before Z",
+    "probability": 0.5,
+    "receiver_lower_probability": 0.951527535726,
+    "mean_charge": -0.951527535726,
+    "phase_curve_winding": -1
+  },
+  "counts_axes": [
+    "port",
+    "turn_repetitions",
+    "X/Y",
+    "donor_upper/lower/outside",
+    "pointer_plus/minus"
+  ],
+  "counts_per_arm_sha256_u32le": {
+    "formation": "2d1be788935a875a310d50f311705ea53c45732ad7b0ab8f42f95a3968cd2d4f",
+    "idle": "eabbab817039c7516eba9dbe7f8ce4ea2ff18d0e28976a2c0be57b090e36f7b3",
+    "retained_foil": "d0e6b30a4804ac09533eaf5e97e2564ab30acbbf2ab17687c6739d5e5c5c4ae5",
+    "half_reference": "de3672b4f55824a9a0b8baeb71770a1028ad67bd7ea08977f0e97d96f4e83063"
+  }
+}

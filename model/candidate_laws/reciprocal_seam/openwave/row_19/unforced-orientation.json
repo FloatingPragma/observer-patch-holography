@@ -1,0 +1,74 @@
+{
+  "law": "Reciprocal Seam v3",
+  "owners": 80,
+  "origin_addresses": [
+    0,
+    16,
+    1,
+    25
+  ],
+  "source_reader": 13,
+  "first_seed": 2026300000,
+  "unforced_preparations": 262144,
+  "native_material_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "journal_kernel_sha256": "86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835",
+  "seed_and_observer13_four_receipts_sha256": "2e4c31c9b57d246f61be8eed6cb112ed9360aac54b56f7861c8f89ff7738042d",
+  "populations": {
+    "complementary_home_records": {
+      "counts_00_01_10_11": [
+        112,
+        91,
+        102,
+        103
+      ],
+      "total": 408,
+      "equal_orientations": 215,
+      "agreement_fraction": 0.5269607843137255,
+      "seed_sampling_model_95pct": [
+        0.47724453654018534,
+        0.5762832666182172
+      ],
+      "entropy_slope_nats_per_agreement_probability": -0.10869776986180457,
+      "conditional_odds_model_95pct_entropy_slope": [
+        -0.3127480982594076,
+        0.0952685626595367
+      ]
+    },
+    "four_origin_receipts_at_observer_13": {
+      "counts_00_01_10_11": [
+        111,
+        90,
+        100,
+        102
+      ],
+      "total": 403,
+      "equal_orientations": 213,
+      "agreement_fraction": 0.5285359801488834,
+      "seed_sampling_model_95pct": [
+        0.47850218195214883,
+        0.5781477702695584
+      ],
+      "entropy_slope_nats_per_agreement_probability": -0.11476157913912438,
+      "conditional_odds_model_95pct_entropy_slope": [
+        -0.3201427876936851,
+        0.09053290898856432
+      ]
+    },
+    "matching_source_births_and_seam_1_3": {
+      "counts_00_01_10_11": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "total": 4,
+      "equal_orientations": 1,
+      "agreement_fraction": 0.25,
+      "seed_sampling_model_95pct": [
+        0.006309463209709889,
+        0.8058795503167566
+      ]
+    }
+  },
+  "interpretation": "Each seed selects ordinary material, ballots and terminal settings. The intervals invoke independent seed sampling. The narrowest cohort requires a specific receiver and two earlier tagged birth paths. A conditional frequency here does not identify a thermal vacuum or equal exterior multiplicities."
+}

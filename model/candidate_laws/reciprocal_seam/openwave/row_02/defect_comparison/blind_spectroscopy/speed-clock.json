@@ -1,0 +1,113 @@
+{
+  "source": "Level 202 footprint 4293383343, one 18-port instrument, six authenticated archival replays",
+  "observable": "Independently acquired frequency differences and oriented current pointers. Clock unit is inverse exposure. The original tag requires a pair of independently timed flights or an established map from this current to physical velocity.",
+  "mass_inputs_to_inversion": [],
+  "coverage": "At least 99% simultaneous under the registered sampling model, split 0.5% each for the clock/translation and speed families.",
+  "inference": "Delta E = E0 * (gamma2 - gamma1), constant branch and background, energy and speed calibrations common to both releases.",
+  "results": {
+    "exchange": {
+      "readings": [
+        {
+          "mode": 2,
+          "receipt_sha256": "8c46d2feea670f0bab7e062eb3caa278235edc06b1e508fce7bd0f0cafe87a44",
+          "energy_interval": [
+            0.227528,
+            0.242731
+          ],
+          "speed_pointer_interval": [
+            0.58118,
+            0.702329
+          ]
+        },
+        {
+          "mode": 4,
+          "receipt_sha256": "7188f33744c8a69c5a6157cda9fc8fae62f76d268a06d0838127a281ef4e8eaa",
+          "energy_interval": [
+            0.820739,
+            0.835929
+          ],
+          "speed_pointer_interval": [
+            0.920291,
+            1.04144
+          ]
+        },
+        {
+          "mode": 8,
+          "receipt_sha256": "f89680587ab12684b18b048d625fcdeb906e19bed6a27b18244756ab139ddb1b",
+          "energy_interval": [
+            1.93088,
+            1.946084
+          ],
+          "speed_pointer_interval": [
+            0.280749,
+            0.401898
+          ]
+        }
+      ],
+      "delta_energy_8_minus_4": [
+        1.094952,
+        1.125344
+      ],
+      "delta_speed_8_minus_4": [
+        -0.76069,
+        -0.518393
+      ],
+      "interpretation": "Strict energy rise with strict speed fall excludes a free positive-shell identification of these clocks and drift pointers for any common speed calibration, momentum map and energy zero. A free null branch with constant speed is also excluded."
+    },
+    "dirac-heavy": {
+      "readings": [
+        {
+          "mode": 2,
+          "receipt_sha256": "ad73ab9c0fae639bdd0c227751bc2a8706dde67ddeb594db5ddba901635ab144",
+          "energy_interval": [
+            0.106867,
+            0.122077
+          ],
+          "speed_pointer_interval": [
+            0.294587,
+            0.340276
+          ]
+        },
+        {
+          "mode": 4,
+          "receipt_sha256": "91f6bfd6fc0541124a66c5839d8e417ed0c1180459ca70066eeeccdb208f31ab",
+          "energy_interval": [
+            0.406375,
+            0.42159
+          ],
+          "speed_pointer_interval": [
+            0.494245,
+            0.539934
+          ]
+        },
+        {
+          "mode": 8,
+          "receipt_sha256": "1b15c42fe9b203a02d8def875ec35a3203d18be3998a9b18e089ce5efec02859",
+          "energy_interval": [
+            1.27734,
+            1.292505
+          ],
+          "speed_pointer_interval": [
+            0.665339,
+            0.711028
+          ]
+        }
+      ],
+      "control_speed_units": 0.8,
+      "rest_energy_fit_modes_2_and_4": [
+        1.016692,
+        1.886852
+      ],
+      "predicted_increment_8_minus_4_from_reserved_speed": [
+        0.453178,
+        1.717267
+      ],
+      "reserved_measured_increment_8_minus_4": [
+        0.85575,
+        0.88613
+      ],
+      "heldout_intersects": true,
+      "assigned_value_checked_after_fit": 1.3
+    }
+  }
+}

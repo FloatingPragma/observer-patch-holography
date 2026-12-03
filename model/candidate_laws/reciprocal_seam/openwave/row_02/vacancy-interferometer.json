@@ -1,0 +1,393 @@
+{
+  "law": "Reciprocal Seam v3",
+  "seed": 202612020239,
+  "receipt_sha256": {
+    "core-bookings": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a",
+    "herald": "e2391653c096c37f157e7fdc1edb71e457b1215f76833cc5a5b87a32df8e9f57",
+    "transfer-weight": "e9fad815cdda778e9329e71548ccef66ac85360e8643d0fb27df766753fa258f",
+    "neutral-pair-threshold": "74894b2960f41769dc2a0f9a24cbb8252573ada72339c883a2667a582c42b221"
+  },
+  "candidate_herald_vacancy_offsets": [
+    1597149965,
+    1597149967,
+    1597149962
+  ],
+  "original_contact_rank": 2,
+  "native_formation_collar_conditioned_on_partner_reading": {
+    "charged": {
+      "coin 0, contrast 2": "1/2",
+      "coin 1, contrast 2": "1/2"
+    },
+    "neutral": {
+      "coin 0, contrast 2": "1/2",
+      "coin 1, contrast 2": "1/2"
+    }
+  },
+  "scope": "The primary birth/contact and vacancy at release come from the Level 202 receipts. The coherent half-swap of the vacancy and stock, port words at release, path marking and paired fringe meters are added instruments on separately prepared replicas. No additional material history is inferred.",
+  "port_antipodes_zero_based": [
+    3,
+    2,
+    1,
+    0,
+    7,
+    6,
+    5,
+    4,
+    11,
+    10,
+    9,
+    8
+  ],
+  "signed_scalar_words_verified": 24,
+  "preparations_per_tag_setting_quadrature": 32768,
+  "joint_99pct_probability_halfwidth": 0.011564118650787486,
+  "panels": [
+    {
+      "setting": "quiet",
+      "port_word_A": [],
+      "port_word_B": [],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            1.0,
+            0.5
+          ],
+          "plus_counts_XY": [
+            32768,
+            16407
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            1.0,
+            0.5
+          ],
+          "plus_counts_XY": [
+            32768,
+            16358
+          ]
+        }
+      }
+    },
+    {
+      "setting": "positive_A",
+      "port_word_A": [
+        [
+          0,
+          1
+        ]
+      ],
+      "port_word_B": [],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            0.9330127,
+            0.25
+          ],
+          "plus_counts_XY": [
+            30630,
+            8221
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            0.9330127,
+            0.25
+          ],
+          "plus_counts_XY": [
+            30499,
+            8243
+          ]
+        }
+      }
+    },
+    {
+      "setting": "negative_A",
+      "port_word_A": [
+        [
+          0,
+          -1
+        ]
+      ],
+      "port_word_B": [],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            0.9330127,
+            0.75
+          ],
+          "plus_counts_XY": [
+            30604,
+            24533
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            0.9330127,
+            0.75
+          ],
+          "plus_counts_XY": [
+            30581,
+            24667
+          ]
+        }
+      }
+    },
+    {
+      "setting": "positive_B",
+      "port_word_A": [],
+      "port_word_B": [
+        [
+          0,
+          1
+        ]
+      ],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            0.9330127,
+            0.75
+          ],
+          "plus_counts_XY": [
+            30563,
+            24755
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            0.9330127,
+            0.75
+          ],
+          "plus_counts_XY": [
+            30554,
+            24632
+          ]
+        }
+      }
+    },
+    {
+      "setting": "positive_both",
+      "port_word_A": [
+        [
+          0,
+          1
+        ]
+      ],
+      "port_word_B": [
+        [
+          0,
+          1
+        ]
+      ],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            1.0,
+            0.5
+          ],
+          "plus_counts_XY": [
+            32768,
+            16316
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            1.0,
+            0.5
+          ],
+          "plus_counts_XY": [
+            32768,
+            16445
+          ]
+        }
+      }
+    },
+    {
+      "setting": "dephased_paths",
+      "port_word_A": [
+        [
+          0,
+          1
+        ]
+      ],
+      "port_word_B": [],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            0.5,
+            0.5
+          ],
+          "plus_counts_XY": [
+            16296,
+            16271
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            0.5,
+            0.5
+          ],
+          "plus_counts_XY": [
+            16306,
+            16513
+          ]
+        }
+      }
+    },
+    {
+      "setting": "held_two_positive_A",
+      "port_word_A": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "port_word_B": [],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            0.75,
+            0.0669873
+          ],
+          "plus_counts_XY": [
+            24724,
+            2279
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            0.75,
+            0.0669873
+          ],
+          "plus_counts_XY": [
+            24590,
+            2218
+          ]
+        }
+      }
+    },
+    {
+      "setting": "held_two_negative_A",
+      "port_word_A": [
+        [
+          3,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "port_word_B": [],
+      "readings": {
+        "neutral": {
+          "predicted_XY": [
+            0.75,
+            0.9330127
+          ],
+          "plus_counts_XY": [
+            24514,
+            30547
+          ]
+        },
+        "charged": {
+          "predicted_XY": [
+            0.75,
+            0.9330127
+          ],
+          "plus_counts_XY": [
+            24554,
+            30584
+          ]
+        }
+      }
+    }
+  ],
+  "held_out": [
+    {
+      "sign": "positive",
+      "tag": "neutral",
+      "predicted_XY": [
+        0.75390451,
+        0.06678563
+      ],
+      "measured_XY": [
+        0.7545166,
+        0.06954956
+      ]
+    },
+    {
+      "sign": "positive",
+      "tag": "charged",
+      "predicted_XY": [
+        0.74765235,
+        0.07192609
+      ],
+      "measured_XY": [
+        0.75042725,
+        0.06768799
+      ]
+    },
+    {
+      "sign": "negative",
+      "tag": "neutral",
+      "predicted_XY": [
+        0.75295131,
+        0.93168209
+      ],
+      "measured_XY": [
+        0.74810791,
+        0.93222046
+      ]
+    },
+    {
+      "sign": "negative",
+      "tag": "charged",
+      "predicted_XY": [
+        0.74763256,
+        0.93807086
+      ],
+      "measured_XY": [
+        0.74932861,
+        0.93334961
+      ]
+    }
+  ],
+  "held_out_joint_99pct_comparison_halfwidth": 0.044807300877136094,
+  "candidate_rest_energy_completions_in_apparatus_gaps": [
+    "1",
+    "2"
+  ],
+  "proper_time_design_predictions_only": [
+    {
+      "gap_times_proper_time_difference_over_hbar": 0,
+      "predicted_XY_if_free_proper_time_action_holds": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "gap_times_proper_time_difference_over_hbar": 0.7853981633974483,
+      "predicted_XY_if_free_proper_time_action_holds": [
+        [
+          0.85355339,
+          0.14644661
+        ],
+        [
+          0.5,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

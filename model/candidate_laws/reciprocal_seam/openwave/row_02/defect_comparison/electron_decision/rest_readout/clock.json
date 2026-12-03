@@ -1,0 +1,359 @@
+{
+  "fixture": 4293383343,
+  "named_receiver": [
+    1431127787,
+    1
+  ],
+  "custody_word_to_guide": [
+    [
+      1431127787,
+      1
+    ],
+    [
+      1431127786,
+      2
+    ],
+    [
+      1431127786,
+      3
+    ],
+    [
+      1431127786,
+      8
+    ]
+  ],
+  "ring_ports_in_order": [
+    [
+      1431127786,
+      8
+    ],
+    [
+      1431127786,
+      1
+    ],
+    [
+      1431127786,
+      5
+    ],
+    [
+      1431127786,
+      0
+    ],
+    [
+      1431127797,
+      3
+    ],
+    [
+      1431127797,
+      4
+    ],
+    [
+      1431127797,
+      5
+    ],
+    [
+      1431127797,
+      1
+    ],
+    [
+      1431127805,
+      2
+    ],
+    [
+      1431127805,
+      3
+    ],
+    [
+      1431127805,
+      6
+    ],
+    [
+      1431127805,
+      8
+    ],
+    [
+      1431127802,
+      10
+    ],
+    [
+      1431127802,
+      2
+    ],
+    [
+      1431127802,
+      4
+    ],
+    [
+      1431127802,
+      3
+    ],
+    [
+      1431127781,
+      0
+    ],
+    [
+      1431127781,
+      5
+    ],
+    [
+      1431127781,
+      4
+    ],
+    [
+      1431127781,
+      2
+    ],
+    [
+      1431127789,
+      1
+    ],
+    [
+      1431127789,
+      0
+    ],
+    [
+      1431127789,
+      7
+    ],
+    [
+      1431127789,
+      10
+    ]
+  ],
+  "receiver_probability_per_birth": 0.013783252239546415,
+  "input_sha256": {
+    "compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+    "colour-routes.json": "27e0be495d0a889398fd740d5c5cf228dbf723b18070ceda8d9701b7f765b0e4",
+    "chamber.json": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537"
+  },
+  "free_generator": "I\u2212(T+T\u2020)/2, weak-upper reference",
+  "seed": 20261202513,
+  "clock_banks": {
+    "low": {
+      "start": {
+        "incoming_births": 67108864,
+        "receiver_hits": 925444,
+        "port_counts": [
+          77359,
+          75856,
+          72172,
+          65598,
+          58508,
+          48456,
+          38503,
+          28468,
+          19216,
+          11156,
+          5133,
+          1297,
+          0,
+          1310,
+          5132,
+          11322,
+          19047,
+          28730,
+          38584,
+          48612,
+          57506,
+          65684,
+          71985,
+          75810
+        ]
+      },
+      "ten_exposures": {
+        "incoming_births": 67108864,
+        "receiver_hits": 925652,
+        "port_counts": [
+          59378,
+          67164,
+          72519,
+          76517,
+          76947,
+          75316,
+          70874,
+          64413,
+          56069,
+          46393,
+          36734,
+          26937,
+          17751,
+          10296,
+          4309,
+          873,
+          48,
+          1931,
+          6190,
+          12480,
+          21021,
+          30405,
+          40277,
+          50810
+        ]
+      },
+      "measured_pattern_rate": 0.09970862866394833,
+      "lap_duration_interval_99": [
+        61.619522005410325,
+        64.4761159333921
+      ]
+    },
+    "high": {
+      "start": {
+        "incoming_births": 67108864,
+        "receiver_hits": 925672,
+        "port_counts": [
+          77256,
+          76079,
+          71925,
+          65691,
+          57682,
+          48484,
+          38313,
+          28774,
+          19146,
+          11403,
+          5244,
+          1332,
+          0,
+          1269,
+          5214,
+          11376,
+          19116,
+          28652,
+          38387,
+          48746,
+          57519,
+          66120,
+          72399,
+          75545
+        ]
+      },
+      "ten_exposures": {
+        "incoming_births": 67108864,
+        "receiver_hits": 925238,
+        "port_counts": [
+          59388,
+          67102,
+          72382,
+          76068,
+          76523,
+          75838,
+          71453,
+          64311,
+          56253,
+          47078,
+          36496,
+          26813,
+          17745,
+          10032,
+          4307,
+          885,
+          34,
+          1867,
+          6010,
+          12689,
+          20885,
+          30400,
+          40393,
+          50286
+        ]
+      },
+      "measured_pattern_rate": 0.10018055279719104,
+      "lap_duration_interval_99": [
+        61.33561991774714,
+        64.16541183361237
+      ]
+    }
+  },
+  "reunion_exposure_from_position_banks": 62.866687043801875,
+  "exact_complete_lap_exposure": 62.89448182151992,
+  "exact_pattern_speed_ports_per_exposure": 0.381591505405935,
+  "conditional_return_code_probability": 0.9999980724715813,
+  "coherent_reunion": {
+    "X": {
+      "incoming_births": 67108864,
+      "receiver_hits": 925253,
+      "plus": 241286,
+      "minus": 683964,
+      "outside_code": 3,
+      "probabilities": [
+        0.2600354271851068,
+        0.739962645286474,
+        1.927528419098934e-06
+      ]
+    },
+    "Y": {
+      "incoming_births": 67108864,
+      "receiver_hits": 925506,
+      "plus": 56782,
+      "minus": 868722,
+      "outside_code": 2,
+      "probabilities": [
+        0.06134598134150412,
+        0.9386520911300774,
+        1.9275284184328e-06
+      ]
+    }
+  },
+  "idle": {
+    "X": {
+      "incoming_births": 67108864,
+      "receiver_hits": 925261,
+      "plus": 925261,
+      "minus": 0,
+      "outside_code": 0,
+      "probabilities": [
+        1.0,
+        5.573320193828214e-32,
+        0.0
+      ]
+    },
+    "Y": {
+      "incoming_births": 67108864,
+      "receiver_hits": 923543,
+      "plus": 461940,
+      "minus": 461603,
+      "outside_code": 0,
+      "probabilities": [
+        0.5000000000000002,
+        0.4999999999999998,
+        0.0
+      ]
+    }
+  },
+  "source_pi_bias_control": {
+    "X": {
+      "incoming_births": 67108864,
+      "receiver_hits": 926119,
+      "plus": 685056,
+      "minus": 241063,
+      "outside_code": 0,
+      "probabilities": [
+        0.7399626452864746,
+        0.26003542718510647,
+        1.9275284188768893e-06
+      ]
+    },
+    "Y": {
+      "incoming_births": 67108864,
+      "receiver_hits": 925124,
+      "plus": 868556,
+      "minus": 56567,
+      "outside_code": 1,
+      "probabilities": [
+        0.938652091130077,
+        0.06134598134150406,
+        1.9275284189879116e-06
+      ]
+    }
+  },
+  "reunion_relative_phase_rad": 2.070069654294839,
+  "phase_interval_joint_99": [
+    2.0649768852477837,
+    2.075162423341894
+  ],
+  "predicted_wrapped_guide_phase_at_position_scheduled_reunion": 2.0713691313064926,
+  "guide_phase_at_exact_complete_lap": 2.1222878085366785,
+  "proper_time_only_prediction_for_identical_inferred_paths_rad": 0,
+  "vacuum_relative_bulk_rest_energy": null,
+  "scope": "Both alternatives carry one received lower stock. Complete individual port-position laws coincide at every exposure. These ensemble positions alone cannot establish different proper times of two bulk trajectories. A measured differential phase changes with the translation bands. A scalar offset on this sector cancels from every issued interferometer arm."
+}

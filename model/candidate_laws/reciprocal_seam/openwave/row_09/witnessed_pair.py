@@ -12,7 +12,7 @@ from scipy.stats import beta
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3" / "runs"
+RUNS = HERE.parents[1] / "runs"
 AXES = "XYZ"
 
 

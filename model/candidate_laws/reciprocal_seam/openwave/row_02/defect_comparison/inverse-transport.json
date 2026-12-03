@@ -1,0 +1,1698 @@
+{
+  "law": "Reciprocal Seam v3",
+  "source_panel_sha256": "fee6bd7862d2d81f85c2f4112b372e6899bfa1163f4634e7cee3788a6f685f40",
+  "compiler_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "meters": {
+    "l13": {
+      "metered_footprints": 7,
+      "source": {
+        "later_services": 12,
+        "later_services_per_stock_histogram": {
+          "1": 2,
+          "2": 5
+        }
+      },
+      "partner": {
+        "later_services": 10,
+        "later_services_per_stock_histogram": {
+          "1": 4,
+          "2": 3
+        }
+      }
+    },
+    "l202": {
+      "metered_footprints": 9,
+      "source": {
+        "later_services": 9,
+        "later_services_per_stock_histogram": {
+          "0": 3,
+          "1": 3,
+          "2": 3
+        }
+      },
+      "partner": {
+        "later_services": 13,
+        "later_services_per_stock_histogram": {
+          "0": 1,
+          "1": 3,
+          "2": 5
+        }
+      }
+    }
+  },
+  "metered_archived_bookings": 16,
+  "bookings_already_idle_and_both_Z": 5,
+  "archived_idle_replay_word_histogram": {
+    "2": 7,
+    "1": 9
+  },
+  "named_deliveries_with_three_zero_settled_receiver_face_sums": 2,
+  "source_replacement": "At the cut after the witnessed strict write on replicas, retain the same named route, source and partner single stocks and reservation. The product comparison independently prepares two maximally mixed weak singles. The dephasing comparison retains the anticorrelated Z populations of the formed pair. Both comparisons keep the source and receiver one-stock marginals.",
+  "aperture": "On fresh replicas park the drive pulse, apply the same booked chart and compare corrected outcomes on genuine partners in Z/Z or X/X. The outward native Z axis also has its own tabulated chart-dependent correlation. The incoming byte copies active-end outcomes; it supplies provenance and is not a second statistically independent detection. For the parked-route control an added independent fair weak comparison stock is read at the third station.",
+  "bit_histogram_order": "00,10,01,11 with active bit first and held bit second",
+  "receiver_alone_lower_probability_on_each_unheralded_arm": "1/2",
+  "receiver_alone_trace_distance_between_formed_and_product": 0,
+  "exact_corrected_spin_product_expectations": {
+    "native_formed_pair": {
+      "Z": -1,
+      "X": -1
+    },
+    "independent_single_stock_product": {
+      "Z": 0,
+      "X": 0
+    },
+    "Z_dephased_formed_pair": {
+      "Z": -1,
+      "X": 0
+    },
+    "parked_route_independent_receiver": {
+      "Z": 0,
+      "X": 0
+    }
+  },
+  "corrected_ZZ_joint_total_variation_formed_vs_product": "1/2",
+  "corrected_ZZ_joint_total_variation_formed_vs_dephased": 0,
+  "corrected_XX_joint_total_variation_formed_vs_dephased": "1/2",
+  "positive_two_axis_inverse_on_known_weak_code": {
+    "rank_of_joint_opposite_ZZ_and_XX_subspace": 1,
+    "identified_operational_code": "The transported active weak stock and the original named partner form the weak singlet in their corrected two-qubit chart when both equal-sign rates vanish on the same preparation.",
+    "finite_source_weight_bound": "Singlet weight >= 1 - P(equal Z signs) - P(equal X signs). The identity follows from the commuting opposite-parity projectors, whose product is exactly the registered strict-write singlet projector.",
+    "simultaneous_95_per_route_weight_floor_from_all_zero_coincidence_replica_controls": 0.9501515168309911,
+    "confidence_model": "One-sided zero-success binomial upper bounds on independent trials for each listed source and axis, combined by a union bound. These are fresh simulated signal preparations."
+  },
+  "independent_generated_replica_draws_per_route_per_arm_per_axis": 256,
+  "control_sampler_seed": 2026120316,
+  "pooled_fresh_replica_counts": {
+    "native_formed_pair": {
+      "Z": [
+        0,
+        2048,
+        2048,
+        0
+      ],
+      "X": [
+        0,
+        2079,
+        2017,
+        0
+      ]
+    },
+    "independent_single_stock_product": {
+      "Z": [
+        1040,
+        987,
+        1003,
+        1066
+      ],
+      "X": [
+        1006,
+        1063,
+        1024,
+        1003
+      ]
+    },
+    "Z_dephased_formed_pair": {
+      "Z": [
+        0,
+        2107,
+        1989,
+        0
+      ],
+      "X": [
+        984,
+        971,
+        1121,
+        1020
+      ]
+    },
+    "parked_route_independent_receiver": {
+      "Z": [
+        1052,
+        1013,
+        1040,
+        991
+      ],
+      "X": [
+        1033,
+        973,
+        1039,
+        1051
+      ]
+    }
+  },
+  "sources": [
+    {
+      "board": "l13",
+      "component_id": 1719147,
+      "shape": "single_seam_dipole",
+      "source_partner_receiver_offsets": [
+        573049,
+        573054,
+        573051
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        1,
+        -1
+      ],
+      "receiver_face_sums": [
+        0,
+        -1,
+        0
+      ],
+      "formation_rank": 1,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        0,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 2,
+      "archived_receiver_copy": 18,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": true,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            124,
+            132,
+            0
+          ],
+          "X": [
+            0,
+            123,
+            133,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            62,
+            60,
+            58,
+            76
+          ],
+          "X": [
+            60,
+            60,
+            71,
+            65
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            132,
+            124,
+            0
+          ],
+          "X": [
+            74,
+            61,
+            71,
+            50
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            77,
+            46,
+            72,
+            61
+          ],
+          "X": [
+            62,
+            71,
+            58,
+            65
+          ]
+        }
+      }
+    },
+    {
+      "board": "l13",
+      "component_id": 128787,
+      "shape": "single_seam_dipole",
+      "source_partner_receiver_offsets": [
+        42929,
+        42940,
+        42931
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        1,
+        -1
+      ],
+      "receiver_face_sums": [
+        0,
+        -1,
+        0
+      ],
+      "formation_rank": 4,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        0,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 17,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": true,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            134,
+            122,
+            0
+          ],
+          "X": [
+            0,
+            130,
+            126,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            80,
+            51,
+            57,
+            68
+          ],
+          "X": [
+            62,
+            75,
+            56,
+            63
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            137,
+            119,
+            0
+          ],
+          "X": [
+            56,
+            59,
+            81,
+            60
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            61,
+            79,
+            44,
+            72
+          ],
+          "X": [
+            64,
+            49,
+            68,
+            75
+          ]
+        }
+      }
+    },
+    {
+      "board": "l13",
+      "component_id": 18110,
+      "shape": "extended_balanced_path",
+      "source_partner_receiver_offsets": [
+        6036,
+        6120,
+        6039
+      ],
+      "marked_orientation": -1,
+      "source_face_sums": [
+        -1,
+        0
+      ],
+      "receiver_face_sums": [
+        0,
+        0,
+        -1
+      ],
+      "formation_rank": 1,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        138,
+        "Z",
+        "X"
+      ],
+      "archived_corrected_joint_word": 0,
+      "archived_receiver_copy": 18,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            123,
+            133,
+            0
+          ],
+          "X": [
+            0,
+            136,
+            120,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            69,
+            65,
+            58,
+            64
+          ],
+          "X": [
+            63,
+            68,
+            67,
+            58
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            143,
+            113,
+            0
+          ],
+          "X": [
+            58,
+            55,
+            82,
+            61
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            49,
+            74,
+            67,
+            66
+          ],
+          "X": [
+            59,
+            71,
+            64,
+            62
+          ]
+        }
+      }
+    },
+    {
+      "board": "l13",
+      "component_id": 11631,
+      "shape": "extended_balanced_path",
+      "source_partner_receiver_offsets": [
+        3877,
+        3885,
+        3879
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        0,
+        -1
+      ],
+      "receiver_face_sums": [
+        0,
+        -1,
+        0
+      ],
+      "formation_rank": 4,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        35,
+        "Z",
+        "X"
+      ],
+      "archived_corrected_joint_word": 3,
+      "archived_receiver_copy": 17,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            122,
+            134,
+            0
+          ],
+          "X": [
+            0,
+            119,
+            137,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            64,
+            65,
+            59,
+            68
+          ],
+          "X": [
+            70,
+            71,
+            56,
+            59
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            133,
+            123,
+            0
+          ],
+          "X": [
+            50,
+            62,
+            85,
+            59
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            60,
+            49,
+            70,
+            77
+          ],
+          "X": [
+            68,
+            63,
+            68,
+            57
+          ]
+        }
+      }
+    },
+    {
+      "board": "l13",
+      "component_id": 7796,
+      "shape": "path_with_internal_face_sum",
+      "source_partner_receiver_offsets": [
+        2598,
+        2604,
+        2599
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        1,
+        -2
+      ],
+      "receiver_face_sums": [
+        0,
+        1,
+        0
+      ],
+      "formation_rank": 40,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        86,
+        "Z",
+        "Y"
+      ],
+      "archived_corrected_joint_word": 2,
+      "archived_receiver_copy": 18,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            133,
+            123,
+            0
+          ],
+          "X": [
+            0,
+            142,
+            114,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            59,
+            63,
+            73,
+            61
+          ],
+          "X": [
+            67,
+            72,
+            57,
+            60
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            125,
+            131,
+            0
+          ],
+          "X": [
+            67,
+            49,
+            76,
+            64
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            63,
+            67,
+            66,
+            60
+          ],
+          "X": [
+            74,
+            60,
+            61,
+            61
+          ]
+        }
+      }
+    },
+    {
+      "board": "l13",
+      "component_id": 61464,
+      "shape": "path_with_internal_face_sum",
+      "source_partner_receiver_offsets": [
+        20488,
+        204804,
+        20491
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        2,
+        -1
+      ],
+      "receiver_face_sums": [
+        -1,
+        0,
+        0
+      ],
+      "formation_rank": 14,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        1,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        87,
+        "Z",
+        "X"
+      ],
+      "archived_corrected_joint_word": 3,
+      "archived_receiver_copy": 19,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            123,
+            133,
+            0
+          ],
+          "X": [
+            0,
+            121,
+            135,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            53,
+            59,
+            58,
+            86
+          ],
+          "X": [
+            73,
+            72,
+            59,
+            52
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            124,
+            132,
+            0
+          ],
+          "X": [
+            52,
+            65,
+            69,
+            70
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            61,
+            60,
+            70,
+            65
+          ],
+          "X": [
+            62,
+            53,
+            69,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "board": "l13",
+      "component_id": 1268796,
+      "shape": "branched_component",
+      "source_partner_receiver_offsets": [
+        423112,
+        423160,
+        423115
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        1,
+        -1
+      ],
+      "receiver_face_sums": [
+        0,
+        0,
+        1
+      ],
+      "formation_rank": 6,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        1,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        0,
+        "Z",
+        "X"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 17,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            131,
+            125,
+            0
+          ],
+          "X": [
+            0,
+            137,
+            119,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            77,
+            53,
+            62,
+            64
+          ],
+          "X": [
+            52,
+            63,
+            70,
+            71
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            129,
+            127,
+            0
+          ],
+          "X": [
+            70,
+            45,
+            66,
+            75
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            72,
+            67,
+            57,
+            60
+          ],
+          "X": [
+            72,
+            56,
+            67,
+            61
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4391485517,
+      "shape": "single_seam_dipole",
+      "source_partner_receiver_offsets": [
+        1463828505,
+        1464008742,
+        1463828507
+      ],
+      "marked_orientation": -1,
+      "source_face_sums": [
+        -1,
+        1
+      ],
+      "receiver_face_sums": [
+        -1,
+        0,
+        -1
+      ],
+      "formation_rank": 18,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        1,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        0,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 2,
+      "archived_receiver_copy": 16,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": true,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            134,
+            122,
+            0
+          ],
+          "X": [
+            0,
+            136,
+            120,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            68,
+            60,
+            69,
+            59
+          ],
+          "X": [
+            62,
+            60,
+            64,
+            70
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            126,
+            130,
+            0
+          ],
+          "X": [
+            58,
+            66,
+            76,
+            56
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            66,
+            69,
+            66,
+            55
+          ],
+          "X": [
+            60,
+            60,
+            70,
+            66
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4293609368,
+      "shape": "single_seam_dipole",
+      "source_partner_receiver_offsets": [
+        1431203122,
+        1431203134,
+        1431203123
+      ],
+      "marked_orientation": -1,
+      "source_face_sums": [
+        -1,
+        1
+      ],
+      "receiver_face_sums": [
+        0,
+        -1,
+        0
+      ],
+      "formation_rank": 9,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        1,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        0,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 17,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": true,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            100,
+            156,
+            0
+          ],
+          "X": [
+            0,
+            136,
+            120,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            65,
+            52,
+            74,
+            65
+          ],
+          "X": [
+            61,
+            74,
+            68,
+            53
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            140,
+            116,
+            0
+          ],
+          "X": [
+            73,
+            61,
+            63,
+            59
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            60,
+            59,
+            74,
+            63
+          ],
+          "X": [
+            66,
+            56,
+            67,
+            67
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4290841757,
+      "shape": "extended_balanced_path",
+      "source_partner_receiver_offsets": [
+        1430280585,
+        1430280966,
+        1430280587
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        0,
+        -1
+      ],
+      "receiver_face_sums": [
+        0,
+        0,
+        0
+      ],
+      "formation_rank": 11,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        1,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        3,
+        "Z",
+        "Y"
+      ],
+      "archived_corrected_joint_word": 2,
+      "archived_receiver_copy": 16,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            130,
+            126,
+            0
+          ],
+          "X": [
+            0,
+            137,
+            119,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            60,
+            63,
+            64,
+            69
+          ],
+          "X": [
+            63,
+            58,
+            68,
+            67
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            135,
+            121,
+            0
+          ],
+          "X": [
+            64,
+            73,
+            50,
+            69
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            66,
+            64,
+            69,
+            57
+          ],
+          "X": [
+            54,
+            62,
+            67,
+            73
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4290795087,
+      "shape": "extended_balanced_path",
+      "source_partner_receiver_offsets": [
+        1430265029,
+        1430265037,
+        1430265031
+      ],
+      "marked_orientation": -1,
+      "source_face_sums": [
+        -1,
+        0
+      ],
+      "receiver_face_sums": [
+        0,
+        0,
+        0
+      ],
+      "formation_rank": 3,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        109,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 19,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            130,
+            126,
+            0
+          ],
+          "X": [
+            0,
+            122,
+            134,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            71,
+            57,
+            61,
+            67
+          ],
+          "X": [
+            62,
+            68,
+            60,
+            66
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            124,
+            132,
+            0
+          ],
+          "X": [
+            58,
+            63,
+            59,
+            76
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            59,
+            57,
+            75,
+            65
+          ],
+          "X": [
+            61,
+            71,
+            58,
+            66
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4290827250,
+      "shape": "path_with_internal_face_sum",
+      "source_partner_receiver_offsets": [
+        1430275750,
+        1430275929,
+        1430275751
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        1,
+        -2
+      ],
+      "receiver_face_sums": [
+        0,
+        0,
+        -2
+      ],
+      "formation_rank": 13,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        0,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        136,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 0,
+      "archived_receiver_copy": 18,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            120,
+            136,
+            0
+          ],
+          "X": [
+            0,
+            126,
+            130,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            70,
+            68,
+            53,
+            65
+          ],
+          "X": [
+            65,
+            64,
+            65,
+            62
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            130,
+            126,
+            0
+          ],
+          "X": [
+            66,
+            56,
+            64,
+            70
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            74,
+            63,
+            60,
+            59
+          ],
+          "X": [
+            71,
+            64,
+            58,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4645980392,
+      "shape": "path_with_internal_face_sum",
+      "source_partner_receiver_offsets": [
+        1548660137,
+        1548660182,
+        1548660139
+      ],
+      "marked_orientation": -1,
+      "source_face_sums": [
+        -1,
+        2
+      ],
+      "receiver_face_sums": [
+        -1,
+        0,
+        0
+      ],
+      "formation_rank": 9,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        0,
+        "Z",
+        "Z"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 19,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": true,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            124,
+            132,
+            0
+          ],
+          "X": [
+            0,
+            137,
+            119,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            55,
+            69,
+            61,
+            71
+          ],
+          "X": [
+            45,
+            65,
+            76,
+            70
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            122,
+            134,
+            0
+          ],
+          "X": [
+            62,
+            59,
+            64,
+            71
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            73,
+            64,
+            59,
+            60
+          ],
+          "X": [
+            63,
+            60,
+            60,
+            73
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4293383343,
+      "shape": "branched_component",
+      "source_partner_receiver_offsets": [
+        1431127786,
+        1431127797,
+        1431127787
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        -1,
+        -1
+      ],
+      "receiver_face_sums": [
+        -1,
+        0,
+        -1
+      ],
+      "formation_rank": 1,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        2,
+        1
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        50,
+        "Z",
+        "Y"
+      ],
+      "archived_corrected_joint_word": 2,
+      "archived_receiver_copy": 18,
+      "published_idle_corrected_ZZ_word": 2,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            135,
+            121,
+            0
+          ],
+          "X": [
+            0,
+            123,
+            133,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            64,
+            74,
+            60,
+            58
+          ],
+          "X": [
+            66,
+            59,
+            61,
+            70
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            142,
+            114,
+            0
+          ],
+          "X": [
+            62,
+            64,
+            70,
+            60
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            75,
+            55,
+            65,
+            61
+          ],
+          "X": [
+            57,
+            63,
+            70,
+            66
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4648674870,
+      "shape": "branched_component",
+      "source_partner_receiver_offsets": [
+        1549558290,
+        1549582625,
+        1549558291
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        -1,
+        -1
+      ],
+      "receiver_face_sums": [
+        0,
+        0,
+        -1
+      ],
+      "formation_rank": 24,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        0,
+        0
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        25,
+        "Z",
+        "X"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 19,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            137,
+            119,
+            0
+          ],
+          "X": [
+            0,
+            117,
+            139,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            61,
+            66,
+            60,
+            69
+          ],
+          "X": [
+            69,
+            69,
+            58,
+            60
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            127,
+            129,
+            0
+          ],
+          "X": [
+            65,
+            57,
+            71,
+            63
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            63,
+            74,
+            65,
+            54
+          ],
+          "X": [
+            72,
+            54,
+            64,
+            66
+          ]
+        }
+      }
+    },
+    {
+      "board": "l202",
+      "component_id": 4826270652,
+      "shape": "branched_component",
+      "source_partner_receiver_offsets": [
+        1608756904,
+        1608756948,
+        1608756907
+      ],
+      "marked_orientation": 1,
+      "source_face_sums": [
+        0,
+        -1
+      ],
+      "receiver_face_sums": [
+        -1,
+        0,
+        0
+      ],
+      "formation_rank": 10,
+      "subsequent_ordinary_contacts_at_source_and_partner": [
+        0,
+        2
+      ],
+      "chart": 30,
+      "archived_command_and_analyzers": [
+        18,
+        "Z",
+        "X"
+      ],
+      "archived_corrected_joint_word": 1,
+      "archived_receiver_copy": 19,
+      "published_idle_corrected_ZZ_word": 1,
+      "idle_matches_archived_setting": false,
+      "native_unheralded_idle_opposite_ZZ_outward_and_corrected": [
+        0.654508497187,
+        1
+      ],
+      "fresh_control_counts": {
+        "native_formed_pair": {
+          "Z": [
+            0,
+            148,
+            108,
+            0
+          ],
+          "X": [
+            0,
+            137,
+            119,
+            0
+          ]
+        },
+        "independent_single_stock_product": {
+          "Z": [
+            62,
+            62,
+            76,
+            56
+          ],
+          "X": [
+            66,
+            65,
+            68,
+            57
+          ]
+        },
+        "Z_dephased_formed_pair": {
+          "Z": [
+            0,
+            138,
+            118,
+            0
+          ],
+          "X": [
+            49,
+            76,
+            74,
+            57
+          ]
+        },
+        "parked_route_independent_receiver": {
+          "Z": [
+            73,
+            66,
+            61,
+            56
+          ],
+          "X": [
+            68,
+            60,
+            70,
+            58
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Formation and bookings are native observer histories. The newly sampled comparisons implement explicit added preparations and analyzers. Original-pair correlations survive ordinary quiet services and booked delivery on these routes. A receiver-only lower tag neither identifies the source footprint nor distinguishes production histories with identical carried records. Time-dependent measurements of the same material invariant on independently deformed receiving contours would be needed to attribute its travel. No ongoing seam repair is registered on those post-formation quiet contacts."
+}

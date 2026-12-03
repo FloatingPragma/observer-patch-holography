@@ -1,0 +1,1175 @@
+{
+  "tag": 4293383343,
+  "source": [
+    1431127786,
+    0
+  ],
+  "partner": [
+    1431127797,
+    3
+  ],
+  "receiver_cell": 1431127787,
+  "input_sha256": {
+    "compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+    "colour-routes.json": "27e0be495d0a889398fd740d5c5cf228dbf723b18070ceda8d9701b7f765b0e4"
+  },
+  "free_exposure": 4,
+  "native_ports": 552,
+  "native_seams": 1437,
+  "original_partner_upper_probability": "1/2",
+  "code_charge_Q_over_e": -1,
+  "complete_guide_rank_check": {
+    "shared_interobserver_gateways": [
+      [
+        [
+          1431127786,
+          0
+        ],
+        [
+          1431127797,
+          3
+        ]
+      ],
+      [
+        [
+          1431127797,
+          1
+        ],
+        [
+          1431127805,
+          2
+        ]
+      ],
+      [
+        [
+          1431127805,
+          8
+        ],
+        [
+          1431127802,
+          10
+        ]
+      ],
+      [
+        [
+          1431127802,
+          3
+        ],
+        [
+          1431127781,
+          0
+        ]
+      ],
+      [
+        [
+          1431127781,
+          2
+        ],
+        [
+          1431127789,
+          1
+        ]
+      ],
+      [
+        [
+          1431127789,
+          10
+        ],
+        [
+          1431127786,
+          8
+        ]
+      ]
+    ],
+    "cycles": [
+      {
+        "ports": 18,
+        "energy_only_two_dimensional_channels": 8,
+        "directed_energy_current_channels": 18,
+        "joint_channel_dimension": 1
+      },
+      {
+        "ports": 24,
+        "energy_only_two_dimensional_channels": 11,
+        "directed_energy_current_channels": 24,
+        "joint_channel_dimension": 1
+      },
+      {
+        "ports": 30,
+        "energy_only_two_dimensional_channels": 14,
+        "directed_energy_current_channels": 30,
+        "joint_channel_dimension": 1
+      }
+    ]
+  },
+  "flight_crosscheck": {
+    "maximum_degree": 6,
+    "steps": 16,
+    "Taylor_degree": 22,
+    "exact_arithmetic_operator_tail_bound": 3.1129076399131134e-17,
+    "independent_numeric_agreement_atol": 3e-12
+  },
+  "receiver_transfer_singular_values_squared": [
+    0.8992109872,
+    0.1178380896,
+    0.0332823791,
+    0.0115332633,
+    6.955e-07
+  ],
+  "source_inward_compile_path": [
+    0,
+    1,
+    5,
+    4,
+    2,
+    3,
+    9,
+    8,
+    6,
+    7,
+    10,
+    11
+  ],
+  "receiver_compile_path": [
+    3,
+    2,
+    4,
+    5,
+    0,
+    11,
+    10,
+    6,
+    7,
+    1,
+    8,
+    9
+  ],
+  "balanced_source": {
+    "conditional_acceptance_after_original_herald": 0.1178380896,
+    "acceptance_per_original_strict_birth": 0.0589190448,
+    "pointer_banks": [
+      {
+        "launch": "Z+",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16533,
+        "other_partner_outcome": 16235,
+        "no_receiver_arrival": 14562,
+        "receiver_outside_accepted_code": 0,
+        "positive": 1971,
+        "negative": 0,
+        "exact_plus_given_accept": 1.0
+      },
+      {
+        "launch": "Z+",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16445,
+        "other_partner_outcome": 16323,
+        "no_receiver_arrival": 14526,
+        "receiver_outside_accepted_code": 0,
+        "positive": 955,
+        "negative": 964,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Z+",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16398,
+        "other_partner_outcome": 16370,
+        "no_receiver_arrival": 14431,
+        "receiver_outside_accepted_code": 0,
+        "positive": 998,
+        "negative": 969,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Z-",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16311,
+        "other_partner_outcome": 16457,
+        "no_receiver_arrival": 14404,
+        "receiver_outside_accepted_code": 0,
+        "positive": 0,
+        "negative": 1907,
+        "exact_plus_given_accept": 0.0
+      },
+      {
+        "launch": "Z-",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16432,
+        "other_partner_outcome": 16336,
+        "no_receiver_arrival": 14490,
+        "receiver_outside_accepted_code": 0,
+        "positive": 977,
+        "negative": 965,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Z-",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16338,
+        "other_partner_outcome": 16430,
+        "no_receiver_arrival": 14382,
+        "receiver_outside_accepted_code": 0,
+        "positive": 969,
+        "negative": 987,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X+",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16288,
+        "other_partner_outcome": 16480,
+        "no_receiver_arrival": 14388,
+        "receiver_outside_accepted_code": 0,
+        "positive": 900,
+        "negative": 1000,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X+",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16416,
+        "other_partner_outcome": 16352,
+        "no_receiver_arrival": 14524,
+        "receiver_outside_accepted_code": 0,
+        "positive": 1892,
+        "negative": 0,
+        "exact_plus_given_accept": 1.0
+      },
+      {
+        "launch": "X+",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16414,
+        "other_partner_outcome": 16354,
+        "no_receiver_arrival": 14523,
+        "receiver_outside_accepted_code": 0,
+        "positive": 931,
+        "negative": 960,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X-",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16419,
+        "other_partner_outcome": 16349,
+        "no_receiver_arrival": 14474,
+        "receiver_outside_accepted_code": 0,
+        "positive": 945,
+        "negative": 1000,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X-",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16389,
+        "other_partner_outcome": 16379,
+        "no_receiver_arrival": 14475,
+        "receiver_outside_accepted_code": 0,
+        "positive": 0,
+        "negative": 1914,
+        "exact_plus_given_accept": 0.0
+      },
+      {
+        "launch": "X-",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16507,
+        "other_partner_outcome": 16261,
+        "no_receiver_arrival": 14540,
+        "receiver_outside_accepted_code": 0,
+        "positive": 952,
+        "negative": 1015,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y+",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16313,
+        "other_partner_outcome": 16455,
+        "no_receiver_arrival": 14451,
+        "receiver_outside_accepted_code": 0,
+        "positive": 941,
+        "negative": 921,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y+",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16424,
+        "other_partner_outcome": 16344,
+        "no_receiver_arrival": 14404,
+        "receiver_outside_accepted_code": 0,
+        "positive": 1009,
+        "negative": 1011,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y+",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16345,
+        "other_partner_outcome": 16423,
+        "no_receiver_arrival": 14431,
+        "receiver_outside_accepted_code": 0,
+        "positive": 1914,
+        "negative": 0,
+        "exact_plus_given_accept": 1.0
+      },
+      {
+        "launch": "Y-",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16404,
+        "other_partner_outcome": 16364,
+        "no_receiver_arrival": 14487,
+        "receiver_outside_accepted_code": 0,
+        "positive": 915,
+        "negative": 1002,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y-",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16422,
+        "other_partner_outcome": 16346,
+        "no_receiver_arrival": 14478,
+        "receiver_outside_accepted_code": 0,
+        "positive": 973,
+        "negative": 971,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y-",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16508,
+        "other_partner_outcome": 16260,
+        "no_receiver_arrival": 14615,
+        "receiver_outside_accepted_code": 0,
+        "positive": 0,
+        "negative": 1893,
+        "exact_plus_given_accept": 0.0
+      }
+    ]
+  },
+  "native_receiver_rotation_of_balanced_code": {
+    "physical_port_permutation": [
+      2,
+      10,
+      9,
+      1,
+      5,
+      11,
+      8,
+      6,
+      7,
+      0,
+      3,
+      4
+    ],
+    "native_swaps_per_third_turn": [
+      [
+        0,
+        10
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "scope": "Whole-stock receiver spatial-coordinate permutation. The coherent controlled word and the unchanged reference define the phase comparison.",
+    "panels": [
+      {
+        "turn_degrees": 120,
+        "encoding": "Z+",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16418,
+            "whole_cell_arrivals": 1954,
+            "yes": 0,
+            "no": 1954,
+            "exact_probability_given_arrival": 0.000311894
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16402,
+            "whole_cell_arrivals": 1983,
+            "yes": 987,
+            "no": 996,
+            "exact_probability_given_arrival": 0.492217243
+          }
+        }
+      },
+      {
+        "turn_degrees": 120,
+        "encoding": "Z-",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16363,
+            "whole_cell_arrivals": 1979,
+            "yes": 297,
+            "no": 1682,
+            "exact_probability_given_arrival": 0.155438386
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16401,
+            "whole_cell_arrivals": 1913,
+            "yes": 606,
+            "no": 1307,
+            "exact_probability_given_arrival": 0.302915769
+          }
+        }
+      },
+      {
+        "turn_degrees": 120,
+        "encoding": "X+",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16292,
+            "whole_cell_arrivals": 1846,
+            "yes": 147,
+            "no": 1699,
+            "exact_probability_given_arrival": 0.080815545
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16441,
+            "whole_cell_arrivals": 1923,
+            "yes": 767,
+            "no": 1156,
+            "exact_probability_given_arrival": 0.393978319
+          }
+        }
+      },
+      {
+        "turn_degrees": 120,
+        "encoding": "X-",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16530,
+            "whole_cell_arrivals": 1905,
+            "yes": 157,
+            "no": 1748,
+            "exact_probability_given_arrival": 0.074934736
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16462,
+            "whole_cell_arrivals": 1959,
+            "yes": 744,
+            "no": 1215,
+            "exact_probability_given_arrival": 0.401154693
+          }
+        }
+      },
+      {
+        "turn_degrees": 120,
+        "encoding": "Y+",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16165,
+            "whole_cell_arrivals": 1884,
+            "yes": 137,
+            "no": 1747,
+            "exact_probability_given_arrival": 0.076131536
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16462,
+            "whole_cell_arrivals": 1956,
+            "yes": 803,
+            "no": 1153,
+            "exact_probability_given_arrival": 0.399694233
+          }
+        }
+      },
+      {
+        "turn_degrees": 120,
+        "encoding": "Y-",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16275,
+            "whole_cell_arrivals": 1907,
+            "yes": 153,
+            "no": 1754,
+            "exact_probability_given_arrival": 0.079618744
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16510,
+            "whole_cell_arrivals": 1991,
+            "yes": 756,
+            "no": 1235,
+            "exact_probability_given_arrival": 0.39543878
+          }
+        }
+      },
+      {
+        "turn_degrees": 240,
+        "encoding": "Z+",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16381,
+            "whole_cell_arrivals": 1911,
+            "yes": 0,
+            "no": 1911,
+            "exact_probability_given_arrival": 0.000311894
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16363,
+            "whole_cell_arrivals": 1877,
+            "yes": 926,
+            "no": 951,
+            "exact_probability_given_arrival": 0.492217243
+          }
+        }
+      },
+      {
+        "turn_degrees": 240,
+        "encoding": "Z-",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16347,
+            "whole_cell_arrivals": 1931,
+            "yes": 290,
+            "no": 1641,
+            "exact_probability_given_arrival": 0.155438386
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16329,
+            "whole_cell_arrivals": 1857,
+            "yes": 559,
+            "no": 1298,
+            "exact_probability_given_arrival": 0.302915769
+          }
+        }
+      },
+      {
+        "turn_degrees": 240,
+        "encoding": "X+",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16431,
+            "whole_cell_arrivals": 1965,
+            "yes": 159,
+            "no": 1806,
+            "exact_probability_given_arrival": 0.080815545
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16313,
+            "whole_cell_arrivals": 1878,
+            "yes": 758,
+            "no": 1120,
+            "exact_probability_given_arrival": 0.393978319
+          }
+        }
+      },
+      {
+        "turn_degrees": 240,
+        "encoding": "X-",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16279,
+            "whole_cell_arrivals": 1955,
+            "yes": 136,
+            "no": 1819,
+            "exact_probability_given_arrival": 0.074934736
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16383,
+            "whole_cell_arrivals": 1864,
+            "yes": 768,
+            "no": 1096,
+            "exact_probability_given_arrival": 0.401154693
+          }
+        }
+      },
+      {
+        "turn_degrees": 240,
+        "encoding": "Y+",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16322,
+            "whole_cell_arrivals": 1940,
+            "yes": 115,
+            "no": 1825,
+            "exact_probability_given_arrival": 0.076131536
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16262,
+            "whole_cell_arrivals": 1974,
+            "yes": 803,
+            "no": 1171,
+            "exact_probability_given_arrival": 0.399694233
+          }
+        }
+      },
+      {
+        "turn_degrees": 240,
+        "encoding": "Y-",
+        "min_max_code_survival_over_all_qubit_states": [
+          0.000236598,
+          0.155513682
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16335,
+            "whole_cell_arrivals": 1932,
+            "yes": 155,
+            "no": 1777,
+            "exact_probability_given_arrival": 0.079618744
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16373,
+            "whole_cell_arrivals": 1962,
+            "yes": 728,
+            "no": 1234,
+            "exact_probability_given_arrival": 0.39543878
+          }
+        }
+      },
+      {
+        "turn_degrees": 360,
+        "encoding": "Z+",
+        "min_max_code_survival_over_all_qubit_states": [
+          1.0,
+          1.0
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16368,
+            "whole_cell_arrivals": 1895,
+            "yes": 1895,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16472,
+            "whole_cell_arrivals": 1947,
+            "yes": 1947,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          }
+        }
+      },
+      {
+        "turn_degrees": 360,
+        "encoding": "Z-",
+        "min_max_code_survival_over_all_qubit_states": [
+          1.0,
+          1.0
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16302,
+            "whole_cell_arrivals": 1899,
+            "yes": 1899,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16364,
+            "whole_cell_arrivals": 1964,
+            "yes": 1964,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          }
+        }
+      },
+      {
+        "turn_degrees": 360,
+        "encoding": "X+",
+        "min_max_code_survival_over_all_qubit_states": [
+          1.0,
+          1.0
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16401,
+            "whole_cell_arrivals": 1920,
+            "yes": 1920,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16444,
+            "whole_cell_arrivals": 1969,
+            "yes": 1969,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          }
+        }
+      },
+      {
+        "turn_degrees": 360,
+        "encoding": "X-",
+        "min_max_code_survival_over_all_qubit_states": [
+          1.0,
+          1.0
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16299,
+            "whole_cell_arrivals": 1846,
+            "yes": 1846,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16569,
+            "whole_cell_arrivals": 1918,
+            "yes": 1918,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          }
+        }
+      },
+      {
+        "turn_degrees": 360,
+        "encoding": "Y+",
+        "min_max_code_survival_over_all_qubit_states": [
+          1.0,
+          1.0
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16469,
+            "whole_cell_arrivals": 1944,
+            "yes": 1944,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16530,
+            "whole_cell_arrivals": 1935,
+            "yes": 1935,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          }
+        }
+      },
+      {
+        "turn_degrees": 360,
+        "encoding": "Y-",
+        "min_max_code_survival_over_all_qubit_states": [
+          1.0,
+          1.0
+        ],
+        "meters": {
+          "inside_code": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16346,
+            "whole_cell_arrivals": 1940,
+            "yes": 1940,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          },
+          "bright_vs_idle": {
+            "strict_birth_replicas": 32768,
+            "upper_partner_herald": 16406,
+            "whole_cell_arrivals": 1928,
+            "yes": 1928,
+            "no": 0,
+            "exact_probability_given_arrival": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "matched_mean_energy_source": {
+    "source_ports": [
+      1,
+      3
+    ],
+    "source_mean_energy_matrix": [
+      [
+        2.5,
+        0.0
+      ],
+      [
+        0.0,
+        2.5
+      ]
+    ],
+    "source_second_energy_moment_matrix": [
+      [
+        7.5,
+        0.5
+      ],
+      [
+        0.5,
+        7.5
+      ]
+    ],
+    "unfiltered_receiver_singular_values_squared": [
+      0.2230352971,
+      0.0185298804
+    ],
+    "conditional_acceptance_after_original_herald": 0.0185298804,
+    "acceptance_per_original_strict_birth": 0.0092649402,
+    "pointer_banks": [
+      {
+        "launch": "Z+",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16247,
+        "other_partner_outcome": 16521,
+        "no_receiver_arrival": 12896,
+        "receiver_outside_accepted_code": 3066,
+        "positive": 285,
+        "negative": 0,
+        "exact_plus_given_accept": 1.0
+      },
+      {
+        "launch": "Z+",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16343,
+        "other_partner_outcome": 16425,
+        "no_receiver_arrival": 12798,
+        "receiver_outside_accepted_code": 3236,
+        "positive": 158,
+        "negative": 151,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Z+",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16515,
+        "other_partner_outcome": 16253,
+        "no_receiver_arrival": 13082,
+        "receiver_outside_accepted_code": 3114,
+        "positive": 146,
+        "negative": 173,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Z-",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16395,
+        "other_partner_outcome": 16373,
+        "no_receiver_arrival": 15878,
+        "receiver_outside_accepted_code": 215,
+        "positive": 0,
+        "negative": 302,
+        "exact_plus_given_accept": 0.0
+      },
+      {
+        "launch": "Z-",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16260,
+        "other_partner_outcome": 16508,
+        "no_receiver_arrival": 15732,
+        "receiver_outside_accepted_code": 241,
+        "positive": 141,
+        "negative": 146,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Z-",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16382,
+        "other_partner_outcome": 16386,
+        "no_receiver_arrival": 15886,
+        "receiver_outside_accepted_code": 216,
+        "positive": 139,
+        "negative": 141,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X+",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16473,
+        "other_partner_outcome": 16295,
+        "no_receiver_arrival": 14456,
+        "receiver_outside_accepted_code": 1708,
+        "positive": 164,
+        "negative": 145,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X+",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16286,
+        "other_partner_outcome": 16482,
+        "no_receiver_arrival": 14290,
+        "receiver_outside_accepted_code": 1707,
+        "positive": 289,
+        "negative": 0,
+        "exact_plus_given_accept": 1.0
+      },
+      {
+        "launch": "X+",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16351,
+        "other_partner_outcome": 16417,
+        "no_receiver_arrival": 14297,
+        "receiver_outside_accepted_code": 1743,
+        "positive": 163,
+        "negative": 148,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X-",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16338,
+        "other_partner_outcome": 16430,
+        "no_receiver_arrival": 14400,
+        "receiver_outside_accepted_code": 1650,
+        "positive": 130,
+        "negative": 158,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "X-",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16259,
+        "other_partner_outcome": 16509,
+        "no_receiver_arrival": 14336,
+        "receiver_outside_accepted_code": 1635,
+        "positive": 0,
+        "negative": 288,
+        "exact_plus_given_accept": 0.0
+      },
+      {
+        "launch": "X-",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16287,
+        "other_partner_outcome": 16481,
+        "no_receiver_arrival": 14351,
+        "receiver_outside_accepted_code": 1602,
+        "positive": 171,
+        "negative": 163,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y+",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16226,
+        "other_partner_outcome": 16542,
+        "no_receiver_arrival": 15047,
+        "receiver_outside_accepted_code": 862,
+        "positive": 157,
+        "negative": 160,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y+",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16345,
+        "other_partner_outcome": 16423,
+        "no_receiver_arrival": 15186,
+        "receiver_outside_accepted_code": 851,
+        "positive": 165,
+        "negative": 143,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y+",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16473,
+        "other_partner_outcome": 16295,
+        "no_receiver_arrival": 15306,
+        "receiver_outside_accepted_code": 849,
+        "positive": 318,
+        "negative": 0,
+        "exact_plus_given_accept": 1.0
+      },
+      {
+        "launch": "Y-",
+        "analyzer": "Z",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16338,
+        "other_partner_outcome": 16430,
+        "no_receiver_arrival": 13553,
+        "receiver_outside_accepted_code": 2491,
+        "positive": 147,
+        "negative": 147,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y-",
+        "analyzer": "X",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16296,
+        "other_partner_outcome": 16472,
+        "no_receiver_arrival": 13451,
+        "receiver_outside_accepted_code": 2531,
+        "positive": 146,
+        "negative": 168,
+        "exact_plus_given_accept": 0.5
+      },
+      {
+        "launch": "Y-",
+        "analyzer": "Y",
+        "strict_birth_replicas": 32768,
+        "upper_partner_herald": 16443,
+        "other_partner_outcome": 16325,
+        "no_receiver_arrival": 13716,
+        "receiver_outside_accepted_code": 2468,
+        "positive": 0,
+        "negative": 259,
+        "exact_plus_given_accept": 0.0
+      }
+    ]
+  },
+  "simulated_bank_size": 32768,
+  "seed": 2026120243,
+  "scope": "Commissioned free homogeneous exchange on matched strict births. X, Y and Z are coherent orbital analyzers. Their link to geometric rotations, a common bulk momentum and intrinsic spin remains unmeasured."
+}

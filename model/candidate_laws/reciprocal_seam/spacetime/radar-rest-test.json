@@ -1,0 +1,1207 @@
+{
+  "scope": "Commissioned collinear prompt-echo comparison, with surveyed fiducials and two prescribed forward clock/kinematics models. Signal speed, radar coordinate and tag clock references are separate detector records. No native particle or physical units assumed.",
+  "timestamp_error_radius": 0.0003662109375,
+  "independently_supplied_relative_observer_speed_in_signal_units": 0.3,
+  "stationary_calibration_by_observer": [
+    {
+      "lamp_echoes": [
+        {
+          "surveyed_distance": 2.0,
+          "observer_launch": 10.000244140625,
+          "observer_return": 13.630126953125,
+          "target_turnaround": 0.429931640625
+        },
+        {
+          "surveyed_distance": 5.0,
+          "observer_launch": 10.000244140625,
+          "observer_return": 18.759765625,
+          "target_turnaround": 0.760009765625
+        },
+        {
+          "surveyed_distance": 7.0,
+          "observer_launch": 9.999755859375,
+          "observer_return": 22.18017578125,
+          "target_turnaround": 0.97998046875
+        }
+      ],
+      "signal_speed_interval_from_near_and_middle": [
+        1.24954240390482,
+        1.2506870229007634
+      ],
+      "held_far_corrected_duration_measured": [
+        11.1993408203125,
+        11.2015380859375
+      ],
+      "held_far_corrected_duration_predicted": [
+        11.19384765625,
+        11.2041015625
+      ]
+    },
+    {
+      "lamp_echoes": [
+        {
+          "surveyed_distance": 2.0,
+          "observer_launch": 10.0,
+          "observer_return": 13.630126953125,
+          "target_turnaround": 0.429931640625
+        },
+        {
+          "surveyed_distance": 5.0,
+          "observer_launch": 9.999755859375,
+          "observer_return": 18.76025390625,
+          "target_turnaround": 0.759765625
+        },
+        {
+          "surveyed_distance": 7.0,
+          "observer_launch": 10.000244140625,
+          "observer_return": 22.18017578125,
+          "target_turnaround": 0.979736328125
+        }
+      ],
+      "signal_speed_interval_from_near_and_middle": [
+        1.2492883285888572,
+        1.250432481937519
+      ],
+      "held_far_corrected_duration_measured": [
+        11.1990966796875,
+        11.2012939453125
+      ],
+      "held_far_corrected_duration_predicted": [
+        11.196126302083334,
+        11.206380208333334
+      ]
+    }
+  ],
+  "panels": {
+    "parked_target": {
+      "records_by_observer": [
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -2.7998046875,
+            "receive_tick": 2.7998046875,
+            "clock_copied_from_tag_at_reflection": 0.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -1.7998046875,
+            "receive_tick": 3.800048828125,
+            "clock_copied_from_tag_at_reflection": 1.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -0.800048828125,
+            "receive_tick": 4.80029296875,
+            "clock_copied_from_tag_at_reflection": 2.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": 0.199951171875,
+            "receive_tick": 5.800048828125,
+            "clock_copied_from_tag_at_reflection": 3.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 1.2001953125,
+            "receive_tick": 6.80029296875,
+            "clock_copied_from_tag_at_reflection": 4.000244140625
+          }
+        ],
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -3.81591796875,
+            "receive_tick": 2.054443359375,
+            "clock_copied_from_tag_at_reflection": 0.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -2.452880859375,
+            "receive_tick": 2.788330078125,
+            "clock_copied_from_tag_at_reflection": 0.999755859375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -1.09033203125,
+            "receive_tick": 3.5224609375,
+            "clock_copied_from_tag_at_reflection": 2.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": 0.2724609375,
+            "receive_tick": 4.256103515625,
+            "clock_copied_from_tag_at_reflection": 3.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 1.63525390625,
+            "receive_tick": 4.989990234375,
+            "clock_copied_from_tag_at_reflection": 4.0
+          }
+        ]
+      ],
+      "a": {
+        "radar_event_times": [
+          [
+            -0.0003662109375,
+            0.0003662109375
+          ],
+          [
+            0.999755859375,
+            1.00048828125
+          ],
+          [
+            1.999755859375,
+            2.00048828125
+          ],
+          [
+            2.9996337890625,
+            3.0003662109375
+          ],
+          [
+            3.9998779296875,
+            4.0006103515625
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.4980170835875533,
+            3.5021374045801528
+          ],
+          [
+            3.49816961561928,
+            3.502290076335878
+          ],
+          [
+            3.498474679682733,
+            3.5025954198473284
+          ],
+          [
+            3.4983221476510065,
+            3.502442748091603
+          ],
+          [
+            3.4983221476510065,
+            3.502442748091603
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          -0.0006107243190423843,
+          0.0008550140466593379
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          -0.0004273765187129861,
+          0.00030526894193784725
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.999206881825392,
+          1.0006715916722633
+        ]
+      },
+      "b": {
+        "radar_event_times": [
+          [
+            -0.881103515625,
+            -0.88037109375
+          ],
+          [
+            0.1673583984375,
+            0.1680908203125
+          ],
+          [
+            1.2156982421875,
+            1.2164306640625
+          ],
+          [
+            2.263916015625,
+            2.2646484375
+          ],
+          [
+            3.312255859375,
+            3.31298828125
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.666429442862952,
+            3.670703164750178
+          ],
+          [
+            3.273434322895486,
+            3.2773481225195886
+          ],
+          [
+            2.8808967059780395,
+            2.8844510023404903
+          ],
+          [
+            2.4879015860105733,
+            2.491095960109901
+          ],
+          [
+            2.09505896705978,
+            2.0978935585631424
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          -0.30094372596994057,
+          -0.29912739965095986
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          -0.3004834294367756,
+          -0.2995751120423724
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9531459170013387,
+          0.9545110373347312
+        ]
+      },
+      "predictions": {
+        "lorentz": {
+          "predicted_b_relative_speed": [
+            -0.30055565732429623,
+            -0.29922173758995224
+          ],
+          "predicted_a_tag_clock_rate": [
+            0.9999996344754232,
+            1.0
+          ],
+          "predicted_b_tag_clock_rate": [
+            0.9537642774031538,
+            0.9541836048442929
+          ],
+          "matches_all_held_measurements": true
+        },
+        "shared_clock": {
+          "predicted_b_relative_speed": [
+            -0.3006107243190424,
+            -0.29914498595334066
+          ],
+          "predicted_a_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "predicted_b_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "matches_all_held_measurements": false
+        }
+      }
+    },
+    "forward_target": {
+      "records_by_observer": [
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -2.80029296875,
+            "receive_tick": 2.7998046875,
+            "clock_copied_from_tag_at_reflection": -0.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -2.349853515625,
+            "receive_tick": 4.35009765625,
+            "clock_copied_from_tag_at_reflection": 0.83544921875
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -1.900146484375,
+            "receive_tick": 5.89990234375,
+            "clock_copied_from_tag_at_reflection": 1.67041015625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": -1.4501953125,
+            "receive_tick": 7.4501953125,
+            "clock_copied_from_tag_at_reflection": 2.50537109375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": -1.000244140625,
+            "receive_tick": 9.0,
+            "clock_copied_from_tag_at_reflection": 3.3408203125
+          }
+        ],
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -3.815673828125,
+            "receive_tick": 2.054443359375,
+            "clock_copied_from_tag_at_reflection": -0.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -3.20263671875,
+            "receive_tick": 3.19189453125,
+            "clock_copied_from_tag_at_reflection": 0.8349609375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -2.58935546875,
+            "receive_tick": 4.32958984375,
+            "clock_copied_from_tag_at_reflection": 1.670166015625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": -1.975830078125,
+            "receive_tick": 5.466796875,
+            "clock_copied_from_tag_at_reflection": 2.50537109375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": -1.363037109375,
+            "receive_tick": 6.60400390625,
+            "clock_copied_from_tag_at_reflection": 3.340576171875
+          }
+        ]
+      ],
+      "a": {
+        "radar_event_times": [
+          [
+            -0.0006103515625,
+            0.0001220703125
+          ],
+          [
+            0.999755859375,
+            1.00048828125
+          ],
+          [
+            1.99951171875,
+            2.000244140625
+          ],
+          [
+            2.9996337890625,
+            3.0003662109375
+          ],
+          [
+            3.99951171875,
+            4.000244140625
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.4983221476510065,
+            3.502442748091603
+          ],
+          [
+            4.185478950579622,
+            4.1902290076335875
+          ],
+          [
+            4.872788285539963,
+            4.8781679389312975
+          ],
+          [
+            5.560250152532031,
+            5.566259541984733
+          ],
+          [
+            6.247406955460646,
+            6.2540458015267175
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          0.5485916351664432,
+          0.5508609109781414
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          0.5494813910921293,
+          0.5506166809134204
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.8345332519829164,
+          0.83587739650751
+        ]
+      },
+      "b": {
+        "radar_event_times": [
+          [
+            -0.8809814453125,
+            -0.8802490234375
+          ],
+          [
+            -0.0057373046875,
+            -0.0050048828125
+          ],
+          [
+            0.8697509765625,
+            0.8704833984375
+          ],
+          [
+            1.7451171875,
+            1.745849609375
+          ],
+          [
+            2.6201171875,
+            2.620849609375
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.6662769418462786,
+            3.6705505240663476
+          ],
+          [
+            3.9938491256608377,
+            3.9984227129337535
+          ],
+          [
+            4.321421309475396,
+            4.32629490180116
+          ],
+          [
+            4.648535990239934,
+            4.653709168617075
+          ],
+          [
+            4.9761081740544935,
+            4.981581357484481
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          0.298494983277592,
+          0.30067001675041877
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          0.29884977344022307,
+          0.29993720784204286
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9535029627047752,
+          0.9551384915928277
+        ]
+      },
+      "predictions": {
+        "lorentz": {
+          "predicted_b_relative_speed": [
+            0.2975639659626641,
+            0.300525183960677
+          ],
+          "predicted_a_tag_clock_rate": [
+            0.8345970625136013,
+            0.8360904363915473
+          ],
+          "predicted_b_tag_clock_rate": [
+            0.9537738798087319,
+            0.9547018833963671
+          ],
+          "matches_all_held_measurements": true
+        },
+        "shared_clock": {
+          "predicted_b_relative_speed": [
+            0.24859163516644317,
+            0.2508609109781414
+          ],
+          "predicted_a_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "predicted_b_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "matches_all_held_measurements": false
+        }
+      }
+    },
+    "target_comoving_with_b": {
+      "records_by_observer": [
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -2.80029296875,
+            "receive_tick": 2.800048828125,
+            "clock_copied_from_tag_at_reflection": 0.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -2.099853515625,
+            "receive_tick": 4.099853515625,
+            "clock_copied_from_tag_at_reflection": 0.9541015625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -1.39990234375,
+            "receive_tick": 5.400146484375,
+            "clock_copied_from_tag_at_reflection": 1.90771484375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": -0.7001953125,
+            "receive_tick": 6.7001953125,
+            "clock_copied_from_tag_at_reflection": 2.86181640625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 0.0,
+            "receive_tick": 8.0,
+            "clock_copied_from_tag_at_reflection": 3.81591796875
+          }
+        ],
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -3.815673828125,
+            "receive_tick": 2.054443359375,
+            "clock_copied_from_tag_at_reflection": 0.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -2.86181640625,
+            "receive_tick": 3.0087890625,
+            "clock_copied_from_tag_at_reflection": 0.9541015625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -1.90771484375,
+            "receive_tick": 3.962646484375,
+            "clock_copied_from_tag_at_reflection": 1.90771484375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": -0.953857421875,
+            "receive_tick": 4.91650390625,
+            "clock_copied_from_tag_at_reflection": 2.861572265625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 0.0,
+            "receive_tick": 5.870361328125,
+            "clock_copied_from_tag_at_reflection": 3.81591796875
+          }
+        ]
+      ],
+      "a": {
+        "radar_event_times": [
+          [
+            -0.00048828125,
+            0.000244140625
+          ],
+          [
+            0.9996337890625,
+            1.0003662109375
+          ],
+          [
+            1.999755859375,
+            2.00048828125
+          ],
+          [
+            2.9996337890625,
+            3.0003662109375
+          ],
+          [
+            3.9996337890625,
+            4.0003662109375
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.498474679682733,
+            3.5025954198473284
+          ],
+          [
+            3.8729408175716897,
+            3.877404580152672
+          ],
+          [
+            4.248017083587553,
+            4.252824427480916
+          ],
+          [
+            4.623093349603416,
+            4.628244274809161
+          ],
+          [
+            4.9977120195241,
+            5.003206106870229
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          0.2986949628003415,
+          0.3005985098326615
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          0.29953017267679544,
+          0.30048238383098247
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9534443834279089,
+          0.9548757403675887
+        ]
+      },
+      "b": {
+        "radar_event_times": [
+          [
+            -0.8809814453125,
+            -0.8802490234375
+          ],
+          [
+            0.0731201171875,
+            0.0738525390625
+          ],
+          [
+            1.027099609375,
+            1.02783203125
+          ],
+          [
+            1.98095703125,
+            1.981689453125
+          ],
+          [
+            2.934814453125,
+            2.935546875
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.6662769418462786,
+            3.6705505240663476
+          ],
+          [
+            3.6665819438796254,
+            3.670855805434008
+          ],
+          [
+            3.666429442862952,
+            3.670703164750178
+          ],
+          [
+            3.666429442862952,
+            3.670703164750178
+          ],
+          [
+            3.666429442862952,
+            3.670703164750178
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          -0.0005121638924455825,
+          0.001024327784891165
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          -0.00038407374215849446,
+          0.00038407374215849446
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9994882947422284,
+          1.001024196645756
+        ]
+      },
+      "predictions": {
+        "lorentz": {
+          "predicted_b_relative_speed": [
+            -0.0014334900794447914,
+            0.00065783291044073
+          ],
+          "predicted_a_tag_clock_rate": [
+            0.9537507724171883,
+            0.954348636085211
+          ],
+          "predicted_b_tag_clock_rate": [
+            0.9999989725525682,
+            1.0
+          ],
+          "matches_all_held_measurements": true
+        },
+        "shared_clock": {
+          "predicted_b_relative_speed": [
+            -0.0013050371996584653,
+            0.0005985098326615201
+          ],
+          "predicted_a_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "predicted_b_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "matches_all_held_measurements": false
+        }
+      }
+    },
+    "reverse_target": {
+      "records_by_observer": [
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -2.7998046875,
+            "receive_tick": 2.800048828125,
+            "clock_copied_from_tag_at_reflection": 0.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -1.449951171875,
+            "receive_tick": 3.44970703125,
+            "clock_copied_from_tag_at_reflection": 0.936767578125
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -0.10009765625,
+            "receive_tick": 4.10009765625,
+            "clock_copied_from_tag_at_reflection": 1.87353515625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": 1.25,
+            "receive_tick": 4.750244140625,
+            "clock_copied_from_tag_at_reflection": 2.81005859375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 2.599853515625,
+            "receive_tick": 5.39990234375,
+            "clock_copied_from_tag_at_reflection": 3.747314453125
+          }
+        ],
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -3.815673828125,
+            "receive_tick": 2.054931640625,
+            "clock_copied_from_tag_at_reflection": -0.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -1.97607421875,
+            "receive_tick": 2.53173828125,
+            "clock_copied_from_tag_at_reflection": 0.936767578125
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -0.136474609375,
+            "receive_tick": 3.008544921875,
+            "clock_copied_from_tag_at_reflection": 1.87353515625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": 1.70361328125,
+            "receive_tick": 3.485595703125,
+            "clock_copied_from_tag_at_reflection": 2.81005859375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 3.54296875,
+            "receive_tick": 3.96240234375,
+            "clock_copied_from_tag_at_reflection": 3.746826171875
+          }
+        ]
+      ],
+      "a": {
+        "radar_event_times": [
+          [
+            -0.000244140625,
+            0.00048828125
+          ],
+          [
+            0.99951171875,
+            1.000244140625
+          ],
+          [
+            1.9996337890625,
+            2.0003662109375
+          ],
+          [
+            2.999755859375,
+            3.00048828125
+          ],
+          [
+            3.99951171875,
+            4.000244140625
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.49816961561928,
+            3.502290076335878
+          ],
+          [
+            3.0607077486272116,
+            3.064427480916031
+          ],
+          [
+            2.623703477730323,
+            2.6270229007633588
+          ],
+          [
+            2.1863941427699816,
+            2.189312977099237
+          ],
+          [
+            1.7489322757779133,
+            1.7514503816793894
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          -0.35117302052785926,
+          -0.349194729136164
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          -0.35055260426207485,
+          -0.34956373177131
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9362377204222344,
+          0.9376564694388472
+        ]
+      },
+      "b": {
+        "radar_event_times": [
+          [
+            -0.8807373046875,
+            -0.8800048828125
+          ],
+          [
+            0.2774658203125,
+            0.2781982421875
+          ],
+          [
+            1.4356689453125,
+            1.4364013671875
+          ],
+          [
+            2.59423828125,
+            2.594970703125
+          ],
+          [
+            3.7523193359375,
+            3.7530517578125
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.6665819438796254,
+            3.670855805434008
+          ],
+          [
+            2.8153212688084586,
+            2.818815508293477
+          ],
+          [
+            1.9640605937372915,
+            1.9667752111529457
+          ],
+          [
+            1.112647417649451,
+            1.1145822733285844
+          ],
+          [
+            0.2615392435949573,
+            0.26269461687188356
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          -0.5893271461716937,
+          -0.587318306298715
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          -0.5887623866751002,
+          -0.5877581120943953
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.8080488832701223,
+          0.8091924942019819
+        ]
+      },
+      "predictions": {
+        "lorentz": {
+          "predicted_b_relative_speed": [
+            -0.5891092392385752,
+            -0.5876350142469021
+          ],
+          "predicted_a_tag_clock_rate": [
+            0.9363105839695179,
+            0.9370501806965948
+          ],
+          "predicted_b_tag_clock_rate": [
+            0.8080534043265626,
+            0.8091261273936488
+          ],
+          "matches_all_held_measurements": true
+        },
+        "shared_clock": {
+          "predicted_b_relative_speed": [
+            -0.6511730205278592,
+            -0.6491947291361639
+          ],
+          "predicted_a_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "predicted_b_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "matches_all_held_measurements": false
+        }
+      }
+    },
+    "shared_clock_control": {
+      "records_by_observer": [
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -2.800048828125,
+            "receive_tick": 2.800048828125,
+            "clock_copied_from_tag_at_reflection": 0.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -2.35009765625,
+            "receive_tick": 4.349853515625,
+            "clock_copied_from_tag_at_reflection": 1.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -1.900146484375,
+            "receive_tick": 5.89990234375,
+            "clock_copied_from_tag_at_reflection": 1.999755859375
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": -1.4501953125,
+            "receive_tick": 7.449951171875,
+            "clock_copied_from_tag_at_reflection": 3.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": -1.0,
+            "receive_tick": 9.0,
+            "clock_copied_from_tag_at_reflection": 4.0
+          }
+        ],
+        [
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 0,
+            "launch_tick": -2.800048828125,
+            "receive_tick": 2.7998046875,
+            "clock_copied_from_tag_at_reflection": 0.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 1,
+            "launch_tick": -2.050048828125,
+            "receive_tick": 4.050048828125,
+            "clock_copied_from_tag_at_reflection": 1.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 2,
+            "launch_tick": -1.2998046875,
+            "receive_tick": 5.30029296875,
+            "clock_copied_from_tag_at_reflection": 2.0
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 3,
+            "launch_tick": -0.55029296875,
+            "receive_tick": 6.5498046875,
+            "clock_copied_from_tag_at_reflection": 3.000244140625
+          },
+          {
+            "tag": "calibrated-transponder",
+            "echo_sequence": 4,
+            "launch_tick": 0.19970703125,
+            "receive_tick": 7.7998046875,
+            "clock_copied_from_tag_at_reflection": 3.999755859375
+          }
+        ]
+      ],
+      "a": {
+        "radar_event_times": [
+          [
+            -0.0003662109375,
+            0.0003662109375
+          ],
+          [
+            0.99951171875,
+            1.000244140625
+          ],
+          [
+            1.99951171875,
+            2.000244140625
+          ],
+          [
+            2.99951171875,
+            3.000244140625
+          ],
+          [
+            3.9996337890625,
+            4.0003662109375
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.4983221476510065,
+            3.502442748091603
+          ],
+          [
+            4.185478950579622,
+            4.1902290076335875
+          ],
+          [
+            4.872788285539963,
+            4.8781679389312975
+          ],
+          [
+            5.560097620500305,
+            5.5661068702290075
+          ],
+          [
+            6.24725442342892,
+            6.253893129770993
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          0.5488593387824814,
+          0.5511301160659744
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          0.5493868586419377,
+          0.5505220098907138
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9993289000061009,
+          1.0007936992490385
+        ]
+      },
+      "b": {
+        "radar_event_times": [
+          [
+            -0.00048828125,
+            0.000244140625
+          ],
+          [
+            0.9996337890625,
+            1.0003662109375
+          ],
+          [
+            1.9998779296875,
+            2.0006103515625
+          ],
+          [
+            2.9993896484375,
+            3.0001220703125
+          ],
+          [
+            3.9993896484375,
+            4.0001220703125
+          ]
+        ],
+        "radar_ranges": [
+          [
+            3.4974583163887756,
+            3.5015772870662456
+          ],
+          [
+            3.8099328995526633,
+            3.8143380482344558
+          ],
+          [
+            4.122254981699878,
+            4.126946168718836
+          ],
+          [
+            4.434577063847092,
+            4.439554289203215
+          ],
+          [
+            4.746899145994306,
+            4.752162409687595
+          ]
+        ],
+        "beta_fitted_from_first_two_echoes": [
+          0.2491767288693743,
+          0.25100769512641996
+        ],
+        "held_beta_from_echoes_two_and_four": [
+          0.24960331990723789,
+          0.250519115671186
+        ],
+        "held_tag_clock_ticks_per_observer_tick": [
+          0.9993897229342121,
+          1.0008550140466594
+        ]
+      },
+      "predictions": {
+        "lorentz": {
+          "predicted_b_relative_speed": [
+            0.29791304601813856,
+            0.30087679494122993
+          ],
+          "predicted_a_tag_clock_rate": [
+            0.8344193161505224,
+            0.8359147242579577
+          ],
+          "predicted_b_tag_clock_rate": [
+            0.9536630192399688,
+            0.9545930111896873
+          ],
+          "matches_all_held_measurements": false
+        },
+        "shared_clock": {
+          "predicted_b_relative_speed": [
+            0.2488593387824814,
+            0.2511301160659744
+          ],
+          "predicted_a_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "predicted_b_tag_clock_rate": [
+            1.0,
+            1.0
+          ],
+          "matches_all_held_measurements": true
+        }
+      }
+    }
+  }
+}

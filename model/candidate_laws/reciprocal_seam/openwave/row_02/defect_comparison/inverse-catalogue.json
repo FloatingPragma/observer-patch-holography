@@ -1,0 +1,1170 @@
+{
+  "boards": {
+    "l13": {
+      "inputs_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+        "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+        "l13-receipts.csv.gz": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324",
+        "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+        "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+      },
+      "released_complete_footprints": 39823,
+      "third_receiver_events": 5544,
+      "verified_Z_events": 1881,
+      "distinct_footprints_with_third_events": 5484,
+      "event_source_and_partner_and_component_recovered": 5544,
+      "menus": {
+        "all_formed_third_deliveries": [
+          {
+            "menu": "address_blind_copy",
+            "fields": [
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 4,
+            "offered_receipts": 5544,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1331": 1,
+              "1376": 1,
+              "1389": 1,
+              "1431": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "8": 1,
+              "10": 2,
+              "11": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  16
+                ],
+                "receipts": 1336,
+                "compatible_footprint_ids": 1331,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  17
+                ],
+                "receipts": 1378,
+                "compatible_footprint_ids": 1376,
+                "compatible_signed_shape_classes": 11
+              },
+              {
+                "observed": [
+                  18
+                ],
+                "receipts": 1391,
+                "compatible_footprint_ids": 1389,
+                "compatible_signed_shape_classes": 10
+              },
+              {
+                "observed": [
+                  19
+                ],
+                "receipts": 1439,
+                "compatible_footprint_ids": 1431,
+                "compatible_signed_shape_classes": 10
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_port_and_copy",
+            "fields": [
+              "receiver_slot",
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 12,
+            "offered_receipts": 5544,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "307": 1,
+              "314": 1,
+              "335": 1,
+              "355": 1,
+              "503": 1,
+              "505": 1,
+              "522": 1,
+              "526": 1,
+              "529": 1,
+              "538": 1,
+              "542": 1,
+              "561": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "5": 3,
+              "6": 2,
+              "7": 2,
+              "8": 3,
+              "9": 2
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  0,
+                  16
+                ],
+                "receipts": 523,
+                "compatible_footprint_ids": 522,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  0,
+                  17
+                ],
+                "receipts": 503,
+                "compatible_footprint_ids": 503,
+                "compatible_signed_shape_classes": 9
+              },
+              {
+                "observed": [
+                  0,
+                  18
+                ],
+                "receipts": 530,
+                "compatible_footprint_ids": 529,
+                "compatible_signed_shape_classes": 7
+              },
+              {
+                "observed": [
+                  0,
+                  19
+                ],
+                "receipts": 542,
+                "compatible_footprint_ids": 542,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  1,
+                  16
+                ],
+                "receipts": 506,
+                "compatible_footprint_ids": 505,
+                "compatible_signed_shape_classes": 6
+              },
+              {
+                "observed": [
+                  1,
+                  17
+                ],
+                "receipts": 561,
+                "compatible_footprint_ids": 561,
+                "compatible_signed_shape_classes": 7
+              },
+              {
+                "observed": [
+                  1,
+                  18
+                ],
+                "receipts": 526,
+                "compatible_footprint_ids": 526,
+                "compatible_signed_shape_classes": 9
+              },
+              {
+                "observed": [
+                  1,
+                  19
+                ],
+                "receipts": 538,
+                "compatible_footprint_ids": 538,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  2,
+                  16
+                ],
+                "receipts": 307,
+                "compatible_footprint_ids": 307,
+                "compatible_signed_shape_classes": 6
+              },
+              {
+                "observed": [
+                  2,
+                  17
+                ],
+                "receipts": 314,
+                "compatible_footprint_ids": 314,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  2,
+                  18
+                ],
+                "receipts": 335,
+                "compatible_footprint_ids": 335,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  2,
+                  19
+                ],
+                "receipts": 359,
+                "compatible_footprint_ids": 355,
+                "compatible_signed_shape_classes": 5
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_material_seal",
+            "fields": [
+              "anonymous_material_seal"
+            ],
+            "distinct_outcomes": 5544,
+            "offered_receipts": 5544,
+            "receipts_uniquely_identifying_a_footprint": 5544,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 5544
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 5544
+            }
+          },
+          {
+            "menu": "station_address_only",
+            "fields": [
+              "receiver_offset"
+            ],
+            "distinct_outcomes": 5544,
+            "offered_receipts": 5544,
+            "receipts_uniquely_identifying_a_footprint": 5544,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 5544
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 5544
+            }
+          }
+        ],
+        "sender_verified_Z_only": [
+          {
+            "menu": "weak_Z_sign",
+            "fields": [
+              "corrected_bit"
+            ],
+            "distinct_outcomes": 2,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "895": 1,
+              "985": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "8": 1,
+              "9": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  0
+                ],
+                "receipts": 895,
+                "compatible_footprint_ids": 895,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  1
+                ],
+                "receipts": 986,
+                "compatible_footprint_ids": 985,
+                "compatible_signed_shape_classes": 9
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_copy",
+            "fields": [
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 4,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "444": 1,
+              "451": 1,
+              "491": 1,
+              "494": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "6": 1,
+              "7": 2,
+              "8": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  16
+                ],
+                "receipts": 444,
+                "compatible_footprint_ids": 444,
+                "compatible_signed_shape_classes": 7
+              },
+              {
+                "observed": [
+                  17
+                ],
+                "receipts": 495,
+                "compatible_footprint_ids": 494,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  18
+                ],
+                "receipts": 451,
+                "compatible_footprint_ids": 451,
+                "compatible_signed_shape_classes": 7
+              },
+              {
+                "observed": [
+                  19
+                ],
+                "receipts": 491,
+                "compatible_footprint_ids": 491,
+                "compatible_signed_shape_classes": 6
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_port_and_copy",
+            "fields": [
+              "receiver_slot",
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 12,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "95": 1,
+              "107": 1,
+              "110": 1,
+              "133": 1,
+              "164": 1,
+              "166": 1,
+              "172": 1,
+              "177": 1,
+              "180": 1,
+              "188": 1,
+              "192": 1,
+              "197": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "4": 2,
+              "5": 7,
+              "6": 3
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  0,
+                  16
+                ],
+                "receipts": 172,
+                "compatible_footprint_ids": 172,
+                "compatible_signed_shape_classes": 6
+              },
+              {
+                "observed": [
+                  0,
+                  17
+                ],
+                "receipts": 197,
+                "compatible_footprint_ids": 197,
+                "compatible_signed_shape_classes": 6
+              },
+              {
+                "observed": [
+                  0,
+                  18
+                ],
+                "receipts": 180,
+                "compatible_footprint_ids": 180,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  0,
+                  19
+                ],
+                "receipts": 192,
+                "compatible_footprint_ids": 192,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  1,
+                  16
+                ],
+                "receipts": 177,
+                "compatible_footprint_ids": 177,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  1,
+                  17
+                ],
+                "receipts": 188,
+                "compatible_footprint_ids": 188,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  1,
+                  18
+                ],
+                "receipts": 164,
+                "compatible_footprint_ids": 164,
+                "compatible_signed_shape_classes": 6
+              },
+              {
+                "observed": [
+                  1,
+                  19
+                ],
+                "receipts": 166,
+                "compatible_footprint_ids": 166,
+                "compatible_signed_shape_classes": 4
+              },
+              {
+                "observed": [
+                  2,
+                  16
+                ],
+                "receipts": 95,
+                "compatible_footprint_ids": 95,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  2,
+                  17
+                ],
+                "receipts": 110,
+                "compatible_footprint_ids": 110,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  2,
+                  18
+                ],
+                "receipts": 107,
+                "compatible_footprint_ids": 107,
+                "compatible_signed_shape_classes": 5
+              },
+              {
+                "observed": [
+                  2,
+                  19
+                ],
+                "receipts": 133,
+                "compatible_footprint_ids": 133,
+                "compatible_signed_shape_classes": 4
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_material_seal",
+            "fields": [
+              "anonymous_material_seal"
+            ],
+            "distinct_outcomes": 1881,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 1881,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 1881
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 1881
+            }
+          },
+          {
+            "menu": "station_address_only",
+            "fields": [
+              "receiver_offset"
+            ],
+            "distinct_outcomes": 1881,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 1881,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 1881
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 1881
+            }
+          },
+          {
+            "menu": "station_and_weak_Z_sign",
+            "fields": [
+              "receiver_offset",
+              "corrected_bit"
+            ],
+            "distinct_outcomes": 1881,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 1881,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 1881
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 1881
+            }
+          },
+          {
+            "menu": "station_port_and_weak_Z_sign",
+            "fields": [
+              "receiver_offset",
+              "receiver_slot",
+              "corrected_bit"
+            ],
+            "distinct_outcomes": 1881,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 1881,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 1881
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 1881
+            }
+          },
+          {
+            "menu": "station_and_native_port_copy",
+            "fields": [
+              "receiver_offset",
+              "receiver_slot",
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 1881,
+            "offered_receipts": 1881,
+            "receipts_uniquely_identifying_a_footprint": 1881,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 1881
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 1881
+            }
+          }
+        ]
+      },
+      "same_unaddressed_Z_port_and_copy_different_footprints": [
+        {
+          "component_id": 4047,
+          "signed_shape_class_id": 1,
+          "receiver_offset": 1351,
+          "receiver_slot": 0,
+          "incoming_byte": 16,
+          "corrected_bit": 0,
+          "sender_axis": "Z",
+          "source_offset": 1349,
+          "original_partner_offset": 1357
+        },
+        {
+          "component_id": 381917,
+          "signed_shape_class_id": 3,
+          "receiver_offset": 127307,
+          "receiver_slot": 0,
+          "incoming_byte": 16,
+          "corrected_bit": 0,
+          "sender_axis": "Z",
+          "source_offset": 127305,
+          "original_partner_offset": 130182
+        }
+      ],
+      "classes_exhibiting_this_same_port_and_copy": 6
+    },
+    "l202": {
+      "inputs_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+        "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+        "l202-receipts.csv.gz": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+      },
+      "released_complete_footprints": 528330,
+      "third_receiver_events": 74020,
+      "verified_Z_events": 24700,
+      "distinct_footprints_with_third_events": 73223,
+      "event_source_and_partner_and_component_recovered": 74020,
+      "menus": {
+        "all_formed_third_deliveries": [
+          {
+            "menu": "address_blind_copy",
+            "fields": [
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 4,
+            "offered_receipts": 74020,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "18299": 1,
+              "18471": 1,
+              "18477": 1,
+              "18567": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "19": 2,
+              "20": 1,
+              "23": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  16
+                ],
+                "receipts": 18522,
+                "compatible_footprint_ids": 18471,
+                "compatible_signed_shape_classes": 19
+              },
+              {
+                "observed": [
+                  17
+                ],
+                "receipts": 18534,
+                "compatible_footprint_ids": 18477,
+                "compatible_signed_shape_classes": 19
+              },
+              {
+                "observed": [
+                  18
+                ],
+                "receipts": 18350,
+                "compatible_footprint_ids": 18299,
+                "compatible_signed_shape_classes": 23
+              },
+              {
+                "observed": [
+                  19
+                ],
+                "receipts": 18614,
+                "compatible_footprint_ids": 18567,
+                "compatible_signed_shape_classes": 20
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_port_and_copy",
+            "fields": [
+              "receiver_slot",
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 12,
+            "offered_receipts": 74020,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "4248": 1,
+              "4422": 1,
+              "4424": 1,
+              "4446": 1,
+              "6943": 1,
+              "6949": 1,
+              "6964": 1,
+              "7012": 1,
+              "7085": 1,
+              "7119": 1,
+              "7137": 1,
+              "7151": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "11": 1,
+              "12": 1,
+              "13": 1,
+              "14": 3,
+              "15": 4,
+              "17": 1,
+              "21": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  0,
+                  16
+                ],
+                "receipts": 7130,
+                "compatible_footprint_ids": 7119,
+                "compatible_signed_shape_classes": 15
+              },
+              {
+                "observed": [
+                  0,
+                  17
+                ],
+                "receipts": 6977,
+                "compatible_footprint_ids": 6964,
+                "compatible_signed_shape_classes": 14
+              },
+              {
+                "observed": [
+                  0,
+                  18
+                ],
+                "receipts": 6951,
+                "compatible_footprint_ids": 6943,
+                "compatible_signed_shape_classes": 13
+              },
+              {
+                "observed": [
+                  0,
+                  19
+                ],
+                "receipts": 7022,
+                "compatible_footprint_ids": 7012,
+                "compatible_signed_shape_classes": 14
+              },
+              {
+                "observed": [
+                  1,
+                  16
+                ],
+                "receipts": 6963,
+                "compatible_footprint_ids": 6949,
+                "compatible_signed_shape_classes": 15
+              },
+              {
+                "observed": [
+                  1,
+                  17
+                ],
+                "receipts": 7096,
+                "compatible_footprint_ids": 7085,
+                "compatible_signed_shape_classes": 15
+              },
+              {
+                "observed": [
+                  1,
+                  18
+                ],
+                "receipts": 7143,
+                "compatible_footprint_ids": 7137,
+                "compatible_signed_shape_classes": 21
+              },
+              {
+                "observed": [
+                  1,
+                  19
+                ],
+                "receipts": 7162,
+                "compatible_footprint_ids": 7151,
+                "compatible_signed_shape_classes": 17
+              },
+              {
+                "observed": [
+                  2,
+                  16
+                ],
+                "receipts": 4429,
+                "compatible_footprint_ids": 4422,
+                "compatible_signed_shape_classes": 11
+              },
+              {
+                "observed": [
+                  2,
+                  17
+                ],
+                "receipts": 4461,
+                "compatible_footprint_ids": 4446,
+                "compatible_signed_shape_classes": 15
+              },
+              {
+                "observed": [
+                  2,
+                  18
+                ],
+                "receipts": 4256,
+                "compatible_footprint_ids": 4248,
+                "compatible_signed_shape_classes": 14
+              },
+              {
+                "observed": [
+                  2,
+                  19
+                ],
+                "receipts": 4430,
+                "compatible_footprint_ids": 4424,
+                "compatible_signed_shape_classes": 12
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_material_seal",
+            "fields": [
+              "anonymous_material_seal"
+            ],
+            "distinct_outcomes": 74020,
+            "offered_receipts": 74020,
+            "receipts_uniquely_identifying_a_footprint": 74020,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 74020
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 74020
+            }
+          },
+          {
+            "menu": "station_address_only",
+            "fields": [
+              "receiver_offset"
+            ],
+            "distinct_outcomes": 74020,
+            "offered_receipts": 74020,
+            "receipts_uniquely_identifying_a_footprint": 74020,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 74020
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 74020
+            }
+          }
+        ],
+        "sender_verified_Z_only": [
+          {
+            "menu": "weak_Z_sign",
+            "fields": [
+              "corrected_bit"
+            ],
+            "distinct_outcomes": 2,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "12296": 1,
+              "12366": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "19": 1,
+              "21": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  0
+                ],
+                "receipts": 12311,
+                "compatible_footprint_ids": 12296,
+                "compatible_signed_shape_classes": 19
+              },
+              {
+                "observed": [
+                  1
+                ],
+                "receipts": 12389,
+                "compatible_footprint_ids": 12366,
+                "compatible_signed_shape_classes": 21
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_copy",
+            "fields": [
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 4,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "6125": 1,
+              "6145": 1,
+              "6182": 1,
+              "6231": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "13": 1,
+              "15": 1,
+              "16": 1,
+              "18": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  16
+                ],
+                "receipts": 6184,
+                "compatible_footprint_ids": 6182,
+                "compatible_signed_shape_classes": 13
+              },
+              {
+                "observed": [
+                  17
+                ],
+                "receipts": 6151,
+                "compatible_footprint_ids": 6145,
+                "compatible_signed_shape_classes": 15
+              },
+              {
+                "observed": [
+                  18
+                ],
+                "receipts": 6127,
+                "compatible_footprint_ids": 6125,
+                "compatible_signed_shape_classes": 18
+              },
+              {
+                "observed": [
+                  19
+                ],
+                "receipts": 6238,
+                "compatible_footprint_ids": 6231,
+                "compatible_signed_shape_classes": 16
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_port_and_copy",
+            "fields": [
+              "receiver_slot",
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 12,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 0,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1427": 1,
+              "1465": 1,
+              "1507": 1,
+              "1524": 1,
+              "2241": 1,
+              "2307": 1,
+              "2342": 1,
+              "2352": 1,
+              "2366": 1,
+              "2383": 1,
+              "2384": 1,
+              "2393": 1
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "8": 2,
+              "9": 1,
+              "10": 3,
+              "11": 4,
+              "12": 1,
+              "16": 1
+            },
+            "outcomes": [
+              {
+                "observed": [
+                  0,
+                  16
+                ],
+                "receipts": 2367,
+                "compatible_footprint_ids": 2366,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  0,
+                  17
+                ],
+                "receipts": 2242,
+                "compatible_footprint_ids": 2241,
+                "compatible_signed_shape_classes": 10
+              },
+              {
+                "observed": [
+                  0,
+                  18
+                ],
+                "receipts": 2307,
+                "compatible_footprint_ids": 2307,
+                "compatible_signed_shape_classes": 9
+              },
+              {
+                "observed": [
+                  0,
+                  19
+                ],
+                "receipts": 2346,
+                "compatible_footprint_ids": 2342,
+                "compatible_signed_shape_classes": 12
+              },
+              {
+                "observed": [
+                  1,
+                  16
+                ],
+                "receipts": 2352,
+                "compatible_footprint_ids": 2352,
+                "compatible_signed_shape_classes": 11
+              },
+              {
+                "observed": [
+                  1,
+                  17
+                ],
+                "receipts": 2383,
+                "compatible_footprint_ids": 2383,
+                "compatible_signed_shape_classes": 11
+              },
+              {
+                "observed": [
+                  1,
+                  18
+                ],
+                "receipts": 2393,
+                "compatible_footprint_ids": 2393,
+                "compatible_signed_shape_classes": 16
+              },
+              {
+                "observed": [
+                  1,
+                  19
+                ],
+                "receipts": 2384,
+                "compatible_footprint_ids": 2384,
+                "compatible_signed_shape_classes": 11
+              },
+              {
+                "observed": [
+                  2,
+                  16
+                ],
+                "receipts": 1465,
+                "compatible_footprint_ids": 1465,
+                "compatible_signed_shape_classes": 8
+              },
+              {
+                "observed": [
+                  2,
+                  17
+                ],
+                "receipts": 1526,
+                "compatible_footprint_ids": 1524,
+                "compatible_signed_shape_classes": 10
+              },
+              {
+                "observed": [
+                  2,
+                  18
+                ],
+                "receipts": 1427,
+                "compatible_footprint_ids": 1427,
+                "compatible_signed_shape_classes": 10
+              },
+              {
+                "observed": [
+                  2,
+                  19
+                ],
+                "receipts": 1508,
+                "compatible_footprint_ids": 1507,
+                "compatible_signed_shape_classes": 11
+              }
+            ]
+          },
+          {
+            "menu": "address_blind_material_seal",
+            "fields": [
+              "anonymous_material_seal"
+            ],
+            "distinct_outcomes": 24700,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 24700,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 24700
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 24700
+            }
+          },
+          {
+            "menu": "station_address_only",
+            "fields": [
+              "receiver_offset"
+            ],
+            "distinct_outcomes": 24700,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 24700,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 24700
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 24700
+            }
+          },
+          {
+            "menu": "station_and_weak_Z_sign",
+            "fields": [
+              "receiver_offset",
+              "corrected_bit"
+            ],
+            "distinct_outcomes": 24700,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 24700,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 24700
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 24700
+            }
+          },
+          {
+            "menu": "station_port_and_weak_Z_sign",
+            "fields": [
+              "receiver_offset",
+              "receiver_slot",
+              "corrected_bit"
+            ],
+            "distinct_outcomes": 24700,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 24700,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 24700
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 24700
+            }
+          },
+          {
+            "menu": "station_and_native_port_copy",
+            "fields": [
+              "receiver_offset",
+              "receiver_slot",
+              "incoming_byte"
+            ],
+            "distinct_outcomes": 24700,
+            "offered_receipts": 24700,
+            "receipts_uniquely_identifying_a_footprint": 24700,
+            "distinct_outcomes_by_compatible_footprints": {
+              "1": 24700
+            },
+            "distinct_outcomes_by_compatible_classes": {
+              "1": 24700
+            }
+          }
+        ]
+      },
+      "same_unaddressed_Z_port_and_copy_different_footprints": [
+        {
+          "component_id": 4290789392,
+          "signed_shape_class_id": 1,
+          "receiver_offset": 1430263131,
+          "receiver_slot": 1,
+          "incoming_byte": 18,
+          "corrected_bit": 0,
+          "sender_axis": "Z",
+          "source_offset": 1430263130,
+          "original_partner_offset": 1430263133
+        },
+        {
+          "component_id": 4290827250,
+          "signed_shape_class_id": 2,
+          "receiver_offset": 1430275751,
+          "receiver_slot": 1,
+          "incoming_byte": 18,
+          "corrected_bit": 0,
+          "sender_axis": "Z",
+          "source_offset": 1430275750,
+          "original_partner_offset": 1430275929
+        }
+      ],
+      "classes_exhibiting_this_same_port_and_copy": 16
+    }
+  },
+  "scope": "Supports of archived third-receiver outcomes within these launches and complete catalogues. An address-conditioned singleton is a one-launch identification. The port and two bits are available at the recipient. The weak axis is a sender setting. Finding the original marked component requires the corroborating sender, partner and shared face map."
+}

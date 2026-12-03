@@ -1,0 +1,157 @@
+{
+  "law": "Reciprocal Seam v3",
+  "board": "l202",
+  "component_id": 4293383343,
+  "inputs_sha256": {
+    "catalogue": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "material_certificate": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+    "native_inputs": {
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+    },
+    "seams": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+    "receipts": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+    "properties": "fee6bd7862d2d81f85c2f4112b372e6899bfa1163f4634e7cee3788a6f685f40"
+  },
+  "original_source_partner_receiver": [
+    1431127786,
+    1431127797,
+    1431127787
+  ],
+  "properties": {
+    "original_terminal": {
+      "trial": 50,
+      "active_axis": "Z",
+      "partner_axis": "Y",
+      "raw_joint": 3,
+      "corrected_joint": 2,
+      "branch": "lower",
+      "incoming_byte": 18
+    },
+    "chart": 30,
+    "fresh_charge_and_colour_preparation": "idle corrected ZZ, lower active herald",
+    "charge_sample_code_units": -0.9964710273515085,
+    "charge_interval_simultaneous95": [
+      -1.0450137311853291,
+      -0.951144465781758
+    ],
+    "colour_dark_accepted": [
+      0,
+      65680
+    ],
+    "code_triplet_weight_upper_simultaneous95": 0.003074698901832555
+  },
+  "two_independent_original_births": [
+    {
+      "active": 1431127786,
+      "partner": 1431127797,
+      "formation_rank": 1,
+      "sharp_loads": [
+        2,
+        0
+      ]
+    },
+    {
+      "active": 1431127789,
+      "partner": 1431127781,
+      "formation_rank": 13,
+      "sharp_loads": [
+        2,
+        0
+      ]
+    }
+  ],
+  "fixed_charge_spin": {
+    "load_one_charge_eigenvalues": [
+      "1/3",
+      "1/3",
+      "1/3",
+      "0",
+      "-1"
+    ],
+    "minus_one_eigenspace_dimension": 1,
+    "charge_after_X_Y_Z_on_lower_code": [
+      0,
+      0,
+      -1
+    ],
+    "scope": "A localized minus-one single stock supplies one charged internal alternative. A spin doublet at fixed charge needs another degree of freedom on the same excitation."
+  },
+  "material_swap": {
+    "commanded_seam": [
+      1431127786,
+      1431127789
+    ],
+    "archived_enrolled_contact_rank": 2,
+    "preparation": "Fresh matched full primary history, after rank 13 and before terminal booking. The other endpoint of each original formation supplies its own Z herald.",
+    "added_instrument": "A coherent path control compares idle and a single pi dwell of the registered equal-load exchange projector on the enrolled bond, then reads path X.",
+    "replicas": 16384,
+    "sampling_seed": 202612020342,
+    "joint_herald_and_pointer_records": [
+      {
+        "partner_heralds": [
+          "upper",
+          "upper"
+        ],
+        "active_components": [
+          "lower",
+          "lower"
+        ],
+        "herald_probability": "1/4",
+        "bright_given_herald": "1",
+        "simulated_bright": 4035,
+        "simulated_dark": 0
+      },
+      {
+        "partner_heralds": [
+          "upper",
+          "lower"
+        ],
+        "active_components": [
+          "lower",
+          "upper"
+        ],
+        "herald_probability": "1/4",
+        "bright_given_herald": "1/2",
+        "simulated_bright": 2012,
+        "simulated_dark": 2072
+      },
+      {
+        "partner_heralds": [
+          "lower",
+          "upper"
+        ],
+        "active_components": [
+          "upper",
+          "lower"
+        ],
+        "herald_probability": "1/4",
+        "bright_given_herald": "1/2",
+        "simulated_bright": 2044,
+        "simulated_dark": 2086
+      },
+      {
+        "partner_heralds": [
+          "lower",
+          "lower"
+        ],
+        "active_components": [
+          "upper",
+          "upper"
+        ],
+        "herald_probability": "1/4",
+        "bright_given_herald": "1",
+        "simulated_bright": 4135,
+        "simulated_dark": 0
+      }
+    ],
+    "original_unheralded_birth_bright_probability_on_its_own_seam": "0",
+    "two_minus_one_herald_probability_on_original_birth": "0",
+    "scope": "This experiment measures the phase of the specified material gate. A continuum statistics inference needs an independently identified spatial exchange of two excitations and control of other path phases."
+  },
+  "physical_spin": null,
+  "physical_exchange_statistics": null,
+  "electron_identification": null
+}

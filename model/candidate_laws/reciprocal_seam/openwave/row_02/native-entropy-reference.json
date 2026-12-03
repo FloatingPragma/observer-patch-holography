@@ -1,0 +1,483 @@
+{
+  "source_sha256": "bdba37f4e4dfd166bb087c7811bc92d3e6ab7c03eea43e62459d180b4e76f38f",
+  "owner_stations": [
+    1,
+    3
+  ],
+  "sphere_observers": 80,
+  "native_release_count": 8192,
+  "null_CI_endpoint": "unbounded",
+  "hypothesis": "Independent one-site weights times exp(-8 beta (i-j)^2), on the nine ordered sharp-load outcomes.",
+  "four_native_censuses": {
+    "enrolled_initial": {
+      "counts": [
+        [
+          146,
+          714,
+          131
+        ],
+        [
+          730,
+          3719,
+          735
+        ],
+        [
+          145,
+          716,
+          143
+        ]
+      ],
+      "four_rectangles": [
+        {
+          "low_loads": [
+            0,
+            0
+          ],
+          "beta_conditional_estimate": 0.00255509,
+          "beta_joint_99_percent_CI": [
+            -0.01955246,
+            0.02364149
+          ]
+        },
+        {
+          "low_loads": [
+            0,
+            1
+          ],
+          "beta_conditional_estimate": 0.00464577,
+          "beta_joint_99_percent_CI": [
+            -0.01719907,
+            0.02768948
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            0
+          ],
+          "beta_conditional_estimate": -0.00195083,
+          "beta_joint_99_percent_CI": [
+            -0.02307984,
+            0.02021054
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            1
+          ],
+          "beta_conditional_estimate": 0.00065638,
+          "beta_joint_99_percent_CI": [
+            -0.02161323,
+            0.02187052
+          ]
+        }
+      ]
+    },
+    "enrolled_terminal": {
+      "counts": [
+        [
+          96,
+          590,
+          0
+        ],
+        [
+          602,
+          4595,
+          629
+        ],
+        [
+          0,
+          579,
+          88
+        ]
+      ],
+      "four_rectangles": [
+        {
+          "low_loads": [
+            0,
+            0
+          ],
+          "beta_conditional_estimate": 0.01354081,
+          "beta_joint_99_percent_CI": [
+            -0.01310925,
+            0.0384536
+          ]
+        },
+        {
+          "low_loads": [
+            0,
+            1
+          ],
+          "beta_conditional_estimate": null,
+          "beta_joint_99_percent_CI": [
+            0.14306049,
+            null
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            0
+          ],
+          "beta_conditional_estimate": null,
+          "beta_joint_99_percent_CI": [
+            0.1391162,
+            null
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            1
+          ],
+          "beta_conditional_estimate": 0.00653805,
+          "beta_joint_99_percent_CI": [
+            -0.02106981,
+            0.03218226
+          ]
+        }
+      ]
+    },
+    "unenrolled_initial": {
+      "counts": [
+        [
+          20,
+          113,
+          14
+        ],
+        [
+          118,
+          502,
+          104
+        ],
+        [
+          13,
+          106,
+          23
+        ]
+      ],
+      "four_rectangles": [
+        {
+          "low_loads": [
+            0,
+            0
+          ],
+          "beta_conditional_estimate": -0.01771157,
+          "beta_joint_99_percent_CI": [
+            -0.08115208,
+            0.03707522
+          ]
+        },
+        {
+          "low_loads": [
+            0,
+            1
+          ],
+          "beta_conditional_estimate": 0.03209368,
+          "beta_joint_99_percent_CI": [
+            -0.02980486,
+            0.10794565
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            0
+          ],
+          "beta_conditional_estimate": 0.0406136,
+          "beta_joint_99_percent_CI": [
+            -0.02253479,
+            0.11927243
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            1
+          ],
+          "beta_conditional_estimate": 0.00288755,
+          "beta_joint_99_percent_CI": [
+            -0.05732168,
+            0.05635172
+          ]
+        }
+      ]
+    },
+    "unenrolled_terminal": {
+      "counts": [
+        [
+          12,
+          100,
+          9
+        ],
+        [
+          92,
+          604,
+          89
+        ],
+        [
+          7,
+          89,
+          11
+        ]
+      ],
+      "four_rectangles": [
+        {
+          "low_loads": [
+            0,
+            0
+          ],
+          "beta_conditional_estimate": -0.01488759,
+          "beta_joint_99_percent_CI": [
+            -0.09765701,
+            0.05117561
+          ]
+        },
+        {
+          "low_loads": [
+            0,
+            1
+          ],
+          "beta_conditional_estimate": 0.0307796,
+          "beta_joint_99_percent_CI": [
+            -0.0420172,
+            0.12782727
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            0
+          ],
+          "beta_conditional_estimate": 0.04126589,
+          "beta_joint_99_percent_CI": [
+            -0.03835266,
+            0.15402516
+          ]
+        },
+        {
+          "low_loads": [
+            1,
+            1
+          ],
+          "beta_conditional_estimate": -0.01097452,
+          "beta_joint_99_percent_CI": [
+            -0.09809019,
+            0.05769461
+          ]
+        }
+      ]
+    }
+  },
+  "zero_slope_seven_word_control": {
+    "training_beta_per_contrast_energy": 0.0,
+    "training_records": 3605,
+    "held_out_records": 3574,
+    "predictions": [
+      {
+        "word": [
+          0,
+          0
+        ],
+        "predicted": 0.01140718,
+        "held_out_count": 53,
+        "held_out_fraction": 0.01482932,
+        "joint_99_percent_CI": [
+          0.00920037,
+          0.02244242
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          0,
+          1
+        ],
+        "predicted": 0.08013235,
+        "held_out_count": 303,
+        "held_out_fraction": 0.08477896,
+        "joint_99_percent_CI": [
+          0.07061681,
+          0.10061373
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          1,
+          0
+        ],
+        "predicted": 0.08956369,
+        "held_out_count": 281,
+        "held_out_fraction": 0.07862339,
+        "joint_99_percent_CI": [
+          0.06497432,
+          0.09397062
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          1,
+          1
+        ],
+        "predicted": 0.62916053,
+        "held_out_count": 2324,
+        "held_out_fraction": 0.65025182,
+        "joint_99_percent_CI": [
+          0.62439278,
+          0.67550876
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          1,
+          2
+        ],
+        "predicted": 0.08959755,
+        "held_out_count": 307,
+        "held_out_fraction": 0.08589815,
+        "joint_99_percent_CI": [
+          0.0716453,
+          0.10181901
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          2,
+          1
+        ],
+        "predicted": 0.0876558,
+        "held_out_count": 264,
+        "held_out_fraction": 0.07386682,
+        "joint_99_percent_CI": [
+          0.06063181,
+          0.08881979
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          2,
+          2
+        ],
+        "predicted": 0.0124829,
+        "held_out_count": 42,
+        "held_out_fraction": 0.01175154,
+        "joint_99_percent_CI": [
+          0.00682492,
+          0.01868085
+        ],
+        "prediction_inside_interval": true
+      }
+    ]
+  },
+  "terminal_enrolled_after_excluding_contrast_two": {
+    "training_beta_per_contrast_energy": 0.00270978,
+    "training_records": 3605,
+    "held_out_records": 3574,
+    "predictions": [
+      {
+        "word": [
+          0,
+          0
+        ],
+        "predicted": 0.01179008,
+        "held_out_count": 53,
+        "held_out_fraction": 0.01482932,
+        "joint_99_percent_CI": [
+          0.00920037,
+          0.02244242
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          0,
+          1
+        ],
+        "predicted": 0.07974945,
+        "held_out_count": 303,
+        "held_out_fraction": 0.08477896,
+        "joint_99_percent_CI": [
+          0.07061681,
+          0.10061373
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          1,
+          0
+        ],
+        "predicted": 0.0891808,
+        "held_out_count": 281,
+        "held_out_fraction": 0.07862339,
+        "joint_99_percent_CI": [
+          0.06497432,
+          0.09397062
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          1,
+          1
+        ],
+        "predicted": 0.62995839,
+        "held_out_count": 2324,
+        "held_out_fraction": 0.65025182,
+        "joint_99_percent_CI": [
+          0.62439278,
+          0.67550876
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          1,
+          2
+        ],
+        "predicted": 0.08918259,
+        "held_out_count": 307,
+        "held_out_fraction": 0.08589815,
+        "joint_99_percent_CI": [
+          0.0716453,
+          0.10181901
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          2,
+          1
+        ],
+        "predicted": 0.08724084,
+        "held_out_count": 264,
+        "held_out_fraction": 0.07386682,
+        "joint_99_percent_CI": [
+          0.06063181,
+          0.08881979
+        ],
+        "prediction_inside_interval": true
+      },
+      {
+        "word": [
+          2,
+          2
+        ],
+        "predicted": 0.01289786,
+        "held_out_count": 42,
+        "held_out_fraction": 0.01175154,
+        "joint_99_percent_CI": [
+          0.00682492,
+          0.01868085
+        ],
+        "prediction_inside_interval": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "construction": "Finite instrument calibration on round ultrastatic control metrics. Lengths use a common proper radial ruler. Areas and volumes in the fixtures are divided by 4pi.",
+  "scope": "The inference uses proper volumes measured independently of the entropy, the candidate energy and the area inferred here. The bounds assume V'=A in the declared proper radial coordinate, simultaneous input intervals, and independent derivative bounds. Native occupied-site counts, arrival volumes and clock exposures have no established calibration as these inputs.",
+  "estimator": "Ahat=(V_plus-V_minus)/(2h), with area error <= (e_minus+e_plus)/(2h) + B*h^2/6 for |A''|<=B. The uncertainty on the source-minus-reference area is at most the sum of the two area error bounds. A centering budget |V(center)-V_target| times sup|A'|/inf A is added per arm. Include a proper-ruler error in the volume error at either endpoint via sup A times its radial error.",
+  "bound_derivation": "The secant is the average of A on the proper shell. The odd Taylor term integrates to zero. A pointwise remainder bounded by B*t^2/2 contributes at most B*h^2/6 to the average. The triangle inequality gives the endpoint and subtraction terms for the entire simultaneous error box. An area floor converts target-volume mismatch to displacement, and the slope bound converts that displacement to area uncertainty.",
+  "required_observer_records": "On each declared rest slice register one center, the same target proper volume, and two independently calibrated enclosed proper volumes at proper offsets -h and +h. Require nested geodesic balls through the target in a regular radial chart. Measure or establish the derivative and radial-ruler bounds independently of the contrast. Source and reference may have different central proper radii at the same target volume.",
+  "calibration": {
+    "control_family": "V/(4pi)=r^3/3 + k*r^5*(r^2-4), k=0 in reference, 1/1024 in source",
+    "target_V_over_4pi": "8/3",
+    "center_r": "2",
+    "half_width": "1/8",
+    "simultaneous_absolute_endpoint_volume_error": "1/4096",
+    "per_arm_target_volume_mismatch_allowance": "1/4096",
+    "independent_local_area_floor_and_slope_ceiling": [
+      "2",
+      "8"
+    ],
+    "per_arm_area_error_from_targeting": "1/1024",
+    "panels": {
+      "reference": {
+        "volume_reads_at_minus_and_plus": [
+          "9001/4096",
+          "39301/12288"
+        ],
+        "bound_on_A_second_derivative": "2",
+        "area_estimate": "6149/1536",
+        "area_error_bound": "25/3072",
+        "known_control_area_at_target": "4"
+      },
+      "source": {
+        "volume_reads_at_minus_and_plus": [
+          "4694527087/2147483648",
+          "20748754259/6442450944"
+        ],
+        "bound_on_A_second_derivative": "9",
+        "area_estimate": "3332586499/805306368",
+        "area_error_bound": "27/1024",
+        "known_control_area_at_target": "33/8"
+      }
+    },
+    "source_minus_reference_estimate": "36246529/268435456",
+    "contrast_error_bound": "53/1536",
+    "certified_contrast_interval": [
+      "80952323/805306368",
+      "136526851/805306368"
+    ],
+    "true_control_contrast": "1/8"
+  },
+  "center_volumes_alone": {
+    "proper_radii": [
+      "1",
+      "2",
+      "3"
+    ],
+    "disjoint_window_half_width": "1/4",
+    "amplitudes": [
+      "1/64",
+      "-1/32",
+      "1/16"
+    ],
+    "volume_ratios": [
+      "1",
+      "1",
+      "1"
+    ],
+    "area_ratios": [
+      "65/64",
+      "127/128",
+      "145/144"
+    ]
+  }
+}

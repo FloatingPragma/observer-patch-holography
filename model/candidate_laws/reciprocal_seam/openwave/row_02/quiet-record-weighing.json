@@ -1,0 +1,1072 @@
+{
+  "source_sha256": "19420a657d058269cc22937d9ea07e6f2a6acf22cde24b889541b140b6b7c710",
+  "births": [
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "remote_upper_herald_probability": "1/2",
+      "central_compact_given_upper": "1/3",
+      "both_compact_and_remote_upper": "1/18"
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "remote_upper_herald_probability": "1/2",
+      "central_compact_given_upper": "1/3",
+      "both_compact_and_remote_upper": "1/18"
+    }
+  ],
+  "native_joint_admission": {
+    "issued": 1048576,
+    "both_one_neither_paired_heralds": [
+      3284,
+      109877,
+      935415
+    ]
+  },
+  "chamber_cells": [
+    1014049,
+    1014051,
+    1002002,
+    1014048
+  ],
+  "edges": 123,
+  "odd_slots_per_edge": 1,
+  "contrast_slots_per_edge": 8,
+  "seed": 95022026,
+  "per_binomial_alpha": 0.00025,
+  "runs": [
+    {
+      "schedule": "poisson",
+      "mean_tests": 8,
+      "one_click_reference": {
+        "quiet": 8328437,
+        "issued": 8388608,
+        "beta": 0.007198791395397374,
+        "beta_interval": [
+          0.007091808513492057,
+          0.007306884375314016
+        ]
+      },
+      "held_out_tags": {
+        "vacant_collar": {
+          "empty": {
+            "quiet": 131160,
+            "issued": 131160,
+            "replica_tests": 1050971,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              0.0,
+              0.0
+            ]
+          },
+          "only_left": {
+            "quiet": 96152,
+            "issued": 131213,
+            "replica_tests": 1049760,
+            "clicks": 40692,
+            "quiet_energy": 43.186649986204074,
+            "interval_given_archived_click_rates": [
+              41.70778097652862,
+              44.70555217857655
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.7326229186215919,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              41.476518876706,
+              44.93681427839917
+            ]
+          },
+          "only_right": {
+            "quiet": 95497,
+            "issued": 130599,
+            "replica_tests": 1044626,
+            "clicks": 40694,
+            "quiet_energy": 43.48462252491681,
+            "interval_given_archived_click_rates": [
+              41.99605324317846,
+              45.013540225518675
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.7328098842186809,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              41.76479114335584,
+              45.24480232534129
+            ]
+          },
+          "two_charged": {
+            "quiet": 70075,
+            "issued": 130826,
+            "replica_tests": 1050597,
+            "clicks": 81755,
+            "quiet_energy": 86.7231823631295,
+            "interval_given_archived_click_rates": [
+              84.14641011530314,
+              89.36874735218365
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.5369444221336859,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              83.81935611727113,
+              89.69580135021566
+            ]
+          },
+          "two_neutral_witnesses": {
+            "quiet": 70503,
+            "issued": 131153,
+            "replica_tests": 1046387,
+            "clicks": 81520,
+            "quiet_energy": 86.22410130051438,
+            "interval_given_archived_click_rates": [
+              83.66128192457177,
+              88.85530389624242
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.5371227613077147,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              83.33422792653975,
+              89.18235789427443
+            ]
+          },
+          "four_with_witnesses": {
+            "quiet": 37931,
+            "issued": 131481,
+            "replica_tests": 1051932,
+            "clicks": 163380,
+            "quiet_energy": 172.68088023396763,
+            "interval_given_archived_click_rates": [
+              167.9545668177988,
+              177.5347698205296
+            ],
+            "archived_meter_sum_uncertainty": 0.46252419964522573,
+            "predicted_quiet_from_archived_clicks": 0.2885163224224004,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              167.49204261815356,
+              177.99729402017482
+            ]
+          }
+        },
+        "filled_upper_collar": {
+          "empty": {
+            "quiet": 130966,
+            "issued": 130966,
+            "replica_tests": 1046846,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              0.0,
+              0.0
+            ]
+          },
+          "only_left": {
+            "quiet": 128570,
+            "issued": 131368,
+            "replica_tests": 1051176,
+            "clicks": 2827,
+            "quiet_energy": 2.9906467503897423,
+            "interval_given_archived_click_rates": [
+              2.737348919257789,
+              3.2515717738409076
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9785324460252415,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              2.506086819435176,
+              3.4828338736635205
+            ]
+          },
+          "only_right": {
+            "quiet": 128142,
+            "issued": 130909,
+            "replica_tests": 1046968,
+            "clicks": 2806,
+            "quiet_energy": 2.96763722348563,
+            "interval_given_archived_click_rates": [
+              2.7151334129594358,
+              3.227782569315573
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9785197134325114,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              2.483871313136823,
+              3.4590446691381858
+            ]
+          },
+          "two_charged": {
+            "quiet": 125417,
+            "issued": 131045,
+            "replica_tests": 1048367,
+            "clicks": 5752,
+            "quiet_energy": 6.097772258589944,
+            "interval_given_archived_click_rates": [
+              5.709265057418886,
+              6.497638469942385
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.9575422725252904,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              5.382211059386866,
+              6.824692467974405
+            ]
+          }
+        }
+      }
+    },
+    {
+      "schedule": "poisson",
+      "mean_tests": 16,
+      "one_click_reference": {
+        "quiet": 8268632,
+        "issued": 8388608,
+        "beta": 0.01440551673229293,
+        "beta_interval": [
+          0.014253700283855947,
+          0.0145584466177452
+        ]
+      },
+      "held_out_tags": {
+        "vacant_collar": {
+          "empty": {
+            "quiet": 131752,
+            "issued": 131752,
+            "replica_tests": 2108407,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              0.0,
+              0.0
+            ]
+          },
+          "only_left": {
+            "quiet": 70031,
+            "issued": 130471,
+            "replica_tests": 2087765,
+            "clicks": 81238,
+            "quiet_energy": 43.19268723563087,
+            "interval_given_archived_click_rates": [
+              42.09018864398,
+              44.31751524808452
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.5367363408896197,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              41.858926544157384,
+              44.548777347907134
+            ]
+          },
+          "only_right": {
+            "quiet": 70236,
+            "issued": 130719,
+            "replica_tests": 2090866,
+            "clicks": 81355,
+            "quiet_energy": 43.121603521102735,
+            "interval_given_archived_click_rates": [
+              42.02117301954356,
+              44.24430740300565
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.5370103264085964,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              41.789910919720946,
+              44.475569502828264
+            ]
+          },
+          "two_charged": {
+            "quiet": 37969,
+            "issued": 131312,
+            "replica_tests": 2102797,
+            "clicks": 162812,
+            "quiet_energy": 86.13409408566707,
+            "interval_given_archived_click_rates": [
+              84.14034298824468,
+              88.16936806340985
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.2883093124604779,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              83.81328899021267,
+              88.49642206144186
+            ]
+          },
+          "two_neutral_witnesses": {
+            "quiet": 37597,
+            "issued": 131127,
+            "replica_tests": 2098133,
+            "clicks": 163366,
+            "quiet_energy": 86.71969790869194,
+            "interval_given_archived_click_rates": [
+              84.7125865566486,
+              88.76865182524924
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.28850086071482434,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              84.38553255861659,
+              89.09570582328125
+            ]
+          },
+          "four_with_witnesses": {
+            "quiet": 10873,
+            "issued": 131051,
+            "replica_tests": 2098017,
+            "clicks": 326613,
+            "quiet_energy": 172.8021253704643,
+            "interval_given_archived_click_rates": [
+              168.68327929764416,
+              177.0203137088405
+            ],
+            "archived_meter_sum_uncertainty": 0.46252419964522573,
+            "predicted_quiet_from_archived_clicks": 0.08324166830414649,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              168.22075509799893,
+              177.48283790848572
+            ]
+          }
+        },
+        "filled_upper_collar": {
+          "empty": {
+            "quiet": 130878,
+            "issued": 130878,
+            "replica_tests": 2094322,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              0.0,
+              0.0
+            ]
+          },
+          "only_left": {
+            "quiet": 125546,
+            "issued": 131148,
+            "replica_tests": 2100453,
+            "clicks": 5744,
+            "quiet_energy": 3.0303828744597228,
+            "interval_given_archived_click_rates": [
+              2.8493012357589804,
+              3.215355836184327
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9575257479241421,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              2.6180391359363675,
+              3.4466179360069398
+            ]
+          },
+          "only_right": {
+            "quiet": 125676,
+            "issued": 131315,
+            "replica_tests": 2103819,
+            "clicks": 5783,
+            "quiet_energy": 3.046877888084127,
+            "interval_given_archived_click_rates": [
+              2.8653063840762063,
+              3.2323439558544753
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9575008295760443,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              2.6340442842535934,
+              3.4636060556770882
+            ]
+          },
+          "two_charged": {
+            "quiet": 120099,
+            "issued": 130947,
+            "replica_tests": 2095458,
+            "clicks": 11315,
+            "quiet_energy": 6.002995944837719,
+            "interval_given_archived_click_rates": [
+              5.728536844949234,
+              6.283216485699924
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.9168872036728977,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ],
+            "interval_including_original_meter_uncertainty": [
+              5.401482846917214,
+              6.610270483731944
+            ]
+          }
+        }
+      }
+    },
+    {
+      "schedule": "fixed",
+      "mean_tests": 8,
+      "one_click_reference": {
+        "quiet": 8328186,
+        "issued": 8388608,
+        "beta": 0.007228929557258755,
+        "beta_interval": [
+          0.007121721124565796,
+          0.007337248101117901
+        ]
+      },
+      "held_out_tags": {
+        "vacant_collar": {
+          "empty": {
+            "quiet": 131163,
+            "issued": 131163,
+            "replica_tests": 1049304,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_left": {
+            "quiet": 95145,
+            "issued": 130662,
+            "replica_tests": 1045296,
+            "clicks": 40581,
+            "quiet_energy": 43.88088027865447,
+            "interval_given_archived_click_rates": [
+              42.38500304668338,
+              45.41721012695573
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.7280863591558521,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_right": {
+            "quiet": 95669,
+            "issued": 131477,
+            "replica_tests": 1051816,
+            "clicks": 41047,
+            "quiet_energy": 43.9812854477153,
+            "interval_given_archived_click_rates": [
+              42.48539342349386,
+              45.51754706546803
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.7282796833764287,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "two_charged": {
+            "quiet": 69042,
+            "issued": 131017,
+            "replica_tests": 1048136,
+            "clicks": 80765,
+            "quiet_energy": 88.61783278291314,
+            "interval_given_archived_click_rates": [
+              85.99953118969272,
+              91.30587921022747
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.5234255453629756,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "two_neutral_witnesses": {
+            "quiet": 68683,
+            "issued": 130869,
+            "replica_tests": 1046952,
+            "clicks": 81306,
+            "quiet_energy": 89.1826517117249,
+            "interval_given_archived_click_rates": [
+              86.54965137255367,
+              91.88580399901625
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.5236140455427016,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "four_with_witnesses": {
+            "quiet": 33877,
+            "issued": 131244,
+            "replica_tests": 1049952,
+            "clicks": 162932,
+            "quiet_energy": 187.3474983213435,
+            "interval_given_archived_click_rates": [
+              182.24559522327127,
+              192.58767080449826
+            ],
+            "archived_meter_sum_uncertainty": 0.46252419964522573,
+            "predicted_quiet_from_archived_clicks": 0.25900586307665147,
+            "phase_intervals_overlap": [
+              false,
+              false
+            ]
+          }
+        },
+        "filled_upper_collar": {
+          "empty": {
+            "quiet": 131048,
+            "issued": 131048,
+            "replica_tests": 1048384,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_left": {
+            "quiet": 128375,
+            "issued": 131168,
+            "replica_tests": 1049344,
+            "clicks": 2816,
+            "quiet_energy": 2.977380800673684,
+            "interval_given_archived_click_rates": [
+              2.7251202059239708,
+              3.237244624777035
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9785035918952698,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_right": {
+            "quiet": 128179,
+            "issued": 131061,
+            "replica_tests": 1048488,
+            "clicks": 2910,
+            "quiet_energy": 3.07585500490222,
+            "interval_given_archived_click_rates": [
+              2.818690013037612,
+              3.340767202240783
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9784908250355956,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "two_charged": {
+            "quiet": 125390,
+            "issued": 131011,
+            "replica_tests": 1048088,
+            "clicks": 5744,
+            "quiet_energy": 6.06623824340387,
+            "interval_given_archived_click_rates": [
+              5.6797361724611,
+              6.464028923756616
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.9574292217675567,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          }
+        }
+      }
+    },
+    {
+      "schedule": "fixed",
+      "mean_tests": 16,
+      "one_click_reference": {
+        "quiet": 8268355,
+        "issued": 8388608,
+        "beta": 0.0144390173935713,
+        "beta_interval": [
+          0.01428702267010453,
+          0.01459212557010997
+        ]
+      },
+      "held_out_tags": {
+        "vacant_collar": {
+          "empty": {
+            "quiet": 131067,
+            "issued": 131067,
+            "replica_tests": 2097072,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_left": {
+            "quiet": 69582,
+            "issued": 131046,
+            "replica_tests": 2096736,
+            "clicks": 81427,
+            "quiet_energy": 43.84249122669234,
+            "interval_given_archived_click_rates": [
+              42.729063297518465,
+              44.97839639309945
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.5301097463888244,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_right": {
+            "quiet": 69645,
+            "issued": 131383,
+            "replica_tests": 2102128,
+            "clicks": 81868,
+            "quiet_energy": 43.957687305787324,
+            "interval_given_archived_click_rates": [
+              42.84272821236908,
+              45.09513653077676
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.5303912972188712,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "two_charged": {
+            "quiet": 35928,
+            "issued": 130696,
+            "replica_tests": 2091136,
+            "clicks": 161995,
+            "quiet_energy": 89.43524650879102,
+            "interval_given_archived_click_rates": [
+              87.36899435666167,
+              91.54468814710741
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.2739743015385284,
+            "phase_intervals_overlap": [
+              true,
+              false
+            ]
+          },
+          "two_neutral_witnesses": {
+            "quiet": 36147,
+            "issued": 131292,
+            "replica_tests": 2100672,
+            "clicks": 162901,
+            "quiet_energy": 89.32947842057982,
+            "interval_given_archived_click_rates": [
+              87.26805818786757,
+              91.43393167792588
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.27417166868959447,
+            "phase_intervals_overlap": [
+              true,
+              false
+            ]
+          },
+          "four_with_witnesses": {
+            "quiet": 8911,
+            "issued": 130948,
+            "replica_tests": 2095168,
+            "clicks": 325849,
+            "quiet_energy": 186.12858174117204,
+            "interval_given_archived_click_rates": [
+              181.6177026029199,
+              190.75188866854535
+            ],
+            "archived_meter_sum_uncertainty": 0.46252419964522573,
+            "predicted_quiet_from_archived_clicks": 0.06708403710808111,
+            "phase_intervals_overlap": [
+              false,
+              false
+            ]
+          }
+        },
+        "filled_upper_collar": {
+          "empty": {
+            "quiet": 130945,
+            "issued": 130945,
+            "replica_tests": 2095120,
+            "clicks": 0,
+            "quiet_energy": 0.0,
+            "interval_given_archived_click_rates": [
+              0.0,
+              0.0
+            ],
+            "archived_meter_sum_uncertainty": 0.0,
+            "predicted_quiet_from_archived_clicks": 1.0,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_left": {
+            "quiet": 125144,
+            "issued": 130748,
+            "replica_tests": 2091968,
+            "clicks": 5729,
+            "quiet_energy": 3.033913666518872,
+            "interval_given_archived_click_rates": [
+              2.8526998779977615,
+              3.219035064822866
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9574692793519447,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "only_right": {
+            "quiet": 125663,
+            "issued": 131272,
+            "replica_tests": 2100352,
+            "clicks": 5736,
+            "quiet_energy": 3.0242906873220665,
+            "interval_given_archived_click_rates": [
+              2.843700178203055,
+              3.2087556464817877
+            ],
+            "archived_meter_sum_uncertainty": 0.23126209982261287,
+            "predicted_quiet_from_archived_clicks": 0.9574442946788404,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          },
+          "two_charged": {
+            "quiet": 120250,
+            "issued": 131323,
+            "replica_tests": 2101168,
+            "clicks": 11519,
+            "quiet_energy": 6.100624851707532,
+            "interval_given_archived_click_rates": [
+              5.823982163125679,
+              6.383052865802961
+            ],
+            "archived_meter_sum_uncertainty": 0.3270539980320197,
+            "predicted_quiet_from_archived_clicks": 0.9166707146944294,
+            "phase_intervals_overlap": [
+              true,
+              true
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "held_out_phase_gaps": {
+    "vacant_collar": {
+      "empty": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "only_left": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 43.49265895497996,
+          "interval": [
+            40.89948044432138,
+            46.085863524078256
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 42.60651230569419,
+          "interval": [
+            41.30984406732887,
+            43.90321253350889
+          ]
+        }
+      ],
+      "only_right": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 43.007373523624906,
+          "interval": [
+            40.414504957216515,
+            45.6002608352544
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 42.5971287750312,
+          "interval": [
+            41.300889441525555,
+            43.8933980814381
+          ]
+        }
+      ],
+      "two_charged": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 86.52664178212436,
+          "interval": [
+            83.93283374330572,
+            89.12043360879944
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 85.38608574902017,
+          "interval": [
+            84.0912471942085,
+            86.68097725915503
+          ]
+        }
+      ],
+      "two_neutral_witnesses": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 86.72431013526025,
+          "interval": [
+            84.1257529531217,
+            89.3228727414152
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 85.59478096270446,
+          "interval": [
+            84.299161428305,
+            86.89042240235969
+          ]
+        }
+      ],
+      "four_with_witnesses": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 172.11578479336302,
+          "interval": [
+            169.52321299287559,
+            174.70826830744275
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 171.5644286347157,
+          "interval": [
+            170.27028435201206,
+            172.85861768956167
+          ]
+        }
+      ]
+    },
+    "filled_upper_collar": {
+      "empty": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "only_left": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 3.2622848881467643,
+          "interval": [
+            0.6703834864909544,
+            5.854321750267168
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 2.962441659588773,
+          "interval": [
+            1.666748673612969,
+            4.258104817889193
+          ]
+        }
+      ],
+      "only_right": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 3.931264619004658,
+          "interval": [
+            1.3401089159805728,
+            6.522183126603045
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 3.1398517040797174,
+          "interval": [
+            1.843967147089185,
+            4.435754647390629
+          ]
+        }
+      ],
+      "two_charged": [
+        {
+          "time": 0.0078125,
+          "frequency_minus_reference": 6.679075908818406,
+          "interval": [
+            4.08781704405645,
+            9.270246339052777
+          ]
+        },
+        {
+          "time": 0.015625,
+          "frequency_minus_reference": 6.392173081820197,
+          "interval": [
+            5.097399610027437,
+            7.68683507756586
+          ]
+        }
+      ]
+    }
+  }
+}

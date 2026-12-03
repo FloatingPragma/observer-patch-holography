@@ -8,11 +8,11 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from ...v3.thermal_probes.birth.birth import BirthInstrument, build_table, file_hash, require
-from ...v3.thermal_probes.work.work_probe import instrument, observed, trial
+from ...thermal_probes.birth.birth import BirthInstrument, build_table, file_hash, require
+from ...thermal_probes.work.work_probe import instrument, observed, trial
 
 HERE = Path(__file__).resolve().parent
-V3 = HERE.parents[1] / "v3"
+V3 = HERE.parents[1]
 BIRTH_RECEIPT = V3 / "thermal_probes/birth/results.json"
 BIRTH_SHA256 = "89ddc1577b4198b264e4ae57decb13a8a54166062017572b7c45c68a10742310"
 

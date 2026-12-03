@@ -13,7 +13,7 @@ from scipy.optimize import brentq
 from model.candidate_laws.reciprocal_seam.openwave.row_30.cross_level import (
     RUNS, central_reads, check_digest, enrolled_graph, level202_rows,
 )
-from model.candidate_laws.reciprocal_seam.v3.clocks.audit import GAP, UNIT, pulse_probabilities
+from model.candidate_laws.reciprocal_seam.clocks.audit import GAP, UNIT, pulse_probabilities
 
 HERE = Path(__file__).resolve().parent
 STOP = 16

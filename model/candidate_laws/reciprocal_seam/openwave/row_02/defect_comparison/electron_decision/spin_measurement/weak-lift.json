@@ -1,0 +1,158 @@
+{
+  "law": "Reciprocal Seam v3",
+  "fixture": 4293383343,
+  "receiver": [
+    1431127787,
+    1
+  ],
+  "registered_source_partner_receiver": [
+    1431127786,
+    1431127797,
+    1431127787
+  ],
+  "original_chart": 30,
+  "original_trial": {
+    "trial": 50,
+    "active_axis": "Z",
+    "partner_axis": "Y",
+    "raw_joint": 3,
+    "corrected_joint": 2,
+    "branch": "lower",
+    "incoming_byte": 18
+  },
+  "conditioning": "idle corrected ZZ, lower active herald",
+  "inputs_sha256": {
+    "identity.json": "9a473b13c7cb0794e4f87c874be9a399a6de3c1c3a012571a1b048b0e5567a52",
+    "chamber.json": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537",
+    "atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5"
+  },
+  "frame_definition": "Ordinary material directions in the 5\u2212\u221a5 cell Laplacian sector. The declared weak lifts rotate its algebraic conjugate 5+\u221a5 sector.",
+  "registered_chart_actions": 60,
+  "registered_signed_lifts": 120,
+  "proper_maps_preserving_fixed_lower_charge": 2,
+  "signed_lifts_preserving_fixed_lower_charge": 4,
+  "fixed_lower_probability_counts_over_proper_maps": {
+    "0": 2,
+    "1": 2,
+    "1/2": 8,
+    "1/4": 8,
+    "3/4": 8,
+    "3/8 - sqrt(5)/8": 8,
+    "5/8 - sqrt(5)/8": 8,
+    "sqrt(5)/8 + 3/8": 8,
+    "sqrt(5)/8 + 5/8": 8
+  },
+  "opposite_order_test": {
+    "material_axes": [
+      "x",
+      "y"
+    ],
+    "native_words_x": [
+      [
+        2,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "native_words_y": [
+      [
+        2,
+        2,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        6,
+        2,
+        2,
+        2
+      ]
+    ],
+    "material_chart_commutator": "+I",
+    "weak_code_commutator": "-I",
+    "ordered_fringe_reference": "XY versus YX with no intermediate charge measurement.",
+    "fixed_charge_before_each_arm": -1,
+    "fixed_charge_after_first_pulse_word": 0,
+    "fixed_charge_after_second_pulse_word": -1,
+    "exact_bright_probability": 0,
+    "material_port_permutation_only_bright_probability": 1
+  },
+  "vertex_port": 2,
+  "two_pulse_ports": [
+    2,
+    1
+  ],
+  "material_angle_degrees_per_turn": 72,
+  "weak_analyzer_angle_degrees_per_turn": 144,
+  "lift_words": [
+    [
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      6,
+      2,
+      2,
+      6
+    ]
+  ],
+  "seed": 4293383407,
+  "observations": [
+    {
+      "repeated_vertex_turns": 0,
+      "conditioned_lower_inputs_per_bank": 16384,
+      "fixed_receiver_upper_exact": "0",
+      "fixed_receiver_upper_hits": 0,
+      "co_rotated_upper_exact": "0",
+      "co_rotated_upper_hits": 0,
+      "co_rotated_detector_on_idle_stock_upper_hits": 0,
+      "spatial_spin_half_z_analyzer_upper_comparator": "0"
+    },
+    {
+      "repeated_vertex_turns": 1,
+      "conditioned_lower_inputs_per_bank": 16384,
+      "fixed_receiver_upper_exact": "sqrt(5)/8 + 5/8",
+      "fixed_receiver_upper_hits": 14863,
+      "co_rotated_upper_exact": "0",
+      "co_rotated_upper_hits": 0,
+      "co_rotated_detector_on_idle_stock_upper_hits": 14880,
+      "spatial_spin_half_z_analyzer_upper_comparator": "5/8 - sqrt(5)/8"
+    },
+    {
+      "repeated_vertex_turns": 2,
+      "conditioned_lower_inputs_per_bank": 16384,
+      "fixed_receiver_upper_exact": "5/8 - sqrt(5)/8",
+      "fixed_receiver_upper_hits": 5719,
+      "co_rotated_upper_exact": "0",
+      "co_rotated_upper_hits": 0,
+      "co_rotated_detector_on_idle_stock_upper_hits": 5678,
+      "spatial_spin_half_z_analyzer_upper_comparator": "sqrt(5)/8 + 5/8"
+    }
+  ],
+  "weak_flip_ratio_2_to_1_exact": "3/2 - sqrt(5)/2",
+  "spatial_spin_half_flip_ratio_2_to_1_exact": "sqrt(5)/2 + 3/2",
+  "fixed_analyzer_simulated_ratio": 0.3847809997981565,
+  "ratio_interval_joint_99": [
+    0.36444290080039604,
+    0.40573458394303935
+  ],
+  "scope": "Additional receiver tests on matched conditional stock replicas. The spatial comparator is a spin analyzer in the ordinary material frame. Interpreting that frame as decoded bulk space requires its own premise. The ordinary fixed charge and the co-rotated detector are separately named."
+}

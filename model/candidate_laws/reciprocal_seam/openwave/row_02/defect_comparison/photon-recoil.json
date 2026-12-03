@@ -1,0 +1,90 @@
+{
+  "construction": "Kinematic calibration of a free, initially resting elastic scatterer with one incoming and one outgoing future-null quantum and independently surveyed scattering angle.",
+  "receipt_sha256": {
+    "slice-flight-census.json": "d467b1b5c1a764e1cc0ec782562301e4735388f6c311e608b5fd5682f8473743",
+    "two-path-emission.json": "6e9922121d171ca03436ea297d2666adb962215cc8db7d2d1bff16a87965ab85",
+    "recoil.json": "16e2f04800d959ea7202bac7be21abf06c1174fbf58566fabe52d889feb91d6d"
+  },
+  "named_level_202_candidate_and_herald_offsets": [
+    [
+      1597149965,
+      1597149967
+    ],
+    [
+      1597173462,
+      1597173463
+    ]
+  ],
+  "named_station_observations": {
+    "central_trial_receiver": 1597151118,
+    "core_received_material_copies_by_enrolled_range": {
+      "one_hop": 2438101,
+      "other": 0
+    },
+    "central_writes_under_emission_trial": 0,
+    "native_photon_speed_reading": null,
+    "matched_incident_and_scattered_frequency_pair_at_tagged_stock": null
+  },
+  "control_energy_error_each_key_in_gaps": "1/200",
+  "control_angular_miss_from_backscatter_radians": "1/10",
+  "elastic_controls": [
+    {
+      "target_rest_gaps": "1",
+      "incoming_quantum_gaps": "1",
+      "outgoing_quantum_gaps": "1/3",
+      "frequency_ratio_out_to_in": "1/3",
+      "elastic_inverse_in_gaps": "1",
+      "joint_inverse_interval_in_gaps": [
+        "2257029/2320000",
+        "40397/39400"
+      ]
+    },
+    {
+      "target_rest_gaps": "1",
+      "incoming_quantum_gaps": "2",
+      "outgoing_quantum_gaps": "2/5",
+      "frequency_ratio_out_to_in": "1/5",
+      "elastic_inverse_in_gaps": "1",
+      "joint_inverse_interval_in_gaps": [
+        "1805703/1840000",
+        "10773/10600"
+      ]
+    },
+    {
+      "target_rest_gaps": "2",
+      "incoming_quantum_gaps": "1",
+      "outgoing_quantum_gaps": "1/2",
+      "frequency_ratio_out_to_in": "1/2",
+      "elastic_inverse_in_gaps": "2",
+      "joint_inverse_interval_in_gaps": [
+        "2646567/1360000",
+        "20099/9800"
+      ]
+    },
+    {
+      "target_rest_gaps": "2",
+      "incoming_quantum_gaps": "2",
+      "outgoing_quantum_gaps": "2/3",
+      "frequency_ratio_out_to_in": "1/3",
+      "elastic_inverse_in_gaps": "2",
+      "joint_inverse_interval_in_gaps": [
+        "63519603/32240000",
+        "160797/79400"
+      ]
+    }
+  ],
+  "forward_elastic_result": "outgoing frequency equals incident for either mass",
+  "inelastic_control_initial_one_final_three_halves_gaps": [
+    {
+      "incident_gaps": "1",
+      "outgoing_gaps": "1/8",
+      "incorrect_elastic_inverse": "2/7"
+    },
+    {
+      "incident_gaps": "2",
+      "outgoing_gaps": "11/40",
+      "incorrect_elastic_inverse": "44/69"
+    }
+  ],
+  "scope": "These spectra are predictions on imposed free mass shells. The archived material copies and added pulse readers do not identify an incident and an outgoing null quantum in elastic coincidence at the tagged stock. A verified energy-frequency map h\u03bd/g, a resting free carrier, the same internal energy before and after, and bounded unobserved recoil and radiation are experimental inputs. Forward scattering alone is degenerate."
+}

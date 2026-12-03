@@ -1,0 +1,151 @@
+{
+  "scope": "Reciprocal Seam v3 one-cell current and strict single-stock lower branch. Every original tag is retained.",
+  "weights_on_registered_code": {
+    "colour": "singlet",
+    "weak_isospin": 0.5,
+    "weak_third_component": -0.5,
+    "hypercharge": -0.5,
+    "Q_code": -1.0,
+    "centre_character_mod_6": 3
+  },
+  "indistinguishable_by_these_internal_weights": [
+    "electron-family left charged component",
+    "muon-family left charged component",
+    "tau-family left charged component",
+    "charged component of a conjugate scalar doublet"
+  ],
+  "sensitivity_scope": "Offsets and multiplicative losses each vary one systematic at a time. They cannot test source misassignment, a changed code or the physical calibration.",
+  "original_lower_bookings": [
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "source_partner_receiver": [
+        573049,
+        573054,
+        573051
+      ],
+      "matched_lower_charge_95": [
+        -1.0450248714631458,
+        -0.9513280040583009
+      ],
+      "accepted_colour_trials": 65304,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.003092401078146686,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.9513280040583009,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.003092401078146686
+    },
+    {
+      "board": "l13",
+      "footprint": 18110,
+      "source_partner_receiver": [
+        6036,
+        6120,
+        6039
+      ],
+      "matched_lower_charge_95": [
+        -1.0468271012682246,
+        -0.9529202605493139
+      ],
+      "accepted_colour_trials": 65473,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.0030844193607037058,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.9529202605493139,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.0030844193607037058
+    },
+    {
+      "board": "l13",
+      "footprint": 7796,
+      "source_partner_receiver": [
+        2598,
+        2604,
+        2599
+      ],
+      "matched_lower_charge_95": [
+        -1.0490014963011296,
+        -0.9550101463918292
+      ],
+      "accepted_colour_trials": 65414,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.003087201191903798,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.9550101463918292,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.003087201191903798
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "source_partner_receiver": [
+        1463828505,
+        1464008742,
+        1463828507
+      ],
+      "matched_lower_charge_95": [
+        -1.0431798432789345,
+        -0.9494432343161809
+      ],
+      "accepted_colour_trials": 65766,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.0030706784414011173,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.9494432343161809,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.0030706784414011173
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "source_partner_receiver": [
+        1430280585,
+        1430280966,
+        1430280587
+      ],
+      "matched_lower_charge_95": [
+        -1.0477083474390665,
+        -0.9537477655305837
+      ],
+      "accepted_colour_trials": 65657,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.003075775926203218,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.9537477655305837,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.003075775926203218
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "source_partner_receiver": [
+        1430275750,
+        1430275929,
+        1430275751
+      ],
+      "matched_lower_charge_95": [
+        -1.040954606621304,
+        -0.9474300366590314
+      ],
+      "accepted_colour_trials": 65511,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.003082630325559825,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.9474300366590314,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.003082630325559825
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "source_partner_receiver": [
+        1431127786,
+        1431127797,
+        1431127787
+      ],
+      "matched_lower_charge_95": [
+        -1.0450137311853291,
+        -0.951144465781758
+      ],
+      "accepted_colour_trials": 65680,
+      "dark": 0,
+      "triplet_fraction_upper_95_on_registered_meter": 0.0030746989018325464,
+      "minimum_additive_charge_offset_to_include_zero_code_units": 0.951144465781758,
+      "largest_relative_dark_gain_for_pure_triplet_at_same_95_bound": 0.0030746989018325464
+    }
+  ],
+  "inputs_sha256": {
+    "tags": "d3c6ee43757d72ab1a7a9f030c2f2de3ab60c05f4e1277df1e5f325308f0f6c7",
+    "rims": "d7d726747d9b8f91c6cda9cd9e0a98b5aba50bf251b7c0f3bfc72482eee3a97e",
+    "gauge": "9ee0de6f8d832e12d3255ec90f40b85ec96bea9fbeb9232bf34b66010f54a1e4"
+  }
+}

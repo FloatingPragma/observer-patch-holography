@@ -24,6 +24,7 @@ RER = CANDIDATE.parents[2]
 sys.path.insert(0, str(RER))
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import TABLE_HASH, build_table
 from model.experiments.mamenas_visser_formation.geometry import neighbors
+from model.candidate_laws.reciprocal_seam.coupled.geometry import pilot_geometry
 
 KERNEL_HASH = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
 DEFAULT_SEEDS = (2026120113, 2026120202, 2026120114, 2026120115)
@@ -123,7 +124,7 @@ def run(args):
     kernel_file = source / "coupled_run.cpp"
     require(digest(kernel_file) == KERNEL_HASH, "Unregistered kernel")
     pilot = json.loads((source / "pilot-audit.json").read_text())
-    fixture = json.loads((CANDIDATE / "replay/pilot.json").read_text())
+    fixture = pilot_geometry()
     result = {"release": "20261201-coupled-v2", "kernel_sha256": KERNEL_HASH, "table_sha256": TABLE_HASH,
               "geometry_method": "Native oph_model_sim.bigboard.compose, checked against registered neighbor and reciprocal-slot recursion at every level, and all three original geometry arrays at the pilot.",
               "geometry_source_sha256": {name: digest(args.simulator / "oph_model_sim" / name)

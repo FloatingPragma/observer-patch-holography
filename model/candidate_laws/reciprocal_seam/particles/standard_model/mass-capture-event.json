@@ -1,0 +1,729 @@
+{
+  "scope": "Commissioned calorimetric capture with c=hbar=1 and a supplied inertial local clock and momentum standard. Not an archived v3 capture or a Standard Model assignment.",
+  "actuator_calibration": {
+    "reference_mass_drift_time_initial_width": [
+      3.0,
+      1.0,
+      0.8
+    ],
+    "opposed_integrated_force_calibration_counts": [
+      368732026,
+      705015216
+    ],
+    "calibrated_gaussian_link_offset": [
+      -0.00023065812421135812,
+      6.859590396979254e-06,
+      0.0002443773055181009
+    ],
+    "calibrated_gaussian_link_slope": [
+      0.4029478470535436,
+      0.4031853533956249,
+      0.40342288248327307
+    ],
+    "held_reference_checks": [
+      {
+        "standard_integrated_force": 0.0,
+        "right_of_zero_counts": 536876270,
+        "impulse_interval_on_reference": [
+          -0.0011188677511625208,
+          1.40098113878509e-05,
+          0.0011469038895376682
+        ]
+      },
+      {
+        "standard_integrated_force": -0.5,
+        "right_of_zero_counts": 451110768,
+        "impulse_interval_on_reference": [
+          -0.5013792455196449,
+          -0.49994051923671007,
+          -0.4985034838365251
+        ]
+      },
+      {
+        "standard_integrated_force": 0.5,
+        "right_of_zero_counts": 622658691,
+        "impulse_interval_on_reference": [
+          0.49863266721435173,
+          0.5000697860738572,
+          0.5015085959134835
+        ]
+      },
+      {
+        "standard_integrated_force": -1.8,
+        "right_of_zero_counts": 251223414,
+        "impulse_interval_on_reference": [
+          -1.8026256838649404,
+          -1.8002678318278391,
+          -1.7979128007978935
+        ]
+      },
+      {
+        "standard_integrated_force": 1.8,
+        "right_of_zero_counts": 822481119,
+        "impulse_interval_on_reference": [
+          1.7975980392203486,
+          1.7999528267283653,
+          1.8023104349248065
+        ]
+      },
+      {
+        "standard_integrated_force": -2.4,
+        "right_of_zero_counts": 178870081,
+        "impulse_interval_on_reference": [
+          -2.403139007474596,
+          -2.400266653146484,
+          -2.397397839165595
+        ]
+      },
+      {
+        "standard_integrated_force": 2.4,
+        "right_of_zero_counts": 894861540,
+        "impulse_interval_on_reference": [
+          2.3972695634799766,
+          2.400138269971746,
+          2.4030105166555407
+        ]
+      }
+    ]
+  },
+  "one_capture": {
+    "copies_of_observer_records": [
+      {
+        "kind": "ready",
+        "local_commit": 0,
+        "tag": "capture-A",
+        "empty_catcher": {
+          "XY_bright_counts": [
+            [
+              4128958,
+              2616138
+            ],
+            [
+              3936979,
+              3101757
+            ],
+            [
+              3230439,
+              3862525
+            ],
+            [
+              1222964,
+              4004364
+            ],
+            [
+              726791,
+              510815
+            ],
+            [
+              1791303,
+              4172199
+            ],
+            [
+              88881,
+              1492705
+            ],
+            [
+              3847472,
+              3253528
+            ],
+            [
+              2918382,
+              4026663
+            ],
+            [
+              643137,
+              3609809
+            ],
+            [
+              2013712,
+              1728
+            ],
+            [
+              6642,
+              2263785
+            ],
+            [
+              4167727,
+              1764361
+            ],
+            [
+              4088619,
+              1439802
+            ],
+            [
+              3783302,
+              850829
+            ],
+            [
+              2711913,
+              91877
+            ],
+            [
+              359758,
+              924137
+            ],
+            [
+              2879115,
+              4042560
+            ]
+          ],
+          "phase_energy_interval": [
+            3.999999515478416,
+            3.999999998073747,
+            4.000000480669079
+          ]
+        }
+      },
+      {
+        "kind": "capture",
+        "local_commit": 1,
+        "tag": "capture-A",
+        "hits": 1,
+        "unaccounted_channel_flag": false
+      },
+      {
+        "kind": "recoil",
+        "local_commit": 2,
+        "tag": "capture-A",
+        "reference_pointer": {
+          "right_of_zero_counts": 697031531,
+          "impulse_interval_on_reference": [
+            0.9483271063327614,
+            0.9500593320093637,
+            0.9517935989653609
+          ]
+        }
+      },
+      {
+        "kind": "energy",
+        "local_commit": 3,
+        "tag": "capture-A",
+        "loaded_catcher": {
+          "XY_bright_counts": [
+            [
+              4070439,
+              2807626
+            ],
+            [
+              3714146,
+              3435690
+            ],
+            [
+              2488192,
+              4157187
+            ],
+            [
+              147037,
+              2868073
+            ],
+            [
+              3626321,
+              660808
+            ],
+            [
+              2228382,
+              4126
+            ],
+            [
+              16312,
+              1835223
+            ],
+            [
+              4128775,
+              2618002
+            ],
+            [
+              3937028,
+              3105326
+            ],
+            [
+              3226759,
+              3863588
+            ],
+            [
+              1216023,
+              3999920
+            ],
+            [
+              738326,
+              498280
+            ],
+            [
+              1757267,
+              4166018
+            ],
+            [
+              110509,
+              1425415
+            ],
+            [
+              3761881,
+              3370538
+            ],
+            [
+              2648841,
+              4120995
+            ],
+            [
+              288139,
+              3156440
+            ],
+            [
+              3121644,
+              266610
+            ]
+          ],
+          "phase_energy_interval": [
+            5.529103804160524,
+            5.529104286755856,
+            5.529104769351187
+          ]
+        },
+        "brake_energy_store": {
+          "XY_bright_counts": [
+            [
+              4194273,
+              2108362
+            ],
+            [
+              4194196,
+              2118527
+            ],
+            [
+              4193861,
+              2139741
+            ],
+            [
+              4192596,
+              2182326
+            ],
+            [
+              4187408,
+              2267161
+            ],
+            [
+              4166807,
+              2435084
+            ],
+            [
+              4084931,
+              2763626
+            ],
+            [
+              3770440,
+              3364669
+            ],
+            [
+              2665896,
+              4115063
+            ],
+            [
+              308039,
+              3192267
+            ],
+            [
+              3052675,
+              230160
+            ],
+            [
+              870055,
+              396674
+            ],
+            [
+              1437491,
+              4087778
+            ],
+            [
+              416344,
+              842282
+            ],
+            [
+              2691763,
+              4107947
+            ],
+            [
+              338001,
+              3237926
+            ],
+            [
+              2953335,
+              181690
+            ],
+            [
+              697618,
+              536401
+            ]
+          ],
+          "phase_energy_interval": [
+            0.08101951914842445,
+            0.08102000174375572,
+            0.08102048433908698
+          ]
+        }
+      }
+    ],
+    "observer_mass_comparison": {
+      "status": "mass resolved on commissioned bench",
+      "internal_energy_rise": [
+        1.5291033234914453,
+        1.5291042886821087,
+        1.5291052538727716
+      ],
+      "brake_energy_predicted_from_independent_recoil": [
+        0.08073692637138581,
+        0.08132398097438605
+      ],
+      "incident_energy": [
+        1.6101228426398697,
+        1.6101242904258644,
+        1.6101257382118586
+      ],
+      "signed_recoil": [
+        0.9483271063327614,
+        0.9500593320093637,
+        0.9517935989653609
+      ],
+      "mass_interval_at_c_equals_one": [
+        1.298685686900129,
+        1.2999567286188087,
+        1.3012227296842052
+      ]
+    },
+    "reorderings_with_one_duplicate_checked": 24,
+    "negative_controls": [
+      "missing recoil",
+      "unaccounted output",
+      "different tag"
+    ]
+  },
+  "held_repeat_with_opposite_incident_momentum": {
+    "copies_of_observer_records": [
+      {
+        "kind": "ready",
+        "local_commit": 0,
+        "tag": "withheld-capture-B",
+        "empty_catcher": {
+          "XY_bright_counts": [
+            [
+              4128707,
+              2616506
+            ],
+            [
+              3937733,
+              3102252
+            ],
+            [
+              3231191,
+              3862433
+            ],
+            [
+              1225362,
+              4003717
+            ],
+            [
+              726046,
+              509774
+            ],
+            [
+              1790737,
+              4172110
+            ],
+            [
+              88642,
+              1494756
+            ],
+            [
+              3846952,
+              3253117
+            ],
+            [
+              2919591,
+              4026998
+            ],
+            [
+              645009,
+              3608499
+            ],
+            [
+              2014111,
+              1737
+            ],
+            [
+              6543,
+              2264187
+            ],
+            [
+              4167749,
+              1764403
+            ],
+            [
+              4088691,
+              1438657
+            ],
+            [
+              3783072,
+              850525
+            ],
+            [
+              2709023,
+              92077
+            ],
+            [
+              359616,
+              922494
+            ],
+            [
+              2879428,
+              4042509
+            ]
+          ],
+          "phase_energy_interval": [
+            3.999999497463332,
+            3.9999999800586634,
+            4.000000462653995
+          ]
+        }
+      },
+      {
+        "kind": "capture",
+        "local_commit": 1,
+        "tag": "withheld-capture-B",
+        "hits": 1,
+        "unaccounted_channel_flag": false
+      },
+      {
+        "kind": "recoil",
+        "local_commit": 2,
+        "tag": "withheld-capture-B",
+        "reference_pointer": {
+          "right_of_zero_counts": 285608859,
+          "impulse_interval_on_reference": [
+            -1.5522724869861502,
+            -1.550108674547774,
+            -1.5479474324103122
+          ]
+        }
+      },
+      {
+        "kind": "energy",
+        "local_commit": 3,
+        "tag": "withheld-capture-B",
+        "loaded_catcher": {
+          "XY_bright_counts": [
+            [
+              4057114,
+              2842254
+            ],
+            [
+              3663027,
+              3491073
+            ],
+            [
+              2338226,
+              4180277
+            ],
+            [
+              56130,
+              2579142
+            ],
+            [
+              3973460,
+              1161226
+            ],
+            [
+              3357595,
+              420050
+            ],
+            [
+              1514132,
+              82447
+            ],
+            [
+              323553,
+              3215430
+            ],
+            [
+              3000970,
+              204212
+            ],
+            [
+              778686,
+              467056
+            ],
+            [
+              1661654,
+              4148165
+            ],
+            [
+              181913,
+              1243336
+            ],
+            [
+              3499034,
+              3658452
+            ],
+            [
+              1873158,
+              4182234
+            ],
+            [
+              47846,
+              1647735
+            ],
+            [
+              4004478,
+              2970062
+            ],
+            [
+              3470984,
+              3683690
+            ],
+            [
+              1794970,
+              4172357
+            ]
+          ],
+          "phase_energy_interval": [
+            5.820132025509354,
+            5.8201325081046855,
+            5.820132990700017
+          ]
+        },
+        "brake_energy_store": {
+          "XY_bright_counts": [
+            [
+              4194115,
+              2122509
+            ],
+            [
+              4193636,
+              2150237
+            ],
+            [
+              4191657,
+              2202575
+            ],
+            [
+              4183475,
+              2308164
+            ],
+            [
+              4150982,
+              2518600
+            ],
+            [
+              4023753,
+              2925188
+            ],
+            [
+              3541076,
+              3619123
+            ],
+            [
+              1990578,
+              4191413
+            ],
+            [
+              11421,
+              1878906
+            ],
+            [
+              4149062,
+              2531967
+            ],
+            [
+              4014594,
+              2946283
+            ],
+            [
+              3508043,
+              3649081
+            ],
+            [
+              1896518,
+              4184677
+            ],
+            [
+              38457,
+              1697887
+            ],
+            [
+              4041756,
+              2882456
+            ],
+            [
+              3605262,
+              3553446
+            ],
+            [
+              2169533,
+              4192963
+            ],
+            [
+              5318,
+              2245560
+            ]
+          ],
+          "phase_energy_interval": [
+            0.20285983064540258,
+            0.20286031324073384,
+            0.2028607958360651
+          ]
+        }
+      }
+    ],
+    "observer_mass_comparison": {
+      "status": "mass resolved on commissioned bench",
+      "internal_energy_rise": [
+        1.8201315628553587,
+        1.820132528046022,
+        1.820133493236685
+      ],
+      "brake_energy_predicted_from_independent_recoil": [
+        0.2023323917609235,
+        0.2034455383818742
+      ],
+      "incident_energy": [
+        2.022991393500761,
+        2.022992841286756,
+        2.0229942890727504
+      ],
+      "signed_recoil": [
+        -1.5522724869861502,
+        -1.550108674547774,
+        -1.5479474324103122
+      ],
+      "mass_interval_at_c_equals_one": [
+        1.2972834325327611,
+        1.2998704293079395,
+        1.3024456380652842
+      ]
+    },
+    "reorderings_with_one_duplicate_checked": 24,
+    "negative_controls": [
+      "missing recoil",
+      "unaccounted output",
+      "different tag"
+    ]
+  },
+  "held_incident_energy_prediction_from_first_mass_and_new_recoil": [
+    2.020575602857992,
+    2.0255198014586235
+  ],
+  "generation_rest_mass_disclosed_after_reconstruction": 1.3,
+  "nearest_level13_comparison": {
+    "raw_input_sha256": "245f049b1e247f4553693f8cd7d9a47b5d07b9437c9fa250383950697e80c95e",
+    "matched_colour_referenced_guide_energy": [
+      17.49999914012712,
+      17.500000105317785,
+      17.50000107050845
+    ],
+    "guide_stopping_actuator_recoil": [
+      2.0921328415593514,
+      2.0947301785196606,
+      2.0973306642659058
+    ],
+    "status": "mass not identified",
+    "missing": "A closed capture in an inertial chart with all energy accounted for and the recipient's physical recoil in that chart. The guide impulse is not that measurement."
+  }
+}

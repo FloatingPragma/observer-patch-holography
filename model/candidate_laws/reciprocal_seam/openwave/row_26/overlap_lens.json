@@ -1,0 +1,662 @@
+{
+  "construction": "Each observer compares its named initial sharp readings through its own journal version. Common versions count receipts and make no proper-time synchronization assumption. The four deterministic native preparations and their registered portfolio weights give the conditional probabilities.",
+  "lenses": "A lens consists of the origin identities present in both prefixes. Each verified common-origin prediction concerns its sharp load value. Mutual information concerns the two specified seam bits.",
+  "physical_scope": "The Euclidean lens test applies if a receipt step defines a proper ball radius, adjacent centers are that radius apart, and a common nonnegative additive weight per named origin measures volumes of both balls and intersections. The count-based inversion also tests freely assigned separations when origins have equal weights. Arrival-based separations and lens memberships agree across these preparations. The test does not determine a proper distance, curvature, gravitational stress or mass.",
+  "full_spheres": [
+    {
+      "level": 1,
+      "seed": 2026120113,
+      "archives_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+      "native_journal_sha256_by_word_00_01_10_11": [
+        "ebf91452e2ceb30ac4f75bf7a30d1df610b4e15866479d1e20ef600d439799ae",
+        "dd506abae3045451ddde32cb737a8dfc61139fbb02b88eab6e96aadfe9b5a639",
+        "18e487eccde636d4eabb81c22325b23750846baf176dfbeb04a64d74d3cf4b30",
+        "a48fbd040d10c085f4e7c6271dd54a55330e4bf5d31c2e3dd809511e5481d257"
+      ],
+      "entropy_seams": [
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          25
+        ]
+      ],
+      "unchanged_one_origin_sharp_distributions_across_all_four_portfolios": 80,
+      "unchanged_reachable_receiver_origin_pairs_per_arm": 6400,
+      "unit_ball_lenses": {
+        "number_of_three_peer_centers_with_only_two_origins_per_lens": 53,
+        "entropy_observer": {
+          "center": 13,
+          "own_origins": [
+            10,
+            13,
+            15,
+            33
+          ],
+          "shared_origins_by_partner": {
+            "10": [
+              10,
+              13
+            ],
+            "15": [
+              13,
+              15
+            ],
+            "33": [
+              13,
+              33
+            ]
+          }
+        },
+        "equal_origin_weight_fraction": "1/2",
+        "arbitrary_nonnegative_additive_weights_mean_fraction_lower_bound": "1/3",
+        "Euclidean_congruent_three_balls_at_separation_equal_to_radius": "5/16",
+        "equal_origin_weight_free_separation_test": {
+          "separations_in_radius_units_for_half_and_quarter_overlap": [
+            0.694592711,
+            1.115749397
+          ],
+          "two_step_four_origin_ball_pairs_by_intersection_size": {
+            "1": 99
+          },
+          "held_zero_overlap_pair_minimum_separation_in_radius_units": 2,
+          "sum_of_two_inferred_separations_strict_upper_bound_exact": "73/40",
+          "number_of_distinct_endpoint_pairs_and_intermediates_failing_triangle": 235,
+          "named_witness": {
+            "centers": [
+              9,
+              10,
+              13
+            ],
+            "origin_sets": [
+              [
+                6,
+                9,
+                11,
+                37
+              ],
+              [
+                10,
+                11,
+                13,
+                36
+              ],
+              [
+                10,
+                13,
+                15,
+                33
+              ]
+            ],
+            "intersection_sizes_in_ik_kj_ij_order": [
+              1,
+              2,
+              0
+            ]
+          }
+        }
+      },
+      "opposite_seam_comparison": {
+        "all_joint_journal_versions_checked": [
+          1,
+          13
+        ],
+        "pair_version_counts": {
+          "intersecting": 200,
+          "disjoint": 31
+        },
+        "pair_version_counts_involving_entropy_observer": {
+          "intersecting": 13
+        },
+        "witnesses": {
+          "first_other_intersecting": {
+            "observers": [
+              0,
+              1
+            ],
+            "journal_version": 1,
+            "separation_by_reciprocal_first_arrival": 2,
+            "own_origin_counts": [
+              4,
+              4
+            ],
+            "shared_origin_ids": [
+              3
+            ],
+            "shared_load_predictions_checked_across_four_arms": 4,
+            "pair_readings": [
+              {
+                "setting": "1/2",
+                "pair_counts": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "1/2",
+                  "1/2"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.0
+              },
+              {
+                "setting": "5/8",
+                "pair_counts": [
+                  5,
+                  3,
+                  3,
+                  5
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "5/8",
+                  "5/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.031583942402
+              },
+              {
+                "setting": "3/4",
+                "pair_counts": [
+                  6,
+                  2,
+                  2,
+                  6
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "3/4",
+                  "3/4"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.130812035941
+              },
+              {
+                "setting": "7/8",
+                "pair_counts": [
+                  7,
+                  1,
+                  1,
+                  7
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "7/8",
+                  "7/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.316377019304
+              }
+            ]
+          },
+          "first_other_disjoint": {
+            "observers": [
+              0,
+              25
+            ],
+            "journal_version": 1,
+            "separation_by_reciprocal_first_arrival": 3,
+            "own_origin_counts": [
+              4,
+              4
+            ],
+            "shared_origin_ids": [],
+            "shared_load_predictions_checked_across_four_arms": 0,
+            "pair_readings": [
+              {
+                "setting": "1/2",
+                "pair_counts": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "1/2",
+                  "1/2"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.0
+              },
+              {
+                "setting": "5/8",
+                "pair_counts": [
+                  5,
+                  3,
+                  3,
+                  5
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "5/8",
+                  "5/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.031583942402
+              },
+              {
+                "setting": "3/4",
+                "pair_counts": [
+                  6,
+                  2,
+                  2,
+                  6
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "3/4",
+                  "3/4"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.130812035941
+              },
+              {
+                "setting": "7/8",
+                "pair_counts": [
+                  7,
+                  1,
+                  1,
+                  7
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "7/8",
+                  "7/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.316377019304
+              }
+            ]
+          },
+          "entropy_observer_intersecting": {
+            "observers": [
+              13,
+              14
+            ],
+            "journal_version": 6,
+            "separation_by_reciprocal_first_arrival": 2,
+            "own_origin_counts": [
+              46,
+              40
+            ],
+            "shared_origin_ids": [
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              17,
+              19,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              50,
+              53,
+              55,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75
+            ],
+            "shared_load_predictions_checked_across_four_arms": 136,
+            "pair_readings": [
+              {
+                "setting": "1/2",
+                "pair_counts": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "1/2",
+                  "1/2"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.0
+              },
+              {
+                "setting": "5/8",
+                "pair_counts": [
+                  5,
+                  3,
+                  3,
+                  5
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "5/8",
+                  "5/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.031583942402
+              },
+              {
+                "setting": "3/4",
+                "pair_counts": [
+                  6,
+                  2,
+                  2,
+                  6
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "3/4",
+                  "3/4"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.130812035941
+              },
+              {
+                "setting": "7/8",
+                "pair_counts": [
+                  7,
+                  1,
+                  1,
+                  7
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "7/8",
+                  "7/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.316377019304
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "seed": 2026120113,
+      "archives_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+      "native_journal_sha256_by_word_00_01_10_11": [
+        "c4714c6c82b20a0be33585127ad4cd19abb5186e556692c889538002083b0961",
+        "0f451d9aa57dda4208f153cb522353695bb59b1cbd74736be667e293413cb1be",
+        "7c87bf44d4f4476180460c3bf60f9c591187def77de69f224525653b260a432a",
+        "c3b7e728cc5883bf81f4e7f3051311a139797e18e008a166fd31e79607264e81"
+      ],
+      "entropy_seams": [
+        [
+          0,
+          64
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "unchanged_one_origin_sharp_distributions_across_all_four_portfolios": 320,
+      "unchanged_reachable_receiver_origin_pairs_per_arm": 100498,
+      "unit_ball_lenses": {
+        "number_of_three_peer_centers_with_only_two_origins_per_lens": 205,
+        "entropy_observer": {
+          "center": 13,
+          "own_origins": [
+            5,
+            10,
+            13,
+            15
+          ],
+          "shared_origins_by_partner": {
+            "5": [
+              5,
+              13
+            ],
+            "10": [
+              10,
+              13
+            ],
+            "15": [
+              13,
+              15
+            ]
+          }
+        },
+        "equal_origin_weight_fraction": "1/2",
+        "arbitrary_nonnegative_additive_weights_mean_fraction_lower_bound": "1/3",
+        "Euclidean_congruent_three_balls_at_separation_equal_to_radius": "5/16",
+        "equal_origin_weight_free_separation_test": {
+          "separations_in_radius_units_for_half_and_quarter_overlap": [
+            0.694592711,
+            1.115749397
+          ],
+          "two_step_four_origin_ball_pairs_by_intersection_size": {
+            "1": 386
+          },
+          "held_zero_overlap_pair_minimum_separation_in_radius_units": 2,
+          "sum_of_two_inferred_separations_strict_upper_bound_exact": "73/40",
+          "number_of_distinct_endpoint_pairs_and_intermediates_failing_triangle": 1112,
+          "named_witness": {
+            "centers": [
+              4,
+              5,
+              13
+            ],
+            "origin_sets": [
+              [
+                4,
+                7,
+                72,
+                100
+              ],
+              [
+                5,
+                7,
+                13,
+                102
+              ],
+              [
+                5,
+                10,
+                13,
+                15
+              ]
+            ],
+            "intersection_sizes_in_ik_kj_ij_order": [
+              1,
+              2,
+              0
+            ]
+          }
+        }
+      },
+      "opposite_seam_comparison": {
+        "all_joint_journal_versions_checked": [
+          1,
+          28
+        ],
+        "pair_version_counts": {
+          "intersecting": 3,
+          "disjoint": 5
+        },
+        "pair_version_counts_involving_entropy_observer": {},
+        "witnesses": {
+          "first_other_intersecting": {
+            "observers": [
+              0,
+              1
+            ],
+            "journal_version": 1,
+            "separation_by_reciprocal_first_arrival": 2,
+            "own_origin_counts": [
+              4,
+              4
+            ],
+            "shared_origin_ids": [
+              3
+            ],
+            "shared_load_predictions_checked_across_four_arms": 4,
+            "pair_readings": [
+              {
+                "setting": "1/2",
+                "pair_counts": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "1/2",
+                  "1/2"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.0
+              },
+              {
+                "setting": "5/8",
+                "pair_counts": [
+                  5,
+                  3,
+                  3,
+                  5
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "5/8",
+                  "5/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.031583942402
+              },
+              {
+                "setting": "3/4",
+                "pair_counts": [
+                  6,
+                  2,
+                  2,
+                  6
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "3/4",
+                  "3/4"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.130812035941
+              },
+              {
+                "setting": "7/8",
+                "pair_counts": [
+                  7,
+                  1,
+                  1,
+                  7
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "7/8",
+                  "7/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.316377019304
+              }
+            ]
+          },
+          "first_other_disjoint": {
+            "observers": [
+              0,
+              12
+            ],
+            "journal_version": 1,
+            "separation_by_reciprocal_first_arrival": 3,
+            "own_origin_counts": [
+              4,
+              2
+            ],
+            "shared_origin_ids": [],
+            "shared_load_predictions_checked_across_four_arms": 0,
+            "pair_readings": [
+              {
+                "setting": "1/2",
+                "pair_counts": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "1/2",
+                  "1/2"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.0
+              },
+              {
+                "setting": "5/8",
+                "pair_counts": [
+                  5,
+                  3,
+                  3,
+                  5
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "5/8",
+                  "5/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.031583942402
+              },
+              {
+                "setting": "3/4",
+                "pair_counts": [
+                  6,
+                  2,
+                  2,
+                  6
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "3/4",
+                  "3/4"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.130812035941
+              },
+              {
+                "setting": "7/8",
+                "pair_counts": [
+                  7,
+                  1,
+                  1,
+                  7
+                ],
+                "conditional_second_equals_first_given_first_zero_or_one": [
+                  "7/8",
+                  "7/8"
+                ],
+                "two_measured_bits_mutual_information_nats": 0.316377019304
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "independent_sharp_source_contrast": {
+    "full_source_switches": 80,
+    "source_receiver_pairs_reporting_the_two_unit_contrast": 6400,
+    "pairs_with_a_distinct_receiving_observer": 6320,
+    "source_receiver_pair_version_panels": 549,
+    "panels_with_at_least_one_external_common_origin": 328,
+    "such_origin_visits_in_low_arms": 492,
+    "changed_aperture_identity_or_slots": 0,
+    "changed_apertures_with_alternate_native_seed_at_same_named_stations": 281,
+    "scope": "Equal first-receipt versions and the two reported ingress slots for external origins, at two distinct observers one enrolled step from the source. All three names are excluded as origins. An alternate enrollment is an instrument-sensitivity control.",
+    "native_source_observations_sha256": "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d",
+    "witness": {
+      "switched_source": 13,
+      "receiver_pair": [
+        10,
+        15
+      ],
+      "receiver_version": 2,
+      "origin_and_two_ingress_slots_in_low_and_high_arms": [
+        [
+          [
+            33,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            33,
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  }
+}

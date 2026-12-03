@@ -1,0 +1,130 @@
+{
+  "board": "l202",
+  "footprints": 528330,
+  "marked_seams": 576998,
+  "site_work_gaps_total": 576998,
+  "bond_work_half_gaps_total": 725631,
+  "stroke_count_by_bond_half_gaps": {
+    "1": 443614,
+    "2": 118932,
+    "3": 13676,
+    "4": 755,
+    "5": 21
+  },
+  "footprint_count_by_total_bond_half_gaps": {
+    "1": 377058,
+    "2": 116618,
+    "3": 26079,
+    "4": 6500,
+    "5": 1545,
+    "6": 382,
+    "7": 109,
+    "8": 32,
+    "9": 6,
+    "10": 1
+  },
+  "signed_Z_receipts_per_footprint_histogram": {
+    "0": 503711,
+    "1": 24538,
+    "2": 81
+  },
+  "footprints_with_both_observed_Z_signs_by_shape": {
+    "branched_component": 1,
+    "extended_balanced_path": 22,
+    "path_with_internal_face_sum": 20,
+    "single_seam_dipole": 0
+  },
+  "footprints_with_nonzero_ordered_load_entropy_change": 22537,
+  "endpoint_load_entropy_change_per_footprint_nats": -0.6931471805599453,
+  "matched_vacuum_regional_entropy_coverage": 0,
+  "sha256_of_per_footprint_csv_gz": "73b633790c2f075e940d153d04147cd1eccaec07aeb1fe78e396ff058ea14d63",
+  "level": 202,
+  "reporting_core_owners": 13504501,
+  "core_radius_hops": 3000,
+  "halo_rings": 96,
+  "buffered_owners": 14382469,
+  "boundary_truncated_excluded": 555,
+  "catalogue_hash": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+  "verified_inputs_sha256": {
+    "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+    "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "l202-receipts.csv.gz": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+    "level202-central.json": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+    "signed-seam-census.json": "9e04d93822092928ffdc2425143bc44889a11be06a681cb86d61775ae27a18ab"
+  },
+  "scalar_reversible_weight_controls": {
+    "1": {
+      "seam_row_zero_based": 0,
+      "native_rank": 39,
+      "observed_half_gaps": {
+        "site": 2,
+        "bond": 1
+      }
+    },
+    "2": {
+      "seam_row_zero_based": 1,
+      "native_rank": 7,
+      "observed_half_gaps": {
+        "site": 2,
+        "bond": 2
+      }
+    },
+    "3": {
+      "seam_row_zero_based": 9,
+      "native_rank": 11,
+      "observed_half_gaps": {
+        "site": 2,
+        "bond": 3
+      }
+    },
+    "4": {
+      "seam_row_zero_based": 1228,
+      "native_rank": 13,
+      "observed_half_gaps": {
+        "site": 2,
+        "bond": 4
+      }
+    },
+    "5": {
+      "seam_row_zero_based": 344,
+      "native_rank": 1,
+      "observed_half_gaps": {
+        "site": 2,
+        "bond": 5
+      }
+    }
+  },
+  "receipt_work_by_sign": {
+    "all_linked_third_receipts": 74020,
+    "active_Z_receipts": 24700,
+    "lower_upper_counts_by_repair_gain_half_gaps": {
+      "1": [
+        8780,
+        8795
+      ],
+      "2": [
+        3071,
+        3119
+      ],
+      "3": [
+        435,
+        449
+      ],
+      "4": [
+        22,
+        26
+      ],
+      "5": [
+        3,
+        0
+      ]
+    },
+    "site_work_gaps_per_delivered_formation": 1
+  },
+  "scope": "Complete published shape components on the radius-3000 core of the archived slice. Site and bond weights are separate added reversible apparatus assignments. Each stroke is assayed independently against its own pre-service external stocks. The CSV aggregates these strokes within each footprint. The load entropy draws sample archived site or seam records. Rest-energy and matched regional vacuum entropy have no measured value on this archive."
+}

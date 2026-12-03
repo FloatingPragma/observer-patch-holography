@@ -1,0 +1,588 @@
+{
+  "level": 13,
+  "law": "Reciprocal Seam v3",
+  "archive_seed": 2026120113,
+  "source_reader": 1014049,
+  "switched_source_sites": [
+    1002002,
+    1002014,
+    1014048,
+    1014240
+  ],
+  "withheld_gates": {
+    "quiet": [
+      1002012,
+      1002001
+    ],
+    "active": [
+      1014160,
+      1014163
+    ]
+  },
+  "withheld_gate_same_station_range_comparison": {
+    "quiet": {
+      "version_zero": {
+        "archived_only_ranges": 16,
+        "withheld_only_ranges": 0,
+        "shared_ranges": 444,
+        "changed_shared_ranges": 1,
+        "changed_shared_range_examples": [
+          {
+            "stations": [
+              1002015,
+              1002179
+            ],
+            "archived_half_return": 4.0,
+            "withheld_half_return": 6.0
+          }
+        ],
+        "same_vertices_fit_at_both_gate_settings": 10,
+        "same_vertices_changed_optical_volume": 0,
+        "smallest_fractional_nonzero_volume_change": null,
+        "anywhere_same_vertices_fit": 202,
+        "anywhere_same_vertices_changed_volume": 0,
+        "anywhere_same_vertices_changed_area": 0,
+        "anywhere_changed_examples": []
+      },
+      "source_arrival": {
+        "archived_only_ranges": 2,
+        "withheld_only_ranges": 0,
+        "shared_ranges": 223,
+        "changed_shared_ranges": 0,
+        "changed_shared_range_examples": [],
+        "same_vertices_fit_at_both_gate_settings": 10,
+        "same_vertices_changed_optical_volume": 0,
+        "smallest_fractional_nonzero_volume_change": null,
+        "anywhere_same_vertices_fit": 43,
+        "anywhere_same_vertices_changed_volume": 0,
+        "anywhere_same_vertices_changed_area": 0,
+        "anywhere_changed_examples": []
+      }
+    },
+    "active": {
+      "version_zero": {
+        "archived_only_ranges": 10,
+        "withheld_only_ranges": 6,
+        "shared_ranges": 450,
+        "changed_shared_ranges": 0,
+        "changed_shared_range_examples": [],
+        "same_vertices_fit_at_both_gate_settings": 10,
+        "same_vertices_changed_optical_volume": 0,
+        "smallest_fractional_nonzero_volume_change": null,
+        "anywhere_same_vertices_fit": 202,
+        "anywhere_same_vertices_changed_volume": 0,
+        "anywhere_same_vertices_changed_area": 0,
+        "anywhere_changed_examples": []
+      },
+      "source_arrival": {
+        "archived_only_ranges": 2,
+        "withheld_only_ranges": 2,
+        "shared_ranges": 223,
+        "changed_shared_ranges": 0,
+        "changed_shared_range_examples": [],
+        "same_vertices_fit_at_both_gate_settings": 10,
+        "same_vertices_changed_optical_volume": 0,
+        "smallest_fractional_nonzero_volume_change": null,
+        "anywhere_same_vertices_fit": 43,
+        "anywhere_same_vertices_changed_volume": 0,
+        "anywhere_same_vertices_changed_area": 0,
+        "anywhere_changed_examples": []
+      }
+    }
+  },
+  "source_link_bookings": [
+    {
+      "endpoints": [
+        1002002,
+        1002014
+      ],
+      "left_slot": 2,
+      "reciprocal_enrollment": true
+    },
+    {
+      "endpoints": [
+        1014048,
+        1014240
+      ],
+      "left_slot": 2,
+      "reciprocal_enrollment": true
+    }
+  ],
+  "journal_source_words": [
+    {
+      "source_loads": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "center_arrival_versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "withheld_gate_arrival_versions": {
+        "quiet": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "active": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "source_loads": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "center_arrival_versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "withheld_gate_arrival_versions": {
+        "quiet": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "active": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "source_loads": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "center_arrival_versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "withheld_gate_arrival_versions": {
+        "quiet": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "active": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "source_loads": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "center_arrival_versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "withheld_gate_arrival_versions": {
+        "quiet": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "active": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+  "shard_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+  "scheduled_kernel_sha256": "86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835",
+  "candidate_distance_cap": 5,
+  "journal_version_cap": 12,
+  "halo_radius": 30,
+  "halo_stations": 1396,
+  "control_radius": 31,
+  "control_stations": 1489,
+  "anchors": [
+    1002000,
+    1002002,
+    1002009,
+    1002014,
+    1002015,
+    1014048,
+    1014049,
+    1014050,
+    1014051,
+    1014054,
+    1014055,
+    1014060,
+    1014061,
+    1014062,
+    1014063,
+    1014240,
+    1014241
+  ],
+  "candidate_stations": [
+    1002000,
+    1002001,
+    1002002,
+    1002003,
+    1002005,
+    1002006,
+    1002008,
+    1002009,
+    1002010,
+    1002011,
+    1002012,
+    1002013,
+    1002014,
+    1002015,
+    1002080,
+    1002176,
+    1002179,
+    1014048,
+    1014049,
+    1014050,
+    1014051,
+    1014052,
+    1014053,
+    1014054,
+    1014055,
+    1014057,
+    1014058,
+    1014059,
+    1014060,
+    1014061,
+    1014062,
+    1014063,
+    1014069,
+    1014072,
+    1014074,
+    1014160,
+    1014163,
+    1014240,
+    1014241,
+    1014242,
+    1014243,
+    1014246,
+    1014252,
+    1014255
+  ],
+  "archived_booked_hands_on_candidates": [
+    1002000,
+    1002013,
+    1014048,
+    1014052,
+    1014058,
+    1014069,
+    1014242
+  ],
+  "native_terminal_hand_readings": [
+    {
+      "owner": 1002000,
+      "enrolled_receiver": 1002003,
+      "remote_code_receipt": 11,
+      "outbound_commanded_exposure": 98,
+      "return_commanded_exposure": 182,
+      "four_local_hand_click_bits": 0
+    },
+    {
+      "owner": 1002013,
+      "enrolled_receiver": 1002015,
+      "remote_code_receipt": 9,
+      "outbound_commanded_exposure": 98,
+      "return_commanded_exposure": 182,
+      "four_local_hand_click_bits": 2
+    },
+    {
+      "owner": 1014048,
+      "enrolled_receiver": 1014051,
+      "remote_code_receipt": 16,
+      "outbound_commanded_exposure": 98,
+      "return_commanded_exposure": 182,
+      "four_local_hand_click_bits": 4
+    },
+    {
+      "owner": 1014052,
+      "enrolled_receiver": 1014055,
+      "remote_code_receipt": 9,
+      "outbound_commanded_exposure": 97,
+      "return_commanded_exposure": 181,
+      "four_local_hand_click_bits": 1
+    },
+    {
+      "owner": 1014058,
+      "enrolled_receiver": 1014059,
+      "remote_code_receipt": 8,
+      "outbound_commanded_exposure": 98,
+      "return_commanded_exposure": 182,
+      "four_local_hand_click_bits": 6
+    },
+    {
+      "owner": 1014069,
+      "enrolled_receiver": 1014071,
+      "remote_code_receipt": 9,
+      "outbound_commanded_exposure": 96,
+      "return_commanded_exposure": 180,
+      "four_local_hand_click_bits": 0
+    },
+    {
+      "owner": 1014242,
+      "enrolled_receiver": 1014243,
+      "remote_code_receipt": 10,
+      "outbound_commanded_exposure": 98,
+      "return_commanded_exposure": 182,
+      "four_local_hand_click_bits": 4
+    }
+  ],
+  "four_word_three_gate_hand_comparisons": 84,
+  "matched_material_hand_panels_sha256": "533c2f798d641af51470d1875cbf2b9fce263d41249f198e6bd11fd3480bc6fb",
+  "range_panels": {
+    "version_zero": {
+      "faces": {
+        "positive_simplex_bases": 287,
+        "complete_range_assignments": 6708,
+        "off_hull_or_inconsistent": 6657,
+        "on_boundary_or_outside": 51,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            1002000,
+            1002014,
+            1014054
+          ],
+          "relay": 1014048,
+          "strict_interior_weights": [
+            "19/24",
+            "5/48",
+            "5/48"
+          ],
+          "measured_half_returns": [
+            1.0,
+            4.0,
+            4.0
+          ],
+          "proposed_projected_lengths": [
+            1.020620726,
+            4.005204947,
+            4.005204947
+          ],
+          "largest_change_for_this_fixed_projection": 0.020620726
+        }
+      },
+      "tetrahedra": {
+        "positive_simplex_bases": 202,
+        "complete_range_assignments": 3788,
+        "off_hull_or_inconsistent": 3775,
+        "on_boundary_or_outside": 13,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            1002000,
+            1002015,
+            1014062,
+            1014241
+          ],
+          "relay": 1014048,
+          "strict_interior_weights": [
+            "23/34",
+            "29/238",
+            "12/119",
+            "12/119"
+          ],
+          "measured_half_returns": [
+            1.0,
+            5.0,
+            3.0,
+            3.0
+          ],
+          "proposed_projected_lengths": [
+            1.240086741,
+            5.053495337,
+            3.088335333,
+            3.088335333
+          ],
+          "largest_change_for_this_fixed_projection": 0.240086741
+        }
+      },
+      "tetrahedra_compared_to_source_center": {
+        "positive_simplex_bases": 192,
+        "complete_range_assignments": 192,
+        "off_hull_or_inconsistent": 192,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": null
+      },
+      "reciprocal_ranges": 460,
+      "center_vertex_positive_tetrahedra": 10,
+      "distinct_center_vertex_optical_volumes": 2,
+      "closest_distinct_center_vertex_optical_volumes": [
+        {
+          "stations": [
+            1002000,
+            1014049,
+            1014050,
+            1014240
+          ],
+          "optical_area": 11.313708499,
+          "optical_volume": 1.7638342074
+        },
+        {
+          "stations": [
+            1002000,
+            1014049,
+            1014062,
+            1014240
+          ],
+          "optical_area": 15.645682381,
+          "optical_volume": 2.8087165911
+        }
+      ]
+    },
+    "source_arrival": {
+      "faces": {
+        "positive_simplex_bases": 136,
+        "complete_range_assignments": 1185,
+        "off_hull_or_inconsistent": 1185,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            1002000,
+            1002002,
+            1014060
+          ],
+          "relay": 1014048,
+          "strict_interior_weights": [
+            "11/15",
+            "2/15",
+            "2/15"
+          ],
+          "measured_half_returns": [
+            1.0,
+            3.0,
+            3.0
+          ],
+          "proposed_projected_lengths": [
+            1.032795559,
+            3.011090611,
+            3.011090611
+          ],
+          "largest_change_for_this_fixed_projection": 0.032795559
+        }
+      },
+      "tetrahedra": {
+        "positive_simplex_bases": 43,
+        "complete_range_assignments": 280,
+        "off_hull_or_inconsistent": 280,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": {
+          "stations": [
+            1002000,
+            1014049,
+            1014050,
+            1014240
+          ],
+          "relay": 1014048,
+          "strict_interior_weights": [
+            "5/14",
+            "1/7",
+            "1/7",
+            "5/14"
+          ],
+          "measured_half_returns": [
+            1.0,
+            2.0,
+            2.0,
+            1.0
+          ],
+          "proposed_projected_lengths": [
+            1.253566341,
+            2.138089935,
+            2.138089935,
+            1.253566341
+          ],
+          "largest_change_for_this_fixed_projection": 0.253566341
+        }
+      },
+      "tetrahedra_compared_to_source_center": {
+        "positive_simplex_bases": 33,
+        "complete_range_assignments": 33,
+        "off_hull_or_inconsistent": 33,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": null
+      },
+      "reciprocal_ranges": 225,
+      "center_vertex_positive_tetrahedra": 10,
+      "distinct_center_vertex_optical_volumes": 2,
+      "closest_distinct_center_vertex_optical_volumes": [
+        {
+          "stations": [
+            1002000,
+            1014049,
+            1014050,
+            1014240
+          ],
+          "optical_area": 11.313708499,
+          "optical_volume": 1.7638342074
+        },
+        {
+          "stations": [
+            1002000,
+            1014049,
+            1014062,
+            1014240
+          ],
+          "optical_area": 15.645682381,
+          "optical_volume": 2.8087165911
+        }
+      ]
+    }
+  },
+  "protocol": "Replayed the native journal with mutually attested enrollment and two explicit withheld-link controls. A finite tag reader forwards only across corroborated prior-version accesses. Optical ranges are reciprocal half-returns; Euclidean tetrahedron areas and volumes are fits in version units. The independent material replay checks all twelve arms' retained terminal hands, exposures and quadratures.",
+  "proper_volume_treatments_measured": 0,
+  "independent_interior_clock_transports": 0,
+  "proper_area_at_fixed_proper_volume": null
+}

@@ -1,0 +1,45 @@
+{
+  "record_layout": "Level-specific published seam order; little-endian uint16 formation rank, uint8 bond-work half-gaps, uint8 first endpoint later quiet contacts, uint8 second endpoint later quiet contacts.",
+  "scope": "One independent registered site/bond work comparison per strict repair. Formation rank orders local appointments. Later counts cover ordinary enrolled appointments after that mark in this finite primary archive. The conditional sharp-load work of each quiet return is zero at fixed exterior loads. A total microscopic maintenance rate requires its own instrument.",
+  "boards": {
+    "l13": {
+      "rows": 43540,
+      "table_sha256": "f42d9bcaa06f8e8af5195623bb463b4b1e4a253335de69d6872a070a141c7b96",
+      "seams_sha256": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+      "raw_inputs_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+        "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+        "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+        "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+      },
+      "formation_rank_range": [
+        1,
+        62
+      ],
+      "first_later_quiet_contacts": 40964,
+      "second_later_quiet_contacts": 41035,
+      "bond_work_half_gaps": 54701
+    },
+    "l202": {
+      "rows": 576998,
+      "table_sha256": "07e471b2c09a18f790020e050804b17dd021a9d7fa3b0daac2f5556841959964",
+      "seams_sha256": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+      "raw_inputs_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+        "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+      },
+      "formation_rank_range": [
+        1,
+        69
+      ],
+      "first_later_quiet_contacts": 544582,
+      "second_later_quiet_contacts": 545490,
+      "bond_work_half_gaps": 725631
+    }
+  }
+}

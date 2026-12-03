@@ -1,0 +1,1418 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 13,
+  "full_sphere_observers": 1342177280,
+  "selected_sharp_source_fields_sha256": "9bd711cf8354bc95a296ea806d1841336aff5ecbaa154e9471d08ae40f671911",
+  "shard_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+  },
+  "meter": [
+    1014049,
+    1014051
+  ],
+  "source_bits_and_controls": {
+    "10": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "11": [
+      2,
+      0,
+      2,
+      0
+    ],
+    "00": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "01": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  "source_sites": [
+    1002002,
+    1002014,
+    1014048,
+    1014240
+  ],
+  "terminal_loads": {
+    "00": [
+      0,
+      0
+    ],
+    "01": [
+      0,
+      1
+    ],
+    "10": [
+      1,
+      0
+    ],
+    "11": [
+      1,
+      1
+    ]
+  },
+  "quiet_reciprocal_contacts": {
+    "00": [
+      [
+        25,
+        1014051,
+        0,
+        0,
+        0
+      ],
+      [
+        25,
+        1014049,
+        0,
+        0,
+        0
+      ]
+    ],
+    "01": [
+      [
+        25,
+        1014051,
+        0,
+        1,
+        0
+      ],
+      [
+        25,
+        1014049,
+        1,
+        0,
+        0
+      ]
+    ],
+    "10": [
+      [
+        25,
+        1014051,
+        1,
+        0,
+        0
+      ],
+      [
+        25,
+        1014049,
+        0,
+        1,
+        0
+      ]
+    ],
+    "11": [
+      [
+        25,
+        1014051,
+        1,
+        1,
+        0
+      ],
+      [
+        25,
+        1014049,
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "ordinary_formation_controls": [
+    {
+      "pair_in_vacancy_double_order": [
+        1014049,
+        1002002
+      ],
+      "native_rank": 8,
+      "site": {
+        "weight_half_units": [
+          0,
+          2
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 0
+      },
+      "bond": {
+        "weight_half_units": [
+          0,
+          2
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 0
+      }
+    },
+    {
+      "pair_in_vacancy_double_order": [
+        1014051,
+        1014048
+      ],
+      "native_rank": 10,
+      "site": {
+        "weight_half_units": [
+          0,
+          2
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 0
+      },
+      "bond": {
+        "weight_half_units": [
+          0,
+          2
+        ],
+        "net_gap_units": 1.0,
+        "final_loads": [
+          1,
+          1
+        ],
+        "secondary_load_excited": 1,
+        "weight_after_secondary_half_units": 0
+      }
+    }
+  ],
+  "empty_weight_gain_probability": {
+    "by_word": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "fair_mean": "0",
+    "three_quarters_mean": "0",
+    "connected_change": "0"
+  },
+  "full_weight_loss_probability": {
+    "by_word": [
+      "0",
+      "0",
+      "0",
+      "1/4"
+    ],
+    "fair_mean": "1/16",
+    "three_quarters_mean": "3/32",
+    "connected_change": "1/32"
+  },
+  "outward_stroke_gaps": {
+    "1014049-1002002": {
+      "site": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      },
+      "bond": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      }
+    },
+    "1014049-1014060": {
+      "site": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      },
+      "bond": {
+        "by_word": [
+          "-1/2",
+          "-1/2",
+          "0",
+          "0"
+        ],
+        "fair_mean": "-1/4",
+        "three_quarters_mean": "-1/4",
+        "connected_change": "0"
+      }
+    },
+    "1014051-1014048": {
+      "site": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      },
+      "bond": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      }
+    },
+    "1014051-1014050": {
+      "site": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      },
+      "bond": {
+        "by_word": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fair_mean": "0",
+        "three_quarters_mean": "0",
+        "connected_change": "0"
+      }
+    }
+  },
+  "all_supported_strokes": {
+    "00": [
+      {
+        "moving_station": 1014049,
+        "destination": 1002002,
+        "station_held": 1014051,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1002014,
+            0,
+            0
+          ],
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014049,
+        "destination": 1014060,
+        "station_held": 1014051,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ],
+          [
+            1014054,
+            1014060,
+            0,
+            1
+          ],
+          [
+            1014060,
+            1014063,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "-1/2",
+          "inward_weight_gain_gaps": "1/2",
+          "vacancy_double_controls_gaps": [
+            "-1",
+            "1"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014048,
+        "station_held": 1014049,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002000,
+            1014048,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014240,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014050,
+        "station_held": 1014049,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014062,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014241,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      }
+    ],
+    "01": [
+      {
+        "moving_station": 1014049,
+        "destination": 1002002,
+        "station_held": 1014051,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1002014,
+            0,
+            0
+          ],
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014049,
+        "destination": 1014060,
+        "station_held": 1014051,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ],
+          [
+            1014054,
+            1014060,
+            0,
+            1
+          ],
+          [
+            1014060,
+            1014063,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "-1/2",
+          "inward_weight_gain_gaps": "1/2",
+          "vacancy_double_controls_gaps": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014048,
+        "station_held": 1014049,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002000,
+            1014048,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014240,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014050,
+        "station_held": 1014049,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014062,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014241,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      }
+    ],
+    "10": [
+      {
+        "moving_station": 1014049,
+        "destination": 1002002,
+        "station_held": 1014051,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1002014,
+            0,
+            0
+          ],
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014049,
+        "destination": 1014060,
+        "station_held": 1014051,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ],
+          [
+            1014054,
+            1014060,
+            0,
+            0
+          ],
+          [
+            1014060,
+            1014063,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "-1",
+            "1"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014048,
+        "station_held": 1014049,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002000,
+            1014048,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014240,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014050,
+        "station_held": 1014049,
+        "outward_loads": [
+          0,
+          1
+        ],
+        "return_loads": [
+          1,
+          0
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014062,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014241,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        }
+      }
+    ],
+    "11": [
+      {
+        "moving_station": 1014049,
+        "destination": 1002002,
+        "station_held": 1014051,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1002014,
+            0,
+            0
+          ],
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "1/2",
+            "-1/2"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014049,
+        "destination": 1014060,
+        "station_held": 1014051,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002002,
+            1014049,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014060,
+            0,
+            0
+          ],
+          [
+            1014054,
+            1014060,
+            0,
+            0
+          ],
+          [
+            1014060,
+            1014063,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014048,
+        "station_held": 1014049,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1002000,
+            1014048,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014048,
+            1014240,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "1/2",
+            "-1/2"
+          ]
+        }
+      },
+      {
+        "moving_station": 1014051,
+        "destination": 1014050,
+        "station_held": 1014049,
+        "outward_loads": [
+          1,
+          1
+        ],
+        "return_loads": [
+          1,
+          1
+        ],
+        "terminal_separation_in_enrolled_links": [
+          1,
+          2,
+          1
+        ],
+        "incident_bonds_and_extreme_flags_before_after": [
+          [
+            1014048,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014049,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014051,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014062,
+            0,
+            0
+          ],
+          [
+            1014050,
+            1014241,
+            0,
+            0
+          ]
+        ],
+        "site": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        },
+        "bond": {
+          "outward_weight_gain_gaps": "0",
+          "inward_weight_gain_gaps": "0",
+          "vacancy_double_controls_gaps": [
+            "0",
+            "0"
+          ]
+        }
+      }
+    ]
+  },
+  "complete_sharp_local_support": {
+    "terminal_sites_potentially_affected": [
+      1002014,
+      1014049,
+      1014051,
+      1014240
+    ],
+    "incident_enrolled_terminal_edges_checked": 11,
+    "changed_primary_contact_sites_checked": 13,
+    "terminal_one_site_able_to_report_connected_change": {},
+    "terminal_enrolled_pair_able_to_report_connected_change": {
+      "1014049-1014051": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "primary_service_able_to_report_connected_change": {
+      "1014049-1014051": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "scope": "Applies to sums of an arbitrary fixed function of each named terminal sharp site, each enrolled terminal pair, or each named primary pair reading. Identical readings outside the exact changed set contribute zero."
+  },
+  "proper_volumes": null,
+  "pressure": null,
+  "scope": "One post-settlement apparatus on four matched Level 13 material releases. Its source and support stocks are specified. Reversible stock relocations preserve the wiring and all native appointments. An independent change in mechanical proper volume and a corresponding equilibrium pressure remain unmeasured."
+}

@@ -1,6 +1,6 @@
-# Reciprocal Seam v2 material records on the sphere and slice
+# Reciprocal Seam material records on the sphere and slice
 
-Reciprocal Seam v3 uses these same material and detector rules and adds repeated comparisons of previous agreed records. The v3 runs report arrival versions, earlier supplying records and closure separately. [v3 results](v3/RUNS.md)
+The material counts below come from the deposited three-cut campaign. Reciprocal Seam uses the same native material kernel and detector tables. Its completed journals separately record arrival versions, earlier supplying records and closure. [Runs and evidence](RUNS.md)
 
 The [v3 photon, Higgs and electron searches](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/particle-search.html) trace each particle interpretation to a named observer's comparison. They measured a one-seam pulse response, a remotely readable signature of pair preparation and an electron-charge-compatible weak component at third receivers. The public report gives the controls that distinguish each observation from a species identification.
 

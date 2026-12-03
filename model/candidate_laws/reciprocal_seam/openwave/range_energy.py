@@ -9,7 +9,7 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-RECEIPT = HERE.parent / "v3/runs/level202-r3000/level202-central.json"
+RECEIPT = HERE.parent / "runs/level202-r3000/level202-central.json"
 
 
 def read(folder):

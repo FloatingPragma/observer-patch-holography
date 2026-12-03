@@ -1,0 +1,132 @@
+{
+  "board": "l13",
+  "native_addresses": "Offsets in this board's published address convention",
+  "source_sha256": {
+    "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+    "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+    "l13-receipts.csv.gz": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324",
+    "l13-work-entropy.csv.gz": "65cd760fc2a2175b26db1ba76fb086097c2af9a0e040bb9f2ef056bff4fd85f2",
+    "signed-shape-index.csv.gz": "5675972848dec841375225cb7f38ef55968f499696850ad095b83d65a28bb0fb"
+  },
+  "footprints": [
+    {
+      "component_id": 1719147,
+      "shape": "single_seam_dipole",
+      "signed_shape_class_id": 1,
+      "faces": [
+        {
+          "face_id": 1718991,
+          "signed_boundary_sum": 1
+        },
+        {
+          "face_id": 1719148,
+          "signed_boundary_sum": -1
+        }
+      ],
+      "enclosing_signed_seam_sum": 0,
+      "marked_seams": [
+        {
+          "first_offset": 573049,
+          "first_slot": 0,
+          "second_offset": 573054,
+          "second_slot": 2,
+          "seam_sign": 1,
+          "left_face_id": 1718991,
+          "left_curl": 1,
+          "right_face_id": 1719148,
+          "right_curl": -1
+        }
+      ],
+      "third_observer_records": [
+        {
+          "source_offset": 573049,
+          "partner_offset": 573054,
+          "receiver_offset": 573051,
+          "source_seam_slot": 0,
+          "source_route_slot": 1,
+          "receiver_slot": 0,
+          "seam_sign": 1,
+          "chart": 30,
+          "trial": 0,
+          "active_axis": "Z",
+          "partner_axis": "Z",
+          "raw_active": 1,
+          "raw_partner": 1,
+          "corrected_active": 0,
+          "corrected_partner": 1,
+          "incoming_byte": 18
+        }
+      ],
+      "archived_weak_reading_group": "lower_only",
+      "replica_work_in_gaps": {
+        "site": 1,
+        "bond": 1.5
+      },
+      "entropy_nats": {
+        "sampled_endpoint_after_minus_before": -0.69314718056,
+        "ordered_seam_after_minus_before": 0.0,
+        "empirical_weak_Z_signs": 0.0
+      },
+      "matched_charge_meter": {
+        "lower": {
+          "mean_in_code_charge_units": -0.996571394746135,
+          "interval_95": [
+            -1.0450248714631458,
+            -0.9513280040583009
+          ]
+        },
+        "upper": {
+          "mean_in_code_charge_units": -0.00291945800260901,
+          "interval_95": [
+            -0.03728653866588194,
+            0.03293835122519262
+          ]
+        }
+      },
+      "bulk_rest_energy": null
+    },
+    {
+      "component_id": 499,
+      "shape": "single_seam_dipole",
+      "signed_shape_class_id": 1,
+      "faces": [
+        {
+          "face_id": 494,
+          "signed_boundary_sum": 1
+        },
+        {
+          "face_id": 496,
+          "signed_boundary_sum": -1
+        }
+      ],
+      "enclosing_signed_seam_sum": 0,
+      "marked_seams": [
+        {
+          "first_offset": 166,
+          "first_slot": 1,
+          "second_offset": 167,
+          "second_slot": 1,
+          "seam_sign": 1,
+          "left_face_id": 494,
+          "left_curl": 1,
+          "right_face_id": 496,
+          "right_curl": -1
+        }
+      ],
+      "third_observer_records": [],
+      "archived_weak_reading_group": "no_third_receipt",
+      "replica_work_in_gaps": {
+        "site": 1,
+        "bond": 0.5
+      },
+      "entropy_nats": {
+        "sampled_endpoint_after_minus_before": -0.69314718056,
+        "ordered_seam_after_minus_before": 0.0,
+        "empirical_weak_Z_signs": null
+      },
+      "matched_charge_meter": {},
+      "bulk_rest_energy": null
+    }
+  ]
+}

@@ -1,0 +1,2191 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 13,
+  "material_seed": 2026120113,
+  "shard_sha256": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+  "shard_bytes": 31188308,
+  "center": 1014049,
+  "source_sites": [
+    1002002,
+    1002014,
+    1014048,
+    1014240
+  ],
+  "four_source_receipt_sha256": "40dcb1d70f6514667d4cf044c0236849486f1fd960fa8bf3da3f2f1f50e4d08a",
+  "arm_inputs": {
+    "10": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "11": [
+      2,
+      0,
+      2,
+      0
+    ],
+    "00": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "01": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  "radius_in_local_versions": 5,
+  "changed_gate": [
+    1002012,
+    1002001
+  ],
+  "held_single": 1002001,
+  "original_quiet_contact": [
+    39,
+    1002001,
+    2,
+    1,
+    0
+  ],
+  "lost_origin_ids_at_fixed_version": [
+    1002001
+  ],
+  "eligibility_census": {
+    "enrolled_outer_wires_screened": 19,
+    "wires_changing_receipts": 11,
+    "reversible_controls_changing_receipts": 10
+  },
+  "surveys": {
+    "enrolled": {
+      "reporting_origins": 44,
+      "outermost_origins": 15,
+      "witnessed_links_crossing_cut": 23,
+      "source_readings": [
+        {
+          "arm": "10",
+          "corroborated_source_readings": [
+            2,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "arm": "11",
+          "corroborated_source_readings": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "arm": "00",
+          "corroborated_source_readings": [
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "arm": "01",
+          "corroborated_source_readings": [
+            0,
+            2,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    "withheld": {
+      "reporting_origins": 43,
+      "outermost_origins": 14,
+      "witnessed_links_crossing_cut": 22,
+      "source_readings": [
+        {
+          "arm": "10",
+          "corroborated_source_readings": [
+            2,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "arm": "11",
+          "corroborated_source_readings": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "arm": "00",
+          "corroborated_source_readings": [
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "arm": "01",
+          "corroborated_source_readings": [
+            0,
+            2,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    "active_withheld": {
+      "reporting_origins": 43,
+      "outermost_origins": 14,
+      "witnessed_links_crossing_cut": 21,
+      "source_readings": [
+        {
+          "arm": "10",
+          "corroborated_source_readings": [
+            2,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "arm": "11",
+          "corroborated_source_readings": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "arm": "00",
+          "corroborated_source_readings": [
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "arm": "01",
+          "corroborated_source_readings": [
+            0,
+            2,
+            2,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "delayed_report_search_through_version": 13,
+  "delayed_report_results": [
+    {
+      "origin": 1002001,
+      "enrolled_first_version": 5,
+      "withheld_first_version_by_cap": 7
+    }
+  ],
+  "active_wires_with_same_receipt_count_change": [
+    [
+      1014160,
+      1014163
+    ]
+  ],
+  "same_count_active_gate": [
+    1014160,
+    1014163
+  ],
+  "fixed_accounting_interior": [
+    1002000,
+    1002002,
+    1002003,
+    1002009,
+    1002011,
+    1002012,
+    1002013,
+    1002014,
+    1002015,
+    1002176,
+    1014048,
+    1014049,
+    1014050,
+    1014051,
+    1014052,
+    1014053,
+    1014054,
+    1014055,
+    1014057,
+    1014058,
+    1014060,
+    1014061,
+    1014062,
+    1014063,
+    1014160,
+    1014240,
+    1014241,
+    1014243,
+    1014252
+  ],
+  "source_and_boundary_accounts": {
+    "enrolled": {
+      "10": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.5,
+        "released_incident_bond_energy_gaps": 0
+      },
+      "11": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.5,
+        "released_incident_bond_energy_gaps": 0
+      },
+      "00": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.0,
+        "released_incident_bond_energy_gaps": 0
+      },
+      "01": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.0,
+        "released_incident_bond_energy_gaps": 0
+      }
+    },
+    "withheld": {
+      "10": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.5,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            2,
+            1
+          ],
+          "withheld_settled_loads": [
+            2,
+            1
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "loads_after_reopened_service": [
+            2,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": true
+        }
+      },
+      "11": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.5,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            2,
+            1
+          ],
+          "withheld_settled_loads": [
+            2,
+            1
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "loads_after_reopened_service": [
+            2,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": true
+        }
+      },
+      "00": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.0,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            2,
+            1
+          ],
+          "withheld_settled_loads": [
+            2,
+            1
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "loads_after_reopened_service": [
+            2,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": true
+        }
+      },
+      "01": {
+        "internal_strict": 4,
+        "incoming_units": 1,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 29,
+        "ordinary_site_energy_drop_gaps": 4.5,
+        "initial_incident_bond_energy_after_setting_gaps": 4.0,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            2,
+            1
+          ],
+          "withheld_settled_loads": [
+            2,
+            1
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "loads_after_reopened_service": [
+            2,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": true
+        }
+      }
+    },
+    "active_withheld": {
+      "10": {
+        "internal_strict": 4,
+        "incoming_units": 0,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 28,
+        "ordinary_site_energy_drop_gaps": 4.0,
+        "initial_incident_bond_energy_after_setting_gaps": 4.0,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            0,
+            2
+          ],
+          "withheld_settled_loads": [
+            0,
+            2
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": -0.5,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "loads_after_reopened_service": [
+            1,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": false
+        }
+      },
+      "11": {
+        "internal_strict": 4,
+        "incoming_units": 0,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 28,
+        "ordinary_site_energy_drop_gaps": 4.0,
+        "initial_incident_bond_energy_after_setting_gaps": 4.0,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            0,
+            2
+          ],
+          "withheld_settled_loads": [
+            0,
+            2
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": -0.5,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "loads_after_reopened_service": [
+            1,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": false
+        }
+      },
+      "00": {
+        "internal_strict": 4,
+        "incoming_units": 0,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 28,
+        "ordinary_site_energy_drop_gaps": 4.0,
+        "initial_incident_bond_energy_after_setting_gaps": 3.5,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            0,
+            2
+          ],
+          "withheld_settled_loads": [
+            0,
+            2
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": -0.5,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "loads_after_reopened_service": [
+            1,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": false
+        }
+      },
+      "01": {
+        "internal_strict": 4,
+        "incoming_units": 0,
+        "outgoing_units": 0,
+        "region_prepared_units": 28,
+        "region_released_units": 28,
+        "ordinary_site_energy_drop_gaps": 4.0,
+        "initial_incident_bond_energy_after_setting_gaps": 3.5,
+        "released_incident_bond_energy_gaps": 0,
+        "support_cycle": {
+          "before_first_withdrawal": [
+            0,
+            2
+          ],
+          "withheld_settled_loads": [
+            0,
+            2
+          ],
+          "initial_withdrawal_bond_work_on_material_gaps": -0.5,
+          "reopen_after_settling_bond_work_on_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "loads_after_reopened_service": [
+            1,
+            1
+          ],
+          "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+          "postsettlement_reopen_then_withdraw_restores_stocks": false
+        }
+      }
+    }
+  },
+  "all_boundary_withdrawals": [
+    {
+      "gate": [
+        1002011,
+        1002008
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002011,
+        1002010
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002012,
+        1002001
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002012,
+        1002006
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002013,
+        1002005
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002013,
+        1002010
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002176,
+        1002179
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014052,
+        1002008
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014052,
+        1014072
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014053,
+        1014074
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014057,
+        1014059
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014057,
+        1014246
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014058,
+        1014059
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014058,
+        1014069
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014160,
+        1002080
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014160,
+        1014163
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014243,
+        1014242
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014252,
+        1014246
+      ],
+      "origins_by_cut": 44,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014252,
+        1014255
+      ],
+      "origins_by_cut": 43,
+      "bond_reopening_work_by_word_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "connected_reopening_work_gaps": 0.0,
+      "connected_regional_site_drop_gaps": 0.0
+    }
+  ],
+  "same_marker_survey_sha256": "df4eab4ce58d80116670e2e898bf0b6ed3870e7eb8a4853f34299c2a32aaf06f",
+  "optical_actuator_work": {
+    "positive_control": {
+      "gate": [
+        1014053,
+        1014055
+      ],
+      "markers": [
+        1002002,
+        1014051,
+        1014055,
+        1014061
+      ],
+      "accounting_sites": [
+        1002000,
+        1002002,
+        1002009,
+        1002014,
+        1002015,
+        1014048,
+        1014049,
+        1014050,
+        1014051,
+        1014054,
+        1014055,
+        1014060,
+        1014061,
+        1014062,
+        1014063,
+        1014240,
+        1014241
+      ],
+      "enrolled_optical_volume_area": [
+        2.4944382578,
+        15.4919333848
+      ],
+      "withheld_optical_volume_area": [
+        4.4221663871,
+        21.602373153
+      ],
+      "surviving_marker_hands": [],
+      "four_source_work_and_boundary_accounts": {
+        "00": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                1
+              ],
+              "withheld_settled_loads": [
+                1,
+                1
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                1
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {},
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        },
+        "01": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                1
+              ],
+              "withheld_settled_loads": [
+                1,
+                1
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                1
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {},
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        },
+        "10": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                1
+              ],
+              "withheld_settled_loads": [
+                1,
+                1
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                1
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {},
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        },
+        "11": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                1
+              ],
+              "withheld_settled_loads": [
+                1,
+                1
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                1
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {},
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        }
+      },
+      "scope": "Endpoint work is in the registered bond-support instrument. Optical fits use squared and cubed half-return versions. No physically timed quasistatic ramp, proper-volume constitutive law or matched proper-area response is supplied."
+    },
+    "fine_control": {
+      "gate": [
+        1002009,
+        1014054
+      ],
+      "markers": [
+        1002009,
+        1014048,
+        1014055,
+        1014062
+      ],
+      "accounting_sites": [
+        1002000,
+        1002002,
+        1002009,
+        1002014,
+        1002015,
+        1014048,
+        1014049,
+        1014050,
+        1014051,
+        1014054,
+        1014055,
+        1014060,
+        1014061,
+        1014062,
+        1014063,
+        1014240,
+        1014241
+      ],
+      "enrolled_optical_volume_area": [
+        3.8729833462,
+        20.7719628318
+      ],
+      "withheld_optical_volume_area": [
+        4.3076159944,
+        30.5857200967
+      ],
+      "surviving_marker_hands": [
+        1014048
+      ],
+      "four_source_work_and_boundary_accounts": {
+        "00": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                2
+              ],
+              "withheld_settled_loads": [
+                1,
+                2
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                2
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {
+            "1014048": {
+              "enrolled": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              },
+              "withheld": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              }
+            }
+          },
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        },
+        "01": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 3.5,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                2
+              ],
+              "withheld_settled_loads": [
+                1,
+                2
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                2
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {
+            "1014048": {
+              "enrolled": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              },
+              "withheld": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              }
+            }
+          },
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        },
+        "10": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                2
+              ],
+              "withheld_settled_loads": [
+                1,
+                2
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                2
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {
+            "1014048": {
+              "enrolled": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              },
+              "withheld": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              }
+            }
+          },
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        },
+        "11": {
+          "enrolled_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0
+          },
+          "withheld_account": {
+            "internal_strict": 3,
+            "incoming_units": 1,
+            "outgoing_units": 0,
+            "region_prepared_units": 15,
+            "region_released_units": 16,
+            "ordinary_site_energy_drop_gaps": 3.5,
+            "initial_incident_bond_energy_after_setting_gaps": 4.0,
+            "released_incident_bond_energy_gaps": 0,
+            "support_cycle": {
+              "before_first_withdrawal": [
+                1,
+                2
+              ],
+              "withheld_settled_loads": [
+                1,
+                2
+              ],
+              "initial_withdrawal_bond_work_on_material_gaps": 0.0,
+              "reopen_after_settling_bond_work_on_material_gaps": 0.0,
+              "strict_service_on_reopening": false,
+              "loads_after_reopened_service": [
+                1,
+                2
+              ],
+              "subsequent_withdrawal_bond_work_on_material_gaps": 0,
+              "postsettlement_reopen_then_withdraw_restores_stocks": true
+            }
+          },
+          "originally_booked_marker_hand_readings": {
+            "1014048": {
+              "enrolled": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              },
+              "withheld": {
+                "historically_booked": true,
+                "retained": true,
+                "exposures": [
+                  98,
+                  182
+                ],
+                "quadrature_word": 4
+              }
+            }
+          },
+          "released_stocks_match_and_restore": true,
+          "weight_pointer_before_withdrawn_restored": [
+            2,
+            2,
+            2
+          ],
+          "work_on_settled_material_withdrawing_and_restoring_consent_gaps": [
+            0.0,
+            0.0
+          ],
+          "net_two_switch_work_gaps": 0.0,
+          "signed_bond_work_per_fitted_optical_volume": 0.0
+        }
+      },
+      "scope": "Endpoint work is in the registered bond-support instrument. Optical fits use squared and cubed half-return versions. No physically timed quasistatic ramp, proper-volume constitutive law or matched proper-area response is supplied."
+    }
+  },
+  "optical_gate_work_census": [
+    {
+      "gate": [
+        1002000,
+        1002003
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002000,
+        1002176
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002009,
+        1002011
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002012,
+        1002015
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002013,
+        1002015
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014052,
+        1014055
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014053,
+        1014055
+      ],
+      "changed_fit_volumes": 5,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014053,
+        1014061
+      ],
+      "changed_fit_volumes": 5,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014057,
+        1014062
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "regional_site_energy_drop_gaps": 3.0
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "regional_site_energy_drop_gaps": 3.0
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "regional_site_energy_drop_gaps": 3.0
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.5,
+          "strict_service_on_reopening": true,
+          "regional_site_energy_drop_gaps": 3.0
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014058,
+        1014061
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014160,
+        1014240
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014240,
+        1014243
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014241,
+        1014252
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002000,
+        1014048
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002009,
+        1002014
+      ],
+      "changed_fit_volumes": 49,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002009,
+        1014054
+      ],
+      "changed_fit_volumes": 61,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1002014,
+        1002015
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014049,
+        1014060
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014050,
+        1014051
+      ],
+      "changed_fit_volumes": 21,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014050,
+        1014062
+      ],
+      "changed_fit_volumes": 58,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014050,
+        1014241
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014054,
+        1014055
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014054,
+        1014060
+      ],
+      "changed_fit_volumes": 2,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014061,
+        1014063
+      ],
+      "changed_fit_volumes": 0,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    },
+    {
+      "gate": [
+        1014062,
+        1014063
+      ],
+      "changed_fit_volumes": 46,
+      "source_words": {
+        "00": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "01": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "10": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        },
+        "11": {
+          "reopening_work_on_settled_material_gaps": 0.0,
+          "strict_service_on_reopening": false,
+          "regional_site_energy_drop_gaps": 3.5
+        }
+      },
+      "connected_reopening_work_gaps": 0.0
+    }
+  ],
+  "separate_support_meter": {
+    "checked_consent_load_weight_inputs": 162,
+    "stroke_calibrations": {
+      "held_single": {
+        "close_enrollment_work_on_material_gaps": 0.0,
+        "open_enrollment_work_on_material_gaps": 0.0
+      },
+      "supplied_opposite_loads": {
+        "close_enrollment_work_on_material_gaps": -0.5,
+        "open_enrollment_work_on_material_gaps": 0.5
+      }
+    },
+    "units": "One half gap for one enrolled complementary bond; the on-site assignment is independent of consent. A supplied complementary control is read on a held input before allowing ordinary material repair."
+  },
+  "support_stroke_in_ordinary_site_and_bond_work_gaps": {
+    "withhold": 0,
+    "restore": 0,
+    "scope": "Site energy is independent of consent. The switched bond energy is one half gap only for complementary 0/2 loads. One endpoint is a held single on every arm before, during and after settlement. The switched term and every material transfer attributable to this quiet gate vanish. These are calculated assignments on a reversible support instrument."
+  },
+  "measured_proper_volumes": null,
+  "measured_matched_proper_areas": null,
+  "equilibrium_pressure_difference": null,
+  "domain": "Original mutually enrolled graph and a staged withdrawal of one consent. The unchanged journal rule was run anew for each source and gate setting. The scheduled finite patch is exact for the central prefixes reported. Stocks on surviving offers obey the same sharp comparisons, since a held single cannot execute a strict transfer. Other service ranks and terminal appointments are outside this equality. Counts and boundary links are independently readable; conversion to proper volume and area is unestablished."
+}

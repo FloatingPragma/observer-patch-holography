@@ -1,0 +1,2559 @@
+{
+  "seed": 2026120213,
+  "source_sha256": "08200e3c53f2e8310a29a9514dabb49aace12af0e599a5e8997f91b15da64bc8",
+  "level": 13,
+  "exposures": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2
+  ],
+  "instrument": "Homogeneous blank-collar exchange with all in-aperture links active and a fixed open outer boundary per patch. Conditional preparation of the confirmed compact branch at the originally vacant partner. Compare a separate weak-down launch and an orthogonal one-stock tracer label at either forming mouth. Read the opposite port and separately acquire joint arrival and compact projection on the remaining stock.",
+  "matched_empty_response_test": [
+    {
+      "rank": 8,
+      "simultaneous_99_percent_count_intervals": {
+        "probe_only": [
+          0.16063848,
+          0.16517738
+        ],
+        "compact_and_probe": [
+          0.17131809,
+          0.17597395
+        ],
+        "distinguishable_tracer_arrival": [
+          0.1500079,
+          0.15442334
+        ]
+      },
+      "minimum_max_absolute_error_for_one_common_pointer_probability": 0.0105997965
+    },
+    {
+      "rank": 10,
+      "simultaneous_99_percent_count_intervals": {
+        "probe_only": [
+          0.16185233,
+          0.16640487
+        ],
+        "compact_and_probe": [
+          0.17153817,
+          0.17619637
+        ],
+        "distinguishable_tracer_arrival": [
+          0.14951495,
+          0.15392449
+        ]
+      },
+      "minimum_max_absolute_error_for_one_common_pointer_probability": 0.0105997965
+    }
+  ],
+  "sources": [
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1002002,
+        "partner_offset": 1014049,
+        "formation_rank": 8
+      },
+      "compact_station": 1014049,
+      "exchange_patch_radius_comparisons": {
+        "1": {
+          "cells": 4,
+          "ports": 48,
+          "two_stock_basis": 1128,
+          "initial_probability_over_exposure_squared_blank_weak_tracer": {
+            "toward_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "away_from_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "readings": {
+            "0": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.25": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565315,
+                  "yes": 3908,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.014794613,
+                  "yes": 3913,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.014735902,
+                  "yes": 3915,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147463856,
+                  "yes": 3821,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317079,
+                  "yes": 3790,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565315,
+                  "yes": 3808,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147947543,
+                  "yes": 3838,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.014735902,
+                  "yes": 3805,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147464209,
+                  "yes": 3831,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317079,
+                  "yes": 3833,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.5": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497993754,
+                  "yes": 12957,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0502971272,
+                  "yes": 13090,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494615115,
+                  "yes": 13026,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496398642,
+                  "yes": 13026,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494309603,
+                  "yes": 12907,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497993754,
+                  "yes": 12972,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0503061023,
+                  "yes": 13040,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494615115,
+                  "yes": 12912,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.049642108,
+                  "yes": 12934,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494309603,
+                  "yes": 12805,
+                  "issued": 262144
+                }
+              }
+            },
+            "1": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1057613429,
+                  "yes": 27551,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1091195565,
+                  "yes": 28726,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008120237,
+                  "yes": 26310,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1036166042,
+                  "yes": 27325,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.101539721,
+                  "yes": 26460,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1057613429,
+                  "yes": 27669,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1096311486,
+                  "yes": 28339,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008120237,
+                  "yes": 26276,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1037445023,
+                  "yes": 27123,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.101539721,
+                  "yes": 26934,
+                  "issued": 262144
+                }
+              }
+            },
+            "2": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1611037768,
+                  "yes": 42063,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1602271323,
+                  "yes": 42015,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1400905671,
+                  "yes": 36622,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1474673231,
+                  "yes": 38544,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1424331818,
+                  "yes": 37483,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1611037768,
+                  "yes": 42314,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.171129614,
+                  "yes": 44577,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1400905671,
+                  "yes": 36913,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1501929435,
+                  "yes": 39063,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1424331818,
+                  "yes": 37438,
+                  "issued": 262144
+                }
+              }
+            }
+          }
+        },
+        "2": {
+          "cells": 10,
+          "ports": 120,
+          "two_stock_basis": 7140,
+          "initial_probability_over_exposure_squared_blank_weak_tracer": {
+            "toward_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "away_from_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "readings": {
+            "0": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.25": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3805,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147946144,
+                  "yes": 3820,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3842,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147463872,
+                  "yes": 3921,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3798,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3846,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147947557,
+                  "yes": 3910,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3890,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147464225,
+                  "yes": 3770,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3915,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.5": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 12862,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0502974451,
+                  "yes": 13266,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12953,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496402308,
+                  "yes": 13049,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 12958,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 12898,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0503064275,
+                  "yes": 13343,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12798,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496424764,
+                  "yes": 13036,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 12811,
+                  "issued": 262144
+                }
+              }
+            },
+            "1": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27675,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1091752184,
+                  "yes": 28521,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26649,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1036796281,
+                  "yes": 26972,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26507,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27727,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1096884416,
+                  "yes": 28821,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26412,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1038079339,
+                  "yes": 27195,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26490,
+                  "issued": 262144
+                }
+              }
+            },
+            "2": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506533,
+                  "yes": 42655,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1629725875,
+                  "yes": 42855,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.143044215,
+                  "yes": 37609,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1499307534,
+                  "yes": 39035,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486603,
+                  "yes": 37971,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506533,
+                  "yes": 43126,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1738496051,
+                  "yes": 45757,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.143044215,
+                  "yes": 37615,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1526500078,
+                  "yes": 40077,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486603,
+                  "yes": 38111,
+                  "issued": 262144
+                }
+              }
+            }
+          }
+        },
+        "3": {
+          "cells": 19,
+          "ports": 228,
+          "two_stock_basis": 25878,
+          "initial_probability_over_exposure_squared_blank_weak_tracer": {
+            "toward_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "away_from_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "readings": {
+            "0": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.25": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3878,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147946144,
+                  "yes": 3962,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3846,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147463872,
+                  "yes": 3807,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3836,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3900,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147947557,
+                  "yes": 3914,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3969,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147464225,
+                  "yes": 3858,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3829,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.5": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 13019,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0502974451,
+                  "yes": 13448,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12981,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496402308,
+                  "yes": 13115,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 13052,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 13024,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0503064275,
+                  "yes": 13061,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12957,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496424764,
+                  "yes": 12915,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 13137,
+                  "issued": 262144
+                }
+              }
+            },
+            "1": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27573,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1091752184,
+                  "yes": 28876,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26536,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1036796281,
+                  "yes": 27208,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26630,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27765,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1096884415,
+                  "yes": 28991,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26364,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1038079339,
+                  "yes": 27134,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26559,
+                  "issued": 262144
+                }
+              }
+            },
+            "2": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506225,
+                  "yes": 42738,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1629725456,
+                  "yes": 42689,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1430441694,
+                  "yes": 37540,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1499307158,
+                  "yes": 39125,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486218,
+                  "yes": 37967,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506225,
+                  "yes": 42703,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1738495634,
+                  "yes": 45518,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1430441694,
+                  "yes": 37293,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1526499703,
+                  "yes": 39900,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486218,
+                  "yes": 38170,
+                  "issued": 262144
+                }
+              }
+            }
+          }
+        }
+      },
+      "signed_cell_potential_recoil": {
+        "held": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.4722894136,
+              "yes": 124272,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.5,
+              "yes": 131128,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.5557601718,
+              "yes": 146170,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.5,
+              "yes": 131120,
+              "issued": 262144
+            }
+          }
+        ],
+        "forward": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.2058874565,
+              "yes": 53837,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.2919265817,
+              "yes": 76543,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.0453512866,
+              "yes": 11887,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.2325449939,
+              "yes": 60849,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.1731781896,
+              "yes": 45686,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.8784012477,
+              "yes": 230192,
+              "issued": 262144
+            }
+          }
+        ],
+        "reverse": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.1114081423,
+              "yes": 29196,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.2919265817,
+              "yes": 76534,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.9546487134,
+              "yes": 250304,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.1002848014,
+              "yes": 26234,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.1731781896,
+              "yes": 45103,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.1215987523,
+              "yes": 31795,
+              "issued": 262144
+            }
+          }
+        ],
+        "echo": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.2058874565,
+              "yes": 54125,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.2919265817,
+              "yes": 76473,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.0453512866,
+              "yes": 11901,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.1999901845,
+              "yes": 52284,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.5,
+              "yes": 131377,
+              "issued": 262144
+            }
+          }
+        ]
+      }
+    },
+    {
+      "birth": {
+        "component_id": 3006006,
+        "station_offset": null,
+        "source_offset": 1014048,
+        "partner_offset": 1014051,
+        "formation_rank": 10
+      },
+      "compact_station": 1014051,
+      "exchange_patch_radius_comparisons": {
+        "1": {
+          "cells": 4,
+          "ports": 48,
+          "two_stock_basis": 1128,
+          "initial_probability_over_exposure_squared_blank_weak_tracer": {
+            "toward_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "away_from_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "readings": {
+            "0": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.25": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565315,
+                  "yes": 3866,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.014794613,
+                  "yes": 3962,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.014735902,
+                  "yes": 3946,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147463856,
+                  "yes": 3881,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317079,
+                  "yes": 3937,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565315,
+                  "yes": 3896,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147947543,
+                  "yes": 3862,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.014735902,
+                  "yes": 3872,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147464209,
+                  "yes": 3824,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317079,
+                  "yes": 3871,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.5": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497993754,
+                  "yes": 13127,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0502971272,
+                  "yes": 13332,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494615115,
+                  "yes": 12940,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496398642,
+                  "yes": 12837,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494309603,
+                  "yes": 13121,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497993754,
+                  "yes": 13032,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0503061023,
+                  "yes": 13126,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494615115,
+                  "yes": 12985,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.049642108,
+                  "yes": 13127,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494309603,
+                  "yes": 12929,
+                  "issued": 262144
+                }
+              }
+            },
+            "1": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1057613429,
+                  "yes": 27667,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1091195565,
+                  "yes": 28720,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008120237,
+                  "yes": 26517,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1036166042,
+                  "yes": 26968,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.101539721,
+                  "yes": 26768,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1057613429,
+                  "yes": 27667,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1096311486,
+                  "yes": 28525,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008120237,
+                  "yes": 26574,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1037445023,
+                  "yes": 27213,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.101539721,
+                  "yes": 26731,
+                  "issued": 262144
+                }
+              }
+            },
+            "2": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1611037768,
+                  "yes": 42239,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1602271323,
+                  "yes": 41850,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1400905671,
+                  "yes": 36802,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1474673231,
+                  "yes": 38722,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1424331818,
+                  "yes": 37080,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1611037768,
+                  "yes": 42431,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.171129614,
+                  "yes": 45053,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1400905671,
+                  "yes": 36866,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1501929435,
+                  "yes": 38867,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1424331818,
+                  "yes": 37445,
+                  "issued": 262144
+                }
+              }
+            }
+          }
+        },
+        "2": {
+          "cells": 10,
+          "ports": 120,
+          "two_stock_basis": 7140,
+          "initial_probability_over_exposure_squared_blank_weak_tracer": {
+            "toward_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "away_from_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "readings": {
+            "0": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.25": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3860,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147946144,
+                  "yes": 4040,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3821,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147463872,
+                  "yes": 3840,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3895,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3974,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147947557,
+                  "yes": 3828,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3909,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147464225,
+                  "yes": 3923,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3683,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.5": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 13078,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0502974451,
+                  "yes": 13132,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12920,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496402308,
+                  "yes": 12745,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 12954,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 13040,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0503064275,
+                  "yes": 13214,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12880,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496424764,
+                  "yes": 12875,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 13064,
+                  "issued": 262144
+                }
+              }
+            },
+            "1": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 28034,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1091752184,
+                  "yes": 28534,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26494,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1036796281,
+                  "yes": 27539,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26718,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27884,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1096884416,
+                  "yes": 29032,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26667,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1038079339,
+                  "yes": 26985,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26769,
+                  "issued": 262144
+                }
+              }
+            },
+            "2": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506533,
+                  "yes": 42847,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1629725875,
+                  "yes": 42575,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.143044215,
+                  "yes": 37649,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1499307534,
+                  "yes": 39529,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486603,
+                  "yes": 37883,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506533,
+                  "yes": 42722,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1738496051,
+                  "yes": 45222,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.143044215,
+                  "yes": 37393,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1526500078,
+                  "yes": 39860,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486603,
+                  "yes": 38170,
+                  "issued": 262144
+                }
+              }
+            }
+          }
+        },
+        "3": {
+          "cells": 19,
+          "ports": 228,
+          "two_stock_basis": 25878,
+          "initial_probability_over_exposure_squared_blank_weak_tracer": {
+            "toward_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "away_from_compact_cell": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "readings": {
+            "0": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.25": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3867,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147946144,
+                  "yes": 3836,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3888,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147463872,
+                  "yes": 3812,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3995,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0147565333,
+                  "yes": 3824,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0147947557,
+                  "yes": 3864,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147359033,
+                  "yes": 3861,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0147464225,
+                  "yes": 3864,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0147317094,
+                  "yes": 3916,
+                  "issued": 262144
+                }
+              }
+            },
+            "0.5": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 13096,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0502974451,
+                  "yes": 13057,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12865,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496402308,
+                  "yes": 12891,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 12978,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.0497997986,
+                  "yes": 13060,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.0503064275,
+                  "yes": 13269,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494618147,
+                  "yes": 12807,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.0496424764,
+                  "yes": 12893,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.0494313232,
+                  "yes": 13307,
+                  "issued": 262144
+                }
+              }
+            },
+            "1": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27794,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1091752184,
+                  "yes": 28894,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26558,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1036796281,
+                  "yes": 27371,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 26528,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.105832365,
+                  "yes": 27466,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1096884415,
+                  "yes": 28603,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1008670252,
+                  "yes": 26400,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1038079339,
+                  "yes": 27166,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1016025798,
+                  "yes": 27012,
+                  "issued": 262144
+                }
+              }
+            },
+            "2": {
+              "toward_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506225,
+                  "yes": 42946,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1629725456,
+                  "yes": 42802,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1430441694,
+                  "yes": 37398,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1499307158,
+                  "yes": 39187,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486218,
+                  "yes": 37986,
+                  "issued": 262144
+                }
+              },
+              "away_from_compact_cell": {
+                "probe_only": {
+                  "predicted_probability": 0.1632506225,
+                  "yes": 43023,
+                  "issued": 262144
+                },
+                "compact_only": {
+                  "predicted_probability": 0.0,
+                  "yes": 0,
+                  "issued": 262144
+                },
+                "compact_and_probe": {
+                  "predicted_probability": 0.1738495634,
+                  "yes": 45576,
+                  "issued": 262144
+                },
+                "arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1430441694,
+                  "yes": 37473,
+                  "issued": 262144
+                },
+                "distinguishable_tracer_arrival": {
+                  "predicted_probability": 0.1526499703,
+                  "yes": 39770,
+                  "issued": 262144
+                },
+                "tracer_arrival_and_original_compact_mode": {
+                  "predicted_probability": 0.1449486218,
+                  "yes": 38179,
+                  "issued": 262144
+                }
+              }
+            }
+          }
+        }
+      },
+      "signed_cell_potential_recoil": {
+        "held": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.4722894136,
+              "yes": 123979,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.5,
+              "yes": 131340,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.5557601718,
+              "yes": 145975,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.5,
+              "yes": 131100,
+              "issued": 262144
+            }
+          }
+        ],
+        "forward": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.2058874565,
+              "yes": 53949,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.2919265817,
+              "yes": 76540,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.0453512866,
+              "yes": 11895,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.2325449939,
+              "yes": 60990,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.1731781896,
+              "yes": 45544,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.8784012477,
+              "yes": 230242,
+              "issued": 262144
+            }
+          }
+        ],
+        "reverse": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.1114081423,
+              "yes": 29236,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.2919265817,
+              "yes": 76771,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.9546487134,
+              "yes": 250314,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.1002848014,
+              "yes": 26406,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.1731781896,
+              "yes": 45558,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.1215987523,
+              "yes": 32012,
+              "issued": 262144
+            }
+          }
+        ],
+        "echo": [
+          {
+            "exposure": 4,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.2058874565,
+              "yes": 54427,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 0.2919265817,
+              "yes": 76781,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.0453512866,
+              "yes": 12013,
+              "issued": 262144
+            }
+          },
+          {
+            "exposure": 8,
+            "compact_source_in_original_cell": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "gateway_control_enters_same_cell": {
+              "predicted_probability": 0.1999901845,
+              "yes": 52895,
+              "issued": 262144
+            },
+            "ramsey_x_against_held_compact_replica": {
+              "predicted_probability": 1.0,
+              "yes": 262144,
+              "issued": 262144
+            },
+            "ramsey_y_against_held_compact_replica": {
+              "predicted_probability": 0.5,
+              "yes": 131110,
+              "issued": 262144
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

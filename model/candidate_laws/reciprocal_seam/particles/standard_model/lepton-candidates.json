@@ -1,0 +1,507 @@
+{
+  "cohorts": {
+    "l13": {
+      "row_digest": "67db1331cb2a7757eec103f7d5e58977e86e9ed4128881b844640239b9ff4c2d",
+      "guide_register_digest": "4f3372d17ce56dd27f3a22527703291e5842ba9dc095bd8bbe7b7633b6088767",
+      "signed_third_observer_deliveries": 1881,
+      "pure_receipt_cohorts": {
+        "archived_lower_only": {
+          "single_seam_dipole": {
+            "count": 775,
+            "mean_finite_entropy_inertia": 1.0024408441638808,
+            "mean_finite_direct_inertia": 1.0055511522623781
+          },
+          "extended_balanced_path": {
+            "count": 57,
+            "mean_finite_entropy_inertia": 1.0027879529807446,
+            "mean_finite_direct_inertia": 0.9938419430838598
+          },
+          "path_with_internal_face_sum": {
+            "count": 59,
+            "mean_finite_entropy_inertia": 1.0003854128845127,
+            "mean_finite_direct_inertia": 0.998745785117868
+          },
+          "excluded_rare_branched_sources": 0
+        },
+        "archived_upper_only": {
+          "single_seam_dipole": {
+            "count": 846,
+            "mean_finite_entropy_inertia": 1.001580488803862,
+            "mean_finite_direct_inertia": 1.0017002813032356
+          },
+          "extended_balanced_path": {
+            "count": 69,
+            "mean_finite_entropy_inertia": 1.000500656006652,
+            "mean_finite_direct_inertia": 1.0052318303895569
+          },
+          "path_with_internal_face_sum": {
+            "count": 66,
+            "mean_finite_entropy_inertia": 1.0023190789518073,
+            "mean_finite_direct_inertia": 1.0095559251187547
+          },
+          "excluded_rare_branched_sources": 1
+        }
+      },
+      "both_sign_footprint_receipts": 8
+    },
+    "l202": {
+      "row_digest": "794982fbdaf62264d5f31bde9a8f0c040783f41d94e9f2894519e9c73a2d0e6e",
+      "guide_register_digest": "aff2539b98b19856bc2e2a021d632d0931c57876e70c59842b34cf99f110b12c",
+      "signed_third_observer_deliveries": 24700,
+      "pure_receipt_cohorts": {
+        "archived_lower_only": {
+          "single_seam_dipole": {
+            "count": 10647,
+            "mean_finite_entropy_inertia": 1.0018122738947046,
+            "mean_finite_direct_inertia": 1.0044096840613506
+          },
+          "extended_balanced_path": {
+            "count": 841,
+            "mean_finite_entropy_inertia": 1.0010385392113506,
+            "mean_finite_direct_inertia": 1.0048208543232247
+          },
+          "path_with_internal_face_sum": {
+            "count": 768,
+            "mean_finite_entropy_inertia": 1.0021756916928337,
+            "mean_finite_direct_inertia": 1.0024326812042996
+          },
+          "excluded_rare_branched_sources": 12
+        },
+        "archived_upper_only": {
+          "single_seam_dipole": {
+            "count": 10688,
+            "mean_finite_entropy_inertia": 1.0018769961371798,
+            "mean_finite_direct_inertia": 1.0041907101647318
+          },
+          "extended_balanced_path": {
+            "count": 825,
+            "mean_finite_entropy_inertia": 1.0013575800938619,
+            "mean_finite_direct_inertia": 1.0024026551659195
+          },
+          "path_with_internal_face_sum": {
+            "count": 822,
+            "mean_finite_entropy_inertia": 1.002448891987432,
+            "mean_finite_direct_inertia": 1.0003600586185382
+          },
+          "excluded_rare_branched_sources": 11
+        }
+      },
+      "both_sign_footprint_receipts": 86
+    }
+  },
+  "selection_shapes": [
+    "single_seam_dipole",
+    "extended_balanced_path",
+    "path_with_internal_face_sum"
+  ],
+  "prediction_tests": {
+    "archived_lower": {
+      "entropy": [
+        {
+          "training_sources": 891,
+          "held_out_sources": 12256,
+          "injected_units_in_interior_path": 0,
+          "common_training_mass": 1.002326943779008,
+          "shape_training_mass": [
+            1.0024408441638808,
+            1.0027879529807446,
+            1.0003854128845127
+          ],
+          "held_out_rms_common": 0.015994322537298707,
+          "held_out_rms_separate_shapes": 0.016007091582843955,
+          "observed_summed_squared_error_improvement": -0.005008138816639196,
+          "frame_matched_shuffle_central_95": [
+            -0.006775249422850815,
+            -8.783233947716744e-07
+          ],
+          "one_sided_shuffle_p": 0.816,
+          "electron_anchored_test_mev_by_shape": [
+            0.5107365654748134,
+            0.5103421057491118,
+            0.5109218404638363
+          ]
+        },
+        {
+          "training_sources": 891,
+          "held_out_sources": 12256,
+          "injected_units_in_interior_path": 0.01,
+          "common_training_mass": 1.002989121107852,
+          "shape_training_mass": [
+            1.0024408441638808,
+            1.0027879529807446,
+            1.0103854128845124
+          ],
+          "held_out_rms_common": 0.01619337733605433,
+          "held_out_rms_separate_shapes": 0.016007091582843958,
+          "observed_summed_squared_error_improvement": 0.07351747635861816,
+          "frame_matched_shuffle_central_95": [
+            -0.05833061126375565,
+            -0.03111523671009029
+          ],
+          "one_sided_shuffle_p": 0.001,
+          "electron_anchored_test_mev_by_shape": [
+            0.5103993752027041,
+            0.5100051759008515,
+            0.5156792885227574
+          ]
+        }
+      ],
+      "direct": [
+        {
+          "training_sources": 891,
+          "held_out_sources": 12256,
+          "injected_units_in_interior_path": 0,
+          "common_training_mass": 1.002326943779008,
+          "shape_training_mass": [
+            1.0024408441638808,
+            1.0027879529807446,
+            1.0003854128845127
+          ],
+          "held_out_rms_common": 0.05230466428279565,
+          "held_out_rms_separate_shapes": 0.05230196699043722,
+          "observed_summed_squared_error_improvement": 0.003458087600897386,
+          "frame_matched_shuffle_central_95": [
+            -0.014194307147256424,
+            0.00917646377959613
+          ],
+          "one_sided_shuffle_p": 0.153,
+          "electron_anchored_test_mev_by_shape": [
+            0.5120607580228691,
+            0.5122703778217548,
+            0.5110528569664979
+          ]
+        },
+        {
+          "training_sources": 891,
+          "held_out_sources": 12256,
+          "injected_units_in_interior_path": 0.01,
+          "common_training_mass": 1.002989121107852,
+          "shape_training_mass": [
+            1.0024408441638808,
+            1.0027879529807446,
+            1.0103854128845124
+          ],
+          "held_out_rms_common": 0.0523369253273203,
+          "held_out_rms_separate_shapes": 0.05230196699043721,
+          "observed_summed_squared_error_improvement": 0.044832468206685405,
+          "frame_matched_shuffle_central_95": [
+            -0.08980718508837597,
+            -0.0029751540880862876
+          ],
+          "one_sided_shuffle_p": 0.001,
+          "electron_anchored_test_mev_by_shape": [
+            0.5117226935136759,
+            0.5119321749207529,
+            0.5158102185278132
+          ]
+        }
+      ]
+    },
+    "archived_upper_control": {
+      "entropy": [
+        {
+          "training_sources": 981,
+          "held_out_sources": 12335,
+          "injected_units_in_interior_path": 0,
+          "common_training_mass": 1.0015542283418404,
+          "shape_training_mass": [
+            1.001580488803862,
+            1.000500656006652,
+            1.0023190789518073
+          ],
+          "held_out_rms_common": 0.015907944246847484,
+          "held_out_rms_separate_shapes": 0.015907322500260987,
+          "observed_summed_squared_error_improvement": 0.0002439990482039356,
+          "frame_matched_shuffle_central_95": [
+            -0.003645035753108039,
+            0.000795797566908151
+          ],
+          "one_sided_shuffle_p": 0.067,
+          "electron_anchored_test_mev_by_shape": [
+            0.5111636287474309,
+            0.5108986195790841,
+            0.5114554134267953
+          ]
+        },
+        {
+          "training_sources": 981,
+          "held_out_sources": 12335,
+          "injected_units_in_interior_path": 0.01,
+          "common_training_mass": 1.0022270112164584,
+          "shape_training_mass": [
+            1.001580488803862,
+            1.000500656006652,
+            1.0123190789518073
+          ],
+          "held_out_rms_common": 0.016125637082791803,
+          "held_out_rms_separate_shapes": 0.015907322500260987,
+          "observed_summed_squared_error_improvement": 0.08626188921973998,
+          "frame_matched_shuffle_central_95": [
+            -0.10992665431997337,
+            -0.07221995850168848
+          ],
+          "one_sided_shuffle_p": 0.001,
+          "electron_anchored_test_mev_by_shape": [
+            0.5108204907839754,
+            0.5105556595130791,
+            0.5162107143818465
+          ]
+        }
+      ],
+      "direct": [
+        {
+          "training_sources": 981,
+          "held_out_sources": 12335,
+          "injected_units_in_interior_path": 0,
+          "common_training_mass": 1.0015542283418404,
+          "shape_training_mass": [
+            1.001580488803862,
+            1.000500656006652,
+            1.0023190789518073
+          ],
+          "held_out_rms_common": 0.05202336547513841,
+          "held_out_rms_separate_shapes": 0.052025625404975406,
+          "observed_summed_squared_error_improvement": -0.0029004940733514673,
+          "frame_matched_shuffle_central_95": [
+            -0.008647405214385274,
+            0.006509694958521449
+          ],
+          "one_sided_shuffle_p": 0.665,
+          "electron_anchored_test_mev_by_shape": [
+            0.5123440994666582,
+            0.5114318231242361,
+            0.5103896781630761
+          ]
+        },
+        {
+          "training_sources": 981,
+          "held_out_sources": 12335,
+          "injected_units_in_interior_path": 0.01,
+          "common_training_mass": 1.0022270112164584,
+          "shape_training_mass": [
+            1.001580488803862,
+            1.000500656006652,
+            1.0123190789518073
+          ],
+          "held_out_rms_common": 0.05203859855139398,
+          "held_out_rms_separate_shapes": 0.052025625404975406,
+          "observed_summed_squared_error_improvement": 0.016652748510658455,
+          "frame_matched_shuffle_central_95": [
+            -0.1589803730648473,
+            -0.027901630153418514
+          ],
+          "one_sided_shuffle_p": 0.002,
+          "electron_anchored_test_mev_by_shape": [
+            0.512000169067482,
+            0.5110885051251381,
+            0.5151456945333239
+          ]
+        }
+      ]
+    }
+  },
+  "preexisting_lower_exemplars": [
+    {
+      "source": 1431127786,
+      "birth_partner": 1431127797,
+      "surface_component": 4293383343,
+      "third_receiver": 1431127787,
+      "archived_tag": "lower",
+      "shape": "branched_component",
+      "lower_Q": -0.9964710273515085,
+      "upper_Q": -0.0015806471221740392,
+      "source_and_receiver_contour_sums": [
+        -2,
+        -2
+      ],
+      "exact_matching_distinct_faces": 1
+    },
+    {
+      "source": 1463828505,
+      "birth_partner": 1464008742,
+      "surface_component": 4391485517,
+      "third_receiver": 1463828507,
+      "archived_tag": "lower",
+      "shape": "single_seam_dipole",
+      "lower_Q": -0.9947057219362055,
+      "upper_Q": 0.002654401501997028,
+      "source_and_receiver_contour_sums": [
+        0,
+        -2
+      ],
+      "exact_matching_distinct_faces": 1
+    },
+    {
+      "source": 1430280585,
+      "birth_partner": 1430280966,
+      "surface_component": 4290841757,
+      "third_receiver": 1430280587,
+      "archived_tag": "lower",
+      "shape": "extended_balanced_path",
+      "lower_Q": -0.9991184430028615,
+      "upper_Q": 0.002357013585516432,
+      "source_and_receiver_contour_sums": [
+        -1,
+        0
+      ],
+      "exact_matching_distinct_faces": 0
+    },
+    {
+      "source": 1430275750,
+      "birth_partner": 1430275929,
+      "surface_component": 4290827250,
+      "third_receiver": 1430275751,
+      "archived_tag": "lower",
+      "shape": "path_with_internal_face_sum",
+      "lower_Q": -0.9925901025795001,
+      "upper_Q": -0.0015865694410191478,
+      "source_and_receiver_contour_sums": [
+        -1,
+        -2
+      ],
+      "exact_matching_distinct_faces": 0
+    }
+  ],
+  "upper_receipt_with_charge_and_matching_nonzero_contour_sums": {
+    "source": 1608756904,
+    "birth_partner": 1608756948,
+    "surface_component": 4826270652,
+    "third_receiver": 1608756907,
+    "archived_tag": "upper",
+    "shape": "branched_component",
+    "lower_Q": -1.001389223503025,
+    "upper_Q": -0.00023047237483131422,
+    "source_and_receiver_contour_sums": [
+      -1,
+      -1
+    ],
+    "exact_matching_distinct_faces": 0
+  },
+  "positive_hole_control": {
+    "source_index": 1431127786,
+    "birth": {
+      "source": 1431127786,
+      "partner": 1431127797,
+      "record": 4293383343,
+      "shape": 7,
+      "record_flags": 0,
+      "birth_sign": 1,
+      "rank": 1,
+      "source_core": 1,
+      "partner_core": 1,
+      "source_slot": 0,
+      "partner_slot": 2,
+      "source_rank": 1,
+      "partner_rank": 1,
+      "source_word": 18,
+      "partner_word": 24,
+      "source_frame": 0,
+      "partner_frame": 1,
+      "source_gateway": 0,
+      "partner_gateway": 3,
+      "source_target": 5,
+      "partner_target": 4,
+      "predicate_mask": 511
+    },
+    "cycle": [
+      4,
+      3,
+      2,
+      6,
+      7,
+      8,
+      9,
+      5,
+      0,
+      11
+    ],
+    "lower_filled_reference_sites": 10,
+    "adjacent_site": 3,
+    "counts_after_one_unforced_guide_exposure": [
+      153842,
+      50981,
+      3438,
+      93,
+      2,
+      0,
+      1,
+      87,
+      3428,
+      50272
+    ],
+    "filled_reference_vacancy_counts": 0,
+    "issued_localization_runs": 262144,
+    "adjacent_arrival_probability": 0.1936445226237871,
+    "signed_meter_trials_per_word": 262144,
+    "vacancy_and_lower_meter": {
+      "vacant": {
+        "bright_counts_per_word": [
+          130913,
+          130702,
+          131123,
+          131237,
+          130523,
+          130901,
+          131793,
+          130857,
+          130539,
+          130765,
+          131006,
+          131322,
+          130713,
+          130962,
+          130932,
+          131078,
+          131225,
+          131056,
+          130898,
+          131004,
+          131142,
+          130978,
+          130857,
+          131527
+        ],
+        "charge_reading": -0.002358612518532668
+      },
+      "lower_stock": {
+        "bright_counts_per_word": [
+          80998,
+          181091,
+          98286,
+          163863,
+          98252,
+          164136,
+          115470,
+          146809,
+          98322,
+          163768,
+          125728,
+          135803,
+          70310,
+          191587,
+          98399,
+          164235,
+          115501,
+          146869,
+          70638,
+          191363,
+          126236,
+          135924,
+          80801,
+          181466
+        ],
+        "charge_reading": -0.9999907635177119
+      }
+    },
+    "measured_local_hole_excess_charge": 0.9976321509991792,
+    "charge_99_radius": 0.007341476104178549,
+    "equal_one_particle_and_one_hole_hamiltonians": true,
+    "reference": "Ten occupied lower stocks in the matched reference. Park all external bonds. An independently supplied empty address on this filled reference is a positively charged hole."
+  },
+  "electron_scale_mev": 0.51099895069,
+  "muon_and_tau_ratios": [
+    206.76828270846718,
+    3477.3652619063464
+  ],
+  "scope": "Actual signed Z receipts receive an immutable native source, birth partner, footprint, and third receiver. Independently commissioned guide assays weigh the known lower stock re-prepared on those births. The upper-tag group controls for the original archive sign; it does not represent a fresh upper-stock guide mass measurement."
+}

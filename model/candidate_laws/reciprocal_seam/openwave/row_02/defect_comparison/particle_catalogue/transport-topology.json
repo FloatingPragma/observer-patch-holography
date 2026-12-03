@@ -1,0 +1,207 @@
+{
+  "law": "Reciprocal Seam v3",
+  "release": "20261201-versioned-v3",
+  "audited_primary_material_kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "fixed_contour_terminal_update_theorem_sha256": "9e0d41c3eac5c7b2749c5856dca08f2602f156a3af6c95843d4a9f0706563d3b",
+  "measurement": "Three native faces in outgoing slot order per station. Their radial seams cancel. The external perimeter is independently summed over arcs away from the tagged station. Missing reporting ports censor a face. Curl is measured in signed strict-service increments.",
+  "scope": "Every archived distinct third delivery from a complete marked component in the trimmed Level 13 first shard or Level 202 radius-3000 core. The settled formation receipts precede terminal acquisition. Matching contours on this cut give spatial compatibility only.",
+  "topology_certified_deliveries": 0,
+  "boards": {
+    "l13": {
+      "bookings": 5544,
+      "participating_footprints": 5484,
+      "archive_coverage": {
+        "boundary_truncated_components_in_signed_seam_census": 177,
+        "complete_component_strict_seams": 43540,
+        "distinct_third_excluded_incomplete_footprint": 30,
+        "formed_acquisitions_one_or_more_participants_outside_core": 12,
+        "formed_acquisitions_source_in_core": 12510,
+        "formed_booked_back_to_original_partner_all_in_core": 6924,
+        "formed_booked_to_distinct_third_all_in_core": 5574,
+        "formed_weak_half_station_records": 87537,
+        "native_owners_in_local_input_including_exterior": 1048576,
+        "participating_owners": 1024144,
+        "prepared_choi_acquisitions_source_and_receiver_in_core": 173011,
+        "prepared_choi_acquisitions_source_in_core": 173011,
+        "prepared_choi_stock_station_records": 731656,
+        "vacant_or_double_station_records": 204951
+      },
+      "receiver_faces_covered": {
+        "2": 18,
+        "3": 5526
+      },
+      "forming_face_comparison": {
+        "coverage_partial": 18,
+        "distinct_nonmatching": 37,
+        "distinct_sign_match": 971,
+        "receiver_quiet": 102,
+        "shared_only": 4404,
+        "source_quiet": 12
+      },
+      "distinct_from_forming_pair_audit": {
+        "marked_source_distinct_nonzero_at_receiver": 1008,
+        "marked_source_distinct_nonzero_inside_forming_component": 0,
+        "marked_source_distinct_nonzero_outside_forming_component": 1008
+      },
+      "sender_Z_receiver_lower_by_comparison": {
+        "coverage_partial": 3,
+        "distinct_nonmatching": 8,
+        "distinct_sign_match": 135,
+        "receiver_quiet": 17,
+        "shared_only": 730,
+        "source_quiet": 2
+      },
+      "station_outer_boundary_comparison": {
+        "appeared": 4169,
+        "coverage_partial": 18,
+        "different_nonzero": 500,
+        "lost": 321,
+        "same_nonzero": 268,
+        "zero_at_both": 268
+      },
+      "examples": {
+        "marked_source_quiet_receiver_lower_Z": {
+          "component_id": 208176,
+          "source_offset": 69392,
+          "partner_offset": 69568,
+          "receiver_offset": 69395,
+          "source_forming_faces": [
+            [
+              206832,
+              1
+            ],
+            [
+              208177,
+              0
+            ]
+          ],
+          "receiver_faces": [
+            [
+              208177,
+              0
+            ],
+            [
+              208180,
+              0
+            ],
+            [
+              207073,
+              0
+            ]
+          ],
+          "source_star_sum": 1,
+          "receiver_star_sum": 0
+        }
+      },
+      "input_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+        "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+        "level13-material-identity.json": "c727c9448691c436977623859f26af357d9dc4b10240fb2cfd160d21027393ad",
+        "l13-receipts.csv.gz": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324",
+        "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+        "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+      }
+    },
+    "l202": {
+      "bookings": 74020,
+      "participating_footprints": 73223,
+      "archive_coverage": {
+        "boundary_truncated_components_in_signed_seam_census": 555,
+        "complete_component_strict_seams": 576998,
+        "distinct_third_excluded_incomplete_footprint": 87,
+        "formed_acquisitions_one_or_more_participants_outside_core": 71,
+        "formed_acquisitions_source_in_core": 164966,
+        "formed_booked_back_to_original_partner_all_in_core": 90788,
+        "formed_booked_to_distinct_third_all_in_core": 74107,
+        "formed_weak_half_station_records": 1155860,
+        "native_owners_in_local_input_including_exterior": 14382469,
+        "participating_owners": 13504501,
+        "prepared_choi_acquisitions_source_and_receiver_in_core": 2272640,
+        "prepared_choi_acquisitions_source_in_core": 2273398,
+        "prepared_choi_stock_station_records": 9647286,
+        "vacant_or_double_station_records": 2701355
+      },
+      "receiver_faces_covered": {
+        "1": 10,
+        "2": 15,
+        "3": 73995
+      },
+      "forming_face_comparison": {
+        "coverage_partial": 25,
+        "distinct_nonmatching": 489,
+        "distinct_sign_match": 13460,
+        "receiver_quiet": 1720,
+        "shared_only": 58217,
+        "source_quiet": 109
+      },
+      "distinct_from_forming_pair_audit": {
+        "marked_source_distinct_nonzero_at_receiver": 13949,
+        "marked_source_distinct_nonzero_inside_forming_component": 0,
+        "marked_source_distinct_nonzero_outside_forming_component": 13949
+      },
+      "sender_Z_receiver_lower_by_comparison": {
+        "coverage_partial": 4,
+        "distinct_nonmatching": 95,
+        "distinct_sign_match": 2174,
+        "receiver_quiet": 269,
+        "shared_only": 9751,
+        "source_quiet": 18
+      },
+      "station_outer_boundary_comparison": {
+        "appeared": 55699,
+        "coverage_partial": 25,
+        "different_nonzero": 6858,
+        "lost": 4642,
+        "same_nonzero": 3242,
+        "zero_at_both": 3554
+      },
+      "examples": {
+        "marked_source_quiet_receiver_lower_Z": {
+          "component_id": 4290841757,
+          "source_offset": 1430280585,
+          "partner_offset": 1430280966,
+          "receiver_offset": 1430280587,
+          "source_forming_faces": [
+            [
+              4290841753,
+              0
+            ],
+            [
+              4290841734,
+              -1
+            ]
+          ],
+          "receiver_faces": [
+            [
+              4290841753,
+              0
+            ],
+            [
+              4290841756,
+              0
+            ],
+            [
+              4290841754,
+              0
+            ]
+          ],
+          "source_star_sum": -1,
+          "receiver_star_sum": 0
+        }
+      },
+      "input_sha256": {
+        "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+        "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+        "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+        "level202-central.json": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+        "l202-receipts.csv.gz": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+      }
+    }
+  },
+  "table_sha256": "1afac9e72c3f6e4f06b0338cf5ae94bcb55f478a6e5f1164bf14d9862e407411"
+}

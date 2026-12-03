@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from model.experiments.joined_seam.replay import LOADS, VACANT, WEAK_DOWN, WEAK_UP
-from ...v3.thermal_probes.work.work_probe import INITIAL_WEIGHT, MAX_WEIGHT, instrument, observed, step, unload
+from ...thermal_probes.work.work_probe import INITIAL_WEIGHT, MAX_WEIGHT, instrument, observed, step, unload
 from .core_bookings import HERE, INPUT, INPUT_SHA256, level202_rows, require
 
 

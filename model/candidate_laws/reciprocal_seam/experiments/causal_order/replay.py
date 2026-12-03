@@ -291,7 +291,7 @@ def compile_arm(rows, runner, later, copies):
 
 
 def run(runner):
-    late_path = Path(__file__).resolve().parents[1] / "neutral_current/later_comparison_results.json"
+    late_path = Path(__file__).resolve().parents[1] / "../../reciprocal_seam_history/experiments/neutral_current/later_comparison_results.json"
     late = json.loads(late_path.read_text())
     if (
         late["untreated_sha256"] != runner.untreated_hash

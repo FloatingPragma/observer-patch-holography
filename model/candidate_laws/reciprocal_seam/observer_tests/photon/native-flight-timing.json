@@ -1,0 +1,133 @@
+{
+  "schema": "reciprocal-seam-v3.native-photon-flight-timing.v1",
+  "scope": "Original Level 202 formed pair behind the LDC electric modulation lead. Change only the terminal word on the same realized booking and detector draws. Compare all archived endpoint bytes, and distinguish a scheduled joint spin read from a clocked field arrival.",
+  "footprint": 4290827250,
+  "original_active_source": 1430275750,
+  "original_partner": 1430275929,
+  "booked_receiver": 1430275751,
+  "source_partner_gateway_slots": [
+    0,
+    2
+  ],
+  "source_receiver_gateway_slots": [
+    1,
+    1
+  ],
+  "source_receiver_material_mouths": [
+    0,
+    3
+  ],
+  "archived_terminal_word": 136,
+  "archived_weak_axes": [
+    2,
+    2
+  ],
+  "archived_booked_receiver_copy_and_idle_copy": [
+    18,
+    18
+  ],
+  "archived_source_exposures_only": [
+    98,
+    182
+  ],
+  "original_partner_has_independent_reception_clock": false,
+  "booked_receiver_has_independent_reception_clock": false,
+  "nonidle_words_compared_with_idle": 156,
+  "words_changing_original_partner_bits_in_matched_joint_replay": 48,
+  "word_ids_changing_original_partner_bits_in_matched_joint_replay": [
+    26,
+    30,
+    32,
+    33,
+    38,
+    39,
+    41,
+    45,
+    46,
+    47,
+    51,
+    53,
+    54,
+    55,
+    59,
+    62,
+    64,
+    67,
+    69,
+    70,
+    74,
+    82,
+    83,
+    86,
+    87,
+    89,
+    91,
+    92,
+    95,
+    99,
+    101,
+    104,
+    107,
+    110,
+    115,
+    118,
+    122,
+    124,
+    126,
+    130,
+    134,
+    136,
+    138,
+    139,
+    140,
+    147,
+    149,
+    152
+  ],
+  "words_changing_source_exposures_or_hand": 156,
+  "words_changing_booked_receiver_bytes": 0,
+  "ordinary_journal_inputs_unchanged_for_every_word": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    47
+  ],
+  "enrolled_neighbour_counts_at_hops_1_2_3": [
+    3,
+    5,
+    7
+  ],
+  "farther_guide_probe_offset_and_enrolled_hops": [
+    1430275931,
+    2
+  ],
+  "changed_direct_terminal_records_beyond_one_hop_for_any_word": 0,
+  "held_stock_positive_control": {
+    "source": 1597151115,
+    "booked_receiver": 1597151112,
+    "changed_copy_bytes": [
+      10,
+      9
+    ]
+  },
+  "same_tag_carrier_free_arrival": null,
+  "same_event_independent_reconstructed_distance": null,
+  "speed_in_reconstructed_volume": null,
+  "input_sha256": {
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "native_response_table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "ldc_candidate_association": "3704b7c8410dd592460c640bcba9d44dcbd9728a1ecc99bff3640eccc84bda8b"
+  }
+}

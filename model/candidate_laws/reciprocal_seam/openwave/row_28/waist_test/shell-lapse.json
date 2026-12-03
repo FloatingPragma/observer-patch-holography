@@ -1,0 +1,93 @@
+{
+  "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "input_sha256": {
+    "waist_test/results.json": "172d6d472b3e28f15b10359b1ae61f9b88d686abee9613357707c8cd881ee473",
+    "beacon_area/results.json": "2bdc95ad68c61c7e1de29f56525b414d0de72c99ba8660bc55f22a7174d19379",
+    "beacon_observation/results.json": "5735f574a308bd1c36c808906237848c1e41dd2e27935437327d9dfb854e47c7"
+  },
+  "reflector_offsets": [
+    1597151106,
+    1597151113,
+    1597151119
+  ],
+  "radial_returns": 3,
+  "ordered_transverse_returns": 6,
+  "chord_over_diameter_estimate": 1.029021206,
+  "chord_over_diameter_joint_99_lower": 0.918527642,
+  "static_lapse_upper_from_three_tours": 0.383819005,
+  "independent_preselected_beacon_lapse_joint_99_lower": 0.999103034,
+  "largest_possible_shortest_chord_ratio_at_beacon_lower": 0.866090152,
+  "lapse_intervals_disjoint": true,
+  "sampling_scope": "At least 98% joint coverage by a union bound on the two registered 99% count panels, under their detector models and unwrap branches.",
+  "known_static_tetrahedron_controls": [
+    {
+      "radial_return": 2,
+      "known_lapse": 0.925007452,
+      "allowed_lapse_upper": 1.0
+    },
+    {
+      "radial_return": 4,
+      "known_lapse": 0.747699918,
+      "allowed_lapse_upper": 1.0
+    },
+    {
+      "radial_return": 8,
+      "known_lapse": 0.38797819,
+      "allowed_lapse_upper": 0.751028384
+    }
+  ],
+  "fixed_delay": [
+    {
+      "source_offset": 1597151106,
+      "crests": 7,
+      "pairs": 21,
+      "true_phase_ratio_by_central_duty": {
+        "1": "1",
+        "2": "1/2"
+      }
+    },
+    {
+      "source_offset": 1597151119,
+      "crests": 7,
+      "pairs": 21,
+      "true_phase_ratio_by_central_duty": {
+        "1": "1",
+        "2": "1/2"
+      }
+    },
+    {
+      "source_offset": 1597151113,
+      "crests": 7,
+      "pairs": 21,
+      "true_phase_ratio_by_central_duty": {
+        "1": "1",
+        "2": "1/2"
+      }
+    }
+  ],
+  "equal_area_per_responder_test": {
+    "durations_in_registered_central_pulses": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "responders": [
+      3,
+      5,
+      5,
+      22
+    ],
+    "radius_in_c_times_pulse_units_from_first_two_counts": 1.049470401,
+    "predicted_withheld_counts": [
+      5.451880108,
+      5.462551926
+    ],
+    "last_doubling_count_ratio": 4.4,
+    "last_duration_ratio_joint_99_upper": 2.035092964,
+    "last_area_ratio_upper_on_static_branch": 4.14160337,
+    "supplied_static_control_radius": 2.5,
+    "recovered_control_radius_with_area_gain_seven": 2.5
+  }
+}

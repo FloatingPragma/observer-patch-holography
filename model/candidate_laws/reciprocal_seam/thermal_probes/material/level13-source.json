@@ -1,0 +1,1421 @@
+{
+  "law": "Reciprocal Seam v3",
+  "level": 13,
+  "seed": 2026120113,
+  "center": 1014049,
+  "source_sites": [
+    1002002,
+    1002014,
+    1014048,
+    1014240
+  ],
+  "arm_inputs": {
+    "10": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "11": [
+      2,
+      0,
+      2,
+      0
+    ],
+    "00": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "01": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  "meter_sites": [
+    1014049,
+    1014051
+  ],
+  "survey_hands": [
+    1002000,
+    1002013,
+    1014048,
+    1014052,
+    1014058,
+    1014069,
+    1014242
+  ],
+  "gate_controls": {
+    "quiet_withheld": [
+      [
+        1002012,
+        1002001
+      ]
+    ],
+    "strict_withheld": [
+      [
+        1014160,
+        1014163
+      ]
+    ]
+  },
+  "survey_hand_readouts": {
+    "10": {
+      "unchanged": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "quiet_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "strict_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      }
+    },
+    "11": {
+      "unchanged": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "quiet_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "strict_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      }
+    },
+    "00": {
+      "unchanged": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "quiet_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "strict_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      }
+    },
+    "01": {
+      "unchanged": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "quiet_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      },
+      "strict_withheld": {
+        "1002000": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 0
+        },
+        "1002013": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 2
+        },
+        "1014048": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        },
+        "1014052": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            97,
+            181
+          ],
+          "quadrature_word": 1
+        },
+        "1014058": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 6
+        },
+        "1014069": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            96,
+            180
+          ],
+          "quadrature_word": 0
+        },
+        "1014242": {
+          "historically_booked": true,
+          "retained": true,
+          "exposures": [
+            98,
+            182
+          ],
+          "quadrature_word": 4
+        }
+      }
+    }
+  },
+  "baseline_input": [
+    2,
+    0,
+    2,
+    0
+  ],
+  "identity_manifest_sha256": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0",
+  "used_shards_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+  },
+  "small_sphere_complete_validation": {
+    "arms_checked": 4,
+    "owners_per_arm": 80,
+    "contact_endpoint_words_per_arm": 240,
+    "changed_preparations": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "historically_booked_hand_checks": 56
+  },
+  "arms": {
+    "10": {
+      "terminal_changes": {
+        "1014051": [
+          1,
+          0
+        ],
+        "1014240": [
+          0,
+          1
+        ]
+      },
+      "changed_contacts": [
+        {
+          "sites": [
+            1002000,
+            1014048
+          ],
+          "archived_rank": 5,
+          "baseline": [
+            1,
+            2,
+            0
+          ],
+          "arm": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014048,
+            1014051
+          ],
+          "archived_rank": 10,
+          "baseline": [
+            2,
+            0,
+            1
+          ],
+          "arm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014048,
+            1014240
+          ],
+          "archived_rank": 11,
+          "baseline": [
+            1,
+            0,
+            0
+          ],
+          "arm": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "sites": [
+            1014050,
+            1014051
+          ],
+          "archived_rank": 22,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014049,
+            1014051
+          ],
+          "archived_rank": 25,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014160,
+            1014240
+          ],
+          "archived_rank": 26,
+          "baseline": [
+            0,
+            0,
+            0
+          ],
+          "arm": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014240,
+            1014243
+          ],
+          "archived_rank": 29,
+          "baseline": [
+            0,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "processed_opportunities": 12,
+      "certified_owners_read": 13,
+      "read_rows_sha256": "3f54aecf5a0b90e9da19465a5b384b8350ee6c239419918293358eefbbaf699e",
+      "meter_terminal": [
+        1,
+        0
+      ]
+    },
+    "11": {
+      "terminal_changes": {},
+      "changed_contacts": [],
+      "processed_opportunities": 10,
+      "certified_owners_read": 12,
+      "read_rows_sha256": "2766f61670616ad4219cdf80f097a533d98c55f09d729678a2133c351eb653e7",
+      "meter_terminal": [
+        1,
+        1
+      ]
+    },
+    "00": {
+      "terminal_changes": {
+        "1002014": [
+          0,
+          1
+        ],
+        "1014049": [
+          1,
+          0
+        ],
+        "1014051": [
+          1,
+          0
+        ],
+        "1014240": [
+          0,
+          1
+        ]
+      },
+      "changed_contacts": [
+        {
+          "sites": [
+            1002000,
+            1014048
+          ],
+          "archived_rank": 5,
+          "baseline": [
+            1,
+            2,
+            0
+          ],
+          "arm": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002002,
+            1002003
+          ],
+          "archived_rank": 0,
+          "baseline": [
+            2,
+            1,
+            3
+          ],
+          "arm": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "sites": [
+            1002002,
+            1014049
+          ],
+          "archived_rank": 8,
+          "baseline": [
+            2,
+            0,
+            1
+          ],
+          "arm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002002,
+            1002014
+          ],
+          "archived_rank": 9,
+          "baseline": [
+            1,
+            0,
+            0
+          ],
+          "arm": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "sites": [
+            1014048,
+            1014051
+          ],
+          "archived_rank": 10,
+          "baseline": [
+            2,
+            0,
+            1
+          ],
+          "arm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014048,
+            1014240
+          ],
+          "archived_rank": 11,
+          "baseline": [
+            1,
+            0,
+            0
+          ],
+          "arm": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "sites": [
+            1014050,
+            1014051
+          ],
+          "archived_rank": 22,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014049,
+            1014051
+          ],
+          "archived_rank": 25,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014160,
+            1014240
+          ],
+          "archived_rank": 26,
+          "baseline": [
+            0,
+            0,
+            0
+          ],
+          "arm": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014240,
+            1014243
+          ],
+          "archived_rank": 29,
+          "baseline": [
+            0,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014049,
+            1014060
+          ],
+          "archived_rank": 33,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002009,
+            1002014
+          ],
+          "archived_rank": 36,
+          "baseline": [
+            1,
+            0,
+            0
+          ],
+          "arm": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002014,
+            1002015
+          ],
+          "archived_rank": 42,
+          "baseline": [
+            0,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "processed_opportunities": 13,
+      "certified_owners_read": 14,
+      "read_rows_sha256": "d97fb390a3a2fb8605ba19698d0484d14696b1dddd7f109390d353d86de4efb7",
+      "meter_terminal": [
+        0,
+        0
+      ]
+    },
+    "01": {
+      "terminal_changes": {
+        "1002014": [
+          0,
+          1
+        ],
+        "1014049": [
+          1,
+          0
+        ]
+      },
+      "changed_contacts": [
+        {
+          "sites": [
+            1002002,
+            1002003
+          ],
+          "archived_rank": 0,
+          "baseline": [
+            2,
+            1,
+            3
+          ],
+          "arm": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "sites": [
+            1002002,
+            1014049
+          ],
+          "archived_rank": 8,
+          "baseline": [
+            2,
+            0,
+            1
+          ],
+          "arm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002002,
+            1002014
+          ],
+          "archived_rank": 9,
+          "baseline": [
+            1,
+            0,
+            0
+          ],
+          "arm": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "sites": [
+            1014049,
+            1014051
+          ],
+          "archived_rank": 25,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1014049,
+            1014060
+          ],
+          "archived_rank": 33,
+          "baseline": [
+            1,
+            1,
+            0
+          ],
+          "arm": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002009,
+            1002014
+          ],
+          "archived_rank": 36,
+          "baseline": [
+            1,
+            0,
+            0
+          ],
+          "arm": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "sites": [
+            1002014,
+            1002015
+          ],
+          "archived_rank": 42,
+          "baseline": [
+            0,
+            1,
+            0
+          ],
+          "arm": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "processed_opportunities": 12,
+      "certified_owners_read": 13,
+      "read_rows_sha256": "b96f1a5cd8baef343ae709cb5790771751bd6d5c3c38d7418937359a803ed3be",
+      "meter_terminal": [
+        0,
+        1
+      ]
+    }
+  },
+  "scope": "Exact terminal sharp material and changed reciprocal contact words. Only owners with a differing input transmit a difference. Other full-sphere contacts remain as deposited. Unchanged enrollment preserves journal supplier paths and origin-arrival versions. The study does not construct detector bookings, mechanical energy, proper volumes or pressures."
+}

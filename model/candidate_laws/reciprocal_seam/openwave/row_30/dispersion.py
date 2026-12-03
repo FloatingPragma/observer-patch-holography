@@ -11,7 +11,7 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-V3 = HERE.parents[1] / "v3"
+V3 = HERE.parents[1]
 
 
 def check_file(path, digest):

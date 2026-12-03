@@ -1,0 +1,604 @@
+{
+  "law": "Reciprocal Seam v3",
+  "sphere_level": 1,
+  "observers": 80,
+  "seed": 2026120113,
+  "native_material_and_journal_sha256": "81b4fd71fe848f60c6c093c2c1a1e569bb08cec6e8d54d75f4b9d56f7259eaae",
+  "source_reader": 13,
+  "source_words": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "seam": [
+    1,
+    3
+  ],
+  "word_11_birth_partners": [
+    25,
+    0
+  ],
+  "terminal_loads_by_word": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "ensembles_per_16": [
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      6,
+      2,
+      2,
+      6
+    ]
+  ],
+  "one_step_displacement": {
+    "complete_one_step_routes": [
+      {
+        "fixed": 3,
+        "from_to": [
+          1,
+          18
+        ],
+        "by_word": [
+          {
+            "loads_before": [
+              0,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              1,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              0,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              1,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "fixed": 3,
+        "from_to": [
+          1,
+          25
+        ],
+        "by_word": [
+          {
+            "loads_before": [
+              0,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              1,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              0,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              1,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "fixed": 1,
+        "from_to": [
+          3,
+          0
+        ],
+        "by_word": [
+          {
+            "loads_before": [
+              0,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              0,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              1,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "loads_before": [
+              1,
+              1
+            ],
+            "source_weights_half_gaps": {
+              "site": [
+                2,
+                2
+              ],
+              "bond": [
+                2,
+                2
+              ]
+            },
+            "bond_controls_02_20_half_gaps": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "unavailable_routes": [
+      {
+        "from_to": [
+          3,
+          2
+        ],
+        "reason": [
+          "unserved in at least one arm"
+        ]
+      }
+    ]
+  },
+  "existing_inverse_write_product_calibration": {
+    "charged": {
+      "product_probabilities_up_up_up_down_down_up_down_down": [
+        "0",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "mean_reference_prediction": "1/4",
+      "direct_word_11_probability": "1/4",
+      "work_spent_gaps": {
+        "words": [
+          "0",
+          "0",
+          "0",
+          "1/4"
+        ],
+        "independent": "1/16",
+        "three_quarters": "3/32",
+        "change": "1/32"
+      }
+    },
+    "orthogonal": {
+      "product_probabilities_up_up_up_down_down_up_down_down": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "mean_reference_prediction": "0",
+      "direct_word_11_probability": "0",
+      "work_spent_gaps": {
+        "words": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "independent": "0",
+        "three_quarters": "0",
+        "change": "0"
+      }
+    }
+  },
+  "alternative_two_position_work_meters": {
+    "-1": {
+      "weight_landing_half_gaps_by_word": [
+        {
+          "8": "1"
+        },
+        {
+          "6": "1"
+        },
+        {
+          "6": "1"
+        },
+        {
+          "4": "1/4",
+          "6": "3/4"
+        }
+      ],
+      "compression_work_in_gaps": {
+        "words": [
+          "0",
+          "1",
+          "1",
+          "5/4"
+        ],
+        "independent": "13/16",
+        "three_quarters": "23/32",
+        "change": "-3/32"
+      },
+      "product_control_work_means": [
+        "1",
+        "3/2",
+        "3/2",
+        "1"
+      ],
+      "native_singlet_control_gaps": "2",
+      "full_return_check": {
+        "joint_basis_position_weight_inputs": 882,
+        "blocked_at_a_weight_limit": 380,
+        "cost_eigenvalues_gaps_multiplicities": {
+          "0": 1,
+          "1": 13,
+          "2": 24,
+          "3": 10,
+          "4": 1
+        }
+      }
+    },
+    "0": {
+      "weight_landing_half_gaps_by_word": [
+        {
+          "8": "1"
+        },
+        {
+          "6": "1"
+        },
+        {
+          "6": "1"
+        },
+        {
+          "4": "1"
+        }
+      ],
+      "compression_work_in_gaps": {
+        "words": [
+          "0",
+          "1",
+          "1",
+          "2"
+        ],
+        "independent": "1",
+        "three_quarters": "1",
+        "change": "0"
+      },
+      "product_control_work_means": [
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "native_singlet_control_gaps": "2",
+      "full_return_check": {
+        "joint_basis_position_weight_inputs": 882,
+        "blocked_at_a_weight_limit": 392,
+        "cost_eigenvalues_gaps_multiplicities": {
+          "0": 1,
+          "1": 10,
+          "2": 27,
+          "3": 10,
+          "4": 1
+        }
+      }
+    },
+    "1": {
+      "weight_landing_half_gaps_by_word": [
+        {
+          "8": "1"
+        },
+        {
+          "6": "1"
+        },
+        {
+          "6": "1"
+        },
+        {
+          "2": "3/4",
+          "4": "1/4"
+        }
+      ],
+      "compression_work_in_gaps": {
+        "words": [
+          "0",
+          "1",
+          "1",
+          "11/4"
+        ],
+        "independent": "19/16",
+        "three_quarters": "41/32",
+        "change": "3/32"
+      },
+      "product_control_work_means": [
+        "3",
+        "5/2",
+        "5/2",
+        "3"
+      ],
+      "native_singlet_control_gaps": "2",
+      "full_return_check": {
+        "joint_basis_position_weight_inputs": 882,
+        "blocked_at_a_weight_limit": 404,
+        "cost_eigenvalues_gaps_multiplicities": {
+          "0": 1,
+          "1": 10,
+          "2": 24,
+          "3": 13,
+          "4": 1
+        }
+      }
+    }
+  },
+  "scope": "Exact finite simulated observer records and calculated work distributions. Actuator positions are supplied settings. A physical volume change and its coupling to resting v3 matter are unmeasured."
+}

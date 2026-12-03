@@ -12,7 +12,7 @@ For tomography, run all nine ordered pairs of X, Y and Z settings on separate re
 
 ## Isolated weight and sharp bound
 
-The [registered work probe](../../../v3/thermal_probes/work/work_probe.py) supplies rungs $0,\ldots,8$, at spacing $\Delta>0$, and its sharp initial rung is 2. Here the weight also admits coherent superpositions, with an independently supplied phase reference during preparation. Assign energy zero to upper and $d\Delta$ to lower. The reservoir arrives independently of the formed pair. The gate acts only on the driven two-level stock and the weight, commutes with their total energy, and leaves the partner untouched. Possible controller work outside these registers violates the isolation premise.
+The [registered work probe](../../../thermal_probes/work/work_probe.py) supplies rungs $0,\ldots,8$, at spacing $\Delta>0$, and its sharp initial rung is 2. Here the weight also admits coherent superpositions, with an independently supplied phase reference during preparation. Assign energy zero to upper and $d\Delta$ to lower. The reservoir arrives independently of the formed pair. The gate acts only on the driven two-level stock and the weight, commutes with their total energy, and leaves the partner untouched. Possible controller work outside these registers violates the isolation premise.
 
 For integer $d\ne0$, a switch from upper to lower at rung $n$ must deposit the weight at $n-d$. The reverse switch must reach $n+d$. Take first a pure weight with amplitudes $b_n$, extended by zero off the ladder. For final rung $k$, the ideal-reference projection receives only the two switched amplitudes. Each weighted transition matrix element has magnitude at most one, so
 

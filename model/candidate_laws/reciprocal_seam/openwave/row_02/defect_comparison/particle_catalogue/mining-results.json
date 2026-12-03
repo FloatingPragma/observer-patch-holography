@@ -1,0 +1,1309 @@
+{
+  "schema": "oph.reciprocal-seam.catalogue-mining.v1",
+  "law": "Reciprocal Seam v3",
+  "scope": "All complete repair footprints in the trimmed Level 13 first shard and Level 202 radius-3,000 core. Each board contributes one archived history.",
+  "method": "Exact finite census with board-specific denominators. Comparisons are exploratory. Formation-rank and orientation controls are separate stratifications. The two regions share a law and archive conventions.",
+  "work_contact_audit_sha256": "c9fa34d36206f37c735cfab4948b6fa7b9f4740b462444317774db5925d6d2d6",
+  "registered_input_manifest_sha256": "fc4ce52c22565b961d88390b56e4416141f8809d8033cbd378c81d42179a1bce",
+  "registered_inputs": {
+    "build.py": "1ee177ae67cfdeb85a6e316b789679c0a72a68fd0f5568e21ae6aa474c232c63",
+    "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "formed-inventory.json": "647c43996c73e9c446af8974783d862b617b99f5d0fad407cb85017d55f9c30b",
+    "formed_inventory.py": "cdae25f6cbf627b63a228df2bc5f802463e901ccd8e4d73d87d9478a680e013e",
+    "inverse-transport.json": "6c755d0930761dff31457c811a2d49896f69b3e1c79e9471afd9d5a451a6cacb",
+    "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+    "l13-receipts.csv.gz": "11d3df9c5f9ae7f18c5cdc23e0f35aed4aacffcbce03286305852182796c5324",
+    "l13-seam-readings.bin.gz": "f42d9bcaa06f8e8af5195623bb463b4b1e4a253335de69d6872a070a141c7b96",
+    "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+    "l13-summary.json": "1a1af4df8921f5a8db0f30d533fcf0f17d20b83febeead87d4a139be2a2ce60e",
+    "l13-work-entropy.csv.gz": "65cd760fc2a2175b26db1ba76fb086097c2af9a0e040bb9f2ef056bff4fd85f2",
+    "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+    "l202-receipts.csv.gz": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+    "l202-seam-readings.bin.gz": "07e471b2c09a18f790020e050804b17dd021a9d7fa3b0daac2f5556841959964",
+    "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+    "l202-work-entropy.csv.gz": "73b633790c2f075e940d153d04147cd1eccaec07aeb1fe78e396ff058ea14d63",
+    "l202-work-entropy.json": "c11ee265d385272fc379a46e51684c260c4006f407529801bda8c2e774597dd6",
+    "schema.sql": "f2802d8e69e244dbc3652dee574f154735173234778fab25b960786de305952a",
+    "screen-traces.json": "4fad90213d6eb8b336892c71e89307ff25d129397e40f205386b15b428e11fa4",
+    "screen_geometry.py": "008a3c00c37e12f44663c7af44e55744d971e813206a34cc97c4d1d16e13f0c0",
+    "seam-dispositions.csv.gz": "659e4d650ab09fe4405398174af1ae7e59ced8df592650f50b41cb86630a25ce",
+    "seam-readings.json": "2ba21c996d9f378bdb96a4ba56446e77e83a966f9ee7e66ab3de6c96506bde13",
+    "seam_readings.py": "eeb4e3bb8c846a93f715e24b35cdc50aa19e7bf8240e6dc42ff5fd0cf1550784",
+    "settled_contours.lean": "9e0d41c3eac5c7b2749c5856dca08f2602f156a3af6c95843d4a9f0706563d3b",
+    "signed-shape-index.csv.gz": "5675972848dec841375225cb7f38ef55968f499696850ad095b83d65a28bb0fb",
+    "signed-shapes.json": "58f35ad08a822128fc59ca05d0c60ebd934b81e194aae586d7a41b3f25a83526",
+    "supplemental-third-contours.csv.gz": "962a5258617b3334abc14a445a31859baf466fb78220c16a9e835e9e56950c2e",
+    "transport-topology.csv.gz": "1afac9e72c3f6e4f06b0338cf5ae94bcb55f478a6e5f1164bf14d9862e407411",
+    "transport-topology.json": "4b967c53876c8f8b42f8dd956ed3dc08ee1d19e38b5a33dbbc9320a0865c3742",
+    "transport_topology.py": "8bba37745d8c4c1e0646376ba4e3e0f1b074413a736baee6b62a145f6a123a2a",
+    "unlinked-formed-halves.csv.gz": "c8b19c620fc2a54d3da887a19c2b3f43d2794263d55da53d67391c05cf013dba"
+  },
+  "findings": [
+    {
+      "id": "two-seam-work",
+      "title": "A reinforcing middle face accompanies higher formation work",
+      "reading": "Among two-seam footprints with middle face magnitude 2, the fraction paying above the two-half-gap minimum.",
+      "interpretation": "The comparison uses two seams in both groups. The reinforcing group also pays more per seam within each of four formation-rank ranges and each orientation-count group on both boards.",
+      "unit": "%",
+      "boards": {
+        "l13": {
+          "numerator": 1004,
+          "denominator": 1374,
+          "value": 73.0713246
+        },
+        "l202": {
+          "numerator": 12947,
+          "denominator": 18065,
+          "value": 71.66897315
+        }
+      },
+      "subjects": {
+        "l13": {
+          "component_id": 7177
+        },
+        "l202": {
+          "component_id": 4290780980
+        }
+      },
+      "comparison": {
+        "l13": {
+          "numerator": 517,
+          "denominator": 1691,
+          "value": 30.57362507
+        },
+        "l202": {
+          "numerator": 6780,
+          "denominator": 22166,
+          "value": 30.58738609
+        }
+      },
+      "comparison_label": "Middle face zero"
+    },
+    {
+      "id": "face-composition",
+      "title": "Two repairs can cancel on their shared face",
+      "reading": "Fraction of two-seam paths whose two signed contributions cancel on the middle face.",
+      "interpretation": "The other two-seam paths reinforce to magnitude 2. Summing signed unit seam contributions reproduced every face reading, including all branched footprints. This is composition of recorded screen marks. Binding or fusion would require a time-ordered product and its own readout.",
+      "unit": "%",
+      "boards": {
+        "l13": {
+          "numerator": 1691,
+          "denominator": 3065,
+          "value": 55.17128874
+        },
+        "l202": {
+          "numerator": 22166,
+          "denominator": 40231,
+          "value": 55.09681589
+        }
+      },
+      "subjects": {
+        "l13": {
+          "component_id": 1984
+        },
+        "l202": {
+          "component_id": 4290773008
+        }
+      }
+    },
+    {
+      "id": "quiet-bound",
+      "title": "Every extra bond half-gap links to a later quiet contact",
+      "reading": "Among seams paying more than one bond half-gap, the fraction with at least payout minus one later ordinary contacts at the two ends.",
+      "interpretation": "Checking each contributing exterior port gives a later quiet reading on that very port for all 159,794 extra half-gaps. At a quiet return the conditional sharp site and bond work is zero at fixed exterior loads. An appointment rank orders services. A maintenance rate per physical tick requires a measured clock interval and work over that interval.",
+      "unit": "%",
+      "boards": {
+        "l13": {
+          "numerator": 10060,
+          "denominator": 10060,
+          "value": 100.0
+        },
+        "l202": {
+          "numerator": 133384,
+          "denominator": 133384,
+          "value": 100.0
+        }
+      },
+      "subjects": {
+        "l13": {
+          "component_id": 1069909
+        },
+        "l202": {
+          "component_id": 4290796885
+        }
+      }
+    },
+    {
+      "id": "work-screen",
+      "title": "Formation work partially predicts the measured two-seam category",
+      "reading": "Classify a path as reinforcing if its total payout exceeds two bond half-gaps. The displayed value is the fraction correctly classified.",
+      "interpretation": "The threshold comes from the minimum payout of two independently formed seams. The same rule is scored unchanged on both boards. The comparison always chooses the more common category. Individual readings overlap.",
+      "unit": "%",
+      "boards": {
+        "l13": {
+          "numerator": 2178,
+          "denominator": 3065,
+          "value": 71.06035889
+        },
+        "l202": {
+          "numerator": 28333,
+          "denominator": 40231,
+          "value": 70.42579106
+        }
+      },
+      "subjects": {
+        "l13": {
+          "component_id": 7177
+        },
+        "l202": {
+          "component_id": 4290780980
+        }
+      },
+      "comparison": {
+        "l13": {
+          "numerator": 1691,
+          "denominator": 3065,
+          "value": 55.17128874
+        },
+        "l202": {
+          "numerator": 22166,
+          "denominator": 40231,
+          "value": 55.09681589
+        }
+      },
+      "comparison_label": "Always predict cancellation"
+    },
+    {
+      "id": "class-bits",
+      "title": "A footprint’s signed shape carries about half a bit on average",
+      "reading": "Mean signed-class self-information when a complete footprint is sampled uniformly from that board.",
+      "interpretation": "One-seam dipoles dominate both catalogues. Rare classes have much larger individual surprisal. This entropy belongs to the distribution of signed classes in this sampling scheme.",
+      "unit": "bits",
+      "boards": {
+        "l13": {
+          "numerator": 21948.338445162077,
+          "denominator": 39823,
+          "value": 0.55114729
+        },
+        "l202": {
+          "numerator": 288342.578989096,
+          "denominator": 528330,
+          "value": 0.54576227
+        }
+      },
+      "subjects": {
+        "l13": {
+          "component_id": 499
+        },
+        "l202": {
+          "component_id": 4290773396
+        }
+      }
+    },
+    {
+      "id": "sign-sampling",
+      "title": "Very few sampled footprints contain both weak Z readings",
+      "reading": "Among footprints with at least one linked Z reading, the fraction with both a corrected lower and upper observation.",
+      "interpretation": "A blank entropy has no Z sample. Empirical entropy zero can result from just one sample. The ordered-load entropy separately follows the observed orientation frequencies of the strict seams.",
+      "unit": "%",
+      "boards": {
+        "l13": {
+          "numerator": 4,
+          "denominator": 1876,
+          "value": 0.21321962
+        },
+        "l202": {
+          "numerator": 43,
+          "denominator": 24619,
+          "value": 0.17466185
+        }
+      },
+      "subjects": {
+        "l13": {
+          "component_id": 161780
+        },
+        "l202": {
+          "component_id": 4290941498
+        }
+      }
+    }
+  ],
+  "boards": {
+    "l13": {
+      "counts": {
+        "footprints": 39823,
+        "seams": 43540,
+        "third_receipts": 5544,
+        "dipoles": 36449,
+        "largest_footprint_seams": 5,
+        "connected_tree_count": 39823,
+        "zero_boundary": 39823,
+        "unit_site_work_per_mark": 39823,
+        "site_work_gaps": 43540,
+        "bond_half_gaps": 54701,
+        "mixed": 1781,
+        "lower_z": 895,
+        "upper_z": 986,
+        "with_z": 1876,
+        "both_z": 4,
+        "missing_z": 37947,
+        "min_endpoint_nats": -0.69314718056,
+        "max_endpoint_nats": -0.69314718056
+      },
+      "classes": [
+        {
+          "class_id": 1,
+          "native_shape": "single_seam_dipole",
+          "seams": 1,
+          "footprints": 36449,
+          "information_bits": 0.12772267430451156
+        },
+        {
+          "class_id": 3,
+          "native_shape": "extended_balanced_path",
+          "seams": 2,
+          "footprints": 1691,
+          "information_bits": 4.557653343342382
+        },
+        {
+          "class_id": 2,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 2,
+          "footprints": 1374,
+          "information_bits": 4.8571479989342645
+        },
+        {
+          "class_id": 5,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 3,
+          "footprints": 118,
+          "information_bits": 8.398671238390524
+        },
+        {
+          "class_id": 8,
+          "native_shape": "extended_balanced_path",
+          "seams": 3,
+          "footprints": 86,
+          "information_bits": 8.855049533050266
+        },
+        {
+          "class_id": 6,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 3,
+          "footprints": 49,
+          "information_bits": 9.666604443637157
+        },
+        {
+          "class_id": 7,
+          "native_shape": "branched_component",
+          "seams": 3,
+          "footprints": 22,
+          "information_bits": 10.821882669115068
+        },
+        {
+          "class_id": 13,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 10,
+          "information_bits": 11.959386192865002
+        },
+        {
+          "class_id": 18,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 7,
+          "information_bits": 12.47395936569476
+        },
+        {
+          "class_id": 19,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 4,
+          "information_bits": 13.281314287752366
+        },
+        {
+          "class_id": 20,
+          "native_shape": "extended_balanced_path",
+          "seams": 4,
+          "footprints": 3,
+          "information_bits": 13.696351787031208
+        },
+        {
+          "class_id": 4,
+          "native_shape": "branched_component",
+          "seams": 3,
+          "footprints": 2,
+          "information_bits": 14.281314287752366
+        },
+        {
+          "class_id": 12,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 2,
+          "information_bits": 14.281314287752366
+        },
+        {
+          "class_id": 15,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 2,
+          "information_bits": 14.281314287752366
+        },
+        {
+          "class_id": 14,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 1,
+          "information_bits": 15.281314287752366
+        },
+        {
+          "class_id": 17,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 1,
+          "information_bits": 15.281314287752366
+        },
+        {
+          "class_id": 28,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 15.281314287752366
+        },
+        {
+          "class_id": 37,
+          "native_shape": "extended_balanced_path",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 15.281314287752366
+        }
+      ],
+      "class_entropy_bits": {
+        "numerator": 21948.338445162077,
+        "denominator": 39823,
+        "value": 0.55114729
+      },
+      "two_seam_motifs": {
+        "cancel": {
+          "class_id": 3,
+          "footprints": 1691,
+          "above_minimum": 517,
+          "mean_bond_gaps_per_seam": {
+            "numerator": 2013.0,
+            "denominator": 3382,
+            "value": 0.59520993
+          },
+          "example": 1984
+        },
+        "reinforce": {
+          "class_id": 2,
+          "footprints": 1374,
+          "above_minimum": 1004,
+          "mean_bond_gaps_per_seam": {
+            "numerator": 2037.0,
+            "denominator": 2748,
+            "value": 0.74126638
+          },
+          "example": 7177
+        }
+      },
+      "two_seam_work_histogram": [
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 2,
+          "footprints": 370,
+          "example": 9421
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 3,
+          "footprints": 718,
+          "example": 7177
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 4,
+          "footprints": 252,
+          "example": 7796
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 5,
+          "footprints": 32,
+          "example": 430431
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 6,
+          "footprints": 2,
+          "example": 230032
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 2,
+          "footprints": 1174,
+          "example": 961
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 3,
+          "footprints": 411,
+          "example": 1984
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 4,
+          "footprints": 88,
+          "example": 87559
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 5,
+          "footprints": 16,
+          "example": 3864
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 6,
+          "footprints": 1,
+          "example": 1041075
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 7,
+          "footprints": 1,
+          "example": 2471311
+        }
+      ],
+      "two_seam_work_strata": {
+        "formation_rank": [
+          {
+            "stratum": "11–20",
+            "cancel": {
+              "numerator": 486.0,
+              "denominator": 813,
+              "value": 0.59778598
+            },
+            "reinforce": {
+              "numerator": 522.5,
+              "denominator": 696,
+              "value": 0.75071839
+            }
+          },
+          {
+            "stratum": "1–3",
+            "cancel": {
+              "numerator": 215.0,
+              "denominator": 337,
+              "value": 0.6379822
+            },
+            "reinforce": {
+              "numerator": 280.0,
+              "denominator": 296,
+              "value": 0.94594595
+            }
+          },
+          {
+            "stratum": "21+",
+            "cancel": {
+              "numerator": 847.0,
+              "denominator": 1491,
+              "value": 0.56807512
+            },
+            "reinforce": {
+              "numerator": 787.5,
+              "denominator": 1232,
+              "value": 0.63920455
+            }
+          },
+          {
+            "stratum": "4–10",
+            "cancel": {
+              "numerator": 465.0,
+              "denominator": 741,
+              "value": 0.62753036
+            },
+            "reinforce": {
+              "numerator": 447.0,
+              "denominator": 524,
+              "value": 0.85305344
+            }
+          }
+        ],
+        "orientation": [
+          {
+            "stratum": 0,
+            "cancel": {
+              "numerator": 514.0,
+              "denominator": 874,
+              "value": 0.58810069
+            },
+            "reinforce": {
+              "numerator": 447.5,
+              "denominator": 628,
+              "value": 0.71257962
+            }
+          },
+          {
+            "stratum": 1,
+            "cancel": {
+              "numerator": 981.5,
+              "denominator": 1622,
+              "value": 0.60511714
+            },
+            "reinforce": {
+              "numerator": 1147.5,
+              "denominator": 1500,
+              "value": 0.765
+            }
+          },
+          {
+            "stratum": 2,
+            "cancel": {
+              "numerator": 517.5,
+              "denominator": 886,
+              "value": 0.58408578
+            },
+            "reinforce": {
+              "numerator": 442.0,
+              "denominator": 620,
+              "value": 0.71290323
+            }
+          }
+        ]
+      },
+      "composition_check": {
+        "faces": 83363,
+        "mismatches": 0,
+        "maximum_incidence": 3
+      },
+      "two_seam_work_classifier": {
+        "correct": 2178,
+        "total": 3065,
+        "always_choose_more_common_correct": 1691,
+        "true_reinforce": 1004,
+        "false_reinforce": 517,
+        "false_cancel": 370,
+        "true_cancel": 1174
+      },
+      "quiet_contact_histogram": [
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 0,
+          "seams": 5201,
+          "example": 961
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 1,
+          "seams": 9678,
+          "example": 1008
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 2,
+          "seams": 10687,
+          "example": 961
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 3,
+          "seams": 5990,
+          "example": 1277
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 4,
+          "seams": 1924,
+          "example": 499
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 1,
+          "seams": 1446,
+          "example": 1984
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 2,
+          "seams": 3384,
+          "example": 1632
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 3,
+          "seams": 2870,
+          "example": 2551
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 4,
+          "seams": 1308,
+          "example": 3864
+        },
+        {
+          "half_gaps": 3,
+          "later_endpoint_contacts": 2,
+          "seams": 254,
+          "example": 9961
+        },
+        {
+          "half_gaps": 3,
+          "later_endpoint_contacts": 3,
+          "seams": 451,
+          "example": 3281
+        },
+        {
+          "half_gaps": 3,
+          "later_endpoint_contacts": 4,
+          "seams": 299,
+          "example": 31745
+        },
+        {
+          "half_gaps": 4,
+          "later_endpoint_contacts": 3,
+          "seams": 24,
+          "example": 403216
+        },
+        {
+          "half_gaps": 4,
+          "later_endpoint_contacts": 4,
+          "seams": 23,
+          "example": 230032
+        },
+        {
+          "half_gaps": 5,
+          "later_endpoint_contacts": 4,
+          "seams": 1,
+          "example": 1069909
+        }
+      ],
+      "later_endpoint_contacts": 81999,
+      "zero_later_contacts": 5201,
+      "contact_lower_bound": {
+        "tested": 43540,
+        "nontrivial": 10060,
+        "violations": 0,
+        "equalities": 6926,
+        "matched_later_ports": 11161
+      },
+      "ordered_entropy_max_error_nats": 2.565725409908737e-13,
+      "examples": {
+        "both_z": 161780,
+        "dipole": 499,
+        "quiet_bound": 1069909
+      }
+    },
+    "l202": {
+      "counts": {
+        "footprints": 528330,
+        "seams": 576998,
+        "third_receipts": 74020,
+        "dipoles": 484085,
+        "largest_footprint_seams": 7,
+        "connected_tree_count": 528330,
+        "zero_boundary": 528330,
+        "unit_site_work_per_mark": 528330,
+        "site_work_gaps": 576998,
+        "bond_half_gaps": 725631,
+        "mixed": 22537,
+        "lower_z": 12311,
+        "upper_z": 12389,
+        "with_z": 24619,
+        "both_z": 43,
+        "missing_z": 503711,
+        "min_endpoint_nats": -0.69314718056,
+        "max_endpoint_nats": -0.69314718056
+      },
+      "classes": [
+        {
+          "class_id": 1,
+          "native_shape": "single_seam_dipole",
+          "seams": 1,
+          "footprints": 484085,
+          "information_bits": 0.12617894120620335
+        },
+        {
+          "class_id": 3,
+          "native_shape": "extended_balanced_path",
+          "seams": 2,
+          "footprints": 22166,
+          "information_bits": 4.575018977296974
+        },
+        {
+          "class_id": 2,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 2,
+          "footprints": 18065,
+          "information_bits": 4.870170172442267
+        },
+        {
+          "class_id": 5,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 3,
+          "footprints": 1670,
+          "information_bits": 8.305447419400657
+        },
+        {
+          "class_id": 8,
+          "native_shape": "extended_balanced_path",
+          "seams": 3,
+          "footprints": 1024,
+          "information_bits": 9.011079806762073
+        },
+        {
+          "class_id": 6,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 3,
+          "footprints": 707,
+          "information_bits": 9.545513401952674
+        },
+        {
+          "class_id": 7,
+          "native_shape": "branched_component",
+          "seams": 3,
+          "footprints": 209,
+          "information_bits": 11.30372067468119
+        },
+        {
+          "class_id": 18,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 79,
+          "information_bits": 12.70729905858497
+        },
+        {
+          "class_id": 13,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 64,
+          "information_bits": 13.011079806762073
+        },
+        {
+          "class_id": 20,
+          "native_shape": "extended_balanced_path",
+          "seams": 4,
+          "footprints": 51,
+          "information_bits": 13.338654464790578
+        },
+        {
+          "class_id": 12,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 37,
+          "information_bits": 13.801626441133124
+        },
+        {
+          "class_id": 15,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 33,
+          "information_bits": 13.966685687403618
+        },
+        {
+          "class_id": 19,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 4,
+          "footprints": 30,
+          "information_bits": 14.104189211153555
+        },
+        {
+          "class_id": 4,
+          "native_shape": "branched_component",
+          "seams": 3,
+          "footprints": 29,
+          "information_bits": 14.1530988116345
+        },
+        {
+          "class_id": 16,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 17,
+          "information_bits": 14.923616965511734
+        },
+        {
+          "class_id": 14,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 13,
+          "information_bits": 15.31064008862098
+        },
+        {
+          "class_id": 24,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 7,
+          "information_bits": 16.203724884704467
+        },
+        {
+          "class_id": 9,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 6,
+          "information_bits": 16.426117306040915
+        },
+        {
+          "class_id": 11,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 5,
+          "information_bits": 16.68915171187471
+        },
+        {
+          "class_id": 17,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 5,
+          "information_bits": 16.68915171187471
+        },
+        {
+          "class_id": 10,
+          "native_shape": "branched_component",
+          "seams": 4,
+          "footprints": 4,
+          "information_bits": 17.011079806762073
+        },
+        {
+          "class_id": 23,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 3,
+          "information_bits": 17.426117306040915
+        },
+        {
+          "class_id": 22,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 2,
+          "information_bits": 18.011079806762073
+        },
+        {
+          "class_id": 25,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 2,
+          "information_bits": 18.011079806762073
+        },
+        {
+          "class_id": 29,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 2,
+          "information_bits": 18.011079806762073
+        },
+        {
+          "class_id": 35,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 2,
+          "information_bits": 18.011079806762073
+        },
+        {
+          "class_id": 37,
+          "native_shape": "extended_balanced_path",
+          "seams": 5,
+          "footprints": 2,
+          "information_bits": 18.011079806762073
+        },
+        {
+          "class_id": 21,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 26,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 27,
+          "native_shape": "path_with_internal_face_sum",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 30,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 31,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 32,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 33,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 34,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 36,
+          "native_shape": "branched_component",
+          "seams": 5,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 38,
+          "native_shape": "branched_component",
+          "seams": 6,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        },
+        {
+          "class_id": 39,
+          "native_shape": "branched_component",
+          "seams": 7,
+          "footprints": 1,
+          "information_bits": 19.011079806762073
+        }
+      ],
+      "class_entropy_bits": {
+        "numerator": 288342.578989096,
+        "denominator": 528330,
+        "value": 0.54576227
+      },
+      "two_seam_motifs": {
+        "cancel": {
+          "class_id": 3,
+          "footprints": 22166,
+          "above_minimum": 6780,
+          "mean_bond_gaps_per_seam": {
+            "numerator": 26407.0,
+            "denominator": 44332,
+            "value": 0.59566453
+          },
+          "example": 4290773008
+        },
+        "reinforce": {
+          "class_id": 2,
+          "footprints": 18065,
+          "above_minimum": 12947,
+          "mean_bond_gaps_per_seam": {
+            "numerator": 26672.0,
+            "denominator": 36130,
+            "value": 0.73822308
+          },
+          "example": 4290780980
+        }
+      },
+      "two_seam_work_histogram": [
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 2,
+          "footprints": 5118,
+          "example": 4290776078
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 3,
+          "footprints": 9238,
+          "example": 4290780980
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 4,
+          "footprints": 3201,
+          "example": 4290777520
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 5,
+          "footprints": 463,
+          "example": 4290790731
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 6,
+          "footprints": 40,
+          "example": 4292677756
+        },
+        {
+          "class_id": 2,
+          "bond_work_half_gaps": 7,
+          "footprints": 5,
+          "example": 4784287784
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 2,
+          "footprints": 15386,
+          "example": 4290773443
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 3,
+          "footprints": 5321,
+          "example": 4290773008
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 4,
+          "footprints": 1246,
+          "example": 4290825264
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 5,
+          "footprints": 186,
+          "example": 4291322365
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 6,
+          "footprints": 24,
+          "example": 4645063417
+        },
+        {
+          "class_id": 3,
+          "bond_work_half_gaps": 7,
+          "footprints": 3,
+          "example": 4655450739
+        }
+      ],
+      "two_seam_work_strata": {
+        "formation_rank": [
+          {
+            "stratum": "11–20",
+            "cancel": {
+              "numerator": 6903.5,
+              "denominator": 11362,
+              "value": 0.60759549
+            },
+            "reinforce": {
+              "numerator": 6833.0,
+              "denominator": 8957,
+              "value": 0.76286703
+            }
+          },
+          {
+            "stratum": "1–3",
+            "cancel": {
+              "numerator": 2912.0,
+              "denominator": 4566,
+              "value": 0.63775734
+            },
+            "reinforce": {
+              "numerator": 3618.0,
+              "denominator": 3915,
+              "value": 0.92413793
+            }
+          },
+          {
+            "stratum": "21+",
+            "cancel": {
+              "numerator": 11032.5,
+              "denominator": 19545,
+              "value": 0.56446662
+            },
+            "reinforce": {
+              "numerator": 10026.0,
+              "denominator": 15972,
+              "value": 0.62772352
+            }
+          },
+          {
+            "stratum": "4–10",
+            "cancel": {
+              "numerator": 5559.0,
+              "denominator": 8859,
+              "value": 0.62749746
+            },
+            "reinforce": {
+              "numerator": 6195.0,
+              "denominator": 7286,
+              "value": 0.85026077
+            }
+          }
+        ],
+        "orientation": [
+          {
+            "stratum": 0,
+            "cancel": {
+              "numerator": 7434.0,
+              "denominator": 12524,
+              "value": 0.59358033
+            },
+            "reinforce": {
+              "numerator": 5771.0,
+              "denominator": 8150,
+              "value": 0.70809816
+            }
+          },
+          {
+            "stratum": 1,
+            "cancel": {
+              "numerator": 11650.0,
+              "denominator": 19414,
+              "value": 0.60008241
+            },
+            "reinforce": {
+              "numerator": 15056.5,
+              "denominator": 19760,
+              "value": 0.76196862
+            }
+          },
+          {
+            "stratum": 2,
+            "cancel": {
+              "numerator": 7323.0,
+              "denominator": 12394,
+              "value": 0.59085041
+            },
+            "reinforce": {
+              "numerator": 5844.5,
+              "denominator": 8220,
+              "value": 0.71100973
+            }
+          }
+        ]
+      },
+      "composition_check": {
+        "faces": 1105328,
+        "mismatches": 0,
+        "maximum_incidence": 3
+      },
+      "two_seam_work_classifier": {
+        "correct": 28333,
+        "total": 40231,
+        "always_choose_more_common_correct": 22166,
+        "true_reinforce": 12947,
+        "false_reinforce": 6780,
+        "false_cancel": 5118,
+        "true_cancel": 15386
+      },
+      "quiet_contact_histogram": [
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 0,
+          "seams": 68484,
+          "example": 4290774243
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 1,
+          "seams": 126910,
+          "example": 4290773008
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 2,
+          "seams": 142684,
+          "example": 4290773396
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 3,
+          "seams": 78867,
+          "example": 4290773527
+        },
+        {
+          "half_gaps": 1,
+          "later_endpoint_contacts": 4,
+          "seams": 26669,
+          "example": 4290773443
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 1,
+          "seams": 19227,
+          "example": 4290774560
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 2,
+          "seams": 45230,
+          "example": 4290774373
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 3,
+          "seams": 37638,
+          "example": 4290773008
+        },
+        {
+          "half_gaps": 2,
+          "later_endpoint_contacts": 4,
+          "seams": 16837,
+          "example": 4290774720
+        },
+        {
+          "half_gaps": 3,
+          "later_endpoint_contacts": 2,
+          "seams": 3467,
+          "example": 4290773633
+        },
+        {
+          "half_gaps": 3,
+          "later_endpoint_contacts": 3,
+          "seams": 5998,
+          "example": 4290774687
+        },
+        {
+          "half_gaps": 3,
+          "later_endpoint_contacts": 4,
+          "seams": 4211,
+          "example": 4290790731
+        },
+        {
+          "half_gaps": 4,
+          "later_endpoint_contacts": 3,
+          "seams": 308,
+          "example": 4290859806
+        },
+        {
+          "half_gaps": 4,
+          "later_endpoint_contacts": 4,
+          "seams": 447,
+          "example": 4290868471
+        },
+        {
+          "half_gaps": 5,
+          "later_endpoint_contacts": 4,
+          "seams": 21,
+          "example": 4290796885
+        }
+      ],
+      "later_endpoint_contacts": 1090072,
+      "zero_later_contacts": 68484,
+      "contact_lower_bound": {
+        "tested": 576998,
+        "nontrivial": 133384,
+        "violations": 0,
+        "equalities": 91507,
+        "matched_later_ports": 148633
+      },
+      "ordered_entropy_max_error_nats": 2.5723867480564877e-13,
+      "examples": {
+        "both_z": 4290941498,
+        "dipole": 4290773396,
+        "quiet_bound": 4290796885
+      }
+    }
+  }
+}

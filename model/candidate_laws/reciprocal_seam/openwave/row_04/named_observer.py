@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from ...coupled.native import BOUNDARY_HASH, KERNEL_HASH, TABLE_HASH, build_table
-from ...v3.engine import native_inputs, observer_journal
+from ...engine import native_inputs, observer_journal
 from . import free_meter as meter
 from .blind_localization import locate
 

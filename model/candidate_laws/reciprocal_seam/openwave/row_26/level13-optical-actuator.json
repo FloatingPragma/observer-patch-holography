@@ -1,0 +1,718 @@
+{
+  "level": 13,
+  "source_reader": 1014049,
+  "source_sites": [
+    1002002,
+    1002014,
+    1014048,
+    1014240
+  ],
+  "source_complete_radius": 3,
+  "source_region_station_count": 17,
+  "control_domain": [
+    "outward_at_first_source_coverage",
+    "internal_quiet"
+  ],
+  "available_gates_by_class": {
+    "outward_at_first_source_coverage": 13,
+    "internal_quiet": 12
+  },
+  "gates_evaluated": 25,
+  "gate_trials": [
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1002000,
+        1002003
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1002000,
+        1002176
+      ],
+      "received_source": true,
+      "common_fits": 106,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1002009,
+        1002011
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1002012,
+        1002015
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1002013,
+        1002015
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014052,
+        1014055
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014053,
+        1014055
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 5,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 5,
+        "complete_range_assignments": 93,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002002,
+          1014051,
+          1014055,
+          1014061
+        ],
+        "enrolled": 2.4944382578,
+        "withheld": 4.4221663871
+      }
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014053,
+        1014061
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 5,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 5,
+        "complete_range_assignments": 93,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002002,
+          1014051,
+          1014055,
+          1014061
+        ],
+        "enrolled": 2.4944382578,
+        "withheld": 4.4221663871
+      }
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014057,
+        1014062
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014058,
+        1014061
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014160,
+        1014240
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014240,
+        1014243
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "outward_at_first_source_coverage",
+      "gate": [
+        1014241,
+        1014252
+      ],
+      "received_source": true,
+      "common_fits": 122,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1002000,
+        1014048
+      ],
+      "received_source": true,
+      "common_fits": 106,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1002009,
+        1002014
+      ],
+      "received_source": true,
+      "common_fits": 202,
+      "changed_fit_volumes": 49,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 49,
+        "complete_range_assignments": 757,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002015,
+          1014051,
+          1014055,
+          1014063
+        ],
+        "enrolled": 4.4221663871,
+        "withheld": 5.8783973628
+      }
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1002009,
+        1014054
+      ],
+      "received_source": true,
+      "common_fits": 197,
+      "changed_fit_volumes": 61,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 61,
+        "complete_range_assignments": 913,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002009,
+          1014048,
+          1014055,
+          1014062
+        ],
+        "enrolled": 3.8729833462,
+        "withheld": 4.3076159944
+      }
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1002014,
+        1002015
+      ],
+      "received_source": true,
+      "common_fits": 51,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014049,
+        1014060
+      ],
+      "received_source": true,
+      "common_fits": 35,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014050,
+        1014051
+      ],
+      "received_source": true,
+      "common_fits": 78,
+      "changed_fit_volumes": 21,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 21,
+        "complete_range_assignments": 270,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002000,
+          1002002,
+          1014062,
+          1014240
+        ],
+        "enrolled": 4.4221663871,
+        "withheld": 5.1207638319
+      }
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014050,
+        1014062
+      ],
+      "received_source": true,
+      "common_fits": 197,
+      "changed_fit_volumes": 58,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 58,
+        "complete_range_assignments": 913,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002000,
+          1002002,
+          1014062,
+          1014240
+        ],
+        "enrolled": 4.4221663871,
+        "withheld": 5.1207638319
+      }
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014050,
+        1014241
+      ],
+      "received_source": true,
+      "common_fits": 122,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014054,
+        1014055
+      ],
+      "received_source": true,
+      "common_fits": 135,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014054,
+        1014060
+      ],
+      "received_source": true,
+      "common_fits": 90,
+      "changed_fit_volumes": 2,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 2,
+        "complete_range_assignments": 25,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002000,
+          1002009,
+          1014062,
+          1014240
+        ],
+        "enrolled": 5.1207638319,
+        "withheld": 7.2724747431
+      }
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014061,
+        1014063
+      ],
+      "received_source": true,
+      "common_fits": 167,
+      "changed_fit_volumes": 0
+    },
+    {
+      "kind": "internal_quiet",
+      "gate": [
+        1014062,
+        1014063
+      ],
+      "received_source": true,
+      "common_fits": 197,
+      "changed_fit_volumes": 46,
+      "changed_fit_interior_comparisons": {
+        "positive_simplex_bases": 46,
+        "complete_range_assignments": 765,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0
+      },
+      "smallest_optical_volume_change": {
+        "stations": [
+          1002009,
+          1014048,
+          1014055,
+          1014062
+        ],
+        "enrolled": 3.8729833462,
+        "withheld": 4.8876260995
+      }
+    }
+  ],
+  "positive_control": {
+    "gate": [
+      1014053,
+      1014055
+    ],
+    "kind": "outward_at_first_source_coverage",
+    "marker_stations": [
+      1002002,
+      1014051,
+      1014055,
+      1014061
+    ],
+    "enrolled": {
+      "stations": [
+        1002002,
+        1014051,
+        1014055,
+        1014061
+      ],
+      "optical_area": 15.4919333848,
+      "optical_volume": 2.4944382578
+    },
+    "withheld": {
+      "stations": [
+        1002002,
+        1014051,
+        1014055,
+        1014061
+      ],
+      "optical_area": 21.602373153,
+      "optical_volume": 4.4221663871
+    },
+    "restored": {
+      "stations": [
+        1002002,
+        1014051,
+        1014055,
+        1014061
+      ],
+      "optical_area": 15.4919333848,
+      "optical_volume": 2.4944382578
+    },
+    "enrolled_half_returns": [
+      2.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      2.0
+    ],
+    "withheld_half_returns": [
+      2.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "restored_half_returns": [
+      2.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      2.0
+    ],
+    "archived_marker_hands": [],
+    "interior_comparisons": {
+      "enrolled": {
+        "positive_simplex_bases": 1,
+        "complete_range_assignments": 25,
+        "off_hull_or_inconsistent": 25,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": null
+      },
+      "withheld": {
+        "positive_simplex_bases": 1,
+        "complete_range_assignments": 25,
+        "off_hull_or_inconsistent": 25,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": null
+      }
+    },
+    "source_observations": [
+      {
+        "loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "loads": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "loads": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "fine_control": {
+    "gate": [
+      1002009,
+      1014054
+    ],
+    "kind": "internal_quiet",
+    "marker_stations": [
+      1002009,
+      1014048,
+      1014055,
+      1014062
+    ],
+    "enrolled": {
+      "stations": [
+        1002009,
+        1014048,
+        1014055,
+        1014062
+      ],
+      "optical_area": 20.7719628318,
+      "optical_volume": 3.8729833462
+    },
+    "withheld": {
+      "stations": [
+        1002009,
+        1014048,
+        1014055,
+        1014062
+      ],
+      "optical_area": 30.5857200967,
+      "optical_volume": 4.3076159944
+    },
+    "restored": {
+      "stations": [
+        1002009,
+        1014048,
+        1014055,
+        1014062
+      ],
+      "optical_area": 20.7719628318,
+      "optical_volume": 3.8729833462
+    },
+    "enrolled_half_returns": [
+      5.0,
+      2.0,
+      4.0,
+      5.0,
+      3.0,
+      4.0
+    ],
+    "withheld_half_returns": [
+      5.0,
+      4.0,
+      6.0,
+      5.0,
+      3.0,
+      4.0
+    ],
+    "restored_half_returns": [
+      5.0,
+      2.0,
+      4.0,
+      5.0,
+      3.0,
+      4.0
+    ],
+    "archived_marker_hands": [
+      1014048
+    ],
+    "interior_comparisons": {
+      "enrolled": {
+        "positive_simplex_bases": 1,
+        "complete_range_assignments": 20,
+        "off_hull_or_inconsistent": 20,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": null
+      },
+      "withheld": {
+        "positive_simplex_bases": 1,
+        "complete_range_assignments": 15,
+        "off_hull_or_inconsistent": 15,
+        "on_boundary_or_outside": 0,
+        "strict_interior": 0,
+        "interior_with_booked_hand": 0,
+        "examples": [],
+        "closest_booked_projection_with_all_weights_at_least_one_tenth": null
+      }
+    },
+    "source_observations": [
+      {
+        "loads": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "loads": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "loads": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "loads": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "received_at_versions": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ],
+    "absolute_volume_change": 0.4346326482,
+    "fractional_volume_change": 0.11222166721332338
+  },
+  "smallest_fractional_volume_change": {
+    "gate": [
+      1002009,
+      1014054
+    ],
+    "kind": "internal_quiet",
+    "stations": [
+      1002009,
+      1014048,
+      1014055,
+      1014062
+    ],
+    "absolute_volume_change": 0.4346326482,
+    "fractional_volume_change": 0.11222166721332338
+  },
+  "survey": "Version-zero reciprocal tag launches through appointment 12. Marker sets require a positive six-range Euclidean fit with identical station identities in both conditions.",
+  "interpretation": "A gate changes routing. A changed optical fit demonstrates sensitivity of the comparison to routing. A proper regional strain measurement would require independent calibration of interior volume, local proper time and boundary work."
+}

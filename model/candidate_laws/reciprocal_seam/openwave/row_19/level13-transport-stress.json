@@ -1,0 +1,1345 @@
+{
+  "level": 13,
+  "law": "Reciprocal Seam v3",
+  "archived_word": "11",
+  "shard_sha256": {
+    "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d"
+  },
+  "material_receipt_sha256": "40dcb1d70f6514667d4cf044c0236849486f1fd960fa8bf3da3f2f1f50e4d08a",
+  "words": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "receiving_source_sites": [
+    1014049,
+    1014051
+  ],
+  "native_birth_donors": [
+    1002002,
+    1014048
+  ],
+  "native_inventory_current": {
+    "changed_primary_records_checked": 13,
+    "current_edges_in_covariance_order": [
+      [
+        1002002,
+        1002014
+      ],
+      [
+        1002002,
+        1014049
+      ],
+      [
+        1014048,
+        1014051
+      ],
+      [
+        1014048,
+        1014240
+      ]
+    ],
+    "currents_by_word": [
+      [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ],
+    "covariance_change": [
+      [
+        "0",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "0",
+        "0"
+      ]
+    ],
+    "covariance_change_eigenvalues": {
+      "-1/4": 1,
+      "1/4": 1,
+      "0": 2
+    },
+    "native_current_across_source_seam": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "incoming_units_at_the_two_source_stations": {
+      "by_word": [
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "fair_mean": "1",
+      "three_quarters_mean": "1",
+      "connected_change": "0"
+    },
+    "incoming_count_variance_fair_correlated": [
+      "1/2",
+      "3/4"
+    ]
+  },
+  "common_terminal_rearrangements": {
+    "source_dependent_released_loads_by_word": {
+      "1002014": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "1014049": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "1014051": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "1014240": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "origin_profiles": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "arbitrary_one_site_profile_checks": 7,
+    "opposing_bond_ordered_profile_checks": 49,
+    "scope": "Any source-independent permutation of released stocks, any common sequence of such realized permutations, and arbitrary fixed coefficients on local site functions and opposing-load bonds at each stage. Source-dependent routing, number conversion and other pair energies require separate tests."
+  },
+  "held_initial_stock_swaps": {
+    "forward_and_return_readings": {
+      "00": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      },
+      "01": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              -1
+            ],
+            [
+              1014049,
+              1014051,
+              1
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              -1
+            ],
+            [
+              1014049,
+              1014051,
+              1
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      },
+      "10": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              3,
+              3,
+              3,
+              4
+            ],
+            "outward_work_on_material_gaps": "1/2"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              -1
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              1
+            ],
+            [
+              1014049,
+              1014060,
+              1
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              3,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "1/2"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              -1
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              1
+            ],
+            [
+              1014049,
+              1014060,
+              1
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      },
+      "11": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              3,
+              5,
+              3,
+              4
+            ],
+            "outward_work_on_material_gaps": "-1/2"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              -1
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              -1
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              1
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              5,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "-1/2"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              -1
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              -1
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              1
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "comparison": {
+      "01": {
+        "site": {
+          "by_word": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "0",
+          "connected_change": "0"
+        },
+        "bond": {
+          "by_word": [
+            "0",
+            "0",
+            "1/2",
+            "-1/2"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "-1/8",
+          "connected_change": "-1/8"
+        }
+      },
+      "10": {
+        "site": {
+          "by_word": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "0",
+          "connected_change": "0"
+        },
+        "bond": {
+          "by_word": [
+            "0",
+            "0",
+            "1/2",
+            "-1/2"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "-1/8",
+          "connected_change": "-1/8"
+        }
+      }
+    }
+  },
+  "settled_stock_swaps": {
+    "forward_and_return_readings": {
+      "00": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      },
+      "01": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      },
+      "10": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      },
+      "11": {
+        "01": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        },
+        "10": {
+          "site": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "bond": {
+            "weight_path_half_gaps": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "outward_work_on_material_gaps": "0"
+          },
+          "incident_bonds_and_creation_of_opposing_pair": [
+            [
+              1002000,
+              1014048,
+              0
+            ],
+            [
+              1002002,
+              1002014,
+              0
+            ],
+            [
+              1002002,
+              1014049,
+              0
+            ],
+            [
+              1014048,
+              1014051,
+              0
+            ],
+            [
+              1014048,
+              1014240,
+              0
+            ],
+            [
+              1014049,
+              1014051,
+              0
+            ],
+            [
+              1014049,
+              1014060,
+              0
+            ],
+            [
+              1014050,
+              1014051,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "comparison": {
+      "01": {
+        "site": {
+          "by_word": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "0",
+          "connected_change": "0"
+        },
+        "bond": {
+          "by_word": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "0",
+          "connected_change": "0"
+        }
+      },
+      "10": {
+        "site": {
+          "by_word": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "0",
+          "connected_change": "0"
+        },
+        "bond": {
+          "by_word": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "fair_mean": "0",
+          "three_quarters_mean": "0",
+          "connected_change": "0"
+        }
+      }
+    }
+  }
+}

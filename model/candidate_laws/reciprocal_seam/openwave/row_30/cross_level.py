@@ -15,7 +15,7 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3/runs"
+RUNS = HERE.parents[1] / "runs"
 SHARD_ROW = np.dtype([("key", ">u4"), ("peers", ">u4", 3),
                       ("ports", "u1", 6), ("material", "u1", 48)])
 

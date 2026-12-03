@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
-INPUT = HERE.parents[1] / "v3/spacetime/radial-acquisition.json"
+INPUT = HERE.parents[1] / "spacetime/radial-acquisition.json"
 RESULT = HERE / "radial-area-test.json"
 
 

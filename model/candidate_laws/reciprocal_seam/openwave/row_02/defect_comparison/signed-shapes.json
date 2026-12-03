@@ -1,0 +1,2580 @@
+{
+  "records": {
+    "l13": {
+      "footprints": 39823,
+      "distinct_signed_shapes": 18,
+      "classes_with_both_observed_Z_signs": 6,
+      "classes_with_no_Z_readings": 7
+    },
+    "l202": {
+      "footprints": 528330,
+      "distinct_signed_shapes": 38,
+      "classes_with_both_observed_Z_signs": 15,
+      "classes_with_no_Z_readings": 13
+    }
+  },
+  "enclosed_face_sums": {
+    "l13": {
+      "distinct_faces_read_once": 83363,
+      "faces_with_nonzero_measured_curl": 81336,
+      "footprints_reporting_both_positive_and_negative_face_curls": 39823,
+      "footprints_with_zero_net_measured_curl": 39823,
+      "footprints_with_nonzero_net_measured_curl": 0,
+      "measured_marks_with_both_faces_in_same_complete_component": 43540
+    },
+    "l202": {
+      "distinct_faces_read_once": 1105328,
+      "faces_with_nonzero_measured_curl": 1078882,
+      "footprints_reporting_both_positive_and_negative_face_curls": 528330,
+      "footprints_with_zero_net_measured_curl": 528330,
+      "footprints_with_nonzero_net_measured_curl": 0,
+      "measured_marks_with_both_faces_in_same_complete_component": 576998
+    }
+  },
+  "distinct_classes": 39,
+  "shared_classes": 17,
+  "representative_pairs_independently_checked": 741,
+  "definition": "One vertex per reported face, its color the signed curl, one edge per marked strict seam joining its reported left and right faces. Quotient all vertex renamings and one simultaneous reversal of every curl. Preserve incidence, multiplicity, and relative signs. Tree signature gives root curl and the sorted child signatures. Minimize over central roots and global curl signs. The numerical class ID is its ordinal by seam count and signature in this combined release.",
+  "footprint_inputs_sha256": {
+    "l13": {
+      "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+      "l13-properties.csv.gz": "85544884fdae9b76f7fd76311db3d3f2e0d9e10b39944799e87c6ab91592e6a2",
+      "l13-seams.csv.gz": "e328f67d7227571e267d54b4a0b27d5832f892152f1af6d5c3c7dfd43fe43103",
+      "work_entropy_csv_gz": "65cd760fc2a2175b26db1ba76fb086097c2af9a0e040bb9f2ef056bff4fd85f2"
+    },
+    "l202": {
+      "catalogue.json": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+      "l202-properties.csv.gz": "e31fed8e8fffe9acefc95e135a05962f5e235306879b8a8c95f2426b37e79a9c",
+      "l202-seams.csv.gz": "4a86a6bea359acccce7cd039c8abe906a8e12a040630e540cf5db4712a243183",
+      "work_entropy_csv_gz": "73b633790c2f075e940d153d04147cd1eccaec07aeb1fe78e396ff058ea14d63"
+    }
+  },
+  "index_sha256": "5675972848dec841375225cb7f38ef55968f499696850ad095b83d65a28bb0fb",
+  "prediction": {
+    "training": "l13",
+    "test": "l202",
+    "training_active_Z_receipts": 1881,
+    "test_active_Z_receipts": 24700,
+    "test_receipts_in_classes_present_in_training": 24685,
+    "test_receipts_in_classes_with_training_signs": 24670,
+    "test_receipts_in_classes_exhibiting_both_signs_on_test": 24690,
+    "held_out_correct_signs": 12392,
+    "pooled_correct_signs": 12389,
+    "class_minus_pooled_log_score_nats": -22.35838968834943,
+    "method": "Half-count per sign for each class observed with training signs and for the pooled rate. Use the pooled training rate on classes lacking training signs. A tie predicts upper."
+  },
+  "classes": [
+    {
+      "class_id": 1,
+      "native_shape": "single_seam_dipole",
+      "seams": 1,
+      "faces": 2,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 36449,
+          "lower_z": 775,
+          "upper_z": 846,
+          "third_receipts": 4805,
+          "weak_readout_groups": {
+            "no_third_receipt": 31644,
+            "other_axes_only": 3184,
+            "upper_only": 846,
+            "lower_only": 775
+          },
+          "bond_work_half_gaps": {
+            "1": 28423,
+            "2": 7246,
+            "3": 740,
+            "4": 39,
+            "5": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 499,
+            "other_axes_only": 1638,
+            "upper_only": 2516,
+            "lower_only": 7680
+          }
+        },
+        "l202": {
+          "footprints": 484085,
+          "lower_z": 10647,
+          "upper_z": 10688,
+          "third_receipts": 64015,
+          "weak_readout_groups": {
+            "no_third_receipt": 420070,
+            "upper_only": 10688,
+            "other_axes_only": 42680,
+            "lower_only": 10647
+          },
+          "bond_work_half_gaps": {
+            "1": 377058,
+            "2": 96114,
+            "3": 10371,
+            "5": 16,
+            "4": 526
+          },
+          "example_ids": {
+            "no_third_receipt": 4391436720,
+            "upper_only": 4290774720,
+            "other_axes_only": 4290773633,
+            "lower_only": 4290785571
+          }
+        }
+      }
+    },
+    {
+      "class_id": 2,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 2,
+      "faces": 3,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 1374,
+          "lower_z": 50,
+          "upper_z": 59,
+          "third_receipts": 296,
+          "weak_readout_groups": {
+            "no_third_receipt": 1098,
+            "lower_only": 48,
+            "other_axes_only": 170,
+            "upper_only": 56,
+            "both": 2
+          },
+          "bond_work_half_gaps": {
+            "3": 718,
+            "4": 252,
+            "2": 370,
+            "6": 2,
+            "5": 32
+          },
+          "example_ids": {
+            "no_third_receipt": 43299,
+            "lower_only": 7796,
+            "other_axes_only": 10577,
+            "upper_only": 85326,
+            "both": 161780
+          }
+        },
+        "l202": {
+          "footprints": 18065,
+          "lower_z": 646,
+          "upper_z": 685,
+          "third_receipts": 4032,
+          "weak_readout_groups": {
+            "other_axes_only": 2460,
+            "no_third_receipt": 14298,
+            "lower_only": 627,
+            "upper_only": 666,
+            "both": 14
+          },
+          "bond_work_half_gaps": {
+            "2": 5118,
+            "4": 3201,
+            "3": 9238,
+            "5": 463,
+            "6": 40,
+            "7": 5
+          },
+          "example_ids": {
+            "other_axes_only": 4290776078,
+            "no_third_receipt": 4290783361,
+            "lower_only": 4290827250,
+            "upper_only": 4290936300,
+            "both": 4714306806
+          }
+        }
+      }
+    },
+    {
+      "class_id": 3,
+      "native_shape": "extended_balanced_path",
+      "seams": 2,
+      "faces": 3,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -1,
+              []
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 1691,
+          "lower_z": 50,
+          "upper_z": 65,
+          "third_receipts": 347,
+          "weak_readout_groups": {
+            "no_third_receipt": 1375,
+            "other_axes_only": 202,
+            "upper_only": 64,
+            "lower_only": 49,
+            "both": 1
+          },
+          "bond_work_half_gaps": {
+            "2": 1174,
+            "3": 411,
+            "5": 16,
+            "4": 88,
+            "6": 1,
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 961,
+            "other_axes_only": 9662,
+            "upper_only": 11631,
+            "lower_only": 248504,
+            "both": 693030
+          }
+        },
+        "l202": {
+          "footprints": 22166,
+          "lower_z": 801,
+          "upper_z": 791,
+          "third_receipts": 4707,
+          "weak_readout_groups": {
+            "no_third_receipt": 17832,
+            "other_axes_only": 2784,
+            "upper_only": 759,
+            "lower_only": 770,
+            "both": 21
+          },
+          "bond_work_half_gaps": {
+            "3": 5321,
+            "2": 15386,
+            "4": 1246,
+            "5": 186,
+            "6": 24,
+            "7": 3
+          },
+          "example_ids": {
+            "no_third_receipt": 4290773008,
+            "other_axes_only": 4290778430,
+            "upper_only": 4290795087,
+            "lower_only": 4290841757,
+            "both": 4290941498
+          }
+        }
+      }
+    },
+    {
+      "class_id": 4,
+      "native_shape": "branched_component",
+      "seams": 3,
+      "faces": 4,
+      "signature": [
+        "tree",
+        [
+          -3,
+          [
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 2
+          },
+          "bond_work_half_gaps": {
+            "6": 2
+          },
+          "example_ids": {
+            "no_third_receipt": 971232
+          }
+        },
+        "l202": {
+          "footprints": 29,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "no_third_receipt": 28,
+            "other_axes_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 4,
+            "6": 19,
+            "4": 2,
+            "5": 4
+          },
+          "example_ids": {
+            "no_third_receipt": 4354935855,
+            "other_axes_only": 4826606696
+          }
+        }
+      }
+    },
+    {
+      "class_id": 5,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 3,
+      "faces": 4,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 118,
+          "lower_z": 8,
+          "upper_z": 8,
+          "third_receipts": 40,
+          "weak_readout_groups": {
+            "no_third_receipt": 83,
+            "other_axes_only": 20,
+            "upper_only": 7,
+            "lower_only": 7,
+            "both": 1
+          },
+          "bond_work_half_gaps": {
+            "5": 20,
+            "3": 25,
+            "4": 65,
+            "6": 7,
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 9104,
+            "other_axes_only": 62691,
+            "upper_only": 77088,
+            "lower_only": 208176,
+            "both": 3126927
+          }
+        },
+        "l202": {
+          "footprints": 1670,
+          "lower_z": 93,
+          "upper_z": 101,
+          "third_receipts": 543,
+          "weak_readout_groups": {
+            "other_axes_only": 298,
+            "no_third_receipt": 1186,
+            "upper_only": 93,
+            "lower_only": 89,
+            "both": 4
+          },
+          "bond_work_half_gaps": {
+            "5": 344,
+            "3": 434,
+            "4": 806,
+            "8": 3,
+            "6": 71,
+            "7": 10,
+            "9": 2
+          },
+          "example_ids": {
+            "other_axes_only": 4290838563,
+            "no_third_receipt": 4290862147,
+            "upper_only": 4290964520,
+            "lower_only": 4291211955,
+            "both": 4648674540
+          }
+        }
+      }
+    },
+    {
+      "class_id": 6,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 3,
+      "faces": 4,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              1,
+              []
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 49,
+          "lower_z": 2,
+          "upper_z": 1,
+          "third_receipts": 14,
+          "weak_readout_groups": {
+            "other_axes_only": 10,
+            "lower_only": 2,
+            "no_third_receipt": 36,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "3": 7,
+            "5": 22,
+            "6": 8,
+            "4": 11,
+            "7": 1
+          },
+          "example_ids": {
+            "other_axes_only": 41583,
+            "lower_only": 45824,
+            "no_third_receipt": 187059,
+            "upper_only": 943208
+          }
+        },
+        "l202": {
+          "footprints": 707,
+          "lower_z": 32,
+          "upper_z": 34,
+          "third_receipts": 215,
+          "weak_readout_groups": {
+            "no_third_receipt": 516,
+            "other_axes_only": 127,
+            "upper_only": 32,
+            "lower_only": 31,
+            "both": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 21,
+            "3": 69,
+            "4": 235,
+            "6": 112,
+            "5": 268,
+            "8": 2
+          },
+          "example_ids": {
+            "no_third_receipt": 4290902045,
+            "other_axes_only": 4291095576,
+            "upper_only": 4293072698,
+            "lower_only": 4353835988,
+            "both": 4785399039
+          }
+        }
+      }
+    },
+    {
+      "class_id": 7,
+      "native_shape": "branched_component",
+      "seams": 3,
+      "faces": 4,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              -1,
+              []
+            ],
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 22,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 4,
+          "weak_readout_groups": {
+            "no_third_receipt": 18,
+            "other_axes_only": 3,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "3": 1,
+            "5": 5,
+            "4": 16
+          },
+          "example_ids": {
+            "no_third_receipt": 58239,
+            "other_axes_only": 714243,
+            "upper_only": 1268796
+          }
+        },
+        "l202": {
+          "footprints": 209,
+          "lower_z": 7,
+          "upper_z": 8,
+          "third_receipts": 31,
+          "weak_readout_groups": {
+            "no_third_receipt": 182,
+            "other_axes_only": 13,
+            "lower_only": 7,
+            "upper_only": 7
+          },
+          "bond_work_half_gaps": {
+            "4": 127,
+            "5": 53,
+            "3": 23,
+            "7": 2,
+            "6": 4
+          },
+          "example_ids": {
+            "no_third_receipt": 4291072766,
+            "other_axes_only": 4291235621,
+            "lower_only": 4293383343,
+            "upper_only": 4712978940
+          }
+        }
+      }
+    },
+    {
+      "class_id": 8,
+      "native_shape": "extended_balanced_path",
+      "seams": 3,
+      "faces": 4,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -1,
+              []
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 86,
+          "lower_z": 8,
+          "upper_z": 4,
+          "third_receipts": 26,
+          "weak_readout_groups": {
+            "lower_only": 8,
+            "no_third_receipt": 62,
+            "other_axes_only": 12,
+            "upper_only": 4
+          },
+          "bond_work_half_gaps": {
+            "5": 14,
+            "4": 19,
+            "3": 51,
+            "6": 2
+          },
+          "example_ids": {
+            "lower_only": 18110,
+            "no_third_receipt": 37850,
+            "other_axes_only": 126930,
+            "upper_only": 144821
+          }
+        },
+        "l202": {
+          "footprints": 1024,
+          "lower_z": 58,
+          "upper_z": 50,
+          "third_receipts": 306,
+          "weak_readout_groups": {
+            "other_axes_only": 161,
+            "no_third_receipt": 756,
+            "lower_only": 57,
+            "upper_only": 49,
+            "both": 1
+          },
+          "bond_work_half_gaps": {
+            "3": 623,
+            "4": 288,
+            "5": 88,
+            "6": 20,
+            "7": 5
+          },
+          "example_ids": {
+            "other_axes_only": 4290825482,
+            "no_third_receipt": 4290825918,
+            "lower_only": 4290927296,
+            "upper_only": 4291067633,
+            "both": 4292906367
+          }
+        }
+      }
+    },
+    {
+      "class_id": 9,
+      "native_shape": "branched_component",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -3,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 6,
+          "lower_z": 1,
+          "upper_z": 0,
+          "third_receipts": 3,
+          "weak_readout_groups": {
+            "lower_only": 1,
+            "other_axes_only": 1,
+            "no_third_receipt": 4
+          },
+          "bond_work_half_gaps": {
+            "7": 3,
+            "8": 1,
+            "6": 2
+          },
+          "example_ids": {
+            "lower_only": 4648705790,
+            "other_axes_only": 4652832488,
+            "no_third_receipt": 4654367522
+          }
+        }
+      }
+    },
+    {
+      "class_id": 10,
+      "native_shape": "branched_component",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -3,
+          [
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 4,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 3,
+          "weak_readout_groups": {
+            "no_third_receipt": 2,
+            "other_axes_only": 2
+          },
+          "bond_work_half_gaps": {
+            "7": 1,
+            "8": 3
+          },
+          "example_ids": {
+            "no_third_receipt": 4712789496,
+            "other_axes_only": 4715882031
+          }
+        }
+      }
+    },
+    {
+      "class_id": 11,
+      "native_shape": "branched_component",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              -1,
+              [
+                [
+                  1,
+                  []
+                ],
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 5,
+          "lower_z": 1,
+          "upper_z": 1,
+          "third_receipts": 3,
+          "weak_readout_groups": {
+            "no_third_receipt": 3,
+            "upper_only": 1,
+            "lower_only": 1
+          },
+          "bond_work_half_gaps": {
+            "6": 3,
+            "4": 1,
+            "5": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4646901949,
+            "upper_only": 4706163711,
+            "lower_only": 4714363632
+          }
+        }
+      }
+    },
+    {
+      "class_id": 12,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 2,
+          "lower_z": 1,
+          "upper_z": 0,
+          "third_receipts": 2,
+          "weak_readout_groups": {
+            "other_axes_only": 1,
+            "lower_only": 1
+          },
+          "bond_work_half_gaps": {
+            "5": 1,
+            "6": 1
+          },
+          "example_ids": {
+            "other_axes_only": 182129,
+            "lower_only": 1927791
+          }
+        },
+        "l202": {
+          "footprints": 37,
+          "lower_z": 2,
+          "upper_z": 3,
+          "third_receipts": 15,
+          "weak_readout_groups": {
+            "no_third_receipt": 26,
+            "other_axes_only": 7,
+            "lower_only": 1,
+            "upper_only": 2,
+            "both": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 2,
+            "5": 15,
+            "4": 7,
+            "6": 10,
+            "7": 3
+          },
+          "example_ids": {
+            "no_third_receipt": 4291108093,
+            "other_axes_only": 4293382900,
+            "lower_only": 4649293457,
+            "upper_only": 4714449845,
+            "both": 4715050238
+          }
+        }
+      }
+    },
+    {
+      "class_id": 13,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 10,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "no_third_receipt": 9,
+            "other_axes_only": 1
+          },
+          "bond_work_half_gaps": {
+            "5": 4,
+            "8": 1,
+            "7": 2,
+            "4": 2,
+            "6": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 164595,
+            "other_axes_only": 943184
+          }
+        },
+        "l202": {
+          "footprints": 64,
+          "lower_z": 5,
+          "upper_z": 6,
+          "third_receipts": 28,
+          "weak_readout_groups": {
+            "no_third_receipt": 43,
+            "upper_only": 6,
+            "lower_only": 5,
+            "other_axes_only": 10
+          },
+          "bond_work_half_gaps": {
+            "5": 21,
+            "4": 4,
+            "6": 26,
+            "8": 3,
+            "7": 9,
+            "10": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4291149604,
+            "upper_only": 4356197666,
+            "lower_only": 4643161656,
+            "other_axes_only": 4643853521
+          }
+        }
+      }
+    },
+    {
+      "class_id": 14,
+      "native_shape": "branched_component",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              [
+                [
+                  -1,
+                  []
+                ],
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 603376
+          }
+        },
+        "l202": {
+          "footprints": 13,
+          "lower_z": 1,
+          "upper_z": 0,
+          "third_receipts": 3,
+          "weak_readout_groups": {
+            "no_third_receipt": 10,
+            "lower_only": 1,
+            "other_axes_only": 2
+          },
+          "bond_work_half_gaps": {
+            "6": 5,
+            "5": 5,
+            "7": 2,
+            "4": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4293425096,
+            "lower_only": 4712301752,
+            "other_axes_only": 4717802811
+          }
+        }
+      }
+    },
+    {
+      "class_id": 15,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "other_axes_only": 1,
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1,
+            "5": 1
+          },
+          "example_ids": {
+            "other_axes_only": 1560968,
+            "no_third_receipt": 1804297
+          }
+        },
+        "l202": {
+          "footprints": 33,
+          "lower_z": 1,
+          "upper_z": 1,
+          "third_receipts": 12,
+          "weak_readout_groups": {
+            "no_third_receipt": 22,
+            "other_axes_only": 9,
+            "lower_only": 1,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "4": 1,
+            "8": 5,
+            "6": 8,
+            "5": 10,
+            "7": 9
+          },
+          "example_ids": {
+            "no_third_receipt": 4643260909,
+            "other_axes_only": 4643437320,
+            "lower_only": 4708800396,
+            "upper_only": 4791941635
+          }
+        }
+      }
+    },
+    {
+      "class_id": 16,
+      "native_shape": "branched_component",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              -1,
+              []
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 17,
+          "lower_z": 3,
+          "upper_z": 2,
+          "third_receipts": 6,
+          "weak_readout_groups": {
+            "no_third_receipt": 13,
+            "lower_only": 2,
+            "upper_only": 1,
+            "both": 1
+          },
+          "bond_work_half_gaps": {
+            "6": 5,
+            "5": 9,
+            "4": 2,
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4353889740,
+            "lower_only": 4643261484,
+            "upper_only": 4648674870,
+            "both": 4791715121
+          }
+        }
+      }
+    },
+    {
+      "class_id": 17,
+      "native_shape": "branched_component",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              0,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "6": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 1251480
+          }
+        },
+        "l202": {
+          "footprints": 5,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 2,
+          "weak_readout_groups": {
+            "no_third_receipt": 4,
+            "other_axes_only": 1
+          },
+          "bond_work_half_gaps": {
+            "5": 2,
+            "4": 1,
+            "7": 2
+          },
+          "example_ids": {
+            "no_third_receipt": 4707702576,
+            "other_axes_only": 4717797231
+          }
+        }
+      }
+    },
+    {
+      "class_id": 18,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -2,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 7,
+          "lower_z": 1,
+          "upper_z": 0,
+          "third_receipts": 2,
+          "weak_readout_groups": {
+            "other_axes_only": 1,
+            "no_third_receipt": 5,
+            "lower_only": 1
+          },
+          "bond_work_half_gaps": {
+            "4": 3,
+            "5": 2,
+            "8": 1,
+            "6": 1
+          },
+          "example_ids": {
+            "other_axes_only": 302700,
+            "no_third_receipt": 311116,
+            "lower_only": 1739151
+          }
+        },
+        "l202": {
+          "footprints": 79,
+          "lower_z": 5,
+          "upper_z": 7,
+          "third_receipts": 44,
+          "weak_readout_groups": {
+            "other_axes_only": 24,
+            "lower_only": 5,
+            "no_third_receipt": 43,
+            "upper_only": 7
+          },
+          "bond_work_half_gaps": {
+            "4": 22,
+            "5": 36,
+            "7": 7,
+            "6": 13,
+            "8": 1
+          },
+          "example_ids": {
+            "other_axes_only": 4291443126,
+            "lower_only": 4354174396,
+            "no_third_receipt": 4354923679,
+            "upper_only": 4708899192
+          }
+        }
+      }
+    },
+    {
+      "class_id": 19,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -2,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 4,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 3,
+          "weak_readout_groups": {
+            "no_third_receipt": 1,
+            "other_axes_only": 2,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "5": 3,
+            "4": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 161307,
+            "other_axes_only": 1528431,
+            "upper_only": 2326544
+          }
+        },
+        "l202": {
+          "footprints": 30,
+          "lower_z": 2,
+          "upper_z": 1,
+          "third_receipts": 10,
+          "weak_readout_groups": {
+            "no_third_receipt": 21,
+            "other_axes_only": 6,
+            "lower_only": 2,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "6": 8,
+            "7": 6,
+            "8": 3,
+            "5": 9,
+            "9": 1,
+            "4": 3
+          },
+          "example_ids": {
+            "no_third_receipt": 4353836930,
+            "other_axes_only": 4648563746,
+            "lower_only": 4649263227,
+            "upper_only": 4790827442
+          }
+        }
+      }
+    },
+    {
+      "class_id": 20,
+      "native_shape": "extended_balanced_path",
+      "seams": 4,
+      "faces": 5,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              0,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 3,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 2,
+          "weak_readout_groups": {
+            "no_third_receipt": 2,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "4": 2,
+            "6": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 120289,
+            "upper_only": 434211
+          }
+        },
+        "l202": {
+          "footprints": 51,
+          "lower_z": 4,
+          "upper_z": 5,
+          "third_receipts": 20,
+          "weak_readout_groups": {
+            "no_third_receipt": 34,
+            "other_axes_only": 9,
+            "upper_only": 4,
+            "lower_only": 4
+          },
+          "bond_work_half_gaps": {
+            "4": 27,
+            "5": 15,
+            "6": 6,
+            "7": 3
+          },
+          "example_ids": {
+            "no_third_receipt": 4292401591,
+            "other_axes_only": 4292619457,
+            "upper_only": 4354057263,
+            "lower_only": 4356351473
+          }
+        }
+      }
+    },
+    {
+      "class_id": 21,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              -1,
+              [
+                [
+                  1,
+                  []
+                ],
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4785406957
+          }
+        }
+      }
+    },
+    {
+      "class_id": 22,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  0,
+                  [
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 2,
+          "weak_readout_groups": {
+            "other_axes_only": 1,
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "6": 2
+          },
+          "example_ids": {
+            "other_axes_only": 4293550143,
+            "no_third_receipt": 4786978808
+          }
+        }
+      }
+    },
+    {
+      "class_id": 23,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  0,
+                  [
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 3,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 4,
+          "weak_readout_groups": {
+            "no_third_receipt": 1,
+            "other_axes_only": 1,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1,
+            "8": 1,
+            "6": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4713619400,
+            "other_axes_only": 4782506114,
+            "upper_only": 4786379244
+          }
+        }
+      }
+    },
+    {
+      "class_id": 24,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  2,
+                  [
+                    [
+                      -1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 7,
+          "lower_z": 1,
+          "upper_z": 0,
+          "third_receipts": 6,
+          "weak_readout_groups": {
+            "no_third_receipt": 2,
+            "other_axes_only": 4,
+            "lower_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 4,
+            "6": 1,
+            "8": 1,
+            "9": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4708814716,
+            "other_axes_only": 4713095144,
+            "lower_only": 4785865548
+          }
+        }
+      }
+    },
+    {
+      "class_id": 25,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -2,
+                  [
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "no_third_receipt": 1,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1,
+            "8": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4708152889,
+            "upper_only": 4715675388
+          }
+        }
+      }
+    },
+    {
+      "class_id": 26,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  0,
+                  [
+                    [
+                      -1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "upper_only": 4716762829
+          }
+        }
+      }
+    },
+    {
+      "class_id": 27,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              0,
+              [
+                [
+                  2,
+                  [
+                    [
+                      -1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 1,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "lower_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1
+          },
+          "example_ids": {
+            "lower_only": 4784706639
+          }
+        }
+      }
+    },
+    {
+      "class_id": 28,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              1,
+              [
+                [
+                  -1,
+                  []
+                ],
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "other_axes_only": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "other_axes_only": 1340936
+          }
+        }
+      }
+    },
+    {
+      "class_id": 29,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              2,
+              [
+                [
+                  -2,
+                  [
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "other_axes_only": 1,
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "9": 1,
+            "7": 1
+          },
+          "example_ids": {
+            "other_axes_only": 4717133208,
+            "no_third_receipt": 4787463377
+          }
+        }
+      }
+    },
+    {
+      "class_id": 30,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -2,
+          [
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ],
+            [
+              3,
+              [
+                [
+                  -1,
+                  []
+                ],
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "other_axes_only": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "other_axes_only": 4646195232
+          }
+        }
+      }
+    },
+    {
+      "class_id": 31,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              -2,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4291554685
+          }
+        }
+      }
+    },
+    {
+      "class_id": 32,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              -2,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4786650737
+          }
+        }
+      }
+    },
+    {
+      "class_id": 33,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              -1,
+              []
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4652860808
+          }
+        }
+      }
+    },
+    {
+      "class_id": 34,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -3,
+              [
+                [
+                  1,
+                  []
+                ],
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4786780240
+          }
+        }
+      }
+    },
+    {
+      "class_id": 35,
+      "native_shape": "path_with_internal_face_sum",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -2,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  2,
+                  [
+                    [
+                      -1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "no_third_receipt": 1,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 2
+          },
+          "example_ids": {
+            "no_third_receipt": 4708139786,
+            "upper_only": 4787794681
+          }
+        }
+      }
+    },
+    {
+      "class_id": 36,
+      "native_shape": "branched_component",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -1,
+              [
+                [
+                  1,
+                  []
+                ],
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "6": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4786742425
+          }
+        }
+      }
+    },
+    {
+      "class_id": 37,
+      "native_shape": "extended_balanced_path",
+      "seams": 5,
+      "faces": 6,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              0,
+              [
+                [
+                  -1,
+                  []
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  0,
+                  [
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l13": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 699124
+          }
+        },
+        "l202": {
+          "footprints": 2,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 2,
+          "weak_readout_groups": {
+            "other_axes_only": 1,
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "7": 1,
+            "6": 1
+          },
+          "example_ids": {
+            "other_axes_only": 4291056990,
+            "upper_only": 4788210914
+          }
+        }
+      }
+    },
+    {
+      "class_id": 38,
+      "native_shape": "branched_component",
+      "seams": 6,
+      "faces": 7,
+      "signature": [
+        "tree",
+        [
+          -1,
+          [
+            [
+              0,
+              [
+                [
+                  0,
+                  [
+                    [
+                      -1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  []
+                ]
+              ]
+            ],
+            [
+              1,
+              []
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 1,
+          "third_receipts": 1,
+          "weak_readout_groups": {
+            "upper_only": 1
+          },
+          "bond_work_half_gaps": {
+            "8": 1
+          },
+          "example_ids": {
+            "upper_only": 4826270652
+          }
+        }
+      }
+    },
+    {
+      "class_id": 39,
+      "native_shape": "branched_component",
+      "seams": 7,
+      "faces": 8,
+      "signature": [
+        "tree",
+        [
+          0,
+          [
+            [
+              -2,
+              [
+                [
+                  0,
+                  [
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              0,
+              [
+                [
+                  1,
+                  [
+                    [
+                      -1,
+                      []
+                    ],
+                    [
+                      1,
+                      []
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "boards": {
+        "l202": {
+          "footprints": 1,
+          "lower_z": 0,
+          "upper_z": 0,
+          "third_receipts": 0,
+          "weak_readout_groups": {
+            "no_third_receipt": 1
+          },
+          "bond_work_half_gaps": {
+            "9": 1
+          },
+          "example_ids": {
+            "no_third_receipt": 4643444364
+          }
+        }
+      }
+    }
+  ]
+}

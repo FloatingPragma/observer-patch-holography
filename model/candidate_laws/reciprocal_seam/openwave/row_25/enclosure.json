@@ -1,0 +1,69 @@
+{
+  "scope": "Exact calibration of the conditional finite energy kernel. No neutron, physical cap measurement or gravitational readout is assigned to these deposits.",
+  "units": "Radius in L, integrated excess energy in hbar*c/L. The difference at each radius is the after-minus-before change in the calibrated modular expectation divided by pi.",
+  "radii": [
+    "2",
+    "3",
+    "5"
+  ],
+  "deposits_radius_energy": {
+    "before": [
+      [
+        "0",
+        "7"
+      ]
+    ],
+    "contained": [
+      [
+        "0",
+        "4"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "3/2",
+        "1"
+      ]
+    ],
+    "crossed": [
+      [
+        "0",
+        "4"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "4",
+        "1"
+      ]
+    ]
+  },
+  "contained": {
+    "radius_times_difference": [
+      "-17/4",
+      "-17/4",
+      "-17/4"
+    ],
+    "energy_change_inferred_at_first_two": "0",
+    "change_in_second_moment_inferred_at_first_two": "17/4",
+    "third_difference_predicted": "-17/20",
+    "third_difference_direct": "-17/20",
+    "third_direct_minus_predicted": "0"
+  },
+  "one_unit_crossed_the_inner_two_radii": {
+    "radius_times_difference": [
+      "-6",
+      "-11",
+      "-18"
+    ],
+    "energy_change_inferred_at_first_two": "-1",
+    "change_in_second_moment_inferred_at_first_two": "2",
+    "third_difference_predicted": "-27/5",
+    "third_difference_direct": "-18/5",
+    "third_direct_minus_predicted": "9/5"
+  }
+}

@@ -120,7 +120,7 @@ The booked two-mode material hand already gives a measured phase on that
 different interface. To use the observer's modular parameter as proper time
 for Row 3, an observer needs a calibrated correspondence between that
 parameter and its recorded hand, alongside a recurring signal from
-the excitation. [Observer clock comparisons](../../../v3/CLOCKS.md)
+the excitation. [Observer clock comparisons](../../../CLOCKS.md)
 
 ## What can oscillate after the ordinary recorded formation?
 

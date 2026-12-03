@@ -1,0 +1,123 @@
+{
+  "carrier": "rank-three sqrt(5) band of one registered 12-port cell",
+  "source_family_band_sha256": "47ab9a193c6deced1241eb140ae9ed1cf4c62a09a59c8ebcd7e6bfef68444ae5",
+  "ports": [
+    0,
+    2,
+    8
+  ],
+  "target_central_values_and_quoted_errors_MeV": {
+    "electron": [
+      "0.51099895069",
+      "0.00000000016"
+    ],
+    "muon": [
+      "105.6583755",
+      "0.0000023"
+    ],
+    "tau": [
+      "1776.93",
+      "0.09"
+    ]
+  },
+  "target_source": "https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf",
+  "scope": "Gain added at each mouth in MeV per dimensionless occupation unit, zero common baseline. All three charged-lepton masses are fit inputs. The masks change the apparatus while keeping these fitted gains fixed.",
+  "gram": [
+    [
+      "1/4",
+      "-sqrt(5)/20",
+      "-sqrt(5)/20"
+    ],
+    [
+      "-sqrt(5)/20",
+      "1/4",
+      "-sqrt(5)/20"
+    ],
+    [
+      "-sqrt(5)/20",
+      "-sqrt(5)/20",
+      "1/4"
+    ]
+  ],
+  "gram_determinant": "1/160 - sqrt(5)/800",
+  "weight_equation": "w^3 - 4 sum(m_i) w^2 + 20 sum_{i<j}(m_i m_j) w - product(m_i)/det(G) = 0",
+  "ordering_convention": "Increasing weight on ports 0, 2, 8. Full-meter eigenvalues permit six assignments.",
+  "weights_MeV_at_central_targets": [
+    7.4687651856,
+    531.6518870318,
+    6993.2768455854
+  ],
+  "weight_enclosures_over_input_windows_MeV": [
+    [
+      7.4687649,
+      7.4687654
+    ],
+    [
+      531.6514144,
+      531.6523597
+    ],
+    [
+      6992.9163819,
+      6993.6373092
+    ]
+  ],
+  "uncertainty_scope": "Rectangular product of the three quoted individual errors. Signs at its eight corners certify enclosures throughout that box. No joint confidence level is assumed.",
+  "direct_eigenvalue_agreement_tolerance_MeV": 1e-08,
+  "predeclared_mask": 8,
+  "masked_settings": [
+    {
+      "masked_port": 0,
+      "response_levels_MeV_including_null": [
+        0,
+        104.638107322,
+        1776.5940758323
+      ],
+      "nonzero_level_enclosures_over_input_windows_MeV": [
+        [
+          104.6379246,
+          104.63829
+        ],
+        [
+          1776.5040244,
+          1776.6841273
+        ]
+      ]
+    },
+    {
+      "masked_port": 2,
+      "response_levels_MeV_including_null": [
+        0,
+        1.4934337693,
+        1748.6929689235
+      ],
+      "nonzero_level_enclosures_over_input_windows_MeV": [
+        [
+          1.4934336,
+          1.4934339
+        ],
+        [
+          1748.602853,
+          1748.7830849
+        ]
+      ]
+    },
+    {
+      "masked_port": 8,
+      "response_levels_MeV_including_null": [
+        0,
+        1.4895205811,
+        133.2906424732
+      ],
+      "nonzero_level_enclosures_over_input_windows_MeV": [
+        [
+          1.4895205,
+          1.4895207
+        ],
+        [
+          133.2905243,
+          133.2907607
+        ]
+      ]
+    }
+  ]
+}

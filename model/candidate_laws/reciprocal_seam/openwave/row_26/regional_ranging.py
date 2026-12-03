@@ -16,7 +16,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_28.waist_test.measure imp
 
 
 HERE = Path(__file__).resolve().parent
-ARCHIVE = HERE.parents[1] / "v3/runs/level1-seed2026120113.npz"
+ARCHIVE = HERE.parents[1] / "runs/level1-seed2026120113.npz"
 EXPECTED_HASH = "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0"
 CENTER = 13
 
@@ -54,14 +54,14 @@ def tag_instrument(graph, words):
                     first.setdefault(event[0], event[1])
         return first
 
-    def closed(itinerary):
-        owner, version = CENTER, 0
-        for peer in (*itinerary, CENTER):
+    def closed(itinerary, *, center=CENTER, launch=0):
+        owner, version = center, launch
+        for peer in (*itinerary, center):
             version = send(owner, version).get(peer)
             if version is None:
                 return None
             owner = peer
-        return version
+        return version - launch
 
     return closed, contacts
 

@@ -1,0 +1,132 @@
+{
+  "source": "Reciprocal Seam v3, two named Level 202 formations; archived primary contacts and two added local instruments on matched replicas.",
+  "definitions": "Mutual information is computed from joint and marginal distributions in bits. Herald-and-release counts are simulated detector outcomes. The herald-and-weight joint law combines the recorded early-tag probabilities with the declared transducer probabilities conditional on those tags. Release and work are separate experiments, not simultaneous measurements of one copy.",
+  "scope": "Correlation improves the prediction of a charge branch and of a work-pointer outcome. The unconditional weight response is identical under a one-bit loss of partner/component information. This instrument pays a gap from its preloaded weight; it supplies no positive energy extracted from the candidate in its rest frame.",
+  "source_digests": {
+    "herald.json": "e2391653c096c37f157e7fdc1edb71e457b1215f76833cc5a5b87a32df8e9f57",
+    "tagged-energy.json": "f07b1358656a32bdb2a37dfc6c03c52625da7385c9ae3608f5464b25448eded6",
+    "core-bookings.json": "84566dd88ef865138545aef059b21edd321a3e1560a148ca81bfe10868575e1a"
+  },
+  "births": [
+    {
+      "candidate_and_partner_offsets": [
+        1597149965,
+        1597149967
+      ],
+      "arms": {
+        "formed": {
+          "partner_and_component_counts_lower_upper": [
+            [
+              0,
+              521
+            ],
+            [
+              503,
+              0
+            ]
+          ],
+          "empirical_information_bits": 0.999777099,
+          "registered_partner_component_information_bits": 1.0,
+          "partner_and_weight_held_spent_joint_probability": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "1/4",
+              "1/4"
+            ]
+          ],
+          "registered_partner_weight_information_bits": 0.3112781245,
+          "mean_change_of_weight_in_apparatus_gaps": "-1/4"
+        },
+        "product_of_marginals": {
+          "partner_and_component_counts_lower_upper": [
+            [
+              244,
+              263
+            ],
+            [
+              262,
+              255
+            ]
+          ],
+          "empirical_information_bits": 0.0004694046,
+          "registered_partner_component_information_bits": 0.0,
+          "partner_and_weight_held_spent_joint_probability": [
+            [
+              "3/8",
+              "1/8"
+            ],
+            [
+              "3/8",
+              "1/8"
+            ]
+          ],
+          "registered_partner_weight_information_bits": 0.0,
+          "mean_change_of_weight_in_apparatus_gaps": "-1/4"
+        }
+      }
+    },
+    {
+      "candidate_and_partner_offsets": [
+        1597173462,
+        1597173463
+      ],
+      "arms": {
+        "formed": {
+          "partner_and_component_counts_lower_upper": [
+            [
+              0,
+              488
+            ],
+            [
+              536,
+              0
+            ]
+          ],
+          "empirical_information_bits": 0.9984144269,
+          "registered_partner_component_information_bits": 1.0,
+          "partner_and_weight_held_spent_joint_probability": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "1/4",
+              "1/4"
+            ]
+          ],
+          "registered_partner_weight_information_bits": 0.3112781245,
+          "mean_change_of_weight_in_apparatus_gaps": "-1/4"
+        },
+        "product_of_marginals": {
+          "partner_and_component_counts_lower_upper": [
+            [
+              257,
+              259
+            ],
+            [
+              259,
+              249
+            ]
+          ],
+          "empirical_information_bits": 0.0001001112,
+          "registered_partner_component_information_bits": 0.0,
+          "partner_and_weight_held_spent_joint_probability": [
+            [
+              "3/8",
+              "1/8"
+            ],
+            [
+              "3/8",
+              "1/8"
+            ]
+          ],
+          "registered_partner_weight_information_bits": 0.0,
+          "mean_change_of_weight_in_apparatus_gaps": "-1/4"
+        }
+      }
+    }
+  ]
+}

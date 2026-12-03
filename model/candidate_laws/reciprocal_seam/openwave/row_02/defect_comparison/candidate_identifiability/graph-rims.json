@@ -1,0 +1,292 @@
+{
+  "tagged_panel_sha256": "d3c6ee43757d72ab1a7a9f030c2f2de3ab60c05f4e1277df1e5f325308f0f6c7",
+  "first_audit_sha256": "d7d726747d9b8f91c6cda9cd9e0a98b5aba50bf251b7c0f3bfc72482eee3a97e",
+  "native_sha256": {
+    "l13": {
+      "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+      "manifest.json": "bf4b660be12f455ac1774f7a977636dbcfdab7c16791db9be11e1398a2606ec0"
+    },
+    "l202": {
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298"
+    }
+  },
+  "original_rims": 14,
+  "enlarged_rims": 126,
+  "changed_enlarged_rims": 41,
+  "classification_scope": "Static signed strict-contact perimeters at both ends of the booked transfer.",
+  "bookings": [
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "partner": 573054,
+      "source": {
+        "station": 573049,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": 0,
+        "enlarged_minus_original_counts": {
+          "0": 9
+        },
+        "changed_enlargements": 0,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "948370be6704f403895627922b9f6be5d0a2c901157060564bc9d08df727070d"
+      },
+      "receiver": {
+        "station": 573051,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -1,
+        "enlarged_minus_original_counts": {
+          "0": 8,
+          "1": 1
+        },
+        "changed_enlargements": 1,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "ec2a4a87b9f895a50e4d8e56cfed7809a4018d53bd97567b8ba033e92024c884"
+      }
+    },
+    {
+      "board": "l13",
+      "footprint": 18110,
+      "partner": 6120,
+      "source": {
+        "station": 6036,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -1,
+        "enlarged_minus_original_counts": {
+          "0": 8,
+          "1": 1
+        },
+        "changed_enlargements": 1,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "c5d0b9a2ea4675f6bb96323e6a4788da34af4210b23a2f51be83f06b0b91e7f1"
+      },
+      "receiver": {
+        "station": 6039,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -1,
+        "enlarged_minus_original_counts": {
+          "0": 8,
+          "1": 1
+        },
+        "changed_enlargements": 1,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "35519c20adbbaf77dde9dbf1e392e4d10f71694d78a9f052bcf5d7cef035d70f"
+      }
+    },
+    {
+      "board": "l13",
+      "footprint": 7796,
+      "partner": 2604,
+      "source": {
+        "station": 2598,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -1,
+        "enlarged_minus_original_counts": {
+          "-1": 1,
+          "0": 5,
+          "1": 3
+        },
+        "changed_enlargements": 4,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "4c4b04d4aa036d212422aba3ea475cffb4423b05ece00ac41e9e79205cd1cdb4"
+      },
+      "receiver": {
+        "station": 2599,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": 1,
+        "enlarged_minus_original_counts": {
+          "-2": 1,
+          "-1": 1,
+          "0": 4,
+          "1": 3
+        },
+        "changed_enlargements": 5,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "f0e6bcaf89f87dd58820efdb50fe2779b466c5fce9d72d032b9dc63b4af6cd5c"
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "partner": 1464008742,
+      "source": {
+        "station": 1463828505,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": 0,
+        "enlarged_minus_original_counts": {
+          "-1": 2,
+          "0": 4,
+          "1": 3
+        },
+        "changed_enlargements": 5,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "20b488a7a761a8880a31ebd7f087949b6f6a25114aa4c68541c22c6cc14aabd1"
+      },
+      "receiver": {
+        "station": 1463828507,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -2,
+        "enlarged_minus_original_counts": {
+          "0": 5,
+          "1": 4
+        },
+        "changed_enlargements": 4,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "5f25d150c54935912e48b6cfadc41eb68ba38d2a10d5ed07f40e86959002ea91"
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "partner": 1430280966,
+      "source": {
+        "station": 1430280585,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -1,
+        "enlarged_minus_original_counts": {
+          "0": 8,
+          "1": 1
+        },
+        "changed_enlargements": 1,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "d78406c2c72df8cb62ad4e9d6a1ba6e451947037bc06176e7d9ccabc9b15cdf3"
+      },
+      "receiver": {
+        "station": 1430280587,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": 0,
+        "enlarged_minus_original_counts": {
+          "-1": 1,
+          "0": 7,
+          "1": 1
+        },
+        "changed_enlargements": 2,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "ef18b268820c2fced807aeafca797c0f5d262f62bf8af443e0e4871d19eeec73"
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "partner": 1430275929,
+      "source": {
+        "station": 1430275750,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -1,
+        "enlarged_minus_original_counts": {
+          "-1": 2,
+          "0": 4,
+          "1": 2,
+          "2": 1
+        },
+        "changed_enlargements": 5,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "8c8dab39deafb44642a9c6d6110bdb8019cfa17f57aaf1d9b9044f85b90c357d"
+      },
+      "receiver": {
+        "station": 1430275751,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -2,
+        "enlarged_minus_original_counts": {
+          "-1": 1,
+          "0": 4,
+          "1": 3,
+          "2": 1
+        },
+        "changed_enlargements": 5,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "8f693efeee4320668722b44e0d980975c238c461995addf1d0425e85a8e9145c"
+      }
+    },
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "partner": 1431127797,
+      "source": {
+        "station": 1431127786,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -2,
+        "enlarged_minus_original_counts": {
+          "-1": 1,
+          "0": 5,
+          "1": 3
+        },
+        "changed_enlargements": 4,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "328d1379d034a4fb5c256b1f8948bdc1b6b12557c1b187eb34b966324acb0a42"
+      },
+      "receiver": {
+        "station": 1431127787,
+        "face_sizes": [
+          6,
+          6,
+          6
+        ],
+        "winding": -2,
+        "enlarged_minus_original_counts": {
+          "-1": 1,
+          "0": 6,
+          "1": 2
+        },
+        "changed_enlargements": 3,
+        "total_enlargements": 9,
+        "oriented_extension_records_sha256": "b2aedf557c9b1430a254ccbcb0196fd680102eadc99592e681298a9934132135"
+      }
+    }
+  ]
+}

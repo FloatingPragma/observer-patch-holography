@@ -14,7 +14,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from ...experiments.neutral_current.native_preparation import build_table
-from ...replay import GEOMETRY_FILES, topology
+from ..geometry import GEOMETRY_FILES, pilot_geometry, topology
 from ..coupled_decode import STATUS
 from ..native import HERE, PILOT_SEED
 
@@ -223,7 +223,7 @@ def intervention_counts(outputs):
 def replay(bundle=None, *, intervene=False):
     if sys.byteorder != "little":
         raise ValueError("The coupled-v2 kernel uses little-endian numeric tables")
-    fixture = json.loads((HERE.parent / "replay" / "pilot.json").read_text())
+    fixture = pilot_geometry()
     arrays = topology(2, fixture["native_root"])
     adjacent, back, _, _ = arrays
     n = len(adjacent)

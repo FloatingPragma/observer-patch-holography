@@ -11,7 +11,7 @@ from pathlib import Path
 from model.candidate_laws.reciprocal_seam.openwave.row_28.read_beacon_evidence import require
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "v3/runs"
+RUNS = HERE.parents[1] / "runs"
 STOP = 16
 DURATIONS = (2, 4, 8)
 SHELL_FRACTION = 1 / 32

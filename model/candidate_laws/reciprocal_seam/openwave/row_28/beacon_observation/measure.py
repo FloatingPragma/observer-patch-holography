@@ -10,7 +10,7 @@ import numpy as np
 
 from model.candidate_laws.reciprocal_seam.openwave.row_28.horizon_readout import slice_journal
 from model.candidate_laws.reciprocal_seam.openwave.row_30.cross_level import RUNS, enrolled_graph, level202_rows, require
-from model.candidate_laws.reciprocal_seam.v3.clocks.audit import GAP, SWING, UNIT, pulse_probabilities
+from model.candidate_laws.reciprocal_seam.clocks.audit import GAP, SWING, UNIT, pulse_probabilities
 
 HERE = Path(__file__).resolve().parent
 STOP = 64

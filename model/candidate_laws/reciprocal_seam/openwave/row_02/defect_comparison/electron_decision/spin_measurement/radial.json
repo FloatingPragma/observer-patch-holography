@@ -1,0 +1,336 @@
+{
+  "component_id": 4293383343,
+  "weak_lower_receiver": [
+    1431127787,
+    1
+  ],
+  "evacuated_chamber": 1431127699,
+  "entry_port": 0,
+  "input_sha256": {
+    "chamber.json": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537",
+    "identity.json": "9a473b13c7cb0794e4f87c874be9a399a6de3c1c3a012571a1b048b0e5567a52",
+    "compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413"
+  },
+  "all_external_connections": "held during the chamber measurement",
+  "perpendicular_geometric_half_turn_port_maps": [
+    [
+      3,
+      4,
+      7,
+      0,
+      1,
+      9,
+      10,
+      2,
+      11,
+      5,
+      6,
+      8
+    ],
+    [
+      8,
+      7,
+      4,
+      11,
+      2,
+      6,
+      5,
+      1,
+      0,
+      10,
+      9,
+      3
+    ]
+  ],
+  "phase_convention": "Sum the Arg in (-pi,pi] of tr(P_a P_b P_c) in the outward slow-frame orientation. Reversing orientation negates each angle; the summed phases are fluxes of the imposed projector texture.",
+  "instrument": "Material swaps on face edges followed by coherent yes-or-fail radial projectors. The slow-frame weak analyzers and address-conditioned projectors are supplied controls. The fast-frame rays follow the native port current. The compressed H is the ideal continuously selected (Zeno) generator.",
+  "unfiltered_fixed_lower_control": {
+    "face_phase_radians": 0,
+    "charge_minus_one_probability": 1
+  },
+  "settings": [
+    {
+      "radial_projectors": "geometry",
+      "adjacent_directions_dot": "sqrt(5)/5",
+      "next_radial_yes_after_one_unfiltered_native_seam_swap": {
+        "exact": "sqrt(5)/10 + 1/2",
+        "probability": 0.72360679775
+      },
+      "ordered_faces": [
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          11,
+          5
+        ],
+        [
+          0,
+          7,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          1,
+          5,
+          9
+        ],
+        [
+          1,
+          8,
+          7
+        ],
+        [
+          1,
+          9,
+          8
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          6,
+          3
+        ],
+        [
+          2,
+          4,
+          11
+        ],
+        [
+          2,
+          10,
+          6
+        ],
+        [
+          2,
+          11,
+          10
+        ],
+        [
+          3,
+          9,
+          4
+        ],
+        [
+          3,
+          6,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          4,
+          5,
+          11
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          10,
+          7
+        ]
+      ],
+      "oriented_phase_per_face_radians": "1*pi/10",
+      "principal_face_phase_sum_over_two_pi": 1,
+      "orthogonal_half_turn_order_phase_from_selected_links_on_all_ports": "-1",
+      "half_turn_order_bright_probability_given_same_terminal_conditions": 0,
+      "triangle_return_probability_with_three_yes_filters": 0.3788854382,
+      "interference_cross_term_per_initial_triangle_start_real_imag": [
+        0.585410196625,
+        0.190211303259
+      ],
+      "chamber_energy_levels_numerical": [
+        40.690983006,
+        42.190983006,
+        43.309016994
+      ],
+      "chamber_multiplicities_exact": [
+        2,
+        4,
+        6
+      ],
+      "lowest_energy_exact": "165/4 - sqrt(5)/4",
+      "original_lower_charge_click_on_individual_radial_rays_min_max": [
+        0.074674595824,
+        0.925325404176
+      ],
+      "original_lower_charge_click_on_lowest_band_exact_min_max": [
+        "1/3",
+        "2/3"
+      ],
+      "lower_stock_at_chamber_entry_passes_radial_reader": 0.074674595824,
+      "conditional_lowest_band_admission_from_that_port": "1/6",
+      "joint_receiver_arrival_radial_and_band_probability_per_birth": 0.000171543132
+    },
+    {
+      "radial_projectors": "native_weak",
+      "adjacent_directions_dot": "-sqrt(5)/5",
+      "next_radial_yes_after_one_unfiltered_native_seam_swap": {
+        "exact": "1/2 - sqrt(5)/10",
+        "probability": 0.27639320225
+      },
+      "ordered_faces": [
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          11,
+          5
+        ],
+        [
+          0,
+          7,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          1,
+          5,
+          9
+        ],
+        [
+          1,
+          8,
+          7
+        ],
+        [
+          1,
+          9,
+          8
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          6,
+          3
+        ],
+        [
+          2,
+          4,
+          11
+        ],
+        [
+          2,
+          10,
+          6
+        ],
+        [
+          2,
+          11,
+          10
+        ],
+        [
+          3,
+          9,
+          4
+        ],
+        [
+          3,
+          6,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          4,
+          5,
+          11
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          10,
+          7
+        ]
+      ],
+      "oriented_phase_per_face_radians": "7*pi/10",
+      "principal_face_phase_sum_over_two_pi": 7,
+      "orthogonal_half_turn_order_phase_from_selected_links_on_all_ports": "-1",
+      "half_turn_order_bright_probability_given_same_terminal_conditions": 0,
+      "triangle_return_probability_with_three_yes_filters": 0.0211145618,
+      "interference_cross_term_per_initial_triangle_start_real_imag": [
+        -0.085410196625,
+        0.117557050458
+      ],
+      "chamber_energy_levels_numerical": [
+        41.809016994,
+        42.190983006,
+        43.309016994
+      ],
+      "chamber_multiplicities_exact": [
+        2,
+        6,
+        4
+      ],
+      "lowest_energy_exact": "sqrt(5)/4 + 165/4",
+      "original_lower_charge_click_on_individual_radial_rays_min_max": [
+        0.074674595824,
+        0.925325404176
+      ],
+      "original_lower_charge_click_on_lowest_band_exact_min_max": [
+        "1/3",
+        "2/3"
+      ],
+      "lower_stock_at_chamber_entry_passes_radial_reader": 0.76286555606,
+      "conditional_lowest_band_admission_from_that_port": "1/6",
+      "joint_receiver_arrival_radial_and_band_probability_per_birth": 0.001752461397
+    }
+  ],
+  "scope": "Finite model probabilities and spectral calculations conditioned on the named stock. These projectors were not measured in the native release. A face reading between selected transfers does not establish a spontaneously carried field or physical spin on the unmeasured free stock."
+}
