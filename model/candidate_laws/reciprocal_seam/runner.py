@@ -10,6 +10,7 @@ import numpy as np
 from .coupled.native import PILOT_SEED, prepared_sphere
 from .experiments.neutral_current.native_preparation import TABLE_HASH, build_table
 from . import RELEASE
+from .electric import primary_comparisons, sharp_readings
 from .engine import native_inputs, observer_journal, simulate
 
 RUNS = Path(__file__).resolve().parent / "runs"
@@ -102,12 +103,17 @@ def main(argv=None):
                         help="recover just the selected completed journal in distance mode, without a full journal census")
     parser.add_argument("--round", type=int, choices=(0, 1, 2, 3), default=3,
                         help="0 preparation, 1 primary, 2 terminal native comparison, 3 completed journal")
+    parser.add_argument("--electric-shot", type=int,
+                        help="read signed primary flux on a matched preparation with this unsigned shot number")
     parser.add_argument("--schedule", type=schedule_name, default="distance",
                         help="distance for the exact closure or ascending, descending or an integer for direct asynchronous replay")
     parser.add_argument("--table", type=Path, help="reuse a hash-verified native detector table")
     parser.add_argument("--full", action="store_true",
                         help="recompute every registered complete sphere (levels 1-4) and compare it with the run manifest")
     args = parser.parse_args(argv)
+    if args.electric_shot is not None and (args.observer is None or args.round != 1
+                                           or not 0 <= args.electric_shot < 2**64):
+        parser.error("--electric-shot needs an unsigned 64-bit shot number, --round 1 and --observer")
     if args.full:
         if (args.level, args.seed, args.observer, args.observer_only, args.round, args.schedule) != (
                 2, PILOT_SEED, None, False, 3, "distance"):
@@ -136,18 +142,26 @@ def main(argv=None):
             if run is None or args.round != 3 or args.observer is not None or args.schedule != "distance":
                 parser.exit(2, TABLE_NOTE + "\n")
             journals, comparison = archived_check(run)
+            with np.load(RUNS / run["archive"], allow_pickle=False) as archive:
+                electric, _, _ = primary_comparisons(archive["neighbors"], archive["reverse"],
+                                                      archive["primary_rows"])
             print(json.dumps({"release": RELEASE, "level": args.level, "owners": owners, "seed": args.seed,
                               "round": 3, "method": "archived material, every first arrival recomputed",
                               "note": TABLE_NOTE, "journal_scope": "all observers on the complete enrolled sphere",
-                              "journals": journals, "stored_run": comparison}, indent=2))
+                              "electric_primary": electric, "journals": journals, "stored_run": comparison}, indent=2))
             return 0 if comparison["primary_rows_match"] and comparison["journal_match"] else 1
         sphere = prepared_sphere(args.level, args.seed, table=table)
     result = {"release": RELEASE, "level": args.level, "owners": owners, "seed": args.seed,
               "round": args.round, "coupled": {"provenance": sphere.provenance, "summary": sphere.summary}}
     if args.observer is not None:
         result["observer"] = sphere.observer(args.observer, min(args.round, 2))
+    if args.round >= 1:
+        electric, ports, loads = primary_comparisons(sphere.graph, sphere.reverse, sphere.rows,
+                                                    observer=args.observer)
+        result["electric_primary"] = electric
+        if args.electric_shot is not None:
+            result["electric_reading"] = sharp_readings(electric, args.seed, args.electric_shot)
     if args.round == 3:
-        ports, loads = native_inputs(sphere.graph, sphere.reverse, sphere.rows)
         if args.observer_only:
             result["observer"]["versioned_journal"] = observer_journal(ports, loads, args.observer)
             result["journal_scope"] = "one selected observer on the complete enrolled sphere"

@@ -63,15 +63,16 @@ voisins. Notre Univers est la sphère divisée 202 fois, avec
 20 × 4²⁰² ≈ 8,3 × 10¹²² observateurs. Cette taille fixe fait partie des prémisses.
 
 Le logiciel est la loi de réparation, l’unique règle locale par laquelle des
-observateurs voisins règlent leurs désaccords. Le candidat principal est la
-[loi de la couture réciproque](model/candidate_laws/reciprocal_seam/README.md).
+observateurs voisins règlent leurs désaccords. Le candidat principal est
+Reciprocal Seam, la loi de la couture réciproque.
 Chaque observateur détient zéro, une ou deux unités de matière. Là où une
 cellule pleine rencontre un voisin vide, la réparation laisse une unité de
-chaque côté, et les deux unités gardent un registre quantique commun que des
-lecteurs ultérieurs trouvent opposé. Chaque observateur tient aussi un journal :
-il recopie ce que ses voisins savaient un tour plus tôt et clôt le journal quand
-un tour n’apporte rien de neuf. Quel que soit l’ordre des réparations et des
-comparaisons, chaque observateur aboutit à la même histoire.
+chaque côté et modifie le flux électrique orienté de la couture selon la
+charge transférée. Une mesure conjointe des deux unités et du flux retrouve
+leur phase relative. Chaque observateur tient aussi un journal. Il recopie ce
+que ses voisins savaient un tour plus tôt et clôt le journal quand un tour
+n’apporte rien de neuf. Pour les ordres de service admis, chaque observateur
+aboutit au même journal. [Spécification de la loi](model/candidate_laws/reciprocal_seam/SPEC.md)
 
 ## Points forts des simulations
 

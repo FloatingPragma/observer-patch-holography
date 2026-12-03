@@ -174,12 +174,14 @@ spacetime and a common time are effective descriptions that observers agree to
 use. The state of the program and its time parameter calculate those readouts.
 They are no second universe beside them.**
 
-Reciprocal Seam repairs a full cell beside an empty one. Booked detectors read
-what the observers carry, and journals pass every reading on with its source. Readers
+Reciprocal Seam repairs a full cell beside an empty one. Both ends of the seam
+record how much electric charge crossed. On a Level 202 preparation, enclosing
+observers recover the same unit charge from two different cuts.
+Booked detectors read what the observers carry, and journals pass every reading on with its source. Readers
 keep every outcome, refusals included, and no common clock is used. The creator supplies the law and the preparation; simulated
 observers need not install their own interactions. The [executable hypothesis](docs/OPH_EXECUTABLE_HYPOTHESIS.md)
 states the physical test: a fully specified construction must reproduce
-what observers measure.
+what observers measure. [Electric seam rule and Level 202 comparison](model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams)
 
 ## Mathematics you can check
 

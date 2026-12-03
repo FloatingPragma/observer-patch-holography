@@ -1,0 +1,19 @@
+# Row 1 · Charge quantization in Reciprocal Seam
+
+**Research draft. Full-credit submission is on HOLD.** OpenWave requires an integer topological charge and excludes division of a unit into two half-charged excitations. Its M10.2 review distinguishes an actual topological obstruction from integer bookkeeping on a declared carrier. [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion) · [M10.2 review](https://github.com/openwave-labs/openwave/pull/723)
+
+## Observer comparison
+
+On the archived rank-10 Level 202 birth, prepare one weak electric unit with exterior reference charges. At one booked stop, observers sum the oriented flux through two closed cuts and each reads −1. At the other stop, both read zero and a third disjoint cut reads −1. The two disjoint regions read mean charges of −1/2 on equal bookings. Their cross moment is zero. The same comparison resolves two independently calibrated sharp −1/2 values with the same means and cross moment 1/4. Neutral and blank controls give zero on all three cuts. [Named observers, geometry, preparations and replay](../closed_cut/NATIVE_READOUT.md) · [Beginner-friendly Atlas page](https://floatingpragma.ai/experiments/reciprocal-seam-row-1.html)
+
+## Finite implication
+
+The calibrated change in matter charge and oriented electric flux is the same on every admitted strict write and full exchange. Quiet restoration has zero net current. The exact divergence proof preserves the common charge reference through these operations. Interior seams cancel when two endpoints contribute both orientations to the enclosure. A closed circulation cancels for the same reason and adding a charge-free region leaves the boundary sum unchanged. The measured −1 therefore gives the same charge for these neighbouring enclosing cuts. In the prepared weak route the strict source supplies one lower weak label, quiet returns preserve it, and full exchanges only permute its location. There is at most one nonzero excess among disjoint cuts that exclude the fixed exterior reference, throughout any such history. [Same-source electric rule](../../../SPEC.md#electric-seams) · [Closed-cut and deformation theorems](../closed_cut/ClosedCut.lean) · [Face evolution and Gauss theorem](../seam_field/SeamField.lean)
+
+## Hold finding
+
+The primary material spectrum is declared in thirds and its colour-singlet charge is integral. That excludes sharp half readings on the declared matter code. The split comparison establishes sensitivity to two halves and rejects their presence in the booked trajectory. The broader field admits a stationary pair of half-flux divergences, so the field equation does not by itself select the unit. The exact control prepares those divergences on a closed face with zero circulation and verifies that they persist at every field step. It carries a different local Gauss residual from the registered matter preparation. [Half-flux control and derivation](../FIELD_HALF_CONTROL.md)
+
+Driven terminal comparisons also need their own electric accounting. On the 80-observer paired replay an idle comparison records `(−1, 0)` while setting 26 records `(−1, −1)` with the same primary electric distribution. These records delimit the theorem to the specified undriven and charge-conserving operations. [Terminal comparison and unchanged primary controls](../isolated_pair.py)
+
+A passing chain would derive an integer topological class for the charge of this same released configuration, or show that admissible dynamics rule out two distinct half-charged daughters on a domain where such an outcome can be represented and read. The recorded transfer and current conservation statements already give the boundary comparison for that test. No score change is requested on this draft.

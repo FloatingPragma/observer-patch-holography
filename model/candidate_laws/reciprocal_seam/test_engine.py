@@ -45,6 +45,49 @@ class VersionedJournalTest(TestCase):
         self.assertEqual(direct["journal_sha256"], compiled["journal_sha256"])
         self.assertEqual(compiled["productive_updates"], prior["material_preserving_record_updates"])
 
+    def test_registered_strict_receipt_predicts_reciprocal_current(self):
+        from .electric import primary_comparisons, sharp_readings
+
+        archive_path = Path(__file__).resolve().parent / "runs" / "level2-seed2026120113.npz"
+        with np.load(archive_path, allow_pickle=False) as archive:
+            graph, reverse, rows = (archive[name] for name in ("neighbors", "reverse", "primary_rows"))
+            left, slot = np.argwhere((rows[:, 4:7] >> 4) == 1)[0]
+            right = int(graph[left, slot])
+            left_report, _, _ = primary_comparisons(graph, reverse, rows, observer=int(left))
+            right_report, _, _ = primary_comparisons(graph, reverse, rows, observer=right)
+        first = next(s["outward_flux"] for s in left_report["seams"] if s["peer"] == right)
+        second = next(s["outward_flux"] for s in right_report["seams"] if s["peer"] == left)
+        self.assertEqual(left_report["strict_seams"], 20)
+        self.assertEqual(left_report["quiet_seams"], 391)
+        self.assertEqual([(a["flux_change"], a["probability"]) for a in first],
+                         [(-b["flux_change"], b["probability"]) for b in reversed(second)])
+        self.assertEqual({abs(a["flux_change"]) for a in first}, {0, 3})
+        self.assertEqual({a["probability"] for a in first}, {"1/2"})
+        seen = set()
+        for shot in range(16):
+            reads = [sharp_readings(report, 2026120113, shot) for report in (left_report, right_report)]
+            outward = next(s["outward_flux_change"] for s in reads[0]["seams"] if s["peer"] == right)
+            inward = next(s["outward_flux_change"] for s in reads[1]["seams"] if s["peer"] == left)
+            self.assertEqual(outward, -inward)
+            seen.add(outward)
+        self.assertEqual(seen, {a["flux_change"] for a in first})
+
+    def test_closed_cut_and_reversible_face_update(self):
+        from .electric import CHARGE_THIRDS, ElectricField, repair_terms
+
+        field = ElectricField([(0, 1), (1, 2), (2, 0)], {(0, 2): -3}, faces=[(0, 1, 2)])
+        term = next(t for t in repair_terms(6, 0) if t.right == 5)
+        field.apply_term(0, 1, term)
+        expected = {0: CHARGE_THIRDS[term.left], 1: CHARGE_THIRDS[term.right], 2: 3}
+        self.assertEqual(field.divergence(), expected)
+        original = field.boundary({0, 1})
+        field.step()
+        self.assertEqual(field.divergence(), expected)
+        self.assertEqual(field.enclosed({0, 1}), -3)
+        self.assertNotEqual(field.boundary({0, 1}), original)
+        field.step(inverse=True)
+        self.assertEqual(field.boundary({0, 1}), original)
+
 
 class DefaultRunTest(TestCase):
     def test_the_main_candidate_is_compared_with_its_stored_complete_sphere(self):
@@ -77,3 +120,4 @@ class DefaultRunTest(TestCase):
         self.assertEqual(report["stored_run"], {"archive": "level2-seed2026120113.npz",
                                                 "primary_rows_match": True, "journal_match": True})
         self.assertEqual((report["journals"]["productive_updates"], report["journals"]["terminal_seals"]), (7540, 320))
+        self.assertEqual(report["electric_primary"]["strict_seams"], 20)

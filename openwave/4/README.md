@@ -1,6 +1,6 @@
 # OpenWave Row 4 · Particle stability
 
-**Packet status · HOLD for filing.** The retrospective Level 202 result is verified. The prospective task and exact-version review are pending. This packet is on RER main for review and preparation. The candidate is Reciprocal Seam at `97abf81d868bea3e3a4753302094804e4798afdd`, the source named in the separate re-pin proposal. [Filing checklist](CHECKLIST.md) · [Candidate and pin](PIN.md)
+**Packet status · HOLD for filing.** The retrospective Level 202 result is verified on Reciprocal Seam at `97abf81d868bea3e3a4753302094804e4798afdd`. This packet documents the archived material detector. The current re-pin includes electric seams, so an outgoing Row 4 result must be audited on that source with its joint phase readout. [Filing checklist](CHECKLIST.md) · [Archived source and pin](PIN.md) · [Current re-pin draft](../PR_Repin_Reciprocal_Seam/PR.md)
 
 ## What the observers found
 

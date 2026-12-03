@@ -8,8 +8,8 @@ from .evidence import JOINT, PREMISES
 NAME = 'reciprocal_seam'
 TITLE = 'Reciprocal Seam'
 ROLE = 'main'
-SUMMARY = ('Reciprocal Seam retains the coupled native measurements and lets each observer '
-           'complete a versioned history from mutually enrolled neighbors’ prior readings.')
+SUMMARY = ('Reciprocal Seam writes the material repair and its electric current on the same seam. '
+           'Observers complete numbered histories from mutually enrolled neighbors’ prior readings.')
 LABELLING = CELL_SEAMS
 BOOKED_PROTOCOL = True
 

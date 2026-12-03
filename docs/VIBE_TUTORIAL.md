@@ -226,10 +226,10 @@ the theorem proves, even if the local detector cannot resolve it directly.
 
 Goal: raise the status of rows in the OPH register
 (docs/registers/OBSERVABLES.json, mirrored at https://status.floatingpragma.ai/)
-and in the Interval Echo scorecard (model/candidate_laws/interval_echo/SCORECARD.md).
+and document the evidence in the scorecard and research directory of the tested law.
 Aim to close one
 OpenWave criterion together with OPH premises that many observables wait on.
-Work on the main candidate law, Reciprocal Seam v3, on the fixed carrier. Use as
+Work on the main candidate law, Reciprocal Seam, on the fixed carrier. Use as
 many parallel workers as the work allows, each in its own git worktree, and
 move OPH along as efficiently as you can.
 
@@ -244,9 +244,9 @@ Rules:
   the tests of the files you touch. Leave the full suite to CI.
 - Report what failed as well as what passed.
 
-Open one pull request per row against FloatingPragma/observer-patch-holography
-and fill in its template: the row ID, the evidence, the exact commands that
-replay it, the outcome that would have falsified it, and what failed.
+After the scientific review passes, prepare one package per row for human
+filing. Include the row ID, the evidence, the exact commands that replay it,
+the outcome that would have falsified it, and what failed.
 ```
 
 ### Audit: issue #1033

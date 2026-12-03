@@ -10,9 +10,10 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
+from ....reciprocal_seam_history.openwave.row_01.charge_contours import check, contour
+from ...electric import primary_comparisons
 from ...experiments.neutral_current.native_preparation import NativePreparation, build_table
 from ...particles.source_intervention import journals
-from .charge_contours import check, contour
 
 
 HERE = Path(__file__).resolve().parent
@@ -95,7 +96,13 @@ def run(scratch, table):
             check(np.array_equal(idle[:, :29], rows[:, :29]), "Primary receipts or booking changed")
             alternate, updates = journals(native, rows, executable, scratch)
             check(updates == commits and np.array_equal(history, alternate), "Sharp journal changed")
-            pulses.append(charge_readings(native, rows))
+            pair = charge_readings(native, rows)
+            if trial == 26:
+                idle_electric, _, _ = primary_comparisons(native.graph, native.reverse, idle, observer=SOURCE)
+                driven_electric, _, _ = primary_comparisons(native.graph, native.reverse, rows, observer=SOURCE)
+                check(idle_electric == driven_electric, "Primary seam comparison changed under terminal setting")
+                check(idle_charge == [-1, 0] and pair == [-1, -1], "Terminal charge contrast changed")
+            pulses.append(pair)
         counts = Counter(tuple(pair) for pair in pulses)
         changed = [trial for trial, pair in enumerate(pulses) if pair != idle_charge]
         orientations.append({"initial_loads": [first, second], "survey": perimeter,

@@ -19,10 +19,10 @@ Begin with the flagship synthesis,
 [*Observers Who Read Their Universe into Existence*](../flagship/from_observer_consensus_to_standard_physics.pdf).
 The construction paper,
 [*An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure*](executable_observer_construction.pdf),
-specifies the reciprocal seam law, the main candidate law of the executable model. Each cell of the fixed spherical
+specifies Reciprocal Seam, the main candidate law of the executable model. Each cell of the fixed spherical
 federation hosts one observer. A strict repair turns a double and a vacancy on an enrolled gateway into two single
-loads that share a weak singlet, and each observer renews a journal from its neighbours' previous versions until a
-comparison adds nothing. The paper proves that every accepted schedule gives each observer the same complete journal
+loads and shifts the oriented seam flux by the charge transferred at that contact. Each observer renews a journal
+from its neighbours' previous versions until a comparison adds nothing. The paper proves that every accepted schedule gives each observer the same complete journal
 and that the port currents span su(3) ⊕ su(2) ⊕ u(1), and reports what observers measure on complete spheres of up to
 1,342,177,280 observers and on a slice of the pinned level-202 sphere. The [basis](../docs/BASIS.md) distinguishes
 closure, operational agreement, and the adopted state and response principles.
@@ -32,10 +32,11 @@ observer records with what observers in our world record. The [specification](..
 sits beside the code, and the [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html)
 publishes the observer histories, particle and force measurements and the defect census.
 
-The particle paper follows the weak singlet pair that a strict repair forms. Its partners read opposite signs on every
-axis, a third observer reads the carried half's lower or upper weak component with code charge −1 or 0, and an
-unreserved meter finds the pair correlation intact after every later ordinary service. Physical spin, rest energy and
-the generation of the branch need further measurements on the same excitation.
+The particle paper follows the weak singlet pair that a strict repair forms. A joint comparison of both endpoints
+and the flux reads opposite signs on all three axes at birth. Two enclosing cuts on the Level 202 chart agree on a whole
+unit of charge during booked swaps of the prepared lower weak component. The archived material experiments
+record weak anticorrelation after ordinary services. Phase recovery by a receiving observer under the current rule,
+physical spin, rest energy and the generation of the branch need further measurements on the same excitation.
 [Particle paper](deriving_the_particle_zoo_from_observer_consistency.pdf)
 
 The [geometry paper](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)

@@ -1,6 +1,6 @@
 # Charged matter and a readable seam field on one cell
 
-**The added field passes the first engineering test.** The detector on seam 7–10 distinguishes the two complementary charge placements after the same strict write. Neither endpoint touches the tagged stock or the compensator during the trial. The contrast vanishes in the control with curl evolution disabled. On the unmodified write, the two placements leave exactly the same retained collar. [Design and controls](DESIGN.md) · [All receiver counts and cuts](result.json)
+**Archived one-cell test.** The detector on seam 7–10 distinguishes the two complementary charge placements after the same strict write. Neither endpoint touches the tagged stock or the compensator during the trial. The contrast vanishes in the control with curl evolution disabled. In the material-only comparison, the two placements leave exactly the same retained collar. [Design and controls](DESIGN.md) · [All receiver counts and cuts](result.json) · [Current Level 202 comparison](../closed_cut/NATIVE_READOUT.md)
 
 ## Source, update and detector
 
@@ -27,11 +27,14 @@ The boundary readings are in charge units under the supplied coupling and readou
 
 ## Scope and replay
 
-The field and the detector are a proposed extension of the executable. The same local current was stipulated to enter the field and matter updates. The successful Gauss comparison tests consistency and receiver access on that extension. Without further source events the linear update preserves the two sharp half-flux readings just as it preserves the whole unit. This is a detector control and a limit of the field equation, not a native half-charge daughter. Establishing an indivisible source requires a material law that supplies the coupled current and excludes independently settling half-charge daughters on its released sector. The comparison changes no law or grade in the OpenWave package.
+This comparison preceded the adoption of the electric seam operations. The same local current entered the electric and matter updates. The circuit tested consistency and receiver access on one cell. Without further source events the linear update preserves both the whole-unit flux and the separately prepared sharp half-fluxes. The half-flux arm calibrates the detector and demonstrates a limit of the linear evolution. Establishing an indivisible source requires excluding independently settling half-charge daughters in the released material dynamics.
+
+The current electric operations reproduce the exact inputs to the archived pointer model for all 30 seams at all 11 sampled steps, across five arms. They also reproduce the 12 local charge budgets. The held receiver at seam 7–10 first distinguishes the charge placements at step 3, with contrast −1/81. The curl-off contrast is zero. This test uses the same cell, ideal booked swap and simulation step as the archived comparison. [Implementation cross-check](native.py)
 
 From the research checkout:
 
 ~~~sh
+python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.seam_field.native
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.seam_field.measure --verify
 (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean)
 ~~~
