@@ -56,6 +56,21 @@ def source_words(edges, faces, gateway, donor=None, receiver=None):
     return fields[WEAK_UP], fields[WEAK_DOWN]
 
 
+def native_magnetic_class(first, second, faces):
+    magnetic = []
+    for _ in range(2):
+        first.step()
+        second.step()
+        magnetic.append(tuple(first._magnetic[f] - second._magnetic[f] for f in faces))
+    # The native recurrence gives b2 = (2I - K/9)b1. A nonzero b1 equals b2
+    # exactly on the exceptional K=9 eigenspace.
+    if not any(magnetic[0]):
+        return "static"
+    if magnetic[0] == magnetic[1]:
+        return "three_tick_return"
+    return "magnetically_distinct_at_every_positive_tick"
+
+
 class MagneticReturnTest(unittest.TestCase):
     def test_nine_edge_mode_returns_magnetic_and_electric_words_at_different_ticks(self):
         face = tuple(range(9))
@@ -88,28 +103,35 @@ class MagneticReturnTest(unittest.TestCase):
             self.assertEqual(excited._magnetic[nine] == 0, tick % 3 == 0)
             self.assertNotEqual(excited._magnetic[six], 0)
 
-    def test_wide_camera_native_repair_and_booked_currents(self):
+    def test_every_camera_birth_and_booked_current_against_native_steps(self):
         records = json.loads((HERE / "phase-aperture.json").read_bytes())
-        panel = chart(records, 24)
-        births = {tuple(birth["source"]): birth for birth in panel["births"]}
-        gateways = {(a, b): (a, b, rank, first, second, outward)
-                    for a, b, rank, first, second, outward in records["gateways"] if rank is not None}
-        edges = list(gateways)
-        faces = camera_hexagons(edges)
-        self.assertEqual(len(faces), panel["hexagons"])
-        cases = (
-            ((1557803337, 1557806214), None, None, False),
-            ((1557804710, 1557804711), None, None, True),
-            ((1557804710, 1557804711), 1557804710, 1557804716, True),
-            ((1557804710, 1557804711), 1557804711, 1557804708, False),
-        )
-        for source, donor, receiver, is_static in cases:
-            birth = births[source]
-            classification = birth["ordinary"] if donor is None else next(
-                k for p, q, k in birth["booked"] if (p, q) == (donor, receiver))
-            self.assertEqual(classification, "static" if is_static else "magnetically_distinct_at_every_positive_tick")
-            first, second = source_words(edges, faces, gateways[source], donor, receiver)
-            for _ in range(6):
-                first.step()
-                second.step()
-                self.assertEqual(first._magnetic == second._magnetic, is_static)
+        for radius in (8, 24):
+            sites = {site for site, ring in records["sites"] if ring <= radius}
+            gateways = {(a, b): (a, b, rank, first, second, outward)
+                        for a, b, rank, first, second, outward in records["gateways"]
+                        if a in sites and b in sites and rank is not None}
+            edges = list(gateways)
+            faces = camera_hexagons(edges)
+            neighbors = defaultdict(set)
+            for a, b in edges:
+                neighbors[a].add(b)
+                neighbors[b].add(a)
+            panel = chart(records, radius)
+            self.assertEqual(len(faces), panel["hexagons"])
+            predicted = {}
+            for birth in panel["births"]:
+                source = tuple(birth["source"])
+                predicted[source, None, None] = birth["ordinary"]
+                for donor, receiver, label in birth["booked"]:
+                    predicted[source, donor, receiver] = label
+
+            measured = {}
+            for source, gateway in gateways.items():
+                if gateway[3] >> 4 != 1:
+                    continue
+                routes = [(None, None)] + [(donor, receiver) for donor in source
+                                           for receiver in sorted(neighbors[donor].difference(source))]
+                for donor, receiver in routes:
+                    first, second = source_words(edges, faces, gateway, donor, receiver)
+                    measured[source, donor, receiver] = native_magnetic_class(first, second, faces)
+            self.assertDictEqual(measured, predicted)

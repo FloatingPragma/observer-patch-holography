@@ -1,5 +1,6 @@
 """Check the restricted inverse against all electric seams and magnetic faces."""
 
+from dataclasses import replace
 from fractions import Fraction
 import unittest
 
@@ -7,11 +8,44 @@ from model.candidate_laws.reciprocal_seam.openwave.row_04.phase_echo import (
     face_gram, kick, minimum_return, read_echo, relative_record,
 )
 from model.candidate_laws.reciprocal_seam.openwave.row_04.released_phase import (
-    field_word, load_chart, opposite_x, prepare,
+    density_on, field_word, load_chart, opposite_x, prepare,
 )
 
 
 class PhaseEchoTest(unittest.TestCase):
+    def test_full_aperture_distinguishes_fixed_and_lag_matched_translations(self):
+        chart = load_chart()
+        a, b = chart.source
+        electric = set(range(len(chart.edges)))
+        magnetic = set(range(len(chart.faces)))
+        for booked in (False, True):
+            limbs = prepare(chart, booked)
+            endpoints = (a, chart.receiver if booked else b)
+
+            def observed_shift():
+                upper, lower = (next(s.field for s in limbs if s.left_at_birth == tag) for tag in (4, 5))
+                return tuple(tuple(x-y for x, y in zip(u, l, strict=True))
+                             for u, l in zip(field_word(chart, upper), field_word(chart, lower), strict=True))
+
+            def read(terms, shift):
+                rho = density_on(chart, terms, endpoints, electric, magnetic, translation=shift)
+                return opposite_x(rho)
+
+            at_birth = observed_shift()
+            self.assertEqual(read(limbs, at_birth), 1)
+            for limb in limbs:
+                limb.field.step()
+            at_tick_one = observed_shift()
+            self.assertTrue(any(at_tick_one[1]))
+            self.assertEqual(read(limbs, at_birth), Fraction(1, 2))
+            self.assertEqual(read(limbs, at_tick_one), 1)
+            wrong_sign = tuple(tuple(-x for x in part) for part in at_tick_one)
+            self.assertEqual(read(limbs, wrong_sign), Fraction(1, 2))
+            flipped = [replace(s, amplitude=-s.amplitude) if s.left_at_birth == 5 else s for s in limbs]
+            self.assertEqual(read(flipped, at_tick_one), 0)
+            copied = [replace(s, collar=(s.collar, s.left_at_birth)) for s in limbs]
+            self.assertEqual(read(copied, at_tick_one), Fraction(1, 2))
+
     def test_masked_inverse_against_individual_seams(self):
         chart = load_chart()
         gram = face_gram(chart)

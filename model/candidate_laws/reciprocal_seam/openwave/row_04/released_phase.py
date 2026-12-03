@@ -108,8 +108,13 @@ def field_word(chart, field):
             tuple(field._magnetic[face] for face in chart.faces))
 
 
-def density_on(chart, limbs, endpoints, electric_indices, magnetic_indices):
-    """Reduce onto the two endpoint and retained-field words, tracing the collar."""
+def density_on(chart, limbs, endpoints, electric_indices, magnetic_indices, *, translation=None):
+    """Reduce to the two dressed endpoint words, tracing the collar and unread field.
+
+    With a supplied translation, the sign exchange takes a lower word to an
+    upper word by adding that shift on the retained field. Distinct residual
+    field words then give separate columns even on a fully open aperture.
+    """
     groups = {}
     visible = {}
     for limb in limbs:
@@ -123,6 +128,11 @@ def density_on(chart, limbs, endpoints, electric_indices, magnetic_indices):
         environment = (limb.collar, tuple(limb.stocks[p] for p in chart.sites if p not in endpoints),
                        tuple(x for i, x in enumerate(electric) if i not in electric_indices),
                        tuple(x for i, x in enumerate(magnetic) if i not in magnetic_indices))
+        if translation is not None:
+            de, db = translation
+            # Compare both branches in the lower sign's coordinates.
+            environment += (tuple(electric[i] - (1 - index) * de[i] for i in sorted(electric_indices)),
+                            tuple(magnetic[i] - (1 - index) * db[i] for i in sorted(magnetic_indices)))
         column = groups.setdefault(environment, sp.zeros(2, 1))
         column[index] += limb.amplitude
     density = sum((v * v.H for v in groups.values()), sp.zeros(2))
@@ -149,10 +159,13 @@ def panel(chart, booked):
     endpoints = (a, chart.receiver if booked else b)
     representatives = {limb.left_at_birth: limb for limb in limbs}
     stations = {a, b, *endpoints}
-    link_path = {(a, b)}
-    if booked:
-        link_path.add(tuple(sorted((b, chart.receiver))))
-    path = {i for i, edge in enumerate(chart.edges) if edge in link_path}
+    route = (a, b, chart.receiver) if booked else (a, b)
+    # Upper minus lower carries +3 thirds along the oriented route. Program
+    # the detector from this launch current and its clock, before reading any limb.
+    launch = dict.fromkeys(zip(route, route[1:]), 3)
+    calibration = ElectricField(chart.edges, launch, faces=chart.faces)
+    birth_translation = field_word(chart, calibration)
+    path = {chart.edges.index(tuple(sorted(edge))) for edge in launch}
     source_face, = [i for i, face in enumerate(chart.faces) if stations <= set(face)]
     require(source_face == 0, "The release path is outside the first face")
     all_seams, all_faces = set(range(len(chart.edges))), set(range(len(chart.faces)))
@@ -170,14 +183,19 @@ def panel(chart, booked):
             upper = field_word(chart, representatives[WEAK_UP].field)
             lower = field_word(chart, representatives[WEAK_DOWN].field)
             de, db = (tuple(x-y for x, y in zip(s, t, strict=True)) for s, t in zip(upper, lower, strict=True))
-            comparison = {name: str(opposite_x(density_on(chart, limbs, endpoints, *parts)))
+            translation = field_word(chart, calibration)
+            require(translation == (de, db), "Programmed field translation misses the native birth branches")
+            comparison = {name: str(opposite_x(density_on(chart, limbs, endpoints, *parts, translation=translation)))
                           for name, parts in apertures.items()}
-            full = density_on(chart, limbs, endpoints, all_seams, all_faces)
+            full = density_on(chart, limbs, endpoints, all_seams, all_faces, translation=translation)
             require(full == sp.Matrix([[1, -1], [-1, 1]]) / 2, "Wrong full-word phase under the phase-free lift")
+            fixed = density_on(chart, limbs, endpoints, all_seams, all_faces, translation=birth_translation)
             history.append({"free_steps": n, "electric_upper_minus_lower": list(map(str, de)),
                             "magnetic_upper_minus_lower": list(map(str, db)),
-                            "joint_opposite_x": comparison})
+                            "joint_opposite_x": comparison,
+                            "fixed_birth_translation_full_aperture_opposite_x": str(opposite_x(fixed))})
         if n < max(WAITS):
+            calibration.step()
             for limb in limbs:
                 limb.field.step()
     return history
@@ -205,6 +223,7 @@ def result():
         "birth_opposite_x_with_quarter_plate": {
             name: str(opposite_x(phase * density * phase.H)) for name, density in controls.items()},
         "forward_coherent_lift": "Unit-amplitude permutation of each exact electric and magnetic basis word",
+        "joint_opposite_x_translation": "Upper minus lower on the retained field, propagated from the signed launch current for the specified wait",
         "parked": panel(chart, False), "booked": panel(chart, True),
     }
 

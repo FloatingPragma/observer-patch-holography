@@ -42,10 +42,20 @@ def verify_terminal(case, entry, base):
             "The primary electric and matter records disagree")
     raw, held = entry["raw_active"], entry["raw_partner"]
     bit, partner_bit = entry["corrected_active"], entry["corrected_partner"]
+    held_axis = "XYZ".index(entry["partner_axis"])
     require(entry["active_axis"] == "Z" and bit == TAGS.index(case["tag"]) and s[22:24] == [1,u]
-            and s[34] == 2 + 4 * "XYZ".index(entry["partner_axis"])
-            and s[35:37] == [raw+2*held, bit+2*partner_bit] and p[46] == held+2*partner_bit
-            and z[37+v] == 16+2*raw+bit, "The terminal bit is missing its source, partner or receiver copy")
+            and s[34] == 2 + 4 * held_axis and s[35:37] == [raw+2*held, bit+2*partner_bit],
+            "The source joint axes or terminal bits differ from the catalogue")
+    require(p[22] == 3 and p[45:47] == [held_axis, held+2*partner_bit],
+            "The passive forming partner has a different held axis or terminal bit")
+    active_copy = z[37+v]
+    require(active_copy == 16+2*raw+bit, "The receiver has a different active Z record")
+    terminal_records = {
+        "active": {"axis": "XYZ"[s[34] & 3], "source_raw_corrected": [s[35] & 1, s[36] & 1],
+                   "receiver_raw_corrected": [(active_copy >> 1) & 1, active_copy & 1]},
+        "held": {"source_axis": "XYZ"[s[34] >> 2], "partner_axis": "XYZ"[p[45]],
+                 "source_raw_corrected": [s[35] >> 1, s[36] >> 1],
+                 "partner_raw_corrected": [p[46] & 1, p[46] >> 1]}}
     require((e[7],g[7]) == (u,v) and e[u] == -g[v] and e[3:5] == [-g[3],-g[4]]
             and e[3:5] == [entry["booked_outward_thirds"],entry["booked_returned_thirds"]]
             and g[3:5] == [entry["receiver_outward_thirds"],entry["receiver_returned_thirds"]],
@@ -72,7 +82,8 @@ def verify_terminal(case, entry, base):
                 "The launch contrast depends on the receiver label")
     return {"component_id": entry["component_id"], "source_partner_receiver": [a,b,r],
             "formation_rank": entry["formation_rank"], "archived_primary_outward_thirds": e[i],
-            "archived_terminal_lower_z": bit == 0, "booked_outward_and_return_thirds": e[3:5],
+            "archived_terminal_lower_z": bit == 0, "terminal_records": terminal_records,
+            "booked_outward_and_return_thirds": e[3:5],
             "receiver_load": z[1], "receiver_sharp_charge_thirds": g[6], "compatible_spectator_labels": spectators}
 
 

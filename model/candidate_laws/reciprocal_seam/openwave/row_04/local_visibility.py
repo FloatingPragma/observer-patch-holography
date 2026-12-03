@@ -155,23 +155,20 @@ def panel(chart, source, receiver, rng):
             de, db = difference(chart, limbs)
             if not any(curls):
                 require(de == initial and not any(db), "Curl-free field difference propagated")
-            rho = density_on(chart, limbs, endpoints, path_ids, set())
+            # The fixed Gauss-preserving sign exchange translates by +3 along
+            # the launch route, using the same calibration at every wait.
+            rho = density_on(chart, limbs, endpoints, path_ids, set(), translation=(initial, initial_b))
             # The field gate attaches the same phase to each collar for a given sign.
             by_sign = {}
             for limb, phase in zip(limbs, phases, strict=True):
                 require(by_sign.setdefault(limb.left_at_birth, phase) == phase, "Collar-dependent phase")
             gates = sp.diag(by_sign[4], by_sign[5])
             twisted = (gates * rho * gates.H).applyfunc(sp.simplify)
-            # The fixed Gauss-preserving meter translates by +3 along the route.
-            # If the two local electric words miss this translation it also gives zero contrast.
-            if any(de[i] != initial[i] for i in path_ids):
-                rho = sp.diag(*rho.diagonal())
-                twisted = sp.diag(*twisted.diagonal())
             # Independent check using the constant enclosed charge at the receiver.
             twist = sp.diag(1, ((3 + 4*sp.I)/5)**tick)
             require(twisted == (twist * rho * twist.H).applyfunc(sp.simplify), "Wrong accumulated field phase")
             copied = [replace(s, collar=(s.collar, s.left_at_birth)) for s in limbs]
-            dephased = density_on(chart, copied, endpoints, path_ids, set())
+            dephased = density_on(chart, copied, endpoints, path_ids, set(), translation=(initial, initial_b))
             require(dephased == sp.eye(2)/2 and list(dephased.diagonal()) == list(rho.diagonal()),
                     "Unobserved sign record changed sharp weights")
             data.append({"free_updates": tick, "different_remote_electric": sum(
