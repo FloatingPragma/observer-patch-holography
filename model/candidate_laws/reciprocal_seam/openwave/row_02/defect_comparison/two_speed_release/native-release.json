@@ -1,0 +1,191 @@
+{
+  "law": "20261201-versioned-v3",
+  "board": "l202",
+  "component": 4293383343,
+  "checksums": {
+    "material_certificate": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+    "catalogue": "58a10d3b14f35fe28e9aad34a2bcd9f818495b86fa6c5d85143b32c5b9882503",
+    "original_receipts": "2d8c2cda430a8825e0ce589a25b8d56aa35f8e46c1fc49f90965a762b3e4a810",
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+  },
+  "original_formation": {
+    "rank": 1,
+    "source": 1431127786,
+    "partner": 1431127797,
+    "weak_Z_herald_probabilities": {
+      "lower_upper": "1/2",
+      "upper_lower": "1/2"
+    }
+  },
+  "source_partner_heralds_and_taps": [
+    {
+      "tagged_end": 1431127786,
+      "peer": 1431127789,
+      "rank": 2,
+      "pre_service_loads": [
+        1,
+        2
+      ],
+      "independent_peer_initial_basis": 6,
+      "added_mid_write_detector": {
+        "opposite_end_upper": {
+          "exact_peer_Z_at_write": {
+            "lower": "1/2",
+            "outside": "1/2",
+            "upper": "0"
+          },
+          "exact_clean_return_after_tap": "1/2",
+          "replica_peer_Z_counts": {
+            "lower": 4079,
+            "outside": 4113,
+            "upper": 0
+          },
+          "replica_clean_returns_after_tap": 4122
+        },
+        "opposite_end_lower": {
+          "exact_peer_Z_at_write": {
+            "lower": "0",
+            "outside": "1/2",
+            "upper": "1/2"
+          },
+          "exact_clean_return_after_tap": "1/2",
+          "replica_peer_Z_counts": {
+            "lower": 0,
+            "outside": 4165,
+            "upper": 4027
+          },
+          "replica_clean_returns_after_tap": 3997
+        }
+      },
+      "exact_mid_write_peer_lower_herald_contrast": "1/2",
+      "exact_peer_lower_herald_contrast_after_untapped_complete_service": "0",
+      "exact_home_lower_herald_contrast_after_untapped_complete_service": "1",
+      "peer_subsequent_original_strict_formations": [
+        {
+          "rank": 13,
+          "partner": 1431127781
+        }
+      ]
+    },
+    {
+      "tagged_end": 1431127786,
+      "peer": 1431127787,
+      "rank": 3,
+      "pre_service_loads": [
+        1,
+        1
+      ],
+      "independent_peer_initial_basis": 5,
+      "added_mid_write_detector": {
+        "opposite_end_upper": {
+          "exact_peer_Z_at_write": {
+            "lower": "1",
+            "outside": "0",
+            "upper": "0"
+          },
+          "exact_clean_return_after_tap": "1",
+          "replica_peer_Z_counts": {
+            "lower": 8192,
+            "outside": 0,
+            "upper": 0
+          },
+          "replica_clean_returns_after_tap": 8192
+        },
+        "opposite_end_lower": {
+          "exact_peer_Z_at_write": {
+            "lower": "1",
+            "outside": "0",
+            "upper": "0"
+          },
+          "exact_clean_return_after_tap": "1",
+          "replica_peer_Z_counts": {
+            "lower": 8192,
+            "outside": 0,
+            "upper": 0
+          },
+          "replica_clean_returns_after_tap": 8192
+        }
+      },
+      "exact_mid_write_peer_lower_herald_contrast": "0",
+      "exact_peer_lower_herald_contrast_after_untapped_complete_service": "0",
+      "exact_home_lower_herald_contrast_after_untapped_complete_service": "1",
+      "peer_subsequent_original_strict_formations": []
+    },
+    {
+      "tagged_end": 1431127797,
+      "peer": 1431127805,
+      "rank": 4,
+      "pre_service_loads": [
+        1,
+        0
+      ],
+      "independent_peer_initial_basis": 0,
+      "added_mid_write_detector": {
+        "opposite_end_upper": {
+          "exact_peer_Z_at_write": {
+            "lower": "1/2",
+            "outside": "1/2",
+            "upper": "0"
+          },
+          "exact_clean_return_after_tap": "1/2",
+          "replica_peer_Z_counts": {
+            "lower": 4071,
+            "outside": 4121,
+            "upper": 0
+          },
+          "replica_clean_returns_after_tap": 4126
+        },
+        "opposite_end_lower": {
+          "exact_peer_Z_at_write": {
+            "lower": "0",
+            "outside": "1/2",
+            "upper": "1/2"
+          },
+          "exact_clean_return_after_tap": "1/2",
+          "replica_peer_Z_counts": {
+            "lower": 0,
+            "outside": 4106,
+            "upper": 4086
+          },
+          "replica_clean_returns_after_tap": 4072
+        }
+      },
+      "exact_mid_write_peer_lower_herald_contrast": "1/2",
+      "exact_peer_lower_herald_contrast_after_untapped_complete_service": "0",
+      "exact_home_lower_herald_contrast_after_untapped_complete_service": "1",
+      "peer_subsequent_original_strict_formations": [
+        {
+          "rank": 6,
+          "partner": 1431127802
+        }
+      ]
+    }
+  ],
+  "replicas_per_arm_and_contact": 8192,
+  "original_booked_terminal": {
+    "one_link_receiver": 1431127787,
+    "source_slot": 1,
+    "receiver_slot": 1,
+    "chart": 30,
+    "word": 50,
+    "active_axis": "Z",
+    "partner_axis": "Y",
+    "corrected_joint_word": 2,
+    "receiver_inbox_byte": 18,
+    "sender_clock_quadratures": 2,
+    "raw_and_chart_corrected_comparator_exposures": [
+      98,
+      182
+    ]
+  },
+  "complete_quiet_basis_columns_verified": 47,
+  "untapped_free_interstation_tag_crossings": 0,
+  "independently_timed_free_flight_distances": [],
+  "independent_free_tag_speeds": [],
+  "free_tag_energy_increment": null,
+  "two_speed_rest_energy": null,
+  "interpretation": "Archived service ranks order local contacts. The added mid-write observations are fresh matched Z-herald replicas. The untapped complete returns preserve the tag at the initial endpoint in all three contacts. The single terminal stock route is a commanded reservation. Its two exposure registers belong to raw and chart-corrected comparisons on different preparations. They do not give successive time-of-flight crossings or an energy difference."
+}
