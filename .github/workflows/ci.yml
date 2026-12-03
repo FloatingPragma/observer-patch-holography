@@ -179,6 +179,13 @@ jobs:
           for experiment in capture spectrum release primary; do
             python -B -O -W error -m "$pkg.$experiment" --verify
           done
+      - name: Reproduce released weak-pair stability and charged-route comparisons
+        run: |
+          rows=model.candidate_laws.reciprocal_seam.openwave
+          for experiment in released_phase phase_domain local_visibility catalogue_phase phase_echo; do
+            python -B -O -W error -m "$rows.row_04.$experiment" --verify
+          done
+          python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
       - name: Replay complete comparisons and adversarial controls
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave

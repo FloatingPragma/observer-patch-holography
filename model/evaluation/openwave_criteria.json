@@ -487,18 +487,22 @@
           ],
           "results": {
             "reciprocal_seam": {
-              "status": "open",
-              "note": "At the forming seam a joint weak and electric phase comparison reads opposite signs on all three axes. Discarding the flux gives ½ on X and Y and one on Z. In archived material-only runs, the 21 Level 202 pairs with four later contacts have individual singlet probabilities of at least 97.04% at simultaneous 99% confidence. An idempotent quiet control with identical sharp-load records lowers the exact singlet probability to 25%. The current phase comparison is connected to the formation seam. Identifying the excitation in free propagation and checking design ancestry remain open.",
+              "status": "partial",
+              "note": "On the active Level 202 aperture, eight of 37 unbooked birth preparations retain unit local phase visibility for every free field update. At the other 29, an unread magnetic register distinguishes the two alternatives at every positive tick. The local joint detector resolves coherence against a dephased control at rank 16. The six catalogue weak-Z representatives across three settlements all retain a distinguishing field record on their matched coherent releases. The phase experiment declares its coherent field extension and sharp initial reference. Identification as an independently selected physical particle and the broader design-ancestry test are open.",
               "demonstrated_measurement": {
-                "label": "Blind comparison locates released weak pairs",
+                "label": "Two detector quadratures on an undriven released pair",
                 "kind": "record",
-                "source": "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-swap-meter.json",
-                "observer": "Level 2 observer 0, receiving the signed records of 317 stations on matched preparations.",
-                "instrument": "Unreserved three-outcome local weak meters on 13 preparations per axis, with all 50,086 address pairs searched.",
-                "clock": "Ordered ordinary primary services after formation, at most two per endpoint.",
-                "outcomes": "The named observer identifies all 20 formation edges on v3, five after quiet 1,1 exchanges, and zero under the product control."
+                "source": "model/candidate_laws/reciprocal_seam/openwave/row_04/local_visibility.json",
+                "observer": "Level 202 stations 1557806313 and 1557806318 on the rank-16 birth and station 1557806315 on its booked delivery.",
+                "instrument": "Opposite-sign counts with two phase settings, comparing the two endpoint stocks and their connecting electric readings.",
+                "clock": "Zero, one, three and seven free field updates on matched simulated copies.",
+                "outcomes": "Rank 16 gives visibility at least 0.930 under both tested coherent field updates, with the unread-copy control at most 0.093 at simultaneous 99% confidence under the declared sampling model."
               },
               "evidence": [
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/RELEASED_PHASE.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/local_visibility.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/phase-domain.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_04/catalogue-phase.json",
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py",
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/REVIEW.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean",

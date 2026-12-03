@@ -1,0 +1,404 @@
+{
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "birth_endpoints": [
+    1557806150,
+    1557806151
+  ],
+  "birth_rank": 49,
+  "faces": [
+    [
+      1557806148,
+      1557806151,
+      1557806150,
+      1557806857,
+      1557806859,
+      1557806856
+    ],
+    [
+      1557806148,
+      1557806856,
+      1557806904,
+      1557806884,
+      1557806168,
+      1557806192
+    ],
+    [
+      1557806168,
+      1557806884,
+      1557806887,
+      1557806886,
+      1557806169,
+      1557806171
+    ]
+  ],
+  "face_gram": [
+    [
+      6,
+      -1,
+      0
+    ],
+    [
+      -1,
+      6,
+      -1
+    ],
+    [
+      0,
+      -1,
+      6
+    ]
+  ],
+  "calendars_from_rank20_echo_on_rank49_rim": [
+    {
+      "calendars": [
+        [
+          -2,
+          2,
+          0,
+          -2,
+          2
+        ],
+        [
+          1,
+          -2,
+          0,
+          2,
+          -1
+        ]
+      ],
+      "single_face": {
+        "different_electric_readings": 0,
+        "terminal_magnetic_difference_thirds": [
+          "0"
+        ]
+      },
+      "two_faces": {
+        "different_electric_readings": 11,
+        "terminal_magnetic_difference_thirds": [
+          "190/2187",
+          "-128/243"
+        ]
+      },
+      "three_faces": {
+        "different_electric_readings": 16,
+        "terminal_magnetic_difference_thirds": [
+          "191/2187",
+          "-124/243",
+          "191/2187"
+        ]
+      },
+      "neutral": {
+        "different_electric_readings": 0,
+        "terminal_magnetic_difference_thirds": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "calendars": [
+        [
+          2,
+          -2,
+          2,
+          -2,
+          2,
+          -2
+        ],
+        [
+          -1,
+          2,
+          -1,
+          1,
+          -2,
+          1
+        ]
+      ],
+      "single_face": {
+        "different_electric_readings": 0,
+        "terminal_magnetic_difference_thirds": [
+          "0"
+        ]
+      },
+      "two_faces": {
+        "different_electric_readings": 11,
+        "terminal_magnetic_difference_thirds": [
+          "-133/6561",
+          "15821/19683"
+        ]
+      },
+      "three_faces": {
+        "different_electric_readings": 16,
+        "terminal_magnetic_difference_thirds": [
+          "-149/6561",
+          "15197/19683",
+          "-149/6561"
+        ]
+      },
+      "neutral": {
+        "different_electric_readings": 0,
+        "terminal_magnetic_difference_thirds": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    }
+  ],
+  "all_finite_durations": {
+    "2": {
+      "ordered_first_move_cases": 120,
+      "modulus": 9,
+      "first_move_orbits": [
+        {
+          "first_magnetic_difference": [
+            -4,
+            0
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            -4,
+            1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            -3,
+            0
+          ],
+          "nonzero_residues_before_repeat": 2
+        },
+        {
+          "first_magnetic_difference": [
+            -3,
+            1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            -2,
+            0
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            -2,
+            1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            -1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            -1,
+            1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            1,
+            -1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            2,
+            -1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            2,
+            0
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            3,
+            -1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            3,
+            0
+          ],
+          "nonzero_residues_before_repeat": 2
+        },
+        {
+          "first_magnetic_difference": [
+            4,
+            -1
+          ],
+          "nonzero_residues_before_repeat": 6
+        },
+        {
+          "first_magnetic_difference": [
+            4,
+            0
+          ],
+          "nonzero_residues_before_repeat": 6
+        }
+      ]
+    },
+    "3": {
+      "ordered_first_move_cases": 120,
+      "modulus": 9,
+      "first_move_orbits": [
+        {
+          "first_magnetic_difference": [
+            -4,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            -4,
+            1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            -3,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 5
+        },
+        {
+          "first_magnetic_difference": [
+            -3,
+            1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 13
+        },
+        {
+          "first_magnetic_difference": [
+            -2,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            -2,
+            1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            -1,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            -1,
+            1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            1,
+            -1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            1,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            2,
+            -1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            2,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            3,
+            -1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 13
+        },
+        {
+          "first_magnetic_difference": [
+            3,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 5
+        },
+        {
+          "first_magnetic_difference": [
+            4,
+            -1,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        },
+        {
+          "first_magnetic_difference": [
+            4,
+            0,
+            0
+          ],
+          "nonzero_residues_before_repeat": 14
+        }
+      ]
+    }
+  }
+}
