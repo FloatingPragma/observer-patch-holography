@@ -185,6 +185,12 @@ jobs:
           for experiment in capture spectrum release primary; do
             python -B -O -W error -m "$pkg.$experiment" --verify
           done
+      - name: Reproduce transverse waves and independent neutral range on the Level 202 screen
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_29
+          for experiment in spatial_carrier polarization_channels paired_wavefront wave_clock screen_field; do
+            python -B -O -W error -m "$pkg.$experiment" --verify
+          done
       - name: Replay complete comparisons and adversarial controls
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave

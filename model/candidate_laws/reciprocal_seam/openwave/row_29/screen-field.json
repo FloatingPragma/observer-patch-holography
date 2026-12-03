@@ -1,0 +1,123 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "local_transfer": {
+    "origin_uv": [
+      -1,
+      -4
+    ],
+    "origin_rim": [
+      1557806997,
+      1557807030,
+      1557807036,
+      1557807025,
+      1557807002,
+      1557807005
+    ],
+    "charge_references": [
+      1557804705,
+      1557804893,
+      1557804894
+    ],
+    "receiver_seams": [
+      [
+        1557807002,
+        1557807005
+      ],
+      [
+        1557807005,
+        1557806997
+      ],
+      [
+        1557807025,
+        1557807002
+      ]
+    ],
+    "source_offsets": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "signed_transfer_rows": [
+      [
+        3,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        -3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -3
+      ],
+      [
+        -6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "range_calibration": "Q = (9/2) times the neutral two-contact covariance",
+  "domain": "R squared = k^T Q k, 0 < R <= 1; regular translated screen",
+  "relative_phase_frequency_error_bound": "R^2/24",
+  "relative_gradient_error_bound": "R^2/24",
+  "longitudinal_fraction_bound": "R^2/(24-R^2)",
+  "grid": {
+    "integer_components": [
+      -4,
+      4
+    ],
+    "phase_unit": "pi/24",
+    "admitted": 74,
+    "maximum_over_admitted": {
+      "relative_frequency_loss": 0.0155884429,
+      "longitudinal_fraction": 1.22827e-05,
+      "relative_gradient_error": 0.0198522464
+    }
+  }
+}
