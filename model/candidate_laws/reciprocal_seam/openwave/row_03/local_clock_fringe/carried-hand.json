@@ -1,0 +1,882 @@
+{
+  "scope": "Commissioned coherent port-mode routing and two independent local mode-hand comparisons on an authenticated Level 202 tag. Realizes stock-carried receipt timing on the holds. Elapsed programmed pulses do not realize a single stock clock across the transfer. No physical proper duration or rest energy identified.",
+  "archive": {
+    "archive": {
+      "receipt_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+      "table_digests": {
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+      },
+      "compared_rows": {
+        "1597149965": {
+          "peers": [
+            1597149962,
+            1597149967,
+            1597149957
+          ],
+          "enrollment": 7,
+          "primary_bytes": [
+            1,
+            18,
+            5
+          ]
+        },
+        "1597149962": {
+          "peers": [
+            1597150009,
+            1597149963,
+            1597149965
+          ],
+          "enrollment": 7,
+          "primary_bytes": [
+            4,
+            4,
+            4
+          ]
+        },
+        "1597149967": {
+          "peers": [
+            1597149965,
+            1597149966,
+            1597149964
+          ],
+          "enrollment": 7,
+          "primary_bytes": [
+            24,
+            5,
+            5
+          ]
+        },
+        "1597149957": {
+          "peers": [
+            1597149965,
+            1597149959,
+            1597150002
+          ],
+          "enrollment": 7,
+          "primary_bytes": [
+            5,
+            5,
+            5
+          ]
+        },
+        "1597150009": {
+          "peers": [
+            1597150014,
+            1597150011,
+            1597149962
+          ],
+          "enrollment": 7,
+          "primary_bytes": [
+            5,
+            9,
+            1
+          ]
+        },
+        "1597149963": {
+          "peers": [
+            1597149961,
+            1597149962,
+            1597149960
+          ],
+          "enrollment": 6,
+          "primary_bytes": [
+            53,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "native_ports_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+    "material_ports_by_gateway_slot": {
+      "1597149965": [
+        1,
+        10,
+        3
+      ],
+      "1597149962": [
+        8,
+        0,
+        2
+      ]
+    }
+  },
+  "source_vacancy_partner": [
+    1597149965,
+    1597149962,
+    1597149967
+  ],
+  "ordered_local_ports": [
+    [
+      [
+        1597149965,
+        1
+      ],
+      [
+        1597149965,
+        0
+      ]
+    ],
+    [
+      [
+        1597149962,
+        2
+      ],
+      [
+        1597149962,
+        3
+      ]
+    ]
+  ],
+  "swap_word_by_index": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "observed_stock_joint_sign_order_hand_active_partner": [
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "station_decoder_menu": {
+    "held_clock_grid_points": 45,
+    "minimum_menu_separation": 0.05387335422147536,
+    "upper_bound_for_any_station_stamp_error": 9.814334828374116e-164
+  },
+  "shots_per_setting": 1048576,
+  "simultaneous_stock_sign_error_bound": 0.004140255737114129,
+  "same_tag_readouts": {
+    "read_at_launch": {
+      "detected_owner": 1597149965,
+      "original_partners_measured": true,
+      "stock_clock_cosine_and_sine": [
+        1.0,
+        -0.0001544952392578125
+      ],
+      "joint_counts_by_hand_XY_weak_XYZ_and_signs_then_missing_tag": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            523519,
+            525057,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            524199,
+            524377,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            524976,
+            523600,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            262065,
+            262521,
+            0,
+            0,
+            261968,
+            262022,
+            0,
+            0
+          ],
+          [
+            0,
+            261752,
+            262251,
+            0,
+            0,
+            262048,
+            262525,
+            0,
+            0
+          ],
+          [
+            0,
+            262263,
+            261944,
+            0,
+            0,
+            262089,
+            262280,
+            0,
+            0
+          ]
+        ]
+      ],
+      "stock_hand_angle_modulo_full_turn": -0.0001544952380286083,
+      "two_station_hand_records": [
+        {
+          "owner": 1597149965,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              193415,
+              325066,
+              53838,
+              83762
+            ],
+            [
+              193027,
+              324999,
+              53741,
+              83518
+            ]
+          ],
+          "read_elapsed_pulses": 0
+        },
+        {
+          "owner": 1597149962,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              28038,
+              211674,
+              216642,
+              320249
+            ],
+            [
+              28052,
+              211240,
+              216384,
+              321103
+            ]
+          ],
+          "read_elapsed_pulses": 0
+        }
+      ]
+    },
+    "hold_at_source": {
+      "detected_owner": 1597149965,
+      "original_partners_measured": true,
+      "stock_clock_cosine_and_sine": [
+        0.4990062713623047,
+        0.8662242889404297
+      ],
+      "joint_counts_by_hand_XY_weak_XYZ_and_signs_then_missing_tag": [
+        [
+          [
+            0,
+            130756,
+            130983,
+            0,
+            0,
+            392718,
+            394119,
+            0,
+            0
+          ],
+          [
+            0,
+            131726,
+            131452,
+            0,
+            0,
+            392718,
+            392680,
+            0,
+            0
+          ],
+          [
+            0,
+            130876,
+            131789,
+            0,
+            0,
+            392809,
+            393102,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            488311,
+            490384,
+            0,
+            0,
+            35055,
+            34826,
+            0,
+            0
+          ],
+          [
+            0,
+            489242,
+            489494,
+            0,
+            0,
+            34842,
+            34998,
+            0,
+            0
+          ],
+          [
+            0,
+            489612,
+            488827,
+            0,
+            0,
+            35255,
+            34882,
+            0,
+            0
+          ]
+        ]
+      ],
+      "stock_hand_angle_modulo_full_turn": 1.0481578994769611,
+      "two_station_hand_records": [
+        {
+          "owner": 1597149965,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              193815,
+              324819,
+              54055,
+              84030
+            ],
+            [
+              28203,
+              211824,
+              216064,
+              320419
+            ]
+          ],
+          "read_elapsed_pulses": 2
+        },
+        {
+          "owner": 1597149962,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              28113,
+              211016,
+              215925,
+              320035
+            ],
+            [
+              120242,
+              33640,
+              229870,
+              33728
+            ]
+          ],
+          "read_elapsed_pulses": 2
+        }
+      ]
+    },
+    "hold_then_transfer": {
+      "detected_owner": 1597149962,
+      "original_partners_measured": true,
+      "stock_clock_cosine_and_sine": [
+        0.49965858459472656,
+        0.866424560546875
+      ],
+      "joint_counts_by_hand_XY_weak_XYZ_and_signs_then_missing_tag": [
+        [
+          [
+            0,
+            131147,
+            130534,
+            0,
+            0,
+            393381,
+            393514,
+            0,
+            0
+          ],
+          [
+            0,
+            131482,
+            130749,
+            0,
+            0,
+            393471,
+            392874,
+            0,
+            0
+          ],
+          [
+            0,
+            130782,
+            131541,
+            0,
+            0,
+            393343,
+            392910,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            490264,
+            487870,
+            0,
+            0,
+            35300,
+            35142,
+            0,
+            0
+          ],
+          [
+            0,
+            490092,
+            488163,
+            0,
+            0,
+            35055,
+            35266,
+            0,
+            0
+          ],
+          [
+            0,
+            489405,
+            489139,
+            0,
+            0,
+            35089,
+            34943,
+            0,
+            0
+          ]
+        ]
+      ],
+      "stock_hand_angle_modulo_full_turn": 1.0476927173112478,
+      "two_station_hand_records": [
+        {
+          "owner": 1597149965,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              194065,
+              325455,
+              54118,
+              83558
+            ],
+            [
+              305432,
+              98376,
+              173523,
+              326843
+            ]
+          ],
+          "read_elapsed_pulses": 32
+        },
+        {
+          "owner": 1597149962,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              28100,
+              211572,
+              215804,
+              320245
+            ],
+            [
+              266766,
+              294243,
+              267114,
+              54734
+            ]
+          ],
+          "read_elapsed_pulses": 32
+        }
+      ]
+    },
+    "hold_transfer_then_hold_at_receiver": {
+      "detected_owner": 1597149962,
+      "original_partners_measured": true,
+      "stock_clock_cosine_and_sine": [
+        -0.8661270141601562,
+        0.49999237060546875
+      ],
+      "joint_counts_by_hand_XY_weak_XYZ_and_signs_then_missing_tag": [
+        [
+          [
+            0,
+            489036,
+            489010,
+            0,
+            0,
+            34969,
+            35561,
+            0,
+            0
+          ],
+          [
+            0,
+            488367,
+            489847,
+            0,
+            0,
+            35402,
+            34960,
+            0,
+            0
+          ],
+          [
+            0,
+            490182,
+            488206,
+            0,
+            0,
+            35027,
+            35161,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            393481,
+            392909,
+            0,
+            0,
+            131321,
+            130865,
+            0,
+            0
+          ],
+          [
+            0,
+            393300,
+            392883,
+            0,
+            0,
+            131199,
+            131194,
+            0,
+            0
+          ],
+          [
+            0,
+            393685,
+            392743,
+            0,
+            0,
+            131623,
+            130525,
+            0,
+            0
+          ]
+        ]
+      ],
+      "stock_hand_angle_modulo_full_turn": 2.6180512855960556,
+      "two_station_hand_records": [
+        {
+          "owner": 1597149965,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              194076,
+              326021,
+              54183,
+              83664
+            ],
+            [
+              163898,
+              325653,
+              259560,
+              300572
+            ]
+          ],
+          "read_elapsed_pulses": 35
+        },
+        {
+          "owner": 1597149962,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              27943,
+              211949,
+              216018,
+              320134
+            ],
+            [
+              23795,
+              182410,
+              183034,
+              23742
+            ]
+          ],
+          "read_elapsed_pulses": 35
+        }
+      ]
+    },
+    "stay_at_source_through_equal_booked_exposure": {
+      "detected_owner": 1597149965,
+      "original_partners_measured": true,
+      "stock_clock_cosine_and_sine": [
+        -0.5014495849609375,
+        -0.8656558990478516
+      ],
+      "joint_counts_by_hand_XY_weak_XYZ_and_signs_then_missing_tag": [
+        [
+          [
+            0,
+            393389,
+            392934,
+            0,
+            0,
+            130979,
+            131274,
+            0,
+            0
+          ],
+          [
+            0,
+            393370,
+            392914,
+            0,
+            0,
+            130574,
+            131718,
+            0,
+            0
+          ],
+          [
+            0,
+            393821,
+            393371,
+            0,
+            0,
+            130537,
+            130847,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            35355,
+            35034,
+            0,
+            0,
+            489266,
+            488921,
+            0,
+            0
+          ],
+          [
+            0,
+            35362,
+            35463,
+            0,
+            0,
+            488950,
+            488801,
+            0,
+            0
+          ],
+          [
+            0,
+            35349,
+            35086,
+            0,
+            0,
+            489380,
+            488761,
+            0,
+            0
+          ]
+        ]
+      ],
+      "stock_hand_angle_modulo_full_turn": -2.0958346484510986,
+      "two_station_hand_records": [
+        {
+          "owner": 1597149965,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              193538,
+              324514,
+              54088,
+              83865
+            ],
+            [
+              305198,
+              98213,
+              173504,
+              325798
+            ]
+          ],
+          "read_elapsed_pulses": 32
+        },
+        {
+          "owner": 1597149962,
+          "raw_start_and_end_slow_xy_fast_xy": [
+            [
+              28101,
+              211448,
+              215856,
+              319918
+            ],
+            [
+              266719,
+              295114,
+              266454,
+              54614
+            ]
+          ],
+          "read_elapsed_pulses": 32
+        }
+      ]
+    }
+  },
+  "mode_matched_replacement": {
+    "detected_owner": 1597149962,
+    "original_partners_measured": false,
+    "stock_clock_cosine_and_sine": [
+      0.5004539489746094,
+      0.8647747039794922
+    ],
+    "joint_counts_by_hand_XY_weak_XYZ_and_signs_then_missing_tag": [
+      [
+        [
+          65543,
+          65613,
+          65896,
+          65631,
+          196664,
+          196295,
+          196108,
+          196826,
+          0
+        ],
+        [
+          65186,
+          65644,
+          64900,
+          65910,
+          196968,
+          195894,
+          196713,
+          197361,
+          0
+        ],
+        [
+          65501,
+          65657,
+          65421,
+          65327,
+          197282,
+          196535,
+          196329,
+          196524,
+          0
+        ]
+      ],
+      [
+        [
+          245212,
+          244163,
+          244571,
+          244882,
+          17520,
+          17346,
+          17526,
+          17356,
+          0
+        ],
+        [
+          244045,
+          244662,
+          245057,
+          244748,
+          17497,
+          17716,
+          17431,
+          17420,
+          0
+        ],
+        [
+          243518,
+          244542,
+          245020,
+          244599,
+          17752,
+          17674,
+          17750,
+          17721,
+          0
+        ]
+      ]
+    ]
+  }
+}
