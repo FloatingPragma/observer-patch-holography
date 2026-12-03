@@ -2779,8 +2779,12 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L105"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A strict birth and a booked return loop on the same charge give a signed, time-dependent exterior response. A finite theorem on source-free waits forces a steady magnetic contribution to vanish. Two incoming fluxes leave the primary material signatures unchanged. The native stationary source has no established static dipole, g-factor or Larmor response.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_05/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_05/stationary_source.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_05/StationarySource.lean"
+     ]
     },
     {
      "id": "OW-06",
@@ -3020,8 +3024,11 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L124"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Time-averaged signed seam readings after a strict birth converge to the unique finite Green voltage. On one cell an averaged reference profile follows inverse port-hop distance on three shells. A finite change in the measured electric field leaves the held probe's charge transfer unchanged. The physical far-field law and its coupling remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/electrostatic.py"
+     ]
     },
     {
      "id": "OW-21",
@@ -3034,8 +3041,12 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L125"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Matched Level 202 branches have different signed electric records and identical ordinary material custody through 932 contacts per arm. Booked full swaps move the charge with the same outcome under all three flux preparations. Exact one-cell current and field readings satisfy the finite field action at fixed recorded sources. A reciprocal action and calibrated boost and light-cone comparisons remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/reciprocity.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/action_replay.py"
+     ]
     },
     {
      "id": "OW-22",
@@ -3178,8 +3189,13 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L135"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "After a charge returns to its launch station and the bookings stop, two electric receivers on the Level 1 and Level 202 charts detect signed differences at face steps one and two. Reverse circulation reverses the readings, and curl-off gives zero. The regular tangent chart has exactly one propagating electric channel per nonzero momentum. Two physical transverse modes and the independently calibrated limiting speed remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/finite_pulse.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/finite-pulse.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean"
+     ]
     },
     {
      "id": "OW-30",
