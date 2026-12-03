@@ -210,6 +210,6 @@ if __name__ == "__main__":
     report = result()
     if args.verify:
         require(matches(OUT, report), "Different finite local pulse records")
-        print("Verified signed launch identification, ambiguous records and one-error limits.")
+        print("Verified signed launches, eight-report correction and the nine-report ambiguity.")
     else:
         print(json.dumps(report, indent=2))
