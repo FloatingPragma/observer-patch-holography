@@ -41,6 +41,13 @@ two sharp half-flux references. Row 1 remains open on selecting an
 indivisible topological unit on a released domain with a meaningful
 alternative admitted by the same matter and field law.
 
+The [same-chart sector proof](CHARGE_SECTOR.md) now verifies the precise
+reachability obstruction. A calibrated release preserves zero local
+Gauss residual, while the supplied half-flux pattern requires nonzero
+residuals at the two stops. The native paired-herald comparison also
+proves indivisibility through the stated release operations with matched
+coloured spectators.
+
 ```sh
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.field_half_control
 ```
