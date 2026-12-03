@@ -1,0 +1,241 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "cameraSha": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "wasmSha": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "sourceOffsets": [
+    1597173417,
+    1597173422
+  ],
+  "sourceServiceRank": 20,
+  "rimOffsets": [
+    1597173417,
+    1597173419,
+    1597173416,
+    1597173460,
+    1597173463,
+    1597173462
+  ],
+  "executedReadout": "Native signed material coefficients and exact field records on separately replayed arms.",
+  "interferenceModel": "Ideal coherent selector and reunion effects, with a phase-free field lift and the declared route-record controls.",
+  "repeatedFiveTickEcho": [
+    {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        6
+      ],
+      "ordinaryQuietComparisons": [
+        5,
+        5
+      ],
+      "fieldSteps": [
+        5,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        16,
+        12
+      ],
+      "ordinaryQuietComparisons": [
+        10,
+        10
+      ],
+      "fieldSteps": [
+        10,
+        10
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        24,
+        18
+      ],
+      "ordinaryQuietComparisons": [
+        15,
+        15
+      ],
+      "fieldSteps": [
+        15,
+        15
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ]
+    }
+  ],
+  "controls": {
+    "sameSchedule": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        8
+      ],
+      "ordinaryQuietComparisons": [
+        5,
+        5
+      ],
+      "fieldSteps": [
+        5,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ]
+    },
+    "sameCountDifferentOrder": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        14,
+        14
+      ],
+      "ordinaryQuietComparisons": [
+        10,
+        10
+      ],
+      "fieldSteps": [
+        10,
+        10
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ]
+    },
+    "quarterPhaseControl": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        6
+      ],
+      "ordinaryQuietComparisons": [
+        5,
+        5
+      ],
+      "fieldSteps": [
+        5,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        0.5,
+        1
+      ]
+    },
+    "copiedRoute": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        6
+      ],
+      "ordinaryQuietComparisons": [
+        5,
+        5
+      ],
+      "fieldSteps": [
+        5,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "unequalFields": {
+      "fieldMatches": false,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "0",
+      "bookedExchanges": [
+        3,
+        3
+      ],
+      "ordinaryQuietComparisons": [
+        0,
+        0
+      ],
+      "fieldSteps": [
+        0,
+        0
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "bookingPhaseControl": [
+      [
+        0.5,
+        1
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        0.5,
+        0
+      ]
+    ]
+  },
+  "elapsedTimeRecord": null,
+  "restEnergyAnchor": null
+}

@@ -1,0 +1,2034 @@
+{
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "cameraSha": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "chart": {
+    "source": 1597173417,
+    "partner": 1597173422,
+    "receiver": 1597173419,
+    "parking": 1597173462,
+    "rim": [
+      1597173417,
+      1597173419,
+      1597173416,
+      1597173460,
+      1597173463,
+      1597173462
+    ],
+    "referenceTree": [
+      1597173417,
+      1597173422,
+      1597173410,
+      1597173411,
+      1597173408
+    ]
+  },
+  "stockWordOrder": [
+    1597173417,
+    1597173419,
+    1597173416,
+    1597173460,
+    1597173463,
+    1597173462,
+    1597173422,
+    1597173410,
+    1597173411,
+    1597173408
+  ],
+  "fieldUnit": "staggered squared-electric-field action unit",
+  "receiverPreparation": "vacant on fresh matched replicas; wiring and birth are archived",
+  "panels": [
+    {
+      "coin": 0,
+      "circulation": -1,
+      "stroke": "blank",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        },
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": -1,
+      "stroke": "neutral_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "2",
+          "otherMaterialChange": "-2"
+        },
+        {
+          "receiverChange": "3",
+          "otherMaterialChange": "-3"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": -1,
+      "stroke": "charged_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "-1/6",
+      "inverseFieldChange": "1/6",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "2",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "5",
+          "otherMaterialChange": "-5"
+        },
+        {
+          "receiverChange": "4",
+          "otherMaterialChange": "-4"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": -1,
+      "stroke": "lower_to_upper",
+      "bookings": [
+        [
+          1597173419,
+          1597173417
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "-1/3",
+      "inverseFieldChange": "1/3",
+      "restored": true,
+      "before": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "2",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "-3",
+          "otherMaterialChange": "3"
+        },
+        {
+          "receiverChange": "-1",
+          "otherMaterialChange": "1"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": -1,
+      "stroke": "blank",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        },
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": -1,
+      "stroke": "neutral_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "2",
+          "otherMaterialChange": "-2"
+        },
+        {
+          "receiverChange": "3",
+          "otherMaterialChange": "-3"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": -1,
+      "stroke": "charged_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "-1/6",
+      "inverseFieldChange": "1/6",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "2",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "5",
+          "otherMaterialChange": "-5"
+        },
+        {
+          "receiverChange": "4",
+          "otherMaterialChange": "-4"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": -1,
+      "stroke": "lower_to_upper",
+      "bookings": [
+        [
+          1597173419,
+          1597173417
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "2",
+      "fieldChange": "-1/3",
+      "inverseFieldChange": "1/3",
+      "restored": true,
+      "before": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "2",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "-1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "-3",
+          "otherMaterialChange": "3"
+        },
+        {
+          "receiverChange": "-1",
+          "otherMaterialChange": "1"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 0,
+      "stroke": "blank",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        },
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 0,
+      "stroke": "neutral_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "2",
+          "otherMaterialChange": "-2"
+        },
+        {
+          "receiverChange": "3",
+          "otherMaterialChange": "-3"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 0,
+      "stroke": "charged_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "1/2",
+      "inverseFieldChange": "-1/2",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "5",
+          "otherMaterialChange": "-5"
+        },
+        {
+          "receiverChange": "4",
+          "otherMaterialChange": "-4"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 0,
+      "stroke": "lower_to_upper",
+      "bookings": [
+        [
+          1597173419,
+          1597173417
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "-1",
+      "inverseFieldChange": "1",
+      "restored": true,
+      "before": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "-3",
+          "otherMaterialChange": "3"
+        },
+        {
+          "receiverChange": "-1",
+          "otherMaterialChange": "1"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 0,
+      "stroke": "blank",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        },
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 0,
+      "stroke": "neutral_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "2",
+          "otherMaterialChange": "-2"
+        },
+        {
+          "receiverChange": "3",
+          "otherMaterialChange": "-3"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 0,
+      "stroke": "charged_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "1/2",
+      "inverseFieldChange": "-1/2",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "5",
+          "otherMaterialChange": "-5"
+        },
+        {
+          "receiverChange": "4",
+          "otherMaterialChange": "-4"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 0,
+      "stroke": "lower_to_upper",
+      "bookings": [
+        [
+          1597173419,
+          1597173417
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "0",
+      "fieldChange": "-1",
+      "inverseFieldChange": "1",
+      "restored": true,
+      "before": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "-3",
+          "otherMaterialChange": "3"
+        },
+        {
+          "receiverChange": "-1",
+          "otherMaterialChange": "1"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 1,
+      "stroke": "blank",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        },
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 1,
+      "stroke": "neutral_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "2",
+          "otherMaterialChange": "-2"
+        },
+        {
+          "receiverChange": "3",
+          "otherMaterialChange": "-3"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 1,
+      "stroke": "charged_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "7/6",
+      "inverseFieldChange": "-7/6",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "5",
+          "otherMaterialChange": "-5"
+        },
+        {
+          "receiverChange": "4",
+          "otherMaterialChange": "-4"
+        }
+      ]
+    },
+    {
+      "coin": 0,
+      "circulation": 1,
+      "stroke": "lower_to_upper",
+      "bookings": [
+        [
+          1597173419,
+          1597173417
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "-5/3",
+      "inverseFieldChange": "5/3",
+      "restored": true,
+      "before": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "-3",
+          "otherMaterialChange": "3"
+        },
+        {
+          "receiverChange": "-1",
+          "otherMaterialChange": "1"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 1,
+      "stroke": "blank",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        },
+        {
+          "receiverChange": "0",
+          "otherMaterialChange": "0"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 1,
+      "stroke": "neutral_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "0",
+      "inverseFieldChange": "0",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "2",
+          "otherMaterialChange": "-2"
+        },
+        {
+          "receiverChange": "3",
+          "otherMaterialChange": "-3"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 1,
+      "stroke": "charged_delivery",
+      "bookings": [
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "7/6",
+      "inverseFieldChange": "-7/6",
+      "restored": true,
+      "before": {
+        "receiverStock": 0,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "5",
+          "otherMaterialChange": "-5"
+        },
+        {
+          "receiverChange": "4",
+          "otherMaterialChange": "-4"
+        }
+      ]
+    },
+    {
+      "coin": 1,
+      "circulation": 1,
+      "stroke": "lower_to_upper",
+      "bookings": [
+        [
+          1597173419,
+          1597173417
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173417,
+          1597173419
+        ]
+      ],
+      "referenceMagneticInE": "-2",
+      "fieldChange": "-5/3",
+      "inverseFieldChange": "5/3",
+      "restored": true,
+      "before": {
+        "receiverStock": 5,
+        "receiverChargeThirds": "-3",
+        "stockWord": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "-3",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "after": {
+        "receiverStock": 4,
+        "receiverChargeThirds": "0",
+        "stockWord": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "electricThirds": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "-3",
+          "-2",
+          "-1"
+        ]
+      },
+      "countermodelLedgers": [
+        {
+          "receiverChange": "-3",
+          "otherMaterialChange": "3"
+        },
+        {
+          "receiverChange": "-1",
+          "otherMaterialChange": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,977 @@
+{
+  "schema": "oph.ow12.native-retained-colour-encounters.v1",
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "electric_archive_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+  "protocol": {
+    "selection": "Take every native reservation with two retained singles in the registered 512-row midpoint window. Count the original two-colour sharp readings. Use the first such initiating row for fresh five-level copies and the full set of controls.",
+    "charge_herald": "On fresh copies, each owner compares its incoming single to the +e/3 charge projector, leaving its colour and held reference unread. Save all refusals. Perform the full idle exchange only on this joint herald for the conditional colour reading.",
+    "reader": "Compare the two local outcomes in the same one of four calibrated colour bases after the idle exchange. Retain the source owner, native slot, material mouth and reversed position of the two original stocks.",
+    "custody_control": "On separate five-level copies, read each held reference in the native computational basis and compare both data ends to the references after a full swap, a withheld swap and the inverse. A correct crossing and a retained single are distinguishable when the two held labels differ.",
+    "shot_count_per_arm_per_reader": 65536,
+    "detector_seed": 2026120384,
+    "family_error": 0.01
+  },
+  "window_start": 48006000,
+  "window_size": 512,
+  "retained_single_bookings": 65,
+  "archived_two_colour_encounters": 22,
+  "encounters": [
+    {
+      "source": 48006016,
+      "peer": 48006013,
+      "source_offset_key": 1553065063,
+      "peer_offset_key": 1553065060,
+      "slots": [
+        2,
+        1
+      ],
+      "mouths": [
+        1,
+        2
+      ],
+      "native_chart": 31,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006037,
+      "peer": 48006040,
+      "source_offset_key": 1553065084,
+      "peer_offset_key": 1553065087,
+      "slots": [
+        1,
+        2
+      ],
+      "mouths": [
+        8,
+        10
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006052,
+      "peer": 48006049,
+      "source_offset_key": 1553065099,
+      "peer_offset_key": 1553065096,
+      "slots": [
+        2,
+        1
+      ],
+      "mouths": [
+        1,
+        2
+      ],
+      "native_chart": 31,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006070,
+      "peer": 48006072,
+      "source_offset_key": 1553065117,
+      "peer_offset_key": 1553065119,
+      "slots": [
+        1,
+        0
+      ],
+      "mouths": [
+        3,
+        0
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006095,
+      "peer": 48006096,
+      "source_offset_key": 1553065142,
+      "peer_offset_key": 1553065143,
+      "slots": [
+        1,
+        1
+      ],
+      "mouths": [
+        1,
+        2
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006169,
+      "peer": 48006172,
+      "source_offset_key": 1553065216,
+      "peer_offset_key": 1553065219,
+      "slots": [
+        1,
+        2
+      ],
+      "mouths": [
+        2,
+        1
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006188,
+      "peer": 48006185,
+      "source_offset_key": 1553065235,
+      "peer_offset_key": 1553065232,
+      "slots": [
+        2,
+        1
+      ],
+      "mouths": [
+        10,
+        8
+      ],
+      "native_chart": 31,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006218,
+      "peer": 48006220,
+      "source_offset_key": 1553065265,
+      "peer_offset_key": 1553065267,
+      "slots": [
+        1,
+        0
+      ],
+      "mouths": [
+        1,
+        2
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006231,
+      "peer": 48006232,
+      "source_offset_key": 1553065278,
+      "peer_offset_key": 1553065279,
+      "slots": [
+        1,
+        1
+      ],
+      "mouths": [
+        2,
+        1
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006237,
+      "peer": 48006240,
+      "source_offset_key": 1553065284,
+      "peer_offset_key": 1553065287,
+      "slots": [
+        1,
+        2
+      ],
+      "mouths": [
+        0,
+        3
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006242,
+      "peer": 48006244,
+      "source_offset_key": 1553065289,
+      "peer_offset_key": 1553065291,
+      "slots": [
+        1,
+        0
+      ],
+      "mouths": [
+        8,
+        10
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006251,
+      "peer": 48006252,
+      "source_offset_key": 1553065298,
+      "peer_offset_key": 1553065299,
+      "slots": [
+        1,
+        1
+      ],
+      "mouths": [
+        8,
+        10
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006253,
+      "peer": 48006256,
+      "source_offset_key": 1553065300,
+      "peer_offset_key": 1553065303,
+      "slots": [
+        1,
+        2
+      ],
+      "mouths": [
+        2,
+        1
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006290,
+      "peer": 48006292,
+      "source_offset_key": 1553065337,
+      "peer_offset_key": 1553065339,
+      "slots": [
+        1,
+        0
+      ],
+      "mouths": [
+        1,
+        2
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006299,
+      "peer": 48006300,
+      "source_offset_key": 1553065346,
+      "peer_offset_key": 1553065347,
+      "slots": [
+        1,
+        1
+      ],
+      "mouths": [
+        8,
+        10
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006304,
+      "peer": 48006301,
+      "source_offset_key": 1553065351,
+      "peer_offset_key": 1553065348,
+      "slots": [
+        2,
+        1
+      ],
+      "mouths": [
+        1,
+        2
+      ],
+      "native_chart": 31,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006339,
+      "peer": 48006340,
+      "source_offset_key": 1553065386,
+      "peer_offset_key": 1553065387,
+      "slots": [
+        1,
+        1
+      ],
+      "mouths": [
+        0,
+        3
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006367,
+      "peer": 48006368,
+      "source_offset_key": 1553065414,
+      "peer_offset_key": 1553065415,
+      "slots": [
+        1,
+        1
+      ],
+      "mouths": [
+        3,
+        0
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006393,
+      "peer": 48006396,
+      "source_offset_key": 1553065440,
+      "peer_offset_key": 1553065443,
+      "slots": [
+        1,
+        2
+      ],
+      "mouths": [
+        10,
+        8
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006406,
+      "peer": 48006408,
+      "source_offset_key": 1553065453,
+      "peer_offset_key": 1553065455,
+      "slots": [
+        1,
+        0
+      ],
+      "mouths": [
+        8,
+        10
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006458,
+      "peer": 48006460,
+      "source_offset_key": 1553065505,
+      "peer_offset_key": 1553065507,
+      "slots": [
+        1,
+        0
+      ],
+      "mouths": [
+        8,
+        10
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "source": 48006489,
+      "peer": 48006492,
+      "source_offset_key": 1553065536,
+      "peer_offset_key": 1553065539,
+      "slots": [
+        1,
+        2
+      ],
+      "mouths": [
+        0,
+        3
+      ],
+      "native_chart": 30,
+      "joint_charge_thirds": [
+        1,
+        1
+      ],
+      "forward_and_inverse_seam_changes_thirds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "replay_witness": {
+    "source": 48006016,
+    "peer": 48006013,
+    "source_offset_key": 1553065063,
+    "peer_offset_key": 1553065060,
+    "slots": [
+      2,
+      1
+    ],
+    "mouths": [
+      1,
+      2
+    ],
+    "native_chart": 31,
+    "joint_charge_thirds": [
+      1,
+      1
+    ],
+    "forward_and_inverse_seam_changes_thirds": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "incoming_single_pair_words_checked": 25,
+  "incoming_two_colour_words_checked": 9,
+  "exact_joint_colour_admission": "9/25",
+  "exact_odd_given_joint_colour": "1/3",
+  "exact_even_given_joint_colour": "2/3",
+  "custody_control": {
+    "offered": 65536,
+    "colour_heralded": 23538,
+    "distinct_colour_references": 15730,
+    "crossed_origin_agreements_on_distinct": {
+      "forward": 15730,
+      "withheld": 0,
+      "inverse": 0
+    },
+    "home_origin_agreements_after_inverse": 15730
+  },
+  "port_calibration": {
+    "symmetric_product_steps": 256,
+    "weights_by_local_basis": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -2.175489849082,
+        1.028923254724,
+        1.028923254724,
+        -2.175489849082,
+        -0.998966083263,
+        0.911279915089,
+        0.911279915089,
+        -0.998966083263,
+        2.350862185432,
+        -1.116609422898,
+        -1.116609422898,
+        2.350862185432
+      ],
+      [
+        0.419393432889,
+        0.021314149888,
+        0.535617448346,
+        0.222947053404,
+        -0.24491752177,
+        1.315496099983,
+        0.99763918101,
+        -0.759220820228,
+        -2.046247290858,
+        0.217104210895,
+        0.534961129868,
+        -1.214087073427
+      ],
+      [
+        0.878758159858,
+        -0.647419134287,
+        -0.133115835829,
+        0.682311780373,
+        0.647419134287,
+        -0.231339025571,
+        -0.549195944544,
+        0.133115835829,
+        -1.196615078831,
+        0.231339025571,
+        0.549195944544,
+        -0.3644548614
+      ]
+    ],
+    "maximum_single_code_operator_error": 7.703872e-06,
+    "conservative_odd_systematic_allowance": 6.1631e-05
+  },
+  "readings_after_exchange": {
+    "independent": {
+      "offered": 65536,
+      "admitted": 23444,
+      "refused": 42092,
+      "admission_99": [
+        0.35022453,
+        0.36522957
+      ],
+      "local_home_peer_counts_by_basis": [
+        [
+          696,
+          690,
+          599,
+          688,
+          657,
+          643,
+          618,
+          657,
+          625
+        ],
+        [
+          666,
+          648,
+          611,
+          653,
+          623,
+          642,
+          623,
+          636,
+          650
+        ],
+        [
+          600,
+          656,
+          635,
+          644,
+          665,
+          658,
+          617,
+          682,
+          639
+        ],
+        [
+          664,
+          674,
+          670,
+          633,
+          694,
+          715,
+          643,
+          660,
+          670
+        ]
+      ],
+      "equal_clicks": 7849,
+      "odd_estimate": 0.33040437,
+      "odd_99": [
+        0.30531664,
+        0.3554921
+      ],
+      "odd_99_including_compilation": [
+        0.30525500899999997,
+        0.355553731
+      ]
+    },
+    "antisymmetric": {
+      "offered": 65536,
+      "admitted": 65536,
+      "refused": 0,
+      "admission_99": [
+        0.99249748,
+        1
+      ],
+      "local_home_peer_counts_by_basis": [
+        [
+          0,
+          8169,
+          0,
+          8244,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2761,
+          2809,
+          2691,
+          0,
+          2629,
+          2725,
+          2719,
+          0
+        ],
+        [
+          0,
+          2720,
+          2755,
+          2748,
+          0,
+          2809,
+          2692,
+          2811,
+          0
+        ],
+        [
+          0,
+          2669,
+          2722,
+          2741,
+          0,
+          2690,
+          2689,
+          2743,
+          0
+        ]
+      ],
+      "equal_clicks": 0,
+      "odd_estimate": 1.0,
+      "odd_99": [
+        0.98499496,
+        1
+      ],
+      "odd_99_including_compilation": [
+        0.984933329,
+        1
+      ]
+    },
+    "symmetric": {
+      "offered": 65536,
+      "admitted": 65536,
+      "refused": 0,
+      "admission_99": [
+        0.99249748,
+        1
+      ],
+      "local_home_peer_counts_by_basis": [
+        [
+          0,
+          7986,
+          0,
+          8324,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3557,
+          933,
+          900,
+          906,
+          3572,
+          907,
+          907,
+          929,
+          3692
+        ],
+        [
+          3590,
+          908,
+          933,
+          869,
+          3697,
+          913,
+          925,
+          899,
+          3732
+        ],
+        [
+          3613,
+          927,
+          923,
+          847,
+          3712,
+          921,
+          898,
+          938,
+          3678
+        ]
+      ],
+      "equal_clicks": 32843,
+      "odd_estimate": -0.00228882,
+      "odd_99": [
+        0,
+        0.01271623
+      ],
+      "odd_99_including_compilation": [
+        0,
+        0.012777861
+      ]
+    },
+    "blank": {
+      "offered": 65536,
+      "refused": 65536,
+      "admitted": 0,
+      "admission_99": [
+        0,
+        0.00750252
+      ]
+    }
+  },
+  "scope": "Original sharp charges and reciprocal bookings select real encounters of two pre-existing, separately referenced singles. The colour counts and the held-reference custody control use fresh replicas of their native preparations. The original archive contains no two-stock colour-symmetry or distinct-reference click in mid-exchange. Equal charges leave the two electric pointers unchanged. These controls test this source and idle operation; the register of strict pair births is a different cohort."
+}

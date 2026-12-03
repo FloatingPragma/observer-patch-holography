@@ -1,0 +1,2658 @@
+{
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_material_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "prediction_digest": "81baec9704ffb85b7ea28e1c836988da7aef43f6aa0f807b4af91d12a48a83c4",
+  "source_rows": 512,
+  "retained_pair_opportunities": 263,
+  "dispositions": {
+    "1": 65,
+    "4": 42,
+    "7": 156
+  },
+  "granted_with_competing_offers": 63,
+  "grants_changed_by_reversing_ballot_order": 63,
+  "signed_changes_at_granted_sources_thirds": {
+    "-4": 7,
+    "-3": 3,
+    "-1": 10,
+    "0": 25,
+    "1": 11,
+    "3": 3,
+    "4": 6
+  },
+  "fractional_transfers": 34,
+  "offers": [
+    {
+      "source": 48006000,
+      "receiver": 48005997,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48005997,
+      "lowest_instead_of_highest": 48006000
+    },
+    {
+      "source": 48006001,
+      "receiver": 48006004,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006002,
+      "lowest_instead_of_highest": 48006004
+    },
+    {
+      "source": 48006002,
+      "receiver": 48006004,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006002,
+      "lowest_instead_of_highest": 48006004
+    },
+    {
+      "source": 48006004,
+      "receiver": 48006001,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006002,
+      "lowest_instead_of_highest": 48006004
+    },
+    {
+      "source": 48006009,
+      "receiver": 48006012,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006009,
+      "lowest_instead_of_highest": 48006011
+    },
+    {
+      "source": 48006010,
+      "receiver": 48006012,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006009,
+      "lowest_instead_of_highest": 48006011
+    },
+    {
+      "source": 48006012,
+      "receiver": 48006009,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006009,
+      "lowest_instead_of_highest": 48006011
+    },
+    {
+      "source": 48006013,
+      "receiver": 48006016,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006016,
+      "lowest_instead_of_highest": 48006013
+    },
+    {
+      "source": 48006014,
+      "receiver": 48006016,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006016,
+      "lowest_instead_of_highest": 48006013
+    },
+    {
+      "source": 48006016,
+      "receiver": 48006013,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006016,
+      "lowest_instead_of_highest": 48006013
+    },
+    {
+      "source": 48006021,
+      "receiver": 48006024,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006022,
+      "lowest_instead_of_highest": 48006023
+    },
+    {
+      "source": 48006022,
+      "receiver": 48006024,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006022,
+      "lowest_instead_of_highest": 48006023
+    },
+    {
+      "source": 48006023,
+      "receiver": 48006024,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 2,
+      "winning_row": 48006022,
+      "lowest_instead_of_highest": 48006023
+    },
+    {
+      "source": 48006024,
+      "receiver": 48006021,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006022,
+      "lowest_instead_of_highest": 48006023
+    },
+    {
+      "source": 48006029,
+      "receiver": 48006032,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006030,
+      "lowest_instead_of_highest": 48006031
+    },
+    {
+      "source": 48006032,
+      "receiver": 48006029,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006030,
+      "lowest_instead_of_highest": 48006031
+    },
+    {
+      "source": 48006035,
+      "receiver": 48006036,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006034,
+      "lowest_instead_of_highest": 48006035
+    },
+    {
+      "source": 48006037,
+      "receiver": 48006040,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006037,
+      "lowest_instead_of_highest": 48006039
+    },
+    {
+      "source": 48006038,
+      "receiver": 48006040,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006037,
+      "lowest_instead_of_highest": 48006039
+    },
+    {
+      "source": 48006039,
+      "receiver": 48006040,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006037,
+      "lowest_instead_of_highest": 48006039
+    },
+    {
+      "source": 48006040,
+      "receiver": 48006037,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006037,
+      "lowest_instead_of_highest": 48006039
+    },
+    {
+      "source": 48006041,
+      "receiver": 48006044,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006041,
+      "lowest_instead_of_highest": 48006042
+    },
+    {
+      "source": 48006042,
+      "receiver": 48006044,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006041,
+      "lowest_instead_of_highest": 48006042
+    },
+    {
+      "source": 48006043,
+      "receiver": 48006044,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006041,
+      "lowest_instead_of_highest": 48006042
+    },
+    {
+      "source": 48006044,
+      "receiver": 48006041,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006041,
+      "lowest_instead_of_highest": 48006042
+    },
+    {
+      "source": 48006049,
+      "receiver": 48006052,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 2,
+      "winning_row": 48006052,
+      "lowest_instead_of_highest": 48006049
+    },
+    {
+      "source": 48006050,
+      "receiver": 48006052,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006052,
+      "lowest_instead_of_highest": 48006049
+    },
+    {
+      "source": 48006051,
+      "receiver": 48006052,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006052,
+      "lowest_instead_of_highest": 48006049
+    },
+    {
+      "source": 48006052,
+      "receiver": 48006049,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006052,
+      "lowest_instead_of_highest": 48006049
+    },
+    {
+      "source": 48006065,
+      "receiver": 48006068,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006066,
+      "lowest_instead_of_highest": 48006067
+    },
+    {
+      "source": 48006068,
+      "receiver": 48006065,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006066,
+      "lowest_instead_of_highest": 48006067
+    },
+    {
+      "source": 48006069,
+      "receiver": 48006072,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006070,
+      "lowest_instead_of_highest": 48006072
+    },
+    {
+      "source": 48006070,
+      "receiver": 48006072,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006070,
+      "lowest_instead_of_highest": 48006072
+    },
+    {
+      "source": 48006072,
+      "receiver": 48006069,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006070,
+      "lowest_instead_of_highest": 48006072
+    },
+    {
+      "source": 48006081,
+      "receiver": 48006084,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006083,
+      "lowest_instead_of_highest": 48006082
+    },
+    {
+      "source": 48006084,
+      "receiver": 48006081,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006083,
+      "lowest_instead_of_highest": 48006082
+    },
+    {
+      "source": 48006085,
+      "receiver": 48006088,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006086,
+      "lowest_instead_of_highest": 48006087
+    },
+    {
+      "source": 48006086,
+      "receiver": 48006088,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006086,
+      "lowest_instead_of_highest": 48006087
+    },
+    {
+      "source": 48006087,
+      "receiver": 48006088,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 2,
+      "winning_row": 48006086,
+      "lowest_instead_of_highest": 48006087
+    },
+    {
+      "source": 48006088,
+      "receiver": 48006085,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006086,
+      "lowest_instead_of_highest": 48006087
+    },
+    {
+      "source": 48006091,
+      "receiver": 48006092,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006089,
+      "lowest_instead_of_highest": 48006090
+    },
+    {
+      "source": 48006093,
+      "receiver": 48006096,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006095,
+      "lowest_instead_of_highest": 48006093
+    },
+    {
+      "source": 48006094,
+      "receiver": 48006096,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006095,
+      "lowest_instead_of_highest": 48006093
+    },
+    {
+      "source": 48006095,
+      "receiver": 48006096,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006095,
+      "lowest_instead_of_highest": 48006093
+    },
+    {
+      "source": 48006096,
+      "receiver": 48006093,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006095,
+      "lowest_instead_of_highest": 48006093
+    },
+    {
+      "source": 48006098,
+      "receiver": 48006100,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006100,
+      "lowest_instead_of_highest": 48006097
+    },
+    {
+      "source": 48006105,
+      "receiver": 48006108,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006105,
+      "lowest_instead_of_highest": 48006107
+    },
+    {
+      "source": 48006106,
+      "receiver": 48006108,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006105,
+      "lowest_instead_of_highest": 48006107
+    },
+    {
+      "source": 48006108,
+      "receiver": 48006105,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006105,
+      "lowest_instead_of_highest": 48006107
+    },
+    {
+      "source": 48006109,
+      "receiver": 48006112,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006111,
+      "lowest_instead_of_highest": 48006109
+    },
+    {
+      "source": 48006112,
+      "receiver": 48006109,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006111,
+      "lowest_instead_of_highest": 48006109
+    },
+    {
+      "source": 48006113,
+      "receiver": 48006116,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006114,
+      "lowest_instead_of_highest": 48006116
+    },
+    {
+      "source": 48006114,
+      "receiver": 48006116,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006114,
+      "lowest_instead_of_highest": 48006116
+    },
+    {
+      "source": 48006115,
+      "receiver": 48006116,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006114,
+      "lowest_instead_of_highest": 48006116
+    },
+    {
+      "source": 48006116,
+      "receiver": 48006113,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006114,
+      "lowest_instead_of_highest": 48006116
+    },
+    {
+      "source": 48006118,
+      "receiver": 48006120,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006118,
+      "lowest_instead_of_highest": 48006119
+    },
+    {
+      "source": 48006127,
+      "receiver": 48006128,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006126,
+      "lowest_instead_of_highest": 48006127
+    },
+    {
+      "source": 48006130,
+      "receiver": 48006132,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006129,
+      "lowest_instead_of_highest": 48006132
+    },
+    {
+      "source": 48006131,
+      "receiver": 48006132,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006129,
+      "lowest_instead_of_highest": 48006132
+    },
+    {
+      "source": 48006133,
+      "receiver": 48006136,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006134,
+      "lowest_instead_of_highest": 48006133
+    },
+    {
+      "source": 48006134,
+      "receiver": 48006136,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006134,
+      "lowest_instead_of_highest": 48006133
+    },
+    {
+      "source": 48006136,
+      "receiver": 48006133,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006134,
+      "lowest_instead_of_highest": 48006133
+    },
+    {
+      "source": 48006137,
+      "receiver": 48006140,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006139,
+      "lowest_instead_of_highest": 48006140
+    },
+    {
+      "source": 48006140,
+      "receiver": 48006137,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006139,
+      "lowest_instead_of_highest": 48006140
+    },
+    {
+      "source": 48006141,
+      "receiver": 48006144,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006142,
+      "lowest_instead_of_highest": 48006143
+    },
+    {
+      "source": 48006142,
+      "receiver": 48006144,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006142,
+      "lowest_instead_of_highest": 48006143
+    },
+    {
+      "source": 48006144,
+      "receiver": 48006141,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006142,
+      "lowest_instead_of_highest": 48006143
+    },
+    {
+      "source": 48006151,
+      "receiver": 48006152,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006151,
+      "lowest_instead_of_highest": 48006149
+    },
+    {
+      "source": 48006155,
+      "receiver": 48006156,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006156,
+      "lowest_instead_of_highest": 48006153
+    },
+    {
+      "source": 48006161,
+      "receiver": 48006164,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006162,
+      "lowest_instead_of_highest": 48006163
+    },
+    {
+      "source": 48006162,
+      "receiver": 48006164,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006162,
+      "lowest_instead_of_highest": 48006163
+    },
+    {
+      "source": 48006163,
+      "receiver": 48006164,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 2,
+      "winning_row": 48006162,
+      "lowest_instead_of_highest": 48006163
+    },
+    {
+      "source": 48006164,
+      "receiver": 48006161,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006162,
+      "lowest_instead_of_highest": 48006163
+    },
+    {
+      "source": 48006169,
+      "receiver": 48006172,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006169,
+      "lowest_instead_of_highest": 48006171
+    },
+    {
+      "source": 48006170,
+      "receiver": 48006172,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006169,
+      "lowest_instead_of_highest": 48006171
+    },
+    {
+      "source": 48006171,
+      "receiver": 48006172,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006169,
+      "lowest_instead_of_highest": 48006171
+    },
+    {
+      "source": 48006172,
+      "receiver": 48006169,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006169,
+      "lowest_instead_of_highest": 48006171
+    },
+    {
+      "source": 48006174,
+      "receiver": 48006176,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006173,
+      "lowest_instead_of_highest": 48006174
+    },
+    {
+      "source": 48006175,
+      "receiver": 48006176,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006173,
+      "lowest_instead_of_highest": 48006174
+    },
+    {
+      "source": 48006178,
+      "receiver": 48006180,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006179,
+      "lowest_instead_of_highest": 48006177
+    },
+    {
+      "source": 48006179,
+      "receiver": 48006180,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006179,
+      "lowest_instead_of_highest": 48006177
+    },
+    {
+      "source": 48006181,
+      "receiver": 48006184,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006184,
+      "lowest_instead_of_highest": 48006181
+    },
+    {
+      "source": 48006182,
+      "receiver": 48006184,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006184,
+      "lowest_instead_of_highest": 48006181
+    },
+    {
+      "source": 48006183,
+      "receiver": 48006184,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006184,
+      "lowest_instead_of_highest": 48006181
+    },
+    {
+      "source": 48006184,
+      "receiver": 48006181,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006184,
+      "lowest_instead_of_highest": 48006181
+    },
+    {
+      "source": 48006185,
+      "receiver": 48006188,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006188,
+      "lowest_instead_of_highest": 48006185
+    },
+    {
+      "source": 48006186,
+      "receiver": 48006188,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006188,
+      "lowest_instead_of_highest": 48006185
+    },
+    {
+      "source": 48006187,
+      "receiver": 48006188,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006188,
+      "lowest_instead_of_highest": 48006185
+    },
+    {
+      "source": 48006188,
+      "receiver": 48006185,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006188,
+      "lowest_instead_of_highest": 48006185
+    },
+    {
+      "source": 48006189,
+      "receiver": 48006192,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006190,
+      "lowest_instead_of_highest": 48006191
+    },
+    {
+      "source": 48006190,
+      "receiver": 48006192,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006190,
+      "lowest_instead_of_highest": 48006191
+    },
+    {
+      "source": 48006192,
+      "receiver": 48006189,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006190,
+      "lowest_instead_of_highest": 48006191
+    },
+    {
+      "source": 48006194,
+      "receiver": 48006196,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006195,
+      "lowest_instead_of_highest": 48006193
+    },
+    {
+      "source": 48006195,
+      "receiver": 48006196,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006195,
+      "lowest_instead_of_highest": 48006193
+    },
+    {
+      "source": 48006197,
+      "receiver": 48006200,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006198,
+      "lowest_instead_of_highest": 48006198
+    },
+    {
+      "source": 48006199,
+      "receiver": 48006200,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006198,
+      "lowest_instead_of_highest": 48006198
+    },
+    {
+      "source": 48006200,
+      "receiver": 48006197,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006198,
+      "lowest_instead_of_highest": 48006198
+    },
+    {
+      "source": 48006202,
+      "receiver": 48006204,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006204,
+      "lowest_instead_of_highest": 48006203
+    },
+    {
+      "source": 48006203,
+      "receiver": 48006204,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006204,
+      "lowest_instead_of_highest": 48006203
+    },
+    {
+      "source": 48006209,
+      "receiver": 48006212,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006209,
+      "lowest_instead_of_highest": 48006212
+    },
+    {
+      "source": 48006210,
+      "receiver": 48006212,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006209,
+      "lowest_instead_of_highest": 48006212
+    },
+    {
+      "source": 48006211,
+      "receiver": 48006212,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006209,
+      "lowest_instead_of_highest": 48006212
+    },
+    {
+      "source": 48006212,
+      "receiver": 48006209,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006209,
+      "lowest_instead_of_highest": 48006212
+    },
+    {
+      "source": 48006213,
+      "receiver": 48006216,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006213,
+      "lowest_instead_of_highest": 48006214
+    },
+    {
+      "source": 48006216,
+      "receiver": 48006213,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006213,
+      "lowest_instead_of_highest": 48006214
+    },
+    {
+      "source": 48006218,
+      "receiver": 48006220,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006218,
+      "lowest_instead_of_highest": 48006220
+    },
+    {
+      "source": 48006219,
+      "receiver": 48006220,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006218,
+      "lowest_instead_of_highest": 48006220
+    },
+    {
+      "source": 48006225,
+      "receiver": 48006228,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006225,
+      "lowest_instead_of_highest": 48006228
+    },
+    {
+      "source": 48006226,
+      "receiver": 48006228,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006225,
+      "lowest_instead_of_highest": 48006228
+    },
+    {
+      "source": 48006227,
+      "receiver": 48006228,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006225,
+      "lowest_instead_of_highest": 48006228
+    },
+    {
+      "source": 48006228,
+      "receiver": 48006225,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006225,
+      "lowest_instead_of_highest": 48006228
+    },
+    {
+      "source": 48006229,
+      "receiver": 48006232,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006231,
+      "lowest_instead_of_highest": 48006232
+    },
+    {
+      "source": 48006230,
+      "receiver": 48006232,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006231,
+      "lowest_instead_of_highest": 48006232
+    },
+    {
+      "source": 48006231,
+      "receiver": 48006232,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006231,
+      "lowest_instead_of_highest": 48006232
+    },
+    {
+      "source": 48006232,
+      "receiver": 48006229,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006231,
+      "lowest_instead_of_highest": 48006232
+    },
+    {
+      "source": 48006233,
+      "receiver": 48006236,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006236,
+      "lowest_instead_of_highest": 48006233
+    },
+    {
+      "source": 48006234,
+      "receiver": 48006236,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006236,
+      "lowest_instead_of_highest": 48006233
+    },
+    {
+      "source": 48006235,
+      "receiver": 48006236,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006236,
+      "lowest_instead_of_highest": 48006233
+    },
+    {
+      "source": 48006236,
+      "receiver": 48006233,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006236,
+      "lowest_instead_of_highest": 48006233
+    },
+    {
+      "source": 48006237,
+      "receiver": 48006240,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006237,
+      "lowest_instead_of_highest": 48006239
+    },
+    {
+      "source": 48006238,
+      "receiver": 48006240,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006237,
+      "lowest_instead_of_highest": 48006239
+    },
+    {
+      "source": 48006239,
+      "receiver": 48006240,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006237,
+      "lowest_instead_of_highest": 48006239
+    },
+    {
+      "source": 48006240,
+      "receiver": 48006237,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006237,
+      "lowest_instead_of_highest": 48006239
+    },
+    {
+      "source": 48006241,
+      "receiver": 48006244,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006242,
+      "lowest_instead_of_highest": 48006243
+    },
+    {
+      "source": 48006242,
+      "receiver": 48006244,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006242,
+      "lowest_instead_of_highest": 48006243
+    },
+    {
+      "source": 48006243,
+      "receiver": 48006244,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 2,
+      "winning_row": 48006242,
+      "lowest_instead_of_highest": 48006243
+    },
+    {
+      "source": 48006244,
+      "receiver": 48006241,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006242,
+      "lowest_instead_of_highest": 48006243
+    },
+    {
+      "source": 48006246,
+      "receiver": 48006248,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006245,
+      "lowest_instead_of_highest": 48006248
+    },
+    {
+      "source": 48006249,
+      "receiver": 48006252,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006251,
+      "lowest_instead_of_highest": 48006250
+    },
+    {
+      "source": 48006251,
+      "receiver": 48006252,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006251,
+      "lowest_instead_of_highest": 48006250
+    },
+    {
+      "source": 48006252,
+      "receiver": 48006249,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006251,
+      "lowest_instead_of_highest": 48006250
+    },
+    {
+      "source": 48006253,
+      "receiver": 48006256,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006253,
+      "lowest_instead_of_highest": 48006256
+    },
+    {
+      "source": 48006256,
+      "receiver": 48006253,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006253,
+      "lowest_instead_of_highest": 48006256
+    },
+    {
+      "source": 48006257,
+      "receiver": 48006260,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006260,
+      "lowest_instead_of_highest": 48006257
+    },
+    {
+      "source": 48006258,
+      "receiver": 48006260,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006260,
+      "lowest_instead_of_highest": 48006257
+    },
+    {
+      "source": 48006259,
+      "receiver": 48006260,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006260,
+      "lowest_instead_of_highest": 48006257
+    },
+    {
+      "source": 48006260,
+      "receiver": 48006257,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006260,
+      "lowest_instead_of_highest": 48006257
+    },
+    {
+      "source": 48006262,
+      "receiver": 48006264,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006261,
+      "lowest_instead_of_highest": 48006263
+    },
+    {
+      "source": 48006265,
+      "receiver": 48006268,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006267,
+      "lowest_instead_of_highest": 48006266
+    },
+    {
+      "source": 48006268,
+      "receiver": 48006265,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006267,
+      "lowest_instead_of_highest": 48006266
+    },
+    {
+      "source": 48006269,
+      "receiver": 48006272,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006271,
+      "lowest_instead_of_highest": 48006269
+    },
+    {
+      "source": 48006270,
+      "receiver": 48006272,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006271,
+      "lowest_instead_of_highest": 48006269
+    },
+    {
+      "source": 48006271,
+      "receiver": 48006272,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006271,
+      "lowest_instead_of_highest": 48006269
+    },
+    {
+      "source": 48006272,
+      "receiver": 48006269,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006271,
+      "lowest_instead_of_highest": 48006269
+    },
+    {
+      "source": 48006273,
+      "receiver": 48006276,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006273,
+      "lowest_instead_of_highest": 48006274
+    },
+    {
+      "source": 48006274,
+      "receiver": 48006276,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006273,
+      "lowest_instead_of_highest": 48006274
+    },
+    {
+      "source": 48006276,
+      "receiver": 48006273,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006273,
+      "lowest_instead_of_highest": 48006274
+    },
+    {
+      "source": 48006277,
+      "receiver": 48006280,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006279,
+      "lowest_instead_of_highest": 48006277
+    },
+    {
+      "source": 48006279,
+      "receiver": 48006280,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006279,
+      "lowest_instead_of_highest": 48006277
+    },
+    {
+      "source": 48006280,
+      "receiver": 48006277,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006279,
+      "lowest_instead_of_highest": 48006277
+    },
+    {
+      "source": 48006281,
+      "receiver": 48006284,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006281,
+      "lowest_instead_of_highest": 48006284
+    },
+    {
+      "source": 48006282,
+      "receiver": 48006284,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006281,
+      "lowest_instead_of_highest": 48006284
+    },
+    {
+      "source": 48006283,
+      "receiver": 48006284,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006281,
+      "lowest_instead_of_highest": 48006284
+    },
+    {
+      "source": 48006284,
+      "receiver": 48006281,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006281,
+      "lowest_instead_of_highest": 48006284
+    },
+    {
+      "source": 48006289,
+      "receiver": 48006292,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006290,
+      "lowest_instead_of_highest": 48006289
+    },
+    {
+      "source": 48006290,
+      "receiver": 48006292,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006290,
+      "lowest_instead_of_highest": 48006289
+    },
+    {
+      "source": 48006291,
+      "receiver": 48006292,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006290,
+      "lowest_instead_of_highest": 48006289
+    },
+    {
+      "source": 48006292,
+      "receiver": 48006289,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006290,
+      "lowest_instead_of_highest": 48006289
+    },
+    {
+      "source": 48006297,
+      "receiver": 48006300,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006299,
+      "lowest_instead_of_highest": 48006300
+    },
+    {
+      "source": 48006298,
+      "receiver": 48006300,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006299,
+      "lowest_instead_of_highest": 48006300
+    },
+    {
+      "source": 48006299,
+      "receiver": 48006300,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006299,
+      "lowest_instead_of_highest": 48006300
+    },
+    {
+      "source": 48006300,
+      "receiver": 48006297,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006299,
+      "lowest_instead_of_highest": 48006300
+    },
+    {
+      "source": 48006301,
+      "receiver": 48006304,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 2,
+      "winning_row": 48006304,
+      "lowest_instead_of_highest": 48006301
+    },
+    {
+      "source": 48006303,
+      "receiver": 48006304,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 2,
+      "winning_row": 48006304,
+      "lowest_instead_of_highest": 48006301
+    },
+    {
+      "source": 48006304,
+      "receiver": 48006301,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006304,
+      "lowest_instead_of_highest": 48006301
+    },
+    {
+      "source": 48006310,
+      "receiver": 48006312,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006310,
+      "lowest_instead_of_highest": 48006311
+    },
+    {
+      "source": 48006313,
+      "receiver": 48006316,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006315,
+      "lowest_instead_of_highest": 48006316
+    },
+    {
+      "source": 48006314,
+      "receiver": 48006316,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006315,
+      "lowest_instead_of_highest": 48006316
+    },
+    {
+      "source": 48006316,
+      "receiver": 48006313,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006315,
+      "lowest_instead_of_highest": 48006316
+    },
+    {
+      "source": 48006325,
+      "receiver": 48006328,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006325,
+      "lowest_instead_of_highest": 48006327
+    },
+    {
+      "source": 48006326,
+      "receiver": 48006328,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006325,
+      "lowest_instead_of_highest": 48006327
+    },
+    {
+      "source": 48006327,
+      "receiver": 48006328,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006325,
+      "lowest_instead_of_highest": 48006327
+    },
+    {
+      "source": 48006328,
+      "receiver": 48006325,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006325,
+      "lowest_instead_of_highest": 48006327
+    },
+    {
+      "source": 48006333,
+      "receiver": 48006336,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006336,
+      "lowest_instead_of_highest": 48006333
+    },
+    {
+      "source": 48006334,
+      "receiver": 48006336,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006336,
+      "lowest_instead_of_highest": 48006333
+    },
+    {
+      "source": 48006335,
+      "receiver": 48006336,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006336,
+      "lowest_instead_of_highest": 48006333
+    },
+    {
+      "source": 48006336,
+      "receiver": 48006333,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006336,
+      "lowest_instead_of_highest": 48006333
+    },
+    {
+      "source": 48006339,
+      "receiver": 48006340,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006339,
+      "lowest_instead_of_highest": 48006338
+    },
+    {
+      "source": 48006341,
+      "receiver": 48006344,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006344,
+      "lowest_instead_of_highest": 48006343
+    },
+    {
+      "source": 48006344,
+      "receiver": 48006341,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006344,
+      "lowest_instead_of_highest": 48006343
+    },
+    {
+      "source": 48006345,
+      "receiver": 48006348,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006345,
+      "lowest_instead_of_highest": 48006346
+    },
+    {
+      "source": 48006348,
+      "receiver": 48006345,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006345,
+      "lowest_instead_of_highest": 48006346
+    },
+    {
+      "source": 48006349,
+      "receiver": 48006352,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006351,
+      "lowest_instead_of_highest": 48006349
+    },
+    {
+      "source": 48006350,
+      "receiver": 48006352,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006351,
+      "lowest_instead_of_highest": 48006349
+    },
+    {
+      "source": 48006351,
+      "receiver": 48006352,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006351,
+      "lowest_instead_of_highest": 48006349
+    },
+    {
+      "source": 48006352,
+      "receiver": 48006349,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006351,
+      "lowest_instead_of_highest": 48006349
+    },
+    {
+      "source": 48006353,
+      "receiver": 48006356,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006355,
+      "lowest_instead_of_highest": 48006356
+    },
+    {
+      "source": 48006354,
+      "receiver": 48006356,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006355,
+      "lowest_instead_of_highest": 48006356
+    },
+    {
+      "source": 48006356,
+      "receiver": 48006353,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006355,
+      "lowest_instead_of_highest": 48006356
+    },
+    {
+      "source": 48006358,
+      "receiver": 48006360,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006359,
+      "lowest_instead_of_highest": 48006357
+    },
+    {
+      "source": 48006359,
+      "receiver": 48006360,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006359,
+      "lowest_instead_of_highest": 48006357
+    },
+    {
+      "source": 48006363,
+      "receiver": 48006364,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006361,
+      "lowest_instead_of_highest": 48006364
+    },
+    {
+      "source": 48006365,
+      "receiver": 48006368,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006367,
+      "lowest_instead_of_highest": 48006367
+    },
+    {
+      "source": 48006366,
+      "receiver": 48006368,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006367,
+      "lowest_instead_of_highest": 48006367
+    },
+    {
+      "source": 48006367,
+      "receiver": 48006368,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 1,
+      "winning_row": 48006367,
+      "lowest_instead_of_highest": 48006367
+    },
+    {
+      "source": 48006368,
+      "receiver": 48006365,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006367,
+      "lowest_instead_of_highest": 48006367
+    },
+    {
+      "source": 48006370,
+      "receiver": 48006372,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006369,
+      "lowest_instead_of_highest": 48006370
+    },
+    {
+      "source": 48006371,
+      "receiver": 48006372,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006369,
+      "lowest_instead_of_highest": 48006370
+    },
+    {
+      "source": 48006374,
+      "receiver": 48006376,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006374,
+      "lowest_instead_of_highest": 48006373
+    },
+    {
+      "source": 48006377,
+      "receiver": 48006380,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006379,
+      "lowest_instead_of_highest": 48006377
+    },
+    {
+      "source": 48006378,
+      "receiver": 48006380,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006379,
+      "lowest_instead_of_highest": 48006377
+    },
+    {
+      "source": 48006379,
+      "receiver": 48006380,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006379,
+      "lowest_instead_of_highest": 48006377
+    },
+    {
+      "source": 48006380,
+      "receiver": 48006377,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006379,
+      "lowest_instead_of_highest": 48006377
+    },
+    {
+      "source": 48006381,
+      "receiver": 48006384,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006383,
+      "lowest_instead_of_highest": 48006382
+    },
+    {
+      "source": 48006382,
+      "receiver": 48006384,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006383,
+      "lowest_instead_of_highest": 48006382
+    },
+    {
+      "source": 48006383,
+      "receiver": 48006384,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006383,
+      "lowest_instead_of_highest": 48006382
+    },
+    {
+      "source": 48006384,
+      "receiver": 48006381,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006383,
+      "lowest_instead_of_highest": 48006382
+    },
+    {
+      "source": 48006393,
+      "receiver": 48006396,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006393,
+      "lowest_instead_of_highest": 48006395
+    },
+    {
+      "source": 48006394,
+      "receiver": 48006396,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006393,
+      "lowest_instead_of_highest": 48006395
+    },
+    {
+      "source": 48006395,
+      "receiver": 48006396,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006393,
+      "lowest_instead_of_highest": 48006395
+    },
+    {
+      "source": 48006396,
+      "receiver": 48006393,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006393,
+      "lowest_instead_of_highest": 48006395
+    },
+    {
+      "source": 48006406,
+      "receiver": 48006408,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006406,
+      "lowest_instead_of_highest": 48006408
+    },
+    {
+      "source": 48006413,
+      "receiver": 48006416,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006414,
+      "lowest_instead_of_highest": 48006416
+    },
+    {
+      "source": 48006415,
+      "receiver": 48006416,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006414,
+      "lowest_instead_of_highest": 48006416
+    },
+    {
+      "source": 48006416,
+      "receiver": 48006413,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006414,
+      "lowest_instead_of_highest": 48006416
+    },
+    {
+      "source": 48006421,
+      "receiver": 48006424,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006422,
+      "lowest_instead_of_highest": 48006423
+    },
+    {
+      "source": 48006422,
+      "receiver": 48006424,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006422,
+      "lowest_instead_of_highest": 48006423
+    },
+    {
+      "source": 48006424,
+      "receiver": 48006421,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006422,
+      "lowest_instead_of_highest": 48006423
+    },
+    {
+      "source": 48006425,
+      "receiver": 48006428,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006428,
+      "lowest_instead_of_highest": 48006427
+    },
+    {
+      "source": 48006426,
+      "receiver": 48006428,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006428,
+      "lowest_instead_of_highest": 48006427
+    },
+    {
+      "source": 48006427,
+      "receiver": 48006428,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006428,
+      "lowest_instead_of_highest": 48006427
+    },
+    {
+      "source": 48006428,
+      "receiver": 48006425,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006428,
+      "lowest_instead_of_highest": 48006427
+    },
+    {
+      "source": 48006437,
+      "receiver": 48006440,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006440,
+      "lowest_instead_of_highest": 48006439
+    },
+    {
+      "source": 48006440,
+      "receiver": 48006437,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006440,
+      "lowest_instead_of_highest": 48006439
+    },
+    {
+      "source": 48006449,
+      "receiver": 48006452,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006451,
+      "lowest_instead_of_highest": 48006449
+    },
+    {
+      "source": 48006450,
+      "receiver": 48006452,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006451,
+      "lowest_instead_of_highest": 48006449
+    },
+    {
+      "source": 48006452,
+      "receiver": 48006449,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006451,
+      "lowest_instead_of_highest": 48006449
+    },
+    {
+      "source": 48006453,
+      "receiver": 48006456,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006454,
+      "lowest_instead_of_highest": 48006453
+    },
+    {
+      "source": 48006455,
+      "receiver": 48006456,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006454,
+      "lowest_instead_of_highest": 48006453
+    },
+    {
+      "source": 48006456,
+      "receiver": 48006453,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006454,
+      "lowest_instead_of_highest": 48006453
+    },
+    {
+      "source": 48006457,
+      "receiver": 48006460,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006458,
+      "lowest_instead_of_highest": 48006457
+    },
+    {
+      "source": 48006458,
+      "receiver": 48006460,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 1,
+      "consenting_bidders": 3,
+      "winning_row": 48006458,
+      "lowest_instead_of_highest": 48006457
+    },
+    {
+      "source": 48006459,
+      "receiver": 48006460,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 3,
+      "winning_row": 48006458,
+      "lowest_instead_of_highest": 48006457
+    },
+    {
+      "source": 48006460,
+      "receiver": 48006457,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 3,
+      "winning_row": 48006458,
+      "lowest_instead_of_highest": 48006457
+    },
+    {
+      "source": 48006465,
+      "receiver": 48006468,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006466,
+      "lowest_instead_of_highest": 48006465
+    },
+    {
+      "source": 48006467,
+      "receiver": 48006468,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006466,
+      "lowest_instead_of_highest": 48006465
+    },
+    {
+      "source": 48006468,
+      "receiver": 48006465,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006466,
+      "lowest_instead_of_highest": 48006465
+    },
+    {
+      "source": 48006475,
+      "receiver": 48006476,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 2,
+      "winning_row": 48006475,
+      "lowest_instead_of_highest": 48006474
+    },
+    {
+      "source": 48006478,
+      "receiver": 48006480,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006479,
+      "lowest_instead_of_highest": 48006477
+    },
+    {
+      "source": 48006479,
+      "receiver": 48006480,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006479,
+      "lowest_instead_of_highest": 48006477
+    },
+    {
+      "source": 48006481,
+      "receiver": 48006484,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006483,
+      "lowest_instead_of_highest": 48006484
+    },
+    {
+      "source": 48006482,
+      "receiver": 48006484,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006483,
+      "lowest_instead_of_highest": 48006484
+    },
+    {
+      "source": 48006484,
+      "receiver": 48006481,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006483,
+      "lowest_instead_of_highest": 48006484
+    },
+    {
+      "source": 48006485,
+      "receiver": 48006488,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006487,
+      "lowest_instead_of_highest": 48006486
+    },
+    {
+      "source": 48006486,
+      "receiver": 48006488,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006487,
+      "lowest_instead_of_highest": 48006486
+    },
+    {
+      "source": 48006488,
+      "receiver": 48006485,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006487,
+      "lowest_instead_of_highest": 48006486
+    },
+    {
+      "source": 48006489,
+      "receiver": 48006492,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006489,
+      "lowest_instead_of_highest": 48006491
+    },
+    {
+      "source": 48006490,
+      "receiver": 48006492,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006489,
+      "lowest_instead_of_highest": 48006491
+    },
+    {
+      "source": 48006491,
+      "receiver": 48006492,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006489,
+      "lowest_instead_of_highest": 48006491
+    },
+    {
+      "source": 48006492,
+      "receiver": 48006489,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006489,
+      "lowest_instead_of_highest": 48006491
+    },
+    {
+      "source": 48006493,
+      "receiver": 48006496,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006493,
+      "lowest_instead_of_highest": 48006494
+    },
+    {
+      "source": 48006495,
+      "receiver": 48006496,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006493,
+      "lowest_instead_of_highest": 48006494
+    },
+    {
+      "source": 48006496,
+      "receiver": 48006493,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006493,
+      "lowest_instead_of_highest": 48006494
+    },
+    {
+      "source": 48006498,
+      "receiver": 48006500,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006497,
+      "lowest_instead_of_highest": 48006499
+    },
+    {
+      "source": 48006499,
+      "receiver": 48006500,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006497,
+      "lowest_instead_of_highest": 48006499
+    },
+    {
+      "source": 48006501,
+      "receiver": 48006504,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006503,
+      "lowest_instead_of_highest": 48006503
+    },
+    {
+      "source": 48006502,
+      "receiver": 48006504,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006503,
+      "lowest_instead_of_highest": 48006503
+    },
+    {
+      "source": 48006503,
+      "receiver": 48006504,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 1,
+      "consenting_bidders": 1,
+      "winning_row": 48006503,
+      "lowest_instead_of_highest": 48006503
+    },
+    {
+      "source": 48006504,
+      "receiver": 48006501,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 4,
+      "consenting_bidders": 1,
+      "winning_row": 48006503,
+      "lowest_instead_of_highest": 48006503
+    },
+    {
+      "source": 48006505,
+      "receiver": 48006508,
+      "slot": 1,
+      "return_slot": 2,
+      "disposition": 1,
+      "consenting_bidders": 4,
+      "winning_row": 48006505,
+      "lowest_instead_of_highest": 48006507
+    },
+    {
+      "source": 48006506,
+      "receiver": 48006508,
+      "slot": 1,
+      "return_slot": 0,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006505,
+      "lowest_instead_of_highest": 48006507
+    },
+    {
+      "source": 48006507,
+      "receiver": 48006508,
+      "slot": 1,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006505,
+      "lowest_instead_of_highest": 48006507
+    },
+    {
+      "source": 48006508,
+      "receiver": 48006505,
+      "slot": 2,
+      "return_slot": 1,
+      "disposition": 7,
+      "consenting_bidders": 4,
+      "winning_row": 48006505,
+      "lowest_instead_of_highest": 48006507
+    }
+  ],
+  "scope": "The original sharp archive uses its own local eligibility, mutual offers and ballot to choose the reservation. The electric out-and-back is a registered diagnostic on seeded stocks. This comparison reconstructs the gate choice and differential electrode history; it does not measure an absolute original balance or spatial colour field."
+}

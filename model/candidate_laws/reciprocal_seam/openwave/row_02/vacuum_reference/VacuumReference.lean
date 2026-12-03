@@ -27,4 +27,21 @@ theorem lower_from_two_readings (line upper lower ref boundary recoil gap : ℚ)
     (weak_comparison : gap = lower - upper) :
     lower = line - ref - boundary - recoil + gap := by linarith
 
+/-- The two comparison records and all measured field and other changes
+are unchanged by shifting the excess energies of both weak tags and the
+receiving reference together. Work is positive out of the apparatus. -/
+theorem delivery_common_shift (upper lower reservoir field other shift : ℚ) :
+    ((upper + shift) - (reservoir + shift) - field - other,
+      (lower + shift) - (upper + shift)) =
+    (upper - reservoir - field - other, lower - upper) := by
+  apply Prod.ext <;> ring
+
+/-- An independently measured loading cost for the receiving reference
+allocates the complete delivery work balance to the source. Upper, lower
+and reservoir energies here are all excesses above their own vacant readings. -/
+theorem lower_from_delivery (upper lower reservoir field other workOut gap : ℚ)
+    (delivery : workOut + reservoir + field + other = upper)
+    (weak_comparison : gap = lower - upper) :
+    lower = workOut + reservoir + field + other + gap := by linarith
+
 end ReciprocalSeam.VacuumReference

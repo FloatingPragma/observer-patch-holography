@@ -10,7 +10,7 @@
 
 ## Historical collider inputs
 
-Several older analyses used commissioned collider preparations, detector records and instruments. Supply the original archive directory via the command’s explicit argument or set `OPH_HISTORICAL_LDC_CHECKOUT` to its checkout when the script requests it. The original dated instruments are identified by the [pinned historical collider revision](https://github.com/muellerberndt/large-defect-collider/tree/65227738cf94125d9d795f996941efe260d80925). Analyses that consume only the retained compact cell wiring can independently authenticate and replay it from RER. [Geometry fixture](../../../openwave/12/source/compact-cells.json.gz) · [Input verification](inputs.py)
+Several older analyses used commissioned collider preparations, detector records and instruments. Supply the original archive directory via the command’s explicit argument or set `OPH_HISTORICAL_LDC_CHECKOUT` to its checkout when the script requests it. The original dated instruments are identified by the [pinned historical collider revision](https://github.com/muellerberndt/large-defect-collider/tree/65227738cf94125d9d795f996941efe260d80925). Analyses that consume only the retained compact cell wiring can independently authenticate and replay it from RER. [Geometry fixture](../reciprocal_seam/openwave/row_12/submission_preparation/source/compact-cells.json.gz) · [Input verification](inputs.py)
 
 ## OpenWave
 

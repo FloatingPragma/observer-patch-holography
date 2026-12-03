@@ -1,0 +1,1771 @@
+{
+  "schema": "oph.ow12.winding-colour-custody.v1",
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "neutral_cut_receipt_sha256": "7b4ca23d0f8b8244ce49d021c0a852a86fe9aa9bb59cd341fc93be45186815bd",
+  "original_electric_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+  "original_shot": 0,
+  "original_window_start": 48006000,
+  "original_window_size": 512,
+  "protocol": "Visit all 21 neutral homes in neutral-reference-cuts.json at the forward stage. Visit every native neighbour of that home except the named donor, in slot order. Require reciprocal adjacency, mutual enrollment, an independently prepared single retained through primary repair, a +e/3 sharp charge on the same archived shot, and no incoming or outgoing terminal full exchange at that third-party home. Report every fractional event and every neighbour, including rejected neighbours. The material stocks compared at the forward stage are the donor's transferred single and the neighbouring observer's stationary single. These checks identify distinct origins and establish the two observers' colour-subspace membership. Infer a joint colour response only under the registered independent-reference preparation, a colour-degenerate charge herald, and a common calibrated material basis on matched copies.",
+  "protocol_sha256": "95fcc420f355ed782575f476ddb308aa3fe6b304badc81f4aa444700f42f4750",
+  "total_events": 21,
+  "adjacent_opportunities": 42,
+  "events_with_stationary_colour": 9,
+  "number_of_passing_neighbours_per_event": {
+    "0": 12,
+    "1": 5,
+    "2": 4
+  },
+  "custody_triples": 13,
+  "distinct_stationary_stocks": 13,
+  "failed_conditions_at_adjacent_opportunities": {
+    "mutually_enrolled": 2,
+    "retained_original_single": 15,
+    "initial_and_settled_colour": 26,
+    "stationary": 4
+  },
+  "cases": [
+    {
+      "home": 48006002,
+      "donor": 48006004,
+      "home_key_offset": 1553065049,
+      "donor_key_offset": 1553065051,
+      "booked_home_and_donor_slots": [
+        1,
+        0
+      ],
+      "booked_home_and_donor_mouths": [
+        8,
+        10
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006007,
+          "key_offset": 1553065054,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006719,
+          "key_offset": 1553065766,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006007,
+        48006719
+      ]
+    },
+    {
+      "home": 48006044,
+      "donor": 48006041,
+      "home_key_offset": 1553065091,
+      "donor_key_offset": 1553065088,
+      "booked_home_and_donor_slots": [
+        2,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        10,
+        8
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006042,
+          "key_offset": 1553065089,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 3,
+          "peer_mouth": 0,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006043,
+          "key_offset": 1553065090,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006042,
+        48006043
+      ]
+    },
+    {
+      "home": 48006088,
+      "donor": 48006086,
+      "home_key_offset": 1553065135,
+      "donor_key_offset": 1553065133,
+      "booked_home_and_donor_slots": [
+        0,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        2,
+        1
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006087,
+          "key_offset": 1553065134,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 8,
+          "peer_mouth": 10,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006085,
+          "key_offset": 1553065132,
+          "home_slot": 2,
+          "peer_slot": 1,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            53,
+            53
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": false,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006087
+      ]
+    },
+    {
+      "home": 48006136,
+      "donor": 48006134,
+      "home_key_offset": 1553065183,
+      "donor_key_offset": 1553065181,
+      "booked_home_and_donor_slots": [
+        0,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        3,
+        0
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006135,
+          "key_offset": 1553065182,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006133,
+          "key_offset": 1553065180,
+          "home_slot": 2,
+          "peer_slot": 1,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006133
+      ]
+    },
+    {
+      "home": 48006142,
+      "donor": 48006144,
+      "home_key_offset": 1553065189,
+      "donor_key_offset": 1553065191,
+      "booked_home_and_donor_slots": [
+        1,
+        0
+      ],
+      "booked_home_and_donor_mouths": [
+        3,
+        0
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006150,
+          "key_offset": 1553065197,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006163,
+          "key_offset": 1553065210,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006184,
+      "donor": 48006181,
+      "home_key_offset": 1553065231,
+      "donor_key_offset": 1553065228,
+      "booked_home_and_donor_slots": [
+        2,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        0,
+        3
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006182,
+          "key_offset": 1553065229,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006183,
+          "key_offset": 1553065230,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 8,
+          "peer_mouth": 10,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006182
+      ]
+    },
+    {
+      "home": 48006196,
+      "donor": 48006195,
+      "home_key_offset": 1553065243,
+      "donor_key_offset": 1553065242,
+      "booked_home_and_donor_slots": [
+        1,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        3,
+        0
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006194,
+          "key_offset": 1553065241,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006193,
+          "key_offset": 1553065240,
+          "home_slot": 2,
+          "peer_slot": 1,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            1,
+            4
+          ],
+          "custody_fields": [
+            0,
+            0,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006194
+      ]
+    },
+    {
+      "home": 48006216,
+      "donor": 48006213,
+      "home_key_offset": 1553065263,
+      "donor_key_offset": 1553065260,
+      "booked_home_and_donor_slots": [
+        2,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        8,
+        10
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006214,
+          "key_offset": 1553065261,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006215,
+          "key_offset": 1553065262,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006236,
+      "donor": 48006233,
+      "home_key_offset": 1553065283,
+      "donor_key_offset": 1553065280,
+      "booked_home_and_donor_slots": [
+        2,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        10,
+        8
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006234,
+          "key_offset": 1553065281,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 3,
+          "peer_mouth": 0,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006235,
+          "key_offset": 1553065282,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006257,
+      "donor": 48006260,
+      "home_key_offset": 1553065304,
+      "donor_key_offset": 1553065307,
+      "booked_home_and_donor_slots": [
+        1,
+        2
+      ],
+      "booked_home_and_donor_mouths": [
+        8,
+        10
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006781,
+          "key_offset": 1553065828,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006281,
+          "key_offset": 1553065328,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": 1,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": false
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006273,
+      "donor": 48006276,
+      "home_key_offset": 1553065320,
+      "donor_key_offset": 1553065323,
+      "booked_home_and_donor_slots": [
+        1,
+        2
+      ],
+      "booked_home_and_donor_mouths": [
+        0,
+        3
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006365,
+          "key_offset": 1553065412,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 8,
+          "peer_mouth": 10,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006285,
+          "key_offset": 1553065332,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": 1,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": false
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006365
+      ]
+    },
+    {
+      "home": 48006281,
+      "donor": 48006284,
+      "home_key_offset": 1553065328,
+      "donor_key_offset": 1553065331,
+      "booked_home_and_donor_slots": [
+        1,
+        2
+      ],
+      "booked_home_and_donor_mouths": [
+        1,
+        2
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006257,
+          "key_offset": 1553065304,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 3,
+          "peer_mouth": 0,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [
+            1
+          ],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": false
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006237,
+          "key_offset": 1553065284,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": 1,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": false
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006312,
+      "donor": 48006310,
+      "home_key_offset": 1553065359,
+      "donor_key_offset": 1553065357,
+      "booked_home_and_donor_slots": [
+        0,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        0,
+        3
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006311,
+          "key_offset": 1553065358,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006309,
+          "key_offset": 1553065356,
+          "home_slot": 2,
+          "peer_slot": 1,
+          "home_mouth": 8,
+          "peer_mouth": 10,
+          "primary_receipts": [
+            1,
+            4
+          ],
+          "custody_fields": [
+            0,
+            0,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006325,
+      "donor": 48006328,
+      "home_key_offset": 1553065372,
+      "donor_key_offset": 1553065375,
+      "booked_home_and_donor_slots": [
+        1,
+        2
+      ],
+      "booked_home_and_donor_mouths": [
+        3,
+        0
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006319,
+          "key_offset": 1553065366,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006314,
+          "key_offset": 1553065361,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006344,
+      "donor": 48006341,
+      "home_key_offset": 1553065391,
+      "donor_key_offset": 1553065388,
+      "booked_home_and_donor_slots": [
+        2,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        2,
+        1
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006342,
+          "key_offset": 1553065389,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 8,
+          "peer_mouth": 10,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006343,
+          "key_offset": 1553065390,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            1,
+            4
+          ],
+          "custody_fields": [
+            0,
+            1,
+            2
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006352,
+      "donor": 48006351,
+      "home_key_offset": 1553065399,
+      "donor_key_offset": 1553065398,
+      "booked_home_and_donor_slots": [
+        1,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        8,
+        10
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006350,
+          "key_offset": 1553065397,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 2,
+          "peer_mouth": 1,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006349,
+          "key_offset": 1553065396,
+          "home_slot": 2,
+          "peer_slot": 1,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006350,
+        48006349
+      ]
+    },
+    {
+      "home": 48006379,
+      "donor": 48006380,
+      "home_key_offset": 1553065426,
+      "donor_key_offset": 1553065427,
+      "booked_home_and_donor_slots": [
+        1,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        3,
+        0
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006250,
+          "key_offset": 1553065297,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            1,
+            4
+          ],
+          "custody_fields": [
+            0,
+            0,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006391,
+          "key_offset": 1553065438,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            1,
+            4
+          ],
+          "custody_fields": [
+            0,
+            0,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006384,
+      "donor": 48006383,
+      "home_key_offset": 1553065431,
+      "donor_key_offset": 1553065430,
+      "booked_home_and_donor_slots": [
+        1,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        2,
+        1
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006382,
+          "key_offset": 1553065429,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 0,
+          "peer_mouth": 3,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006381,
+          "key_offset": 1553065428,
+          "home_slot": 2,
+          "peer_slot": 1,
+          "home_mouth": 8,
+          "peer_mouth": 10,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006422,
+      "donor": 48006424,
+      "home_key_offset": 1553065469,
+      "donor_key_offset": 1553065471,
+      "booked_home_and_donor_slots": [
+        1,
+        0
+      ],
+      "booked_home_and_donor_mouths": [
+        10,
+        8
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006419,
+          "key_offset": 1553065466,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006414,
+          "key_offset": 1553065461,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 3,
+          "peer_mouth": 0,
+          "primary_receipts": [
+            9,
+            6
+          ],
+          "custody_fields": [
+            2,
+            2,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            -3,
+            -3
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006475,
+      "donor": 48006476,
+      "home_key_offset": 1553065522,
+      "donor_key_offset": 1553065523,
+      "booked_home_and_donor_slots": [
+        1,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        3,
+        0
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006430,
+          "key_offset": 1553065477,
+          "home_slot": 0,
+          "peer_slot": 2,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            1,
+            4
+          ],
+          "custody_fields": [
+            0,
+            0,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        },
+        {
+          "owner": 48006487,
+          "key_offset": 1553065534,
+          "home_slot": 2,
+          "peer_slot": 0,
+          "home_mouth": 1,
+          "peer_mouth": 2,
+          "primary_receipts": [
+            49,
+            52
+          ],
+          "custody_fields": [
+            0,
+            0,
+            0
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            0,
+            0
+          ],
+          "tests": {
+            "mutually_enrolled": false,
+            "retained_original_single": false,
+            "initial_and_settled_colour": false,
+            "stationary": true
+          },
+          "passed": false
+        }
+      ],
+      "passing_adjacent_owners": []
+    },
+    {
+      "home": 48006508,
+      "donor": 48006505,
+      "home_key_offset": 1553065555,
+      "donor_key_offset": 1553065552,
+      "booked_home_and_donor_slots": [
+        2,
+        1
+      ],
+      "booked_home_and_donor_mouths": [
+        1,
+        2
+      ],
+      "forward_and_inverse_home_charge_change_thirds": [
+        1,
+        0
+      ],
+      "neighbours": [
+        {
+          "owner": 48006506,
+          "key_offset": 1553065553,
+          "home_slot": 0,
+          "peer_slot": 1,
+          "home_mouth": 10,
+          "peer_mouth": 8,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        },
+        {
+          "owner": 48006507,
+          "key_offset": 1553065554,
+          "home_slot": 1,
+          "peer_slot": 1,
+          "home_mouth": 3,
+          "peer_mouth": 0,
+          "primary_receipts": [
+            5,
+            5
+          ],
+          "custody_fields": [
+            1,
+            1,
+            1
+          ],
+          "own_terminal_booking_slot": null,
+          "incoming_terminal_slots": [],
+          "before_and_after_primary_charge_thirds": [
+            1,
+            1
+          ],
+          "tests": {
+            "mutually_enrolled": true,
+            "retained_original_single": true,
+            "initial_and_settled_colour": true,
+            "stationary": true
+          },
+          "passed": true
+        }
+      ],
+      "passing_adjacent_owners": [
+        48006506,
+        48006507
+      ]
+    }
+  ],
+  "conditional_colour_prediction": {
+    "hypotheses": [
+      "one independent five-level held reference at each original stock",
+      "sharp +e/3 herald on both stocks without resolving internal colour",
+      "term-preserving transferred stock and stationary spectator",
+      "common calibrated colour frames at the two observing owners"
+    ],
+    "compared_origins": "Transferred donor single and stationary independent neighbour single",
+    "reduced_colour_density": "I3/3 tensor I3/3",
+    "antisymmetric_weight": "1/3",
+    "symmetric_weight": "2/3",
+    "common_basis_coincidence_probability": "1/3",
+    "status": "Finite prediction conditional on the registered preparation. The original archive contains no joint colour clicks on these pairs."
+  },
+  "scope": "This native forward-stage custody census identifies distinguishable stocks and adjacent observers at a measured winding. The two stocks originated at different homes. Adjacency, mutual enrollment and colour membership allow a comparison; they do not establish a common pair birth or binding."
+}

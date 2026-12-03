@@ -1,0 +1,297 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "matter_forecast_sha256": "2fd3ac7d6e6b2e59bb1eb7dd7ad42e94bfb73a077bd3e941aed06d74231f4a4c",
+  "destination_witness_sha256": "5a3f8adcc58c97a26b421d1dc589257cac07cbc917ac3cbbe568a2920b76a874",
+  "exterior_field_receipt_sha256": "b159e8827f7ee48074b675552b75b889a040a27a3f76050be7c696f2bf94e4ea",
+  "stationary_site": [
+    48006004,
+    0
+  ],
+  "carried_site_before": [
+    48006004,
+    10
+  ],
+  "carried_site_after": [
+    48006002,
+    8
+  ],
+  "opening_owner_charge_change_in_thirds": {
+    "48006002": 1,
+    "48006004": -1
+  },
+  "pair_sector_casimir": {
+    "antisymmetric": "4/3",
+    "symmetric": "10/3"
+  },
+  "field_settings_per_colour": 9,
+  "exterior_pointer_values_per_colour": 195,
+  "protocol": {
+    "shot_count_per_arm_per_reader": 65536,
+    "detector_seed": 2026120353,
+    "family_error": 0.01
+  },
+  "family_of_intervals": 6,
+  "port_calibration": {
+    "symmetric_product_steps": 256,
+    "weights_by_local_basis": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -2.175489849082,
+        1.028923254724,
+        1.028923254724,
+        -2.175489849082,
+        -0.998966083263,
+        0.911279915089,
+        0.911279915089,
+        -0.998966083263,
+        2.350862185432,
+        -1.116609422898,
+        -1.116609422898,
+        2.350862185432
+      ],
+      [
+        0.419393432889,
+        0.021314149888,
+        0.535617448346,
+        0.222947053404,
+        -0.24491752177,
+        1.315496099983,
+        0.99763918101,
+        -0.759220820228,
+        -2.046247290858,
+        0.217104210895,
+        0.534961129868,
+        -1.214087073427
+      ],
+      [
+        0.878758159858,
+        -0.647419134287,
+        -0.133115835829,
+        0.682311780373,
+        0.647419134287,
+        -0.231339025571,
+        -0.549195944544,
+        0.133115835829,
+        -1.196615078831,
+        0.231339025571,
+        0.549195944544,
+        -0.3644548614
+      ]
+    ],
+    "maximum_single_code_operator_error": 7.703872e-06,
+    "conservative_odd_systematic_allowance": 6.1631e-05
+  },
+  "readings_after_transport": {
+    "antisymmetric": {
+      "offered": 65536,
+      "admitted": 65536,
+      "refused": 0,
+      "admission_99": [
+        0.99264521,
+        1
+      ],
+      "local_home_peer_counts_by_basis": [
+        [
+          0,
+          8151,
+          0,
+          8116,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2738,
+          2775,
+          2764,
+          0,
+          2762,
+          2765,
+          2778,
+          0
+        ],
+        [
+          0,
+          2672,
+          2705,
+          2703,
+          0,
+          2722,
+          2754,
+          2707,
+          0
+        ],
+        [
+          0,
+          2693,
+          2748,
+          2783,
+          0,
+          2692,
+          2740,
+          2768,
+          0
+        ]
+      ],
+      "equal_clicks": 0,
+      "odd_estimate": 1.0,
+      "odd_99": [
+        0.98529041,
+        1
+      ],
+      "odd_99_including_compilation": [
+        0.9852287789999999,
+        1
+      ]
+    },
+    "symmetric": {
+      "offered": 65536,
+      "admitted": 65536,
+      "refused": 0,
+      "admission_99": [
+        0.99264521,
+        1
+      ],
+      "local_home_peer_counts_by_basis": [
+        [
+          0,
+          8300,
+          0,
+          8188,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3540,
+          957,
+          937,
+          914,
+          3627,
+          977,
+          991,
+          929,
+          3613
+        ],
+        [
+          3671,
+          896,
+          902,
+          886,
+          3649,
+          911,
+          941,
+          920,
+          3652
+        ],
+        [
+          3594,
+          857,
+          883,
+          863,
+          3649,
+          894,
+          896,
+          919,
+          3580
+        ]
+      ],
+      "equal_clicks": 32575,
+      "odd_estimate": 0.00588989,
+      "odd_99": [
+        0,
+        0.02059948
+      ],
+      "odd_99_including_compilation": [
+        0,
+        0.020661111
+      ]
+    },
+    "independent": {
+      "offered": 65536,
+      "admitted": 65536,
+      "refused": 0,
+      "admission_99": [
+        0.99264521,
+        1
+      ],
+      "local_home_peer_counts_by_basis": [
+        [
+          1814,
+          1825,
+          1805,
+          1915,
+          1750,
+          1730,
+          1826,
+          1788,
+          1815
+        ],
+        [
+          1854,
+          1786,
+          1862,
+          1892,
+          1830,
+          1789,
+          1799,
+          1868,
+          1868
+        ],
+        [
+          1822,
+          1726,
+          1823,
+          1765,
+          1798,
+          1809,
+          1852,
+          1879,
+          1837
+        ],
+        [
+          1823,
+          1842,
+          1862,
+          1859,
+          1756,
+          1826,
+          1809,
+          1844,
+          1788
+        ]
+      ],
+      "equal_clicks": 21755,
+      "odd_estimate": 0.33609009,
+      "odd_99": [
+        0.3213805,
+        0.35079968
+      ],
+      "odd_99_including_compilation": [
+        0.321318869,
+        0.350861311
+      ]
+    }
+  },
+  "scope": "Commissioned matched pair sectors at the blinded gateway, using common calibrated colour frames. One constituent moves; each sector has its original total +2e/3, with the same +e/3 transfer, local marginal on each RG constituent in the two symmetry controls, and exterior flux history. Local coincidence is compared between the separated constituents. These settings do not measure an autonomous pair preparation, a colour-valued seam force or physical spin."
+}

@@ -1,0 +1,5166 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "field_receipt_sha256": "b159e8827f7ee48074b675552b75b889a040a27a3f76050be7c696f2bf94e4ea",
+  "predicted_witnesses_sha256": "5a3f8adcc58c97a26b421d1dc589257cac07cbc917ac3cbbe568a2920b76a874",
+  "measurement": "Commissioned finite field apertures on the fixed native booking geometry. Parked exterior seams contribute zero; interior compensators cancel on the owner interface. Each tick labels paired outward readings on a matched replay. The two facing readings access the native shared seam register.",
+  "reader": "Test each local outgoing turn against a whole number of turns, retain reciprocal nontrivial comparisons and check the source and partner's signed enclosures. On each route the two copies sum to zero. The reported signed hop values can differ along a route. Endpoints need opposite winding; a connected neutral circulation alone fails this criterion.",
+  "resolution": "Exact rational comparisons in the registered finite reader. The widest-path margin is the largest minimum distance to an integer along a candidate route, in turns. A uniform absolute per-hop error strictly below that distance preserves the nontriviality of these recorded hops; the separate matter and signed-enclosure calibration is still needed.",
+  "temporal_scope": "Each path joins same-version observer reports, and different ticks may use different paths. Counts pool three step sizes and three apertures and include the repeated opening on each setting. These are measurements of a finite replay; no tag or travel time for a material excitation is inferred.",
+  "summary": {
+    "fractional_snapshots": 72,
+    "fractional_links": 72,
+    "zero_snapshots": 72,
+    "zero_links": 0,
+    "post_opening_snapshots": 63,
+    "post_opening_bypasses": 63,
+    "positive_lift_routes": 72,
+    "worst_widest_margin_turns": "283/2187",
+    "stationary_dressing_links": 72,
+    "neutral_circulation_routes_between_tagged_rows": 69,
+    "neutral_circulation_with_charged_endpoints": 0
+  },
+  "cases": {
+    "fractional": {
+      "initiator": {
+        "row": 48006002,
+        "offset": 1553065049,
+        "turn": "1/3"
+      },
+      "partner": {
+        "row": 48006004,
+        "offset": 1553065051,
+        "turn": "-1/3"
+      },
+      "apertures": [
+        {
+          "faces": 1,
+          "gateways_row_slot_peer_reverse": [
+            [
+              48006001,
+              1,
+              48006004,
+              2
+            ],
+            [
+              48006001,
+              2,
+              48006025,
+              0
+            ],
+            [
+              48006001,
+              0,
+              48006717,
+              2
+            ],
+            [
+              48006002,
+              1,
+              48006004,
+              0
+            ],
+            [
+              48006002,
+              0,
+              48006007,
+              2
+            ],
+            [
+              48006002,
+              2,
+              48006719,
+              0
+            ],
+            [
+              48006003,
+              1,
+              48006004,
+              1
+            ],
+            [
+              48006003,
+              2,
+              48006006,
+              0
+            ],
+            [
+              48006003,
+              0,
+              48006026,
+              2
+            ],
+            [
+              48006006,
+              1,
+              48006008,
+              0
+            ],
+            [
+              48006007,
+              1,
+              48006008,
+              1
+            ]
+          ],
+          "settings": [
+            {
+              "step": "1/3",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "8/27",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "8/27"
+                    ],
+                    "peer_turns": [
+                      "-8/27"
+                    ],
+                    "margin_turns": "8/27"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/27",
+                      "1/27",
+                      "1/27",
+                      "1/27",
+                      "1/27"
+                    ],
+                    "peer_turns": [
+                      "-1/27",
+                      "-1/27",
+                      "-1/27",
+                      "-1/27",
+                      "-1/27"
+                    ],
+                    "margin_turns": "1/27"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "20/81",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "20/81"
+                    ],
+                    "peer_turns": [
+                      "-20/81"
+                    ],
+                    "margin_turns": "20/81"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "7/81",
+                      "7/81",
+                      "7/81",
+                      "7/81",
+                      "7/81"
+                    ],
+                    "peer_turns": [
+                      "-7/81",
+                      "-7/81",
+                      "-7/81",
+                      "-7/81",
+                      "-7/81"
+                    ],
+                    "margin_turns": "7/81"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "53/243",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "53/243"
+                    ],
+                    "peer_turns": [
+                      "-53/243"
+                    ],
+                    "margin_turns": "53/243"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "28/243",
+                      "28/243",
+                      "28/243",
+                      "28/243",
+                      "28/243"
+                    ],
+                    "peer_turns": [
+                      "-28/243",
+                      "-28/243",
+                      "-28/243",
+                      "-28/243",
+                      "-28/243"
+                    ],
+                    "margin_turns": "28/243"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 4,
+                "circulation_path": 4,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "5/18"
+                  ],
+                  "peer_turns": [
+                    "-5/18"
+                  ],
+                  "margin_turns": "5/18"
+                },
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/6",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/6",
+                  "endpoint_link": true,
+                  "direct_turn": "35/108",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "35/108"
+                    ],
+                    "peer_turns": [
+                      "-35/108"
+                    ],
+                    "margin_turns": "35/108"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/108",
+                      "1/108",
+                      "1/108",
+                      "1/108",
+                      "1/108"
+                    ],
+                    "peer_turns": [
+                      "-1/108",
+                      "-1/108",
+                      "-1/108",
+                      "-1/108",
+                      "-1/108"
+                    ],
+                    "margin_turns": "1/108"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "199/648",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "199/648"
+                    ],
+                    "peer_turns": [
+                      "-199/648"
+                    ],
+                    "margin_turns": "199/648"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "17/648",
+                      "17/648",
+                      "17/648",
+                      "17/648",
+                      "17/648"
+                    ],
+                    "peer_turns": [
+                      "-17/648",
+                      "-17/648",
+                      "-17/648",
+                      "-17/648",
+                      "-17/648"
+                    ],
+                    "margin_turns": "17/648"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1/2",
+                  "endpoint_link": true,
+                  "direct_turn": "1109/3888",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1109/3888"
+                    ],
+                    "peer_turns": [
+                      "-1109/3888"
+                    ],
+                    "margin_turns": "1109/3888"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "187/3888",
+                      "187/3888",
+                      "187/3888",
+                      "187/3888",
+                      "187/3888"
+                    ],
+                    "peer_turns": [
+                      "-187/3888",
+                      "-187/3888",
+                      "-187/3888",
+                      "-187/3888",
+                      "-187/3888"
+                    ],
+                    "margin_turns": "187/3888"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 4,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "6115/23328",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "6115/23328"
+                    ],
+                    "peer_turns": [
+                      "-6115/23328"
+                    ],
+                    "margin_turns": "6115/23328"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1661/23328",
+                      "1661/23328",
+                      "1661/23328",
+                      "1661/23328",
+                      "1661/23328"
+                    ],
+                    "peer_turns": [
+                      "-1661/23328",
+                      "-1661/23328",
+                      "-1661/23328",
+                      "-1661/23328",
+                      "-1661/23328"
+                    ],
+                    "margin_turns": "1661/23328"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 5,
+                  "time": "5/6",
+                  "endpoint_link": true,
+                  "direct_turn": "33821/139968",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "33821/139968"
+                    ],
+                    "peer_turns": [
+                      "-33821/139968"
+                    ],
+                    "margin_turns": "33821/139968"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "12835/139968",
+                      "12835/139968",
+                      "12835/139968",
+                      "12835/139968",
+                      "12835/139968"
+                    ],
+                    "peer_turns": [
+                      "-12835/139968",
+                      "-12835/139968",
+                      "-12835/139968",
+                      "-12835/139968",
+                      "-12835/139968"
+                    ],
+                    "margin_turns": "12835/139968"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 6,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "190771/839808",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "190771/839808"
+                    ],
+                    "peer_turns": [
+                      "-190771/839808"
+                    ],
+                    "margin_turns": "190771/839808"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "89165/839808",
+                      "89165/839808",
+                      "89165/839808",
+                      "89165/839808",
+                      "89165/839808"
+                    ],
+                    "peer_turns": [
+                      "-89165/839808",
+                      "-89165/839808",
+                      "-89165/839808",
+                      "-89165/839808",
+                      "-89165/839808"
+                    ],
+                    "margin_turns": "89165/839808"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 7,
+                "circulation_path": 7,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "5/18"
+                  ],
+                  "peer_turns": [
+                    "-5/18"
+                  ],
+                  "margin_turns": "5/18"
+                },
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/12",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/12",
+                  "endpoint_link": true,
+                  "direct_turn": "143/432",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "143/432"
+                    ],
+                    "peer_turns": [
+                      "-143/432"
+                    ],
+                    "margin_turns": "143/432"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/432",
+                      "1/432",
+                      "1/432",
+                      "1/432",
+                      "1/432"
+                    ],
+                    "peer_turns": [
+                      "-1/432",
+                      "-1/432",
+                      "-1/432",
+                      "-1/432",
+                      "-1/432"
+                    ],
+                    "margin_turns": "1/432"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "1/6",
+                  "endpoint_link": true,
+                  "direct_turn": "3385/10368",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "3385/10368"
+                    ],
+                    "peer_turns": [
+                      "-3385/10368"
+                    ],
+                    "margin_turns": "3385/10368"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "71/10368",
+                      "71/10368",
+                      "71/10368",
+                      "71/10368",
+                      "71/10368"
+                    ],
+                    "peer_turns": [
+                      "-71/10368",
+                      "-71/10368",
+                      "-71/10368",
+                      "-71/10368",
+                      "-71/10368"
+                    ],
+                    "margin_turns": "71/10368"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1/4",
+                  "endpoint_link": true,
+                  "direct_turn": "79607/248832",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "79607/248832"
+                    ],
+                    "peer_turns": [
+                      "-79607/248832"
+                    ],
+                    "margin_turns": "79607/248832"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "3337/248832",
+                      "3337/248832",
+                      "3337/248832",
+                      "3337/248832",
+                      "3337/248832"
+                    ],
+                    "peer_turns": [
+                      "-3337/248832",
+                      "-3337/248832",
+                      "-3337/248832",
+                      "-3337/248832",
+                      "-3337/248832"
+                    ],
+                    "margin_turns": "3337/248832"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 4,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "1860889/5971968",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1860889/5971968"
+                    ],
+                    "peer_turns": [
+                      "-1860889/5971968"
+                    ],
+                    "margin_turns": "1860889/5971968"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "129767/5971968",
+                      "129767/5971968",
+                      "129767/5971968",
+                      "129767/5971968",
+                      "129767/5971968"
+                    ],
+                    "peer_turns": [
+                      "-129767/5971968",
+                      "-129767/5971968",
+                      "-129767/5971968",
+                      "-129767/5971968",
+                      "-129767/5971968"
+                    ],
+                    "margin_turns": "129767/5971968"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 5,
+                  "time": "5/12",
+                  "endpoint_link": true,
+                  "direct_turn": "43267031/143327232",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "43267031/143327232"
+                    ],
+                    "peer_turns": [
+                      "-43267031/143327232"
+                    ],
+                    "margin_turns": "43267031/143327232"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "4508713/143327232",
+                      "4508713/143327232",
+                      "4508713/143327232",
+                      "4508713/143327232",
+                      "4508713/143327232"
+                    ],
+                    "peer_turns": [
+                      "-4508713/143327232",
+                      "-4508713/143327232",
+                      "-4508713/143327232",
+                      "-4508713/143327232",
+                      "-4508713/143327232"
+                    ],
+                    "margin_turns": "4508713/143327232"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 6,
+                  "time": "1/2",
+                  "endpoint_link": true,
+                  "direct_turn": "1001491513/3439853568",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1001491513/3439853568"
+                    ],
+                    "peer_turns": [
+                      "-1001491513/3439853568"
+                    ],
+                    "margin_turns": "1001491513/3439853568"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "145126343/3439853568",
+                      "145126343/3439853568",
+                      "145126343/3439853568",
+                      "145126343/3439853568",
+                      "145126343/3439853568"
+                    ],
+                    "peer_turns": [
+                      "-145126343/3439853568",
+                      "-145126343/3439853568",
+                      "-145126343/3439853568",
+                      "-145126343/3439853568",
+                      "-145126343/3439853568"
+                    ],
+                    "margin_turns": "145126343/3439853568"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 7,
+                  "time": "7/12",
+                  "endpoint_link": true,
+                  "direct_turn": "23103806135/82556485632",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "23103806135/82556485632"
+                    ],
+                    "peer_turns": [
+                      "-23103806135/82556485632"
+                    ],
+                    "margin_turns": "23103806135/82556485632"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "4415022409/82556485632",
+                      "4415022409/82556485632",
+                      "4415022409/82556485632",
+                      "4415022409/82556485632",
+                      "4415022409/82556485632"
+                    ],
+                    "peer_turns": [
+                      "-4415022409/82556485632",
+                      "-4415022409/82556485632",
+                      "-4415022409/82556485632",
+                      "-4415022409/82556485632",
+                      "-4415022409/82556485632"
+                    ],
+                    "margin_turns": "4415022409/82556485632"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 8,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "531952133977/1981355655168",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "531952133977/1981355655168"
+                    ],
+                    "peer_turns": [
+                      "-531952133977/1981355655168"
+                    ],
+                    "margin_turns": "531952133977/1981355655168"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "128499751079/1981355655168",
+                      "128499751079/1981355655168",
+                      "128499751079/1981355655168",
+                      "128499751079/1981355655168",
+                      "128499751079/1981355655168"
+                    ],
+                    "peer_turns": [
+                      "-128499751079/1981355655168",
+                      "-128499751079/1981355655168",
+                      "-128499751079/1981355655168",
+                      "-128499751079/1981355655168",
+                      "-128499751079/1981355655168"
+                    ],
+                    "margin_turns": "128499751079/1981355655168"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 9,
+                  "time": "3/4",
+                  "endpoint_link": true,
+                  "direct_turn": "12244334534039/47552535724032",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "12244334534039/47552535724032"
+                    ],
+                    "peer_turns": [
+                      "-12244334534039/47552535724032"
+                    ],
+                    "margin_turns": "12244334534039/47552535724032"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "3606510707305/47552535724032",
+                      "3606510707305/47552535724032",
+                      "3606510707305/47552535724032",
+                      "3606510707305/47552535724032",
+                      "3606510707305/47552535724032"
+                    ],
+                    "peer_turns": [
+                      "-3606510707305/47552535724032",
+                      "-3606510707305/47552535724032",
+                      "-3606510707305/47552535724032",
+                      "-3606510707305/47552535724032",
+                      "-3606510707305/47552535724032"
+                    ],
+                    "margin_turns": "3606510707305/47552535724032"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 10,
+                  "time": "5/6",
+                  "endpoint_link": true,
+                  "direct_turn": "282288331630201/1141260857376768",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "282288331630201/1141260857376768"
+                    ],
+                    "peer_turns": [
+                      "-282288331630201/1141260857376768"
+                    ],
+                    "margin_turns": "282288331630201/1141260857376768"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "98131954162055/1141260857376768",
+                      "98131954162055/1141260857376768",
+                      "98131954162055/1141260857376768",
+                      "98131954162055/1141260857376768",
+                      "98131954162055/1141260857376768"
+                    ],
+                    "peer_turns": [
+                      "-98131954162055/1141260857376768",
+                      "-98131954162055/1141260857376768",
+                      "-98131954162055/1141260857376768",
+                      "-98131954162055/1141260857376768",
+                      "-98131954162055/1141260857376768"
+                    ],
+                    "margin_turns": "98131954162055/1141260857376768"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 11,
+                  "time": "11/12",
+                  "endpoint_link": true,
+                  "direct_turn": "6531831799839863/27390260577042432",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "6531831799839863/27390260577042432"
+                    ],
+                    "peer_turns": [
+                      "-6531831799839863/27390260577042432"
+                    ],
+                    "margin_turns": "6531831799839863/27390260577042432"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "2598255059174281/27390260577042432",
+                      "2598255059174281/27390260577042432",
+                      "2598255059174281/27390260577042432",
+                      "2598255059174281/27390260577042432",
+                      "2598255059174281/27390260577042432"
+                    ],
+                    "peer_turns": [
+                      "-2598255059174281/27390260577042432",
+                      "-2598255059174281/27390260577042432",
+                      "-2598255059174281/27390260577042432",
+                      "-2598255059174281/27390260577042432",
+                      "-2598255059174281/27390260577042432"
+                    ],
+                    "margin_turns": "2598255059174281/27390260577042432"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 12,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "152006421289322905/657366253849018368",
+                  "phase_active_seams": 6,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "152006421289322905/657366253849018368"
+                    ],
+                    "peer_turns": [
+                      "-152006421289322905/657366253849018368"
+                    ],
+                    "margin_turns": "152006421289322905/657366253849018368"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "67115663327016551/657366253849018368",
+                      "67115663327016551/657366253849018368",
+                      "67115663327016551/657366253849018368",
+                      "67115663327016551/657366253849018368",
+                      "67115663327016551/657366253849018368"
+                    ],
+                    "peer_turns": [
+                      "-67115663327016551/657366253849018368",
+                      "-67115663327016551/657366253849018368",
+                      "-67115663327016551/657366253849018368",
+                      "-67115663327016551/657366253849018368",
+                      "-67115663327016551/657366253849018368"
+                    ],
+                    "margin_turns": "67115663327016551/657366253849018368"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 13,
+                "circulation_path": 13,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "5/18"
+                  ],
+                  "peer_turns": [
+                    "-5/18"
+                  ],
+                  "margin_turns": "5/18"
+                },
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "faces": 2,
+          "gateways_row_slot_peer_reverse": [
+            [
+              48006001,
+              1,
+              48006004,
+              2
+            ],
+            [
+              48006001,
+              2,
+              48006025,
+              0
+            ],
+            [
+              48006001,
+              0,
+              48006717,
+              2
+            ],
+            [
+              48006002,
+              1,
+              48006004,
+              0
+            ],
+            [
+              48006002,
+              0,
+              48006007,
+              2
+            ],
+            [
+              48006002,
+              2,
+              48006719,
+              0
+            ],
+            [
+              48006003,
+              1,
+              48006004,
+              1
+            ],
+            [
+              48006003,
+              2,
+              48006006,
+              0
+            ],
+            [
+              48006003,
+              0,
+              48006026,
+              2
+            ],
+            [
+              48006006,
+              1,
+              48006008,
+              0
+            ],
+            [
+              48006007,
+              1,
+              48006008,
+              1
+            ],
+            [
+              48006717,
+              1,
+              48006720,
+              2
+            ],
+            [
+              48006719,
+              1,
+              48006720,
+              1
+            ]
+          ],
+          "settings": [
+            {
+              "step": "1/3",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "7/27",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "7/27"
+                    ],
+                    "peer_turns": [
+                      "-7/27"
+                    ],
+                    "margin_turns": "7/27"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/27",
+                      "1/27",
+                      "1/27",
+                      "1/27",
+                      "1/27"
+                    ],
+                    "peer_turns": [
+                      "-1/27",
+                      "-1/27",
+                      "-1/27",
+                      "-1/27",
+                      "-1/27"
+                    ],
+                    "margin_turns": "1/27"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "41/243",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "41/243"
+                    ],
+                    "peer_turns": [
+                      "-41/243"
+                    ],
+                    "margin_turns": "41/243"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "20/243",
+                      "20/243",
+                      "20/243",
+                      "20/243",
+                      "20/243"
+                    ],
+                    "peer_turns": [
+                      "-20/243",
+                      "-20/243",
+                      "-20/243",
+                      "-20/243",
+                      "-20/243"
+                    ],
+                    "margin_turns": "20/243"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "289/2187",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "289/2187"
+                    ],
+                    "peer_turns": [
+                      "-289/2187"
+                    ],
+                    "margin_turns": "289/2187"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "220/2187",
+                      "220/2187",
+                      "220/2187",
+                      "220/2187",
+                      "220/2187"
+                    ],
+                    "peer_turns": [
+                      "-220/2187",
+                      "-220/2187",
+                      "-220/2187",
+                      "-220/2187",
+                      "-220/2187"
+                    ],
+                    "margin_turns": "220/2187"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 4,
+                "circulation_path": 4,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "5/21"
+                  ],
+                  "peer_turns": [
+                    "-5/21"
+                  ],
+                  "margin_turns": "5/21"
+                },
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/6",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/6",
+                  "endpoint_link": true,
+                  "direct_turn": "17/54",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "17/54"
+                    ],
+                    "peer_turns": [
+                      "-17/54"
+                    ],
+                    "margin_turns": "17/54"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/108",
+                      "1/108",
+                      "1/108",
+                      "1/108",
+                      "1/108"
+                    ],
+                    "peer_turns": [
+                      "-1/108",
+                      "-1/108",
+                      "-1/108",
+                      "-1/108",
+                      "-1/108"
+                    ],
+                    "margin_turns": "1/108"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "547/1944",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "547/1944"
+                    ],
+                    "peer_turns": [
+                      "-547/1944"
+                    ],
+                    "margin_turns": "547/1944"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "101/3888",
+                      "101/3888",
+                      "101/3888",
+                      "101/3888",
+                      "101/3888"
+                    ],
+                    "peer_turns": [
+                      "-101/3888",
+                      "-101/3888",
+                      "-101/3888",
+                      "-101/3888",
+                      "-101/3888"
+                    ],
+                    "margin_turns": "101/3888"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1/2",
+                  "endpoint_link": true,
+                  "direct_turn": "16763/69984",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "16763/69984"
+                    ],
+                    "peer_turns": [
+                      "-16763/69984"
+                    ],
+                    "margin_turns": "16763/69984"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "6565/139968",
+                      "6565/139968",
+                      "6565/139968",
+                      "6565/139968",
+                      "6565/139968"
+                    ],
+                    "peer_turns": [
+                      "-6565/139968",
+                      "-6565/139968",
+                      "-6565/139968",
+                      "-6565/139968",
+                      "-6565/139968"
+                    ],
+                    "margin_turns": "6565/139968"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 4,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "497323/2519424",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "497323/2519424"
+                    ],
+                    "peer_turns": [
+                      "-497323/2519424"
+                    ],
+                    "margin_turns": "497323/2519424"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "342485/5038848",
+                      "342485/5038848",
+                      "342485/5038848",
+                      "342485/5038848",
+                      "342485/5038848"
+                    ],
+                    "peer_turns": [
+                      "-342485/5038848",
+                      "-342485/5038848",
+                      "-342485/5038848",
+                      "-342485/5038848",
+                      "-342485/5038848"
+                    ],
+                    "margin_turns": "342485/5038848"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 5,
+                  "time": "5/6",
+                  "endpoint_link": true,
+                  "direct_turn": "14800187/90699264",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "14800187/90699264"
+                    ],
+                    "peer_turns": [
+                      "-14800187/90699264"
+                    ],
+                    "margin_turns": "14800187/90699264"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "15432901/181398528",
+                      "15432901/181398528",
+                      "15432901/181398528",
+                      "15432901/181398528",
+                      "15432901/181398528"
+                    ],
+                    "peer_turns": [
+                      "-15432901/181398528",
+                      "-15432901/181398528",
+                      "-15432901/181398528",
+                      "-15432901/181398528",
+                      "-15432901/181398528"
+                    ],
+                    "margin_turns": "15432901/181398528"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 6,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "468646987/3265173504",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "468646987/3265173504"
+                    ],
+                    "peer_turns": [
+                      "-468646987/3265173504"
+                    ],
+                    "margin_turns": "468646987/3265173504"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "619744181/6530347008",
+                      "619744181/6530347008",
+                      "619744181/6530347008",
+                      "619744181/6530347008",
+                      "619744181/6530347008"
+                    ],
+                    "peer_turns": [
+                      "-619744181/6530347008",
+                      "-619744181/6530347008",
+                      "-619744181/6530347008",
+                      "-619744181/6530347008",
+                      "-619744181/6530347008"
+                    ],
+                    "margin_turns": "619744181/6530347008"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 7,
+                "circulation_path": 7,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "5/21"
+                  ],
+                  "peer_turns": [
+                    "-5/21"
+                  ],
+                  "margin_turns": "5/21"
+                },
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/12",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/12",
+                  "endpoint_link": true,
+                  "direct_turn": "71/216",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "71/216"
+                    ],
+                    "peer_turns": [
+                      "-71/216"
+                    ],
+                    "margin_turns": "71/216"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/432",
+                      "1/432",
+                      "1/432",
+                      "1/432",
+                      "1/432"
+                    ],
+                    "peer_turns": [
+                      "-1/432",
+                      "-1/432",
+                      "-1/432",
+                      "-1/432",
+                      "-1/432"
+                    ],
+                    "margin_turns": "1/432"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "1/6",
+                  "endpoint_link": true,
+                  "direct_turn": "9943/31104",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "9943/31104"
+                    ],
+                    "peer_turns": [
+                      "-9943/31104"
+                    ],
+                    "margin_turns": "9943/31104"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "425/62208",
+                      "425/62208",
+                      "425/62208",
+                      "425/62208",
+                      "425/62208"
+                    ],
+                    "peer_turns": [
+                      "-425/62208",
+                      "-425/62208",
+                      "-425/62208",
+                      "-425/62208",
+                      "-425/62208"
+                    ],
+                    "margin_turns": "425/62208"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1/4",
+                  "endpoint_link": true,
+                  "direct_turn": "1373567/4478976",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1373567/4478976"
+                    ],
+                    "peer_turns": [
+                      "-1373567/4478976"
+                    ],
+                    "margin_turns": "1373567/4478976"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "119425/8957952",
+                      "119425/8957952",
+                      "119425/8957952",
+                      "119425/8957952",
+                      "119425/8957952"
+                    ],
+                    "peer_turns": [
+                      "-119425/8957952",
+                      "-119425/8957952",
+                      "-119425/8957952",
+                      "-119425/8957952",
+                      "-119425/8957952"
+                    ],
+                    "margin_turns": "119425/8957952"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 4,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "187259239/644972544",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "187259239/644972544"
+                    ],
+                    "peer_turns": [
+                      "-187259239/644972544"
+                    ],
+                    "margin_turns": "187259239/644972544"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "27731609/1289945088",
+                      "27731609/1289945088",
+                      "27731609/1289945088",
+                      "27731609/1289945088",
+                      "27731609/1289945088"
+                    ],
+                    "peer_turns": [
+                      "-27731609/1289945088",
+                      "-27731609/1289945088",
+                      "-27731609/1289945088",
+                      "-27731609/1289945088",
+                      "-27731609/1289945088"
+                    ],
+                    "margin_turns": "27731609/1289945088"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 5,
+                  "time": "5/12",
+                  "endpoint_link": true,
+                  "direct_turn": "25212515087/92876046336",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "25212515087/92876046336"
+                    ],
+                    "peer_turns": [
+                      "-25212515087/92876046336"
+                    ],
+                    "margin_turns": "25212515087/92876046336"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "5746167025/185752092672",
+                      "5746167025/185752092672",
+                      "5746167025/185752092672",
+                      "5746167025/185752092672",
+                      "5746167025/185752092672"
+                    ],
+                    "peer_turns": [
+                      "-5746167025/185752092672",
+                      "-5746167025/185752092672",
+                      "-5746167025/185752092672",
+                      "-5746167025/185752092672",
+                      "-5746167025/185752092672"
+                    ],
+                    "margin_turns": "5746167025/185752092672"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 6,
+                  "time": "1/2",
+                  "endpoint_link": true,
+                  "direct_turn": "3356502570103/13374150672384",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "3356502570103/13374150672384"
+                    ],
+                    "peer_turns": [
+                      "-3356502570103/13374150672384"
+                    ],
+                    "margin_turns": "3356502570103/13374150672384"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1101547654025/26748301344768",
+                      "1101547654025/26748301344768",
+                      "1101547654025/26748301344768",
+                      "1101547654025/26748301344768",
+                      "1101547654025/26748301344768"
+                    ],
+                    "peer_turns": [
+                      "-1101547654025/26748301344768",
+                      "-1101547654025/26748301344768",
+                      "-1101547654025/26748301344768",
+                      "-1101547654025/26748301344768",
+                      "-1101547654025/26748301344768"
+                    ],
+                    "margin_turns": "1101547654025/26748301344768"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 7,
+                  "time": "7/12",
+                  "endpoint_link": true,
+                  "direct_turn": "442660760475551/1925877696823296",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "442660760475551/1925877696823296"
+                    ],
+                    "peer_turns": [
+                      "-442660760475551/1925877696823296"
+                    ],
+                    "margin_turns": "442660760475551/1925877696823296"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "199298471798881/3851755393646592",
+                      "199298471798881/3851755393646592",
+                      "199298471798881/3851755393646592",
+                      "199298471798881/3851755393646592",
+                      "199298471798881/3851755393646592"
+                    ],
+                    "peer_turns": [
+                      "-199298471798881/3851755393646592",
+                      "-199298471798881/3851755393646592",
+                      "-199298471798881/3851755393646592",
+                      "-199298471798881/3851755393646592",
+                      "-199298471798881/3851755393646592"
+                    ],
+                    "margin_turns": "199298471798881/3851755393646592"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 8,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "57997032561346183/277326388342554624",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "57997032561346183/277326388342554624"
+                    ],
+                    "peer_turns": [
+                      "-57997032561346183/277326388342554624"
+                    ],
+                    "margin_turns": "57997032561346183/277326388342554624"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "34445096886172025/554652776685109248",
+                      "34445096886172025/554652776685109248",
+                      "34445096886172025/554652776685109248",
+                      "34445096886172025/554652776685109248",
+                      "34445096886172025/554652776685109248"
+                    ],
+                    "peer_turns": [
+                      "-34445096886172025/554652776685109248",
+                      "-34445096886172025/554652776685109248",
+                      "-34445096886172025/554652776685109248",
+                      "-34445096886172025/554652776685109248",
+                      "-34445096886172025/554652776685109248"
+                    ],
+                    "margin_turns": "34445096886172025/554652776685109248"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 9,
+                  "time": "3/4",
+                  "endpoint_link": true,
+                  "direct_turn": "7580363267754842927/39934999921327865856",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "7580363267754842927/39934999921327865856"
+                    ],
+                    "peer_turns": [
+                      "-7580363267754842927/39934999921327865856"
+                    ],
+                    "margin_turns": "7580363267754842927/39934999921327865856"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "5731303372687779025/79869999842655731712",
+                      "5731303372687779025/79869999842655731712",
+                      "5731303372687779025/79869999842655731712",
+                      "5731303372687779025/79869999842655731712",
+                      "5731303372687779025/79869999842655731712"
+                    ],
+                    "peer_turns": [
+                      "-5731303372687779025/79869999842655731712",
+                      "-5731303372687779025/79869999842655731712",
+                      "-5731303372687779025/79869999842655731712",
+                      "-5731303372687779025/79869999842655731712",
+                      "-5731303372687779025/79869999842655731712"
+                    ],
+                    "margin_turns": "5731303372687779025/79869999842655731712"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 10,
+                  "time": "5/6",
+                  "endpoint_link": true,
+                  "direct_turn": "994013944249249521559/5750639988671212683264",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "994013944249249521559/5750639988671212683264"
+                    ],
+                    "peer_turns": [
+                      "-994013944249249521559/5750639988671212683264"
+                    ],
+                    "margin_turns": "994013944249249521559/5750639988671212683264"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "922866051974488039529/11501279977342425366528",
+                      "922866051974488039529/11501279977342425366528",
+                      "922866051974488039529/11501279977342425366528",
+                      "922866051974488039529/11501279977342425366528",
+                      "922866051974488039529/11501279977342425366528"
+                    ],
+                    "peer_turns": [
+                      "-922866051974488039529/11501279977342425366528",
+                      "-922866051974488039529/11501279977342425366528",
+                      "-922866051974488039529/11501279977342425366528",
+                      "-922866051974488039529/11501279977342425366528",
+                      "-922866051974488039529/11501279977342425366528"
+                    ],
+                    "margin_turns": "922866051974488039529/11501279977342425366528"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 11,
+                  "time": "11/12",
+                  "endpoint_link": true,
+                  "direct_turn": "131715905594993380429247/828092158368654626390016",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "131715905594993380429247/828092158368654626390016"
+                    ],
+                    "peer_turns": [
+                      "-131715905594993380429247/828092158368654626390016"
+                    ],
+                    "margin_turns": "131715905594993380429247/828092158368654626390016"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "144314813861224828367425/1656184316737309252780032",
+                      "144314813861224828367425/1656184316737309252780032",
+                      "144314813861224828367425/1656184316737309252780032",
+                      "144314813861224828367425/1656184316737309252780032",
+                      "144314813861224828367425/1656184316737309252780032"
+                    ],
+                    "peer_turns": [
+                      "-144314813861224828367425/1656184316737309252780032",
+                      "-144314813861224828367425/1656184316737309252780032",
+                      "-144314813861224828367425/1656184316737309252780032",
+                      "-144314813861224828367425/1656184316737309252780032",
+                      "-144314813861224828367425/1656184316737309252780032"
+                    ],
+                    "margin_turns": "144314813861224828367425/1656184316737309252780032"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 12,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "17780449921521792865554343/119245270805086266200162304",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "17780449921521792865554343/119245270805086266200162304"
+                    ],
+                    "peer_turns": [
+                      "-17780449921521792865554343/119245270805086266200162304"
+                    ],
+                    "margin_turns": "17780449921521792865554343/119245270805086266200162304"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "21967973680173629201166425/238490541610172532400324608",
+                      "21967973680173629201166425/238490541610172532400324608",
+                      "21967973680173629201166425/238490541610172532400324608",
+                      "21967973680173629201166425/238490541610172532400324608",
+                      "21967973680173629201166425/238490541610172532400324608"
+                    ],
+                    "peer_turns": [
+                      "-21967973680173629201166425/238490541610172532400324608",
+                      "-21967973680173629201166425/238490541610172532400324608",
+                      "-21967973680173629201166425/238490541610172532400324608",
+                      "-21967973680173629201166425/238490541610172532400324608",
+                      "-21967973680173629201166425/238490541610172532400324608"
+                    ],
+                    "margin_turns": "21967973680173629201166425/238490541610172532400324608"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 13,
+                "circulation_path": 13,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "5/21"
+                  ],
+                  "peer_turns": [
+                    "-5/21"
+                  ],
+                  "margin_turns": "5/21"
+                },
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "faces": 10,
+          "gateways_row_slot_peer_reverse": [
+            [
+              48005981,
+              0,
+              48006025,
+              2
+            ],
+            [
+              48005981,
+              2,
+              48006689,
+              0
+            ],
+            [
+              48005994,
+              1,
+              48005996,
+              0
+            ],
+            [
+              48005994,
+              0,
+              48006005,
+              2
+            ],
+            [
+              48005995,
+              1,
+              48005996,
+              1
+            ],
+            [
+              48005995,
+              2,
+              48006007,
+              0
+            ],
+            [
+              48005995,
+              0,
+              48006714,
+              2
+            ],
+            [
+              48005998,
+              1,
+              48006000,
+              0
+            ],
+            [
+              48005998,
+              0,
+              48006006,
+              2
+            ],
+            [
+              48005998,
+              2,
+              48006031,
+              0
+            ],
+            [
+              48005999,
+              1,
+              48006000,
+              1
+            ],
+            [
+              48005999,
+              2,
+              48006005,
+              0
+            ],
+            [
+              48006001,
+              1,
+              48006004,
+              2
+            ],
+            [
+              48006001,
+              2,
+              48006025,
+              0
+            ],
+            [
+              48006001,
+              0,
+              48006717,
+              2
+            ],
+            [
+              48006002,
+              1,
+              48006004,
+              0
+            ],
+            [
+              48006002,
+              0,
+              48006007,
+              2
+            ],
+            [
+              48006002,
+              2,
+              48006719,
+              0
+            ],
+            [
+              48006003,
+              1,
+              48006004,
+              1
+            ],
+            [
+              48006003,
+              2,
+              48006006,
+              0
+            ],
+            [
+              48006003,
+              0,
+              48006026,
+              2
+            ],
+            [
+              48006005,
+              1,
+              48006008,
+              2
+            ],
+            [
+              48006006,
+              1,
+              48006008,
+              0
+            ],
+            [
+              48006007,
+              1,
+              48006008,
+              1
+            ],
+            [
+              48006025,
+              1,
+              48006028,
+              2
+            ],
+            [
+              48006026,
+              1,
+              48006028,
+              0
+            ],
+            [
+              48006026,
+              0,
+              48006037,
+              2
+            ],
+            [
+              48006031,
+              2,
+              48006037,
+              0
+            ],
+            [
+              48006689,
+              2,
+              48006737,
+              0
+            ],
+            [
+              48006714,
+              0,
+              48006725,
+              2
+            ],
+            [
+              48006717,
+              1,
+              48006720,
+              2
+            ],
+            [
+              48006717,
+              0,
+              48006737,
+              2
+            ],
+            [
+              48006718,
+              1,
+              48006720,
+              0
+            ],
+            [
+              48006718,
+              0,
+              48006726,
+              2
+            ],
+            [
+              48006718,
+              2,
+              48006739,
+              0
+            ],
+            [
+              48006719,
+              1,
+              48006720,
+              1
+            ],
+            [
+              48006719,
+              2,
+              48006725,
+              0
+            ],
+            [
+              48006725,
+              1,
+              48006728,
+              2
+            ],
+            [
+              48006726,
+              1,
+              48006728,
+              0
+            ],
+            [
+              48006737,
+              1,
+              48006740,
+              2
+            ],
+            [
+              48006739,
+              1,
+              48006740,
+              1
+            ]
+          ],
+          "settings": [
+            {
+              "step": "1/3",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "7/27",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "7/27"
+                    ],
+                    "peer_turns": [
+                      "-7/27"
+                    ],
+                    "margin_turns": "7/27"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/27",
+                      "1/27",
+                      "1/27",
+                      "1/27",
+                      "1/27"
+                    ],
+                    "peer_turns": [
+                      "-1/27",
+                      "-1/27",
+                      "-1/27",
+                      "-1/27",
+                      "-1/27"
+                    ],
+                    "margin_turns": "1/27"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "41/243",
+                  "phase_active_seams": 33,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "41/243"
+                    ],
+                    "peer_turns": [
+                      "-41/243"
+                    ],
+                    "margin_turns": "41/243"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "20/243",
+                      "19/243",
+                      "19/243",
+                      "19/243",
+                      "20/243"
+                    ],
+                    "peer_turns": [
+                      "-20/243",
+                      "-19/243",
+                      "-19/243",
+                      "-19/243",
+                      "-20/243"
+                    ],
+                    "margin_turns": "19/243"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "283/2187",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "283/2187"
+                    ],
+                    "peer_turns": [
+                      "-283/2187"
+                    ],
+                    "margin_turns": "283/2187"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "223/2187",
+                      "190/2187",
+                      "7/81",
+                      "190/2187",
+                      "223/2187"
+                    ],
+                    "peer_turns": [
+                      "-223/2187",
+                      "-190/2187",
+                      "-7/81",
+                      "-190/2187",
+                      "-223/2187"
+                    ],
+                    "margin_turns": "7/81"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 4,
+                "circulation_path": 3,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "37/162"
+                  ],
+                  "peer_turns": [
+                    "-37/162"
+                  ],
+                  "margin_turns": "37/162"
+                },
+                "initial_neutral_loop_path": null
+              }
+            },
+            {
+              "step": "1/6",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/6",
+                  "endpoint_link": true,
+                  "direct_turn": "17/54",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "17/54"
+                    ],
+                    "peer_turns": [
+                      "-17/54"
+                    ],
+                    "margin_turns": "17/54"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/108",
+                      "1/108",
+                      "1/108",
+                      "1/108",
+                      "1/108"
+                    ],
+                    "peer_turns": [
+                      "-1/108",
+                      "-1/108",
+                      "-1/108",
+                      "-1/108",
+                      "-1/108"
+                    ],
+                    "margin_turns": "1/108"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "547/1944",
+                  "phase_active_seams": 33,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "547/1944"
+                    ],
+                    "peer_turns": [
+                      "-547/1944"
+                    ],
+                    "margin_turns": "547/1944"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "101/3888",
+                      "25/972",
+                      "25/972",
+                      "25/972",
+                      "101/3888"
+                    ],
+                    "peer_turns": [
+                      "-101/3888",
+                      "-25/972",
+                      "-25/972",
+                      "-25/972",
+                      "-101/3888"
+                    ],
+                    "margin_turns": "25/972"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1/2",
+                  "endpoint_link": true,
+                  "direct_turn": "2095/8748",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "2095/8748"
+                    ],
+                    "peer_turns": [
+                      "-2095/8748"
+                    ],
+                    "margin_turns": "2095/8748"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "821/17496",
+                      "100/2187",
+                      "79/1728",
+                      "100/2187",
+                      "821/17496"
+                    ],
+                    "peer_turns": [
+                      "-821/17496",
+                      "-100/2187",
+                      "-79/1728",
+                      "-100/2187",
+                      "-821/17496"
+                    ],
+                    "margin_turns": "79/1728"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 4,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "165541/839808",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "165541/839808"
+                    ],
+                    "peer_turns": [
+                      "-165541/839808"
+                    ],
+                    "margin_turns": "165541/839808"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "114395/1679616",
+                      "1276/19683",
+                      "326423/5038848",
+                      "1276/19683",
+                      "114395/1679616"
+                    ],
+                    "peer_turns": [
+                      "-114395/1679616",
+                      "-1276/19683",
+                      "-326423/5038848",
+                      "-1276/19683",
+                      "-114395/1679616"
+                    ],
+                    "margin_turns": "326423/5038848"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 5,
+                  "time": "5/6",
+                  "endpoint_link": true,
+                  "direct_turn": "14708755/90699264",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "14708755/90699264"
+                    ],
+                    "peer_turns": [
+                      "-14708755/90699264"
+                    ],
+                    "margin_turns": "14708755/90699264"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "15524333/181398528",
+                      "55825/708588",
+                      "7130411/90699264",
+                      "55825/708588",
+                      "15524333/181398528"
+                    ],
+                    "peer_turns": [
+                      "-15524333/181398528",
+                      "-55825/708588",
+                      "-7130411/90699264",
+                      "-55825/708588",
+                      "-15524333/181398528"
+                    ],
+                    "margin_turns": "7130411/90699264"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 6,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "229940665/1632586752",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "229940665/1632586752"
+                    ],
+                    "peer_turns": [
+                      "-229940665/1632586752"
+                    ],
+                    "margin_turns": "229940665/1632586752"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "314254919/3265173504",
+                      "538825/6377292",
+                      "182950355/2176782336",
+                      "538825/6377292",
+                      "314254919/3265173504"
+                    ],
+                    "peer_turns": [
+                      "-314254919/3265173504",
+                      "-538825/6377292",
+                      "-182950355/2176782336",
+                      "-538825/6377292",
+                      "-314254919/3265173504"
+                    ],
+                    "margin_turns": "182950355/2176782336"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 7,
+                "circulation_path": 6,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "37/162"
+                  ],
+                  "peer_turns": [
+                    "-37/162"
+                  ],
+                  "margin_turns": "37/162"
+                },
+                "initial_neutral_loop_path": null
+              }
+            },
+            {
+              "step": "1/12",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": true,
+                  "direct_turn": "1/3",
+                  "phase_active_seams": 1,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/3"
+                    ],
+                    "peer_turns": [
+                      "-1/3"
+                    ],
+                    "margin_turns": "1/3"
+                  },
+                  "bypass_path": null,
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 1,
+                  "time": "1/12",
+                  "endpoint_link": true,
+                  "direct_turn": "71/216",
+                  "phase_active_seams": 11,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "71/216"
+                    ],
+                    "peer_turns": [
+                      "-71/216"
+                    ],
+                    "margin_turns": "71/216"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1/432",
+                      "1/432",
+                      "1/432",
+                      "1/432",
+                      "1/432"
+                    ],
+                    "peer_turns": [
+                      "-1/432",
+                      "-1/432",
+                      "-1/432",
+                      "-1/432",
+                      "-1/432"
+                    ],
+                    "margin_turns": "1/432"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 2,
+                  "time": "1/6",
+                  "endpoint_link": true,
+                  "direct_turn": "9943/31104",
+                  "phase_active_seams": 33,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "9943/31104"
+                    ],
+                    "peer_turns": [
+                      "-9943/31104"
+                    ],
+                    "margin_turns": "9943/31104"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "425/62208",
+                      "53/7776",
+                      "53/7776",
+                      "53/7776",
+                      "425/62208"
+                    ],
+                    "peer_turns": [
+                      "-425/62208",
+                      "-53/7776",
+                      "-53/7776",
+                      "-53/7776",
+                      "-425/62208"
+                    ],
+                    "margin_turns": "53/7776"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 3,
+                  "time": "1/4",
+                  "endpoint_link": true,
+                  "direct_turn": "343391/1119744",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "343391/1119744"
+                    ],
+                    "peer_turns": [
+                      "-343391/1119744"
+                    ],
+                    "margin_turns": "343391/1119744"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "29857/2239488",
+                      "1855/139968",
+                      "4397/331776",
+                      "1855/139968",
+                      "29857/2239488"
+                    ],
+                    "peer_turns": [
+                      "-29857/2239488",
+                      "-1855/139968",
+                      "-4397/331776",
+                      "-1855/139968",
+                      "-29857/2239488"
+                    ],
+                    "margin_turns": "4397/331776"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 4,
+                  "time": "1/3",
+                  "endpoint_link": true,
+                  "direct_turn": "62418757/214990848",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "62418757/214990848"
+                    ],
+                    "peer_turns": [
+                      "-62418757/214990848"
+                    ],
+                    "margin_turns": "62418757/214990848"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "9244859/429981696",
+                      "53585/2519424",
+                      "27434531/1289945088",
+                      "53585/2519424",
+                      "9244859/429981696"
+                    ],
+                    "peer_turns": [
+                      "-9244859/429981696",
+                      "-53585/2519424",
+                      "-27434531/1289945088",
+                      "-53585/2519424",
+                      "-9244859/429981696"
+                    ],
+                    "margin_turns": "27434531/1289945088"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 5,
+                  "time": "5/12",
+                  "endpoint_link": true,
+                  "direct_turn": "25210845127/92876046336",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "25210845127/92876046336"
+                    ],
+                    "peer_turns": [
+                      "-25210845127/92876046336"
+                    ],
+                    "margin_turns": "25210845127/92876046336"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "5747836985/185752092672",
+                      "1379431/45349632",
+                      "2824796573/92876046336",
+                      "1379431/45349632",
+                      "5747836985/185752092672"
+                    ],
+                    "peer_turns": [
+                      "-5747836985/185752092672",
+                      "-1379431/45349632",
+                      "-2824796573/92876046336",
+                      "-1379431/45349632",
+                      "-5747836985/185752092672"
+                    ],
+                    "margin_turns": "2824796573/92876046336"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 6,
+                  "time": "1/2",
+                  "endpoint_link": true,
+                  "direct_turn": "1677900618367/6687075336192",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1677900618367/6687075336192"
+                    ],
+                    "peer_turns": [
+                      "-1677900618367/6687075336192"
+                    ],
+                    "margin_turns": "1677900618367/6687075336192"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "551124493697/13374150672384",
+                      "32808113/816293376",
+                      "358274255483/8916100448256",
+                      "32808113/816293376",
+                      "551124493697/13374150672384"
+                    ],
+                    "peer_turns": [
+                      "-551124493697/13374150672384",
+                      "-32808113/816293376",
+                      "-358274255483/8916100448256",
+                      "-32808113/816293376",
+                      "-551124493697/13374150672384"
+                    ],
+                    "margin_turns": "358274255483/8916100448256"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 7,
+                  "time": "7/12",
+                  "endpoint_link": true,
+                  "direct_turn": "147472167462419/641959232274432",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "147472167462419/641959232274432"
+                    ],
+                    "peer_turns": [
+                      "-147472167462419/641959232274432"
+                    ],
+                    "margin_turns": "147472167462419/641959232274432"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "66514243295725/1283918464548864",
+                      "735360535/14693280768",
+                      "192689085357575/3851755393646592",
+                      "735360535/14693280768",
+                      "66514243295725/1283918464548864"
+                    ],
+                    "peer_turns": [
+                      "-66514243295725/1283918464548864",
+                      "-735360535/14693280768",
+                      "-192689085357575/3851755393646592",
+                      "-735360535/14693280768",
+                      "-66514243295725/1283918464548864"
+                    ],
+                    "margin_turns": "192689085357575/3851755393646592"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 8,
+                  "time": "2/3",
+                  "endpoint_link": true,
+                  "direct_turn": "57922540487145283/277326388342554624",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "57922540487145283/277326388342554624"
+                    ],
+                    "peer_turns": [
+                      "-57922540487145283/277326388342554624"
+                    ],
+                    "margin_turns": "57922540487145283/277326388342554624"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "34519588960372925/554652776685109248",
+                      "15720010145/264479053824",
+                      "4117810479381725/69331597085638656",
+                      "15720010145/264479053824",
+                      "34519588960372925/554652776685109248"
+                    ],
+                    "peer_turns": [
+                      "-34519588960372925/554652776685109248",
+                      "-15720010145/264479053824",
+                      "-4117810479381725/69331597085638656",
+                      "-15720010145/264479053824",
+                      "-34519588960372925/554652776685109248"
+                    ],
+                    "margin_turns": "4117810479381725/69331597085638656"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 9,
+                  "time": "3/4",
+                  "endpoint_link": true,
+                  "direct_turn": "1889953537252100879/9983749980331966464",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1889953537252100879/9983749980331966464"
+                    ],
+                    "peer_turns": [
+                      "-1889953537252100879/9983749980331966464"
+                    ],
+                    "margin_turns": "1889953537252100879/9983749980331966464"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "1437963122858554609/19967499960663932928",
+                      "322963502311/4760622968832",
+                      "1803867251203368697/26623333280885243904",
+                      "322963502311/4760622968832",
+                      "1437963122858554609/19967499960663932928"
+                    ],
+                    "peer_turns": [
+                      "-1437963122858554609/19967499960663932928",
+                      "-322963502311/4760622968832",
+                      "-1803867251203368697/26623333280885243904",
+                      "-322963502311/4760622968832",
+                      "-1437963122858554609/19967499960663932928"
+                    ],
+                    "margin_turns": "1803867251203368697/26623333280885243904"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 10,
+                  "time": "5/6",
+                  "endpoint_link": true,
+                  "direct_turn": "36621378173637542689/212986666247081951232",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "36621378173637542689/212986666247081951232"
+                    ],
+                    "peer_turns": [
+                      "-36621378173637542689/212986666247081951232"
+                    ],
+                    "margin_turns": "36621378173637542689/212986666247081951232"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "34374177242056441055/425973332494163902464",
+                      "6408798584273/85691213438976",
+                      "858436228750215240239/11501279977342425366528",
+                      "6408798584273/85691213438976",
+                      "34374177242056441055/425973332494163902464"
+                    ],
+                    "peer_turns": [
+                      "-34374177242056441055/425973332494163902464",
+                      "-6408798584273/85691213438976",
+                      "-858436228750215240239/11501279977342425366528",
+                      "-6408798584273/85691213438976",
+                      "-34374177242056441055/425973332494163902464"
+                    ],
+                    "margin_turns": "858436228750215240239/11501279977342425366528"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 11,
+                  "time": "11/12",
+                  "endpoint_link": true,
+                  "direct_turn": "130464966633193589577379/828092158368654626390016",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "130464966633193589577379/828092158368654626390016"
+                    ],
+                    "peer_turns": [
+                      "-130464966633193589577379/828092158368654626390016"
+                    ],
+                    "margin_turns": "130464966633193589577379/828092158368654626390016"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "145565752823024619219293/1656184316737309252780032",
+                      "123238242927415/1542441841901568",
+                      "65955631761431636908937/828092158368654626390016",
+                      "123238242927415/1542441841901568",
+                      "145565752823024619219293/1656184316737309252780032"
+                    ],
+                    "peer_turns": [
+                      "-145565752823024619219293/1656184316737309252780032",
+                      "-123238242927415/1542441841901568",
+                      "-65955631761431636908937/828092158368654626390016",
+                      "-123238242927415/1542441841901568",
+                      "-145565752823024619219293/1656184316737309252780032"
+                    ],
+                    "margin_turns": "65955631761431636908937/828092158368654626390016"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                },
+                {
+                  "tick": 12,
+                  "time": "1",
+                  "endpoint_link": true,
+                  "direct_turn": "8748695548463178097210483/59622635402543133100081152",
+                  "phase_active_seams": 37,
+                  "widest_path": {
+                    "rows": [
+                      48006002,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "8748695548463178097210483/59622635402543133100081152"
+                    ],
+                    "peer_turns": [
+                      "-8748695548463178097210483/59622635402543133100081152"
+                    ],
+                    "margin_turns": "8748695548463178097210483/59622635402543133100081152"
+                  },
+                  "bypass_path": {
+                    "rows": [
+                      48006002,
+                      48006007,
+                      48006008,
+                      48006006,
+                      48006003,
+                      48006004
+                    ],
+                    "outward_turns": [
+                      "11125516252384532936149901/119245270805086266200162304",
+                      "2301156171234305/27763953154228224",
+                      "2185891899627725391066749/26498949067796948044480512",
+                      "2301156171234305/27763953154228224",
+                      "11125516252384532936149901/119245270805086266200162304"
+                    ],
+                    "peer_turns": [
+                      "-11125516252384532936149901/119245270805086266200162304",
+                      "-2301156171234305/27763953154228224",
+                      "-2185891899627725391066749/26498949067796948044480512",
+                      "-2301156171234305/27763953154228224",
+                      "-11125516252384532936149901/119245270805086266200162304"
+                    ],
+                    "margin_turns": "2185891899627725391066749/26498949067796948044480512"
+                  },
+                  "positive_lift_rows": [
+                    48006002,
+                    48006004
+                  ]
+                }
+              ],
+              "checks": {
+                "dressing_linked": 13,
+                "circulation_path": 12,
+                "circulation_charged_path": 0,
+                "dressing_path": {
+                  "rows": [
+                    48006002,
+                    48006004
+                  ],
+                  "outward_turns": [
+                    "37/162"
+                  ],
+                  "peer_turns": [
+                    "-37/162"
+                  ],
+                  "margin_turns": "37/162"
+                },
+                "initial_neutral_loop_path": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "initiator": {
+        "row": 48006016,
+        "offset": 1553065063,
+        "turn": "0"
+      },
+      "partner": {
+        "row": 48006013,
+        "offset": 1553065060,
+        "turn": "0"
+      },
+      "apertures": [
+        {
+          "faces": 1,
+          "gateways_row_slot_peer_reverse": [
+            [
+              48005985,
+              2,
+              48006033,
+              0
+            ],
+            [
+              48006013,
+              1,
+              48006016,
+              2
+            ],
+            [
+              48006013,
+              0,
+              48006033,
+              2
+            ],
+            [
+              48006013,
+              2,
+              48011185,
+              0
+            ],
+            [
+              48006014,
+              1,
+              48006016,
+              0
+            ],
+            [
+              48006014,
+              0,
+              48006022,
+              2
+            ],
+            [
+              48006014,
+              2,
+              48006035,
+              0
+            ],
+            [
+              48006015,
+              1,
+              48006016,
+              1
+            ],
+            [
+              48006015,
+              0,
+              48011186,
+              2
+            ],
+            [
+              48006033,
+              1,
+              48006036,
+              2
+            ],
+            [
+              48011185,
+              1,
+              48011188,
+              2
+            ],
+            [
+              48011186,
+              1,
+              48011188,
+              0
+            ]
+          ],
+          "settings": [
+            {
+              "step": "1/3",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 4,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006016,
+                    48006013
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/6",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1/2",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 4,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 5,
+                  "time": "5/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 6,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 7,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006016,
+                    48006013
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/12",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "1/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1/4",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 4,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 5,
+                  "time": "5/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 6,
+                  "time": "1/2",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 7,
+                  "time": "7/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 8,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 9,
+                  "time": "3/4",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 10,
+                  "time": "5/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 11,
+                  "time": "11/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 12,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 13,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006016,
+                    48006013
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "faces": 2,
+          "gateways_row_slot_peer_reverse": [
+            [
+              48005985,
+              2,
+              48006033,
+              0
+            ],
+            [
+              48006013,
+              1,
+              48006016,
+              2
+            ],
+            [
+              48006013,
+              0,
+              48006033,
+              2
+            ],
+            [
+              48006013,
+              2,
+              48011185,
+              0
+            ],
+            [
+              48006014,
+              1,
+              48006016,
+              0
+            ],
+            [
+              48006014,
+              0,
+              48006022,
+              2
+            ],
+            [
+              48006014,
+              2,
+              48006035,
+              0
+            ],
+            [
+              48006015,
+              1,
+              48006016,
+              1
+            ],
+            [
+              48006015,
+              0,
+              48011186,
+              2
+            ],
+            [
+              48006033,
+              1,
+              48006036,
+              2
+            ],
+            [
+              48006035,
+              1,
+              48006036,
+              1
+            ],
+            [
+              48011185,
+              1,
+              48011188,
+              2
+            ],
+            [
+              48011186,
+              1,
+              48011188,
+              0
+            ]
+          ],
+          "settings": [
+            {
+              "step": "1/3",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 4,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006016,
+                    48006013
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/6",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1/2",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 4,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 5,
+                  "time": "5/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 6,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 7,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006016,
+                    48006013
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            },
+            {
+              "step": "1/12",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "1/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1/4",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 4,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 5,
+                  "time": "5/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 6,
+                  "time": "1/2",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 7,
+                  "time": "7/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 8,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 9,
+                  "time": "3/4",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 10,
+                  "time": "5/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 11,
+                  "time": "11/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 12,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 13,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": {
+                  "rows": [
+                    48006016,
+                    48006013
+                  ],
+                  "outward_turns": [
+                    "1/3"
+                  ],
+                  "peer_turns": [
+                    "-1/3"
+                  ],
+                  "margin_turns": "1/3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "faces": 10,
+          "gateways_row_slot_peer_reverse": [
+            [
+              48005985,
+              1,
+              48005988,
+              2
+            ],
+            [
+              48005985,
+              2,
+              48006033,
+              0
+            ],
+            [
+              48005985,
+              0,
+              48011165,
+              2
+            ],
+            [
+              48005987,
+              1,
+              48005988,
+              1
+            ],
+            [
+              48005987,
+              0,
+              48006034,
+              2
+            ],
+            [
+              48006010,
+              0,
+              48006021,
+              2
+            ],
+            [
+              48006010,
+              2,
+              48011179,
+              0
+            ],
+            [
+              48006013,
+              1,
+              48006016,
+              2
+            ],
+            [
+              48006013,
+              0,
+              48006033,
+              2
+            ],
+            [
+              48006013,
+              2,
+              48011185,
+              0
+            ],
+            [
+              48006014,
+              1,
+              48006016,
+              0
+            ],
+            [
+              48006014,
+              0,
+              48006022,
+              2
+            ],
+            [
+              48006014,
+              2,
+              48006035,
+              0
+            ],
+            [
+              48006015,
+              1,
+              48006016,
+              1
+            ],
+            [
+              48006015,
+              2,
+              48006021,
+              0
+            ],
+            [
+              48006015,
+              0,
+              48011186,
+              2
+            ],
+            [
+              48006019,
+              2,
+              48006022,
+              0
+            ],
+            [
+              48006019,
+              0,
+              48006030,
+              2
+            ],
+            [
+              48006021,
+              1,
+              48006024,
+              2
+            ],
+            [
+              48006022,
+              1,
+              48006024,
+              0
+            ],
+            [
+              48006030,
+              0,
+              48006038,
+              2
+            ],
+            [
+              48006033,
+              1,
+              48006036,
+              2
+            ],
+            [
+              48006034,
+              1,
+              48006036,
+              0
+            ],
+            [
+              48006034,
+              0,
+              48006039,
+              2
+            ],
+            [
+              48006035,
+              1,
+              48006036,
+              1
+            ],
+            [
+              48006035,
+              2,
+              48006038,
+              0
+            ],
+            [
+              48006038,
+              1,
+              48006040,
+              0
+            ],
+            [
+              48006039,
+              1,
+              48006040,
+              1
+            ],
+            [
+              48011165,
+              0,
+              48011209,
+              2
+            ],
+            [
+              48011179,
+              2,
+              48011191,
+              0
+            ],
+            [
+              48011185,
+              1,
+              48011188,
+              2
+            ],
+            [
+              48011185,
+              2,
+              48011209,
+              0
+            ],
+            [
+              48011186,
+              1,
+              48011188,
+              0
+            ],
+            [
+              48011186,
+              0,
+              48011191,
+              2
+            ],
+            [
+              48011187,
+              1,
+              48011188,
+              1
+            ],
+            [
+              48011187,
+              2,
+              48011190,
+              0
+            ],
+            [
+              48011187,
+              0,
+              48011210,
+              2
+            ],
+            [
+              48011190,
+              1,
+              48011192,
+              0
+            ],
+            [
+              48011191,
+              1,
+              48011192,
+              1
+            ],
+            [
+              48011209,
+              1,
+              48011212,
+              2
+            ],
+            [
+              48011210,
+              1,
+              48011212,
+              0
+            ]
+          ],
+          "settings": [
+            {
+              "step": "1/3",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 3,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": null
+              }
+            },
+            {
+              "step": "1/6",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1/2",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 4,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 5,
+                  "time": "5/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 6,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 6,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": null
+              }
+            },
+            {
+              "step": "1/12",
+              "snapshots": [
+                {
+                  "tick": 0,
+                  "time": "0",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 1,
+                  "time": "1/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 2,
+                  "time": "1/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 3,
+                  "time": "1/4",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 4,
+                  "time": "1/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 5,
+                  "time": "5/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 6,
+                  "time": "1/2",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 7,
+                  "time": "7/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 8,
+                  "time": "2/3",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 9,
+                  "time": "3/4",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 10,
+                  "time": "5/6",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 11,
+                  "time": "11/12",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                },
+                {
+                  "tick": 12,
+                  "time": "1",
+                  "endpoint_link": false,
+                  "direct_turn": "0",
+                  "phase_active_seams": 0
+                }
+              ],
+              "checks": {
+                "dressing_linked": 0,
+                "circulation_path": 12,
+                "circulation_charged_path": 0,
+                "dressing_path": null,
+                "initial_neutral_loop_path": null
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

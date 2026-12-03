@@ -1,6 +1,8 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Mathlib.Algebra.Group.Pi.Basic
 import Mathlib.Logic.Relation
+import Mathlib.Tactic.Abel
 
 /-! A sufficient observer interface for a fractional winding. Vertices are
 observer patches. An oriented edge carries a signed shared seam reading.
@@ -59,6 +61,21 @@ theorem isolated_endpoint (start finish : E → V) (turn : E → A)
   exact Finset.sum_eq_single source (fun v hv hne => neutral v hv hne)
     (fun absent => (absent inside).elim)
 
+/-- A calibrated starting matter record and a measured change on a closed
+perimeter determine the final matter record when the other enclosed owners
+retain their total charge. They can exchange material with each other.
+The seam meter can report changes from its own reference. -/
+theorem charge_from_reference (start finish : E → V) (change : E → A)
+    (before after : V → A)
+    (balance : ∀ v, localTurn start finish change v = after v - before v)
+    (region : Finset V) (home : V) (inside : home ∈ region)
+    (spectators : ∑ v ∈ region.erase home, (after v - before v) = 0) :
+    after home = before home + rim start finish change region := by
+  rw [enclosing_turn start finish change (fun v => after v - before v) balance,
+    ← Finset.sum_erase_add region (fun v => after v - before v) inside,
+    spectators, zero_add]
+  abel
+
 /-- A nonzero seam can be traversed in either orientation. -/
 def linked (start finish : E → V) (turn : E → A) (u v : V) : Prop :=
   ∃ e, turn e ≠ 0 ∧ ((start e = u ∧ finish e = v) ∨ (start e = v ∧ finish e = u))
@@ -91,5 +108,79 @@ theorem endpoints_connected [Fintype V] (start finish : E → V) (turn : E → A
              fun h => h.tail ⟨e, zero, Or.inr ⟨rfl, rfl⟩⟩⟩
     rw [if_congr same rfl rfl, sub_self]
   exact charged (enclosed.symm.trans closed_rim)
+
+/-- The orientation convention makes an owner's sum additive in seam readings. -/
+def ownerMeter (start finish : E → V) (v : V) : (E → A) →+ A where
+  toFun turn := localTurn start finish turn v
+  map_zero' := by simp [localTurn]
+  map_add' x y := by
+    simp only [localTurn, Pi.add_apply, ← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro e _
+    by_cases a : start e = v <;> by_cases b : finish e = v <;> simp [a, b]
+    abel
+
+/-- Changing units or taking the fractional phase commutes with the owner readout. -/
+theorem map_localTurn {B : Type*} [AddCommGroup B] (decode : A →+ B)
+    (start finish : E → V) (turn : E → A) (v : V) :
+    decode (localTurn start finish turn v) =
+      localTurn start finish (fun e => decode (turn e)) v := by
+  unfold localTurn
+  rw [map_sum]
+  apply Finset.sum_congr rfl
+  intro e _
+  rw [map_sub]
+  split_ifs <;> simp
+
+/-- A face has integer oriented incidence on its seams. At each owner its
+incidences sum to zero. Every simultaneous collection of face kicks preserves
+the owner's charge record, for any measured kick magnitudes at any step. -/
+theorem owner_records_persist {F : Type*} [Fintype F]
+    (start finish : E → V) (face : F → E → ℤ)
+    (closed : ∀ f v, localTurn start finish (face f) v = 0)
+    (turn : ℕ → E → A) (kick : ℕ → F → ℤ →+ A)
+    (step : ∀ n, turn (n + 1) = turn n + ∑ f, fun e => kick n f (face f e))
+    (charge : V → A) (initial : ∀ v, localTurn start finish (turn 0) v = charge v) :
+    ∀ n v, localTurn start finish (turn n) v = charge v := by
+  intro n
+  induction n with
+  | zero => exact initial
+  | succ n previous =>
+    intro v
+    change ownerMeter start finish v (turn (n + 1)) = charge v
+    rw [step, map_add, map_sum]
+    change localTurn start finish (turn n) v +
+      ∑ f, localTurn start finish (fun e => kick n f (face f e)) v = charge v
+    simp_rw [← map_localTurn, closed, map_zero]
+    simpa using previous v
+
+/-- An observer can certify the same endpoint pair and fractional turn at
+every time. Each time can have its own route of nonzero seam phases. The
+fractional readings of all other owners vanish; their lifted charges may be
+whole units. The same statement applies to a calibrated difference between
+two preparations if its initial balance and update hypotheses hold. -/
+theorem endpoint_records_persist {B F : Type*} [AddCommGroup B] [Fintype F] [Fintype V]
+    (decode : A →+ B) (start finish : E → V) (face : F → E → ℤ)
+    (closed : ∀ f v, localTurn start finish (face f) v = 0)
+    (turn : ℕ → E → A) (kick : ℕ → F → ℤ →+ A)
+    (step : ∀ n, turn (n + 1) = turn n + ∑ f, fun e => kick n f (face f e))
+    (charge : V → A) (initial : ∀ v, localTurn start finish (turn 0) v = charge v)
+    (source partner : V) (different : source ≠ partner) (charged : decode (charge source) ≠ 0)
+    (no_others : ∀ v, v ≠ source → v ≠ partner → decode (charge v) = 0) :
+    ∀ n,
+      (∀ region : Finset V, source ∈ region → partner ∉ region →
+        decode (rim start finish (turn n) region) = decode (charge source)) ∧
+      Relation.TransGen (linked start finish (fun e => decode (turn n e))) source partner := by
+  intro n
+  have balance := owner_records_persist start finish face closed turn kick step charge initial n
+  have decoded (v : V) : localTurn start finish (fun e => decode (turn n e)) v =
+      decode (charge v) := by rw [← map_localTurn, balance]
+  have reachable := endpoints_connected start finish _ _ decoded source partner charged no_others
+  refine ⟨?_, (Relation.reflTransGen_iff_eq_or_transGen.mp reachable).resolve_left different.symm⟩
+  intro region inside outside
+  rw [map_rim]
+  apply isolated_endpoint start finish _ _ decoded region source inside
+  intro v present other
+  exact no_others v other (fun eq => outside (eq ▸ present))
 
 end ReciprocalSeam.StringEndpoint

@@ -1,0 +1,3605 @@
+{
+  "schema": "oph.ow12.original-neutral-reference-cuts.v1",
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "original_electric_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+  "original_shot": 0,
+  "cohort_protocol_sha256": "564b6613ab8d5586cf459fb80386f682db08cd23e2f214d6e7bb0a8c818c1e14",
+  "window_start": 48006000,
+  "window_size": 512,
+  "retained_single_bookings": 65,
+  "neutral_paired_with_one_third": 21,
+  "complete_one_home_perimeters": 19,
+  "completed_by_enlargement": 2,
+  "complete_agreed_perimeters": 21,
+  "inferred_neutral_to_plus_one_third": 21,
+  "stages": [
+    "primary relative to preparation",
+    "booked forward",
+    "inverse"
+  ],
+  "face_identifier": "Canonical native directed (owner row, slot) in the oriented face.",
+  "meter": "The three settings use matched preparations. Both observers supply records at each enrolled crossing. Unbooked seams retain their primary value under the native rule. Null marks an unread crossing.",
+  "scope": "Every original single-stock booking in the registered window with settled charges 0 and +e/3. Neutral-to-+e/3 at the gaining home is inferred from its measured neutral reference, the change in the agreed perimeter sum, spectator accounting and the native Gauss-change identity. The archive supplies no independent post-booking material click. The measured turns are changes relative to the prepared electrodes. The donor begins with supplied stock.",
+  "cases": [
+    {
+      "neutral_home": 48006002,
+      "one_third_donor": 48006004,
+      "neutral_reference": {
+        "owner": 48006002,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006004,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006004,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006002,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006002
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006002,
+              2
+            ],
+            "outer": [
+              48006719,
+              0
+            ],
+            "dual_faces": [
+              [
+                48005995,
+                0
+              ],
+              [
+                48006001,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006002,
+              1
+            ],
+            "outer": [
+              48006004,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006001,
+                1
+              ],
+              [
+                48006002,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006002,
+              0
+            ],
+            "outer": [
+              48006007,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006002,
+                1
+              ],
+              [
+                48005995,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006044,
+      "one_third_donor": 48006041,
+      "neutral_reference": {
+        "owner": 48006044,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006041,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006041,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006044,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006044
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006044,
+              2
+            ],
+            "outer": [
+              48006041,
+              1
+            ],
+            "dual_faces": [
+              [
+                47957849,
+                2
+              ],
+              [
+                48006041,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006044,
+              1
+            ],
+            "outer": [
+              48006043,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006041,
+                2
+              ],
+              [
+                48006042,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006044,
+              0
+            ],
+            "outer": [
+              48006042,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006042,
+                1
+              ],
+              [
+                47957849,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006088,
+      "one_third_donor": 48006086,
+      "neutral_reference": {
+        "owner": 48006088,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006086,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006086,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006088,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006088
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006088,
+              1
+            ],
+            "outer": [
+              48006087,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006074,
+                1
+              ],
+              [
+                48006082,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006088,
+              0
+            ],
+            "outer": [
+              48006086,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006082,
+                1
+              ],
+              [
+                48006078,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006088,
+              2
+            ],
+            "outer": [
+              48006085,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006078,
+                1
+              ],
+              [
+                48006074,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              null,
+              null,
+              null
+            ],
+            "facing_thirds": [
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "unread_crossings": 1,
+        "summed_thirds": [
+          null,
+          null,
+          null
+        ],
+        "turns": [
+          null,
+          null,
+          null
+        ]
+      },
+      "enlargement_steps": [
+        {
+          "across_unread": [
+            48006085
+          ],
+          "changing_spectator_partners": []
+        },
+        {
+          "across_unread": [
+            48006074
+          ],
+          "changing_spectator_partners": []
+        },
+        {
+          "across_unread": [],
+          "changing_spectator_partners": [
+            48006076
+          ]
+        },
+        {
+          "across_unread": [
+            48006073
+          ],
+          "changing_spectator_partners": []
+        },
+        {
+          "across_unread": [
+            48006121,
+            48006825
+          ],
+          "changing_spectator_partners": []
+        }
+      ],
+      "enlarged_cut": {
+        "owners": [
+          48006073,
+          48006074,
+          48006076,
+          48006085,
+          48006088,
+          48006121,
+          48006825
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006121,
+              2
+            ],
+            "outer": [
+              48005993,
+              0
+            ],
+            "dual_faces": [
+              [
+                48005993,
+                0
+              ],
+              [
+                48005993,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006121,
+              1
+            ],
+            "outer": [
+              48006124,
+              2
+            ],
+            "dual_faces": [
+              [
+                48005993,
+                1
+              ],
+              [
+                48006073,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006076,
+              1
+            ],
+            "outer": [
+              48006075,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006073,
+                2
+              ],
+              [
+                48006074,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006088,
+              1
+            ],
+            "outer": [
+              48006087,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006074,
+                1
+              ],
+              [
+                48006082,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006088,
+              0
+            ],
+            "outer": [
+              48006086,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006082,
+                1
+              ],
+              [
+                48006078,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006085,
+              0
+            ],
+            "outer": [
+              48006079,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006078,
+                1
+              ],
+              [
+                48006074,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006074,
+              2
+            ],
+            "outer": [
+              48006827,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006074,
+                0
+              ],
+              [
+                48006073,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006825,
+              1
+            ],
+            "outer": [
+              48006828,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006073,
+                1
+              ],
+              [
+                48006825,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006825,
+              0
+            ],
+            "outer": [
+              48006905,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006825,
+                1
+              ],
+              [
+                48005993,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "spectator_accounting_control": {
+        "cut_enlarged_only_across_unread_seams": {
+          "owners": [
+            48006074,
+            48006085,
+            48006088
+          ],
+          "ordered_crossings": [
+            {
+              "inner": [
+                48006074,
+                1
+              ],
+              "outer": [
+                48006076,
+                0
+              ],
+              "dual_faces": [
+                [
+                  48006073,
+                  1
+                ],
+                [
+                  48006074,
+                  1
+                ]
+              ],
+              "outward_thirds": [
+                0,
+                -4,
+                0
+              ],
+              "facing_thirds": [
+                0,
+                4,
+                0
+              ]
+            },
+            {
+              "inner": [
+                48006088,
+                1
+              ],
+              "outer": [
+                48006087,
+                1
+              ],
+              "dual_faces": [
+                [
+                  48006074,
+                  1
+                ],
+                [
+                  48006082,
+                  1
+                ]
+              ],
+              "outward_thirds": [
+                0,
+                0,
+                0
+              ],
+              "facing_thirds": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "inner": [
+                48006088,
+                0
+              ],
+              "outer": [
+                48006086,
+                1
+              ],
+              "dual_faces": [
+                [
+                  48006082,
+                  1
+                ],
+                [
+                  48006078,
+                  1
+                ]
+              ],
+              "outward_thirds": [
+                0,
+                1,
+                0
+              ],
+              "facing_thirds": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "inner": [
+                48006085,
+                0
+              ],
+              "outer": [
+                48006079,
+                2
+              ],
+              "dual_faces": [
+                [
+                  48006078,
+                  1
+                ],
+                [
+                  48006074,
+                  0
+                ]
+              ],
+              "outward_thirds": [
+                0,
+                0,
+                0
+              ],
+              "facing_thirds": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "inner": [
+                48006074,
+                2
+              ],
+              "outer": [
+                48006827,
+                0
+              ],
+              "dual_faces": [
+                [
+                  48006074,
+                  0
+                ],
+                [
+                  48006073,
+                  1
+                ]
+              ],
+              "outward_thirds": [
+                0,
+                0,
+                0
+              ],
+              "facing_thirds": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "unread_crossings": 0,
+          "summed_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "turns": [
+            "0",
+            "-1",
+            "0"
+          ]
+        },
+        "included_spectators": [
+          {
+            "owner": 48006074,
+            "initial_thirds": 1,
+            "settled_thirds": 1,
+            "booked_peer": 48006076,
+            "predicted_change_thirds": -4,
+            "read_booked_change_and_return_thirds": [
+              -4,
+              0
+            ]
+          },
+          {
+            "owner": 48006085,
+            "initial_thirds": 1,
+            "settled_thirds": 1,
+            "booked_peer": null,
+            "predicted_change_thirds": 0
+          }
+        ],
+        "spectator_forward_change_thirds": -4,
+        "home_forward_change_after_spectator_subtraction_thirds": 1
+      },
+      "spectators": [
+        {
+          "owner": 48006073,
+          "initial_thirds": 1,
+          "settled_thirds": 1,
+          "booked_peer": null,
+          "predicted_change_thirds": 0
+        },
+        {
+          "owner": 48006074,
+          "initial_thirds": 1,
+          "settled_thirds": 1,
+          "booked_peer": 48006076,
+          "predicted_change_thirds": -4,
+          "read_booked_change_and_return_thirds": [
+            -4,
+            0
+          ]
+        },
+        {
+          "owner": 48006076,
+          "initial_thirds": -3,
+          "settled_thirds": -3,
+          "booked_peer": 48006074,
+          "predicted_change_thirds": 4,
+          "read_booked_change_and_return_thirds": [
+            4,
+            0
+          ]
+        },
+        {
+          "owner": 48006085,
+          "initial_thirds": 1,
+          "settled_thirds": 1,
+          "booked_peer": null,
+          "predicted_change_thirds": 0
+        },
+        {
+          "owner": 48006121,
+          "initial_thirds": 1,
+          "settled_thirds": 1,
+          "booked_peer": null,
+          "predicted_change_thirds": 0
+        },
+        {
+          "owner": 48006825,
+          "initial_thirds": 1,
+          "settled_thirds": 1,
+          "booked_peer": null,
+          "predicted_change_thirds": 0
+        }
+      ],
+      "enclosed_initial_and_settled_stock_thirds": [
+        2,
+        2
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006136,
+      "one_third_donor": 48006134,
+      "neutral_reference": {
+        "owner": 48006136,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006134,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006134,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006136,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006136
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006136,
+              1
+            ],
+            "outer": [
+              48006135,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006122,
+                1
+              ],
+              [
+                48006130,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006136,
+              0
+            ],
+            "outer": [
+              48006134,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006130,
+                1
+              ],
+              [
+                48006126,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006136,
+              2
+            ],
+            "outer": [
+              48006133,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006126,
+                1
+              ],
+              [
+                48006122,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006142,
+      "one_third_donor": 48006144,
+      "neutral_reference": {
+        "owner": 48006142,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006144,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006144,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006142,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006142
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006142,
+              1
+            ],
+            "outer": [
+              48006144,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006141,
+                1
+              ],
+              [
+                48006142,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006142,
+              0
+            ],
+            "outer": [
+              48006150,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006142,
+                1
+              ],
+              [
+                48006142,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006142,
+              2
+            ],
+            "outer": [
+              48006163,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006142,
+                0
+              ],
+              [
+                48006141,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006184,
+      "one_third_donor": 48006181,
+      "neutral_reference": {
+        "owner": 48006184,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006181,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006181,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006184,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006184
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006184,
+              1
+            ],
+            "outer": [
+              48006183,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006170,
+                1
+              ],
+              [
+                48006178,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006184,
+              0
+            ],
+            "outer": [
+              48006182,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006178,
+                1
+              ],
+              [
+                48006174,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006184,
+              2
+            ],
+            "outer": [
+              48006181,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006174,
+                1
+              ],
+              [
+                48006170,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006196,
+      "one_third_donor": 48006195,
+      "neutral_reference": {
+        "owner": 48006196,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006195,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006195,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006196,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006196
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006196,
+              2
+            ],
+            "outer": [
+              48006193,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006193,
+                1
+              ],
+              [
+                48006193,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006196,
+              1
+            ],
+            "outer": [
+              48006195,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006193,
+                2
+              ],
+              [
+                48006194,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006196,
+              0
+            ],
+            "outer": [
+              48006194,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006194,
+                1
+              ],
+              [
+                48006193,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006216,
+      "one_third_donor": 48006213,
+      "neutral_reference": {
+        "owner": 48006216,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006213,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006213,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006216,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006216
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006216,
+              1
+            ],
+            "outer": [
+              48006215,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006202,
+                1
+              ],
+              [
+                48006210,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006216,
+              0
+            ],
+            "outer": [
+              48006214,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006210,
+                1
+              ],
+              [
+                48006206,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006216,
+              2
+            ],
+            "outer": [
+              48006213,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006206,
+                1
+              ],
+              [
+                48006202,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006236,
+      "one_third_donor": 48006233,
+      "neutral_reference": {
+        "owner": 48006236,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006233,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006233,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006236,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006236
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006236,
+              2
+            ],
+            "outer": [
+              48006233,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006233,
+                1
+              ],
+              [
+                48006233,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006236,
+              1
+            ],
+            "outer": [
+              48006235,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006233,
+                2
+              ],
+              [
+                48006234,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006236,
+              0
+            ],
+            "outer": [
+              48006234,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006234,
+                1
+              ],
+              [
+                48006233,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006257,
+      "one_third_donor": 48006260,
+      "neutral_reference": {
+        "owner": 48006257,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006260,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006260,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006257,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006257
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006257,
+              2
+            ],
+            "outer": [
+              48006281,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006237,
+                0
+              ],
+              [
+                48006257,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006257,
+              1
+            ],
+            "outer": [
+              48006260,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006257,
+                2
+              ],
+              [
+                48006257,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006257,
+              0
+            ],
+            "outer": [
+              48006781,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006257,
+                1
+              ],
+              [
+                48006237,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006273,
+      "one_third_donor": 48006276,
+      "neutral_reference": {
+        "owner": 48006273,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006276,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006276,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006273,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006273
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006273,
+              2
+            ],
+            "outer": [
+              48006285,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006253,
+                0
+              ],
+              [
+                48006273,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006273,
+              1
+            ],
+            "outer": [
+              48006276,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006273,
+                2
+              ],
+              [
+                48006273,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006273,
+              0
+            ],
+            "outer": [
+              48006365,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006273,
+                1
+              ],
+              [
+                48006253,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006281,
+      "one_third_donor": 48006284,
+      "neutral_reference": {
+        "owner": 48006281,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006284,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006284,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006281,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006281
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006281,
+              2
+            ],
+            "outer": [
+              48006237,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006237,
+                0
+              ],
+              [
+                48006237,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006281,
+              1
+            ],
+            "outer": [
+              48006284,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006237,
+                1
+              ],
+              [
+                48006257,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006281,
+              0
+            ],
+            "outer": [
+              48006257,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006257,
+                2
+              ],
+              [
+                48006237,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006312,
+      "one_third_donor": 48006310,
+      "neutral_reference": {
+        "owner": 48006312,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006310,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006310,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006312,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006312
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006312,
+              1
+            ],
+            "outer": [
+              48006311,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006298,
+                1
+              ],
+              [
+                48006306,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006312,
+              0
+            ],
+            "outer": [
+              48006310,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006306,
+                1
+              ],
+              [
+                48006302,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006312,
+              2
+            ],
+            "outer": [
+              48006309,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006302,
+                1
+              ],
+              [
+                48006298,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006325,
+      "one_third_donor": 48006328,
+      "neutral_reference": {
+        "owner": 48006325,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006328,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006328,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006325,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006325
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006325,
+              2
+            ],
+            "outer": [
+              48006314,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006314,
+                0
+              ],
+              [
+                48006314,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006325,
+              1
+            ],
+            "outer": [
+              48006328,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006314,
+                1
+              ],
+              [
+                48006318,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006325,
+              0
+            ],
+            "outer": [
+              48006319,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006318,
+                1
+              ],
+              [
+                48006314,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006344,
+      "one_third_donor": 48006341,
+      "neutral_reference": {
+        "owner": 48006344,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006341,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006341,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006344,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006344
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006344,
+              1
+            ],
+            "outer": [
+              48006343,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006330,
+                1
+              ],
+              [
+                48006338,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006344,
+              0
+            ],
+            "outer": [
+              48006342,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006338,
+                1
+              ],
+              [
+                48006334,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006344,
+              2
+            ],
+            "outer": [
+              48006341,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006334,
+                1
+              ],
+              [
+                48006330,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006352,
+      "one_third_donor": 48006351,
+      "neutral_reference": {
+        "owner": 48006352,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006351,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006351,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006352,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006352
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006352,
+              1
+            ],
+            "outer": [
+              48006351,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006317,
+                1
+              ],
+              [
+                48006350,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006352,
+              0
+            ],
+            "outer": [
+              48006350,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006350,
+                1
+              ],
+              [
+                48006337,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006352,
+              2
+            ],
+            "outer": [
+              48006349,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006337,
+                2
+              ],
+              [
+                48006317,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006379,
+      "one_third_donor": 48006380,
+      "neutral_reference": {
+        "owner": 48006379,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006380,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006380,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006379,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006379
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006379,
+              0
+            ],
+            "outer": [
+              48006250,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006249,
+                1
+              ],
+              [
+                48006250,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006379,
+              2
+            ],
+            "outer": [
+              48006391,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006250,
+                0
+              ],
+              [
+                48006378,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006379,
+              1
+            ],
+            "outer": [
+              48006380,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006378,
+                1
+              ],
+              [
+                48006249,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006384,
+      "one_third_donor": 48006383,
+      "neutral_reference": {
+        "owner": 48006384,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006383,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006383,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006384,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006384
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006384,
+              1
+            ],
+            "outer": [
+              48006383,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006337,
+                1
+              ],
+              [
+                48006382,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006384,
+              0
+            ],
+            "outer": [
+              48006382,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006382,
+                1
+              ],
+              [
+                48006381,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006384,
+              2
+            ],
+            "outer": [
+              48006381,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006381,
+                1
+              ],
+              [
+                48006337,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006422,
+      "one_third_donor": 48006424,
+      "neutral_reference": {
+        "owner": 48006422,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006424,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006424,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006422,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006422
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006422,
+              2
+            ],
+            "outer": [
+              48006414,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006398,
+                0
+              ],
+              [
+                48006414,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006422,
+              1
+            ],
+            "outer": [
+              48006424,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006414,
+                1
+              ],
+              [
+                48006418,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006422,
+              0
+            ],
+            "outer": [
+              48006419,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006418,
+                1
+              ],
+              [
+                48006398,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006475,
+      "one_third_donor": 48006476,
+      "neutral_reference": {
+        "owner": 48006475,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006476,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006476,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006475,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006475
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006475,
+              0
+            ],
+            "outer": [
+              48006430,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006429,
+                1
+              ],
+              [
+                48006430,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006475,
+              2
+            ],
+            "outer": [
+              48006487,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006430,
+                0
+              ],
+              [
+                48006474,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              null,
+              null,
+              null
+            ],
+            "facing_thirds": [
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "inner": [
+              48006475,
+              1
+            ],
+            "outer": [
+              48006476,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006474,
+                1
+              ],
+              [
+                48006429,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 1,
+        "summed_thirds": [
+          null,
+          null,
+          null
+        ],
+        "turns": [
+          null,
+          null,
+          null
+        ]
+      },
+      "enlargement_steps": [
+        {
+          "across_unread": [
+            48006487
+          ],
+          "changing_spectator_partners": []
+        }
+      ],
+      "enlarged_cut": {
+        "owners": [
+          48006475,
+          48006487
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006475,
+              0
+            ],
+            "outer": [
+              48006430,
+              2
+            ],
+            "dual_faces": [
+              [
+                48006429,
+                1
+              ],
+              [
+                48006430,
+                0
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006487,
+              2
+            ],
+            "outer": [
+              48006482,
+              0
+            ],
+            "dual_faces": [
+              [
+                48006430,
+                0
+              ],
+              [
+                48006482,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006487,
+              1
+            ],
+            "outer": [
+              48006488,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006482,
+                1
+              ],
+              [
+                48006474,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006475,
+              1
+            ],
+            "outer": [
+              48006476,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006474,
+                1
+              ],
+              [
+                48006429,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "spectator_accounting_control": null,
+      "spectators": [
+        {
+          "owner": 48006487,
+          "initial_thirds": 0,
+          "settled_thirds": 0,
+          "booked_peer": null,
+          "predicted_change_thirds": 0
+        }
+      ],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    },
+    {
+      "neutral_home": 48006508,
+      "one_third_donor": 48006505,
+      "neutral_reference": {
+        "owner": 48006508,
+        "initial_thirds": 0,
+        "settled_thirds": 0,
+        "booked_peer": 48006505,
+        "predicted_change_thirds": 1
+      },
+      "donor_reference": {
+        "owner": 48006505,
+        "initial_thirds": 1,
+        "settled_thirds": 1,
+        "booked_peer": 48006508,
+        "predicted_change_thirds": -1
+      },
+      "one_home_cut": {
+        "owners": [
+          48006508
+        ],
+        "ordered_crossings": [
+          {
+            "inner": [
+              48006508,
+              2
+            ],
+            "outer": [
+              48006505,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006505,
+                1
+              ],
+              [
+                48006505,
+                2
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              1,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006508,
+              1
+            ],
+            "outer": [
+              48006507,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006505,
+                2
+              ],
+              [
+                48006506,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "inner": [
+              48006508,
+              0
+            ],
+            "outer": [
+              48006506,
+              1
+            ],
+            "dual_faces": [
+              [
+                48006506,
+                1
+              ],
+              [
+                48006505,
+                1
+              ]
+            ],
+            "outward_thirds": [
+              0,
+              0,
+              0
+            ],
+            "facing_thirds": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "unread_crossings": 0,
+        "summed_thirds": [
+          0,
+          1,
+          0
+        ],
+        "turns": [
+          "0",
+          "1/3",
+          "0"
+        ]
+      },
+      "enlargement_steps": [],
+      "enlarged_cut": null,
+      "spectator_accounting_control": null,
+      "spectators": [],
+      "enclosed_initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "spectator_forward_change_thirds": 0,
+      "inferred_forward_home_charge_thirds": 1
+    }
+  ]
+}
