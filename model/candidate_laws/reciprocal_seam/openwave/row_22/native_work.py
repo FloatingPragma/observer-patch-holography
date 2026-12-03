@@ -1,14 +1,16 @@
 """Drive the archived fractional booking while restoring the complete spectator permutation."""
 
 import argparse
+from collections import Counter
 from fractions import Fraction
 import json
 
-from model.experiments.joined_seam.replay import LOADS
+from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP
 from ...electric import CHARGE_THIRDS, ElectricField
 from ..receipts import matches
+from ..row_12.archived_gate_comparison import predict_charge
 from .field_control import H, WorkReader, controller, opening, oriented, rim, shortest
-from .source_chart import CAMERA_SHA256, HERE, MANIFEST_SHA256, load_chart, require
+from .source_chart import CAMERA_SHA256, HERE, MANIFEST_SHA256, load_chart, pinned, require
 
 
 def exchange_path(path):
@@ -35,11 +37,34 @@ def circulation_program(chart, face, count):
 
 
 def stocks_from_archive(chart):
+    """Replay the native five-level draw for original singles and read strict weak outcomes."""
+    run = HERE.parents[1] / "runs/level202-r7904"
+    manifest = pinned(run / "manifest.json", MANIFEST_SHA256)
+    summary = pinned(run / "material/electric-summary.json",
+                     manifest["files"][f"{run.name}/material/electric-summary.json"]["sha256"])
+    require(summary["seed"] == manifest["seed"] and tuple(summary["charge_thirds"]) == tuple(CHARGE_THIRDS),
+            "The electric preparation or stock calibration differs")
+    levels = range(len(LOADS))
     stocks = {}
     for site, row in chart.rows.items():
-        possible = [s for s,q in enumerate(CHARGE_THIRDS) if q==row.electric[6] and LOADS[s]==row.material[1]]
-        require(bool(possible), "Settled charge and load have no port representative")
-        stocks[site] = possible[0]
+        initial_load, settled_load, origin, birth_slot = row.material
+        if initial_load == 1:
+            # Identity calibration returns the basis index chosen before the archive's charge read.
+            initial = predict_charge(row.offset, levels, summary["seed"], summary["shot"])
+        else:
+            require(initial_load in (0, 2), "Unknown native input load")
+            initial = VACANT if initial_load == 0 else DOUBLE
+        if origin == 2:
+            require(initial in (VACANT, DOUBLE) and birth_slot in range(3)
+                    and row.electric[6] in (CHARGE_THIRDS[WEAK_UP], CHARGE_THIRDS[WEAK_DOWN]),
+                    "Strict birth lacks a weak charge outcome")
+            settled = WEAK_UP if row.electric[6] == CHARGE_THIRDS[WEAK_UP] else WEAK_DOWN
+        else:
+            require(origin == int(initial_load == 1) and birth_slot == 255, "Inconsistent retained stock origin")
+            settled = initial
+        require((CHARGE_THIRDS[initial], CHARGE_THIRDS[settled]) == row.electric[5:7]
+                and LOADS[settled] == settled_load, "Replayed stock disagrees with archive load or charge")
+        stocks[site] = settled
     return stocks
 
 
@@ -98,7 +123,9 @@ def report():
                 and Fraction(driven["field_contrast_budget"]) < Fraction(1,2),
                 "The drive failed to lower the cost at the same booked endpoints")
         trials.append({"radius":radius, "wait_only":bare, "closed_drives":driven})
+    settled = Counter(stocks_from_archive(chart).values())
     return {"run":"level202-r7904", "manifest_sha256":MANIFEST_SHA256,"camera_sha256":CAMERA_SHA256,
+            "outer_camera_settled_counts_by_port_label": [settled[i] for i in range(len(LOADS))],
             "donor":source.donor, "home":source.home, "training_face_sector_infimum":str(minimum),
             "drive_by_tick":[[[list(face),n] for face,n in sorted(row.items()) if n] for row in schedule],
             "trials":trials}

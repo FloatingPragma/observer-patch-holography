@@ -1,4 +1,5 @@
 import unittest
+from dataclasses import replace
 from fractions import Fraction
 
 import numpy as np
@@ -10,6 +11,27 @@ from model.candidate_laws.reciprocal_seam.openwave.row_22.source_chart import lo
 
 
 class BookedFieldWork(unittest.TestCase):
+    def test_seeded_single_colours_and_strict_weak_births(self):
+        chart = load_chart(24)
+        stocks = native_work.stocks_from_archive(chart)
+        # Native offset-keyed draws with distinct indices behind the same positive charge.
+        # The third vector requires the producer's retry after its first byte is 255.
+        for owner, offset, expected in ((48006004, 1553065051, 1),
+                                        (47957802, 1553016849, 3),
+                                        (48005939, 1553064986, 2)):
+            self.assertEqual(chart.rows[owner].offset, offset)
+            self.assertEqual(chart.rows[owner].electric[5:7], (1, 1))
+            self.assertEqual(stocks[owner], expected)
+        # Adjacent double and vacancy became complementary lower and upper weak singles.
+        self.assertEqual([stocks[p] for p in (47957863, 47957864)], [5, 4])
+        self.assertEqual([chart.rows[p].material for p in (47957863, 47957864)],
+                         [(2, 1, 2, 1), (0, 1, 2, 1)])
+        rows = chart.rows.copy()
+        born = rows[47957864]
+        rows[47957864] = replace(born, electric=(*born.electric[:6], 1, born.electric[7]))
+        with self.assertRaisesRegex(ValueError, "Strict birth"):
+            native_work.stocks_from_archive(replace(chart, rows=rows))
+
     def test_a_pure_circuit_restores_distinct_spectators_and_writes_only_its_rim(self):
         chart = load_chart(4)
         reader = work.WorkReader(chart, 1, chart.primary)
@@ -27,6 +49,13 @@ class BookedFieldWork(unittest.TestCase):
                 self.assertEqual(reader.stocks, initial_stocks)
                 self.assertTrue(all(original==now for original,now in tags.items()))
                 self.assertTrue(all(reader.field.read(*e)-initial[e] == expected.get(e,0) for e in chart.edges))
+
+    def test_instantaneous_route_can_retrace_an_exchange(self):
+        chart = load_chart(4)
+        direct, one_booking = work.replay(chart, [chart.donor, chart.home], [])
+        returned, two_bookings = work.replay(chart, [chart.donor, chart.home, chart.donor], [])
+        self.assertEqual((direct, one_booking), (Fraction(1, 2), 1))
+        self.assertEqual((returned, two_bookings), (0, 2))
 
     def test_magnetic_term_is_needed_by_the_booking_ledger(self):
         chart = load_chart(4)
