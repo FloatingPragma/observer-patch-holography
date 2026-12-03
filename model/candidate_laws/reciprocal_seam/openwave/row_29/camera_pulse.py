@@ -122,8 +122,10 @@ def observe(faces, fields, horizon, thresholds):
             measured = positive._magnetic[face] - parked._magnetic[face]
             require(contrast == measured == parked._magnetic[face] - negative._magnetic[face],
                     "Magnetic reading disagrees with the rim meter or the reverse loop")
+            if not contrast:
+                continue
             row = arrivals[i]
-            if contrast and row[0] is None:
+            if row[0] is None:
                 row[:2] = [tick, str(contrast)]
             for j, threshold in enumerate(thresholds, 2):
                 if row[j] is None and abs(contrast) >= threshold:

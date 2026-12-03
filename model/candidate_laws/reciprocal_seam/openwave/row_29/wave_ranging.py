@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 from copy import deepcopy
 from fractions import Fraction
+from hashlib import sha256
 from itertools import combinations
 import json
 from pathlib import Path
@@ -78,6 +79,29 @@ def gram_verdict(ranges):
     determinant = x*y*z + 2*xy*xz*yz - x*yz**2 - y*xz**2 - z*xy**2
     minors = (x*y - xy**2, x*z - xz**2, y*z - yz**2, determinant)
     return "incompatible" if min(minors) < 0 else "compatible"
+
+
+def completion_verdict(ranges, horizon):
+    """Test complete delays exactly and incomplete delays against triangle upper bounds.
+
+    An undetected baseline has delay strictly above the last observed update
+    in any finite completion. Passing the partial triangle test leaves the
+    four-point Euclidean completion undecided.
+    """
+    exact = gram_verdict(ranges)
+    if exact != "missed":
+        return exact
+    delays = dict(zip(PAIRS, ranges, strict=True))
+    for a, b, c in combinations(range(4), 3):
+        sides = (delays[a, b], delays[a, c], delays[b, c])
+        for i, opposite in enumerate(sides):
+            left, right = sides[(i + 1) % 3], sides[(i + 2) % 3]
+            if left is None or right is None:
+                continue
+            upper_bound = left + right
+            if (opposite is None and upper_bound <= horizon) or (opposite is not None and opposite > upper_bound):
+                return "incompatible"
+    return "undecided"
 
 
 def collinear_holdout(first_five):
@@ -176,9 +200,9 @@ def experiment():
     face_index = {face: i for i, face in enumerate(component)}
     words = magnetic_words(gram)
     examples = (tripods[0], min(t for t in tripods if t[0] == tripods[-1][0]))
-    senders = sorted({i for _, *nodes in examples for i in nodes})
+    senders = sorted({i for _, *nodes in tripods for i in nodes})
     references, paths, parked, fields = charge_launches(camera, edges, faces, senders)
-    native = {(i, j): [] for _, *nodes in examples for i in nodes for j in nodes if i != j}
+    native = {(i, j): [] for _, *nodes in tripods for i in nodes for j in nodes if i != j}
     rim = {j: sides(faces[j]) for j in senders}
     accumulated = dict.fromkeys(native, Fraction(0))
     for tick in range(WAITS + 1):
@@ -189,7 +213,7 @@ def experiment():
             if tick:
                 expected = Fraction(int(words[tick - 1][face_index[j], face_index[i]]), 9**(tick - 1))
                 require(value == expected, "Native charged circuit disagrees with reciprocal magnetic arrival")
-                trace.append(str(value))
+                trace.append(value)
             else:
                 require(value == 0, "A receiving face fired before field release")
         if tick < WAITS:
@@ -200,37 +224,50 @@ def experiment():
                 field.step()
 
     counts = {str(t): Counter() for t in THRESHOLDS}
+    completions = {str(t): Counter() for t in THRESHOLDS}
     holdout = Counter()
     ideal_spectra = Counter()
     records = []
     for distance, *nodes in tripods:
         measurements = []
         for a, b in PAIRS:
-            p, q = (face_index[nodes[v]] for v in (a, b))
-            series = [Fraction(int(w[p, q]), 9**k) for k, w in enumerate(words)]
+            p, q = nodes[a], nodes[b]
+            series = native[p, q]
+            require(series == native[q, p], "Reversed senders disagree on their signed magnetic records")
             measurements.append([arrival(series, t) for t in THRESHOLDS])
         ranges = list(zip(*measurements, strict=True))
         for t, values in zip(THRESHOLDS, ranges, strict=True):
             counts[str(t)][gram_verdict(values)] += 1
+            completions[str(t)][completion_verdict(values, WAITS)] += 1
         ideal = ranges[0]
         ideal_spectra[ideal] += 1
         predicted = collinear_holdout(ideal[:5])
         holdout[str(predicted), ideal[5]**2] += 1
         records.append({"center_depth": distance, "faces": nodes, "first_ticks_by_floor": ranges})
+    # The full receipt hashes sorted [sender, receiver, eight rational strings]
+    # triples as compact UTF-8 JSON. Keep the two endpoint examples in full.
+    histories = [[i, j, list(map(str, series))] for (i, j), series in sorted(native.items())]
+    history_digest = sha256(json.dumps(histories, separators=(",", ":")).encode("utf-8")).hexdigest()
+    example_senders = {i for _, *nodes in examples for i in nodes}
+    example_pairs = {(i, j) for _, *nodes in examples for i in nodes for j in nodes if i != j}
     return {"camera_sha256": APERTURE_SHA256, "source_face": origin, "component_faces": len(component),
             "free_ticks": WAITS, "absolute_magnetic_floors": list(map(str, THRESHOLDS)),
             "magnetic_unit": "sharp magnetic word with electric launch in thirds of e",
             "baseline_order": ["OA", "OB", "OC", "AB", "AC", "BC"],
             "tripods": records, "euclidean_gram_counts": counts,
+            "euclidean_completion_counts": completions,
             "ideal_six_range_error": [{"ordered_ranges": list(r), "tripods": n, **euclidean_resolution(r)}
                                       for r, n in sorted(ideal_spectra.items())],
             "ideal_BC_holdout": [{"predicted_squared": pred, "measured_squared": actual, "tripods": number}
                                  for (pred, actual), number in sorted(holdout.items())],
             "native_bookings": {"birth": list(SOURCE), "positive_third_references": references,
-                                "approach_by_face": {str(i): p for i, p in paths.items()},
+                                "distinct_senders": len(senders), "directed_histories": len(histories),
+                                "all_directed_histories_sha256": history_digest,
+                                "example_tripods": [nodes for _, *nodes in examples],
+                                "approach_by_face": {str(i): paths[i] for i in sorted(example_senders)},
                                 "parked_subtracted_magnetic_words": [
                                     {"sender": i, "receiver": j, "free_ticks_1_to_8": series}
-                                    for (i, j), series in sorted(native.items())]}}
+                                    for i, j, series in histories if (i, j) in example_pairs]}}
 
 
 if __name__ == "__main__":

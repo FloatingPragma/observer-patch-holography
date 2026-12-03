@@ -29,6 +29,23 @@ class WaveObservabilityTest(unittest.TestCase):
                 self.assertEqual(matrix.rank(), receipt["rank"])
                 self.assertEqual(matrix[:receipt["sufficient_steps"], :].rank(), matrix.rank())
 
+    def test_reference_windows_against_rational_electric_and_magnetic_evolution(self):
+        gram = np.array([[4, -1, 0], [-1, 4, -1], [0, -1, 4]])
+        h, k = Rational(1, 3), Matrix(gram)
+        transfer = (eye(3) - h**2 * k).row_join(h * eye(3)).col_join((-h * k).row_join(eye(3)))
+        # This instrument reads the electric word directly, including at the launch.
+        for sensors in ([0], [0, 2]):
+            first = study.reference_windows(gram, sensors)
+            rows = eye(6)[sensors, :]
+            observed = zeros(0, 6)
+            for _ in range(6):
+                observed = observed.col_join(rows)
+                rows = rows * transfer
+            for name, matrix in (("zero_initial_magnetic", observed[:, :3]), ("arbitrary_free_phase", observed)):
+                tick = first[name]
+                self.assertLess(matrix[:tick * len(sensors), :].rank(), matrix.cols)
+                self.assertEqual(matrix[:(tick + 1) * len(sensors), :].rank(), matrix.cols)
+
     def test_sharp_blind_fields_on_native_signed_seams(self):
         _, edges, faces, source = study.load_chart()
         ids, gram = study.component_gram(faces, source)
@@ -65,6 +82,10 @@ class WaveObservabilityTest(unittest.TestCase):
             samples.append([int(current[0] * 9**(tick - 1))])
             previous, current = current, (2 * eye(3) - k / 9) * current - previous
         self.assertEqual(study.decode_weights(gram, [0], samples), weights)
+        initial = [3 * weights[0]]
+        self.assertEqual(study.decode_weights(gram, [0], samples[:2], initial), weights)
+        with self.assertRaisesRegex(ValueError, "initial seam"):
+            study.decode_weights(gram, [0], samples[:2], [initial[0] + study.PRIME])
         with self.assertRaisesRegex(ValueError, "Too few"):
             study.decode_weights(gram, [0], samples[:2])
         for offset in (1, study.PRIME):
@@ -80,6 +101,21 @@ class WaveObservabilityTest(unittest.TestCase):
         decode = evidence["sharp_field_decoding"]
         self.assertEqual(decode["recovered_weights_in_component_order"][:3], [-5003, 0, 5003])
         self.assertEqual(len(decode["training_readings"]), 35)
+        t0 = decode["initial_seam_comparison"]
+        self.assertEqual(t0["known_reference_decoding_updates"], 34)
+        self.assertEqual(t0["stationary_offset_rank"], 3)
+        self.assertEqual(t0["parked"], [3, -6, 9])
+        indices = [evidence["component_faces"].index(i) for i in study.RECEIVERS]
+        self.assertEqual([a - b for a, b in zip(t0["launched"], t0["parked"], strict=True)],
+                         [3 * decode["recovered_weights_in_component_order"][i] for i in indices])
+        self.assertEqual(evidence["known_reference_updates_with_launch_read"],
+                         {"zero_initial_magnetic": 34, "arbitrary_free_phase": 69})
+        shorter = evidence["known_reference_shorter_windows"]
+        self.assertEqual(shorter["zero_initial_magnetic"], {
+            "updates": 33, "scalar_readings_including_launch": 102, "unknowns": 103})
+        self.assertEqual(shorter["arbitrary_free_phase"], {
+            "updates": 68, "zero_midpoint_step": 34, "earlier_scalar_readings": 102,
+            "unknowns_at_preceding_step": 103})
         self.assertEqual(decode["held_seams"], 440)
         self.assertEqual([(r["step"], r["nonzero"]) for r in decode["held"]], [(s, 440) for s in range(36, 41)])
         for key, values in [

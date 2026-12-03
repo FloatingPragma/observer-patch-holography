@@ -2013,6 +2013,20 @@
       "incompatible": 18
     }
   },
+  "euclidean_completion_counts": {
+    "0": {
+      "incompatible": 46
+    },
+    "1/9": {
+      "incompatible": 46
+    },
+    "1/3": {
+      "incompatible": 46
+    },
+    "1": {
+      "incompatible": 46
+    }
+  },
   "ideal_six_range_error": [
     {
       "ordered_ranges": [
@@ -2043,9 +2057,26 @@
       1557806151
     ],
     "positive_third_references": [
-      1557806192,
-      1557806145,
-      1557806168
+      1557806195,
+      1557806904,
+      1557806156
+    ],
+    "distinct_senders": 78,
+    "directed_histories": 436,
+    "all_directed_histories_sha256": "6999cb26158daa29912cd1ee6943b7bbb04eb42762bb16b287aadc9bfe43d164",
+    "example_tripods": [
+      [
+        143,
+        67,
+        140,
+        142
+      ],
+      [
+        45,
+        19,
+        44,
+        46
+      ]
     ],
     "approach_by_face": {
       "19": [

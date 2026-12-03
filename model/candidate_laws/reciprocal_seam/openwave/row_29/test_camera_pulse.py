@@ -28,10 +28,10 @@ class CameraPulseTest(unittest.TestCase):
             fields = [ElectricField(incidence, {e: sign * v for e, v in current.items()}, faces=faces)
                       for sign in (0, 1, -1)]
             expected = study.first_front(faces, 0)
-            rows = study.observe(faces, fields, 3, (Fraction(1, 9),))
+            rows = study.observe(faces, fields, 3, (Fraction(0), Fraction(1, 9)))
             self.assertEqual(expected, {0: (1, -3), 1: (1, 1), 2: (2, Fraction(orientation, 9))})
-            self.assertEqual(rows, [[1, "-3", 1], [1, "1", 1], [2, str(Fraction(orientation, 9)), 2],
-                                    [None, None, None]])
+            self.assertEqual(rows, [[1, "-3", 1, 1], [1, "1", 1, 1],
+                                    [2, str(Fraction(orientation, 9)), 2, 2], [None, None, None, None]])
 
     def test_zero_archive_branch_cannot_launch_the_charged_loop(self):
         camera, edges, faces, launch = study.load_chart()

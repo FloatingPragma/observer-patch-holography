@@ -2,6 +2,7 @@
 
 import argparse
 from collections import defaultdict
+from fractions import Fraction
 from hashlib import sha256
 import json
 from math import gcd
@@ -21,6 +22,16 @@ from .finite_pulse import STEP, sides
 OUT = Path(__file__).with_name("wave-observability.json")
 RECEIVERS = (19, 30, 86)
 PRIME = 10007
+# Three enclosed ten-seam routes on the enrolled camera. Their stationary parts
+# give independent changes of reference at the three private receiver seams.
+REFERENCE_LOOPS = (
+    (1557806868, 1557806871, 1557806869, 1557806902, 1557806903, 1557806900,
+     1557806888, 1557807076, 1557807096, 1557807048),
+    (1557804391, 1557804389, 1557804410, 1557804413, 1557804415, 1557804414,
+     1557804409, 1557804411, 1557804408, 1557804388),
+    (1557806521, 1557806526, 1557806527, 1557806524, 1557806518, 1557806519,
+     1557806517, 1557806525, 1557806522, 1557806523),
+)
 
 
 def component_gram(faces, launch):
@@ -120,6 +131,59 @@ def certify_array(gram, sensor_indices, upper):
     raise ValueError("The modular lower bound did not meet the exact blind-mode upper bound")
 
 
+def reference_windows(gram, sensors):
+    """Keep the known-reference electric readings at wait zero as well as later differences."""
+    n = len(gram)
+    electric = np.eye(n, dtype=np.int64)[list(sensors)]
+    magnetic = np.zeros_like(electric)
+    h = STEP.numerator * pow(STEP.denominator, -1, PRIME) % PRIME
+    launch, general = {}, {}
+    first = {}
+    for tick in range(2 * n):
+        for e, b in zip(electric, magnetic, strict=True):
+            extend_row_basis(launch, e)
+            extend_row_basis(general, np.concatenate((e, b)))
+        for name, pivots, dimension in (("zero_initial_magnetic", launch, n),
+                                        ("arbitrary_free_phase", general, 2 * n)):
+            if len(pivots) == dimension:
+                first.setdefault(name, tick)
+        if len(first) == 2:
+            return first
+        # A row reads e*x_t + b*B_t with active E_t=Cx_t.
+        magnetic = (magnetic + h * electric) % PRIME
+        electric = (electric - h * (magnetic @ gram)) % PRIME
+    raise ValueError("The absolute receiver words do not resolve the entire active field")
+
+
+def stationary_reference(edges, faces, heads):
+    """Construct a source-free static field with independently assignable offsets at all heads."""
+    positions = {e: k for k, e in enumerate(edges)}
+
+    def boundaries(rings):
+        columns = np.zeros((len(edges), len(rings)), dtype=np.int64)
+        for j, ring in enumerate(rings):
+            require(len(set(ring)) == len(ring), "The stationary reference needs simple loops")
+            for a, b in sides(ring):
+                columns[positions[min(a, b), max(a, b)], j] = 1 if a < b else -1
+        return columns
+
+    # Subtract each loop's projection onto the full enrolled face span. Both terms
+    # have zero divergence; the difference is orthogonal to every open face.
+    c, loops = boundaries(faces), boundaries(REFERENCE_LOOPS)
+    gram = DomainMatrix.from_Matrix(Matrix(c.T @ c))
+    solution, denominator = gram.solve_den(DomainMatrix.from_Matrix(Matrix(c.T @ loops)), method="rref")
+    static = int(denominator) * loops.astype(object) - c @ np.array(solution.to_Matrix().tolist(), dtype=object)
+    require(not np.any(c.T @ static), "Reference carries a changing face current")
+    readings = Matrix([list(static[positions[min(a, b), max(a, b)]] * (1 if a < b else -1))
+                       for a, b in heads])
+    require(readings.det() != 0, "The three same-charge stationary offsets are dependent")
+    # Use one known combination with readily distinguishable signed seam readings.
+    mix = readings.inv() * Matrix([3, -6, 9])
+    factors = np.array([Fraction(int(x.p), int(x.q)) for x in mix], dtype=object)
+    values = static @ factors
+    return {edge: v for edge, v in zip(edges, values, strict=True) if v}
+
+
 def orbit_rank(gram, source_index, upper):
     """The one-launch orbit lies in the span of K^j e_source."""
     row = np.eye(len(gram), dtype=np.int64)[source_index]
@@ -141,18 +205,23 @@ def scaled_magnetic(gram, weights, steps):
         previous, current = current, stencil @ current - 81 * previous
 
 
-def decode_weights(gram, sensors, samples):
+def decode_weights(gram, sensors, samples, initial=None):
     """Decode bounded signed loop weights from the actual three local time series only."""
     n = len(gram)
     stencil = 18 * np.eye(n, dtype=np.int64) - gram
     current = -gram[list(sensors), :]
     previous = np.zeros_like(current)
     equations = []
+    if initial is not None:
+        require(len(initial) == len(sensors), "Incomplete reference-subtracted initial seam reading")
+        # At time zero a private seam sees 3*w_i electric thirds relative to the reference.
+        at_zero = 3 * np.eye(n, dtype=np.int64)[list(sensors)]
+        equations.append(np.column_stack((at_zero, [v % PRIME for v in initial])))
     for readings in samples:
         require(len(readings) == len(sensors), "Incomplete simultaneous receiver reading")
         equations.append(np.column_stack((current, [v % PRIME for v in readings])))
         previous, current = current, (current @ stencil - 81 * previous) % PRIME
-    require(len(sensors) * len(samples) >= n, "Too few readings to recover the launch")
+    require(sum(len(block) for block in equations) >= n, "Too few readings to recover the launch")
     system = np.vstack(equations) % PRIME
     for col in range(n):
         positions = np.flatnonzero(system[col:, col])
@@ -164,13 +233,15 @@ def decode_weights(gram, sensors, samples):
         system[col] = normalized
     require(not np.any(system[n:, -1]), "Inconsistent receiver records")
     weights = [(int(x) + PRIME // 2) % PRIME - PRIME // 2 for x in system[:n, -1]]
+    if initial is not None:
+        require([3 * weights[i] for i in sensors] == list(initial), "Bounded weights fail the initial seam words")
     for forecast, observed in zip(scaled_magnetic(gram, weights, len(samples)), samples, strict=True):
         require([int(forecast[i]) for i in sensors] == list(observed),
                 "Bounded weights fail the exact receiver readings")
     return weights
 
 
-def decode_experiment(ids, gram, faces):
+def decode_experiment(ids, gram, faces, edges):
     """Decode a sharp synthesized electric field, then open the held seam histories."""
     sensors = [ids.index(i) for i in RECEIVERS]
     # Source preparation. Each weight adds an oriented whole-unit electric loop.
@@ -181,9 +252,20 @@ def decode_experiment(ids, gram, faces):
     incidence = signed_incidence(selected)
     seams = sorted(incidence)
     initial = {edge: 3 * sum(sign * weights[j] for j, sign in columns) for edge, columns in incidence.items()}
-    field = ElectricField(seams, initial, faces=selected)
-    require(not any(field.divergence().values()), "The test launch must be charge-free")
     heads = [private_seam(faces, i) for i in RECEIVERS]
+    reference = stationary_reference(edges, faces, heads)
+    parked = ElectricField(edges, reference, faces=faces)
+    launched = {e: initial.get(e, 0) + reference.get(e, 0) for e in edges}
+    field = ElectricField(edges, launched, faces=faces)
+    require(not any(parked.divergence().values()), "The stationary reference has unbalanced charge")
+    require(not any(field.divergence().values()), "The test launch must be charge-free")
+    baseline = [parked.read(*e) for e in heads]
+    raw = [field.read(*e) for e in heads]
+    relative = [v - base for v, base in zip(raw, baseline, strict=True)]
+    require(baseline == [3, -6, 9] and all(x.denominator == 1 for x in relative),
+            "The prepared reference does not match the three receiver offsets")
+    parked.step(STEP)
+    require(all(parked.read(*e) == reference.get(e, 0) for e in edges), "The parked reference moved")
     training = []
     for step in range(1, 36):
         prior = [field.read(*seam) for seam in heads]
@@ -194,7 +276,8 @@ def decode_experiment(ids, gram, faces):
         training.append(list(map(int, readings)))
 
     recovered = decode_weights(gram, sensors, training)
-    require(recovered == weights, "The signed launch reconstruction differs from its preparation")
+    referenced = decode_weights(gram, sensors, training[:-1], list(map(int, relative)))
+    require(recovered == referenced == weights, "The signed launch reconstruction differs from its preparation")
     head_edges = {tuple(sorted(h)) for h in heads}
     reserved = [e for e in seams if e not in head_edges]
     # Predict the future electric increments on every reserved seam without opening them.
@@ -211,7 +294,10 @@ def decode_experiment(ids, gram, faces):
         held.append({"step": tick, "nonzero": sum(bool(x) for x in expected),
                      "first_seam_scaled_reading": int(expected[0]),
                      "all_scaled_readings_sha256": sha256(json.dumps(expected, separators=(",", ":")).encode()).hexdigest()})
-    return {"preparation": "sharp zero-divergence E0=3 C w, B0=0; bounded signed integer loop coefficients",
+    return {"preparation": "sharp zero-divergence E0=reference+3 C w, B0=0; bounded signed integer loop coefficients",
+            "initial_seam_comparison": {"reference_loop_routes": [list(r) for r in REFERENCE_LOOPS], "stationary_offset_rank": 3,
+                                        "parked": list(map(int, baseline)), "launched": list(map(int, raw)),
+                                        "known_reference_decoding_updates": len(training) - 1},
             "weight_range": [-(PRIME // 2), PRIME // 2], "receiver_faces": list(RECEIVERS),
             "scaled_reading": "9^(t-1) times the signed seam increment divided by h",
             "training_steps": [1, len(training)], "training_readings": training,
@@ -220,7 +306,7 @@ def decode_experiment(ids, gram, faces):
 
 
 def result():
-    _, _, faces, launch = load_chart()
+    _, edges, faces, launch = load_chart()
     ids, gram = component_gram(faces, launch)
     modes = compact_modes(gram, ids, signed_incidence(faces))
     supports = [{i for i, _ in m["face_amplitudes"]} for m in modes]
@@ -233,17 +319,33 @@ def result():
         arrays.append({"receiver_faces": list(sensors),
                        "oriented_private_seams": [list(private_seam(faces, i)) for i in sensors],
                        "blind_eigenvalues": blind, **bounds})
+    reference = reference_windows(gram, [ids.index(i) for i in RECEIVERS])
+    # This many three-head snapshots leave a nonzero vector in the rational
+    # nullspace. With x_q=0, x_(q+j)=-x_(q-j) by the reversible second-order
+    # recurrence. An arbitrary x_(q-1) determines both sides, including x_0
+    # and x_1, which determine a realizable B_0 since the step is nonzero.
+    # Only the heads at times 0..q-1 constrain the 103 coordinates of x_(q-1).
+    q = (len(ids) - 1) // len(RECEIVERS)
+    require(reference == {"zero_initial_magnetic": q, "arbitrary_free_phase": 2 * q + 1},
+            "Known-reference sufficient windows differ from the rational lower bounds")
     return {"aperture_sha256": APERTURE_SHA256, "source_face": launch, "component_faces": list(ids),
             "field_step": str(STEP), "rank_certificate_prime": PRIME,
             "observable": "signed electric change on one private seam per receiver, divided by the field step",
             "compact_modes": modes, "arrays": arrays,
+            "known_reference_updates_with_launch_read": reference,
+            "known_reference_shorter_windows": {
+                "zero_initial_magnetic": {"updates": q - 1, "scalar_readings_including_launch": q * len(RECEIVERS),
+                                         "unknowns": len(ids)},
+                "arbitrary_free_phase": {"updates": 2 * q, "zero_midpoint_step": q,
+                                        "earlier_scalar_readings": q * len(RECEIVERS),
+                                        "unknowns_at_preceding_step": len(ids)}},
             "three_receiver_shorter_windows": {
                 "zero_initial_magnetic": {"steps": 34, "scalar_readings": 102, "unknowns": len(ids)},
                 "arbitrary_free_phase": {"steps": 69, "zero_midpoint_step": 35, "earlier_scalar_readings": 102,
                                          "unknowns_at_preceding_step": len(ids)}},
             "named_launch_spatial_orbit_rank": orbit_rank(gram, ids.index(launch),
                                                          len(ids) - sum(launch not in s for s in supports)),
-            "sharp_field_decoding": decode_experiment(ids, gram, faces)}
+            "sharp_field_decoding": decode_experiment(ids, gram, faces, edges)}
 
 
 if __name__ == "__main__":

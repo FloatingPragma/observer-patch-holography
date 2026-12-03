@@ -7,7 +7,6 @@ from pathlib import Path
 
 import numpy as np
 
-from ...electric import ElectricField
 from ..receipts import matches
 from ..row_04.phase_domain import require
 from .camera_pulse import load_chart
@@ -18,6 +17,7 @@ from .wave_ranging import charge_launches
 OUT = Path(__file__).with_name("pulse-identification.json")
 WAITS = (8, 24, 70, 140)
 THRESHOLDS = (Fraction(1, 9), Fraction(1, 3), Fraction(1))
+COMPARISON_ERRORS = (Fraction(1, 1000), Fraction(1, 100), Fraction(1, 20))
 
 
 def forecast(gram, heads, ticks):
@@ -88,6 +88,124 @@ def decode(word, library):
     return best, [i for i, d in enumerate(errors) if d == best]
 
 
+def possible_reports(values, scale, threshold, error):
+    """Bit sets for negative (1), quiet (2) and positive (4) under a bounded input error."""
+    require(threshold > 0 and error >= 0, "Invalid signed comparator calibration")
+    cutoff = threshold.numerator * error.denominator * scale
+    allowance = error.numerator * threshold.denominator * scale
+    middle = values * threshold.denominator * error.denominator
+    low, high = middle - allowance, middle + allowance
+    # Quiet has two open endpoints. The signed reports include their threshold.
+    return ((low <= -cutoff).astype(np.uint8)
+            + 2 * ((low < cutoff) & (high > -cutoff)).astype(np.uint8)
+            + 4 * (high >= cutoff).astype(np.uint8))
+
+
+def worst_pairs(nominal, possible, faults):
+    """Minimum distances for independent analog uncertainty plus ternary substitutions."""
+    count, width = nominal.shape
+    require(count >= 2 and 0 <= faults <= width, "Invalid source count or fault budget")
+    min_box, min_margin = width + 1, width + 1
+    for i, true in enumerate(nominal):
+        # Two uncertain sources need different reports precisely at the coordinates
+        # where their sets of permitted symbols are disjoint.
+        box = ((possible[i] & possible) == 0).sum(axis=1)
+        box[i] = width + 1
+        j = int(box.argmin())
+        if box[j] < min_box:
+            min_box, box_pair = int(box[j]), (i, j)
+        # An adversary minimizes distance to a nominal rival minus distance to truth.
+        # Each differing position favors truth (+1) if forced, the rival (-1) if its
+        # symbol can be reached, or neither (0). A digital substitution flips a +1
+        # to -1 first, then a 0 to -1, whichever gives the larger gain.
+        different = nominal != true
+        forced = (different & (possible[i] == true)).sum(axis=1)
+        rival = (different & ((possible[i] & nominal) != 0)).sum(axis=1)
+        neutral = different.sum(axis=1) - forced - rival
+        flips = np.minimum(faults, forced)
+        margin = forced - rival - 2 * flips - np.minimum(faults - flips, neutral)
+        margin[i] = width + 1
+        j = int(margin.argmin())
+        if margin[j] < min_margin:
+            min_margin, nominal_pair = int(margin[j]), (i, j)
+    return min_box, box_pair, min_margin, nominal_pair
+
+
+def margin_witness(nominal, possible, labels, pair, faults, margin):
+    """Construct allowed input reports and substitutions that attain the nominal margin."""
+    i, j = pair
+    true, rival = nominal[i], nominal[j]
+    allowed = possible[i]
+    reports = true.copy()
+    for k in np.flatnonzero(true != rival):
+        if allowed[k] & rival[k]:
+            reports[k] = rival[k]
+        else:
+            third = 7 ^ int(true[k]) ^ int(rival[k])
+            if allowed[k] & third:
+                reports[k] = third
+    require(np.all(allowed & reports), "Witness exceeds the comparison-error allowance")
+    changed = np.flatnonzero(reports != true)
+    first = np.flatnonzero((true != rival) & (reports == true))
+    then = np.flatnonzero((true != rival) & (reports != true) & (reports != rival))
+    positions = np.concatenate((first, then))[:faults]
+    reports[positions] = rival[positions]
+    distances = (nominal != reports).sum(axis=1)
+    require(distances[j] - distances[i] == margin, "Reported margin cannot be attained")
+    return {"true": labels[i], "rival": labels[j], "analog_changes_from_nominal": changed.tolist(),
+            "substituted_positions": positions.tolist(), "distance_to_true": int(distances[i]),
+            "distance_to_rival": int(distances[j]),
+            "nearest_nominal_sources": [labels[k] for k in np.flatnonzero(distances == distances.min())]}
+
+
+def box_witness(possible, labels, pair, closest):
+    """Construct two allowed source records at the reported minimum set distance."""
+    i, j = pair
+    intersection = possible[i] & possible[j]
+
+    def choose(allowed):
+        # Choose a common symbol wherever possible, then the least allowed bit.
+        chosen = np.where(intersection != 0, intersection, allowed)
+        return chosen & (np.bitwise_not(chosen) + 1)
+
+    left, right = choose(possible[i]), choose(possible[j])
+    different = np.flatnonzero(left != right)
+    require(len(different) == closest, "The smallest set distance is unattained")
+    shared = left.copy()
+    halfway = different[:(closest + 1) // 2]
+    shared[halfway] = right[halfway]
+    costs = ((possible & shared) == 0).sum(axis=1)
+    require((costs[i], costs[j]) == (len(halfway), closest - len(halfway)),
+            "The shared uncertainty-aware record is inconsistent")
+    return {"sources": [labels[i], labels[j]], "substitutions_to_one_common_record": [int(costs[i]), int(costs[j])]}
+
+
+def comparison_error_audit(response_rows, scales, threshold, library, labels, faults):
+    positive = np.concatenate(response_rows, axis=1)
+    values = np.vstack((np.zeros_like(positive[:1]), positive, -positive))
+    scale = np.array(scales, dtype=object)
+    nominal = possible_reports(values, scale, threshold, Fraction(0))
+    for symbols, (p, n) in zip(nominal, library, strict=True):
+        unpacked = [4 if p >> k & 1 else 1 if n >> k & 1 else 2 for k in reversed(range(len(symbols)))]
+        require(np.array_equal(symbols, unpacked), "Comparison calibration differs from nominal decoder")
+    panels = []
+    for error in COMPARISON_ERRORS:
+        possible = possible_reports(values, scale, threshold, error)
+        closest, box_pair, margin, pair = worst_pairs(nominal, possible, faults)
+        panels.append({
+            "absolute_contrast_error": str(error), "sufficient_absolute_error_per_raw_seam_word": str(error / 12),
+            "minimum_disjoint_reports_between_sources": closest,
+            "attaining_uncertainty_aware_comparison": box_witness(possible, labels, box_pair, closest),
+            "uncertainty_aware_correction_radius": (closest - 1) // 2 if closest else None,
+            "worst_nominal_rival_minus_true_distance": margin,
+            "attaining_nominal_comparison": margin_witness(nominal, possible, labels, pair, faults, margin)})
+    return {"threshold": str(threshold),
+            "contrast_error_model": "Independent additive errors on the parked-subtracted readings before thresholding, "
+                                    "in magnetic words. Each reading is three times the signed sum of four seam words.",
+            "uncertainty_aware_distance": "Number of reports outside the candidate's per-coordinate allowed sets.",
+            "digital_substitution_budget": faults, "panels": panels}
+
+
 def copy_disagreements(first, second, count, width):
     """Replace the earliest differing ternary symbols with the corresponding rival reports."""
     remaining = (first[0] ^ second[0]) | (first[1] ^ second[1])
@@ -118,20 +236,24 @@ def native_checks(camera, edges, faces, launch, ids, expected, library, hypothes
     faults = [(i + 1) * width // (radius + 1) for i in range(radius)]
     native_words = {"parked": (0, 0)}
     checks = []
+
+    def seam_changes(field):
+        for _ in range(held_ticks):
+            previous = [field.read(*seam) for seam in seams]
+            field.step(Fraction(1, 3))
+            yield [field.read(*seam) - e for seam, e in zip(seams, previous, strict=True)]
+
     for sign in (-1, 1):
         prefix = "+" if sign > 0 else "-"
         references, _, parked, arms = charge_launches(camera, edges, faces, ids, orientation=sign)
+        idle = list(seam_changes(parked))
+        nonzero_idle = sum(v != 0 for row in idle for v in row)
+        require(nonzero_idle > 0, "Parked reference never varies at the enrolled receivers")
         closest_faces = [i for i in ids if prefix + str(i) in pair and i not in choices]
         for sender in (*choices, *closest_faces):
-            # The updates are linear in the two field words. On a matched pair the
-            # entire difference evolves under the same native step after release.
-            difference = {e: arms[sender].read(*e) - parked.read(*e) for e in edges}
-            probe = ElectricField(edges, difference, faces=faces)
             word = (0, 0)
-            for n in range(held_ticks):
-                old = [probe.read(*e) for e in seams]
-                probe.step(Fraction(1, 3))
-                read = [3 * (probe.read(*e) - v) for e, v in zip(seams, old, strict=True)]
+            for n, (sent, blank) in enumerate(zip(seam_changes(arms[sender]), idle, strict=True)):
+                read = [3 * (x - b) for x, b in zip(sent, blank, strict=True)]
                 if sender in expected:
                     target = [sign * v for v in expected[sender][n]]
                     require(read == target, f"Native receiver differs on circuit {sender} at step {n+1}")
@@ -162,6 +284,7 @@ def native_checks(camera, edges, faces, launch, ids, expected, library, hypothes
     require(best == halfway == distance(midpoint, second) and set(pair) <= {hypotheses[j] for j in ties},
             "Midway reports do not realize the predicted ambiguity")
     return {"reference_stations": references, "native_signed_launches": 2 * len(ids),
+            "nonzero_parked_seam_changes": nonzero_idle,
             "withheld_updates": held_ticks, "faulty_report_indices_from_zero": faults, "decoded_trials": checks,
             "midway_ambiguity": {"native_pair": pair, "changed_indices_from_first_from_zero": changed,
                                  "report_order": "chronological, in the listed receiver order within each wait",
@@ -178,7 +301,10 @@ def result():
     words = {t: (zeros.copy(), zeros.copy()) for t in THRESHOLDS}
     expected = {i: [] for i in (launch, ids[0], ids[-1])}
     panels = []
+    response_rows, scales = [], []
     for tick, (response, scale) in enumerate(forecast(gram, heads, max(WAITS)), 1):
+        response_rows.append(response.T)
+        scales.extend([scale] * len(heads))
         for i, trace in expected.items():
             trace.append([Fraction(v, scale) for v in response[:, ids.index(i)]])
         for t in THRESHOLDS:
@@ -198,6 +324,8 @@ def result():
                    "in magnetic words with electric inputs in thirds of e. "
                    "Report positive or negative at and beyond threshold, otherwise quiet.",
         "candidate_launches": len(hypotheses), "panels": panels,
+        "bounded_comparison_errors": comparison_error_audit(
+            response_rows, scales, THRESHOLDS[0], library, hypotheses, final_panel["guaranteed_correctable_reports"]),
         "native_launches_and_held_decoding": native_checks(camera, edges, faces, launch, ids, expected,
                                                            library, hypotheses, final_panel),
     }
@@ -210,6 +338,6 @@ if __name__ == "__main__":
     report = result()
     if args.verify:
         require(matches(OUT, report), "Different finite local pulse records")
-        print("Verified signed launches, eight-report correction and the nine-report ambiguity.")
+        print("Verified signed launches, comparison-error bounds, eight-report correction and the nine-report ambiguity.")
     else:
         print(json.dumps(report, indent=2))

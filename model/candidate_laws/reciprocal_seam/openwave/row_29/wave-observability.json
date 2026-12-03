@@ -303,6 +303,23 @@
       }
     }
   ],
+  "known_reference_updates_with_launch_read": {
+    "zero_initial_magnetic": 34,
+    "arbitrary_free_phase": 69
+  },
+  "known_reference_shorter_windows": {
+    "zero_initial_magnetic": {
+      "updates": 33,
+      "scalar_readings_including_launch": 102,
+      "unknowns": 103
+    },
+    "arbitrary_free_phase": {
+      "updates": 68,
+      "zero_midpoint_step": 34,
+      "earlier_scalar_readings": 102,
+      "unknowns_at_preceding_step": 103
+    }
+  },
   "three_receiver_shorter_windows": {
     "zero_initial_magnetic": {
       "steps": 34,
@@ -318,7 +335,59 @@
   },
   "named_launch_spatial_orbit_rank": 100,
   "sharp_field_decoding": {
-    "preparation": "sharp zero-divergence E0=3 C w, B0=0; bounded signed integer loop coefficients",
+    "preparation": "sharp zero-divergence E0=reference+3 C w, B0=0; bounded signed integer loop coefficients",
+    "initial_seam_comparison": {
+      "reference_loop_routes": [
+        [
+          1557806868,
+          1557806871,
+          1557806869,
+          1557806902,
+          1557806903,
+          1557806900,
+          1557806888,
+          1557807076,
+          1557807096,
+          1557807048
+        ],
+        [
+          1557804391,
+          1557804389,
+          1557804410,
+          1557804413,
+          1557804415,
+          1557804414,
+          1557804409,
+          1557804411,
+          1557804408,
+          1557804388
+        ],
+        [
+          1557806521,
+          1557806526,
+          1557806527,
+          1557806524,
+          1557806518,
+          1557806519,
+          1557806517,
+          1557806525,
+          1557806522,
+          1557806523
+        ]
+      ],
+      "stationary_offset_rank": 3,
+      "parked": [
+        3,
+        -6,
+        9
+      ],
+      "launched": [
+        4053,
+        -2046,
+        6576
+      ],
+      "known_reference_decoding_updates": 34
+    },
     "weight_range": [
       -5003,
       5003

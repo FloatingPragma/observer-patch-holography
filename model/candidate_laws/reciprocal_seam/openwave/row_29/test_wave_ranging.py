@@ -29,6 +29,17 @@ class WaveRangingTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             study.collinear_holdout((1, 1, 1, 1, 1))
 
+    def test_partial_delays_keep_the_censoring_inequality_strict(self):
+        # Two four-tick legs allow at most eight ticks for the unread side.
+        self.assertEqual(study.completion_verdict((4, 4, 4, 4, 4, None), 8), "incompatible")
+        # With six-tick legs a nine-tick final reading supplies an actual completion.
+        incomplete = (6, 6, 6, 6, 6, None)
+        self.assertEqual(study.completion_verdict(incomplete, 8), "undecided")
+        self.assertEqual(study.completion_verdict((*incomplete[:5], 9), 9), "compatible")
+        self.assertEqual(study.completion_verdict((None,) * 6, 8), "undecided")
+        # A detected three-tick side exceeds the sum of its measured one-tick legs.
+        self.assertEqual(study.completion_verdict((1, 1, None, 3, None, None), 8), "incompatible")
+
     def test_signed_remote_material_sender(self):
         camera, edges, faces, _ = study.load_chart()
         positive = study.charge_launches(camera, edges, faces, [45])
@@ -64,8 +75,23 @@ class WaveRangingTest(unittest.TestCase):
         self.assertEqual(result["ideal_BC_holdout"], [{"predicted_squared": "0", "measured_squared": 4,
                                                       "tripods": 46}])
         self.assertEqual(result["euclidean_gram_counts"]["1"], {"incompatible": 18, "missed": 28})
+        self.assertEqual(result["euclidean_completion_counts"],
+                         {floor: {"incompatible": 46} for floor in result["absolute_magnetic_floors"]})
+        faint = [row["first_ticks_by_floor"][-1] for row in result["tripods"]]
+        censored = [ranges for ranges in faint if None in ranges]
+        self.assertEqual(len(censored), 28)
+        self.assertEqual(sum(ranges.count(None) for ranges in censored), 41)
+        for ranges in censored:
+            self.assertEqual(ranges[:3], (1, 1, 1))
+            for (a, b), distance in zip(study.PAIRS[3:], ranges[3:], strict=True):
+                if distance is None:
+                    self.assertLessEqual(ranges[a - 1] + ranges[b - 1], result["free_ticks"])
         self.assertEqual(result["tripods"][0]["first_ticks_by_floor"][2], (1, 1, 1, 5, 5, 5))
-        records = result["native_bookings"]["parked_subtracted_magnetic_words"]
+        native = result["native_bookings"]
+        self.assertEqual((native["distinct_senders"], native["directed_histories"]), (78, 436))
+        self.assertEqual(native["all_directed_histories_sha256"],
+                         "6999cb26158daa29912cd1ee6943b7bbb04eb42762bb16b287aadc9bfe43d164")
+        records = native["parked_subtracted_magnetic_words"]
         direct = {(row["sender"], row["receiver"]): row["free_ticks_1_to_8"] for row in records}
         self.assertEqual(len(direct), 24)
         for (i, j), values in direct.items():

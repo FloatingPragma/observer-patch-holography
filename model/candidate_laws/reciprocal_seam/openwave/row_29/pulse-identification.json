@@ -1141,6 +1141,155 @@
       ]
     }
   ],
+  "bounded_comparison_errors": {
+    "threshold": "1/9",
+    "contrast_error_model": "Independent additive errors on the parked-subtracted readings before thresholding, in magnetic words. Each reading is three times the signed sum of four seam words.",
+    "uncertainty_aware_distance": "Number of reports outside the candidate's per-coordinate allowed sets.",
+    "digital_substitution_budget": 8,
+    "panels": [
+      {
+        "absolute_contrast_error": "1/1000",
+        "sufficient_absolute_error_per_raw_seam_word": "1/12000",
+        "minimum_disjoint_reports_between_sources": 18,
+        "attaining_uncertainty_aware_comparison": {
+          "sources": [
+            "+92",
+            "+94"
+          ],
+          "substitutions_to_one_common_record": [
+            9,
+            9
+          ]
+        },
+        "uncertainty_aware_correction_radius": 8,
+        "worst_nominal_rival_minus_true_distance": 2,
+        "attaining_nominal_comparison": {
+          "true": "+92",
+          "rival": "+94",
+          "analog_changes_from_nominal": [],
+          "substituted_positions": [
+            53,
+            74,
+            104,
+            113,
+            140,
+            206,
+            227,
+            236
+          ],
+          "distance_to_true": 8,
+          "distance_to_rival": 10,
+          "nearest_nominal_sources": [
+            "+92"
+          ]
+        }
+      },
+      {
+        "absolute_contrast_error": "1/100",
+        "sufficient_absolute_error_per_raw_seam_word": "1/1200",
+        "minimum_disjoint_reports_between_sources": 17,
+        "attaining_uncertainty_aware_comparison": {
+          "sources": [
+            "+92",
+            "+94"
+          ],
+          "substitutions_to_one_common_record": [
+            9,
+            8
+          ]
+        },
+        "uncertainty_aware_correction_radius": 8,
+        "worst_nominal_rival_minus_true_distance": -1,
+        "attaining_nominal_comparison": {
+          "true": "+94",
+          "rival": "+92",
+          "analog_changes_from_nominal": [
+            236,
+            374
+          ],
+          "substituted_positions": [
+            53,
+            74,
+            104,
+            113,
+            140,
+            206,
+            227,
+            311
+          ],
+          "distance_to_true": 10,
+          "distance_to_rival": 9,
+          "nearest_nominal_sources": [
+            "+92"
+          ]
+        }
+      },
+      {
+        "absolute_contrast_error": "1/20",
+        "sufficient_absolute_error_per_raw_seam_word": "1/240",
+        "minimum_disjoint_reports_between_sources": 10,
+        "attaining_uncertainty_aware_comparison": {
+          "sources": [
+            "+10",
+            "-14"
+          ],
+          "substitutions_to_one_common_record": [
+            5,
+            5
+          ]
+        },
+        "uncertainty_aware_correction_radius": 4,
+        "worst_nominal_rival_minus_true_distance": -20,
+        "attaining_nominal_comparison": {
+          "true": "+14",
+          "rival": "-10",
+          "analog_changes_from_nominal": [
+            127,
+            130,
+            136,
+            139,
+            145,
+            151,
+            160,
+            163,
+            199,
+            204,
+            207,
+            211,
+            216,
+            219,
+            225,
+            235,
+            256,
+            270,
+            289,
+            303,
+            351,
+            355,
+            367,
+            400,
+            401,
+            413
+          ],
+          "substituted_positions": [
+            118,
+            121,
+            133,
+            148,
+            175,
+            223,
+            232,
+            244
+          ],
+          "distance_to_true": 34,
+          "distance_to_rival": 14,
+          "nearest_nominal_sources": [
+            "-10"
+          ]
+        }
+      }
+    ]
+  },
   "native_launches_and_held_decoding": {
     "reference_stations": [
       1557806195,
@@ -1148,6 +1297,7 @@
       1557806193
     ],
     "native_signed_launches": 206,
+    "nonzero_parked_seam_changes": 394,
     "withheld_updates": 140,
     "faulty_report_indices_from_zero": [
       46,

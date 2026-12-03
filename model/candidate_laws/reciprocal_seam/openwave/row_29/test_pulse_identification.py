@@ -57,3 +57,36 @@ class PulseIdentificationTest(unittest.TestCase):
         alias = study.separation([(0, 0), (0, 0)], ["parked", "below floor"], 0)
         self.assertEqual(alias["global_minimum_distance"], 0)
         self.assertIsNone(alias["guaranteed_correctable_reports"])
+
+    def test_allowed_analog_symbols_at_threshold_equalities(self):
+        # Threshold one, allowance one third. The negative and positive reports
+        # include equality, whereas the quiet report excludes both endpoints.
+        values = np.array([-4, -3, -2, 0, 2, 3, 4], dtype=object)
+        sets = study.possible_reports(values, 3, Fraction(1), Fraction(1, 3))
+        self.assertEqual(list(sets), [1, 3, 3, 2, 6, 6, 4])
+        exact = study.possible_reports(values, 3, Fraction(1), Fraction(0))
+        self.assertEqual(list(exact), [1, 1, 2, 2, 2, 4, 4])
+
+    def test_combined_analog_and_report_errors_against_exhaustive_decoder(self):
+        nominal = np.array([[1, 4, 2], [4, 2, 2], [4, 1, 1]], dtype=np.uint8)
+        allowed = np.array([[1, 6, 2], [6, 6, 2], [4, 1, 3]], dtype=np.uint8)
+        words = [np.array(w) for w in product((1, 2, 4), repeat=3)]
+        admitted = [[w for w in words if np.all(a & w)] for a in allowed]
+        labels = ["a", "b", "c"]
+        for faults in range(3):
+            gaps, distances = [], []
+            for i, starts in enumerate(admitted):
+                for j, rivals in enumerate(admitted):
+                    if i == j:
+                        continue
+                    distances.extend(np.count_nonzero(a != b) for a in starts for b in rivals)
+                    for start in starts:
+                        for w in words:
+                            if np.count_nonzero(start != w) <= faults:
+                                gaps.append(np.count_nonzero(w != nominal[j]) - np.count_nonzero(w != nominal[i]))
+            d, pair, margin, directed = study.worst_pairs(nominal, allowed, faults)
+            self.assertEqual((d, margin), (min(distances), min(gaps)))
+            middle = study.box_witness(allowed, labels, pair, d)
+            self.assertEqual(sum(middle["substitutions_to_one_common_record"]), d)
+            witness = study.margin_witness(nominal, allowed, labels, directed, faults, margin)
+            self.assertEqual(witness["distance_to_rival"] - witness["distance_to_true"], margin)
