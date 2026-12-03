@@ -57,3 +57,13 @@ for experiment in persistence_source persistence_proof persistence_apparatus rec
   python -B -O -W error -m "$row.$experiment" --verify
 done
 ```
+
+The independent test enumerates hexagons by matching paths at opposite corners and directly steps the native field on all 86 apertures. It checks every distinguishing register and its first tick through five ticks beyond the last predicted arrival. To verify the deposits against the public archive, pass the path to a Large Defect Collider checkout in place of the sibling path below.
+
+```sh
+python -B -m unittest "$row.test_recovery_aperture"
+pkg=model/candidate_laws/reciprocal_seam/openwave/row_04
+node "$pkg/phase_aperture.mjs" ../large-defect-collider --verify
+node "$pkg/phase_aperture.mjs" ../large-defect-collider --verify --halo
+node "$pkg/catalogue_phase.mjs" ../large-defect-collider --verify
+```

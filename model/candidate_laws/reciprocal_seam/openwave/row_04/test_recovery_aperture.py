@@ -1,7 +1,44 @@
+from hashlib import sha256
+import json
 import unittest
 
 from model.candidate_laws.reciprocal_seam.electric import ElectricField
+from model.candidate_laws.reciprocal_seam.openwave.row_04.catalogue_phase import INPUTS
+from model.candidate_laws.reciprocal_seam.openwave.row_04.local_visibility import camera_records
+from model.candidate_laws.reciprocal_seam.openwave.row_04.phase_domain import HERE
 from model.candidate_laws.reciprocal_seam.openwave.row_04.recovery_aperture import RegisterChart
+from model.candidate_laws.reciprocal_seam.openwave.row_04.test_phase_domain import camera_hexagons
+
+
+class ArchiveFirstDifferences(unittest.TestCase):
+    def check_chart(self, camera, specimens):
+        edges = [(a, b) for a, b, rank, *_ in camera["gateways"] if rank is not None]
+        faces = camera_hexagons(edges)
+        for specimen in specimens:
+            path = specimen["path"]
+            with self.subTest(path=path, radius=camera["radius"]):
+                initial = dict.fromkeys(zip(path, path[1:]), 3)
+                field = ElectricField(edges, initial, faces=faces)
+                links, magnetic = {}, {}
+                for tick in range(specimen["last_first_difference"] + 6):
+                    for edge in edges:
+                        if field.read(*edge):
+                            links.setdefault(edge, tick)
+                    for face in faces:
+                        if field._magnetic[face]:
+                            magnetic.setdefault(face, tick)
+                    field.step()
+                words = [[*key, t] for key, t in sorted(links.items())]
+                words.extend([*key, t] for key, t in sorted(magnetic.items()))
+                digest = sha256(json.dumps(words, separators=(",", ":")).encode("ascii")).hexdigest()
+                self.assertEqual(digest, specimen["registers_and_first_ticks_sha256"])
+
+    def test_native_updates_at_every_archived_detector(self):
+        receipt = json.loads((HERE / "recovery-aperture.json").read_bytes())
+        for chamber in receipt["chambers"]:
+            self.check_chart(camera_records(halo=chamber["radius"] == 26), chamber["births"])
+        for item, camera in zip(receipt["catalogue"], json.loads(INPUTS.read_bytes()), strict=True):
+            self.check_chart(camera, [item["ordinary"], item["booked"]])
 
 
 class RegisterSupport(unittest.TestCase):
