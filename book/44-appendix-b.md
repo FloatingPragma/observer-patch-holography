@@ -34,6 +34,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Chirality.** Handedness. A pattern with a heading and a spin either turns the way a right-handed screw advances or turns the other way; a mirror swaps the two cases, and the world treats them differently.
 
+**Clock hand.** The clock each simulated cell carries: two of its modes turning against each other, read by counting arrivals at one port. The cell's shape fixes the rate at \((5-\sqrt5)/2\) radians per unit of exposure, and a calibration taken on one simulated sphere predicts the clicks on another.
+
 **Collar.** The thin band of patches wrapped around a region's edge, with the region inside it and everything else beyond. When a collar screens, the inside can be rebuilt from the collar alone, and whatever the outside learns about the inside crosses that band.
 
 **Commensurability.** Whether two observers' readings answer each other at all. The rule saying which of your readings answers which of mine sits on the seam between us.
@@ -96,6 +98,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Frustration.** A loop of constraints that no assignment satisfies, however long you wait. Three coins in three rooms, each pair recording that it differs, is the smallest one, and a triangular magnet is the same arrangement in a material.
 
+**Gateway.** One of the three links joining a cell of the simulated screen to the cells beside it. Material crosses a gateway only after both ends have agreed to use it, and a journal's version counts how many gateways a reading crossed.
+
 **Gauge.** A symmetry whose convention is picked afresh at every place rather than once for the world. Twelve observers each choosing for themselves make twelve of them, and what settles between them is the relation rather than the values.
 
 **Generation.** One complete list of matter states, fifteen of them, ten from picking two slots out of five and five from picking four. The world runs three copies and no more. Fewer than three leaves matter and antimatter with no physical difference between them, more than five and three eighths costs the strong force its weakening at short range, and the cheapest band of the carrier able to carry a face's threefold turn has exactly three directions, one per family.
@@ -124,13 +128,15 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Invariant.** Whatever a given change of description leaves the same. Naming it comes first and the symmetry second: a rotation preserves length, and without length there is nothing for the rotation to be a symmetry of.
 
+**Journal.** What a simulated observer keeps of the readings that reach it. Version 0 holds its own reading, and each later version copies every reading its neighbors' previous versions held and it lacked, with the supplier noted. At version r it holds the readings of exactly the cells within r gateways, and the first comparison that adds nothing seals it.
+
 **Lag record.** A comparison of a field with itself some number of repairs later. Lag records give space its third direction: weighting the longer lags more heavily carries the screen's field inward, the deeper the coordinate the longer the lags, as the exponential of minus the depth times the square root of the screen operator.
 
 **Lagrangian.** A function of configurations and their rates, or a field density, whose action gives equations of motion. It compresses dynamics, and it comes last: every symbol on the Standard Model's line has an account in the structure before the line is written. Different lines can compress the same histories, so the line is a summary and the histories are the evidence.
 
 **Leaky abstraction.** An account that lets you get on with the work while the machinery stays out of sight, good until the machinery does something the account has no words for. Joel Spolsky wrote the rule down in 2002, and the everyday container picture of space and time leaks in at least six places.
 
-**Mass.** A particle's rest energy divided by the square of the speed of light: the excess maintenance its core costs per tick, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\).
+**Mass.** A particle's rest energy divided by the square of the speed of light: the excess maintenance its core costs per tick, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\). Weighing it takes a push that transfers a known momentum, or the cost of making the thing out of a calibrated vacuum.
 
 **Memory law.** The rule for what a continuing observer keeps. Each repair's record enters a small working buffer, older records leave it for an exported archive, and the observer chooses where to look next from what the buffer holds. Archive and buffer together reconstruct the whole history.
 
@@ -140,7 +146,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Momentum.** What a pattern carries as it drifts across the seam network, conserved because the laws do not care where you are. Newton listed it second among his definitions and called it the quantity of motion.
 
-**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighbouring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbours' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed. The observer's clock is a separate instrument: the turning phase of two of its cell's own modes, read from arrivals at one port.
+**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighboring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed. The observer's clock is a separate instrument: the turning phase of two of its cell's own modes, read from arrivals at one port.
 
 **Natural selection.** Variation, heredity and differential persistence running together. The list closes at three, and nothing on it decides anything. At the bottom it runs on patterns under one static rule: what persists under repair is physics, from conserved totals to stable defects. Self-repairing patterns built from those persist and copy, and the same arithmetic runs on them.
 

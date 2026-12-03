@@ -1,217 +1,488 @@
 % The excitations of the reciprocal seam law, read on the records of its observers.
 % Input by deriving_the_particle_zoo_from_observer_consistency.tex as its own section.
-\section{Excitations read under Reciprocal Seam}
+\section{The excitations of the reciprocal seam law}
 \label{sec:rs-excitations}
 
-The executable model runs Reciprocal Seam on the fixed spherical
-federation of level $L$: $20\cdot4^L$ triangular cells, one native observer in each cell,
-with twelve ports and three gateways; level 202 is the pinned design \cite{ophmodel}.
-This section reads the excitations of the law on the records its observers agree on:
-what a repair forms, how one half travels and is detected, which correlations and charges
-observers read, which searches return no signal, and what one observer's own history
-contains. The specification and its theorems are proved in \cite{ophmodel} and quoted
-here. The archived comparisons and the detector controls name their respective
-preparations and readout domains \cite{rsdata,rsatlas}.
+This section reads the excitations of the executable model on the records its observers
+compare. Each subsection follows one braid. It states the question in observers' terms,
+gives the finite theorem that answers it, reports the measurement on complete simulated
+spheres of levels 1 to 13, where every observer's records are available, and repeats the
+measurement in a simulated region of the level-202 sphere, the sphere on which our
+Universe runs. The specification and its general theorems are proved in \cite{ophmodel};
+every count below is a record of the law's observers in the public archive
+\cite{rsdata,rsatlas} or in the public simulator of the level-202 region
+\cite{rsregion}.
 
-\subsection{What a test of the model is}
-\label{sec:rs-test}
+\subsection{What observers read}
+\label{sec:rs-test}\label{sec:rs-law}
 
 A test of the model compares distributions of admissible observer records with what
-observers in our world record. The state of the simulation does not contain the physical
-Universe or its spacetime. Ports, gateways, cells and the sphere are hardware of the
-computation; they form no physical space, and no test asks that the carrier be a
-three-dimensional lattice. Physical space, time, fields and particles are effective
-descriptions that the observers inside the computation use for the records they agree
-on. A difference between microscopic state encodings is therefore no failure of the
-model, and a resemblance between them is no success.
+observers in our world record. Cells, ports and gateways are hardware of the computation
+and form no physical space; physical space, time, fields and particles are effective
+descriptions of the records the observers agree on, reproduced by a smooth
+$(1+3)$-dimensional field theory on the premises of the flagship and the spacetime paper
+\cite{flagship,ophEinstein}. A difference between microscopic state encodings is therefore
+no failure of the model, and a resemblance between them is no success.
 
-The bridge is proved in the theory. For every finite admissible menu of observer
-readouts, a smooth $(1+3)$-dimensional Lorentzian field theory reproduces the complete
-predictions of the observers within any tolerance, on the premises of the proposition on
-smooth effective field descriptions of the flagship \cite{flagship}; the spacetime paper
-gives the rank-three spatial carrier and the causal and count limits \cite{ophEinstein}.
-The executable model has to supply the premises of those theorems with its own clocks and
-records, and it does not have to rebuild three dimensions inside its state. Observers
-read excitations through ports and gateways. Positions and motion in the effective
-volume require calibrated observations of the same excitation. No common clock is
-assumed. A journal version counts the enrolled
-gateways that a report has crossed, and elapsed time comes from the cell clock that each
-observer reads on its own cell.
-
-\subsection{The law on one observer interface}
-\label{sec:rs-law}
-
-Each cell hosts one echosahedron with twelve primitive ports \cite{ophmicro}. Three of its
-ports are gateways to the neighbouring cells, so the gateway graph is trivalent. Its faces
-are rings of six observers around the vertices of the triangulation, and exactly twelve
-are rings of five, at the twelve vertices of valence five. The law has two parts
+The sphere of level $L$ is tiled by $20\cdot4^L$ triangular cells, and each cell hosts
+one observer, a twelve-port icosahedral register \cite{ophmicro}. Three of its ports are
+gateways to the neighbouring cells; a seam is the link between two facing gateways. The
+gateway graph is trivalent, its faces are rings of six observers, and exactly twelve
+faces, at the vertices of valence five, are rings of five. Every observer is prepared with
+a sharp load: a vacancy (0), a single (1) or a double (2), with probabilities $1/7$, $5/7$
+and $1/7$. A single carries the five-level code of Section~\ref{sec:defect-particle-classes},
+three colour and two weak levels, with a held reference. The law has two parts
 \cite{ophmodel,rslaw}.
 
-\emph{Material repair.} Each observer is prepared with a sharp home load $0$, $1$ or $2$,
-with probabilities $1/7$, $5/7$ and $1/7$. A single load carries the five-level code of
-Section~\ref{sec:defect-particle-classes}, three colour and two weak levels, with a held
-reference. Each endpoint enrolls each gateway with probability $15/16$. Ballots and offers
-are sealed, conflicting services are resolved by a shared ballot priority, and independent
-services have disjoint declared supports. On a blank work seam a coarse guard asks whether
-the absolute load contrast is two. The strict write then sends a double and a vacancy to
-two weak load-one stocks that share a weak singlet and an oriented collar, a signed
-increment on the seam; the quiet branch restores the staged stock. Total load is
-conserved, and each strict write lowers the sum of squared loads by two. The booked
-terminal instrument reserves an original stock, its receiver and the held partner, admits
-at most one sibling proposal in each four-child star, composes the native chart with a
-common port exposure, returns the stock over the same gateway and records the shared
-outcome and every refusal. Its detector table gives the Born weights of the booked
-operation. The common port service has the generators $H_p=P_p-Q_p$, with rank-one
-projectors $P_p$ and $Q_p$ on the colour and weak blocks fixed by the two oriented
-spectral frames of the cell, and the contact angle is $\pi/6$. The cell clock reads the
-relative phase of the uniform mode and the slow triplet at port zero, whose gap is
-$(5-\sqrt5)/2$ in units of the single-load generator.
+\emph{Repair.} Each endpoint enrolls each gateway with probability $15/16$, and a shared
+ballot priority resolves conflicting services. Where a
+double meets a vacancy across a blank seam, the \emph{strict write} sends both to single
+stocks that share a weak singlet, a \emph{weak pair}, and leaves a signed increment, the
+oriented collar, on the seam. Every other contact takes the \emph{quiet branch}, which
+restores the staged stocks. Every write conserves the total load, and each strict write
+lowers the sum of squared loads by two. A \emph{booking} is the reserved terminal
+comparison: it sends an original stock over a gateway to a named receiver, applies a
+common port exposure, returns the stock and records the shared outcome and every refusal.
+The common port service has the twelve generators $H_p=P_p-Q_p$ of
+Section~\ref{sec:finite-supply} at contact angle $\pi/6$. The cell clock reads the relative
+phase of the uniform mode and the slow triplet at port zero, whose gap is $(5-\sqrt5)/2$
+in units of the single-load generator.
 
-\emph{Observer journal.} At version zero an observer stores its own home reading. Version
-$r$ compares its catalogue at version $r-1$ with the catalogues of its enrolled neighbours
-at version $r-1$ and appends each new origin with its value, its supplier and the
-supplier's version. The journal is sealed at the first comparison that adds nothing. At
-version $r$ it holds exactly the origins within $r$ enrolled gateways, observer $i$ makes
-exactly $e_i$ productive updates, its eccentricity in its enrolled component, and every
-maximal accepted schedule gives one complete journal per observer by Theorem~3.9 of the
-consensus paper \cite{ophconsensus}. A journal carries initial sharp readings; no detector
-outcome enters it.
+\emph{Journal.} At version zero an observer stores its own load. Version $r$ compares its
+catalogue with those of its enrolled neighbours at version $r-1$ and appends each new
+origin with its value and supplier; the journal is sealed at the first comparison that
+adds nothing. At version $r$ it holds exactly the origins within $r$ enrolled gateways,
+and every maximal accepted schedule gives one complete journal per observer
+(Theorem~3.9 of the consensus paper \cite{ophconsensus}). A journal carries initial sharp
+readings, and detector outcomes stay with the stations that recorded them. A version counts
+gateways crossed; elapsed time comes from the cell clock each observer reads.
 
 The archive holds complete journals for every observer on levels 1 to 4 (80, 320, 1,280
-and 5,120 observers), the sealed journals of observer 0 on levels 8, 10 and 13, and the
-level-202 slice, whose central observer holds 13,113,716 origins through version 3,000
-(Section~\ref{sec:particle-sphere-size}). On the complete level-13
-sphere of 1,342,177,280 observers, observer 0 holds 1,338,637,098 origins, its own
-included, and seals at version 49,152, the value registered before the run. The
-preparation probabilities, the enrollment probability, the ballot priority, the booked
-instrument with its table, the common port service and the contact angle are declared
-parts of the law.
+and 5,120 observers) and the sealed journal of observer 0 on levels 8, 10 and 13. On the
+complete level-13 sphere of 1,342,177,280 observers, observer 0 holds 1,338,637,098
+origins, its own included, and seals at version 49,152, the value registered before the
+run \cite{rshistory}. Our Universe runs on the level-202 sphere of
+$20\cdot4^{202}\approx8.26\times10^{122}$ cells, whose size is part of premise A1. The
+simulation of a region of that sphere generates its actual wiring around one observer and
+applies the same law to a core of 13,504,501 cells within 3,000 gateway hops and a buffer
+of 96 further rings, 14,382,469 cells in all
+(Figure~\ref{fig:particle-level202}). A boundary audit certifies the core records: the
+first enrolled path to the buffer has 3,001 hops, so the central observer's 13,113,716
+origins through version 3,000 are the same for every exterior completion that preserves
+the core \cite{rsdata,rsregion}. The core is about $1.63\times10^{-116}$ of the screen by
+cell count, and journal versions are no proper-time ticks, so the run fixes no duration
+or cosmic epoch. A separate simulation of 10,003,960 level-202 observers with its own seed
+supplies the material counts that are marked as such.
 
-\subsection{Formation, transport and detection of the weak singlet pair}
+\begin{figure}[!htb]
+\centering
+\input{tex_fragments/figures/FIG_LEVEL202_SLICE.tex}
+\caption{The simulated region of the level-202 sphere. The central observer obtains
+readings along enrolled gateways, one hop per journal version, and the core fixes its
+journal through version 3,000. The illustration is schematic; gateway distance counts
+links and is no proper distance in the reconstructed volume.}
+\label{fig:particle-level202}
+\end{figure}
+
+For these observers a particle is a pattern in their shared records with four
+properties. Observers can find it again after it formed. Its charges read the same on
+calibrated meters at different observers. It is carried: journals copy reports about it,
+and only custody moves the excitation itself. It can be weighed against a vacuum. The
+subsections below take the properties in turn.
+
+\subsection{Formation of the weak pair}
 \label{sec:rs-pair}
 
-A strict write forms an original weak singlet pair, and the booked terminal instrument
-carries one half across a gateway to the original partner or to a third observer. On
-level 13, observer 573051 received the half sent by source 573049. Its corrected weak bit
-and that of the original partner 573054 were opposite on this idle transfer, and the
-receiver's bit selects the lower weak component \cite{rsparticles}. On the complete
-level-13 sphere, 16,390,532 formed stocks reached an enrolled readout. In all 34,516 idle
-equal-axis comparisons the original partners recorded opposite outcomes, orthogonal axes
-gave equal outcomes in 34,654 of 69,490, and the sum of the three Pauli correlations has a
-one-sided 95\% upper bound of $-2.99787$, against $-1$ for any separable pair read by
-calibrated readers. In the 10,003,960-observer level-202 archive, replacing each held
+The strict write leaves the two stocks in the weak singlet. Its reduced state at either
+end is $I_2/2$, so every admitted local unitary leaves each marginal at one half, and
+aligned analyzers at the two ends read opposite outcomes with probability one.
+
+On the complete level-13 sphere, 57,481,380 strict writes occur and 16,390,532 formed
+stocks reach an enrolled readout. In all 34,516 idle equal-axis comparisons the original
+partners recorded opposite outcomes, orthogonal axes gave equal outcomes in 34,654 of
+69,490, and the sum of the three Pauli correlations has a one-sided 95\% upper bound of
+$-2.99787$, against $-1$ for any separable pair read by calibrated readers \cite{rslaw}. A
+booking carries one half to a third observer: observer 573051 received the half sent by
+source 573049, its corrected weak bit was opposite to that of the original partner
+573054, and it selects the lower weak component. Third receivers read the
+chart-corrected $Z$ axis 2,459,943 times on level 13, 1,230,456 lower and 1,229,487 upper
+\cite{rsparticles}. All three axes test the pair: on level 10 third receivers and original
+partners read opposite outcomes on every idle $X/X$, $Y/Y$ and $Z/Z$ comparison (95, 88
+and 89), a summed anticorrelation of at least 2.548 at simultaneous 99\% confidence, where
+a separable pair gives at most one. When two further observers had recorded the incoming
+double and vacancy before the forming contact, all 27 equal-axis comparisons were
+opposite, an outcome a separable pair produces with probability at most
+$1.8\times10^{-5}$ \cite{rsatlas}.
+
+The same comparisons in the 13.5-million-observer level-202 region read 45, 52 and 53
+opposite on the three axes, a summed anticorrelation of at least 2.203, and 17 of 17
+opposite with witnessed precursors (separable probability at most 0.001015). The lower
+component occurred in 12,325 of 24,730 chart-corrected third readings, against 19,027 of
+38,368 on level 10. In the separate 10,003,960-observer simulation, replacing each held
 reading with another participant on the same axis lowers the opposite readings from 252
 of 252 to 126 of 252 \cite{rslaw}.
 
-All three axes test the pair. Third receivers and original partners read opposite
-outcomes on every idle $X/X$, $Y/Y$ and $Z/Z$ comparison: 95, 88 and 89 on level 10, and
-45, 52 and 53 in the level-202 slice. The summed anticorrelation is at least 2.548 and
-2.203 at simultaneous 99\% confidence, and any separable pair gives at most one. When two
-further observers had recorded the incoming double and vacancy before the forming
-contact, all 27 equal-axis comparisons on level 10 and all 17 in the slice were opposite,
-an outcome that any separable pair produces with probability at most $1.8\times10^{-5}$
-and $0.001015$ \cite{rsatlas}.
+Fresh uniform settings reject zero-message local instructions on all four archived panels
+by a likelihood factor above 400, while a reader that inverts its own ballot recovers the
+scheduling seed and reproduces all 270,186 archived outcomes, and in the level-202 region
+all 945 matched pairs of a tilted native analyzer word \cite{rsregion}. The records
+establish nonseparability with trusted readers; a Bell inference against every local
+model needs independently chosen late settings and a timing cut between the readers.
 
-Third receivers read the chart-corrected $Z$ axis in 2,459,943 comparisons on level 13:
-1,230,456 lower and 1,229,487 upper. The lower component occurred in 19,027 of 38,368 such
-readings on level 10 and in 12,325 of 24,730 in the slice \cite{rsparticles}. The singlet
-gives either component probability one half after any admitted local unitary, since its
-reduced density matrix is $I_2/2$.
-
-The correlation tables also decide which local laws can produce them. Zero-message local
-instructions reproduce an orthogonal three-axis correlation table exactly when it is a
-signed permutation, and one classical bit per arm reproduces every table of the law. On
-all four archived panels a test with fresh uniform settings rejects zero-message
-instructions by a likelihood factor above 400 \cite{rslaw}. A reader that inverts its own
-ballot recovers the scheduling seed and reproduces all 270,186 archived outcomes with zero
-messages, and changing only the active axis after scheduling separates this reader from
-the law's own detector. These records establish nonseparability with trusted readers; a
-Bell inference against every local model needs independently chosen late settings and a
-timing cut between the two readers.
-
-\subsection{Stability of the released correlation}
+\subsection{Persistence and blind location}
 \label{sec:rs-stability}
 
-A single load keeps its unit occupancy through every later primary service, since the
-coarse guard fires only on zero against two: the 302 formations on the complete spheres of
-levels 1 to 4 read one unit at all 555 later endpoint reads. The pair correlation survives
-as well, by an exact argument. The strict write leaves the weak singlet on two singly
-occupied stocks. A stock of load one cannot fire the strict guard for any neighbouring
-load, so every later contact takes the quiet branch, whose staging $W$ and undo satisfy
-$W^\dagger W=I$ on the contacted ports, and the singlet factor of the pair passes every
-ordinary service unchanged up to primary release. An
+A single stock cannot fire the strict guard, which asks whether the absolute load contrast
+is two, so every later contact of a formed stock takes the quiet branch. Its staging $W$
+and undo satisfy $W^\dagger W=I$ on the contacted ports. Quiet services therefore restore
+the joint amplitudes, and after any history of quiet services aligned analyzers at the two
+ends read opposite signs with probability one (Lean, \texttt{quiet\_history} and
+\texttt{aligned\_release} in the module \texttt{WeakRelease} \cite{rslaw}). The same
+argument keeps a single stock among vacancies at its home under repeated primary repair.
+Three aligned comparisons identify the singlet itself: with $A_x,A_y,A_z$ the
+opposite-sign effects on the two ports, $P$ the joint weak projector and $S$ the singlet
+projector, $A_x+A_y+A_z=P+2S$, so the opposite-sign probabilities bound the singlet
+probability from below, $F\ge(p_x+p_y+p_z-1)/2$.
+
+On levels 1 to 4 all 555 later endpoint reads of the 302 formations return one unit. An
 unreserved local weak meter, read at every station after the ordinary services and before
-any terminal reservation, recorded opposite signs at the two ends of every formed pair:
-45,696 of 45,696 on levels 1 to 4 with at least one later contact per end and 8,832 of
-8,832 with two, and 42,240 of 42,240 and 8,064 of 8,064 in a radius-64 neighbourhood of
-the level-202 slice. Replacing the two-stock state by the product of its marginals gave
-4,418 of 8,832 and 4,074 of 8,064. For a separable release, 384 opposite readings on
-three fixed axes have probability below $(2/3)^{384}<3\times10^{-68}$ \cite{rsatlas}.
+any booking, recorded opposite signs at the two ends of every formed pair: 45,696 of
+45,696 with at least one later contact per end and 8,832 of 8,832 with two, against 4,418
+of 8,832 for the product of the marginals. Observers can also find the pairs without
+knowing where they formed. On the level-2 sphere observer 0 received the meter signs of
+all 317 stations and compared all 50,086 address pairs. One reading left 4,130 opposite
+pairs; 13 repeats on each of three settings left 20, each a recorded formation at its
+birth seam, including the 9 with further services at both ends, and an
+independent-partner control left none. A separable pair passes this search with
+probability below $50{,}086\,(2/3)^{39}<0.0068$. From its sharp records and the wiring
+alone observer 0 certifies 8 of the 20 \cite{rspairs}.
 
-Observers can find the pairs without knowing where they formed. On the level-2 sphere,
-observer 0 received the signs of 317 stations from an unreserved three-outcome meter and
-searched all 50,086 address pairs on 13 preparations per axis. It located all 20 strict
-formations at their birth seams, with no extra pair, including the 9 with further
-services at both ends; a separable pair passes this search with probability below
-$50{,}086\,(2/3)^{39}<0.0068$. From its sharp records and the wiring alone, the same
-observer certifies 8 of the 20 formations on one original history. A changed quiet rule
-that exchanges the two complete stocks at quiet contacts keeps all 20 correlations and
-leaves 5 of the 20 pairs, and none of those 9, on their birth seams, so the restoring
-quiet branch keeps the pair local \cite{rsatlas}. With
-the booked instrument, the original partner and a third receiver read opposite in 165 of
-165 idle equal-axis appointments on level 10 and in 96 of 96 in the slice after further
-contacts at both ends, against 87 of 165 and 52 of 96 for reassigned partners. Four
-ordinary outside readings cannot replace the weak meter: on level 10 they match a quiet
-launch for 24,321 of 75,088 formed pairs. These records cover at most four later
-services; free travel and the lifetime of a released excitation need their own readouts.
+The quiet branch is what keeps the pair where it formed. A changed rule that exchanges the
+two complete stocks at quiet contacts keeps all 20 correlations and leaves 5 of the 20
+pairs, and none of the 9 with further contacts at both ends, on their birth seams. The
+address-return test makes the difference exact: after a quiet contact both private
+references recognize their original stock with probability one, against $1/25$ under the
+exchanging rule (Lean, \texttt{zero\_rejection\_forces\_scalar} in
+\texttt{AddressReturn} \cite{rslaw}). An idempotent alternative that replaces the weak block
+by its normalized identity keeps every sharp record and lowers the singlet probability
+from 1 to $1/4$, and the meters tell it apart.
 
-\subsection{Charges on the code and the colour bound}
+In a radius-64 neighbourhood of the level-202 region (6,241 stations, 249 formations) the
+unreserved meter read 42,240 of 42,240 opposite, and 8,064 of 8,064 for the 21 pairs with
+four further contacts, two at each end, against 4,074 of 8,064 for independent signs. For
+a separable release 384 opposite readings on three fixed axes have probability below
+$(2/3)^{384}<3\times10^{-68}$, and the singlet bound gives each of the 21 pairs a singlet
+probability of at least 0.970414 at simultaneous 99\% confidence. With the booked
+instrument the original partner and a third receiver read opposite in 96 of 96 idle
+equal-axis appointments after further contacts at both ends, against 52 of 96 for
+reassigned partners, and 165 of 165 against 87 of 165 on level 10 \cite{rspairs}.
+
+The released pair also holds its weak phase. A two-meter direction stays at $(1,0)$
+through formation and every completed ordinary service on levels 1 and 2 and in the
+level-202 region, while a supplied quarter-turn advances it to $(0,1)$ and $(-1,0)$.
+During a contact with mixed loads the opposite-sign count drops to 510 and 496 of 1,024
+and returns to 1,024 of 1,024 when the contact completes; the pair starts no clock of its
+own \cite{rsclockpair}.
+
+Journals and excitations travel differently. In the level-202 region an added custody
+apparatus carried a compact charged code from a source three gateways away to the central
+observer by 126 whole-stock swaps. The central observer recorded 8,192 reunions with the
+untouched reference in 8,192 preparations; reading the code on the way lowered the
+reunions to 4,116, and an independent replacement gave 2,086. The journal entry about the
+same source carries no charge and no energy \cite{rsregion}, and a changed detector bit at
+one station leaves every journal entry of a distant observer identical \cite{rslaw}. The
+persistence records cover at most four later services; the lifetime of a freely
+travelling excitation needs its own readout.
+
+\subsection{Bound pairs}
+\label{sec:rs-bound}
+
+An added apparatus applies the homogeneous exchange
+$H_{ab}=\tfrac12(I-S_{ab})+\kappa(n_a-n_b)^2$, with $S_{ab}$ the stock swap, coherently to
+the archived wiring of formed pairs. Its interaction unit is the \emph{exchange unit} used
+for every weighing below. A single stock on such a circuit has a cosine band, and one
+inverse curvature fits all 396 settings across the level-13 and level-202 fixtures, between
+0.99709 and 1.00294 in units of the ring. The exact spectrum puts the adjacent pair mode one
+exchange unit below two free stocks. On the wiring of four level-202 and two level-13
+formations the pair stayed adjacent in 294,912 of 294,912 surveys, with mode energies
+1.98584 separated and 0.99988 bound: the pair lies 0.986 exchange units below two free
+stocks (99\%: 0.857 to 1.180). An added two-level weight captures the pair at distance two in 147,456 of 147,456
+joint surveys and at distance three in none, and releases it in all 147,456, with no
+forbidden outcome in 26,542,080 exposures \cite{rsregion,rsweigh}.
+
+A bound pair answers a push against its direction. Under an applied impulse its centre
+moved opposite in 36 of 36 comparisons, by $-0.995$ to $-0.978$ ports, while a single
+stock moved with the impulse in 36 of 36, by $+1.772$ to $+1.785$, and an incoherent
+mixture moved in none of 72; the pair's complete work readings are consistent with zero
+across the tested kicks. The strict pair written by a repair shows the same sign: the
+ratio of its phase response to its current response under a kick reads $-2.04$ (99\%:
+$-2.18$ to $-1.91$), against $+2.07$ for a symmetric pair on the same wiring. These readings
+use the added exchange on archived wiring; the ordinary service of the law does not carry
+the bound packet across the formation gateways.
+
+\subsection{Charge}
 \label{sec:rs-charges}
 
-An added coherent phase comparator, calibrated on a level-2 reference set to $-1$ and a
-level-3 reference set to $0$, read $-1.004$ $(-1.052,-0.959)$ on the lower weak component
-and $-0.005$ $(-0.040,+0.032)$ on the upper component of repeated level-13 preparations,
-at simultaneous 95\% confidence. All 53 idle $Z/Z$ comparisons at distinct third stations
-of the level-202 slice read one $-1$ and one $0$; in an ideal singlet each marginal
-expectation is $-1/2$, while the two separated readings always sum to $-1$. A four-pulse
-colour meter on the transferred half gave zero dark readings in 2,098,705 accepted trials,
-which bounds the colour-triplet weight below 0.310\% in all 32 preparations; a
-mixed-triplet control gave 3.57\% \cite{rsparticles}.
+A single load carries the dual module of Section~\ref{sec:defect-particle-classes}: code
+charge $-1$ on the lower weak level, $0$ on the upper and $+1/3$ on each colour level.
+Every native write preserves the number of occupied colour levels $N_C$ and of weak levels
+$N_W$ separately, on all 102 branches of its 49 write columns, and hence
+$6Y=2N_C-3N_W$. Completed primary services change the charge of any region of observers
+only by whole units, also with coherent inputs and coloured spectators: every nonzero
+write term preserves $3Q\bmod3$ at each endpoint, and a one-third or one-half excess is
+excluded (Lean, \texttt{region\_residue}, \texttt{throughout\_history} and
+\texttt{excludes\_one\_third\_excess} in \texttt{Fragmentation} \cite{rslaw}).
 
-The three colour levels of the code read $0.363$ $(0.309\text{--}0.419)$, $0.353$
-$(0.308\text{--}0.398)$ and $0.333$ $(0.301\text{--}0.366)$ of the weak unit on level 13;
-each interval contains $1/3$ and excludes $0$, $1/2$ and $1$. The ratio is independent of
-the meter gain. Fixed level-202 bookings read $0.339$ beside signed seam marks and $0.338$
-on a locally quiet contour, so the response belongs to the code and identifies no partial
-winding of a string \cite{rsatlas}.
+An added coherent phase comparator, calibrated on references set to $-1$ and $0$, read
+$-1.004$ $(-1.052,-0.959)$ on the lower weak component and $-0.005$ $(-0.040,+0.032)$ on
+the upper component of repeated level-13 preparations, at simultaneous 95\% confidence.
+Matched to independent assays, three level-13 lower deliveries read $-1.00040$,
+$-0.99826$ and $-0.99657$. In the level-202 region the lower half delivered from source
+1,431,127,786 to receiver 1,431,127,787 reads $-0.99647$ (95\%: $-1.04501$ to $-0.95114$),
+the four matched lower deliveries there all have intervals that contain $-1$, and an
+offset of at least 0.947 code units would be needed to move any of them to zero. A neutral
+upper delivery reads $-0.00023$ ($-0.03459$ to $+0.03570$). All 53 idle $Z/Z$ comparisons
+at distinct third stations read one $-1$ and one $0$; in the singlet each marginal
+expectation is $-1/2$, while the two separated readings always sum to $-1$
+\cite{rsparticles,rscharge}.
 
-A weak Pauli pair reading is unchanged when the weak operation is multiplied by a common
-phase; on the weak factor $Q=T_3-\tfrac12I$ and $T_3$ give the same pair probabilities.
-The pair readers therefore fix neither the hypercharge offset nor a $2\pi$ interference
-sign, and the phase comparator resolves the offset on its code. A left-handed lepton
-doublet and a conjugate scalar doublet carry the same internal charges.
+Whole units hold where observers test splitting. On a level-202 strict repair the source
+and three neighbours, each holding a colour third, read their regional charges after
+completed native repair as $(-1,0,0,0)$, while a changed interaction with the same
+spectrum gives $(0,-\tfrac13,-\tfrac13,-\tfrac13)$ on matched copies. A unit shared between
+two stations stays whole: at two level-202 repairs a balanced split by two commanded
+whole-stock exchanges gave left and right means $-0.497$ and $-0.506$, squares $0.501$ and $0.505$ and product $0.008$, where one
+shared unit predicts $-\tfrac12$, $\tfrac12$ and $0$; a meter calibrated to two sharp
+halves read squares $0.247$ and $0.255$ and product $0.234$, where sharp halves predict
+$\tfrac14$ for all three (99\% half-widths below 0.053 and 0.043) \cite{rscharge}.
 
-\subsection{Signed lifts and spatial rotations}
+Prepared fillings of the code read the fractional charges and colour responses of the
+quark representations \cite{rsparticles}. With simultaneous 99\% radii, two antisymmetric
+colours read $+0.66200\pm0.02075$ on level 13 and $+0.66453\pm0.02075$ in the level-202
+region; the same pair with a lower weak stock $-0.34221\pm0.03112$ and
+$-0.33026\pm0.03112$; one colour $+0.33287\pm0.01037$ and $+0.33744\pm0.01037$; one colour
+with a lower weak stock $-0.66986\pm0.02075$ and $-0.66266\pm0.02075$. The three colour
+levels read $0.363$ $(0.309$--$0.419)$, $0.353$ $(0.308$--$0.398)$ and $0.333$
+$(0.301$--$0.366)$ of the weak unit on level 13, each interval containing $1/3$ and
+excluding $0$, $1/2$ and $1$; fixed level-202 bookings read $0.339$ beside signed seam
+marks and $0.338$ on a quiet contour, so the third belongs to the code. One fixed $\pi/6$
+port pulse changes the charge only when exactly one weak level is occupied, and then links
+$-1\leftrightarrow0$, $-\tfrac23\leftrightarrow+\tfrac13$,
+$-\tfrac13\leftrightarrow+\tfrac23$ and $0\leftrightarrow+1$ for zero to three occupied
+colours: 561,881 and 561,787 changes in 12,582,912 trials on level 13 and in the level-202
+region, none in 12,582,912 with zero or two weak levels, against the predicted twelve-port
+average of 4.46582\%.
+
+Observers outside a released site read none of this. For a level-202 release every
+exterior effect $E$ obeys $\Tr[(I\otimes E)(\rho_0-\rho_{-1})\otimes\sigma]=0$, so native
+terminal and journal records have identical probabilities in the $0$ and $-1$ branches. A
+passive enclosing shell cannot locate an enclosed compact charge either: all 108 shell
+ports and six crossing-current meters read zero for both placements while an interior
+counter reads 32,768 against 0, and no decoder of those boundary records locates the stock
+(proved in Lean with \cite{rsregion}). With an added persistent link record on each seam,
+two closed fences of six and seven seams read $-1$ while the tagged stock is inside and
+$0$ after it crosses out; a blank reads $0$, a prepared colour third $+\tfrac13$, and
+disabling the record removes the signal without changing the stock. A supplied one-cell
+electric update lets a remote seam read the transferred charge and preserves supplied
+sharp halves as well. A charge read from an enclosing boundary therefore needs a per-seam
+link record, a field, beside the native records \cite{rscharge}.
+
+\subsection{Colour}
+\label{sec:rs-colour}
+
+Two colour fillings with the same charge and centre are separated by the colour Casimir,
+$C_2=4/3$ on the antisymmetric pair and $10/3$ on the symmetric sextet; for $a$ occupied
+colours the pair identity reads $C_2=4a/3+\sum_{i<j}(S_{ij}-1/3)$. Under the exchange
+generator $\tfrac12\sum_ew_e(I-\mathrm{Swap}_e)$ on any weighted graph, every three-colour
+singlet energy is the sum $\varepsilon_i+\varepsilon_j+\varepsilon_k$ of single-stock
+levels, so three colours carry exactly zero extra binding (proved in Lean with the exterior power
+of Mathlib in the sources of the public simulator \cite{rsregion}). Native writes preserve the total colour occupancy, and products
+of native half-contacts are combinations of permutations, so those that return the
+original stock act as the identity on a singlet.
+
+On level 13 the red--green product gave 131,282 antisymmetric outcomes in 262,144 shots,
+and observers resolve eight colour directions in 11,508,796 comparisons on prepared stock
+\cite{rsparticles,rsforces}. The weak half that a booking carries is colourless: an added
+four-pulse meter gave no dark reading in 2,098,705 accepted trials, which bounds the
+triplet weight below 0.310\% in all 32 preparations, while a mixed-triplet control gave
+3.57\%. In the level-202 region 270 singlet preparations agree with the orbital
+determinant and all 162 held spectral comparisons pass; the lowest singlet frequency
+matches the single-stock sum on 18-, 24- and 30-port circuits (0.12084 against 0.12010,
+0.06604 against 0.06644, 0.04331 against 0.04225). The
+weak--colour relative phase lies between $-0.000387$ and $+0.000259$ rad per pulse over
+94,309 bookings, and the charged lepton candidate gives no dark reading in 65,680.
+
+At a level-202 receiver, colour pulses on one port resolve eight colour directions on a
+common prepared ensemble, rank eight under both boundary conditions, against four on a
+single colour; the neutral colour line moves from 0.05148 to 0.03951 rad per exposure when
+16 outer links are halved, as a boundary-matrix calculation predicts. Plain stock exchange
+reproduces both the line and the rank eight. A colour-singlet receiver returns amplitude
+$\operatorname{tr}W/3$: native operations return one in both orders, and a supplied
+noncommuting link returns $1/9$ in one order \cite{rsregion}. A gluon reading needs an
+operation outside full-stock permutations, the original stock at the receiver with a
+changed singlet in the same trial, or a calibrated transverse link response.
+
+\subsection{Signed lifts, spin and exchange}
 \label{sec:rs-spin}
 
 Native vertex turns act by conjugation on the code, and two of them generate the sixty
-proper rotations of the cell together with their 120 signed lifts \cite{ophGauge}. The two
-lifts of one rotation differ by the weak centre, the element
-$\rho(z)=\operatorname{diag}(1,1,1,-1,-1)$ of Section~\ref{sec:defect-particle-classes}.
-Observers read these lifts. Of the twelve five-gateway circuits enrolled on level 13, six
-completed with an original held stock, and in five of them the held-reference readings
-decoded a nonidentity proper map and distinguished its two signed lifts at the joint 99\%
-bound \cite{rslaw}.
+proper rotations of the cell with their 120 signed lifts \cite{ophGauge}. The two lifts of
+one rotation differ by the weak centre $\rho(z)=\operatorname{diag}(1,1,1,-1,-1)$ of
+Section~\ref{sec:defect-particle-classes}. Of the twelve five-gateway circuits enrolled on
+level 13, six completed with an original held stock, and in five of them the
+held-reference readings decoded a nonidentity proper map and distinguished its two signed
+lifts at the joint 99\% bound \cite{rslaw}.
 
 These lifts act on the internal code. Two hundred five level-13 pair readings on two
-$144^\circ$ spatial charts reject the assignment of the weak axes as spatial
-spin-$\tfrac12$ axes. After a $72^\circ$ gateway turn an added phase meter read positive in
-65.6\% of partner-tagged repeats, against 90.5\% for a spatial spin-$\tfrac12$ reference and
-100\% for a scalar reference \cite{rsparticles}. At code charge $-1$ the carried half has
-one internal state, and a lepton at rest has two spin projections. Physical spin, and with
-it the spin-doublet premise of Proposition~\ref{prop:defect-statistics}, needs a rotation
-of the whole excitation against independently calibrated spatial axes, with a phase
-reference that keeps the $2\pi$ sign.
+$144^\circ$ spatial charts reject the weak axes as spatial spin-$\tfrac12$ axes (65.6\%
+positive after a $72^\circ$ turn against 90.5\% for spin $\tfrac12$). At the
+level-202 receiver of the charged candidate, opposite orders of perpendicular half-turns
+gave 2,846 bright and no dark detections after undriven flight, where a bare
+spin-$\tfrac12$ attachment predicts dark, while programmed reflections gave 625 of 625
+dark. A charge-heralded full-swap exchange reads $+1$ at all seven lower receivers, with
+custody accepted in 524,288 of 524,288 starts, against calibrators of $+1$ for a hard-core
+scalar and $-1$ for an antisymmetric reference; indistinguishable sharp stocks give the
+same tensor word in both arms, so scalar spoke phases cannot separate them
+\cite{rsparticles,rsregion}. Physical spin, and with it the spin-doublet premise of
+Proposition~\ref{prop:defect-statistics}, needs a rotation of a whole excitation against
+independently calibrated spatial axes, with a phase reference that keeps the $2\pi$ sign.
+
+\subsection{The charged lepton, photon and \texorpdfstring{$W$}{W} leads}
+\label{sec:rs-searches}
+
+\emph{Charged lepton.} Of the 621,942 strict sources indexed in a 1,024,144-observer
+region of the level-13 sphere and in the level-202 region, 58,224 have a corrected lower
+reading at an endpoint of a fully enclosed booking; 16 bookings are matched to independent
+charge and colour assays, and the charge intervals of all seven lower ones contain $-1$
+(Section~\ref{sec:rs-charges}). On the occupied cell the twelve currents give the lower
+stock weak projection $-\tfrac12$, hypercharge $-\tfrac12$, code charge $-1$ and colour
+singlet. An electron, a muon, a tau and the charged component of a scalar doublet share
+these readings. Two exact results bound what the bare stock adds. On the connected
+twelve-port guide the only protected projectors on the bare weak stock are $0$ and the
+identity, so it carries no hidden generation label, while three weak copies give nine
+conserved operators. The free contact obeys $(I-P)HP=0$ on all 49 blank columns, so no
+schedule of free terms writes a collar, and on the authenticated level-202 route the
+original collar $(+2,-2)$ stays at home after seven quiet gateway transfers
+\cite{rsregion}.
+
+\emph{Photon.} On levels 1 to 4 every booked source and every registered pulse setting was
+compared with idle at fixed detector draws: 121,090 of 4,219,644 settings changed the
+record of the receiving neighbour, and none of 506,475,778 comparisons two or more
+gateways away changed. At observer 7 of the 80-observer sphere, one seam from the source,
+the booked pulse raises the click rate by 12.01 percentage points ($\pm0.64$, 99\%) over
+65,536 paired trials; at observer 64, seven seams away, the best active-versus-parked
+decision over 7,488 settings is exactly 50\% \cite{rsforces}. In the level-202 region,
+switching the code charge of a booked half from $0$ to $-1$ changed the immediate
+receiver's reading and no other incoming detector record among the 13,504,501 stations;
+the two booked receivers resolve the electric direction with contrasts 0.18939 and
+0.18853 ($\pm0.00206$) against the predicted 0.18928, with hypercharge controls at zero
+\cite{rslaw}. A prepared electric turn on a moving weak stock reaches two gateways and
+vanishes when the carrier is removed. In two supplied calibrated charts its speed reads
+0.9111--0.9322 and 0.8420--0.8765 of the supplied unit speed, so it is no invariant
+signal speed, and the guide carries one complex mode per signed momentum where a photon
+has two transverse helicities \cite{rsregion}.
+
+\emph{$W$ and $Z$.} On an upper-filled reference a local weak turn creates a lower reading
+that crosses the seam with excess charge $-1$; on a lower-filled reference the conjugate
+turn delivers an upper reading with excess $+1$. In ten panels the receiver booked for the arrival
+saw 35,900 to 36,345 lower and 35,903 to 36,443 upper arrivals per 33,554,432 replicas,
+against none at idle. A coherent upper stock shared with a vacancy responds along a
+neutral weak--hypercharge direction while the electric axis records zero
+\cite{rsparticles}.
+
+\emph{Higgs.} The booked singlet correlation has unit scale, 0.99830 on level 10, 0.99957 on level 13 and
+1.00470 in the level-202 region, so the booked stocks carry no independent radial
+magnitude. A marked internal bond transmits a line at the cell gap $(\sqrt5-1)/2$ exchange
+units that a uniform radial pulse misses, with radial amplitude below 0.00005 against
+0.09177--0.10443 \cite{rsparticles}. Each lead names its distinguishing record in
+Table~\ref{tab:rs-sm}: a charge-sensitive interaction and a spatial rotation for the
+lepton, a released transverse signal at two clocked ranges for the photon, a charged
+vector resonance for the $W$ and a radial drive at fixed weak orientation for the Higgs.
+
+\subsection{What mass is and what weighing reads}
+\label{sec:rs-mass}
+
+The rest energy of an excitation is the reproducible excess energy that observers read,
+with the excitation at rest in their apparatus frame, over a measured physical vacuum,
+the same apparatus and region with the excitation absent. Its mass is that excess divided
+by $c^2$. Observers moving relative to each other read different energies $E$ and momenta
+$p$ for the same excitation, and all of them read one invariant, $E^2-c^2|p|^2=m^2c^4$
+(Lean, \texttt{fourMomentum\_time\_sq\_eq\_mass\_sq\_add\_spatial} in
+\texttt{MassShellKinematics} \cite{ophrepo}). One matched pair of records, the momentum $p$
+transferred to the excitation and the kinetic energy $\delta e$ it gained, fixes the rest
+energy on one mass shell, $E_0=(c^2p^2-\delta e^2)/(2\,\delta e)$ (Lean,
+\texttt{mass\_shell\_increment} in \texttt{RecordMass} \cite{ophrepo}). The gauge currents
+fix the form a weighing can return: an invariant Hermitian mass operator commutes with the
+twelve currents, so by Schur's lemma it is $m_3I_3\oplus m_2I_2$ on the single-stock code,
+and all three colours of one flavour weigh the same.
+
+\begin{theorem}[A native energy offset per unit of load is unreadable]
+\label{thm:rs-mass-identifiability}
+Every native write of the reciprocal seam law conserves the total load $N$, with vacancy
+$0$, each code level $1$ and the double $2$. For every real $\lambda$, the energy
+assignment $E'=E+\lambda N$ gives every complete outcome probability, every recorded
+mixture of load sectors, every history selected by classical feedback and every work
+difference between records of equal total load the same value as $E$.
+\end{theorem}
+
+\begin{proof}
+At fixed exposure the offset multiplies the amplitudes in each total-load sector by one
+unit phase, which leaves each outcome probability unchanged, also with coherently
+recombined paths; a mixture of sectors is a weighted sum of such probabilities, and a
+feedback history acquires a product of unit phases. In a work difference between records
+of equal load the offsets cancel. The Lean module \texttt{NativeMassIdentifiability}
+\cite{rslaw} proves the four steps as \path{outcome_phase_invisible},
+\path{recorded_mixture_phase_invisible}, \path{history_phase_invisible} and
+\path{work_difference_invariant}.
+\end{proof}
+
+The complete registered detector menu confirms the theorem: all 904,320 held-reference
+probabilities and 339,120 weak-sign correlations over the 49 write columns and 102
+supported outcomes agree within $10^{-12}$ under the offset, while a positive control that
+turns only the two weak levels by a quarter phase moves the positive probability of one
+analyzer from $1/2$ to $3/10$ \cite{rsweigh}. No observer of the native records can
+therefore fix the energy of one charged load above vacancy. A weighing must include a
+recoil or a preparation cost against a vacuum whose energy does not shift with the assayed
+load. A two-copy comparison does not lift the offset: if the pair reads twice the single,
+shifting the single by $\lambda$ shifts the pair by $2\lambda$, and the ratio is the same
+for every $\lambda$ (\texttt{two\_copy\_anchor\_preserves\_additivity}).
+
+\emph{Two copies.} The weighing experiments state their results as ratios to a calibration
+reading \cite{rsweigh,rscatalogue,rsregion}. An added exchange apparatus holds a compact charged mode inside one
+cell. Two independently formed level-202 charges were weighed singly and together against
+the empty chamber, with the exact one-copy line as calibration. The singles read 0.9990
+and 0.9993 of the calibration, the empty chamber reads zero (99\% upper limit 0.047), and
+two held charges read 1.9993 times one (99\%: 1.952 to 2.046). The compact mode is
+prepared separately: native births never populate it, with zero compact weight at both
+endpoints of all 621,942 indexed births and on all 2,438,364 terminal bookings of the
+level-202 region. An added inward swap and projector select it with probability exactly
+$1/6$ per end; on 80 sources fixed before the detectors were opened, 437,039 of 2,621,440
+starts (16.67\%) selected it.
+
+\emph{Stationary chamber.} Two independent meters, a bond meter and a phase clock, read the
+same compact excess on level 13 and in the level-202 region: the level-202 readings are
+1.000001 and 1.00007 times the level-13 readings, inside 99\% half-widths below 0.0009 of
+the reading. The reading belongs to the excitation together with its chamber: reducing the
+chamber from 30 to 18 open seams changes the reference-subtracted exchange excess by the
+factor 0.496.
+
+\emph{Recoil and inertia.} The two level-202 candidates give no matched pair of momentum
+and kinetic gain on one shell. On the travelling branch four moving lines read 0.946 to
+0.954 of the shell prediction, and an exact certificate shows that the guide drift satisfies
+$v^2(R+K)^2=c^2K(2R+K)$ for no rest energy $R\ge0$ and no speed $c$; an analytic
+relativistic control passes the same test. On a simulated relativistic reference the
+stopping method works: two releases recover hidden rest energies at 1.00006 times their
+true values and predict a held release at 1.00002 times its reading. Contact work is no
+inertia: for one, two and three stocks on one guide the work reads in the ratios
+$1:1.059:1.060$ and the inertia in the ratios $1:34.0:1154$, and no relation
+$m_n=aW_n+b+\mu n$ with $a>0$ fits the three.
+
+\emph{Composites.} The bound pair of Section~\ref{sec:rs-bound} lies one exchange unit below
+two free stocks. Up-type and down-type assemblies with one colour spectator weigh in the
+ratio 0.99983 (0.99781--1.00185) as weak doublets, exactly one by the symmetry that
+exchanges the weak labels. A rest energy of a released native excitation needs a reading
+outside the native fixed-load menu: a matched recoil on one mass shell, or a preparation
+cost against a vacuum that does not shift with the load.
 
 \subsection{The defect census and the local dipole}
 \label{sec:rs-census}
@@ -219,11 +490,11 @@ reference that keeps the $2\pi$ sign.
 A strict write leaves a signed increment on its seam. Observers orient each gateway,
 assign $+1$ or $-1$ from the committed signed contrast of a strict write and $0$ to quiet
 and unenrolled gateways, and sum these integers around each face. Joining neighbouring
-faces across marked gateways gives one connected footprint.
-Table~\ref{tab:rs-census} gives the census of 568,153 footprints in the first level-13
-shard with eight outer rings trimmed (1,024,144 observers) and in the level-202 slice
-\cite{rsdefects}. On equal 256-hop disks 15.44\% and 15.79\% of the complete faces carry a
-nonzero sum.
+faces across marked gateways gives one connected footprint. Table~\ref{tab:rs-census}
+gives the census of 568,153 footprints in a 1,024,144-observer region of the complete
+level-13 sphere and in the level-202 region \cite{rsdefects}. Every footprint has zero
+total signed sum around the whole component, and matching face connections and signed
+sums sorts them into 39 patterns.
 
 \begin{table}[htbp]
 \centering\small
@@ -232,7 +503,7 @@ third observers recorded on the transferred half. Each block sums to the total.}
 \label{tab:rs-census}
 \begin{tabular}{@{}lrr@{}}
 \toprule
-Footprint & Level-13 patch & Level-202 slice\\
+Footprint & Level-13 region & Level-202 region\\
 \midrule
 Isolated dipole: one marked gateway, face sums $+1$ and $-1$ & 36,449 & 484,085\\
 Balanced path: opposite end sums, zero interior sums & 1,781 & 23,243\\
@@ -263,66 +534,83 @@ increment adds $+1$ to one face sum and $-1$ to the other and cancels from the o
 boundary of their union. Every other gateway on that boundary is unmarked.
 \end{proof}
 
-The circulation stays at the forming seam. On the complete level-10 sphere, 2,909 of
+The circulation stays at the forming seam. On the complete level-10 sphere 2,909 of
 115,523 weak halves arrived at third observers whose three incident face sums were all
-zero, 2,787 of them from a pair with a nonzero forming face; the level-202 slice has 1,720
+zero, 2,787 of them from a pair with a nonzero forming face; the level-202 region has 1,720
 such deliveries. Two level-13 dipoles with identical signed records gave different weak
-readings, every occupied footprint shape gave both weak outcomes in the slice, and a
-predictor trained on level-13 footprint shape called 12,389 of 24,700 level-202 outcomes,
-exactly as many as always guessing the more frequent outcome \cite{rsdefects}. The census
-is an instance of Section~\ref{sec:species-identifiability}: one footprint class holds both
-weak components. A protected class needs a contour that encloses one half after separation
-and follows it.
+readings, every occupied footprint shape gave both weak outcomes in the level-202 region,
+and a predictor trained on level-13 shape called 12,392 of 24,700 level-202 outcomes
+against 12,389 for always guessing the more frequent outcome, with a log score 22.4 nats
+worse \cite{rsdefects}. A receiver identifies its source through its route: the receiver
+at 1,430,275,751 traces its lower sign through its incoming port to one repair, although
+the same sign occurred on 12,296 other footprints, and receivers' records identify the
+withheld footprint for all 5,544 level-13 and 74,020 level-202 linked deliveries. The
+census is an instance of Section~\ref{sec:species-identifiability}: one footprint class
+holds both weak components, and a protected class needs a contour that encloses one half
+after separation and follows it.
 
-\subsection{Photon, Higgs and electron searches}
-\label{sec:rs-searches}
+\subsection{The Standard Model particles and their candidates}
+\label{sec:rs-sm-table}
 
-\emph{Photon.} On levels 1 to 4 every booked source and every registered pulse setting was
-compared with idle at fixed detector draws. Of 4,219,644 source settings, 121,090 changed
-the record of the receiving neighbour, and none of 506,475,778 comparisons of material
-records two or more enrolled gateways away changed. In a replay of one level-202 booking,
-switching the code charge of a booked half from $0$ to $-1$ changed the immediate
-receiver's reading and no other incoming detector record among the 13,504,501 stations. At
-39 pair births on complete smaller spheres a charge-conserving switch changed both endpoint
-readings and none of 26,352 comparisons at receivers two or more gateways away. Forming a
-pair changed none of 191,520 exterior probe comparisons, while reversing the probe's own
-port turn changed 3,616 of 47,880 \cite{rsforces}. Reversing the launch phase of a collar
-changes its local reunion with contrast 1.000 and the chart-corrected receiver by
-$-0.00037$ $(-0.00251,+0.00176)$ \cite{rslaw}. A changed initial load reaches further: it
-changes a material reading four enrolled gateways away on levels 13 and 202 by changing
-which bookings occur. A photon identification needs a released carrier-free signal
-with two transverse helicities and clocked arrivals at independently surveyed ranges.
-On a separate one-cell comparison, a supplied electric update allows a remote seam
-to read a transferred charge and enclosing cuts to agree on the total. This update
-preserves supplied sharp half charges, so its enclosing readout neither proves a
-native photon nor establishes an indivisible electric source \cite{rsfieldextension}.
+Table~\ref{tab:rs-sm} lists each Standard Model particle with its counterpart on the law,
+the evidence at measured scope and the record that would decide the assignment
+\cite{rssm}. An archived candidate is an original record joined to measurements on the same
+booking; a prepared candidate uses archived wiring with stocks or pulses supplied by the
+experiment; a bench candidate has no archived anchor. Particles with equal internal
+readings are tied, and no candidate has a measured physical spin.
 
-\emph{Higgs.} On the 320-observer sphere, observer 161 learned at version 24 whether a seam
-had been prepared as two singles or as a double and a vacancy, through
-$S=(n_1-1)^2+(n_2-1)^2$, which is $0$ or $2$ on the two reported loads, while every byte of
-its own material record was identical in the three preparations. The booked singlet
-correlation has unit scale, $0.99830$ on level 10, $1.00470$ in the slice and $0.99957$ on
-level 13, and all 37,680 compiled correlation matrices are rotated negative identities, so
-the booked stocks carry no independent radial magnitude. The cell clock ignores formation.
-A Higgs identification needs a radial drive at fixed weak orientation and a scalar
-resonance read by an independent receiver (Section~\ref{sec:defect-assignment-tests}).
-
-\emph{Electron.} The lower weak component carries code charge $-1$ under hypercharge
-$-1/2$. An electron, a muon, a tau and the negative component of a conjugate scalar doublet
-share this internal assignment \cite{rsparticles}. Separating them needs a charge-sensitive
-interaction with the $Z$-selected half and a rotation of the whole excitation, on the same
-excitation.
-
-\subsection{What one observer's history contains}
-\label{sec:rs-history}
-
-A particle spectrum for one observer has to be read from that observer's own records. On
-the 320-observer sphere, with wiring, seed and detector draws fixed, observer 13 recovered
-317 origins in 22 productive updates and sealed at version 23. Changing the booked pulse at
-station 52 changed the corrected detector bit that stations 52 and 55 agreed on, and left
-all 48 material bytes and every journal entry of observer 13 identical. Exchanging the
-initial double and vacancy at observers 8 and 20 changed the entries of observer 13 at
-versions 3 and 4 \cite{rslaw}. Journals carry initial sharp readings, and detector outcomes
-stay with the stations that recorded them. A detector report enters the history of
-observer 13 through a field-sensitive observation in its own readout or through a declared
-change of the journal's observation menu.
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Standard Model particles and their candidates on the reciprocal seam law. Charges
+are in units of the calibrated weak reference, with 95\% intervals for archived and
+simultaneous 99\% radii for prepared candidates; level-202 values come from the
+13.5-million-observer region.}
+\label{tab:rs-sm}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}@{}}
+\toprule
+Particles & Candidate & Evidence & Deciding record\\
+\midrule
+$e,\mu,\tau$ & Lower weak half delivered to a third observer (archived) &
+Charge $-0.99647$ $(-1.04501,-0.95114)$; seven matched deliveries contain $-1$; colour
+weight below 0.310\%; weak $-\tfrac12$, hypercharge $-\tfrac12$ &
+Spatial spin; family-sensitive production; recoil on one shell\\
+$e^+,\mu^+,\tau^+$ & Positive weak disturbance on a filled reference (prepared) &
+Opposite flips deliver $-0.27597$ and $+0.27500$ $(\pm0.00695)$; a four-stock release
+arrives with $+1.038\pm0.114$ &
+A conjugate fermion on the same vacuum\\
+$\nu_e,\nu_\mu,\nu_\tau$ & Upper weak half (archived) &
+Charge $-0.00023$ $(-0.03459,+0.03570)$; undriven transport keeps the label; a weak command
+flips it &
+Flavour-tagged charged current; helicity\\
+$u,c,t$ & Two antisymmetric colours (prepared) &
+$+0.66453\pm0.02075$; colour Casimir $4/3$ &
+Flavour-specific production\\
+$d,s,b$ & The same with a lower weak stock (prepared) &
+$-0.33026\pm0.03112$; Casimir $4/3$; a weak pulse links it to the up type &
+Flavour-specific production\\
+$\bar u,\bar c,\bar t$ & One colour with a lower weak stock (prepared) &
+$-0.66266\pm0.02075$; conjugate centre response &
+Conjugate reaction; flavour tag\\
+$\bar d,\bar s,\bar b$ & One colour (prepared) &
+$+0.33744\pm0.01037$; conjugate centre response &
+Conjugate reaction; flavour tag\\
+$\gamma$ & Electric turn on a moving weak stock (prepared) &
+Electric direction 0.18939 and 0.18853 $(\pm0.00206)$ against 0.18928; the signal vanishes
+without the carrier; its speed differs between two charts &
+Two transverse helicities on a common vacuum; timed receiver\\
+$g$ & Neutral colour turn on filled ports (prepared) &
+Eight colour directions; the line moves with the boundary; plain stock exchange
+reproduces both &
+Changed singlet with the original stock at the receiver\\
+$W^\pm$ & Charge $\pm1$ weak flip crossing a seam (prepared) &
+35,900 to 36,443 arrivals per 33,554,432 replicas, none at idle &
+Charged vector resonance\\
+$Z$ & Upper stock shared with a vacancy (bench) &
+Neutral weak--hypercharge response; electric axis zero &
+Released neutral pole\\
+$H$ & Marked-bond mode of a strict pair (bench) &
+Line at $(\sqrt5-1)/2$ missed by a uniform radial pulse; unit-scale singlet correlation &
+Neutral spin-zero radial excitation\\
+\bottomrule
+\end{tabular}
+\end{table}

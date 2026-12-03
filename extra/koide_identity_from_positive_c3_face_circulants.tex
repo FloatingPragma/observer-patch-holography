@@ -255,7 +255,7 @@ the squared eigenvalues then equals the square of their sum. All pairwise
 products must vanish, giving the rank-one spectrum \((3a,0,0)\) up to
 permutation and \(Q=1\). This requires \(\delta=0\) modulo \(2\pi/3\).
 For example, at \(\delta=\pi/3\) the signed spectrum is
-\((2a,-a,2a)\), whose squared masses have \(Q=9/25\).
+\((2a,-a,2a)\), whose weights \(w_k=s\lambda_k^2\) have \(Q=9/25\).
 
 \section{Why residual symmetry does not finish the ratios}
 
@@ -322,6 +322,18 @@ selection are outside its statement. This division matches
 Theorem~\ref{thm:koide}: the checked algebra is exact, and the positive
 chamber is a separate premise.
 
+\paragraph{The face in the executable model.}
+The icosahedron of this paper is the cell of the executable model of
+Observer Patch Holography~\cite{ophmodel}, one observer per cell, with its
+twelve vertices as ports. A face circulant needs a three-dimensional
+register, read by the same observers, on which the face rotation acts
+regularly. The single weak stock of the model's five-level matter code
+supplies none: on a connected twelve-port guide its only conserved
+projectors are \(0\) and the identity in each internal sector, while three
+weak copies carry nine conserved operators~\cite{ophregion}.
+Theorem~\ref{thm:gns} states the event structure such a register needs for
+the balance.
+
 \begin{thebibliography}{9}
 
 \bibitem{koide1983}
@@ -329,6 +341,17 @@ Y.~Koide,
 \emph{New View of Quark and Lepton Mass Hierarchy},
 Physical Review D \textbf{28}, 252 (1983).
 \url{https://doi.org/10.1103/PhysRevD.28.252}
+
+\bibitem{ophmodel}
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal
+Seam Law, Agreed Journals and What Observers Measure}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/executable_observer_construction.pdf}
+
+\bibitem{ophregion}
+FloatingPragma,
+\emph{Public simulator of the level-202 region}, 2026.
+\url{https://ldc.floatingpragma.ai/}
 
 \end{thebibliography}
 
