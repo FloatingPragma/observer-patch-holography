@@ -1,0 +1,832 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "source_gateway": [
+    1557806150,
+    1557806151,
+    49,
+    24,
+    18,
+    -3
+  ],
+  "charged_source": 1557806150,
+  "voltage_reference": "zero at the charged source",
+  "voltage_reporting_scale": 1000000,
+  "arithmetic": "exact rational potentials, shell statistics and inverse-hop predictions",
+  "fit_hops": [
+    4,
+    8
+  ],
+  "panels": [
+    {
+      "camera_radius": 24,
+      "component_sites": 894,
+      "enrolled_seams": 1147,
+      "first_camera_boundary_hop": 19,
+      "reference_hop": 18,
+      "reference_sites": [
+        1557804381,
+        1557804396,
+        1557804406,
+        1557804410,
+        1557804579,
+        1557804715,
+        1557804716,
+        1557804717,
+        1557804756,
+        1557804778,
+        1557804783,
+        1557804889,
+        1557804890,
+        1557804901,
+        1557804902,
+        1557804923,
+        1557804924,
+        1557804925,
+        1557806096,
+        1557806097,
+        1557806244,
+        1557806245,
+        1557806248,
+        1557806249,
+        1557806250,
+        1557806283,
+        1557806286,
+        1557806300,
+        1557806324,
+        1557806325,
+        1557806328,
+        1557806330,
+        1557806416,
+        1557806486,
+        1557806489,
+        1557806490,
+        1557806495,
+        1557806547,
+        1557806551,
+        1557806556,
+        1557806571,
+        1557806580,
+        1557806947,
+        1557806958,
+        1557806999,
+        1557807003,
+        1557807005,
+        1557807044,
+        1557807046,
+        1557807091,
+        1557807100,
+        1557807102
+      ],
+      "shells": [
+        {
+          "hop": 0,
+          "stations": 1,
+          "mean": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        {
+          "hop": 1,
+          "stations": 2,
+          "mean": 500000,
+          "minimum": 455192,
+          "maximum": 544808
+        },
+        {
+          "hop": 2,
+          "stations": 4,
+          "mean": 750000,
+          "minimum": 678716,
+          "maximum": 883475
+        },
+        {
+          "hop": 3,
+          "stations": 6,
+          "mean": 924811,
+          "minimum": 764272,
+          "maximum": 1083480
+        },
+        {
+          "hop": 4,
+          "stations": 9,
+          "mean": 1054295,
+          "minimum": 863152,
+          "maximum": 1189889
+        },
+        {
+          "hop": 5,
+          "stations": 13,
+          "mean": 1147875,
+          "minimum": 962032,
+          "maximum": 1274267
+        },
+        {
+          "hop": 6,
+          "stations": 17,
+          "mean": 1207264,
+          "minimum": 1068293,
+          "maximum": 1337860
+        },
+        {
+          "hop": 7,
+          "stations": 20,
+          "mean": 1264666,
+          "minimum": 1092633,
+          "maximum": 1380029
+        },
+        {
+          "hop": 8,
+          "stations": 21,
+          "mean": 1338781,
+          "minimum": 1232775,
+          "maximum": 1418941
+        },
+        {
+          "hop": 9,
+          "stations": 26,
+          "mean": 1372858,
+          "minimum": 1257467,
+          "maximum": 1453873,
+          "inverse_prediction": 1370391,
+          "observed_minus_prediction": 2467
+        },
+        {
+          "hop": 10,
+          "stations": 30,
+          "mean": 1400214,
+          "minimum": 1262213,
+          "maximum": 1485139,
+          "inverse_prediction": 1395678,
+          "observed_minus_prediction": 4536
+        },
+        {
+          "hop": 11,
+          "stations": 29,
+          "mean": 1444427,
+          "minimum": 1317046,
+          "maximum": 1518072,
+          "inverse_prediction": 1416368,
+          "observed_minus_prediction": 28059
+        },
+        {
+          "hop": 12,
+          "stations": 32,
+          "mean": 1478026,
+          "minimum": 1362062,
+          "maximum": 1561081,
+          "inverse_prediction": 1433610,
+          "observed_minus_prediction": 44416
+        },
+        {
+          "hop": 13,
+          "stations": 38,
+          "mean": 1505327,
+          "minimum": 1377951,
+          "maximum": 1588258,
+          "inverse_prediction": 1448199,
+          "observed_minus_prediction": 57128
+        },
+        {
+          "hop": 14,
+          "stations": 36,
+          "mean": 1538081,
+          "minimum": 1422758,
+          "maximum": 1619255,
+          "inverse_prediction": 1460704,
+          "observed_minus_prediction": 77378
+        },
+        {
+          "hop": 15,
+          "stations": 37,
+          "mean": 1568418,
+          "minimum": 1432901,
+          "maximum": 1643153,
+          "inverse_prediction": 1471541,
+          "observed_minus_prediction": 96877
+        },
+        {
+          "hop": 16,
+          "stations": 40,
+          "mean": 1596000,
+          "minimum": 1434239,
+          "maximum": 1668965,
+          "inverse_prediction": 1481024,
+          "observed_minus_prediction": 114976
+        },
+        {
+          "hop": 17,
+          "stations": 47,
+          "mean": 1623731,
+          "minimum": 1434239,
+          "maximum": 1683103,
+          "inverse_prediction": 1489391,
+          "observed_minus_prediction": 134340
+        },
+        {
+          "hop": 18,
+          "stations": 52,
+          "mean": 1651008,
+          "minimum": 1575682,
+          "maximum": 1693545
+        },
+        {
+          "hop": 19,
+          "stations": 51,
+          "mean": 1651489,
+          "minimum": 1602150,
+          "maximum": 1693545
+        },
+        {
+          "hop": 20,
+          "stations": 42,
+          "mean": 1645177,
+          "minimum": 1602997,
+          "maximum": 1676358
+        },
+        {
+          "hop": 21,
+          "stations": 43,
+          "mean": 1644366,
+          "minimum": 1603843,
+          "maximum": 1675160
+        },
+        {
+          "hop": 22,
+          "stations": 38,
+          "mean": 1637567,
+          "minimum": 1604815,
+          "maximum": 1671019
+        },
+        {
+          "hop": 23,
+          "stations": 41,
+          "mean": 1640119,
+          "minimum": 1608461,
+          "maximum": 1670953
+        },
+        {
+          "hop": 24,
+          "stations": 36,
+          "mean": 1636811,
+          "minimum": 1609593,
+          "maximum": 1670432
+        },
+        {
+          "hop": 25,
+          "stations": 36,
+          "mean": 1636881,
+          "minimum": 1610060,
+          "maximum": 1670432
+        },
+        {
+          "hop": 26,
+          "stations": 29,
+          "mean": 1637866,
+          "minimum": 1610528,
+          "maximum": 1665324
+        },
+        {
+          "hop": 27,
+          "stations": 32,
+          "mean": 1637899,
+          "minimum": 1610995,
+          "maximum": 1665131
+        },
+        {
+          "hop": 28,
+          "stations": 26,
+          "mean": 1634995,
+          "minimum": 1611547,
+          "maximum": 1664937
+        },
+        {
+          "hop": 29,
+          "stations": 24,
+          "mean": 1636028,
+          "minimum": 1611680,
+          "maximum": 1664407
+        },
+        {
+          "hop": 30,
+          "stations": 12,
+          "mean": 1619937,
+          "minimum": 1611915,
+          "maximum": 1658163
+        },
+        {
+          "hop": 31,
+          "stations": 16,
+          "mean": 1619314,
+          "minimum": 1611915,
+          "maximum": 1658163
+        },
+        {
+          "hop": 32,
+          "stations": 5,
+          "mean": 1619717,
+          "minimum": 1613668,
+          "maximum": 1623362
+        },
+        {
+          "hop": 33,
+          "stations": 3,
+          "mean": 1619677,
+          "minimum": 1613668,
+          "maximum": 1622682
+        }
+      ]
+    },
+    {
+      "camera_radius": 24,
+      "component_sites": 894,
+      "enrolled_seams": 1147,
+      "first_camera_boundary_hop": 19,
+      "reference_hop": 10,
+      "reference_sites": [
+        1557804364,
+        1557804366,
+        1557804679,
+        1557804685,
+        1557804686,
+        1557804699,
+        1557804720,
+        1557804865,
+        1557804866,
+        1557806160,
+        1557806161,
+        1557806164,
+        1557806166,
+        1557806181,
+        1557806182,
+        1557806184,
+        1557806185,
+        1557806191,
+        1557806469,
+        1557806470,
+        1557806500,
+        1557806523,
+        1557806871,
+        1557806875,
+        1557806877,
+        1557806883,
+        1557806891,
+        1557806893,
+        1557806894,
+        1557806900
+      ],
+      "shells": [
+        {
+          "hop": 0,
+          "stations": 1,
+          "mean": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        {
+          "hop": 1,
+          "stations": 2,
+          "mean": 500000,
+          "minimum": 459265,
+          "maximum": 540735
+        },
+        {
+          "hop": 2,
+          "stations": 4,
+          "mean": 750000,
+          "minimum": 683140,
+          "maximum": 872702
+        },
+        {
+          "hop": 3,
+          "stations": 6,
+          "mean": 923024,
+          "minimum": 767202,
+          "maximum": 1070305
+        },
+        {
+          "hop": 4,
+          "stations": 9,
+          "mean": 1051947,
+          "minimum": 868964,
+          "maximum": 1170023
+        },
+        {
+          "hop": 5,
+          "stations": 13,
+          "mean": 1145285,
+          "minimum": 970725,
+          "maximum": 1263157
+        },
+        {
+          "hop": 6,
+          "stations": 17,
+          "mean": 1205927,
+          "minimum": 1080447,
+          "maximum": 1333321
+        },
+        {
+          "hop": 7,
+          "stations": 20,
+          "mean": 1262697,
+          "minimum": 1104129,
+          "maximum": 1375419
+        },
+        {
+          "hop": 8,
+          "stations": 21,
+          "mean": 1334282,
+          "minimum": 1242176,
+          "maximum": 1437855
+        },
+        {
+          "hop": 9,
+          "stations": 26,
+          "mean": 1374718,
+          "minimum": 1284798,
+          "maximum": 1474053,
+          "inverse_prediction": 1365653,
+          "observed_minus_prediction": 9066
+        },
+        {
+          "hop": 10,
+          "stations": 30,
+          "mean": 1402708,
+          "minimum": 1325186,
+          "maximum": 1497356
+        },
+        {
+          "hop": 11,
+          "stations": 29,
+          "mean": 1404521,
+          "minimum": 1332240,
+          "maximum": 1495059
+        },
+        {
+          "hop": 12,
+          "stations": 32,
+          "mean": 1400809,
+          "minimum": 1337799,
+          "maximum": 1482888
+        },
+        {
+          "hop": 13,
+          "stations": 38,
+          "mean": 1399362,
+          "minimum": 1339960,
+          "maximum": 1476153
+        },
+        {
+          "hop": 14,
+          "stations": 36,
+          "mean": 1407163,
+          "minimum": 1344197,
+          "maximum": 1474266
+        },
+        {
+          "hop": 15,
+          "stations": 37,
+          "mean": 1404723,
+          "minimum": 1344432,
+          "maximum": 1466454
+        },
+        {
+          "hop": 16,
+          "stations": 40,
+          "mean": 1397727,
+          "minimum": 1344757,
+          "maximum": 1464600
+        },
+        {
+          "hop": 17,
+          "stations": 47,
+          "mean": 1397197,
+          "minimum": 1344757,
+          "maximum": 1463703
+        },
+        {
+          "hop": 18,
+          "stations": 52,
+          "mean": 1400214,
+          "minimum": 1350244,
+          "maximum": 1463245
+        },
+        {
+          "hop": 19,
+          "stations": 51,
+          "mean": 1400563,
+          "minimum": 1352564,
+          "maximum": 1462565
+        },
+        {
+          "hop": 20,
+          "stations": 42,
+          "mean": 1391211,
+          "minimum": 1353481,
+          "maximum": 1462383
+        },
+        {
+          "hop": 21,
+          "stations": 43,
+          "mean": 1391245,
+          "minimum": 1353929,
+          "maximum": 1462383
+        },
+        {
+          "hop": 22,
+          "stations": 38,
+          "mean": 1383823,
+          "minimum": 1354138,
+          "maximum": 1461351
+        },
+        {
+          "hop": 23,
+          "stations": 41,
+          "mean": 1388698,
+          "minimum": 1354405,
+          "maximum": 1461289
+        },
+        {
+          "hop": 24,
+          "stations": 36,
+          "mean": 1377883,
+          "minimum": 1354582,
+          "maximum": 1460823
+        },
+        {
+          "hop": 25,
+          "stations": 36,
+          "mean": 1377935,
+          "minimum": 1354758,
+          "maximum": 1460823
+        },
+        {
+          "hop": 26,
+          "stations": 29,
+          "mean": 1377336,
+          "minimum": 1354818,
+          "maximum": 1437760
+        },
+        {
+          "hop": 27,
+          "stations": 32,
+          "mean": 1377195,
+          "minimum": 1354818,
+          "maximum": 1435713
+        },
+        {
+          "hop": 28,
+          "stations": 26,
+          "mean": 1371279,
+          "minimum": 1354826,
+          "maximum": 1418587
+        },
+        {
+          "hop": 29,
+          "stations": 24,
+          "mean": 1370919,
+          "minimum": 1354828,
+          "maximum": 1398704
+        },
+        {
+          "hop": 30,
+          "stations": 12,
+          "mean": 1360263,
+          "minimum": 1354835,
+          "maximum": 1387404
+        },
+        {
+          "hop": 31,
+          "stations": 16,
+          "mean": 1359725,
+          "minimum": 1354835,
+          "maximum": 1387404
+        },
+        {
+          "hop": 32,
+          "stations": 5,
+          "mean": 1359293,
+          "minimum": 1354840,
+          "maximum": 1361276
+        },
+        {
+          "hop": 33,
+          "stations": 3,
+          "mean": 1358954,
+          "minimum": 1354840,
+          "maximum": 1361011
+        }
+      ]
+    },
+    {
+      "camera_radius": 16,
+      "component_sites": 402,
+      "enrolled_seams": 513,
+      "first_camera_boundary_hop": 11,
+      "reference_hop": 10,
+      "reference_sites": [
+        1557804364,
+        1557804366,
+        1557804679,
+        1557804685,
+        1557804686,
+        1557804699,
+        1557804720,
+        1557804865,
+        1557804866,
+        1557806160,
+        1557806161,
+        1557806164,
+        1557806166,
+        1557806181,
+        1557806182,
+        1557806184,
+        1557806185,
+        1557806191,
+        1557806469,
+        1557806470,
+        1557806500,
+        1557806523,
+        1557806871,
+        1557806875,
+        1557806877,
+        1557806883,
+        1557806891,
+        1557806893,
+        1557806894,
+        1557806900
+      ],
+      "shells": [
+        {
+          "hop": 0,
+          "stations": 1,
+          "mean": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        {
+          "hop": 1,
+          "stations": 2,
+          "mean": 500000,
+          "minimum": 459742,
+          "maximum": 540258
+        },
+        {
+          "hop": 2,
+          "stations": 4,
+          "mean": 750000,
+          "minimum": 682342,
+          "maximum": 872941
+        },
+        {
+          "hop": 3,
+          "stations": 6,
+          "mean": 922899,
+          "minimum": 765721,
+          "maximum": 1072637
+        },
+        {
+          "hop": 4,
+          "stations": 9,
+          "mean": 1052448,
+          "minimum": 866988,
+          "maximum": 1172716
+        },
+        {
+          "hop": 5,
+          "stations": 13,
+          "mean": 1146191,
+          "minimum": 968255,
+          "maximum": 1269307
+        },
+        {
+          "hop": 6,
+          "stations": 17,
+          "mean": 1207021,
+          "minimum": 1076995,
+          "maximum": 1341978
+        },
+        {
+          "hop": 7,
+          "stations": 20,
+          "mean": 1264029,
+          "minimum": 1100022,
+          "maximum": 1387094
+        },
+        {
+          "hop": 8,
+          "stations": 21,
+          "mean": 1336151,
+          "minimum": 1233689,
+          "maximum": 1453005
+        },
+        {
+          "hop": 9,
+          "stations": 26,
+          "mean": 1377454,
+          "minimum": 1278094,
+          "maximum": 1488434,
+          "inverse_prediction": 1367674,
+          "observed_minus_prediction": 9781
+        },
+        {
+          "hop": 10,
+          "stations": 30,
+          "mean": 1405001,
+          "minimum": 1318174,
+          "maximum": 1512481
+        },
+        {
+          "hop": 11,
+          "stations": 29,
+          "mean": 1406974,
+          "minimum": 1324920,
+          "maximum": 1508741
+        },
+        {
+          "hop": 12,
+          "stations": 22,
+          "mean": 1387512,
+          "minimum": 1329792,
+          "maximum": 1502311
+        },
+        {
+          "hop": 13,
+          "stations": 27,
+          "mean": 1388022,
+          "minimum": 1331414,
+          "maximum": 1502311
+        },
+        {
+          "hop": 14,
+          "stations": 21,
+          "mean": 1385912,
+          "minimum": 1335278,
+          "maximum": 1502311
+        },
+        {
+          "hop": 15,
+          "stations": 21,
+          "mean": 1378616,
+          "minimum": 1336005,
+          "maximum": 1502311
+        },
+        {
+          "hop": 16,
+          "stations": 21,
+          "mean": 1356571,
+          "minimum": 1336419,
+          "maximum": 1456035
+        },
+        {
+          "hop": 17,
+          "stations": 24,
+          "mean": 1357137,
+          "minimum": 1336419,
+          "maximum": 1456035
+        },
+        {
+          "hop": 18,
+          "stations": 20,
+          "mean": 1363902,
+          "minimum": 1338457,
+          "maximum": 1456035
+        },
+        {
+          "hop": 19,
+          "stations": 19,
+          "mean": 1364524,
+          "minimum": 1339154,
+          "maximum": 1456035
+        },
+        {
+          "hop": 20,
+          "stations": 15,
+          "mean": 1354368,
+          "minimum": 1340545,
+          "maximum": 1389293
+        },
+        {
+          "hop": 21,
+          "stations": 15,
+          "mean": 1351690,
+          "minimum": 1340545,
+          "maximum": 1389293
+        },
+        {
+          "hop": 22,
+          "stations": 10,
+          "mean": 1344114,
+          "minimum": 1340545,
+          "maximum": 1349279
+        },
+        {
+          "hop": 23,
+          "stations": 9,
+          "mean": 1343897,
+          "minimum": 1340545,
+          "maximum": 1348726
+        }
+      ]
+    }
+  ]
+}

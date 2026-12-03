@@ -1,0 +1,3246 @@
+{
+  "camera_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "run": "level202-r7904",
+  "center": 1557806886,
+  "norm_columns": [
+    "Gauss gradient",
+    "stationary circulation",
+    "active face response"
+  ],
+  "field_unit": "one whole electric charge",
+  "panels": [
+    {
+      "radius": 8,
+      "owners": 109,
+      "enrolled_seams": 131,
+      "components": 4,
+      "independent_cycles": 26,
+      "active_faces": 20,
+      "harmonic_dimension": 6,
+      "counts": {
+        "ordinary": {
+          "gradient_voltage": 1,
+          "nonzero_loop_sum": 1
+        },
+        "booked": {
+          "gradient_voltage": 0,
+          "nonzero_loop_sum": 5
+        }
+      },
+      "launches": [
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806150,
+            1557806151
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            798277,
+            24945,
+            176776
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806857,
+            1557806150,
+            1557806151
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1193110,
+            99782,
+            707106
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806150,
+            1557806151,
+            1557806148
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1227635,
+            65257,
+            707106
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806150,
+            1557806151,
+            1557806149
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1606303,
+            216919,
+            176776
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806298,
+            1557806299
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806298,
+            1557806299,
+            1557806296
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1812100,
+            9328,
+            178571
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806298,
+            1557806299,
+            1557806297
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1812100,
+            9328,
+            178571
+          ]
+        }
+      ]
+    },
+    {
+      "radius": 24,
+      "owners": 901,
+      "enrolled_seams": 1148,
+      "components": 7,
+      "independent_cycles": 254,
+      "active_faces": 188,
+      "harmonic_dimension": 66,
+      "counts": {
+        "ordinary": {
+          "gradient_voltage": 3,
+          "nonzero_loop_sum": 34
+        },
+        "booked": {
+          "gradient_voltage": 3,
+          "nonzero_loop_sum": 123
+        }
+      },
+      "launches": [
+        {
+          "birth": [
+            1557803337,
+            1557806214
+          ],
+          "rank": 2,
+          "path": [
+            1557803337,
+            1557806214
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            770354,
+            62978,
+            166666
+          ]
+        },
+        {
+          "birth": [
+            1557803337,
+            1557806214
+          ],
+          "rank": 2,
+          "path": [
+            1557803339,
+            1557803337,
+            1557806214
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1284749,
+            48584,
+            666666
+          ]
+        },
+        {
+          "birth": [
+            1557803337,
+            1557806214
+          ],
+          "rank": 2,
+          "path": [
+            1557803342,
+            1557803337,
+            1557806214
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1445681,
+            387652,
+            166666
+          ]
+        },
+        {
+          "birth": [
+            1557803337,
+            1557806214
+          ],
+          "rank": 2,
+          "path": [
+            1557803337,
+            1557806214,
+            1557806215
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1081418,
+            251915,
+            666666
+          ]
+        },
+        {
+          "birth": [
+            1557803361,
+            1557803363
+          ],
+          "rank": 42,
+          "path": [
+            1557803361,
+            1557803363
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            813186,
+            15026,
+            171786
+          ]
+        },
+        {
+          "birth": [
+            1557803361,
+            1557803363
+          ],
+          "rank": 42,
+          "path": [
+            1557803372,
+            1557803361,
+            1557803363
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1603803,
+            224409,
+            171786
+          ]
+        },
+        {
+          "birth": [
+            1557803361,
+            1557803363
+          ],
+          "rank": 42,
+          "path": [
+            1557806226,
+            1557803361,
+            1557803363
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1255076,
+            57777,
+            687146
+          ]
+        },
+        {
+          "birth": [
+            1557803361,
+            1557803363
+          ],
+          "rank": 42,
+          "path": [
+            1557803361,
+            1557803363,
+            1557803360
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1252747,
+            60106,
+            687146
+          ]
+        },
+        {
+          "birth": [
+            1557803361,
+            1557803363
+          ],
+          "rank": 42,
+          "path": [
+            1557803361,
+            1557803363,
+            1557803362
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1813186,
+            15026,
+            171786
+          ]
+        },
+        {
+          "birth": [
+            1557803364,
+            1557803367
+          ],
+          "rank": 23,
+          "path": [
+            1557803364,
+            1557803367
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            894511,
+            105488,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557803364,
+            1557803367
+          ],
+          "rank": 23,
+          "path": [
+            1557803384,
+            1557803364,
+            1557803367
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1578047,
+            421952,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557803364,
+            1557803367
+          ],
+          "rank": 23,
+          "path": [
+            1557803364,
+            1557803367,
+            1557803365
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1894511,
+            105488,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557803364,
+            1557803367
+          ],
+          "rank": 23,
+          "path": [
+            1557803364,
+            1557803367,
+            1557803366
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1578047,
+            421952,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557804353,
+            1557804355
+          ],
+          "rank": 39,
+          "path": [
+            1557804353,
+            1557804355
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            673808,
+            12015,
+            314176
+          ]
+        },
+        {
+          "birth": [
+            1557804353,
+            1557804355
+          ],
+          "rank": 39,
+          "path": [
+            1557804364,
+            1557804353,
+            1557804355
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1080257,
+            112352,
+            807390
+          ]
+        },
+        {
+          "birth": [
+            1557804353,
+            1557804355
+          ],
+          "rank": 39,
+          "path": [
+            1557804866,
+            1557804353,
+            1557804355
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1044883,
+            75110,
+            880005
+          ]
+        },
+        {
+          "birth": [
+            1557804353,
+            1557804355
+          ],
+          "rank": 39,
+          "path": [
+            1557804353,
+            1557804355,
+            1557804352
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1021224,
+            30183,
+            948591
+          ]
+        },
+        {
+          "birth": [
+            1557804353,
+            1557804355
+          ],
+          "rank": 39,
+          "path": [
+            1557804353,
+            1557804355,
+            1557804354
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1020366,
+            42536,
+            937097
+          ]
+        },
+        {
+          "birth": [
+            1557804358,
+            1557804364
+          ],
+          "rank": 10,
+          "path": [
+            1557804358,
+            1557804364
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            755277,
+            66908,
+            177813
+          ]
+        },
+        {
+          "birth": [
+            1557804358,
+            1557804364
+          ],
+          "rank": 10,
+          "path": [
+            1557804359,
+            1557804358,
+            1557804364
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1021109,
+            267635,
+            711254
+          ]
+        },
+        {
+          "birth": [
+            1557804358,
+            1557804364
+          ],
+          "rank": 10,
+          "path": [
+            1557804358,
+            1557804364,
+            1557804353
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1268231,
+            280871,
+            450896
+          ]
+        },
+        {
+          "birth": [
+            1557804358,
+            1557804364
+          ],
+          "rank": 10,
+          "path": [
+            1557804358,
+            1557804364,
+            1557804367
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1157748,
+            67434,
+            774817
+          ]
+        },
+        {
+          "birth": [
+            1557804376,
+            1557804900
+          ],
+          "rank": 31,
+          "path": [
+            1557804376,
+            1557804900
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            763796,
+            59094,
+            177108
+          ]
+        },
+        {
+          "birth": [
+            1557804376,
+            1557804900
+          ],
+          "rank": 31,
+          "path": [
+            1557804379,
+            1557804376,
+            1557804900
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1162100,
+            68722,
+            769177
+          ]
+        },
+        {
+          "birth": [
+            1557804376,
+            1557804900
+          ],
+          "rank": 31,
+          "path": [
+            1557804400,
+            1557804376,
+            1557804900
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1332889,
+            230462,
+            436648
+          ]
+        },
+        {
+          "birth": [
+            1557804376,
+            1557804900
+          ],
+          "rank": 31,
+          "path": [
+            1557804376,
+            1557804900,
+            1557804903
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1131006,
+            107045,
+            761947
+          ]
+        },
+        {
+          "birth": [
+            1557804376,
+            1557804900
+          ],
+          "rank": 31,
+          "path": [
+            1557804376,
+            1557804900,
+            1557804920
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1430484,
+            161784,
+            407730
+          ]
+        },
+        {
+          "birth": [
+            1557804710,
+            1557804711
+          ],
+          "rank": 11,
+          "path": [
+            1557804710,
+            1557804711
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            812803,
+            187196,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557804710,
+            1557804711
+          ],
+          "rank": 11,
+          "path": [
+            1557804716,
+            1557804710,
+            1557804711
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1513594,
+            486405,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557804710,
+            1557804711
+          ],
+          "rank": 11,
+          "path": [
+            1557804889,
+            1557804710,
+            1557804711
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1477126,
+            522873,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557804710,
+            1557804711
+          ],
+          "rank": 11,
+          "path": [
+            1557804710,
+            1557804711,
+            1557804708
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1300468,
+            520240,
+            179291
+          ]
+        },
+        {
+          "birth": [
+            1557804710,
+            1557804711
+          ],
+          "rank": 11,
+          "path": [
+            1557804710,
+            1557804711,
+            1557804709
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1483333,
+            337374,
+            179291
+          ]
+        },
+        {
+          "birth": [
+            1557804713,
+            1557804715
+          ],
+          "rank": 38,
+          "path": [
+            1557804713,
+            1557804715
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            698322,
+            11920,
+            289756
+          ]
+        },
+        {
+          "birth": [
+            1557804713,
+            1557804715
+          ],
+          "rank": 38,
+          "path": [
+            1557804718,
+            1557804713,
+            1557804715
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1186972,
+            62023,
+            751003
+          ]
+        },
+        {
+          "birth": [
+            1557804713,
+            1557804715
+          ],
+          "rank": 38,
+          "path": [
+            1557804758,
+            1557804713,
+            1557804715
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1188929,
+            34275,
+            776794
+          ]
+        },
+        {
+          "birth": [
+            1557804713,
+            1557804715
+          ],
+          "rank": 38,
+          "path": [
+            1557804713,
+            1557804715,
+            1557804712
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1085755,
+            51116,
+            863127
+          ]
+        },
+        {
+          "birth": [
+            1557804713,
+            1557804715
+          ],
+          "rank": 38,
+          "path": [
+            1557804713,
+            1557804715,
+            1557804714
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1101824,
+            16773,
+            881401
+          ]
+        },
+        {
+          "birth": [
+            1557804722,
+            1557804723
+          ],
+          "rank": 30,
+          "path": [
+            1557804722,
+            1557804723
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            680427,
+            21932,
+            297639
+          ]
+        },
+        {
+          "birth": [
+            1557804722,
+            1557804723
+          ],
+          "rank": 30,
+          "path": [
+            1557804677,
+            1557804722,
+            1557804723
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1041502,
+            64755,
+            893742
+          ]
+        },
+        {
+          "birth": [
+            1557804722,
+            1557804723
+          ],
+          "rank": 30,
+          "path": [
+            1557804734,
+            1557804722,
+            1557804723
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1042283,
+            42867,
+            914848
+          ]
+        },
+        {
+          "birth": [
+            1557804722,
+            1557804723
+          ],
+          "rank": 30,
+          "path": [
+            1557804722,
+            1557804723,
+            1557804720
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1041586,
+            53765,
+            904648
+          ]
+        },
+        {
+          "birth": [
+            1557804722,
+            1557804723
+          ],
+          "rank": 30,
+          "path": [
+            1557804722,
+            1557804723,
+            1557804721
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1042285,
+            69243,
+            888471
+          ]
+        },
+        {
+          "birth": [
+            1557804724,
+            1557804727
+          ],
+          "rank": 17,
+          "path": [
+            1557804724,
+            1557804727
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            684534,
+            13501,
+            301964
+          ]
+        },
+        {
+          "birth": [
+            1557804724,
+            1557804727
+          ],
+          "rank": 17,
+          "path": [
+            1557804692,
+            1557804724,
+            1557804727
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1061297,
+            41248,
+            897453
+          ]
+        },
+        {
+          "birth": [
+            1557804724,
+            1557804727
+          ],
+          "rank": 17,
+          "path": [
+            1557804712,
+            1557804724,
+            1557804727
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1047373,
+            55957,
+            896669
+          ]
+        },
+        {
+          "birth": [
+            1557804724,
+            1557804727
+          ],
+          "rank": 17,
+          "path": [
+            1557804724,
+            1557804727,
+            1557804725
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1177240,
+            18924,
+            803835
+          ]
+        },
+        {
+          "birth": [
+            1557804724,
+            1557804727
+          ],
+          "rank": 17,
+          "path": [
+            1557804724,
+            1557804727,
+            1557804726
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1077536,
+            125114,
+            797349
+          ]
+        },
+        {
+          "birth": [
+            1557804774,
+            1557804775
+          ],
+          "rank": 19,
+          "path": [
+            1557804774,
+            1557804775
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            785948,
+            31899,
+            182151
+          ]
+        },
+        {
+          "birth": [
+            1557804774,
+            1557804775
+          ],
+          "rank": 19,
+          "path": [
+            1557804585,
+            1557804774,
+            1557804775
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1461434,
+            123969,
+            414595
+          ]
+        },
+        {
+          "birth": [
+            1557804774,
+            1557804775
+          ],
+          "rank": 19,
+          "path": [
+            1557804780,
+            1557804774,
+            1557804775
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1171566,
+            49535,
+            778898
+          ]
+        },
+        {
+          "birth": [
+            1557804774,
+            1557804775
+          ],
+          "rank": 19,
+          "path": [
+            1557804774,
+            1557804775,
+            1557804772
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1505878,
+            72536,
+            421584
+          ]
+        },
+        {
+          "birth": [
+            1557804774,
+            1557804775
+          ],
+          "rank": 19,
+          "path": [
+            1557804774,
+            1557804775,
+            1557804773
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1143163,
+            76305,
+            780530
+          ]
+        },
+        {
+          "birth": [
+            1557804777,
+            1557804782
+          ],
+          "rank": 22,
+          "path": [
+            1557804777,
+            1557804782
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            724786,
+            98003,
+            177210
+          ]
+        },
+        {
+          "birth": [
+            1557804777,
+            1557804782
+          ],
+          "rank": 22,
+          "path": [
+            1557804694,
+            1557804777,
+            1557804782
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1277834,
+            294911,
+            427253
+          ]
+        },
+        {
+          "birth": [
+            1557804777,
+            1557804782
+          ],
+          "rank": 22,
+          "path": [
+            1557804779,
+            1557804777,
+            1557804782
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1071086,
+            161795,
+            767117
+          ]
+        },
+        {
+          "birth": [
+            1557804777,
+            1557804782
+          ],
+          "rank": 22,
+          "path": [
+            1557804777,
+            1557804782,
+            1557804770
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1283874,
+            538915,
+            177210
+          ]
+        },
+        {
+          "birth": [
+            1557804777,
+            1557804782
+          ],
+          "rank": 22,
+          "path": [
+            1557804777,
+            1557804782,
+            1557804783
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1119648,
+            171510,
+            708840
+          ]
+        },
+        {
+          "birth": [
+            1557804865,
+            1557804876
+          ],
+          "rank": 5,
+          "path": [
+            1557804865,
+            1557804876
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            680204,
+            15211,
+            304583
+          ]
+        },
+        {
+          "birth": [
+            1557804865,
+            1557804876
+          ],
+          "rank": 5,
+          "path": [
+            1557804674,
+            1557804865,
+            1557804876
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1042247,
+            37459,
+            920293
+          ]
+        },
+        {
+          "birth": [
+            1557804865,
+            1557804876
+          ],
+          "rank": 5,
+          "path": [
+            1557804867,
+            1557804865,
+            1557804876
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1028138,
+            45171,
+            926689
+          ]
+        },
+        {
+          "birth": [
+            1557804865,
+            1557804876
+          ],
+          "rank": 5,
+          "path": [
+            1557804865,
+            1557804876,
+            1557804870
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1037477,
+            24944,
+            937577
+          ]
+        },
+        {
+          "birth": [
+            1557804865,
+            1557804876
+          ],
+          "rank": 5,
+          "path": [
+            1557804865,
+            1557804876,
+            1557804879
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1041943,
+            60375,
+            897680
+          ]
+        },
+        {
+          "birth": [
+            1557804866,
+            1557804867
+          ],
+          "rank": 18,
+          "path": [
+            1557804866,
+            1557804867
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            672638,
+            6134,
+            321227
+          ]
+        },
+        {
+          "birth": [
+            1557804866,
+            1557804867
+          ],
+          "rank": 18,
+          "path": [
+            1557804353,
+            1557804866,
+            1557804867
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1045540,
+            76680,
+            877779
+          ]
+        },
+        {
+          "birth": [
+            1557804866,
+            1557804867
+          ],
+          "rank": 18,
+          "path": [
+            1557804878,
+            1557804866,
+            1557804867
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1071922,
+            73931,
+            854146
+          ]
+        },
+        {
+          "birth": [
+            1557804866,
+            1557804867
+          ],
+          "rank": 18,
+          "path": [
+            1557804866,
+            1557804867,
+            1557804864
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1020499,
+            21995,
+            957504
+          ]
+        },
+        {
+          "birth": [
+            1557804866,
+            1557804867
+          ],
+          "rank": 18,
+          "path": [
+            1557804866,
+            1557804867,
+            1557804865
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1016311,
+            25673,
+            958014
+          ]
+        },
+        {
+          "birth": [
+            1557806105,
+            1557806110
+          ],
+          "rank": 33,
+          "path": [
+            1557806105,
+            1557806110
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            791176,
+            30251,
+            178571
+          ]
+        },
+        {
+          "birth": [
+            1557806105,
+            1557806110
+          ],
+          "rank": 33,
+          "path": [
+            1557804582,
+            1557806105,
+            1557806110
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1547795,
+            273633,
+            178571
+          ]
+        },
+        {
+          "birth": [
+            1557806105,
+            1557806110
+          ],
+          "rank": 33,
+          "path": [
+            1557806107,
+            1557806105,
+            1557806110
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1221314,
+            64400,
+            714285
+          ]
+        },
+        {
+          "birth": [
+            1557806105,
+            1557806110
+          ],
+          "rank": 33,
+          "path": [
+            1557806105,
+            1557806110,
+            1557806111
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1164707,
+            121006,
+            714285
+          ]
+        },
+        {
+          "birth": [
+            1557806122,
+            1557806123
+          ],
+          "rank": 27,
+          "path": [
+            1557806122,
+            1557806123
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            691024,
+            8642,
+            300333
+          ]
+        },
+        {
+          "birth": [
+            1557806122,
+            1557806123
+          ],
+          "rank": 27,
+          "path": [
+            1557806125,
+            1557806122,
+            1557806123
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1076298,
+            33844,
+            889857
+          ]
+        },
+        {
+          "birth": [
+            1557806122,
+            1557806123
+          ],
+          "rank": 27,
+          "path": [
+            1557806133,
+            1557806122,
+            1557806123
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1074774,
+            11071,
+            914153
+          ]
+        },
+        {
+          "birth": [
+            1557806122,
+            1557806123
+          ],
+          "rank": 27,
+          "path": [
+            1557806122,
+            1557806123,
+            1557806120
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1083007,
+            42138,
+            874853
+          ]
+        },
+        {
+          "birth": [
+            1557806122,
+            1557806123
+          ],
+          "rank": 27,
+          "path": [
+            1557806122,
+            1557806123,
+            1557806121
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1057576,
+            9755,
+            932668
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806150,
+            1557806151
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            769897,
+            53135,
+            176967
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806857,
+            1557806150,
+            1557806151
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1079591,
+            212540,
+            707868
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806150,
+            1557806151,
+            1557806148
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1206250,
+            85880,
+            707868
+          ]
+        },
+        {
+          "birth": [
+            1557806150,
+            1557806151
+          ],
+          "rank": 49,
+          "path": [
+            1557806150,
+            1557806151,
+            1557806149
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1453771,
+            369261,
+            176967
+          ]
+        },
+        {
+          "birth": [
+            1557806220,
+            1557806223
+          ],
+          "rank": 33,
+          "path": [
+            1557806220,
+            1557806223
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            827689,
+            172310,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806220,
+            1557806223
+          ],
+          "rank": 33,
+          "path": [
+            1557806209,
+            1557806220,
+            1557806223
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1310757,
+            689242,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806220,
+            1557806223
+          ],
+          "rank": 33,
+          "path": [
+            1557806220,
+            1557806223,
+            1557806221
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1310757,
+            689242,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806228,
+            1557806231
+          ],
+          "rank": 1,
+          "path": [
+            1557806228,
+            1557806231
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            784545,
+            33477,
+            181977
+          ]
+        },
+        {
+          "birth": [
+            1557806228,
+            1557806231
+          ],
+          "rank": 1,
+          "path": [
+            1557806260,
+            1557806228,
+            1557806231
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1138183,
+            133908,
+            727908
+          ]
+        },
+        {
+          "birth": [
+            1557806228,
+            1557806231
+          ],
+          "rank": 1,
+          "path": [
+            1557806228,
+            1557806231,
+            1557806229
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1261426,
+            10665,
+            727908
+          ]
+        },
+        {
+          "birth": [
+            1557806228,
+            1557806231
+          ],
+          "rank": 1,
+          "path": [
+            1557806228,
+            1557806231,
+            1557806230
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1506514,
+            311508,
+            181977
+          ]
+        },
+        {
+          "birth": [
+            1557806249,
+            1557806294
+          ],
+          "rank": 20,
+          "path": [
+            1557806249,
+            1557806294
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            779496,
+            38966,
+            181537
+          ]
+        },
+        {
+          "birth": [
+            1557806249,
+            1557806294
+          ],
+          "rank": 20,
+          "path": [
+            1557806251,
+            1557806249,
+            1557806294
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1178479,
+            67031,
+            754488
+          ]
+        },
+        {
+          "birth": [
+            1557806249,
+            1557806294
+          ],
+          "rank": 20,
+          "path": [
+            1557806254,
+            1557806249,
+            1557806294
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1407904,
+            119636,
+            472459
+          ]
+        },
+        {
+          "birth": [
+            1557806249,
+            1557806294
+          ],
+          "rank": 20,
+          "path": [
+            1557806249,
+            1557806294,
+            1557806295
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1117984,
+            155864,
+            726151
+          ]
+        },
+        {
+          "birth": [
+            1557806249,
+            1557806294
+          ],
+          "rank": 20,
+          "path": [
+            1557806249,
+            1557806294,
+            1557806300
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1779496,
+            38966,
+            181537
+          ]
+        },
+        {
+          "birth": [
+            1557806257,
+            1557806259
+          ],
+          "rank": 6,
+          "path": [
+            1557806257,
+            1557806259
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            771203,
+            47226,
+            181569
+          ]
+        },
+        {
+          "birth": [
+            1557806257,
+            1557806259
+          ],
+          "rank": 6,
+          "path": [
+            1557806234,
+            1557806257,
+            1557806259
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1433427,
+            385002,
+            181569
+          ]
+        },
+        {
+          "birth": [
+            1557806257,
+            1557806259
+          ],
+          "rank": 6,
+          "path": [
+            1557806268,
+            1557806257,
+            1557806259
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1185653,
+            88067,
+            726279
+          ]
+        },
+        {
+          "birth": [
+            1557806257,
+            1557806259
+          ],
+          "rank": 6,
+          "path": [
+            1557806257,
+            1557806259,
+            1557806256
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1771203,
+            47226,
+            181569
+          ]
+        },
+        {
+          "birth": [
+            1557806257,
+            1557806259
+          ],
+          "rank": 6,
+          "path": [
+            1557806257,
+            1557806259,
+            1557806258
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1084812,
+            188907,
+            726279
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806298,
+            1557806299
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            723645,
+            91163,
+            185190
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806301,
+            1557806298,
+            1557806299
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1089820,
+            119489,
+            790690
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806321,
+            1557806298,
+            1557806299
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1204725,
+            369513,
+            425761
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806298,
+            1557806299,
+            1557806296
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1276273,
+            272093,
+            451632
+          ]
+        },
+        {
+          "birth": [
+            1557806298,
+            1557806299
+          ],
+          "rank": 6,
+          "path": [
+            1557806298,
+            1557806299,
+            1557806297
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1063647,
+            167251,
+            769101
+          ]
+        },
+        {
+          "birth": [
+            1557806313,
+            1557806318
+          ],
+          "rank": 16,
+          "path": [
+            1557806313,
+            1557806318
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806313,
+            1557806318
+          ],
+          "rank": 16,
+          "path": [
+            1557806315,
+            1557806313,
+            1557806318
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            2000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806313,
+            1557806318
+          ],
+          "rank": 16,
+          "path": [
+            1557806313,
+            1557806318,
+            1557806306
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1818653,
+            2298,
+            179047
+          ]
+        },
+        {
+          "birth": [
+            1557806313,
+            1557806318
+          ],
+          "rank": 16,
+          "path": [
+            1557806313,
+            1557806318,
+            1557806319
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1818653,
+            2298,
+            179047
+          ]
+        },
+        {
+          "birth": [
+            1557806417,
+            1557806419
+          ],
+          "rank": 45,
+          "path": [
+            1557806417,
+            1557806419
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            792130,
+            22803,
+            185065
+          ]
+        },
+        {
+          "birth": [
+            1557806417,
+            1557806419
+          ],
+          "rank": 45,
+          "path": [
+            1557806428,
+            1557806417,
+            1557806419
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1465977,
+            76543,
+            457478
+          ]
+        },
+        {
+          "birth": [
+            1557806417,
+            1557806419
+          ],
+          "rank": 45,
+          "path": [
+            1557806546,
+            1557806417,
+            1557806419
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1185227,
+            40825,
+            773946
+          ]
+        },
+        {
+          "birth": [
+            1557806417,
+            1557806419
+          ],
+          "rank": 45,
+          "path": [
+            1557806417,
+            1557806419,
+            1557806416
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1168522,
+            91213,
+            740263
+          ]
+        },
+        {
+          "birth": [
+            1557806424,
+            1557806427
+          ],
+          "rank": 5,
+          "path": [
+            1557806424,
+            1557806427
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            818907,
+            14426,
+            166666
+          ]
+        },
+        {
+          "birth": [
+            1557806424,
+            1557806427
+          ],
+          "rank": 5,
+          "path": [
+            1557806448,
+            1557806424,
+            1557806427
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1818907,
+            14426,
+            166666
+          ]
+        },
+        {
+          "birth": [
+            1557806424,
+            1557806427
+          ],
+          "rank": 5,
+          "path": [
+            1557806948,
+            1557806424,
+            1557806427
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1275628,
+            57704,
+            666666
+          ]
+        },
+        {
+          "birth": [
+            1557806424,
+            1557806427
+          ],
+          "rank": 5,
+          "path": [
+            1557806424,
+            1557806427,
+            1557806425
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1275628,
+            57704,
+            666666
+          ]
+        },
+        {
+          "birth": [
+            1557806582,
+            1557806588
+          ],
+          "rank": 44,
+          "path": [
+            1557806582,
+            1557806588
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            857483,
+            142516,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806582,
+            1557806588
+          ],
+          "rank": 44,
+          "path": [
+            1557806549,
+            1557806582,
+            1557806588
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1429932,
+            570067,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806582,
+            1557806588
+          ],
+          "rank": 44,
+          "path": [
+            1557806582,
+            1557806588,
+            1557806591
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1429932,
+            570067,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806674,
+            1557807009
+          ],
+          "rank": 28,
+          "path": [
+            1557806674,
+            1557807009
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806674,
+            1557807009
+          ],
+          "rank": 28,
+          "path": [
+            1557806675,
+            1557806674,
+            1557807009
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            2000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806866,
+            1557806867
+          ],
+          "rank": 5,
+          "path": [
+            1557806866,
+            1557806867
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            740467,
+            82514,
+            177018
+          ]
+        },
+        {
+          "birth": [
+            1557806866,
+            1557806867
+          ],
+          "rank": 5,
+          "path": [
+            1557806497,
+            1557806866,
+            1557806867
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1315203,
+            269897,
+            414899
+          ]
+        },
+        {
+          "birth": [
+            1557806866,
+            1557806867
+          ],
+          "rank": 5,
+          "path": [
+            1557806878,
+            1557806866,
+            1557806867
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1102716,
+            133824,
+            763458
+          ]
+        },
+        {
+          "birth": [
+            1557806866,
+            1557806867
+          ],
+          "rank": 5,
+          "path": [
+            1557806866,
+            1557806867,
+            1557806864
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1267510,
+            307374,
+            425114
+          ]
+        },
+        {
+          "birth": [
+            1557806866,
+            1557806867
+          ],
+          "rank": 5,
+          "path": [
+            1557806866,
+            1557806867,
+            1557806865
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1130192,
+            103795,
+            766012
+          ]
+        },
+        {
+          "birth": [
+            1557806872,
+            1557806875
+          ],
+          "rank": 36,
+          "path": [
+            1557806872,
+            1557806875
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            771486,
+            56936,
+            171577
+          ]
+        },
+        {
+          "birth": [
+            1557806872,
+            1557806875
+          ],
+          "rank": 36,
+          "path": [
+            1557806500,
+            1557806872,
+            1557806875
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1422994,
+            405428,
+            171577
+          ]
+        },
+        {
+          "birth": [
+            1557806872,
+            1557806875
+          ],
+          "rank": 36,
+          "path": [
+            1557806896,
+            1557806872,
+            1557806875
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1242097,
+            71592,
+            686310
+          ]
+        },
+        {
+          "birth": [
+            1557806872,
+            1557806875
+          ],
+          "rank": 36,
+          "path": [
+            1557806872,
+            1557806875,
+            1557806874
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1085944,
+            227745,
+            686310
+          ]
+        },
+        {
+          "birth": [
+            1557806949,
+            1557806970
+          ],
+          "rank": 5,
+          "path": [
+            1557806949,
+            1557806970
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            782498,
+            38468,
+            179032
+          ]
+        },
+        {
+          "birth": [
+            1557806949,
+            1557806970
+          ],
+          "rank": 5,
+          "path": [
+            1557806951,
+            1557806949,
+            1557806970
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1574723,
+            246244,
+            179032
+          ]
+        },
+        {
+          "birth": [
+            1557806949,
+            1557806970
+          ],
+          "rank": 5,
+          "path": [
+            1557806957,
+            1557806949,
+            1557806970
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1156036,
+            127832,
+            716131
+          ]
+        },
+        {
+          "birth": [
+            1557806949,
+            1557806970
+          ],
+          "rank": 5,
+          "path": [
+            1557806949,
+            1557806970,
+            1557806971
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1543629,
+            277337,
+            179032
+          ]
+        },
+        {
+          "birth": [
+            1557806949,
+            1557806970
+          ],
+          "rank": 5,
+          "path": [
+            1557806949,
+            1557806970,
+            1557806973
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1233544,
+            50323,
+            716131
+          ]
+        },
+        {
+          "birth": [
+            1557806952,
+            1557806964
+          ],
+          "rank": 37,
+          "path": [
+            1557806952,
+            1557806964
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            715221,
+            100156,
+            184622
+          ]
+        },
+        {
+          "birth": [
+            1557806952,
+            1557806964
+          ],
+          "rank": 37,
+          "path": [
+            1557806955,
+            1557806952,
+            1557806964
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1118838,
+            142670,
+            738491
+          ]
+        },
+        {
+          "birth": [
+            1557806952,
+            1557806964
+          ],
+          "rank": 37,
+          "path": [
+            1557807044,
+            1557806952,
+            1557806964
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1234466,
+            580910,
+            184622
+          ]
+        },
+        {
+          "birth": [
+            1557806952,
+            1557806964
+          ],
+          "rank": 37,
+          "path": [
+            1557806952,
+            1557806964,
+            1557806932
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1206068,
+            361927,
+            432003
+          ]
+        },
+        {
+          "birth": [
+            1557806952,
+            1557806964
+          ],
+          "rank": 37,
+          "path": [
+            1557806952,
+            1557806964,
+            1557806967
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1063994,
+            145615,
+            790389
+          ]
+        },
+        {
+          "birth": [
+            1557806962,
+            1557806974
+          ],
+          "rank": 13,
+          "path": [
+            1557806962,
+            1557806974
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806962,
+            1557806974
+          ],
+          "rank": 13,
+          "path": [
+            1557806917,
+            1557806962,
+            1557806974
+          ],
+          "stationary": "gradient_voltage",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            2000000,
+            0,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806962,
+            1557806974
+          ],
+          "rank": 13,
+          "path": [
+            1557806962,
+            1557806974,
+            1557806969
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1875271,
+            124728,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806962,
+            1557806974
+          ],
+          "rank": 13,
+          "path": [
+            1557806962,
+            1557806974,
+            1557806975
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1875271,
+            124728,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806984,
+            1557807032
+          ],
+          "rank": 35,
+          "path": [
+            1557806984,
+            1557807032
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            880594,
+            119405,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806984,
+            1557807032
+          ],
+          "rank": 35,
+          "path": [
+            1557806660,
+            1557806984,
+            1557807032
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1642023,
+            357976,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806984,
+            1557807032
+          ],
+          "rank": 35,
+          "path": [
+            1557806987,
+            1557806984,
+            1557807032
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1573727,
+            426272,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806984,
+            1557807032
+          ],
+          "rank": 35,
+          "path": [
+            1557806984,
+            1557807032,
+            1557807012
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": false,
+          "squared_norm_floor_millionths": [
+            1522376,
+            477623,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1557806998,
+            1557807004
+          ],
+          "rank": 3,
+          "path": [
+            1557806998,
+            1557807004
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            766816,
+            28685,
+            204497
+          ]
+        },
+        {
+          "birth": [
+            1557806998,
+            1557807004
+          ],
+          "rank": 3,
+          "path": [
+            1557806999,
+            1557806998,
+            1557807004
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1067266,
+            114743,
+            817990
+          ]
+        },
+        {
+          "birth": [
+            1557806998,
+            1557807004
+          ],
+          "rank": 3,
+          "path": [
+            1557806998,
+            1557807004,
+            1557806993
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1324942,
+            190646,
+            484410
+          ]
+        },
+        {
+          "birth": [
+            1557806998,
+            1557807004
+          ],
+          "rank": 3,
+          "path": [
+            1557806998,
+            1557807004,
+            1557807007
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1156878,
+            20065,
+            823055
+          ]
+        },
+        {
+          "birth": [
+            1557807010,
+            1557807011
+          ],
+          "rank": 3,
+          "path": [
+            1557807010,
+            1557807011
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            799803,
+            12854,
+            187341
+          ]
+        },
+        {
+          "birth": [
+            1557807010,
+            1557807011
+          ],
+          "rank": 3,
+          "path": [
+            1557807057,
+            1557807010,
+            1557807011
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1199214,
+            51418,
+            749367
+          ]
+        },
+        {
+          "birth": [
+            1557807010,
+            1557807011
+          ],
+          "rank": 3,
+          "path": [
+            1557807010,
+            1557807011,
+            1557807008
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1199214,
+            51418,
+            749367
+          ]
+        },
+        {
+          "birth": [
+            1557807058,
+            1557807059
+          ],
+          "rank": 7,
+          "path": [
+            1557807058,
+            1557807059
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            697281,
+            9556,
+            293161
+          ]
+        },
+        {
+          "birth": [
+            1557807058,
+            1557807059
+          ],
+          "rank": 7,
+          "path": [
+            1557806929,
+            1557807058,
+            1557807059
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1098233,
+            126228,
+            775537
+          ]
+        },
+        {
+          "birth": [
+            1557807058,
+            1557807059
+          ],
+          "rank": 7,
+          "path": [
+            1557807070,
+            1557807058,
+            1557807059
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1183348,
+            46733,
+            769918
+          ]
+        },
+        {
+          "birth": [
+            1557807058,
+            1557807059
+          ],
+          "rank": 7,
+          "path": [
+            1557807058,
+            1557807059,
+            1557807056
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1093150,
+            42260,
+            864589
+          ]
+        },
+        {
+          "birth": [
+            1557807058,
+            1557807059
+          ],
+          "rank": 7,
+          "path": [
+            1557807058,
+            1557807059,
+            1557807057
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1070721,
+            42347,
+            886931
+          ]
+        },
+        {
+          "birth": [
+            1557807062,
+            1557807063
+          ],
+          "rank": 7,
+          "path": [
+            1557807062,
+            1557807063
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            723646,
+            91619,
+            184733
+          ]
+        },
+        {
+          "birth": [
+            1557807062,
+            1557807063
+          ],
+          "rank": 7,
+          "path": [
+            1557807017,
+            1557807062,
+            1557807063
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1290989,
+            524276,
+            184733
+          ]
+        },
+        {
+          "birth": [
+            1557807062,
+            1557807063
+          ],
+          "rank": 7,
+          "path": [
+            1557807068,
+            1557807062,
+            1557807063
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1139933,
+            121132,
+            738934
+          ]
+        },
+        {
+          "birth": [
+            1557807062,
+            1557807063
+          ],
+          "rank": 7,
+          "path": [
+            1557807062,
+            1557807063,
+            1557807060
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1295289,
+            266655,
+            438055
+          ]
+        },
+        {
+          "birth": [
+            1557807062,
+            1557807063
+          ],
+          "rank": 7,
+          "path": [
+            1557807062,
+            1557807063,
+            1557807061
+          ],
+          "stationary": "nonzero_loop_sum",
+          "face_response": true,
+          "squared_norm_floor_millionths": [
+            1051698,
+            178878,
+            769422
+          ]
+        }
+      ]
+    }
+  ]
+}
