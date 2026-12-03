@@ -122,6 +122,49 @@ for Row 3, an observer needs a calibrated correspondence between that
 parameter and its recorded hand, alongside a recurring signal from
 the excitation. [Observer clock comparisons](../../../v3/CLOCKS.md)
 
+## What can oscillate after the ordinary recorded formation?
+
+The preceding weak test asks about spin correlations at two fixed ports.
+The same strict birth fixes the pair's initial locations, which lets
+its subsequent motion carry observable phase differences. We left all
+30 seams of the one-cell exchange aperture open and compared each
+port's vacant, upper or lower reading after a delay. Both weak signs
+are recorded at the end. The launch uses only the ordinary strict
+formation record. On these records the pair is adjacent in 100% of
+copies at launch, 99.3560% at exposure $\pi/2$, 98.9944% at $3\pi$ and
+99.3484% at $4\pi$. The simultaneous 99% half-width is 0.053 percentage
+points on 16,777,216 simulated starts per setting. The independent
+booked hand provides cosine and sine click records paired with the
+addresses. Both copies of the hand use the same assigned exposure as
+the pair. [Paired location and hand counts](separation.json) ·
+[Executable comparison](separation.py)
+
+The closed single-link control stays adjacent with probability one.
+The full-cell aperture has several distinct frequencies in the
+adjacency probability. This follows exactly without a numerical
+frequency fit. A constant plus one sinusoid would satisfy
+$P''(0)P^{(6)}(0)-(P^{(4)}(0))^2=0$. Direct integer matrix
+multiplication gives the derivatives $-2,529,-142951$ and a discrepancy
+of $6061$. Adding a common energy to the two-load sector leaves every
+compared location probability unchanged. The observed modulation is
+set by differences between spatial exchange modes. The pilot frequency
+decomposition found individual terms below one percentage point and
+therefore used tighter count bounds for this replay. This test gives
+a signal initiated by ordinary formation on the specified continuous
+aperture. The archived native primary services restore the input at the
+tested completed cuts.
+
+OPH's rest-phase mechanism is a separate comparison. Its proper-time
+action theorem gives phase $-mc^2\tau/\hbar$ for an excitation with
+the identified mass and timelike frame. Two coherent alternatives of
+the same tagged excitation can compare a phase difference
+$-mc^2(\tau_1-\tau_2)/\hbar$ when their proper durations are
+independently read and the router and reference phases are accounted
+for. The separation experiment compares evolution at specified model
+exposures. It leaves the same-tag proper-time interference measurement
+and vacuum-referenced energy attachment open. [Proper-time window
+theorem](../../../../../../Lean/Geometry/ProperTimeInternalAction.lean#L366)
+
 ## Replay
 
 From the RER root use the project Python environment.
@@ -129,4 +172,5 @@ From the RER root use the project Python environment.
 ```sh
 OPENBLAS_NUM_THREADS=1 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_03.exchange_clock.measure --verify
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_03.exchange_clock.modular_readout --verify
+OPENBLAS_NUM_THREADS=1 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_03.exchange_clock.separation --verify
 ```
