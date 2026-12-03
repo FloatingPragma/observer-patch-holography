@@ -64,6 +64,24 @@ def prepare(scratch, *, publish=False):
             audited[run] = counts
     if set(audited) != set(cards):
         raise ValueError("Missing registered electric endpoint audits")
+    storage_diagnostic = json.loads(get("level13-writeback/diagnostic.json"))
+    storage_start = json.loads(get("level13-writeback/start.json"))
+    storage_end = json.loads(get("level13-writeback/finish.json"))
+    release_kernel = manifests["level13"]["native_kernel_sha256"]
+    if (any(item["release"] != RELEASE or item["run"] != "level13" for item in (storage_diagnostic,storage_start,storage_end))
+            or storage_start["producer_source_sha256"] != release_kernel or storage_end["producer_source_sha256"] != release_kernel
+            or storage_start["native_output_bytes"] != manifests["level13"]["files"]["level13/material/rows.u8"]["bytes"]
+            or storage_end["previous_vm_settings"] != storage_start["previous_vm_settings"]
+            or storage_end["restored_vm_settings"] != storage_start["previous_vm_settings"]):
+        raise ValueError("Whole-sphere operational writeback record differs from the committed calculation")
+    control_sha = "3a9d66950851cea0fb897a32562d568906600a5d02f0c9cc4040e6fa5236bd04"
+    control = download(client, f"runs/{RELEASE}/worker/{control_sha}.py")
+    if sha256(control).hexdigest() != control_sha:
+        raise ValueError("Whole-sphere operational control source changed")
+    results["audits/replay/sphere_writeback.py"] = control
+    sphere_io = {"diagnostic":"audits/level13-writeback/diagnostic.json","start":"audits/level13-writeback/start.json",
+                 "finish":"audits/level13-writeback/finish.json","control_source":"audits/replay/sphere_writeback.py",
+                 "restoration_verified":True}
     io = json.loads(download(client,f"runs/{RELEASE}/supplement-control/archive-transfer-start.json"))
     if io["native_run"] != extra_id:
         raise ValueError("Transfer timing belongs to a different domain")
@@ -265,7 +283,7 @@ def prepare(scratch, *, publish=False):
              "complete_level202_discoveries":discoveries,
              "three_site_electrode_observations":electrode_assays,
              "signed_detector_surveys":columns,"complete_level202_graphs":graph_audits,"nested_level202_comparisons":nested,
-             "supplemental_storage_timing":transfer_name,"files":files,
+             "supplemental_storage_timing":transfer_name,"level13_operational_writeback":sphere_io,"files":files,
              "index_signature":{"algorithm":"Ed25519","file":"audits.ed25519","verification_key":"audits/public-key.pem",
                                 "pem_sha256":ANCHOR_SHA,"input":"exact downloaded audits.json bytes"}}
     index_path = dest/"audits.json"
