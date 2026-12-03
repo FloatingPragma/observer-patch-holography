@@ -1,0 +1,10 @@
+# Candidate pin and evidence custody
+
+| Role | Immutable source |
+| --- | --- |
+| Current OpenWave M10 pin | Interval Echo `09f062f77f7f540f2783f128ae6314c5d8b818ea`. [OpenWave specification of record](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m10_oph/research/m10_theory_canonical.md#1-specification-of-record-and-the-pin) |
+| Proposed candidate | Reciprocal Seam `161baf823dbdb809627b254cf5c2020964460dc2`, which adds the native signed electric seam comparison. The owner’s decision on the exact proposal is open. [Candidate revision](https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam) · [Re-pin proposal](../PR_Repin_Reciprocal_Seam/PR.md) |
+| Historical Level 202 booking | Versioned v3 material release `97abf81d868bea3e3a4753302094804e4798afdd`. The original archive fixes the birth and receiver. The electric replay supplies the signed measurements. [Historical material certificate in the evidence revision](https://github.com/FloatingPragma/observer-patch-holography/blob/0db5840217abe863e8afdc28a643a13f00183b2e/model/candidate_laws/reciprocal_seam/runs/level202-r3000/level202-central.json) |
+| Finite proofs and replay | Proof baseline `047a2e7ace6927210652b8a63a3d618319c0081c`. Lepton acquisition and replay bindings `0db5840217abe863e8afdc28a643a13f00183b2e`. [Versioned source manifest](https://github.com/FloatingPragma/observer-patch-holography/blob/0db5840217abe863e8afdc28a643a13f00183b2e/model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/SHA256SUMS) |
+
+The December 2026 acquisition and theorem checks are scoped to the adopted electric repair implementation in the listed evidence revision. The data shipped here are byte-identical to that revision's four compact receipts, with `fragmentation/results.json` deposited as `data/fragmentation.json`. The full archive and every supporting source stay at the listed revisions. [Package digests](SHA256SUMS)

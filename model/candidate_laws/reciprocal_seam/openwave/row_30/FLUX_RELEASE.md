@@ -27,7 +27,7 @@ The neutral mode calibrations separate three eigenphases of a supplied **spatial
 
 ## Replay
 
-The LDC player runs the six placements and both heralded branches in the browser. Each step shows the direct branch records or the predicted ideal analyser contrasts. [Play the matter-phase experiment](https://ldc.floatingpragma.ai/?experiment=row-30#experiment-player) · [Local player implementation](../../../../../../large-defect-collider/docs/LSS/row-30-experiment.js)
+The cleared-face phase experiment was retired from the player after an audit of the two births on the original face. Its six placements and ideal analyser contrasts remain reproducible at the archived revision. The current player starts before formation and reads the original material rails. [Archived prepared run](https://github.com/muellerberndt/large-defect-collider/blob/88410fa/docs/LSS/row-30-experiment.js) · [Corrected shard experiment](SHARD_DIMER_GUARD.md) · [Play the corrected Row 30 experiment](https://ldc.floatingpragma.ai/?experiment=row-30)
 
 Use sibling RER and LDC checkouts. The registered receipt records the SHA-256 hashes of the actual LDC WebAssembly material kernel and exact rational field implementation. Run from the RER root.
 

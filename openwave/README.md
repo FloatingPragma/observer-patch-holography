@@ -9,5 +9,6 @@ preparations and filings. [Package contents and audit](../docs/OPENWAVE_SUBMISSI
 
 Run `shasum -a 256 -c SHA256SUMS` from a filed package directory to verify the archived files.
 
+The [Row 1 preparation packet](1/README.md) contains the charge-quantization draft, evidence and filing HOLD.
 The [Row 4 preparation packet](4/README.md) contains the draft, evidence and filing checklist.
 The [Reciprocal Seam re-pin draft](PR_Repin_Reciprocal_Seam/PR.md) has its own entry.
