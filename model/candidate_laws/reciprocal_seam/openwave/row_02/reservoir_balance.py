@@ -1,6 +1,6 @@
 """Compare particle and hole readings relative to two native reservoir stocks.
 
-Use every strict formation on the four complete v3 spheres in the release manifest.
+Use every strict formation on the four archived complete spheres in the release manifest.
 Orient each seam from its incoming vacancy to its incoming double. On replicas,
 compare the signed weak readings to those two incoming local charge references,
 and collect the existing site and enrolled-bond work meters at the birth rank.
@@ -36,6 +36,7 @@ from pathlib import Path
 import numpy as np
 import sympy as sp
 
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_bytes, archived_run_path
 from model.experiments.joined_seam.replay import (
     DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP, charged_write,
 )
@@ -47,7 +48,6 @@ from ...thermal_probes.work.work_probe import (
 )
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "runs"
 STOCK_REFLECTION = (DOUBLE, 1, 2, 3, WEAK_DOWN, WEAK_UP, VACANT)
 MODELS = ("site", "bond")
 
@@ -217,7 +217,7 @@ def four_sites(history, peers, rank, vacant, double, counters):
 
 
 def archive_panel(spec, expected_hash):
-    path = RUNS / spec["archive"]
+    path = archived_run_path(spec["archive"])
     require(sha256(path.read_bytes()).hexdigest() == spec["archive_sha256"] == expected_hash,
             "Different complete sphere archive")
     with np.load(path, allow_pickle=False) as data:
@@ -286,7 +286,7 @@ def archive_panel(spec, expected_hash):
 
 def run():
     registered = json.loads((HERE / "load-work.json").read_text())["levels"]
-    manifest = json.loads((RUNS / "manifest.json").read_text())["runs"]
+    manifest = json.loads(archived_run_bytes("manifest.json"))["runs"]
     require([s["level"] for s in registered] == [s["level"] for s in manifest] == [1, 2, 3, 4],
             "Incomplete sphere domain")
     return dict(stock_readings=stock_readings(), weighted_stock_switch_basis_checks=verify_stock_switch(), levels=[

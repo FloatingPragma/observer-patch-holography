@@ -84,6 +84,8 @@ jobs:
             model/requirements.txt
             model/requirements-tests.txt
       - run: python -m pip install -r model/requirements-tests.txt
+      - name: Fetch the archived pre-electric revision
+        run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
       - name: Reciprocal Seam charged-stock energy and exterior source tests
         if: matrix.suite == 'replays'
         run: |
@@ -167,6 +169,8 @@ jobs:
           cache: pip
           cache-dependency-path: model/requirements.txt
       - run: python -m pip install -r model/requirements.txt
+      - name: Fetch the archived pre-electric revision
+        run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
       - name: Reproduce bound-pair capture, work and recoil readings
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia

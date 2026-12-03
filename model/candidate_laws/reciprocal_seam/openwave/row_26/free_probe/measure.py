@@ -6,6 +6,8 @@ import json
 
 import numpy as np
 
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_bytes
+
 from ...receipts import matches
 from .experiment import BALANCED_PANELS, BASE, OBSERVATIONS, PANELS, SUMMARY, counter_sites, references, require
 
@@ -245,7 +247,7 @@ def measure(balanced=False):
         "complete_native_preparations": len(k), "records_per_panel": 4,
         "source_load_order": [0, 2], "body_load_order": [0, 1, 2],
         "native_kernel_sha256": native_hash, "probability_table_sha256": table_hash,
-        "published_archive_sha256": sha256(BASE.read_bytes()).hexdigest(),
+        "published_archive_sha256": sha256(archived_run_bytes(BASE)).hexdigest(),
         "exterior_control_sha256": sha256(OBSERVATIONS.read_bytes()).hexdigest(),
         "full_native_record_stream_sha256": full_hash,
         "full_native_sharp_record_stream_sha256": sharp_digest,
