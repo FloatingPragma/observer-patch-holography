@@ -29,7 +29,7 @@ The first two source schedules set their gains before opening the Z target. They
 
 ## The three gauge-paper calibrations
 
-A different hypothesis uses the gauge paper's plaquette trace and renormalized couplings. For comparison, inserting each named input into the tree relation gives the following W-anchored values. [Bare plaquette, running-scale premises and matter-content alternative](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1065)
+A different hypothesis uses the gauge paper's plaquette trace and renormalized couplings. For comparison, inserting each named input into the tree relation gives the following W-anchored values. [Bare plaquette, running-scale premises and matter-content alternative](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1091)
 
 | Gauge-paper input | $\sin^2\theta_W$ | Tree conversion $m_W/\sqrt{1-\sin^2\theta_W}$ |
 | --- | ---: | ---: |

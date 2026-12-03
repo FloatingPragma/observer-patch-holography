@@ -1,6 +1,6 @@
 # Weighing and surveying the same repair
 
-Stations 1 and 3 on the complete 80-station Reciprocal Seam sphere recorded an isolated formation. We tested whether its work, its regional entropy and its surroundings supply the three readings needed for the gravity inference. The work collector and the entropy register both resolve a change. The complete relay timings give a finite obstruction to using them as an exact survey of the required proper ball. OW-26 remains open on this construction. [Gravity premises and finite area implication](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L218)
+Stations 1 and 3 on the complete 80-station Reciprocal Seam sphere recorded an isolated formation. We tested whether its work, its regional entropy and its surroundings supply the three readings needed for the gravity inference. The work collector and the entropy register both resolve a change. The complete relay timings give a finite obstruction to using them as an exact survey of the required proper ball. OW-26 remains open on this construction. [Gravity premises and finite area implication](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L223)
 
 ## What the receivers recorded
 

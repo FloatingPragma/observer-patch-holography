@@ -1,5 +1,11 @@
 # What can observers recognize about the neutral weak component?
 
+**The electric settlement produces an occupied, charge-zero weak daughter at every strict double–vacancy formation.** On the 320-observer sphere there were 20 such births. Each gave two singly occupied endpoints, one neutral and one carrying −e. The native ordinary contacts kept the neutral component at its birth endpoint. A booked exchange delivered it to a separate vacant receiver. The present source and receiver records admit both a light and a heavy neutral daughter at the same parent energy scale. The local row remains open. OpenWave asks for a light charge-zero excitation released in a decay. [Flux, release and energy comparison](FLUX_DAUGHTER.md) · [Official criterion](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion)
+
+## Earlier terminal reader on the December 1 material archive
+
+The counts below belong to the archived material-only law and detector. In the electric settlement the terminal material reader leaves the seam flux unread. For the compensated idle booking this gives opposite-sign probabilities of ½ on X and Y and one on Z. A joint phase reader acting on both birth stocks and the link can recover the three-axis correlation at birth. [Collider electric readout](https://github.com/muellerberndt/large-defect-collider/blob/1977ca7/ENGINE.md) · [Joint birth phase](../row_04/README.md)
+
 A third receiver and the original partner each recorded an outcome on an idle booked comparison after a strict load repair. We verified both endpoint copies of the formation, both terminal detector records and reciprocal routing. On the slice all participants used in each comparison are in the certified core. The charged and neutral readings are the lower and upper outcomes on the calibrated weak Z axis. Alternative weak axes test whether a classical mixture of these two code assignments explains the joint readings. Each instrument setting and outcome came from the archive. [Input hashes, counts and individual witness records](witnessed-pairs.json)
 
 | Idle bookings to a distinct receiver | Level 10 sphere | Level 202 core |
