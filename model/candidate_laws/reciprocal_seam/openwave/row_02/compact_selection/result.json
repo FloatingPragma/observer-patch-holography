@@ -1,0 +1,35 @@
+{
+  "law": "Reciprocal Seam",
+  "compact_exchange_energy": 3,
+  "exact_layout_audit": {
+    "three_mouth_layouts": 220,
+    "layout_and_proper_chart_checks": 13200,
+    "isolated_inward_contacts_checked": 3300,
+    "isolated_inward_contacts_that_can_mix": 2160
+  },
+  "catalogue": {
+    "l13": {
+      "indexed_births": 43806,
+      "untreated_endpoints_with_compact_weight": 0,
+      "endpoints_with_one_third_after_supplied_swap": 87612,
+      "descriptor_sha256": "531ce4790fbf1130578021835e38d266e9304a1e2edb5f537462786ca5ba8e03"
+    },
+    "l202": {
+      "indexed_births": 578136,
+      "untreated_endpoints_with_compact_weight": 0,
+      "endpoints_with_one_third_after_supplied_swap": 1156272,
+      "descriptor_sha256": "3d64b3c9b7b82ed1da9355fe67b6ad5a15c4eda114529592a925fad35da8a31f"
+    }
+  },
+  "native_level202": {
+    "formed_reporting_endpoints": 1155860,
+    "both_reporting_births": 577724,
+    "all_booked_terminal_comparisons": 2438364,
+    "booked_formed_comparisons": 164966,
+    "booked_formed_to_third_observer": 74141,
+    "inward_terminal_addresses": 0,
+    "source_rows_sha256": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "signed_chart_words": 120
+  },
+  "scope": "Strict gateway births and native booked address records. The exact compact weights follow from the port records and projector on the specified exchange apparatus."
+}

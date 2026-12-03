@@ -22,6 +22,8 @@ The official criterion asks for dynamic localization and a second successful pre
 
 A route past the obstruction needs a receiver record and a theorem tying it to the energy of that same native excitation. Examples are an independently calibrated energy balance with a reference whose energy cannot shift with the assayed load, or an independent motional or proper-time response with a proved rest-energy interpretation. The test must include the reference and any binding or field contribution. Neither the one 511 keV anchor nor a larger fixed-load sample discharges that premise. The exact obstruction is to the tested native record menu used as a vacuum-referenced additive calibration, not to every physical energy dictionary on every extension.
 
+The [compact selection audit](../compact_selection/README.md) checks both endpoints at every indexed birth and every native terminal booking in the authenticated Level 202 core. Its finite exchange identity extends the zero-overlap result to every later exposure on the weighing apparatus.
+
 ## Replay
 
 From the RER root:
