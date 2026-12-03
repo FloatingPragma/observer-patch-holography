@@ -2,6 +2,8 @@
 
 **The five-swap comparison omitted the generator that runs the carried hand during motion.** It did transport an orbital phase intact. With the existing joined-seam running-hand lift, the receiving observer reads the same elapsed programmed exposure as the two station clocks. On matched copies the original partner retains all three weak-sign anticorrelations. The older comparison is the parked control. [Previous storage replay](CARRIED_HAND.md) · [Corrected sign banks](running-attachment.json)
 
+The carried hand here is an apparatus check. The [revised Row 3 test](OBSERVER_READOUT.md) times the phase using the observer's own clock and independent rest-frame evidence.
+
 ## From record order to measured duration
 
 | Record | What the observer comparison establishes | RER statement |

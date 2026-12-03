@@ -11,6 +11,8 @@ A [follow-up on the same Level 202 booking](ATTACHMENTS.md) independently compar
 
 The [clock audit and corrected same-tag replay](CLOCK_AUDIT.md) connect the station readouts to the existing traveling hand. The hand now runs during the five swaps, and the receiving observer reads the same 30 programmed pulses as the station clocks. The [earlier orbital-phase replay](CARRIED_HAND.md) preserves a stored phase through those swaps and provides the parked control.
 
+The [observer-owned clock replay](OBSERVER_READOUT.md) attaches independent clock clicks to the LDC phase detector's 17 appointments. The accepted compact branch gives 3.00393 rad per calibrated observer-clock unit, consistent with its independently measured guide-reference energy. The rest-frame test now uses the observer's own time and independent checks on the excitation's momentum and energy.
+
 ## What the observers record
 
 The original strict formation is 1597149965–1597149967. On the subsequent
