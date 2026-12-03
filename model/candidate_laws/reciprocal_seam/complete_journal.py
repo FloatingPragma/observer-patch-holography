@@ -1,6 +1,6 @@
-"""Recover and certify one v3 journal on a disk-backed complete native sphere.
+"""Recover and certify a versioned journal from a complete native electric sphere.
 
-First run v3.large_geometry and v3.large_native_primary on the same directory.
+First run reciprocal_seam.large_geometry and reciprocal_seam.large_native_primary in the same directory.
 The selected observer calculation uses linear storage. Its component census
 also counts the origin memberships implied at closure throughout the sphere.
 """
@@ -33,7 +33,11 @@ def base_records(directory):
             or base["table_sha256"] != TABLE_HASH or n != base["owners"] or n != geometry["owners"]
             or base["geometry_sha256"] != geometry["geometry_sha256"]):
         raise ValueError("Unexpected complete-sphere preparation")
-    digests = {**base["geometry_sha256"], "rows.u8": base["rows_sha256"], "summary.json": base["summary_sha256"]}
+    electric = json.loads((directory/"electric-summary.json").read_bytes())
+    if (base["release"] != RELEASE or electric["release"] != RELEASE or electric["owners"] != n
+            or electric["electric_sha256"] != base["electric_sha256"] or electric["input_sha256"]["rows.u8"] != base["rows_sha256"]):
+        raise ValueError("Electric archive does not identify the complete material preparation")
+    digests = {"electric.i8": base["electric_sha256"], **base["geometry_sha256"], "rows.u8": base["rows_sha256"], "summary.json": base["summary_sha256"]}
     for name, expected in digests.items():
         if file_hash(directory/name) != expected:
             raise ValueError(f"Changed preparation input: {name}")
@@ -95,7 +99,7 @@ def package(directory, output, work, owner, stats, seconds):
              "positive_control_selection": "Lowest native ID with an acquired terminal appointment",
              "positive_control_owner": other,
              "positive_control_terminal": terminal(other) if other is not None else None,
-             "clock_relation": "The two booked material exposures belong to the v2 terminal instrument. A v3 productive commit or closure seal has no measured accompanying material phase in this release."}
+             "clock_relation": "The two booked material exposures use the independent spatial hand in the electric release. Journal updates and closure seals have no paired material-clock sample."}
     peak = 1 + int(np.argmax(counts[1:])) if length else None
     stats.update({
         "release": RELEASE, "base_release": base["release"], "level": base["level"], "base_seed": base["seed"],

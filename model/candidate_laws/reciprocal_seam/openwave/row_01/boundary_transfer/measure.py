@@ -1,4 +1,7 @@
-"""Compare a charge crossing on six closed cuts of the isolated Level 1 repair."""
+"""Compare a charge crossing on six closed cuts of the isolated Level 1 repair.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import argparse
 from hashlib import sha256
@@ -226,7 +229,7 @@ def strict_vectors():
 
 
 def run(folder, table):
-    native = NativePreparation(folder, table, level=1, seed=SOURCE_SEED)
+    native = NativePreparation(folder, table, level=1, seed=SOURCE_SEED, release="20261201-coupled-v2")
     isolated = json.loads((HERE.parent / "isolated_pair.json").read_text())
     require(
         native.untreated_hash == isolated["native_baseline_sha256"],

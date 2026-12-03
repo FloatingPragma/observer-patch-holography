@@ -4,9 +4,7 @@
 % three marked ports stand for the three gateways of a cell (their positions are illustrative).
 % (b) and (c) follow the level-1 run on the public experiment pages: cells 1 and 3 hold 2 and 0 before the
 % repair and 1 and 1 after it; the reading "cell 1 read 2" reaches cell 3 at version 1 and cell 0 at
-% version 2; cell 0 seals at version 12 holding all 80 origins. In (b) the electric seam rule of the law
-% changes the flux outward from cell 1 by the charge entering it: +e or 0 for the two weak terms, each
-% with probability 1/2 (charges in e/3: double -3, vacancy 0, weak levels 0 and -3).
+% version 2; cell 0 seals at version 12 holding all 80 origins.
 \begin{tikzpicture}[x=0.80cm,y=0.80cm,
   rs back/.style={black!32, line width=0.4pt, dash pattern=on 1.4pt off 1.4pt},
   rs front/.style={black!62, line width=0.55pt, line join=round},
@@ -59,10 +57,9 @@
 \node[rs one] (a2) at (0,-0.25) {1};
 \node[rs one] (b2) at (3.6,-0.25) {1};
 \draw[ophdeclared, line width=1.1pt, -{Stealth[length=2.2mm]}] (a2)--(b2);
-\draw[ophnative, line width=0.7pt, dash pattern=on 2pt off 1.4pt] (a2) to[bend right=40] (b2);
+\draw[ophnative, line width=0.7pt, dash pattern=on 2pt off 1.4pt] (a2) to[bend right=34] (b2);
 \node[oph label, anchor=south] at (1.8,-0.2) {oriented collar};
-\node[oph label, anchor=north, text=ophdeclared] at (1.8,-0.33) {flux $+e$ or $0$};
-\node[oph label, anchor=north] at (1.8,-1.12) {joint weak and\\electric correlation};
+\node[oph label, anchor=north] at (1.8,-1.05) {weak pair and electric flux};
 \node[oph label, text=black!75, anchor=north] at (1.8,-2.55)
   {(b) a double and a vacancy become\\two single loads};
 \end{scope}

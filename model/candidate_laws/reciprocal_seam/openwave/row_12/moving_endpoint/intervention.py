@@ -1,4 +1,7 @@
-"""Flip one independent collar around the same held-stock booking on a complete 320-observer sphere."""
+"""Flip one independent collar around the same held-stock booking on a complete 320-observer sphere.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from hashlib import sha256
 import json
@@ -14,7 +17,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_12.moving_endpoint.read i
 
 
 def run(folder,table):
-    native=NativePreparation(folder,table)
+    native=NativePreparation(folder,table, release="20261201-coupled-v2")
     with np.load(RUNS/f"level2-seed{native.seed}.npz") as a:
         require(np.array_equal(native.untreated,a["primary_rows"]),"Unchanged native rows mismatch")
     quiet={i:(1,-1,-1,-1) for i in range(len(native.graph))}

@@ -1,4 +1,8 @@
-"""Predict a fixed receiver's first arrivals from two independently read gateway maps."""
+"""Predict a fixed receiver's first arrivals from two independently read gateway maps.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 from collections import Counter, deque
 from hashlib import file_digest
 import json
@@ -8,7 +12,6 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "runs"
 RECEIVER = 13
 
 
@@ -26,8 +29,8 @@ def distances(peers, allowed):
 
 
 def test(level):
-    path = RUNS / f"level{level}-seed2026120113.npz"
-    manifest = json.loads((RUNS / "manifest.json").read_text())
+    path = archived_run_path(f"level{level}-seed2026120113.npz")
+    manifest = json.loads(archived_run_path("manifest.json").read_text())
     expected = next(item["archive_sha256"] for item in manifest["runs"] if item["level"] == level)
     with path.open("rb") as source:
         if file_digest(source, "sha256").hexdigest() != expected:

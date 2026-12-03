@@ -1,5 +1,5 @@
 {
-  "release": "20261201-versioned-v3",
+  "release": "20261203-electric-seams-v1",
   "level": 10,
   "native_address": "7833187",
   "face": 7,
@@ -341,6 +341,7 @@
           0,
           1
         ],
+        "terminal_reader": "matter-only, unread electric links; chart compensation at receiver before return exchange",
         "all_core_dependencies_certified": true
       },
       "central_prefix": {
@@ -372,6 +373,56 @@
           "00be9939a6bdb759e9aa21afdd986655fb0ce2a7e42945fbf5bfa79ec68a4583",
           "1e6f6a2d9d1a1eca0b616ff0cb5a930f7f54779adfa4b4f5bcda60f86bcc94c9"
         ]
+      },
+      "electric_summary": {
+        "schema": "oph.reciprocal-seam.electric.v1",
+        "release": "20261203-electric-seams-v1",
+        "owners": 3826,
+        "reported_owners": 109,
+        "seed": 2026120113,
+        "shot": 0,
+        "unit": "e/3",
+        "record_bytes": 8,
+        "missing_i8": -128,
+        "charge_thirds": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          -3,
+          -3
+        ],
+        "counts": {
+          "strict_seams": 164,
+          "nonzero_strict_seams": 81,
+          "quiet_seams": 4741,
+          "abstained_seams": 720,
+          "booked_swaps": 198,
+          "nonzero_booked_transfers": 123
+        },
+        "fields": [
+          "primary_slot_0",
+          "primary_slot_1",
+          "primary_slot_2",
+          "booked_idle_outward",
+          "booked_idle_returned",
+          "initial_charge",
+          "settled_charge",
+          "booked_slot"
+        ],
+        "reference": "change from the prepared seam value; no absolute balanced initialization",
+        "stock_read": "sharp charge on matched maximally entangled singles; both strict endpoints share one joint outcome",
+        "booking_read": "same admitted sibling reservations on a fresh idle full-exchange and inverse cohort",
+        "key_encoding": "u64 native offset relative to geometry address_base for a slice, native index on a sphere",
+        "producer_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+        "input_sha256": {
+          "neighbors.u32": "f51fe7fd11d367f1e71d3637cad70b657917e52f6de9bfacda34b7ba848c9ed1",
+          "reverse.u8": "f38516da8efe31304fcccac7028bd074192329fbdd52827ba424ddbf73bc1dd9",
+          "keys.u64": "94b92c4f5f4ce8d40e906688eac10be088e70800c740a92a9ba3785108a6b917",
+          "rows.u8": "ba11d2eb5ed83d015e1a71b80d6fb7bdc2d29f2402e66cee860393ebe94061e8"
+        },
+        "electric_sha256": "beb4e11841b7a00f3413c07bc59edb8442f9aaa93d162b31a5a2d9afa67a3e0c"
       }
     },
     {
@@ -707,6 +758,7 @@
           0,
           1
         ],
+        "terminal_reader": "matter-only, unread electric links; chart compensation at receiver before return exchange",
         "all_core_dependencies_certified": true
       },
       "central_prefix": {
@@ -738,14 +790,65 @@
           "00be9939a6bdb759e9aa21afdd986655fb0ce2a7e42945fbf5bfa79ec68a4583",
           "1e6f6a2d9d1a1eca0b616ff0cb5a930f7f54779adfa4b4f5bcda60f86bcc94c9"
         ]
+      },
+      "electric_summary": {
+        "schema": "oph.reciprocal-seam.electric.v1",
+        "release": "20261203-electric-seams-v1",
+        "owners": 5134,
+        "reported_owners": 109,
+        "seed": 2026120113,
+        "shot": 0,
+        "unit": "e/3",
+        "record_bytes": 8,
+        "missing_i8": -128,
+        "charge_thirds": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          -3,
+          -3
+        ],
+        "counts": {
+          "strict_seams": 221,
+          "nonzero_strict_seams": 107,
+          "quiet_seams": 6382,
+          "abstained_seams": 966,
+          "booked_swaps": 291,
+          "nonzero_booked_transfers": 170
+        },
+        "fields": [
+          "primary_slot_0",
+          "primary_slot_1",
+          "primary_slot_2",
+          "booked_idle_outward",
+          "booked_idle_returned",
+          "initial_charge",
+          "settled_charge",
+          "booked_slot"
+        ],
+        "reference": "change from the prepared seam value; no absolute balanced initialization",
+        "stock_read": "sharp charge on matched maximally entangled singles; both strict endpoints share one joint outcome",
+        "booking_read": "same admitted sibling reservations on a fresh idle full-exchange and inverse cohort",
+        "key_encoding": "u64 native offset relative to geometry address_base for a slice, native index on a sphere",
+        "producer_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+        "input_sha256": {
+          "neighbors.u32": "f4f937fbff0b7efe34ccc6bba5c50358a3e69ba656de65a70100e0709c35657e",
+          "reverse.u8": "4e585cc0311eba8e3e45e8d4499670871266420e50f7737fff6a42aa995981cf",
+          "keys.u64": "e438f8ae5c8910864ef4a8558419f4e14832cc7bcb797c1b9a9f7c2c2268d8fc",
+          "rows.u8": "542fd2a92e8e3c3e307f7f32e9dc74715db8cf17e145f909f244d0cee4f3a4d6"
+        },
+        "electric_sha256": "55d5b1dd41e44a85a1e7c8d01e25eca3a0f8d4b71dd56aa3f1556395a46a9c13"
       }
     }
   ],
-  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
   "boundary_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
   "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
-  "method": "Rooted native adjacency and unique 1152-bit outward-rounded port assignment. Explicit global native addresses are distinct from local uint32 row indices. Unchanged coupled kernel certifies the reporting core, then versioned previous-snapshot copying certifies the central prefix.",
+  "method": "Rooted native adjacency and unique 1152-bit outward-rounded port assignment. Explicit global native addresses are distinct from local uint32 row indices. The registered material kernel certifies the reporting core, then versioned previous-snapshot copying certifies the central prefix.",
   "two_halo_control": {
+    "all_core_electric_receipts_equal": true,
     "all_core_48_byte_rows_equal": true,
     "all_central_first_receipts_equal": true,
     "complete_distant_route_equal": true
@@ -755,15 +858,19 @@
       "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
       "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466",
       "ports.u8": "455cde051f74010ed10a1024d55225d01be85a4e139cd36123d7290bb7c85402",
-      "rows.u8": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b"
+      "rows.u8": "318df856180da4cf8d79787b25624a101ec6e708747e2c31e574ea9909fd5a11",
+      "electric.i8": "939ea71090f85a51effa001fc5986f996ad4af44799acb088c4699b3e4659ada"
     },
     "matched_48_byte_core_records": 109,
+    "matched_eight_byte_electric_records": 109,
     "matched_native_port_triples": 5134,
     "matched_v3_origin_receipts": 92
   },
   "archived_sha256": {
-    "level10-native.npz": "8e1625809483e00cf96c4ae11dc56c1dd7aa968f2450376b4b24cfaa5d4da95a",
+    "level10-native.npz": "f3245a79e7b84f2f289079437398e40eb322caba4e532fd08a25e37ac9186564",
     "level10-journal.npz": "6a2b0999ac6a32a061dc475993e2d8228137137b2380afa4ba8c6e9b21405087",
-    "level10-route.txt.gz": "0e2b0fa0ef6e4a81fe7f54bb3314b2dd435e24187c77ccee282343d581dfa1eb"
+    "level10-route.txt.gz": "6e6a469967754420f1d5ed1718309f25198b43b7295a4961065ebc78c89643d4",
+    "level10-electric.i8": "55d5b1dd41e44a85a1e7c8d01e25eca3a0f8d4b71dd56aa3f1556395a46a9c13",
+    "level10-electric-summary.json": "450789470869bb515a3fb03332d225cde045a7819be0f971dfb2d881523ef6ac"
   }
 }

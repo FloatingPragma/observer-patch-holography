@@ -1,0 +1,79 @@
+{
+  "run": "level202-r3000",
+  "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+  "matched_source_offsets": [
+    1569405423,
+    1569405422,
+    1569405421,
+    1569405418
+  ],
+  "loop": [
+    1569405418,
+    1569405421,
+    1569405423,
+    1569405422,
+    1569405417,
+    1569405419
+  ],
+  "balanced_reference_chains": [
+    [
+      1569405422,
+      1569405410,
+      1569405329,
+      1569405331
+    ],
+    [
+      1569405418,
+      1569405429,
+      1569405431,
+      1569405428
+    ]
+  ],
+  "h": "1/3",
+  "energy_unit": "native squared-field action unit",
+  "selection": "fresh controlled single-face comparison, conditioned on the measured neutral orientation; all subsequent sharp detection terms retained",
+  "arms": [
+    {
+      "initial_loop_flux_e": -1,
+      "field_only_energy": "3",
+      "field_only_created_material": 0,
+      "complete_probe_input_field_energy": "41/9",
+      "neutral_probe_field_change": {
+        "0": "1"
+      },
+      "vacant_probe_field_change": {
+        "-1/6": "1/2",
+        "0": "1/2"
+      },
+      "vacant_probe_mean_change": "-1/12"
+    },
+    {
+      "initial_loop_flux_e": 0,
+      "field_only_energy": "0",
+      "field_only_created_material": 0,
+      "complete_probe_input_field_energy": "14/9",
+      "neutral_probe_field_change": {
+        "0": "1"
+      },
+      "vacant_probe_field_change": {
+        "1/2": "1/2",
+        "0": "1/2"
+      },
+      "vacant_probe_mean_change": "1/4"
+    },
+    {
+      "initial_loop_flux_e": 1,
+      "field_only_energy": "3",
+      "field_only_created_material": 0,
+      "complete_probe_input_field_energy": "41/9",
+      "neutral_probe_field_change": {
+        "0": "1"
+      },
+      "vacant_probe_field_change": {
+        "7/6": "1/2",
+        "0": "1/2"
+      },
+      "vacant_probe_mean_change": "7/12"
+    }
+  ]
+}

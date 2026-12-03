@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How a seam records two thirds of a turn · OpenWave row 12</title>
+  <meta name="description" content="Observers on a Level 202 Reciprocal Seam patch compare the charge of a prepared colour pair with the electric turn around it.">
+  <style>
+    /* The Atlas colours and masthead are included so the packet also works offline. */
+    :root {
+      color-scheme: dark;
+      --ink: #c9fbfb;
+      --muted: #9bbfc1;
+      --accent: #4af1f2;
+      --line: #27434a;
+      --surface: #071115;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #000; color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    main { width: min(80rem, calc(100% - 3rem)); margin: auto; padding-bottom: 3rem; }
+    a { color: var(--accent); text-underline-offset: .19em; }
+    a:hover { color: white; }
+    :focus-visible { outline: 2px dashed var(--accent); outline-offset: 4px; }
+    .atlas-masthead, nav, .figure-heading { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.1rem; }
+    .atlas-masthead { justify-content: space-between; padding: .85rem 0; border-bottom: 1px solid var(--line); }
+    .atlas-brand { display: inline-flex; align-items: center; gap: .7rem; font: 500 1rem/1.3 var(--mono); letter-spacing: .065em; color: var(--ink); text-transform: uppercase; text-decoration: none; }
+    .atlas-mark { width: 1.2rem; flex: none; color: var(--accent); }
+    nav, .subtitle, .status, .figure-heading, .numbers { font: .88rem/1.5 var(--mono); }
+    nav a { color: var(--muted); }
+    nav a[aria-current] { color: var(--accent); }
+    h1, h2 { font-family: var(--mono); line-height: 1.18; letter-spacing: -.045em; }
+    h1 { margin: 1.35rem 0 .2rem; font-size: clamp(1.65rem, 4vw, 2.5rem); }
+    h2 { margin: 0 0 .7rem; font-size: clamp(1.4rem, 3vw, 2.12rem); }
+    p { margin: .65rem 0; max-width: 77ch; }
+    .subtitle { margin: .1rem 0 .8rem; color: var(--muted); }
+    .views { border-bottom: 1px solid var(--line); padding: 0 0 .85rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4.5rem); margin: 1.8rem 0 2.3rem; }
+    .lead { font-size: 1.08rem; }
+    .status { color: #ffb547; }
+    section+section { padding: 1.8rem 0 1.2rem; border-top: 1px solid var(--line); }
+    figure, .table-wrap { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; }
+    .figure-heading { justify-content: space-between; padding: .65rem 1rem; border-bottom: 1px solid var(--line); }
+    .figure-heading span, figcaption, .numbers span { color: var(--muted); }
+    .dial-panel { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(.8rem, 3vw, 2rem); padding: 1.4rem; }
+    .dial { --turn: 240deg; position: relative; display: grid; place-items: center; width: clamp(6rem, 11vw, 9rem); aspect-ratio: 1; border-radius: 50%; background: conic-gradient(from 90deg, #213b43 0 calc(360deg - var(--turn)), var(--accent) 0); }
+    .dial::before { content: ''; position: absolute; inset: 8px; border-radius: 50%; background: var(--surface); }
+    .dial strong { position: relative; color: var(--ink); font: 600 clamp(1.3rem, 3.2vw, 2rem)/1 var(--mono); }
+    .dial::after { content: ''; position: absolute; width: 13px; height: 2px; background: #fff; right: -2px; }
+    .numbers { display: grid; gap: .65rem; }
+    .numbers span { display: block; }
+    .numbers strong { color: var(--accent); }
+    .stages { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0 1.1rem 1rem; }
+    [hidden] { display: none; }
+    button { padding: .42rem .65rem; background: #10242c; color: var(--ink); border: 1px solid var(--line); border-radius: .25rem; font: .82rem/1.3 var(--mono); cursor: pointer; }
+    button[aria-pressed="true"] { color: #07252b; background: var(--accent); }
+    figcaption { padding: .65rem 1rem .8rem; border-top: 1px solid var(--line); font-size: .91rem; }
+    .table-wrap { width: min(100%, 50rem); margin: 1rem 0; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; padding: .65rem .85rem; color: var(--muted); font: .85rem/1.5 var(--mono); }
+    th, td { text-align: right; padding: .55rem .8rem; border-top: 1px solid var(--line); }
+    th:first-child { text-align: left; }
+    thead th { color: var(--muted); font-weight: 600; }
+    tbody th { font-weight: 400; }
+    .sources { font-size: .92rem; }
+    @media(max-width: 53rem) {
+      main { width: calc(100% - 1.5rem); }
+      .hero { grid-template-columns: 1fr; gap: .9rem; }
+      figure { max-width: 43rem; }
+    }
+    @media(max-width: 31rem) {
+      .atlas-brand { font-size: .78rem; }
+      .dial-panel { padding: 1rem; }
+      th, td { padding: .4rem; font-size: .84rem; }
+    }
+  </style>
+</head>
+<body class="atlas-page overview-page">
+<main>
+  <header class="atlas-masthead">
+    <a class="atlas-brand" href="https://floatingpragma.ai/experiments/" data-atlas="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a>
+    <nav aria-label="Atlas pages"><a href="https://floatingpragma.ai/experiments/" data-atlas="index.html">Experiments</a><a href="https://floatingpragma.ai/experiments/lss202-data.html" data-atlas="lss202-data.html">Simulation data</a></nav>
+  </header>
+  <h1>How a seam records two thirds of a turn</h1>
+  <p class="subtitle">Reciprocal Seam Law</p>
+  <nav class="views" aria-label="Reciprocal Seam views">
+    <a data-atlas="index.html" href="https://floatingpragma.ai/experiments/">Overview</a>
+    <a data-atlas="reciprocal-seam-holography.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-holography.html">Holography</a>
+    <a data-atlas="reciprocal-seam-particles.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-particles.html">Particles</a>
+    <a data-atlas="reciprocal-seam-history.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-history.html">Universe history</a>
+    <a data-atlas="reciprocal-seam-forces.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-forces.html">Forces</a>
+    <a data-atlas="reciprocal-seam-experiments.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-experiments.html">Setups</a>
+    <a data-atlas="reciprocal-seam-defects.html" href="https://floatingpragma.ai/experiments/reciprocal-seam-defects.html">Defect census</a>
+    <a data-atlas="reciprocal-seam-openwave.html#row-12" href="https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html#row-12" aria-current="location">OpenWave</a>
+  </nav>
+
+  <section class="hero" aria-labelledby="measured">
+    <div>
+      <p class="status">OpenWave row 12 · Partial on Reciprocal Seam</p>
+      <h2 id="measured">Walk around the colour pair</h2>
+      <p class="lead">One observer asked the neighbours on three sides of its patch for their electric seam readings. Each neighbour agreed on the amount and read the opposite sign. After two colours arrived, the observer’s outward readings, in order, were <strong>0, 0 and +⅔</strong> of a charge unit. All of the outward electric flux crossed the seam shared with the partner that had sent the colours.</p>
+      <p>To read the winding, count one electric charge unit as one complete turn. Walking once around this patch advances the electric angle by <strong>two thirds of a turn</strong>. An independent meter on copies of the delivered pair read <strong>+0.67715 ± 0.02075</strong> charge units, at simultaneous 99% coverage.</p>
+    </div>
+    <figure>
+      <div class="figure-heading"><strong>Turn around the receiving patch</strong><span>Level 202</span></div>
+      <div class="dial-panel" aria-live="polite" aria-atomic="true">
+        <div class="dial" aria-hidden="true"><strong id="dial-number">+⅔</strong></div>
+        <div class="numbers">
+          <div><span>Three outward readings</span><strong id="rim-values">0, 0, +⅔</strong></div>
+          <div><span>Partner’s outward total</span><strong id="partner-value">−⅔</strong></div>
+        </div>
+      </div>
+      <div class="stages" aria-label="Compare separation stages" role="group" hidden>
+        <button type="button" aria-pressed="false">Before</button>
+        <button type="button" aria-pressed="false">One colour across</button>
+        <button type="button" aria-pressed="true">Both colours across</button>
+      </div>
+      <figcaption>The dial adds the three signed readings. Starting at the white mark, the lit arc shows the reconstructed electric turn counterclockwise. The patch and its partner read opposite turns.</figcaption>
+    </figure>
+  </section>
+  <section aria-labelledby="source">
+    <h2 id="source">Where did the two colours come from?</h2>
+    <p>The replay used an address from an earlier Level 202 colour experiment, receiving patch 1,431,127,786. Its neighbour, patch 1,431,127,797, first held an electrically neutral preparation. Red, green and blue each contributed +⅓. A fourth component, the lower weak stock, contributed −1. Three short seams inside the neighbour balanced these charges, and every seam around the receiving patch read zero.</p>
+    <p>The experimenters prepared red and green in an antisymmetric pair. Exchanging the two gives their joint comparison a minus sign, which an exchange detector can recognize. Two scheduled transfers delivered the colours to interior ports 1 and 3 of the receiving patch. The law writes the charge transferred by each exchange onto that same seam. Both orderings of red and green wrote identical flux, preserving the minus sign of the pair.</p>
+    <p>A previous meter had read <strong>+0.66453 ± 0.02075</strong> on a pair prepared and held at this address. The fresh reading of +0.67715 belongs to the pair delivered in the winding experiment. Each measurement’s simultaneous 99% interval contains +⅔.</p>
+  </section>
+  <section aria-labelledby="fences">
+    <h2 id="fences">Would another boundary agree?</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Signed electric turns measured on five closed perimeters</caption>
+        <thead><tr><th scope="col">What the boundary surrounds</th><th scope="col">Before</th><th scope="col">One across</th><th scope="col">Both across</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Receiving patch</th><td>0</td><td>+⅓</td><td>+⅔</td></tr>
+          <tr><th scope="row">Receiving patch and a neutral neighbour</th><td>0</td><td>+⅓</td><td>+⅔</td></tr>
+          <tr><th scope="row">Sending partner</th><td>0</td><td>−⅓</td><td>−⅔</td></tr>
+          <tr><th scope="row">Both partners together</th><td>0</td><td>0</td><td>0</td></tr>
+          <tr><th scope="row">An unrelated patch</th><td>0</td><td>0</td><td>0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>When observers combine two patches, their readings on the shared seam cancel. All that remains is the outward sum on the larger boundary. If the added neighbour is neutral, that sum stays the same. The simulator also circulated the field around small faces. Some interior seam readings moved while each enclosing total stayed fixed.</p>
+    <p>There is a finite proof that the two charged ends are connected on this preparation. Start at the receiving patch and follow every seam that carries a nonzero fractional turn. If the reachable patches ended before the partner, their outer boundary would have zero turn. Yet the same boundary would enclose +⅔ and only neutral neighbours. Those readings cannot agree. In this replay a single active seam connects the two owners.</p>
+  </section>
+  <section aria-labelledby="identity">
+    <h2 id="identity">How did observers recognize the pair?</h2>
+    <p>A separate colour probe checked where its phase ended on a circle. The two coordinates it read were (−0.49960, −0.86652), with simultaneous 99% radius 0.00906 per coordinate. The point for a positive two-thirds turn is (−0.50000, −0.86603). The charge meter supplied the sign and magnitude of the electric reading.</p>
+    <p>A symmetric pair sent along the same route produced identical electric seam readings and a matching colour phase. The exchange meter distinguished the pairs. All 262,144 outcomes were odd for the antisymmetric pair, and zero were odd for the symmetric pair. Their colour Casimirs, numbers that identify these two exchange responses, were respectively 4/3 and 10/3.</p>
+    <p>Three occupied colours add up to a whole charge unit in this code. Enclosing only two of them explains the two-thirds reading. Row 1 asks a further question about whether a released unit-charge excitation can split into two half-charged daughters.</p>
+  </section>
+  <section aria-labelledby="test">
+    <h2 id="test">What could change the conclusion?</h2>
+    <p>A nonzero turn around the unrelated patch, disagreement between the two copies of a seam, or a change when the boundary widens over a neutral neighbour would challenge the spatial interpretation. As a direct control, the experimenters moved the same stocks with the electric update switched off. The receiving boundary then read zero. Reversing the ordinary transfers restored the starting readings.</p>
+    <p><strong>Local standing is Partial.</strong> The model generates the localized electric string and its winding from the prepared pair and scheduled exchanges. Full static credit still needs evidence that the law itself selects a localized quark-string configuration. The public M10 result belongs to Interval Echo. The OpenWave maintainers decide any change to the official row.</p>
+    <p class="sources" id="local-evidence"><a href="data/electric-endpoint.json" data-packet="data/electric-endpoint.json">Signed seam records and detector counts</a> · <a href="PR.md" data-packet="PR.md">Row 12 package, proof and replay</a></p>
+    <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Electric seam rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json">Earlier held-pair detector counts</a> · <a href="https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#oph-m10">Official M10 row at the comparison revision</a></p>
+  </section>
+</main>
+<script>
+  // The identical file accompanies the downloadable row packet and the Atlas.
+  const inAtlas = location.pathname.endsWith('/reciprocal-seam-row-12.html');
+  if (inAtlas) {
+    document.querySelectorAll('[data-atlas]').forEach(link => {
+      link.href = link.dataset.atlas;
+    });
+    const localCopy = location.protocol === 'file:' ||
+      ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+    if (localCopy) {
+      document.querySelectorAll('[data-packet]').forEach(link => {
+        link.href = '../reverse-engineering-reality/openwave/12/' + link.dataset.packet;
+      });
+    } else {
+      // The new evidence currently has a local packet, with no public revision.
+      document.getElementById('local-evidence').hidden = true;
+    }
+  }
+  const stages = [
+    { angle: 0, dial: '0', rim: '0, 0, 0', partner: '0' },
+    { angle: 120, dial: '+⅓', rim: '0, 0, +⅓', partner: '−⅓' },
+    { angle: 240, dial: '+⅔', rim: '0, 0, +⅔', partner: '−⅔' }
+  ];
+  const controls = document.querySelector('.stages');
+  const buttons = controls.querySelectorAll('button');
+  buttons.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      const stage = stages[index];
+      document.querySelector('.dial').style.setProperty('--turn', stage.angle + 'deg');
+      document.getElementById('dial-number').textContent = stage.dial;
+      document.getElementById('rim-values').textContent = stage.rim;
+      document.getElementById('partner-value').textContent = stage.partner;
+      buttons.forEach((item, position) => {
+        item.setAttribute('aria-pressed', String(position === index));
+      });
+    });
+  });
+  controls.hidden = false;
+</script>
+</body>
+</html>

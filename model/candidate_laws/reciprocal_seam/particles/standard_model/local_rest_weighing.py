@@ -1,11 +1,17 @@
 """Use a local hand and an independently read stationary energy contrast."""
 
+
 import argparse
 from hashlib import sha256
 from itertools import combinations
 import json
 from math import log, pi, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[5]))
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
 
 import numpy as np
 from scipy.linalg import eigh
@@ -16,8 +22,6 @@ from model.executable_model.carrier import CELL_SEAMS
 
 
 OUT = Path(__file__).with_name("local-rest-weighing.json")
-FIXTURE = next(p/"large-defect-collider/docs/LSS/data/compact-cells.json" for p in OUT.parents
-               if (p/"large-defect-collider/docs/LSS/data/compact-cells.json").is_file())
 N = 1 << 29
 L = (5-sqrt(5))/2
 EPS = sqrt(log(2*65536/.01)/(2*N))
@@ -179,7 +183,7 @@ def panel(f,local,rng):
 
 
 def run():
-    raw=FIXTURE.read_bytes()
+    raw=tile_bytes()
     x=json.loads(raw)
     local=list(map(tuple,x["internal"]))
     assert {tuple(sorted(e)) for e in local}=={tuple(sorted(e)) for e in CELL_SEAMS}

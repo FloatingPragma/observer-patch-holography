@@ -1,5 +1,7 @@
 # What does the observer weigh when the route changes?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../coupled/ELECTRIC_READERS.md)
+
 On both Level 13 guides, changing one side contact reversed the independent recoil reading. The same retained-partner tag passed at the receiver in every resolved recoil bin. Before localization, the energy excess over a matched colour-only run stayed at about 17 exchange units. Conditioning on the receiver's local click changed that energy comparison. Local loop interferometry read a trivial phase on all three routes and resolved the inserted phase in its positive control. These are distinct observer records. They do not identify bulk velocity, transported winding, or a particle rest mass. [Joined receipts](matched-tag-observables.json) · [Replay](matched_tag_observables.py)
 
 The [independent recoil follow-up](IMPULSE_SHELL_BENCH.md) measures launch and stop impulses on sharp guide lines, compares their energy with the same type of colour-only reference and holds out both impulse settings and an entire circuit. It separately checks that the moving, colliding packet is not such a sharp line.
@@ -24,7 +26,7 @@ Hit counts and mode readings use 8,388,608 starts per bank and retain every miss
 
 At the source and after a matched local capture, use the received stock as an interferometric probe of actual internal cell triangles. Compare an enclosing loop, its two-face enlargement, a bypass and a reversed loop. The other vertices are empty under the guide preparation and the unused links are parked during the read. At each isolated link the one-stock dwell is $\pi$ in exchange units. The real exchange transfers the stock with unit amplitude, with the common idle phase removed. Both quadratures are read on separate matched acquisitions. A declared clockwise $\pi/2$ phase inserted in the meter gives the same signal on the enclosing and enlarged paths, zero phase on the bypass, and the opposite phase on reversal. Without the inserted control all four loops read the trivial class both before and after flight.
 
-This measures the *specific port-loop phase* of the declared stock-and-vacancy instrument. It does not read all seam histories or simulate an evolving link-flux register. The original partner parity can therefore persist while this phase reader sees no nontrivial winding. The inserted phase is a positive assay control, not discovered transport. [Earlier contour and interferometer scope](../../../../../../large-defect-collider/science/RELEASED_WINDING.md)
+This measures the *specific port-loop phase* of the declared stock-and-vacancy instrument. It does not read all seam histories or simulate an evolving link-flux register. The original partner parity can therefore persist while this phase reader sees no nontrivial winding. The inserted phase is a positive assay control, not discovered transport. Earlier contour and interferometer scope (recorded LDC path `science/RELEASED_WINDING.md`)
 
 ## What an observer weighs
 

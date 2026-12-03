@@ -30,12 +30,12 @@ closure, operational agreement, and the adopted state and response principles.
 The carrier is hardware of the computation and no physical space: every test compares distributions of admissible
 observer records with what observers in our world record. The [specification](../model/candidate_laws/reciprocal_seam/SPEC.md)
 sits beside the code, and the [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-publishes the observer histories, particle and force measurements and the defect census.
+publishes the versioned observer histories and settled material and electric records.
 
-The particle paper follows the weak singlet pair that a strict repair forms. A joint comparison of both endpoints
+The particle paper follows the weak pair and compensating electric seam that a strict repair forms. A joint comparison of both endpoints
 and the flux reads opposite signs on all three axes at birth. Two enclosing cuts on the Level 202 chart agree on a whole
-unit of charge during booked swaps of the prepared lower weak component. The archived material experiments
-record weak anticorrelation after ordinary services. Phase recovery by a receiving observer under the current rule,
+unit of charge during booked swaps of the prepared lower weak component. After ordinary quiet services, material-only endpoint meters see opposite Z signs and
+opposite X or Y signs with probability one half. Phase recovery by a receiving observer under the current rule,
 physical spin, rest energy and the generation of the branch need further measurements on the same excitation.
 [Particle paper](deriving_the_particle_zoo_from_observer_consistency.pdf)
 

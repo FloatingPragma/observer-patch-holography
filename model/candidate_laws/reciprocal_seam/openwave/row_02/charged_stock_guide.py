@@ -188,7 +188,7 @@ def spectral_panel(path, rng):
 
 def run(cache):
     reader, used = level13_rows(
-        cache, cache / "manifest.json", RUNS / "level13-material-identity.json"
+        cache, cache / "manifest.json", RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
     )
     history = observed(reader)
     source = SOURCE.read_bytes()

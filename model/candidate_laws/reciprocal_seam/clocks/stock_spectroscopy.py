@@ -1,11 +1,12 @@
-"""Test whether the booked hand's measured frequency changes between material stocks."""
+"""Reproduce the pre-electric hand-frequency comparison on the two original registered preparations."""
 import argparse
 import json
 from pathlib import Path
 
 import numpy as np
 
-from .audit import GAP, RUNS, digest, likelihood_fit, matching_frequency, pulse_probabilities
+from ...reciprocal_seam_history.source import RUN_HASHES, archived_run_bytes
+from .audit import GAP, digest, likelihood_fit, matching_frequency, pulse_probabilities
 
 
 def measurements(folder, receipt, sliced):
@@ -55,11 +56,11 @@ def main():
     args = parser.parse_args()
     result = {}
     provenance = {}
-    census = json.loads((RUNS.parent / "observer_tests/release/results.json").read_text())
+    census = json.loads((Path(__file__).resolve().parents[1] / "observer_tests/release/results.json").read_text())
     for name, folder, receipt in (
-            ("level10",args.full_level10,RUNS/"level10-observer0.json"),
-            ("level202_r3000",args.level202_radius3000,RUNS/"level202-r3000/level202-central.json")):
-        registered = json.loads(receipt.read_text())
+            ("level10",args.full_level10,"level10-observer0.json"),
+            ("level202_r3000",args.level202_radius3000,"level202-r3000/level202-central.json")):
+        registered = json.loads(archived_run_bytes(receipt))
         groups = measurements(folder, registered, name != "level10")
         expected = next(b for b in census["boards"] if b["level"] == registered["level"])
         for arm in ("outbound", "corrected_return"):
@@ -68,7 +69,7 @@ def main():
                 raise ValueError("Clock cohorts do not cover the verified terminal-booking census")
         provenance[name] = {"seed":registered["base_seed"],"reporting_owners":registered["reporting_owners"],
                             "material_rows_sha256":expected["material_inputs_sha256"]["rows.u8"],
-                            "selected_receipt_sha256":digest(receipt)}
+                            "selected_receipt_sha256":RUN_HASHES[receipt]}
         result[name] = groups
     # Two quadratures per exposure bin, on every carrier, stock, and arm.
     comparisons = 2*sum(len(bins) for groups in result.values() for bins in groups.values())

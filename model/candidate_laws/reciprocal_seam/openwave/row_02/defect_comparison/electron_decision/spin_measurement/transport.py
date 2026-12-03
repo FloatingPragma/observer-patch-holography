@@ -1,9 +1,15 @@
 """Transmit one charge-preserving orbital qubit between two native Level 202 observers."""
+
 import argparse
 from hashlib import sha256
 import json
 from math import exp, factorial, log, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
 import sys
 
 import numpy as np
@@ -14,10 +20,7 @@ from scipy.sparse.linalg import expm_multiply
 
 HERE = Path(__file__).resolve().parent
 RESEARCH = next(p for p in HERE.parents if (p / "Lean/Geometry").is_dir())
-COLLIDER = RESEARCH.parent / "large-defect-collider"
-sys.path[:0] = [str(COLLIDER / "science"), str(RESEARCH)]
-from birth_exchange_audit import DATA, graph
-from birth_vacancy_route import _cycle
+sys.path.insert(0, str(RESEARCH))
 from model.candidate_laws.reciprocal_seam.openwave.row_02.compact_lepton_tag import compile_rotation, enact
 from model.experiments.joined_seam.current_epoch import oriented_cell_frames
 from model.experiments.joined_seam.replay import DOUBLE, VACANT, WEAK_UP, WEAK_DOWN, charged_write
@@ -201,7 +204,9 @@ def coordinate_turn(code, mouths, internal, p_herald, p_arrival, rng):
 
 
 def run():
-    inputs = {name: (DATA/name).read_bytes() for name in ("compact-cells.json", "colour-routes.json")}
+    _cycle = science_module("birth_vacancy_route")._cycle
+    graph = science_module("birth_exchange_audit").graph
+    inputs = {name: (archive_data() /name).read_bytes() for name in ("compact-cells.json", "colour-routes.json")}
     hashes = {name: sha256(raw).hexdigest() for name, raw in inputs.items()}
     assert hashes == {"compact-cells.json": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
                       "colour-routes.json": "27e0be495d0a889398fd740d5c5cf228dbf723b18070ceda8d9701b7f765b0e4"}

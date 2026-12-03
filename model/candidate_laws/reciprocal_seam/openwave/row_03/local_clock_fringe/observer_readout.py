@@ -13,7 +13,6 @@ from .attachments import GAIN, GAPS, hand_chip
 from .carried_hand import HERE
 
 OUT = HERE / "observer-readout.json"
-LDC = HERE.parents[6] / "large-defect-collider"
 FIXTURE = "l202-4293383343"
 SHOTS = 1 << 20
 BUDGET = .005
@@ -169,7 +168,7 @@ def run(ldc):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ldc", type=Path, default=LDC)
+    parser.add_argument("--ldc", type=Path, required=True, help="Original archived collider checkout used by the clock assay")
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     result = json.dumps(run(args.ldc.resolve()), indent=2, allow_nan=False) + "\n"

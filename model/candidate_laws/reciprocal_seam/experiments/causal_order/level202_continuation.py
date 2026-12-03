@@ -6,6 +6,9 @@ Only a single vacancy receives a launch grant. A sharp material read, the last
 shared receipt, local enrollment and finite per-home visit memory admit the next
 exchange. A fresh matched cohort may interrupt the exchange after the first
 receipt. This apparatus is a changed scope of service relative to v2.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from collections import Counter, deque

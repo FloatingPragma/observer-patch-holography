@@ -9,6 +9,9 @@ and their signed strict transfers between two exposed endpoints. Keep every
 domain, including singleton source menus and silent comparisons. The parked
 service and a full exchange of a double and vacancy use the same apparatus.
 The source's ordinary tagged announcement is an independent information control.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 
 import argparse
@@ -38,7 +41,7 @@ def middle_runs(table, archive):
     from ...experiments.neutral_current.native_preparation import NativePreparation
 
     with TemporaryDirectory() as work:
-        sim = NativePreparation(Path(work), table, level=int(archive["level"]), seed=int(archive["seed"]))
+        sim = NativePreparation(Path(work), table, level=int(archive["level"]), seed=int(archive["seed"]), release="20261201-coupled-v2")
         require(np.array_equal(sim.untreated, archive["primary_rows"])
                 and np.array_equal(sim.graph, archive["neighbors"])
                 and np.array_equal(sim.reverse, archive["reverse"])

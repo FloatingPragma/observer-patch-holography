@@ -1,8 +1,11 @@
 """Measure delivered single-stock labels and three possible spatial paths on native apertures."""
+
 import argparse
 import hashlib
 import json
 from pathlib import Path
+
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
 
 import numpy as np
 from scipy.linalg import block_diag
@@ -10,7 +13,7 @@ from scipy.sparse import diags
 from scipy.sparse.linalg import expm_multiply
 
 from model.experiments.joined_seam.current_epoch import oriented_cell_frames
-from ..openwave.row_01.collider_field import fixtures, LDC, SOURCE13
+from ..openwave.row_01.collider_field import fixtures, SOURCE13
 from ..openwave.row_02.defect_comparison.blind_spectroscopy.phase_access import port_pulses
 from ..openwave.row_26.level13_material_probe import graph, exchange
 
@@ -125,7 +128,7 @@ def experiment():
     return {"shots_each_batch": SHOTS, "seed": 2026120282, "path_refinement_seed": 2026120283, "labels": LABELS,
             "colour_charge_e": "1/3", "neutral_single_stock_labels": ["weak_upper"],
             "prepared_coloured_and_weak_stocks": True, "vacant_other_ports": True,
-            "native_geometry_sha256": [hashlib.sha256(p.read_bytes()).hexdigest() for p in (SOURCE13, LDC)],
+            "native_geometry_sha256": [hashlib.sha256(SOURCE13.read_bytes()).hexdigest(), hashlib.sha256(tile_bytes()).hexdigest()],
             "idle_caught_neutral": neutral_total, "idle_converted_neutral": 0,
             "known_source_pulse_caught_lower_from_upper": control_lower, "fixtures": panels}
 

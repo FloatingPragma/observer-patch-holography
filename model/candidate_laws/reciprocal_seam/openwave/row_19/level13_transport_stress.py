@@ -205,7 +205,7 @@ def staged_transport(histories, owners, donors, initial):
 def run(cache):
     spec = json.loads(SOURCE.read_bytes())
     reader, used = level13_rows(
-        cache, cache / "manifest.json", V3 / "runs/level13-material-identity.json"
+        cache, cache / "manifest.json", V3.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
     )
     for word in WORDS:
         initial = dict(zip(spec["source_sites"], spec["arm_inputs"][word], strict=True))

@@ -3,6 +3,9 @@
 Usage: python versioned_native_inputs.py ROOT LEFT RIGHT --output RECEIPT [--table TABLE]
 Each input is a native owner's sharp home load on its first mutually enrolled
 seam. A home with no enrolled seam contributes its sealed preparation alone.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 
 import argparse
@@ -76,7 +79,7 @@ def run_native_inputs(origins, table_path=None):
     with TemporaryDirectory(prefix="rs-versioned-inputs-") as temp:
         scratch = Path(temp)
         table = Path(table_path).resolve() if table_path else build_table(scratch)
-        runner = NativePreparation(scratch, table, level=2)
+        runner = NativePreparation(scratch, table, level=2, release="20261201-coupled-v2")
         if runner.kernel_hash != audit["kernel_sha256"]:
             raise ValueError("Source kernel differs from registered causal census")
         base_settings = {8: (2, -1, -1, -1), 20: (0, -1, -1, -1)}

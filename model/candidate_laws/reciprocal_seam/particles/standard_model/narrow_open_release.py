@@ -1,11 +1,14 @@
 """Prepare a narrow input before an open-contact release on two Level 13 guides."""
 
+
 import argparse
 from hashlib import sha256
 from itertools import combinations
 import json
 from math import pi, sqrt
 from pathlib import Path
+
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_checkout
 import subprocess
 import tempfile
 
@@ -20,8 +23,6 @@ from .support_recoil import BASE, HOPS, SHOTS
 
 OUT = Path(__file__).with_name("narrow-open-release.json")
 ECHO = Path(__file__).with_name("open_release_echo.mjs")
-COLLIDER = next(p / "large-defect-collider" for p in OUT.parents
-                if (p / "large-defect-collider/tools/slice.mjs").is_file())
 FILTER_TIMES = 2. ** np.arange(-4, 6)
 PROBE_TIME = 4.
 
@@ -35,7 +36,7 @@ def audit_ruler(panel):
         outfile = Path(tmp) / "survey.json"
         subprocess.run(["node", "tools/slice.mjs", "--board", "l13", "--station",
                         str(center), "--radius", str(len(ring)//2 + 1), "--output", str(outfile)],
-                       check=True, capture_output=True, cwd=COLLIDER)
+                       check=True, capture_output=True, cwd=archive_checkout())
         archive = outfile.read_bytes()
     survey = json.loads(archive)
     coords = {x["offset"]: x for x in survey["nodes"]}
@@ -67,7 +68,7 @@ def audit_ruler(panel):
             if source < target:
                 booked.append((rank[source],edge["slot"],rank[target],edge["reverse_slot"]))
     assert all(source in neighbours[target] for source in stations for target in neighbours[source])
-    optical = subprocess.run(["node", str(ECHO)], check=True, capture_output=True, cwd=COLLIDER, text=True,
+    optical = subprocess.run(["node", str(ECHO)], check=True, capture_output=True, cwd=archive_checkout(), text=True,
                              input=json.dumps(dict(stations=stations,ports=booked,mounts=ring)))
     optical = json.loads(optical.stdout)
     rng = np.random.default_rng(center)
@@ -286,8 +287,10 @@ def run():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true")
+    args = parser.parse_args()
+    archive_checkout()
     body = json.dumps(run(), indent=2, allow_nan=False)+"\n"
-    if parser.parse_args().verify:
+    if args.verify:
         assert body == OUT.read_text()
         print("Verified open-source admission, untrimmed release receipts, and both archive ruler placements.")
     else:

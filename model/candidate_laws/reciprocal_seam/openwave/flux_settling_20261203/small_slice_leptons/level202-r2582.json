@@ -1,0 +1,421 @@
+{
+  "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "audit_sha256": "467d7a3a0c61e6825596d228966227f8d1e34ff2d2fd26a27ee1325a1ad98735",
+  "buffered_owners": 10761544,
+  "catalogue_sha256": "a1d774e48009f0b482e68a0f41ce484739d2eea4f1112053b057f60875ae34c9",
+  "faces": {
+    "alternating_three_strict_hexagons": 219,
+    "closed_faces_by_length": {
+      "6": 4996170
+    },
+    "examples": {
+      "lower_z": {
+        "collar_sum": -1,
+        "electric_circulation_thirds": null,
+        "face_id": 4643261487,
+        "signed_strict_readings": [
+          {
+            "before_load": 0,
+            "formation_rank": 22,
+            "initial_charge_thirds": 0,
+            "partner_before_load": 2,
+            "primary_flux_thirds": 0,
+            "reverse_primary_flux_thirds": 0,
+            "reverse_slot": 2,
+            "settled_charge_thirds": 0,
+            "slot": 0
+          },
+          {
+            "before_load": 2,
+            "formation_rank": 5,
+            "initial_charge_thirds": -3,
+            "partner_before_load": 0,
+            "primary_flux_thirds": 0,
+            "reverse_primary_flux_thirds": 0,
+            "reverse_slot": 2,
+            "settled_charge_thirds": -3,
+            "slot": 0
+          },
+          {
+            "before_load": 0,
+            "formation_rank": 36,
+            "initial_charge_thirds": 0,
+            "partner_before_load": 2,
+            "primary_flux_thirds": -3,
+            "reverse_primary_flux_thirds": 3,
+            "reverse_slot": 2,
+            "settled_charge_thirds": -3,
+            "slot": 0
+          }
+        ],
+        "start_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226469",
+        "start_row": 585308,
+        "start_slot": 0,
+        "strict_oriented_edges": [
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226477",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226474"
+          ],
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226485",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226493"
+          ],
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226490",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226469"
+          ]
+        ],
+        "third_receipts": [
+          {
+            "active_axis": "Z",
+            "booked_outward_thirds": 4,
+            "booked_returned_thirds": 0,
+            "corrected_active": 0,
+            "partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226477",
+            "partner_row": 585316,
+            "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226475",
+            "receiver_row": 585314,
+            "source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226474",
+            "source_row": 585313
+          },
+          {
+            "active_axis": "Y",
+            "booked_outward_thirds": 4,
+            "booked_returned_thirds": 0,
+            "corrected_active": 1,
+            "partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226493",
+            "partner_row": 585332,
+            "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226487",
+            "receiver_row": 585326,
+            "source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357499226485",
+            "source_row": 585324
+          }
+        ],
+        "three_terminal_records": [
+          "lower_z",
+          "transverse",
+          "no_booked_terminal"
+        ]
+      },
+      "other": {
+        "collar_sum": -1,
+        "electric_circulation_thirds": 0,
+        "face_id": 4291235619,
+        "signed_strict_readings": [
+          {
+            "before_load": 2,
+            "formation_rank": 6,
+            "initial_charge_thirds": -3,
+            "partner_before_load": 0,
+            "primary_flux_thirds": 3,
+            "reverse_primary_flux_thirds": -3,
+            "reverse_slot": 2,
+            "settled_charge_thirds": 0,
+            "slot": 0
+          },
+          {
+            "before_load": 0,
+            "formation_rank": 12,
+            "initial_charge_thirds": 0,
+            "partner_before_load": 2,
+            "primary_flux_thirds": 0,
+            "reverse_primary_flux_thirds": 0,
+            "reverse_slot": 2,
+            "settled_charge_thirds": 0,
+            "slot": 0
+          },
+          {
+            "before_load": 0,
+            "formation_rank": 9,
+            "initial_charge_thirds": 0,
+            "partner_before_load": 2,
+            "primary_flux_thirds": -3,
+            "reverse_primary_flux_thirds": 3,
+            "reverse_slot": 2,
+            "settled_charge_thirds": -3,
+            "slot": 0
+          }
+        ],
+        "start_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381884513",
+        "start_row": 83632,
+        "start_slot": 0,
+        "strict_oriented_edges": [
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381884524",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381884518"
+          ],
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381890457",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381890462"
+          ],
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381890450",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381884513"
+          ]
+        ],
+        "third_receipts": [
+          {
+            "active_axis": "X",
+            "booked_outward_thirds": 1,
+            "booked_returned_thirds": 0,
+            "corrected_active": 1,
+            "partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381890450",
+            "partner_row": 89569,
+            "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381884515",
+            "receiver_row": 83634,
+            "source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357381884513",
+            "source_row": 83632
+          }
+        ],
+        "three_terminal_records": [
+          "no_booked_terminal",
+          "no_booked_terminal",
+          "transverse"
+        ]
+      },
+      "upper_z": {
+        "collar_sum": -1,
+        "electric_circulation_thirds": 3,
+        "face_id": 4712978940,
+        "signed_strict_readings": [
+          {
+            "before_load": 0,
+            "formation_rank": 15,
+            "initial_charge_thirds": 0,
+            "partner_before_load": 2,
+            "primary_flux_thirds": 0,
+            "reverse_primary_flux_thirds": 0,
+            "reverse_slot": 2,
+            "settled_charge_thirds": 0,
+            "slot": 0
+          },
+          {
+            "before_load": 0,
+            "formation_rank": 9,
+            "initial_charge_thirds": 0,
+            "partner_before_load": 2,
+            "primary_flux_thirds": 0,
+            "reverse_primary_flux_thirds": 0,
+            "reverse_slot": 2,
+            "settled_charge_thirds": 0,
+            "slot": 0
+          },
+          {
+            "before_load": 2,
+            "formation_rank": 7,
+            "initial_charge_thirds": -3,
+            "partner_before_load": 0,
+            "primary_flux_thirds": 3,
+            "reverse_primary_flux_thirds": -3,
+            "reverse_slot": 2,
+            "settled_charge_thirds": 0,
+            "slot": 0
+          }
+        ],
+        "start_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465620",
+        "start_row": 3687188,
+        "start_slot": 0,
+        "strict_oriented_edges": [
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465620",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465652"
+          ],
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465640",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465732"
+          ],
+          [
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465776",
+            "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465752"
+          ]
+        ],
+        "third_receipts": [
+          {
+            "active_axis": "Z",
+            "booked_outward_thirds": 4,
+            "booked_returned_thirds": 0,
+            "corrected_active": 1,
+            "partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465776",
+            "partner_row": 3687344,
+            "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465755",
+            "receiver_row": 3687323,
+            "source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357522465752",
+            "source_row": 3687320
+          }
+        ],
+        "three_terminal_records": [
+          "no_booked_terminal",
+          "no_booked_terminal",
+          "upper_z"
+        ]
+      }
+    },
+    "marked_seams_by_face": {
+      "6 sides, 0 strict": 4176949,
+      "6 sides, 1 strict": 783392,
+      "6 sides, 2 strict": 35610,
+      "6 sides, 3 strict": 219
+    },
+    "three_mark_booked_receivers": {
+      "lower_z,no_booked_terminal,no_booked_terminal": 4,
+      "lower_z,no_booked_terminal,transverse": 2,
+      "lower_z,no_booked_terminal,upper_z": 1,
+      "no_booked_terminal,no_booked_terminal,no_booked_terminal": 104,
+      "no_booked_terminal,no_booked_terminal,original_partner": 72,
+      "no_booked_terminal,no_booked_terminal,transverse": 12,
+      "no_booked_terminal,no_booked_terminal,upper_z": 5,
+      "no_booked_terminal,original_partner,original_partner": 13,
+      "no_booked_terminal,transverse,transverse": 5,
+      "no_booked_terminal,upper_z,upper_z": 1
+    },
+    "three_mark_collar_sum": {
+      "-1": 98,
+      "-3": 13,
+      "1": 91,
+      "3": 17
+    },
+    "three_mark_electric_circulation_thirds": {
+      "-3": 32,
+      "-6": 9,
+      "-9": 1,
+      "0": 41,
+      "3": 39,
+      "6": 20,
+      "unread": 77
+    },
+    "three_mark_joint_face_readings": {
+      "collar -1, electric -3": 23,
+      "collar -1, electric -6": 7,
+      "collar -1, electric 0": 21,
+      "collar -1, electric 3": 14,
+      "collar -1, electric unread": 33,
+      "collar -3, electric -3": 4,
+      "collar -3, electric -6": 2,
+      "collar -3, electric -9": 1,
+      "collar -3, electric unread": 6,
+      "collar 1, electric -3": 5,
+      "collar 1, electric 0": 19,
+      "collar 1, electric 3": 21,
+      "collar 1, electric 6": 12,
+      "collar 1, electric unread": 34,
+      "collar 3, electric 0": 1,
+      "collar 3, electric 3": 4,
+      "collar 3, electric 6": 8,
+      "collar 3, electric unread": 4
+    }
+  },
+  "footprints": {
+    "footprints_with_at_least_three_distinct_third_receivers": [
+      {
+        "anchor_offset": 1597175064,
+        "component_id": 25824791525192,
+        "lower_z": 0,
+        "receivers": [
+          {
+            "active_axis": "Z",
+            "booked_outward_thirds": 1,
+            "booked_returned_thirds": 0,
+            "corrected_active": 1,
+            "partner_offset": 1597177124,
+            "partner_row": 8516879,
+            "receiver_offset": 1597175067,
+            "receiver_row": 8514822,
+            "source_offset": 1597175064,
+            "source_row": 8514819
+          },
+          {
+            "active_axis": "Y",
+            "booked_outward_thirds": 4,
+            "booked_returned_thirds": 0,
+            "corrected_active": 1,
+            "partner_offset": 1597177101,
+            "partner_row": 8516856,
+            "receiver_offset": 1597177095,
+            "receiver_row": 8516850,
+            "source_offset": 1597177093,
+            "source_row": 8516848
+          },
+          {
+            "active_axis": "X",
+            "booked_outward_thirds": 0,
+            "booked_returned_thirds": 0,
+            "corrected_active": 1,
+            "partner_offset": 1597177144,
+            "partner_row": 8516899,
+            "receiver_offset": 1597177099,
+            "receiver_row": 8516854,
+            "source_offset": 1597177096,
+            "source_row": 8516851
+          }
+        ],
+        "row_index": 8514819,
+        "shape": "path_with_internal_face_sum",
+        "upper_z": 1
+      }
+    ],
+    "multiplicities": {
+      "lower_z": {
+        "0": 382244,
+        "1": 9099,
+        "2": 11
+      },
+      "third_receipts": {
+        "0": 337203,
+        "1": 53538,
+        "2": 612,
+        "3": 1
+      },
+      "upper_z": {
+        "0": 382179,
+        "1": 9159,
+        "2": 16
+      }
+    },
+    "signs_by_shape": [
+      {
+        "footprints": 219,
+        "lower_z": 9,
+        "shape": "branched_component",
+        "upper_z": 9
+      },
+      {
+        "footprints": 17247,
+        "lower_z": 641,
+        "shape": "extended_balanced_path",
+        "upper_z": 641
+      },
+      {
+        "footprints": 15343,
+        "lower_z": 579,
+        "shape": "path_with_internal_face_sum",
+        "upper_z": 635
+      },
+      {
+        "footprints": 358545,
+        "lower_z": 7892,
+        "shape": "single_seam_dipole",
+        "upper_z": 7906
+      }
+    ],
+    "totals": {
+      "confirmed": 0,
+      "deliveries": 54765,
+      "footprints": 391354,
+      "seams": 427361
+    }
+  },
+  "reader_sha256": "313b76faf9d1a33dabc64ee220e91d9f4c94e2db93d0ed26db296c67a2b6ce91",
+  "registry_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+  "release": "20261203-electric-seams-v1",
+  "reporting_owners": 10003960,
+  "run": "level202-r2582",
+  "schema": "oph.electric-small-slice-lepton-census.v1",
+  "source_hashes": {
+    "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
+    "electric.i8": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157",
+    "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
+    "neighbors.u32": "4f254b7975dac5f74d17328909de099195977008e33aabb408762b985921870c",
+    "reverse.u8": "508600d0eba1e30412afbf44e813d7f894b11c6e0f7adb4e440067b320d2feb8",
+    "rows.u8": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96"
+  }
+}

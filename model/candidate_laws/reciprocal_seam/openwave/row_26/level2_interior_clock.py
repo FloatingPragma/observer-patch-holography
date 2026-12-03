@@ -1,4 +1,7 @@
-"""Local range-location and an added stationary relay hand on the four Level 2 source arms."""
+"""Local range-location and an added stationary relay hand on the four Level 2 source arms.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -24,7 +27,7 @@ OWNER = 13
 def acquire(spec, resource, table):
     with TemporaryDirectory() as folder:
         work = Path(folder)
-        native = NativePreparation(work, table or build_table(work), level=2, seed=spec["seed"])
+        native = NativePreparation(work, table or build_table(work), level=2, seed=spec["seed"], release="20261201-coupled-v2")
         if not np.array_equal(resource["primary_rows"], native.untreated):
             raise ValueError("Material baseline differs")
         arms = []

@@ -1,0 +1,4101 @@
+{
+  "kind": "Fresh coherent apparatus on two certified Level 202 cycles; externally scheduled contacts and held references",
+  "shots_per_read": 4194304,
+  "seed": 202612031330,
+  "spectral_signed_means": 400,
+  "localized_source_pointer_means": 216,
+  "localized_source_fourier_estimates": 60,
+  "all_comparisons": 694,
+  "simultaneous_failure_allowance": 0.01,
+  "signed_mean_halfwidth": 0.0023761583,
+  "counter_semantics": "Synthetic binomial pointer records, independent draws conditional on supplied instruments.",
+  "registered_mixer_angles": [
+    "pi/6",
+    "pi/3"
+  ],
+  "wiring_and_native_gates": {
+    "cameraSHA256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+    "wasmSHA256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+    "source": {
+      "a": 1597173417,
+      "b": 1597173422,
+      "slot_a": 0,
+      "slot_b": 2,
+      "port_a": 10,
+      "port_b": 8,
+      "rank": 20,
+      "receipts": [
+        24,
+        18
+      ],
+      "strict": true,
+      "outward": -3,
+      "archiveRows": [
+        11106426,
+        11106431
+      ]
+    },
+    "selectedNeutralHome": 1597173422,
+    "sourceBookedSlots": [
+      -128,
+      -128
+    ],
+    "stockGateOutputs": {
+      "repair": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "exchange": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "rings": [
+      [
+        {
+          "sites": [
+            1597173422,
+            1597173410
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 19,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173410,
+            1597173411
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 22,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173411,
+            1597173408
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 6,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173408,
+            1597173456
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 2,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173456,
+            1597173328
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 1,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173328,
+            1597173331
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 5,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173331,
+            1597173330
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 33,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173330,
+            1597173342
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 8,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173342,
+            1597173343
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 6,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173343,
+            1597173340
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 16,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173340,
+            1597173334
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 34,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173334,
+            1597173465
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 25,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173465,
+            1597173467
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 26,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173467,
+            1597173466
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 3,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173466,
+            1597173469
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 1,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173469,
+            1597173461
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 18,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173461,
+            1597173463
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 12,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173463,
+            1597173460
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 11,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173460,
+            1597173416
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 37,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173416,
+            1597173419
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 17,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173419,
+            1597173418
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 6,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173418,
+            1597173421
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 7,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173421,
+            1597173423
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 27,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173423,
+            1597173422
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 18,
+          "bookedInArchive": false
+        }
+      ],
+      [
+        {
+          "sites": [
+            1597173422,
+            1597173410
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 19,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173410,
+            1597173457
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 28,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173457,
+            1597173468
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 31,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173468,
+            1597173462
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 30,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173462,
+            1597173463
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 10,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173463,
+            1597173461
+          ],
+          "slots": [
+            0,
+            1
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 12,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173461,
+            1597173494
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 24,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173494,
+            1597173500
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 9,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173500,
+            1597173503
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 8,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173503,
+            1597173502
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 3,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173502,
+            1597173497
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 5,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173497,
+            1597173450
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 7,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173450,
+            1597173453
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 6,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173453,
+            1597173445
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 20,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173445,
+            1597173447
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 13,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173447,
+            1597173446
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 10,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173446,
+            1597173353
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 12,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173353,
+            1597173355
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 28,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173355,
+            1597173352
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 30,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173352,
+            1597173364
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 29,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173364,
+            1597173367
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 17,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173367,
+            1597173366
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 13,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173366,
+            1597173372
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 12,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173372,
+            1597173361
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 14,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173361,
+            1597173338
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 20,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173338,
+            1597173339
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 21,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173339,
+            1597173337
+          ],
+          "slots": [
+            0,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 17,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173337,
+            1597173342
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 7,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173342,
+            1597173330
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 8,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173330,
+            1597173331
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 33,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173331,
+            1597173328
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 5,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173328,
+            1597173456
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 1,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173456,
+            1597173408
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 2,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173408,
+            1597173584
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 7,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173584,
+            1597173587
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 25,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173587,
+            1597173585
+          ],
+          "slots": [
+            0,
+            1
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "serviceRank": 34,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173585,
+            1597173596
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 24,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173596,
+            1597173599
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 3,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173599,
+            1597173597
+          ],
+          "slots": [
+            0,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "serviceRank": 5,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173597,
+            1597173594
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 2,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173594,
+            1597173595
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 1,
+          "bookedInArchive": true
+        },
+        {
+          "sites": [
+            1597173595,
+            1597173592
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "serviceRank": 15,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173592,
+            1597173412
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 34,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173412,
+            1597173415
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 37,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173415,
+            1597173413
+          ],
+          "slots": [
+            0,
+            1
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "serviceRank": 36,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173413,
+            1597173421
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 35,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173421,
+            1597173423
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "serviceRank": 27,
+          "bookedInArchive": false
+        },
+        {
+          "sites": [
+            1597173423,
+            1597173422
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "serviceRank": 18,
+          "bookedInArchive": false
+        }
+      ]
+    ]
+  },
+  "guide_period_in_hand_radians": 1.4458744612,
+  "co_scheduled_hand_and_mixer_controls": {
+    "hand": [
+      {
+        "setting": "synchronized",
+        "complete_periods": 0,
+        "booked_hand_pulses": 0,
+        "port_zero_counts": [
+          1305132,
+          699473
+        ],
+        "read_phase_mod_2pi": 0.0006968261,
+        "largest_probability_residual": 0.000163483
+      },
+      {
+        "setting": "synchronized",
+        "complete_periods": 1,
+        "booked_hand_pulses": 2,
+        "port_zero_counts": [
+          774107,
+          1300136
+        ],
+        "read_phase_mod_2pi": 1.4465712873,
+        "largest_probability_residual": 9.93877e-05
+      },
+      {
+        "setting": "synchronized",
+        "complete_periods": 2,
+        "booked_hand_pulses": 4,
+        "port_zero_counts": [
+          111877,
+          846952
+        ],
+        "read_phase_mod_2pi": 2.8948389087,
+        "largest_probability_residual": 5.69117e-05
+      },
+      {
+        "setting": "synchronized",
+        "complete_periods": 3,
+        "booked_hand_pulses": 6,
+        "port_zero_counts": [
+          478687,
+          134529
+        ],
+        "read_phase_mod_2pi": 4.3402251004,
+        "largest_probability_residual": 0.0002344822
+      },
+      {
+        "setting": "parked",
+        "complete_periods": 0,
+        "booked_hand_pulses": 0,
+        "port_zero_counts": [
+          1303611,
+          698749
+        ],
+        "read_phase_mod_2pi": 6.282686322,
+        "largest_probability_residual": 0.0001991516
+      },
+      {
+        "setting": "parked",
+        "complete_periods": 1,
+        "booked_hand_pulses": 0,
+        "port_zero_counts": [
+          1304654,
+          698240
+        ],
+        "read_phase_mod_2pi": 6.281846698,
+        "largest_probability_residual": 0.000193278
+      },
+      {
+        "setting": "parked",
+        "complete_periods": 2,
+        "booked_hand_pulses": 0,
+        "port_zero_counts": [
+          1305322,
+          699335
+        ],
+        "read_phase_mod_2pi": 0.0004689869,
+        "largest_probability_residual": 0.0002087825
+      },
+      {
+        "setting": "parked",
+        "complete_periods": 3,
+        "booked_hand_pulses": 0,
+        "port_zero_counts": [
+          1304271,
+          698607
+        ],
+        "read_phase_mod_2pi": 6.282452241,
+        "largest_probability_residual": 0.0001057784
+      }
+    ],
+    "head_mixer": [
+      {
+        "setting": "pi/6",
+        "transfer_count": 1048004,
+        "transfer_fraction": 0.2498636246,
+        "probability_residual": 0.0001363754
+      },
+      {
+        "setting": "pi/3",
+        "transfer_count": 3146145,
+        "transfer_fraction": 0.7500994205,
+        "probability_residual": 9.94205e-05
+      }
+    ]
+  },
+  "panels": [
+    {
+      "name": "mixed",
+      "sites": 24,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 0.0003323555,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 1.5699470797,
+          "three_time_cosines": [
+            0.000849247,
+            -1.0,
+            0.0011162758
+          ],
+          "absolute_forecast_residuals": [
+            0.000849247,
+            0.0,
+            0.0011162758
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2097849,
+            "time_X_1_2_3": [
+              2098933,
+              0,
+              2099493
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.0858114738,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.5238318331,
+          "cos_k_from_spatial_counts": 0.8658781052,
+          "theta_from_time_counts": 1.5132780829,
+          "three_time_cosines": [
+            0.0574865341,
+            -0.9932479858,
+            -0.1729717255
+          ],
+          "absolute_forecast_residuals": [
+            0.0005899499,
+            6.2582e-06,
+            0.0004741872
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3913030,
+            "shift_Y": 3146114,
+            "time_X_1_2_3": [
+              2217710,
+              14160,
+              1734404
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.0466178935,
+          "principal_guide_wavelength_dimers": 11.9946610919
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 1.0469504765,
+          "cos_k_from_spatial_counts": 0.5001773834,
+          "theta_from_time_counts": 1.3529152827,
+          "three_time_cosines": [
+            0.2161612511,
+            -0.9060344696,
+            -0.6093068123
+          ],
+          "absolute_forecast_residuals": [
+            0.0002682906,
+            0.0002820374,
+            0.0005699382
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3146100,
+            "shift_Y": 3912947,
+            "time_X_1_2_3": [
+              2550475,
+              197060,
+              819343
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.9357072962,
+          "principal_guide_wavelength_dimers": 6.0014159678
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 1.5699065489,
+          "cos_k_from_spatial_counts": 0.0008897781,
+          "theta_from_time_counts": 1.1229562349,
+          "three_time_cosines": [
+            0.4330196381,
+            -0.6254806519,
+            -0.9741845131
+          ],
+          "absolute_forecast_residuals": [
+            0.0003922214,
+            0.0001863849,
+            0.0001956689
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2099018,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              3005260,
+              785424,
+              54139
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7766623348,
+          "principal_guide_wavelength_dimers": 4.002267085
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 2.0941998743,
+          "cos_k_from_spatial_counts": -0.4995217323,
+          "theta_from_time_counts": 0.8640290746,
+          "three_time_cosines": [
+            0.6493787766,
+            -0.1563277245,
+            -0.8527655602
+          ],
+          "absolute_forecast_residuals": [
+            6.68197e-05,
+            0.0004602409,
+            0.0001549979
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1049579,
+            "shift_Y": 3912420,
+            "time_X_1_2_3": [
+              3458998,
+              1769309,
+              308773
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.5975823613,
+          "principal_guide_wavelength_dimers": 3.0002796697
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 2.6173377486,
+          "cos_k_from_spatial_counts": -0.8657479286,
+          "theta_from_time_counts": 0.6303030509,
+          "three_time_cosines": [
+            0.8078489304,
+            0.3059597015,
+            -0.3137865067
+          ],
+          "absolute_forecast_residuals": [
+            4.36213e-05,
+            0.0005789516,
+            0.0006763784
+          ],
+          "raw_positive_counts": {
+            "shift_X": 281547,
+            "shift_Y": 3146981,
+            "time_X_1_2_3": [
+              3791334,
+              2738796,
+              1439094
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.4359320728,
+          "principal_guide_wavelength_dimers": 2.4006016459
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 3.1411296447,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 0.5224617415,
+          "three_time_cosines": [
+            0.8665933609,
+            0.4997029305,
+            6.1512e-05
+          ],
+          "absolute_forecast_residuals": [
+            0.0005679571,
+            0.0002970695,
+            6.1512e-05
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2096181,
+            "time_X_1_2_3": [
+              3914530,
+              3145105,
+              2097281
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.3613465453,
+          "principal_guide_wavelength_dimers": 2.0002948041
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 0.8125,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 0.2174072266,
+      "one_period_localized_distribution": {
+        "0": 0.1875,
+        "1": 0.0625,
+        "2": 0.1875,
+        "23": 0.5625
+      },
+      "localized_birth_receiver_positive_XY_by_lag_and_dimer": [
+        [
+          [
+            3004030,
+            2096557
+          ],
+          [
+            1189699,
+            2096740
+          ],
+          [
+            2096424,
+            2096568
+          ],
+          [
+            2096748,
+            2097210
+          ],
+          [
+            2096893,
+            2096489
+          ],
+          [
+            2097620,
+            2096534
+          ],
+          [
+            2099786,
+            2095961
+          ],
+          [
+            2098483,
+            2097724
+          ],
+          [
+            2094569,
+            2097147
+          ],
+          [
+            2097291,
+            2097647
+          ],
+          [
+            2098483,
+            2095592
+          ],
+          [
+            2097726,
+            2098239
+          ]
+        ],
+        [
+          [
+            1179261,
+            2096180
+          ],
+          [
+            916117,
+            2097815
+          ],
+          [
+            2491411,
+            2097654
+          ],
+          [
+            2098054,
+            2096235
+          ],
+          [
+            2098207,
+            2097073
+          ],
+          [
+            2096111,
+            2097986
+          ],
+          [
+            2096498,
+            2098810
+          ],
+          [
+            2098749,
+            2097294
+          ],
+          [
+            2096936,
+            2096942
+          ],
+          [
+            2096064,
+            2097384
+          ],
+          [
+            2098092,
+            2098354
+          ],
+          [
+            1702236,
+            2097013
+          ]
+        ],
+        [
+          [
+            1075288,
+            2097522
+          ],
+          [
+            2210095,
+            2096184
+          ],
+          [
+            2946652,
+            2094906
+          ],
+          [
+            1927131,
+            2097742
+          ],
+          [
+            2099623,
+            2098334
+          ],
+          [
+            2097048,
+            2097297
+          ],
+          [
+            2100046,
+            2098240
+          ],
+          [
+            2098909,
+            2098271
+          ],
+          [
+            2097453,
+            2096950
+          ],
+          [
+            2098207,
+            2096929
+          ],
+          [
+            2267147,
+            2096841
+          ],
+          [
+            2153210,
+            2095544
+          ]
+        ]
+      ],
+      "accepted_independent_time_vs_spatial_lines": 7,
+      "simultaneous_residual_allowances": [
+        0.003405065,
+        0.0064917852,
+        0.0116363189
+      ],
+      "localized_birth_vs_extended_meter_max_residual": 0.0042389396,
+      "localized_birth_meter_simultaneous_allowance": 0.0106074122,
+      "cyclically_mispaired_clocks_rejected": 7
+    },
+    {
+      "name": "one_mixer",
+      "sites": 24,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 3.91006e-05,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 1.047357219,
+          "three_time_cosines": [
+            0.4998617172,
+            -0.5006623268,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0001382828,
+            0.0006623268,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2097234,
+            "time_X_1_2_3": [
+              3145438,
+              1047187,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7243763183,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.5237249526,
+          "cos_k_from_spatial_counts": 0.8658647537,
+          "theta_from_time_counts": 1.0469844543,
+          "three_time_cosines": [
+            0.500184536,
+            -0.5004544258,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.000184536,
+            0.0004544258,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3913002,
+            "shift_Y": 3145839,
+            "time_X_1_2_3": [
+              3146115,
+              1047623,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7241185057,
+          "principal_guide_wavelength_dimers": 11.9971089328
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 1.0472368627,
+          "cos_k_from_spatial_counts": 0.5000014305,
+          "theta_from_time_counts": 1.0464210252,
+          "three_time_cosines": [
+            0.5006723404,
+            -0.5003261566,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0006723404,
+            0.0003261566,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3145731,
+            "shift_Y": 3913509,
+            "time_X_1_2_3": [
+              3147138,
+              1047892,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7237288252,
+          "principal_guide_wavelength_dimers": 5.9997747701
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 1.5706971447,
+          "cos_k_from_spatial_counts": 9.91821e-05,
+          "theta_from_time_counts": 1.0475438466,
+          "three_time_cosines": [
+            0.4997000694,
+            -0.5000119209,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0002999306,
+            1.19209e-05,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2097360,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              3145099,
+              1048551,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7245053943,
+          "principal_guide_wavelength_dimers": 4.0002525811
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 2.094013179,
+          "cos_k_from_spatial_counts": -0.4996042252,
+          "theta_from_time_counts": 1.0472107656,
+          "three_time_cosines": [
+            0.4999885559,
+            -0.500357151,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            1.14441e-05,
+            0.000357151,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1049406,
+            "shift_Y": 3913503,
+            "time_X_1_2_3": [
+              3145704,
+              1047827,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7242750278,
+          "principal_guide_wavelength_dimers": 3.0005471647
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 2.6182143133,
+          "cos_k_from_spatial_counts": -0.8663978577,
+          "theta_from_time_counts": 1.0470312608,
+          "three_time_cosines": [
+            0.5001440048,
+            -0.4997653961,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0001440048,
+            0.0002346039,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 280184,
+            "shift_Y": 3145645,
+            "time_X_1_2_3": [
+              3146030,
+              1049068,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7241508782,
+          "principal_guide_wavelength_dimers": 2.3997979368
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 3.1408344827,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 1.0479797831,
+          "three_time_cosines": [
+            0.4993224144,
+            -0.499355793,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0006775856,
+            0.000644207,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2098742,
+            "time_X_1_2_3": [
+              3144307,
+              1049927,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.724806898,
+          "principal_guide_wavelength_dimers": 2.0004827831
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 0.75,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 0.53125,
+      "one_period_localized_distribution": {
+        "0": 0.25,
+        "23": 0.75
+      },
+      "accepted_independent_time_vs_spatial_lines": 7,
+      "simultaneous_residual_allowances": [
+        0.0023761583,
+        0.0023761583,
+        0.0023761583
+      ]
+    },
+    {
+      "name": "exchange",
+      "sites": 24,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 3.14713e-05,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2097086,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.5237472998,
+          "cos_k_from_spatial_counts": 0.8654551506,
+          "theta_from_time_counts": 0.5238389634,
+          "three_time_cosines": [
+            0.8659052849,
+            0.5005350113,
+            -7.82013e-05
+          ],
+          "absolute_forecast_residuals": [
+            0.0004501343,
+            0.0025097759,
+            0.0033399391
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3912143,
+            "shift_Y": 3145397,
+            "time_X_1_2_3": [
+              3913087,
+              3146850,
+              2096988
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.3622990636,
+          "principal_guide_wavelength_dimers": 11.9965970413
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 1.0472063589,
+          "cos_k_from_spatial_counts": 0.4999427795,
+          "theta_from_time_counts": 1.0470940345,
+          "three_time_cosines": [
+            0.5000896454,
+            -0.4999661446,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0001468658,
+            0.0001482898,
+            1.96e-08
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3145608,
+            "shift_Y": 3913168,
+            "time_X_1_2_3": [
+              3145916,
+              1048647,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7241942939,
+          "principal_guide_wavelength_dimers": 5.999949536
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 1.5716727533,
+          "cos_k_from_spatial_counts": -0.0008764267,
+          "theta_from_time_counts": 1.5710404674,
+          "three_time_cosines": [
+            -0.0002441406,
+            -1.0,
+            0.0003356934
+          ],
+          "absolute_forecast_residuals": [
+            0.0006322861,
+            1.5362e-06,
+            0.002293584
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2095314,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              2096640,
+              0,
+              2097856
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.0865676859,
+          "principal_guide_wavelength_dimers": 3.9977694428
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 2.0939658183,
+          "cos_k_from_spatial_counts": -0.4994945526,
+          "theta_from_time_counts": 2.0940658724,
+          "three_time_cosines": [
+            -0.4997148514,
+            -0.5005702972,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0002202988,
+            0.0004400866,
+            1.5323e-06
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1049636,
+            "shift_Y": 3913303,
+            "time_X_1_2_3": [
+              1049174,
+              1047380,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.4483040738,
+          "principal_guide_wavelength_dimers": 3.0006150302
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 2.6176394043,
+          "cos_k_from_spatial_counts": -0.8660860062,
+          "theta_from_time_counts": 2.6184108724,
+          "three_time_cosines": [
+            -0.8662338257,
+            0.4998111725,
+            -0.0001449585
+          ],
+          "absolute_forecast_residuals": [
+            0.0001478195,
+            0.0003987677,
+            0.000218694
+          ],
+          "raw_positive_counts": {
+            "shift_X": 280838,
+            "shift_Y": 3146660,
+            "time_X_1_2_3": [
+              280528,
+              3145332,
+              2096848
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.810953124,
+          "principal_guide_wavelength_dimers": 2.4003250015
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 3.1409627518,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 3.1415926536,
+          "three_time_cosines": [
+            -1.0,
+            1.0,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2098473,
+            "time_X_1_2_3": [
+              0,
+              4194304,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 2.1727976653,
+          "principal_guide_wavelength_dimers": 2.0004010884
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 1.0,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 1.0,
+      "one_period_localized_distribution": {
+        "2": 1.0
+      },
+      "accepted_independent_time_vs_spatial_lines": 7,
+      "simultaneous_residual_allowances": [
+        0.0047523166,
+        0.0118807916,
+        0.0237615831
+      ],
+      "cyclically_mispaired_clocks_rejected": 7
+    },
+    {
+      "name": "repair",
+      "sites": 24,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 1.38283e-05,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2097123,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.5242145668,
+          "cos_k_from_spatial_counts": 0.8656272888,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3912504,
+            "shift_Y": 3146737,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 11.9859036836
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 1.0473031123,
+          "cos_k_from_spatial_counts": 0.4996733665,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3145043,
+            "shift_Y": 3912595,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 5.9993952404
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 1.5709489147,
+          "cos_k_from_spatial_counts": -0.0001525879,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2096832,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 3.9996114758
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 2.0941182296,
+          "cos_k_from_spatial_counts": -0.4998726845,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1048843,
+            "shift_Y": 3914038,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 3.0003966435
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 2.618412864,
+          "cos_k_from_spatial_counts": -0.8657355309,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 281573,
+            "shift_Y": 3144363,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 2.3996159634
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 3.1407300554,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2098961,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 2.0005492979
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 0.0,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 1.0,
+      "one_period_localized_distribution": {
+        "0": 1.0
+      },
+      "accepted_independent_time_vs_spatial_lines": 7,
+      "simultaneous_residual_allowances": [
+        0.0023761583,
+        0.0023761583,
+        0.0023761583
+      ]
+    },
+    {
+      "name": "mixed",
+      "sites": 48,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 0.0007443427,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 1.5707295696,
+          "three_time_cosines": [
+            6.67572e-05,
+            -1.0,
+            0.0006585121
+          ],
+          "absolute_forecast_residuals": [
+            6.67572e-05,
+            0.0,
+            0.0006585121
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2098713,
+            "time_X_1_2_3": [
+              2097292,
+              0,
+              2098533
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.0863526618,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.2616454619,
+          "cos_k_from_spatial_counts": 0.9658017159,
+          "theta_from_time_counts": 1.5540475922,
+          "three_time_cosines": [
+            0.0167479515,
+            -0.9995827675,
+            -0.0439395905
+          ],
+          "absolute_forecast_residuals": [
+            0.0019396601,
+            2.13385e-05,
+            0.0004722948
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4122585,
+            "shift_Y": 2639531,
+            "time_X_1_2_3": [
+              2132275,
+              875,
+              2005004
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.074815023,
+          "principal_guide_wavelength_dimers": 24.0141191884
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 0.5238011465,
+          "cos_k_from_spatial_counts": 0.8655943871,
+          "theta_from_time_counts": 1.513015386,
+          "three_time_cosines": [
+            0.0577487946,
+            -0.9933443069,
+            -0.1730437279
+          ],
+          "absolute_forecast_residuals": [
+            0.0004505431,
+            0.0001186327,
+            0.0007657624
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3912435,
+            "shift_Y": 3145696,
+            "time_X_1_2_3": [
+              2218260,
+              13958,
+              1734253
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.0464362063,
+          "principal_guide_wavelength_dimers": 11.9953637925
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 0.7860561507,
+          "cos_k_from_spatial_counts": 0.7068324089,
+          "theta_from_time_counts": 1.4436664957,
+          "three_time_cosines": [
+            0.1267876625,
+            -0.9678630829,
+            -0.3723716736
+          ],
+          "absolute_forecast_residuals": [
+            0.0001576282,
+            9.32966e-05,
+            0.0002812509
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3579487,
+            "shift_Y": 3581439,
+            "time_X_1_2_3": [
+              2363045,
+              67396,
+              1316232
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.9984729203,
+          "principal_guide_wavelength_dimers": 7.9933034066
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 1.0465548795,
+          "cos_k_from_spatial_counts": 0.5006122589,
+          "theta_from_time_counts": 1.3521958361,
+          "three_time_cosines": [
+            0.2168636322,
+            -0.9064793587,
+            -0.6087713242
+          ],
+          "absolute_forecast_residuals": [
+            0.0006223971,
+            9.78e-08,
+            0.0004936146
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3147012,
+            "shift_Y": 3912867,
+            "time_X_1_2_3": [
+              2551948,
+              196127,
+              820466
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.9352097104,
+          "principal_guide_wavelength_dimers": 6.0036844988
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 1.3086356331,
+          "cos_k_from_spatial_counts": 0.2591786385,
+          "theta_from_time_counts": 1.2441182852,
+          "three_time_cosines": [
+            0.3208985329,
+            -0.7943434715,
+            -0.8302841187
+          ],
+          "absolute_forecast_residuals": [
+            0.0001134735,
+            0.0001495802,
+            3.20099e-05
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2640689,
+            "shift_Y": 4122732,
+            "time_X_1_2_3": [
+              2770125,
+              431293,
+              355920
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.8604607928,
+          "principal_guide_wavelength_dimers": 4.8013252492
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 1.5711825649,
+          "cos_k_from_spatial_counts": -0.0003862381,
+          "theta_from_time_counts": 1.1222266086,
+          "three_time_cosines": [
+            0.4336771965,
+            -0.6248650551,
+            -0.9743490219
+          ],
+          "absolute_forecast_residuals": [
+            0.0004972486,
+            0.0001547896,
+            5.48465e-05
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2096342,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              3006639,
+              786715,
+              53794
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7761577085,
+          "principal_guide_wavelength_dimers": 3.9990166945
+        },
+        {
+          "emitter_winding": 7,
+          "k_from_translation_XY": 1.8320058947,
+          "cos_k_from_spatial_counts": -0.2582550049,
+          "theta_from_time_counts": 0.9943462666,
+          "three_time_cosines": [
+            0.5450510979,
+            -0.4056296349,
+            -0.9873905182
+          ],
+          "absolute_forecast_residuals": [
+            0.0002106985,
+            0.0006682437,
+            0.0001848779
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1555552,
+            "shift_Y": 4123210,
+            "time_X_1_2_3": [
+              3240207,
+              1246485,
+              26444
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.6877127256,
+          "principal_guide_wavelength_dimers": 3.4296752676
+        },
+        {
+          "emitter_winding": 8,
+          "k_from_translation_XY": 2.0942607097,
+          "cos_k_from_spatial_counts": -0.4996089935,
+          "theta_from_time_counts": 0.8635530594,
+          "three_time_cosines": [
+            0.649740696,
+            -0.1559662819,
+            -0.8523874283
+          ],
+          "absolute_forecast_residuals": [
+            0.0003909539,
+            0.0007235431,
+            0.0004553086
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1049396,
+            "shift_Y": 3912482,
+            "time_X_1_2_3": [
+              3459757,
+              1770067,
+              309566
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.5972531382,
+          "principal_guide_wavelength_dimers": 3.0001925157
+        },
+        {
+          "emitter_winding": 9,
+          "k_from_translation_XY": 2.3560037126,
+          "cos_k_from_spatial_counts": -0.7072067261,
+          "theta_from_time_counts": 0.7390262818,
+          "three_time_cosines": [
+            0.7391247749,
+            0.0925278664,
+            -0.6014857292
+          ],
+          "absolute_forecast_residuals": [
+            0.0001174222,
+            0.0004301857,
+            0.0003194386
+          ],
+          "raw_positive_counts": {
+            "shift_X": 614032,
+            "shift_Y": 3580838,
+            "time_X_1_2_3": [
+              3647209,
+              2291197,
+              835745
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.5111275575,
+          "principal_guide_wavelength_dimers": 2.6668826002
+        },
+        {
+          "emitter_winding": 10,
+          "k_from_translation_XY": 2.6176631389,
+          "cos_k_from_spatial_counts": -0.86577034,
+          "theta_from_time_counts": 0.6302002961,
+          "three_time_cosines": [
+            0.8079094887,
+            0.3056049347,
+            -0.3135771751
+          ],
+          "absolute_forecast_residuals": [
+            7.2327e-06,
+            0.0001928241,
+            0.0008388146
+          ],
+          "raw_positive_counts": {
+            "shift_X": 281500,
+            "shift_Y": 3146220,
+            "time_X_1_2_3": [
+              3791461,
+              2738052,
+              1439533
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.4358610052,
+          "principal_guide_wavelength_dimers": 2.4003032376
+        },
+        {
+          "emitter_winding": 11,
+          "k_from_translation_XY": 2.8797798016,
+          "cos_k_from_spatial_counts": -0.9660840034,
+          "theta_from_time_counts": 0.5530907796,
+          "three_time_cosines": [
+            0.8509049416,
+            0.4495816231,
+            -0.0861325264
+          ],
+          "absolute_forecast_residuals": [
+            0.0004344049,
+            2.42573e-05,
+            0.0002449278
+          ],
+          "raw_positive_counts": {
+            "shift_X": 71127,
+            "shift_Y": 2640053,
+            "time_X_1_2_3": [
+              3881629,
+              3039993,
+              1916519
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.3825302918,
+          "principal_guide_wavelength_dimers": 2.1818283827
+        },
+        {
+          "emitter_winding": 12,
+          "k_from_translation_XY": 3.1413532813,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 0.5224235179,
+          "three_time_cosines": [
+            0.8666124344,
+            0.5007748604,
+            -0.0002450943
+          ],
+          "absolute_forecast_residuals": [
+            0.0005870306,
+            0.0007748604,
+            0.0002450943
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2097654,
+            "time_X_1_2_3": [
+              3914570,
+              3147353,
+              2096638
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.361320109,
+          "principal_guide_wavelength_dimers": 2.0001524007
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 0.8125,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 0.2174072266,
+      "one_period_localized_distribution": {
+        "0": 0.1875,
+        "1": 0.0625,
+        "2": 0.1875,
+        "47": 0.5625
+      },
+      "localized_birth_receiver_positive_XY_by_lag_and_dimer": [
+        [
+          [
+            3005885,
+            2097751
+          ],
+          [
+            1190072,
+            2096973
+          ],
+          [
+            2098388,
+            2094886
+          ],
+          [
+            2096920,
+            2099339
+          ],
+          [
+            2097378,
+            2097137
+          ],
+          [
+            2098695,
+            2095520
+          ],
+          [
+            2097344,
+            2095085
+          ],
+          [
+            2096968,
+            2097573
+          ],
+          [
+            2097286,
+            2096001
+          ],
+          [
+            2096795,
+            2097833
+          ],
+          [
+            2098552,
+            2097395
+          ],
+          [
+            2099335,
+            2098572
+          ],
+          [
+            2099353,
+            2095993
+          ],
+          [
+            2096907,
+            2095499
+          ],
+          [
+            2098387,
+            2096293
+          ],
+          [
+            2098442,
+            2097942
+          ],
+          [
+            2095519,
+            2097887
+          ],
+          [
+            2097219,
+            2097271
+          ],
+          [
+            2096713,
+            2097078
+          ],
+          [
+            2098424,
+            2097608
+          ],
+          [
+            2095890,
+            2096641
+          ],
+          [
+            2098119,
+            2099253
+          ],
+          [
+            2098707,
+            2097606
+          ],
+          [
+            2095878,
+            2099601
+          ]
+        ],
+        [
+          [
+            1179830,
+            2097800
+          ],
+          [
+            916210,
+            2097936
+          ],
+          [
+            2490730,
+            2097813
+          ],
+          [
+            2097806,
+            2097959
+          ],
+          [
+            2099323,
+            2098427
+          ],
+          [
+            2098714,
+            2095826
+          ],
+          [
+            2097216,
+            2096685
+          ],
+          [
+            2096508,
+            2098387
+          ],
+          [
+            2097049,
+            2098136
+          ],
+          [
+            2096316,
+            2097796
+          ],
+          [
+            2096709,
+            2097749
+          ],
+          [
+            2096485,
+            2099596
+          ],
+          [
+            2099674,
+            2097319
+          ],
+          [
+            2096751,
+            2096779
+          ],
+          [
+            2097059,
+            2097267
+          ],
+          [
+            2097876,
+            2095738
+          ],
+          [
+            2096456,
+            2097930
+          ],
+          [
+            2097057,
+            2098265
+          ],
+          [
+            2097463,
+            2097378
+          ],
+          [
+            2096307,
+            2096112
+          ],
+          [
+            2098541,
+            2096818
+          ],
+          [
+            2098302,
+            2097732
+          ],
+          [
+            2098350,
+            2097645
+          ],
+          [
+            1703531,
+            2098046
+          ]
+        ],
+        [
+          [
+            1077672,
+            2096816
+          ],
+          [
+            2209583,
+            2097993
+          ],
+          [
+            2948509,
+            2098074
+          ],
+          [
+            1927314,
+            2096649
+          ],
+          [
+            2097179,
+            2096793
+          ],
+          [
+            2097895,
+            2096912
+          ],
+          [
+            2095965,
+            2096929
+          ],
+          [
+            2097805,
+            2097480
+          ],
+          [
+            2097992,
+            2097168
+          ],
+          [
+            2097584,
+            2096183
+          ],
+          [
+            2097395,
+            2098095
+          ],
+          [
+            2095944,
+            2096629
+          ],
+          [
+            2096188,
+            2096828
+          ],
+          [
+            2096459,
+            2096184
+          ],
+          [
+            2096925,
+            2096060
+          ],
+          [
+            2096086,
+            2096935
+          ],
+          [
+            2098522,
+            2098140
+          ],
+          [
+            2096943,
+            2096216
+          ],
+          [
+            2096918,
+            2097873
+          ],
+          [
+            2096153,
+            2097557
+          ],
+          [
+            2097174,
+            2098095
+          ],
+          [
+            2097867,
+            2097345
+          ],
+          [
+            2267907,
+            2099603
+          ],
+          [
+            2154191,
+            2096842
+          ]
+        ]
+      ],
+      "accepted_independent_time_vs_spatial_lines": 13,
+      "simultaneous_residual_allowances": [
+        0.003405065,
+        0.0064917852,
+        0.0116363189
+      ],
+      "localized_birth_vs_extended_meter_max_residual": 0.0068899113,
+      "localized_birth_meter_simultaneous_allowance": 0.0140169091,
+      "cyclically_mispaired_clocks_rejected": 13
+    },
+    {
+      "name": "one_mixer",
+      "sites": 48,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 0.0006036758,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 1.047699079,
+          "three_time_cosines": [
+            0.4995656013,
+            -0.5001168251,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0004343987,
+            0.0001168251,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2095886,
+            "time_X_1_2_3": [
+              3144817,
+              1048331,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7246127566,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.2618265632,
+          "cos_k_from_spatial_counts": 0.9657783508,
+          "theta_from_time_counts": 1.0473164776,
+          "three_time_cosines": [
+            0.4998970032,
+            -0.4999604225,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0001029968,
+            3.95775e-05,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4122536,
+            "shift_Y": 2639911,
+            "time_X_1_2_3": [
+              3145512,
+              1048659,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7243481407,
+          "principal_guide_wavelength_dimers": 23.9975090013
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 0.5235728869,
+          "cos_k_from_spatial_counts": 0.8662390709,
+          "theta_from_time_counts": 1.0481718466,
+          "three_time_cosines": [
+            0.4991559982,
+            -0.4997835159,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0008440018,
+            0.0002164841,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3913787,
+            "shift_Y": 3145924,
+            "time_X_1_2_3": [
+              3143958,
+              1049030,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7249397335,
+          "principal_guide_wavelength_dimers": 12.0005933546
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 0.7856375241,
+          "cos_k_from_spatial_counts": 0.7070360184,
+          "theta_from_time_counts": 1.046398991,
+          "three_time_cosines": [
+            0.5006914139,
+            -0.499751091,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0006914139,
+            0.000248909,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3579914,
+            "shift_Y": 3580624,
+            "time_X_1_2_3": [
+              3147178,
+              1049098,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7237135858,
+          "principal_guide_wavelength_dimers": 7.9975626347
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 1.047086051,
+          "cos_k_from_spatial_counts": 0.5001835823,
+          "theta_from_time_counts": 1.0471595591,
+          "three_time_cosines": [
+            0.5000329018,
+            -0.4998583794,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            3.29018e-05,
+            0.0001416206,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3146113,
+            "shift_Y": 3913538,
+            "time_X_1_2_3": [
+              3145797,
+              1048873,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7242396122,
+          "principal_guide_wavelength_dimers": 6.0006389171
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 1.309525939,
+          "cos_k_from_spatial_counts": 0.2583122253,
+          "theta_from_time_counts": 1.047281241,
+          "three_time_cosines": [
+            0.4999275208,
+            -0.5001349449,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            7.24792e-05,
+            0.0001349449,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2638872,
+            "shift_Y": 4123165,
+            "time_X_1_2_3": [
+              3145576,
+              1048293,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7243237702,
+          "principal_guide_wavelength_dimers": 4.7980609777
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 1.5711901943,
+          "cos_k_from_spatial_counts": -0.0003938675,
+          "theta_from_time_counts": 1.0485173974,
+          "three_time_cosines": [
+            0.4988565445,
+            -0.5003547668,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0011434555,
+            0.0003547668,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2096326,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              3143330,
+              1047832,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7251787244,
+          "principal_guide_wavelength_dimers": 3.9989972761
+        },
+        {
+          "emitter_winding": 7,
+          "k_from_translation_XY": 1.8328746182,
+          "cos_k_from_spatial_counts": -0.2591629028,
+          "theta_from_time_counts": 1.047199203,
+          "three_time_cosines": [
+            0.4999985695,
+            -0.4992671013,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            1.4305e-06,
+            0.0007328987,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1553648,
+            "shift_Y": 4123276,
+            "time_X_1_2_3": [
+              3145725,
+              1050113,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7242670309,
+          "principal_guide_wavelength_dimers": 3.4280497121
+        },
+        {
+          "emitter_winding": 8,
+          "k_from_translation_XY": 2.0943133651,
+          "cos_k_from_spatial_counts": -0.4999604225,
+          "theta_from_time_counts": 1.0471441418,
+          "three_time_cosines": [
+            0.5000462532,
+            -0.4997105598,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            4.62532e-05,
+            0.0002894402,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1048659,
+            "shift_Y": 3913538,
+            "time_X_1_2_3": [
+              3145825,
+              1049183,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7242289493,
+          "principal_guide_wavelength_dimers": 3.0001170846
+        },
+        {
+          "emitter_winding": 9,
+          "k_from_translation_XY": 2.3559988742,
+          "cos_k_from_spatial_counts": -0.7067708969,
+          "theta_from_time_counts": 1.0472663753,
+          "three_time_cosines": [
+            0.4999403954,
+            -0.4992580414,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            5.96046e-05,
+            0.0007419586,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 614946,
+            "shift_Y": 3579938,
+            "time_X_1_2_3": [
+              3145603,
+              1050132,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7243134888,
+          "principal_guide_wavelength_dimers": 2.6668880771
+        },
+        {
+          "emitter_winding": 10,
+          "k_from_translation_XY": 2.6186558636,
+          "cos_k_from_spatial_counts": -0.8661837578,
+          "theta_from_time_counts": 1.047319781,
+          "three_time_cosines": [
+            0.4998941422,
+            -0.4997668266,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0001058578,
+            0.0002331734,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 280633,
+            "shift_Y": 3144317,
+            "time_X_1_2_3": [
+              3145506,
+              1049065,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7243504254,
+          "principal_guide_wavelength_dimers": 2.3993932897
+        },
+        {
+          "emitter_winding": 11,
+          "k_from_translation_XY": 2.8795156456,
+          "cos_k_from_spatial_counts": -0.9658055305,
+          "theta_from_time_counts": 1.0475713711,
+          "three_time_cosines": [
+            0.4996762276,
+            -0.4995388985,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0003237724,
+            0.0004611015,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 71711,
+            "shift_Y": 2640470,
+            "time_X_1_2_3": [
+              3145049,
+              1049543,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7245244309,
+          "principal_guide_wavelength_dimers": 2.1820285355
+        },
+        {
+          "emitter_winding": 12,
+          "k_from_translation_XY": 3.1411944946,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 1.0474342948,
+          "three_time_cosines": [
+            0.49979496,
+            -0.5002450943,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.00020504,
+            0.0002450943,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2096317,
+            "time_X_1_2_3": [
+              3145298,
+              1048062,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7244296257,
+          "principal_guide_wavelength_dimers": 2.000253508
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 0.75,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 0.53125,
+      "one_period_localized_distribution": {
+        "0": 0.25,
+        "47": 0.75
+      },
+      "accepted_independent_time_vs_spatial_lines": 13,
+      "simultaneous_residual_allowances": [
+        0.0023761583,
+        0.0023761583,
+        0.0023761583
+      ]
+    },
+    {
+      "name": "exchange",
+      "sites": 48,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 4.43459e-05,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2097059,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.2615973468,
+          "cos_k_from_spatial_counts": 0.9660286903,
+          "theta_from_time_counts": 0.2620926751,
+          "three_time_cosines": [
+            0.9658498764,
+            0.8660559654,
+            0.7073969841
+          ],
+          "absolute_forecast_residuals": [
+            0.0001788139,
+            0.0003668957,
+            0.0005530092
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4123061,
+            "shift_Y": 2639554,
+            "time_X_1_2_3": [
+              4122686,
+              3913403,
+              3580671
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.1812693163,
+          "principal_guide_wavelength_dimers": 24.0185360595
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 0.5235966307,
+          "cos_k_from_spatial_counts": 0.8661403656,
+          "theta_from_time_counts": 0.5240257757,
+          "three_time_cosines": [
+            0.8658118248,
+            0.5002880096,
+            -0.0007266998
+          ],
+          "absolute_forecast_residuals": [
+            0.0003285408,
+            0.0001102562,
+            0.0014166081
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3913580,
+            "shift_Y": 3145862,
+            "time_X_1_2_3": [
+              3912891,
+              3146332,
+              2095628
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.3624282673,
+          "principal_guide_wavelength_dimers": 12.0000491576
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 0.7854312122,
+          "cos_k_from_spatial_counts": 0.7069630623,
+          "theta_from_time_counts": 0.7851711518,
+          "three_time_cosines": [
+            0.7072672844,
+            -0.0004496574,
+            -0.7074565887
+          ],
+          "absolute_forecast_residuals": [
+            0.0003042221,
+            4.32003e-05,
+            8.11739e-05
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3579761,
+            "shift_Y": 3579859,
+            "time_X_1_2_3": [
+              3580399,
+              2096209,
+              613508
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.5430424099,
+          "principal_guide_wavelength_dimers": 7.9996633818
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 1.0473688557,
+          "cos_k_from_spatial_counts": 0.5000724792,
+          "theta_from_time_counts": 1.0468566937,
+          "three_time_cosines": [
+            0.5002951622,
+            -0.5000305176,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.000222683,
+            0.0001754866,
+            3.15e-08
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3145880,
+            "shift_Y": 3914321,
+            "time_X_1_2_3": [
+              3146347,
+              1048512,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.7240301436,
+          "principal_guide_wavelength_dimers": 5.999018658
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 1.309005757,
+          "cos_k_from_spatial_counts": 0.2587304115,
+          "theta_from_time_counts": 1.3093695721,
+          "three_time_cosines": [
+            0.2584590912,
+            -0.8657913208,
+            -0.7064557076
+          ],
+          "absolute_forecast_residuals": [
+            0.0002713203,
+            0.0003258275,
+            0.0004563964
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2639749,
+            "shift_Y": 4122223,
+            "time_X_1_2_3": [
+              2639180,
+              281456,
+              615607
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.9055900822,
+          "principal_guide_wavelength_dimers": 4.7999676652
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 1.5715955057,
+          "cos_k_from_spatial_counts": -0.0007991791,
+          "theta_from_time_counts": 1.5709369938,
+          "three_time_cosines": [
+            -0.000140667,
+            -1.0,
+            0.0006866455
+          ],
+          "absolute_forecast_residuals": [
+            0.0006585121,
+            1.2774e-06,
+            0.0017108897
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2095476,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              2096857,
+              0,
+              2098592
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.0864961212,
+          "principal_guide_wavelength_dimers": 3.9979659425
+        },
+        {
+          "emitter_winding": 7,
+          "k_from_translation_XY": 1.8326074557,
+          "cos_k_from_spatial_counts": -0.2588415146,
+          "theta_from_time_counts": 1.8321732273,
+          "three_time_cosines": [
+            -0.2584109306,
+            -0.8660650253,
+            0.7072825432
+          ],
+          "absolute_forecast_residuals": [
+            0.000430584,
+            6.28847e-05,
+            0.0001264172
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1554322,
+            "shift_Y": 4122926,
+            "time_X_1_2_3": [
+              1555225,
+              280882,
+              3580431
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.2671731028,
+          "principal_guide_wavelength_dimers": 3.4285494625
+        },
+        {
+          "emitter_winding": 8,
+          "k_from_translation_XY": 2.0943025554,
+          "cos_k_from_spatial_counts": -0.4997596741,
+          "theta_from_time_counts": 2.0942112104,
+          "three_time_cosines": [
+            -0.4998407364,
+            -0.5000958443,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            8.10623e-05,
+            0.0003846921,
+            3.465e-07
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1049080,
+            "shift_Y": 3912854,
+            "time_X_1_2_3": [
+              1048910,
+              1048375,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.4484045929,
+          "principal_guide_wavelength_dimers": 3.0001325697
+        },
+        {
+          "emitter_winding": 9,
+          "k_from_translation_XY": 2.3561274125,
+          "cos_k_from_spatial_counts": -0.7072706223,
+          "theta_from_time_counts": 2.3566461364,
+          "three_time_cosines": [
+            -0.7074260712,
+            -0.0002913475,
+            0.7074489594
+          ],
+          "absolute_forecast_residuals": [
+            0.0001554489,
+            0.0007548137,
+            0.0008339292
+          ],
+          "raw_positive_counts": {
+            "shift_X": 613898,
+            "shift_Y": 3580605,
+            "time_X_1_2_3": [
+              613572,
+              2096541,
+              3580780
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.6299106179,
+          "principal_guide_wavelength_dimers": 2.6667425852
+        },
+        {
+          "emitter_winding": 10,
+          "k_from_translation_XY": 2.6179182071,
+          "cos_k_from_spatial_counts": -0.8663406372,
+          "theta_from_time_counts": 2.6186170518,
+          "three_time_cosines": [
+            -0.8663368225,
+            0.4988913536,
+            -0.0004787445
+          ],
+          "absolute_forecast_residuals": [
+            3.8147e-06,
+            0.0022008457,
+            0.0014136889
+          ],
+          "raw_positive_counts": {
+            "shift_X": 280304,
+            "shift_Y": 3146293,
+            "time_X_1_2_3": [
+              280312,
+              3143403,
+              2096148
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.8110957224,
+          "principal_guide_wavelength_dimers": 2.400069372
+        },
+        {
+          "emitter_winding": 11,
+          "k_from_translation_XY": 2.8797130633,
+          "cos_k_from_spatial_counts": -0.9658546448,
+          "theta_from_time_counts": 2.8807303089,
+          "three_time_cosines": [
+            -0.9661679268,
+            0.8660998344,
+            -0.7073411942
+          ],
+          "absolute_forecast_residuals": [
+            0.000313282,
+            0.0003494448,
+            0.0008177688
+          ],
+          "raw_positive_counts": {
+            "shift_X": 71608,
+            "shift_Y": 2640069,
+            "time_X_1_2_3": [
+              70951,
+              3913495,
+              613750
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 1.9923792737,
+          "principal_guide_wavelength_dimers": 2.1818789473
+        },
+        {
+          "emitter_winding": 12,
+          "k_from_translation_XY": 3.1409331879,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 3.1415926536,
+          "three_time_cosines": [
+            -1.0,
+            1.0,
+            -1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2098535,
+            "time_X_1_2_3": [
+              0,
+              4194304,
+              0
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 2.1727976653,
+          "principal_guide_wavelength_dimers": 2.000419917
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 1.0,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 1.0,
+      "one_period_localized_distribution": {
+        "2": 1.0
+      },
+      "accepted_independent_time_vs_spatial_lines": 13,
+      "simultaneous_residual_allowances": [
+        0.0047523166,
+        0.0118807916,
+        0.0237615831
+      ],
+      "cyclically_mispaired_clocks_rejected": 13
+    },
+    {
+      "name": "repair",
+      "sites": 48,
+      "every_principal_winding": [
+        {
+          "emitter_winding": 0,
+          "k_from_translation_XY": 0.0005083084,
+          "cos_k_from_spatial_counts": 1.0,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4194304,
+            "shift_Y": 2096086,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": null
+        },
+        {
+          "emitter_winding": 1,
+          "k_from_translation_XY": 0.2614714587,
+          "cos_k_from_spatial_counts": 0.9660167694,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 4123036,
+            "shift_Y": 2639274,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 24.0301000286
+        },
+        {
+          "emitter_winding": 2,
+          "k_from_translation_XY": 0.5234848179,
+          "cos_k_from_spatial_counts": 0.8662285805,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3913765,
+            "shift_Y": 3145698,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 12.0026122866
+        },
+        {
+          "emitter_winding": 3,
+          "k_from_translation_XY": 0.7853378388,
+          "cos_k_from_spatial_counts": 0.7074971199,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3580881,
+            "shift_Y": 3580702,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 8.0006145085
+        },
+        {
+          "emitter_winding": 4,
+          "k_from_translation_XY": 1.0463399236,
+          "cos_k_from_spatial_counts": 0.5008330345,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 3147475,
+            "shift_Y": 3912767,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 6.0049178718
+        },
+        {
+          "emitter_winding": 5,
+          "k_from_translation_XY": 1.3093507289,
+          "cos_k_from_spatial_counts": 0.2584218979,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2639102,
+            "shift_Y": 4122603,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 4.7987030278
+        },
+        {
+          "emitter_winding": 6,
+          "k_from_translation_XY": 1.5707057277,
+          "cos_k_from_spatial_counts": 9.05991e-05,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 2097342,
+            "shift_Y": 4194304,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 4.000230722
+        },
+        {
+          "emitter_winding": 7,
+          "k_from_translation_XY": 1.8324837917,
+          "cos_k_from_spatial_counts": -0.2586579323,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1554707,
+            "shift_Y": 4122491,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 3.428780836
+        },
+        {
+          "emitter_winding": 8,
+          "k_from_translation_XY": 2.0942615856,
+          "cos_k_from_spatial_counts": -0.4999876022,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 1048602,
+            "shift_Y": 3913854,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 3.0001912609
+        },
+        {
+          "emitter_winding": 9,
+          "k_from_translation_XY": 2.3562437197,
+          "cos_k_from_spatial_counts": -0.7071127892,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 614229,
+            "shift_Y": 3579929,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 2.6666109514
+        },
+        {
+          "emitter_winding": 10,
+          "k_from_translation_XY": 2.6176047927,
+          "cos_k_from_spatial_counts": -0.8659062386,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 281215,
+            "shift_Y": 3146526,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 2.4003567401
+        },
+        {
+          "emitter_winding": 11,
+          "k_from_translation_XY": 2.8792175986,
+          "cos_k_from_spatial_counts": -0.9658975601,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 71518,
+            "shift_Y": 2641169,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 2.1822544118
+        },
+        {
+          "emitter_winding": 12,
+          "k_from_translation_XY": 3.1413342079,
+          "cos_k_from_spatial_counts": -1.0,
+          "theta_from_time_counts": 0.0,
+          "three_time_cosines": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "absolute_forecast_residuals": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_positive_counts": {
+            "shift_X": 0,
+            "shift_Y": 2096610,
+            "time_X_1_2_3": [
+              4194304,
+              4194304,
+              4194304
+            ]
+          },
+          "unsigned_matter_turns_per_clock_hand_turn": 0.0,
+          "principal_guide_wavelength_dimers": 2.0001645452
+        }
+      ],
+      "probability_leave_birth_after_one_complete_period": 0.0,
+      "two_period_drive_then_exact_reverse_return": 1.0,
+      "same_reverse_after_each_site_is_copied": 1.0,
+      "one_period_localized_distribution": {
+        "0": 1.0
+      },
+      "accepted_independent_time_vs_spatial_lines": 13,
+      "simultaneous_residual_allowances": [
+        0.0023761583,
+        0.0023761583,
+        0.0023761583
+      ]
+    }
+  ]
+}

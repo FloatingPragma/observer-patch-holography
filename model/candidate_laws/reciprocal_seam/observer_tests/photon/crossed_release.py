@@ -2,7 +2,11 @@
 
 Replay every supported four-input preparation at one source, holding the
 preparations and random draws of the remaining 79 observers fixed.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -88,12 +92,12 @@ def sensitivity_controls(native, table, original, exe, work, source, near, far):
 
 
 def measure(work, table):
-    archive_path = RUNS / "level1-seed2026120113.npz"
+    archive_path = archived_run_path("level1-seed2026120113.npz")
     identity = verify_archive(archive_path)
     if not identity["adjacent_manifest_matched"]:
         raise ValueError("Level 1 archive is unregistered")
     with np.load(archive_path, allow_pickle=False) as archive:
-        native = NativePreparation(work, table, level=1, seed=int(archive["seed"]))
+        native = NativePreparation(work, table, level=1, seed=int(archive["seed"]), release="20261201-coupled-v2")
         if not np.array_equal(native.untreated, archive["primary_rows"]):
             raise ValueError("Native material differs from the released sphere")
         archived = archive["first_receipts"]

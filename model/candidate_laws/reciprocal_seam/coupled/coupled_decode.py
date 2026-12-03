@@ -26,9 +26,14 @@ def decode_record(data, *, schema, round_cut=None):
             "book_dependency_depth":u16(8+slot*2)})
     record.update(final_home_load=row[1],payload=PAYLOAD[row[2]],formed_partner_slot=None if row[3]==255 else row[3],
                   book_receipts=encounters)
+    meaning = schema.get("payload_interpretation", {}).get(record["payload"])
+    if meaning:
+        record["payload_interpretation"] = meaning
     if cut==1:return record
     status=STATUS[row[22]]
     terminal={"status":status,"route_slot":None if row[23]==255 else row[23],"dependency_certificate":bool(row[47])}
+    if "terminal_reader" in schema:
+        terminal["reader"] = schema["terminal_reader"]
     if row[22]==1:
         clock=row[33]
         terminal.update(signed_chart_index=row[24],source_mouth=row[25],receiver_mouth=row[26],launched_address=row[27],

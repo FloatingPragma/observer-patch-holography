@@ -1,4 +1,8 @@
-"""Inventory the charge-compatible lower weak-component reads on formed v3 stocks."""
+"""Inventory the charge-compatible lower weak-component reads on formed v3 stocks.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 from argparse import ArgumentParser
 import json
 from pathlib import Path
@@ -10,7 +14,6 @@ from ...particles.measure import face
 from ....reciprocal_seam_history.experiments.higgs_response.native import MANIFEST_SHA
 
 HERE = Path(__file__).resolve().parent
-RUNS = HERE.parents[1] / "runs"
 
 
 def compare_partners(rows, sources):
@@ -175,8 +178,8 @@ if __name__ == "__main__":
     parser.add_argument("--level13-material", type=Path)
     parser.add_argument("--output", type=Path, default=HERE / "electron-search.json")
     args = parser.parse_args()
-    boards = [scan(args.level10, RUNS / "level10-observer0.json", True),
-              scan(args.level202, RUNS / "level202-r3000/level202-central.json", False)]
+    boards = [scan(args.level10, archived_run_path("level10-observer0.json"), True),
+              scan(args.level202, archived_run_path("level202-r3000/level202-central.json"), False)]
     result = {"release":"20261201-versioned-v3", "boards": boards}
     if args.level13_material:
         result["level13_precursor_population"] = level13_precursor(args.level13_material)

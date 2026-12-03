@@ -122,7 +122,7 @@ def run(l13, l202, tables):
     length = blob[NUMERIC_OFFSET - 120*13:NUMERIC_OFFSET - 120*12]
     r13 = json.loads((RUNS/"level13-observer0.json").read_text())
     r202 = json.loads((RUNS/"level202-r3000/level202-central.json").read_text())
-    read13, shards = level13_rows(l13, l13/"manifest.json", RUNS/"level13-material-identity.json")
+    read13, shards = level13_rows(l13, l13/"manifest.json", RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json")
     report13 = scan(read13, "l13", r13["base_seed"], (spin, probs, length))
     report202 = scan(level202_rows(l202, r202), "l202", r202["base_seed"], (spin, probs, length))
     return {"scope": "Matched idle and non-idle terminal-word replays on original registered formed optical leads. Same booking, settings, preparations and random draws. A reference partner's correlated bit is not a local signal. Only sharp home readings are redistributed in the versioned journal. Terminal bookings are written once and no downstream detector feeds another booking.",

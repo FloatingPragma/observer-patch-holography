@@ -323,7 +323,7 @@ def main():
     small, shards = level13_rows(
         args.level13_shards,
         args.level13_manifest,
-        RUNS / "level13-material-identity.json",
+        RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json",
     )
     regional = level202_rows(args.level202_material, receipt)
     center = int(receipt["observer_native_address"]) - int(receipt["key_offset_base"])

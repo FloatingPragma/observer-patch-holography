@@ -133,7 +133,7 @@ def outward(history, moving, destination, held):
 def assay(folder):
     spec = json.loads(SOURCE.read_bytes())
     a, b = spec["meter_sites"]
-    identity = V3 / "runs/level13-material-identity.json"
+    identity = V3.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
     reader, used = level13_rows(folder,folder/"manifest.json",identity)
     histories = {w:history_in_arm(reader,spec,w) for w in WORDS}
     routes = {moving:[peer for _,peer,_,_,_ in histories["11"](moving)[2] if peer != held]

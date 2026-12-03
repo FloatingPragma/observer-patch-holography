@@ -1,6 +1,7 @@
 """Test a source phase with independent weak and colour Ramsey probes at named material ports."""
 
 import argparse
+import gzip
 from collections import deque
 from hashlib import sha256
 import json
@@ -12,7 +13,7 @@ from scipy.sparse.linalg import expm_multiply
 from ..row_26.level13_material_probe import exchange, graph, labeled_generator
 
 HERE = Path(__file__).resolve().parent
-LDC = HERE.parents[5] / "large-defect-collider/docs/LSS/data/compact-cells.json"
+TILE = HERE.parents[4] / "openwave/12/source/compact-cells.json.gz"
 SOURCE13 = HERE.parent / "row_19/level13-collider.json"
 OUT = HERE / "collider-field.json"
 CHARGES = (1 / 3, 1 / 3, 1 / 3, -1)
@@ -30,7 +31,7 @@ def xy(z):
 
 
 def fixtures():
-    registered = json.loads(LDC.read_bytes())
+    registered = json.loads(gzip.decompress(TILE.read_bytes()))
     for panel in json.loads(SOURCE13.read_bytes())["measurements"]:
         yield {"board": "l13", "birth": panel["birth"]}, panel["fixture"]
     for panel in registered["cases"]:
@@ -249,7 +250,7 @@ def measure():
         "shots_each_quadrature_and_sign": SHOTS,
         "seed": 2026120241,
         "input_sha256": [
-            sha256(path.read_bytes()).hexdigest() for path in (LDC, SOURCE13)
+            sha256(raw).hexdigest() for raw in (gzip.decompress(TILE.read_bytes()), SOURCE13.read_bytes())
         ],
         "species_order": [
             "colour_0",

@@ -158,7 +158,7 @@ def run(level10, level13, level202):
     ids,radii = disk(graph,CENTER)
     results["10"] = {"domain":"radius-256 interior", "receiver":str(CENTER), "seed":small["seed"],
                      "inputs":{name:pins[name] for name in data}, **scan(ids,radii,graph,rows)}
-    identity = json.loads((RUNS/"level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     manifest_path = level13/"manifest.json"
     verify_file(manifest_path,identity["archived_manifest_sha256"])
     manifest = json.loads(manifest_path.read_text())

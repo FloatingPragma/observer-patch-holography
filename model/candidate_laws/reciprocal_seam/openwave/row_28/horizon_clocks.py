@@ -75,7 +75,7 @@ def run(slice_dir, sphere_dir):
     keys = np.memmap(slice_dir/"keys.u64", dtype="<u8", shape=n, mode="r")
     if int(receipt["key_offset_base"]) % 4:
         raise ValueError("Slice native-key base cuts a sibling family")
-    identity = json.loads((RUNS/"level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     if not identity["passed"] or identity["owners_compared_exhaustively"] != 20*4**13:
         raise ValueError("Missing registered v3 material provenance")
     verify_file(sphere_dir/"manifest.json", identity["archived_manifest_sha256"])

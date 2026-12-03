@@ -1,0 +1,50 @@
+{
+  "schema": "oph.reciprocal-seam.electric.v1",
+  "release": "20261203-electric-seams-v1",
+  "owners": 5134,
+  "reported_owners": 109,
+  "seed": 2026120113,
+  "shot": 0,
+  "unit": "e/3",
+  "record_bytes": 8,
+  "missing_i8": -128,
+  "charge_thirds": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "counts": {
+    "strict_seams": 221,
+    "nonzero_strict_seams": 107,
+    "quiet_seams": 6382,
+    "abstained_seams": 966,
+    "booked_swaps": 291,
+    "nonzero_booked_transfers": 170
+  },
+  "fields": [
+    "primary_slot_0",
+    "primary_slot_1",
+    "primary_slot_2",
+    "booked_idle_outward",
+    "booked_idle_returned",
+    "initial_charge",
+    "settled_charge",
+    "booked_slot"
+  ],
+  "reference": "change from the prepared seam value; no absolute balanced initialization",
+  "stock_read": "sharp charge on matched maximally entangled singles; both strict endpoints share one joint outcome",
+  "booking_read": "same admitted sibling reservations on a fresh idle full-exchange and inverse cohort",
+  "key_encoding": "u64 native offset relative to geometry address_base for a slice, native index on a sphere",
+  "producer_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "input_sha256": {
+    "neighbors.u32": "f4f937fbff0b7efe34ccc6bba5c50358a3e69ba656de65a70100e0709c35657e",
+    "reverse.u8": "4e585cc0311eba8e3e45e8d4499670871266420e50f7737fff6a42aa995981cf",
+    "keys.u64": "e438f8ae5c8910864ef4a8558419f4e14832cc7bcb797c1b9a9f7c2c2268d8fc",
+    "rows.u8": "542fd2a92e8e3c3e307f7f32e9dc74715db8cf17e145f909f244d0cee4f3a4d6"
+  },
+  "electric_sha256": "55d5b1dd41e44a85a1e7c8d01e25eca3a0f8d4b71dd56aa3f1556395a46a9c13"
+}

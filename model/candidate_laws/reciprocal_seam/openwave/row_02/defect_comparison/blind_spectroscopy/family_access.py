@@ -1,8 +1,14 @@
 """Test whether three native gateway probes span a family band and how exchange transports it."""
+
 import argparse
 import hashlib
 import json
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[7]))
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
 
 import numpy as np
 from scipy.linalg import eigh, eigvalsh
@@ -179,7 +185,7 @@ def case_test(case, internal, p):
 
 
 def run(path):
-    raw = path.read_bytes()
+    raw = tile_bytes(path)
     check(hashlib.sha256(raw).hexdigest() == RELEASE_SHA, "Released tile register changed")
     fixture = json.loads(raw)
     p = projector(fixture["internal"])
@@ -200,7 +206,7 @@ def run(path):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tile", type=Path, default=HERE.parents[7]/"large-defect-collider/docs/LSS/data/compact-cells.json")
+    parser.add_argument("--tile", type=Path, default=None, help="Optional original compact-cell table; defaults to the authenticated RER wiring")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     text = json.dumps(run(args.tile), indent=2, ensure_ascii=False) + "\n"

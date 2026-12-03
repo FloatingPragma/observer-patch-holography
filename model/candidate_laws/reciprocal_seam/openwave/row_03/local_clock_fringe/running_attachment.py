@@ -1,4 +1,7 @@
-"""Compare a running stock hand, station clocks and independently timed controls."""
+"""Compare a running stock hand, station clocks and independently timed controls.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import argparse
 import json
@@ -203,7 +206,7 @@ def audit_native():
                             for trial in contract["trials"]])
         results = []
         for level in (1, 2):
-            pilot = NativePreparation(scratch, table, level)
+            pilot = NativePreparation(scratch, table, level, release="20261201-coupled-v2")
             rows = pilot.untreated
             grants = rows[rows[:, 22] == 1].astype(np.int64)
             expected = chart[grants[:, 24]] + setting[grants[:, 29]] + 12

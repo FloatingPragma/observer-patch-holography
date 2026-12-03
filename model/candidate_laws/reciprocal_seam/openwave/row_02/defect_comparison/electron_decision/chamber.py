@@ -1,8 +1,14 @@
 """Follow the received Level 202 lower stock into a vacuum chamber and test mobility."""
+
 from collections import deque
 from hashlib import sha256
 from math import atan2, log, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[7]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
 import argparse
 import json
 import sys
@@ -14,13 +20,7 @@ from scipy.linalg import expm
 
 HERE = Path(__file__).resolve().parent
 RESEARCH = next(p for p in HERE.parents if (p / "Lean/Geometry").is_dir())
-COLLIDER = RESEARCH.parent / "large-defect-collider"
-sys.path[:0] = [str(COLLIDER / "science"), str(RESEARCH)]
-from birth_exchange_audit import DATA
-from birth_vacancy_recoil import vacancy_rotation
-from birth_vacancy_route import _slice, route
-from birth_zero_exchange import measure
-from exchange_rings import chart
+sys.path.insert(0, str(RESEARCH))
 from model.experiments.joined_seam.current_epoch import oriented_cell_frames
 from model.experiments.joined_seam.replay import KAPPA, LOADS, charged_double_echo
 from model.candidate_laws.reciprocal_seam.openwave.row_02.compact_lepton_tag import compile_rotation, enact
@@ -69,6 +69,7 @@ def pulses(edges, entry, vector):
 
 
 def select(stock, schedule, inverse=False):
+    vacancy_rotation = science_module("birth_vacancy_recoil").vacancy_rotation
     for a, b, angle in reversed(schedule) if inverse else schedule:
         stock = vacancy_rotation(stock, a, b, -angle if inverse else angle)
     return stock
@@ -133,13 +134,18 @@ def identity_controls(edges, mouths, column, twice, lifted):
 
 
 def experiment():
+    _slice = science_module("birth_vacancy_route")._slice
+    chart = science_module("exchange_rings").chart
+    measure = science_module("birth_zero_exchange").measure
+    route = science_module("birth_vacancy_route").route
+    vacancy_rotation = science_module("birth_vacancy_recoil").vacancy_rotation
     fixture = 4293383343
     inputs = ["compact-cells.json", "material-ports.json", "birth-zero-exchange.json",
               "birth-vacancy-recoil.json"]
-    hashes = {name: sha256((DATA / name).read_bytes()).hexdigest() for name in inputs}
-    geometry = json.loads((DATA / inputs[0]).read_bytes())
-    frames = json.loads((DATA / inputs[1]).read_bytes())
-    registered = json.loads((DATA / inputs[3]).read_bytes())
+    hashes = {name: sha256((archive_data() / name).read_bytes()).hexdigest() for name in inputs}
+    geometry = json.loads((archive_data() / inputs[0]).read_bytes())
+    frames = json.loads((archive_data() / inputs[1]).read_bytes())
+    registered = json.loads((archive_data() / inputs[3]).read_bytes())
     case = next(case for case in geometry["cases"] if case["id"] == fixture)
     edges = geometry["internal"]
     flight = measure()

@@ -1,5 +1,9 @@
-"""Test distinguishable fixed-load preparations on one observer's sharp journal."""
+"""Test distinguishable fixed-load preparations on one observer's sharp journal.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from hashlib import sha256
 from itertools import product
@@ -56,8 +60,8 @@ def decode(pairs, received):
 
 def full_sphere(work, table, exe, level):
     receiver = 13
-    native = NativePreparation(work, table, level=level, seed=2026120113)
-    archive_path = RUNS / f"level{level}-seed{native.seed}.npz"
+    native = NativePreparation(work, table, level=level, seed=2026120113, release="20261201-coupled-v2")
+    archive_path = archived_run_path(f"level{level}-seed{native.seed}.npz")
     with np.load(archive_path, allow_pickle=False) as archive:
         base, _ = journals(native, native.untreated, exe, work)
         require(np.array_equal(base, archive["first_receipts"]) and
@@ -98,7 +102,7 @@ def full_sphere(work, table, exe, level):
 
 
 def slice_prefix(folder):
-    runs = RUNS / "level202-r3000"
+    runs = archived_run_path("level202-r3000/level202-central.json").parent
     receipt = json.loads((runs / "level202-central.json").read_text())
     receiver = int(receipt["observer_native_address"]) - int(receipt["key_offset_base"])
     window = 8

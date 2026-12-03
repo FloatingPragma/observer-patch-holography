@@ -25,7 +25,7 @@ def verify_file(path, expected):
 
 
 def full_sphere(folder):
-    identity = json.loads((RUNS / "level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     require(identity["passed"] and identity["owners_compared_exhaustively"] == 20*4**13,
             "Unverified v3 material identity")
     verify_file(folder/"manifest.json", identity["archived_manifest_sha256"])

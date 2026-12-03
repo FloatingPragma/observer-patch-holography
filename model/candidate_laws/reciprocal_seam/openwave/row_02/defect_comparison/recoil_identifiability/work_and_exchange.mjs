@@ -6,7 +6,12 @@ import {join} from 'node:path';
 import {DatabaseSync} from 'node:sqlite';
 import {gunzipSync} from 'node:zlib';
 
-const root = new URL('../../../../../../../../large-defect-collider/docs/LSS/', import.meta.url);
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+
+const checkout = process.env.OPH_HISTORICAL_LDC_CHECKOUT;
+if (!checkout) throw new Error('Set OPH_HISTORICAL_LDC_CHECKOUT to the archived checkout for this commissioned comparison.');
+const root = pathToFileURL(resolve(checkout, 'docs/LSS') + '/');
 const component = 4293383343;
 const board = 'l202';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');

@@ -1,4 +1,8 @@
-"""Test a localized modular-energy interpretation of successive sharp journal prefixes."""
+"""Test a localized modular-energy interpretation of successive sharp journal prefixes.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 from collections import Counter
 from fractions import Fraction
 from hashlib import sha256
@@ -54,7 +58,7 @@ def acquire(receipt, table):
             level = run['level']
             folder = work / str(level)
             folder.mkdir()
-            native = NativePreparation(folder, verified_table, level=level, seed=run['seed'])
+            native = NativePreparation(folder, verified_table, level=level, seed=run['seed'], release="20261201-coupled-v2")
             arms = []
             for bits in product((0, 1), repeat=2):
                 interventions = {}
@@ -74,7 +78,7 @@ def measure(receipt, records):
     results = []
     for experiment in receipt['full_spheres']:
         level = experiment['level']
-        archive = RUNS / f'level{level}-seed{experiment["seed"]}.npz'
+        archive = archived_run_path(f'level{level}-seed{experiment["seed"]}.npz')
         digest = sha256(archive.read_bytes()).hexdigest()
         if digest != receipt['inputs_sha256'][f'v3/runs/{archive.name}']:
             raise ValueError('Different native sphere archive')

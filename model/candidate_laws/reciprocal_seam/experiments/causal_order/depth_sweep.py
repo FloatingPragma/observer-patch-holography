@@ -4,6 +4,9 @@ Run with Python 3.11+, numpy, scipy, a C++17 compiler and the sibling
 oph-model-sim checkout. --table accepts the released response table. If
 omitted, build_table regenerates it from the candidate source. The default
 four explicit preparations are reused at each level.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from hashlib import file_digest, sha256
@@ -24,6 +27,7 @@ RER = CANDIDATE.parents[2]
 sys.path.insert(0, str(RER))
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import TABLE_HASH, build_table
 from model.experiments.mamenas_visser_formation.geometry import neighbors
+from model.candidate_laws.reciprocal_seam_history.source import stage_sources
 from model.candidate_laws.reciprocal_seam.coupled.geometry import pilot_geometry
 
 KERNEL_HASH = "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1"
@@ -121,8 +125,6 @@ def execute(kernel, table, folder, graph, back, seed):
 
 def run(args):
     source = CANDIDATE / "coupled"
-    kernel_file = source / "coupled_run.cpp"
-    require(digest(kernel_file) == KERNEL_HASH, "Unregistered kernel")
     pilot = json.loads((source / "pilot-audit.json").read_text())
     fixture = pilot_geometry()
     result = {"release": "20261201-coupled-v2", "kernel_sha256": KERNEL_HASH, "table_sha256": TABLE_HASH,
@@ -133,6 +135,8 @@ def run(args):
               "seeds": list(args.seeds), "levels": []}
     with TemporaryDirectory(prefix="reciprocal-seam-depth-") as tmp:
         scratch = Path(tmp)
+        kernel_file = stage_sources(scratch) / "coupled_run.cpp"
+        require(digest(kernel_file) == KERNEL_HASH, "Unregistered kernel")
         table = args.table.resolve() if args.table else build_table(scratch)
         require(digest(table) == TABLE_HASH, "Unregistered response table")
         kernel = scratch / "coupled_run"

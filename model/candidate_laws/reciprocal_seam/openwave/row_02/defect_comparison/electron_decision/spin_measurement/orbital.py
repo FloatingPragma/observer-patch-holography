@@ -1,8 +1,14 @@
 """Compare charge-preserving pattern analyzers with geometric turns on the same received stock."""
+
 import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import science_module, tile_bytes
 import sys
 
 import networkx as nx
@@ -14,9 +20,8 @@ from scipy.sparse.linalg import expm_multiply
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from chamber import (DATA, compact_column, compile_rotation, enact, generator,
-                     oriented_cell_frames, pulses, select, vacancy_rotation)
-from birth_exchange_audit import graph
+from chamber import (compact_column, compile_rotation, enact, generator,
+                     oriented_cell_frames, pulses, select)
 
 
 def proper_half_turn(frame, signs, mesh):
@@ -48,6 +53,7 @@ def mark_pattern(vector, schedule, entrance):
 
 def at_free_receiver(case, internal, word_a, word_b, rng, expected_point_arrival):
     """Compare coordinate turns on the whole untreated arrival, before chamber preparation."""
+    graph = science_module("birth_exchange_audit").graph
     size, edges = graph(case, internal, radius=5)
     left, right = np.array(edges).T
     adjacency = coo_matrix((np.ones(2*len(edges)),
@@ -87,11 +93,12 @@ def at_free_receiver(case, internal, word_a, word_b, rng, expected_point_arrival
 
 
 def experiment():
+    vacancy_rotation = science_module("birth_vacancy_recoil").vacancy_rotation
     receipt_path = HERE.parent / "chamber.json"
     receipt = json.loads(receipt_path.read_bytes())
-    geometry_path = DATA / "compact-cells.json"
-    assert sha256(geometry_path.read_bytes()).hexdigest() == receipt["input_sha256"]["compact-cells.json"]
-    geometry = json.loads(geometry_path.read_bytes())
+    geometry_raw = tile_bytes()
+    assert sha256(geometry_raw).hexdigest() == receipt["input_sha256"]["compact-cells.json"]
+    geometry = json.loads(geometry_raw)
     target = next(c for c in geometry["cases"] if c["id"] == receipt["fixture"])
     assert target["formation"]["receiver_offset"] == receipt["receiver"][0]
     edges, ent, mouths = geometry["internal"], receipt["entry"], receipt["external_mouths"]

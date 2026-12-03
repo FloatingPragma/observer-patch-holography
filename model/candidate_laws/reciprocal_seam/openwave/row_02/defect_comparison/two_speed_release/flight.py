@@ -1,4 +1,5 @@
 """Two-station, single-stock arrival records on the Level 202 strict forming pair."""
+
 import argparse
 from collections import deque
 import hashlib
@@ -6,12 +7,16 @@ import json
 import math
 from pathlib import Path
 
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[7]))
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
+
 import numpy as np
 from scipy.linalg import eigh
 
 
 HERE = Path(__file__).resolve().parent
-TILE = HERE.parents[7] / "large-defect-collider/docs/LSS/data/compact-cells.json"
 TILE_SHA = "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413"
 SHOTS = 2**23
 CONFIRM_SHOTS = 2**34
@@ -39,7 +44,7 @@ def chain_distance(edges, start, destination):
 
 
 def apparatus(tile):
-    data = tile.read_bytes()
+    data = tile_bytes(tile)
     if hashlib.sha256(data).hexdigest() != TILE_SHA:
         raise ValueError("Native cut differs from registered source")
     geometry = json.loads(data)
@@ -258,7 +263,7 @@ def run(tile):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tile", type=Path, default=TILE)
+    parser.add_argument("--tile", type=Path, default=None, help="Optional original compact-cell table; defaults to the authenticated RER wiring")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     path = HERE / "flight.json"

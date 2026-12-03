@@ -1,5 +1,9 @@
-"""Source-switched releases of a separately prepared stock on the complete level-one sphere."""
+"""Source-switched releases of a separately prepared stock on the complete level-one sphere.
 
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from functools import lru_cache
 from hashlib import sha256
@@ -13,8 +17,7 @@ from ....experiments.neutral_current.native_preparation import CANDIDATE, Native
 from ..exterior_source_probe import OBSERVATIONS
 
 HERE = Path(__file__).resolve().parent
-RUNS = CANDIDATE / "runs"
-BASE = RUNS / "level1-seed2026120113.npz"
+BASE = "level1-seed2026120113.npz"
 OUTER_SHA256 = "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d"
 PANELS = HERE / "body-panels.npz"
 BALANCED_PANELS = HERE / "redistribution-panels.npz"
@@ -48,12 +51,12 @@ def body_panel(rows, source, body, source_load, body_load, counter=None):
 
 
 def references():
-    manifest = json.loads((RUNS / "manifest.json").read_bytes())
+    manifest = json.loads(archived_run_path("manifest.json").read_bytes())
     entry, = [e for e in manifest["runs"] if e["level"] == 1]
-    require(entry["archive"] == BASE.name and sha256(BASE.read_bytes()).hexdigest() == entry["archive_sha256"],
+    require(entry["archive"] == BASE and sha256(archived_run_path(BASE).read_bytes()).hexdigest() == entry["archive_sha256"],
             "The complete sphere differs from the release manifest")
     require(sha256(OBSERVATIONS.read_bytes()).hexdigest() == OUTER_SHA256, "The single-source controls differ")
-    with np.load(BASE, allow_pickle=False) as archive:
+    with np.load(archived_run_path(BASE), allow_pickle=False) as archive:
         return {key: archive[key] for key in ("seed", "level", "neighbors", "reverse", "primary_rows", "first_receipts")}
 
 
@@ -76,7 +79,7 @@ def acquire(table, balanced=False):
     full_digest = sha256()
     sharp_digest = sha256()
     with TemporaryDirectory() as scratch, np.load(OBSERVATIONS, allow_pickle=False) as archive:
-        native = NativePreparation(Path(scratch), table.resolve(), level=int(base["level"]), seed=int(base["seed"]))
+        native = NativePreparation(Path(scratch), table.resolve(), level=int(base["level"]), seed=int(base["seed"]), release="20261201-coupled-v2")
         require(np.array_equal(native.untreated, before) and np.array_equal(native.graph, graph)
                 and np.array_equal(native.reverse, base["reverse"])
                 and native.kernel_hash == str(archive["native_kernel_sha256"])

@@ -9,7 +9,7 @@ import numpy as np
 from ....row_12.moving_endpoint.read import enclosing
 from ..catalogue import fetch_checked, sha256
 from ..inverse_catalogue import material
-from ..level202 import CERTIFICATE, MATERIAL
+from ..level202 import original_certificate, MATERIAL
 from ..particle_catalogue.transport_topology import reporting_mask
 
 
@@ -48,7 +48,7 @@ def measure(caches):
             reverse = reciprocal_slots(graph)
         else:
             name = "reverse.u8"
-            digests[name] = json.loads(CERTIFICATE.read_bytes())["inputs_sha256"][name]
+            digests[name] = original_certificate()["inputs_sha256"][name]
             path = fetch_checked(cache / name, MATERIAL + name, digests[name])
             reverse = np.memmap(path, mode="r", dtype="u1", shape=(len(rows), 3))
         native_digests[board] = digests

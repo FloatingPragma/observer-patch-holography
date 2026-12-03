@@ -1,4 +1,7 @@
-"""Enumerate the booked v3 pulse menu and all downstream material observers."""
+"""Enumerate the booked v3 pulse menu and all downstream material observers.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from hashlib import sha256
 import json
@@ -138,7 +141,7 @@ def change_sharp_preparations(native, archive):
 
 
 def level_search(work, table, level):
-    native = NativePreparation(work, table)
+    native = NativePreparation(work, table, release="20261201-coupled-v2")
     manifest = json.loads((RUNS/"manifest.json").read_text())
     entry = next(r for r in manifest["runs"] if r["level"] == level)
     path = RUNS/entry["archive"]

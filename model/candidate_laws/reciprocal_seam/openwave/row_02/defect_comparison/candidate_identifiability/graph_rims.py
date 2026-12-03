@@ -13,7 +13,7 @@ from ....row_12.moving_endpoint.read import face as walk_face
 from ..catalogue import fetch_checked, sha256 as file_sha256
 from ..formation_work import require
 from ..inverse_catalogue import material
-from ..level202 import CERTIFICATE, MATERIAL
+from ..level202 import original_certificate, MATERIAL
 from ..particle_catalogue.transport_topology import reporting_mask
 from .tagged_rims import reciprocal_slots
 
@@ -177,7 +177,7 @@ def measure(caches):
             reverse = reciprocal_slots(graph)
         else:
             name = "reverse.u8"
-            hashes[name] = json.loads(CERTIFICATE.read_bytes())["inputs_sha256"][name]
+            hashes[name] = original_certificate()["inputs_sha256"][name]
             path = fetch_checked(cache / name, MATERIAL + name, hashes[name])
             reverse = np.memmap(path, mode="r", dtype="u1", shape=(len(rows), 3))
         native_hashes[board] = hashes

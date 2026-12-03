@@ -1,20 +1,23 @@
 """Search for linear, electrically driven neutral sidebands on surveyed collider loops."""
 
+
 import argparse
 from hashlib import sha256
 import json
 from math import asin, log, pi, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[5]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
 import subprocess
 
 import networkx as nx
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-LDC = HERE.parents[5] / "large-defect-collider/docs/LSS"
 SOURCE = HERE.parents[1] / "openwave/row_19/level13-collider.json"
-ROUTES = LDC / "data/colour-routes.json"
-KERNEL = LDC / "engine/material-wave.wasm"
 RECEIPT = HERE / "carrier-sidebands.json"
 SHOTS = 1 << 27
 TIMES = range(9)
@@ -22,7 +25,7 @@ SEED = 20261202163
 
 
 def measured_rings():
-    old = json.loads(ROUTES.read_bytes())["routes"]
+    old = json.loads((archive_data() / "colour-routes.json").read_bytes())["routes"]
     rings = [{**r, "birth_rank": None} for r in old]
     for row in json.loads(SOURCE.read_bytes())["measurements"]:
         fixture = row["fixture"]
@@ -197,7 +200,7 @@ def empty_carrier_control():
 
 def run():
     issued = subprocess.check_output(
-        ["node", HERE / "carrier_sideband_kernel.mjs", KERNEL]
+        ["node", HERE / "carrier_sideband_kernel.mjs", (archive_data().parent / "engine/material-wave.wasm")]
     )
     kernels = {}
     verified = 0
@@ -252,8 +255,8 @@ def run():
         )
     return {
         "source_sha256": sha256(SOURCE.read_bytes()).hexdigest(),
-        "routes_sha256": sha256(ROUTES.read_bytes()).hexdigest(),
-        "wasm_sha256": sha256(KERNEL.read_bytes()).hexdigest(),
+        "routes_sha256": sha256((archive_data() / "colour-routes.json").read_bytes()).hexdigest(),
+        "wasm_sha256": sha256((archive_data().parent / "engine/material-wave.wasm").read_bytes()).hexdigest(),
         "seed": SEED,
         "simulated_copies_per_pointer": SHOTS,
         "native_ring_count": len(rings),

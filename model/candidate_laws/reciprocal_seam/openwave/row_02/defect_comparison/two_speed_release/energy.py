@@ -1,9 +1,12 @@
 """Clock the actual forming-mouth launch and the detector-conditioned stock used for timed flight."""
+
 import argparse
 import hashlib
 import json
 import math
 from pathlib import Path
+
+from model.candidate_laws.reciprocal_seam_history.inputs import science_module, tile_bytes
 import sys
 
 import numpy as np
@@ -13,9 +16,6 @@ import sympy as sp
 from ..blind_spectroscopy.family_access import RELEASE_SHA
 
 HERE = Path(__file__).resolve().parent
-COLLIDER = HERE.parents[7] / "large-defect-collider"
-sys.path.insert(0, str(COLLIDER / "science"))
-from birth_exchange_audit import graph
 
 TAG = 4293383343
 PHASES = (("zero", 0.), ("quarter_turn", math.pi/2), ("half_turn", math.pi))
@@ -33,6 +33,7 @@ def bounds(lo, hi):
 
 
 def chart(case, edges, radius):
+    graph = science_module("birth_exchange_audit").graph
     size, links = graph(case, edges, radius)
     lap = np.zeros((size,size), dtype=np.int64)
     for i,j in links:
@@ -170,7 +171,7 @@ def line_compare(lap, polynomial):
 
 
 def run(tile):
-    raw = tile.read_bytes()
+    raw = tile_bytes(tile)
     if hashlib.sha256(raw).hexdigest() != RELEASE_SHA:
         raise ValueError("Changed chart")
     release = json.loads(raw)
@@ -212,7 +213,7 @@ def run(tile):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--tile",type=Path, default=COLLIDER/"docs/LSS/data/compact-cells.json")
+    p.add_argument("--tile",type=Path, default=None, help="Optional original compact-cell table; defaults to registered RER wiring")
     p.add_argument("--verify", action="store_true")
     args = p.parse_args()
     output = json.dumps(run(args.tile),indent=2)+"\n"

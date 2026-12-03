@@ -1,8 +1,14 @@
 """Blind mass-shell spectroscopy from four moving components of an unshaped native launch."""
+
 import argparse
 import json
 import math
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_checkout, tile_bytes
 import sys
 
 import numpy as np
@@ -149,9 +155,9 @@ def invert(readings):
 
 
 def run():
-    collider = RESEARCH.parent/"large-defect-collider"
+    collider = archive_checkout()
     route = read_geometry(collider)
-    geometry = json.loads((collider/"docs/LSS/data/compact-cells.json").read_bytes())
+    geometry = json.loads(tile_bytes())
     case = next(x for x in geometry["cases"] if x["id"]==route["fixture"])
     stations = [cell["offset"] for cell in case["cells"]]
     contacts = {frozenset(((owner,a),(owner,b))) for owner in stations for a,b in geometry["internal"]}

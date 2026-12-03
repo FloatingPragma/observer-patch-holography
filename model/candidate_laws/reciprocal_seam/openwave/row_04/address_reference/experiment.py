@@ -1,4 +1,7 @@
-"""Exact address-reference and external-probe laws on a registered v3 contact history."""
+"""Exact address-reference and external-probe laws on a registered v3 contact history.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import argparse
 from hashlib import sha256

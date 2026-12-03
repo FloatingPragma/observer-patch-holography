@@ -1,5 +1,7 @@
 # Which radial trajectories fit the collider's five readings?
 
+The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../../coupled/ELECTRIC_READERS.md)
+
 Observer 0 measures five pairs of complementary optical ranges. If acquisitions are equally spaced in an assigned time coordinate, **every affine and every constant-acceleration radial track fails**, even allowing the source names to exchange between any two acquisitions. This holds in all 48 level-202 and 16 level-13 configurations. A cubic passes in all 64. A fifth spatial harmonic measured at two held-out acquisitions independently rejects the quadratic prediction. These conclusions concern commissioned optical heads in a ten-unit guide. [Acquisitions and changed drives](acquire.mjs) · [Measured counts](result.json)
 
 ## What returns to the observer

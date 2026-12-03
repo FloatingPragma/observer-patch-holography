@@ -14,7 +14,7 @@ from .formation_work import crosscheck_meter, formation_work, signed_work_panel
 HERE = Path(__file__).resolve().parent
 RESULT = HERE / "l13-summary.json"
 CSV = HERE / "l13-work-entropy.csv.gz"
-IDENTITY = HERE.parents[2] / "runs/level13-material-identity.json"
+IDENTITY = HERE.parents[2].parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json"
 
 
 def run(cache, destination):

@@ -12,6 +12,8 @@ The intervals have simultaneous 99% coverage for this comparison under the indep
 
 ## Preparing and reading the source and clock
 
+The Level 13 frame and gateway reconstruction uses the archived material identity for this acquisition. OPH repeats the clock and source preparations on that wiring with the exchange operator specified below. Applying the same intervals to the active electric-seam dynamics would require its corresponding preparation and detector records. [Material archive and its scope](../../../../reciprocal_seam_history/README.md)
+
 Bernhard's Level 13 aperture supplies 124 named stations and 171 pairs of facing ports. Both native endpoints enrolled on 145 of those links. All 38 stations whose three mouths have pairwise separations 1, 2 and 3 supply the source in turn. Within this aperture the nearest reachable *other* clock is one or two enrolled hops away, and the farthest is nine to sixteen. Ties use the smaller station address. Every one of the 124 native mouth triples and both ends of all 171 gateways are checked against five material archive shards. [Aperture and reconstruction](clock_sources.py) · [Addresses and archived calibration intervals](clock-aperture.json)
 
 The internal half-swap Hamiltonian $h$ has eigenfrequencies $E_l=(5-\sqrt5)/2$ and $E_h=(5+\sqrt5)/2$ on the two selected modes. Both normalized vectors vanish at all external mouths. On separate copies, an antisymmetric-outcome counter on each of the thirty internal seams measures the isolated source energy. The sum of those thirty frequencies estimates $E_l$ or $E_h$. At source 67108866 the measured energy switch lies in [2.17816, 2.30725]. Its two remote clock observers are 67108867 and 67108913. [Source meter counts and clock banks](clock-counts.npz)

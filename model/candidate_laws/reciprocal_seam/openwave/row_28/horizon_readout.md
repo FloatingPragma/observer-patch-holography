@@ -35,4 +35,4 @@ Run with Python 3.11 or later and NumPy. The two Level 202 archives and receipts
 python3 -B model/candidate_laws/reciprocal_seam/openwave/row_28/horizon_readout.py --level13-journal /path/to/level13-observer0-journal.npz --verify
 ~~~
 
-[Level 13 receiver journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/level13-observer0-journal.npz) · [Replay source](horizon_readout.py)
+[Level 13 receiver journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level13/level13-observer0-journal.npz) · [Replay source](horizon_readout.py)

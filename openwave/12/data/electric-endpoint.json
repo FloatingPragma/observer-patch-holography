@@ -1,0 +1,2426 @@
+{
+  "source_offset": 1431127786,
+  "reference_offset": 1431127797,
+  "archived_gateway_receipt": [
+    1431127786,
+    1431127797,
+    18,
+    24,
+    1
+  ],
+  "quark_records_sha256": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
+  "electrical_rule_sha256": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "port_index": "12 times fixture cell index plus local port",
+  "cell_offsets": [
+    1431127786,
+    1431127787,
+    1431127789,
+    1431127797,
+    1431127781,
+    1431127784,
+    1431127785,
+    1431127791,
+    1431127799,
+    1431127805
+  ],
+  "oriented_archive_polygons": [
+    [
+      1431127786,
+      1431127797,
+      1431127805,
+      1431127802,
+      1431127781,
+      1431127789
+    ],
+    [
+      1431127786,
+      1431127787,
+      1431127784,
+      1431127796,
+      1431127799,
+      1431127797
+    ],
+    [
+      1431127786,
+      1431127789,
+      1431127791,
+      1431127790,
+      1431127785,
+      1431127787
+    ],
+    [
+      1431127697,
+      1431127708,
+      1431127702,
+      1431127785,
+      1431127790,
+      1431127778
+    ],
+    [
+      1431127700,
+      1431127784,
+      1431127787,
+      1431127785,
+      1431127702,
+      1431127703
+    ],
+    [
+      1431127700,
+      1431127732,
+      1431127720,
+      1431127764,
+      1431127796,
+      1431127784
+    ],
+    [
+      1431127764,
+      1431127767,
+      1431127765,
+      1431127798,
+      1431127799,
+      1431127796
+    ],
+    [
+      1431127777,
+      1431127779,
+      1431127778,
+      1431127790,
+      1431127791,
+      1431127788
+    ],
+    [
+      1431127780,
+      1431127783,
+      1431127781,
+      1431127802,
+      1431127803,
+      1431127800
+    ],
+    [
+      1431127781,
+      1431127783,
+      1431127782,
+      1431127788,
+      1431127791,
+      1431127789
+    ],
+    [
+      1431127797,
+      1431127799,
+      1431127798,
+      1431127804,
+      1431127807,
+      1431127805
+    ],
+    [
+      1431127801,
+      1431127803,
+      1431127802,
+      1431127805,
+      1431127807,
+      1431127806
+    ]
+  ],
+  "ordered_owner_rims_columns": [
+    "from_polygon_index",
+    "to_polygon_index",
+    "inner_port",
+    "outer_port"
+  ],
+  "ordered_owner_rims": {
+    "source_owner": [
+      [
+        0,
+        2,
+        8,
+        34
+      ],
+      [
+        2,
+        1,
+        2,
+        13
+      ],
+      [
+        1,
+        0,
+        0,
+        39
+      ]
+    ],
+    "deformed_owner_cut": [
+      [
+        0,
+        2,
+        8,
+        34
+      ],
+      [
+        2,
+        4,
+        15,
+        72
+      ],
+      [
+        4,
+        1,
+        22,
+        68
+      ],
+      [
+        1,
+        0,
+        0,
+        39
+      ]
+    ],
+    "partner_owner": [
+      [
+        0,
+        1,
+        39,
+        0
+      ],
+      [
+        1,
+        10,
+        46,
+        104
+      ],
+      [
+        10,
+        0,
+        37,
+        110
+      ]
+    ],
+    "both_owners": [
+      [
+        0,
+        2,
+        8,
+        34
+      ],
+      [
+        2,
+        1,
+        2,
+        13
+      ],
+      [
+        1,
+        10,
+        46,
+        104
+      ],
+      [
+        10,
+        0,
+        37,
+        110
+      ]
+    ],
+    "bypass": [
+      [
+        0,
+        9,
+        25,
+        50
+      ],
+      [
+        9,
+        2,
+        27,
+        84
+      ],
+      [
+        2,
+        0,
+        34,
+        8
+      ]
+    ]
+  },
+  "archived_held_pair": {
+    "occupied_labels": [
+      0,
+      1
+    ],
+    "measured_charge": 0.664527964,
+    "charge_simultaneous_99_radius": 0.020745026,
+    "independent_colour_centre_XY": [
+      -0.49962616,
+      -0.865478516
+    ],
+    "measured_C2_from_swaps": 1.333333333
+  },
+  "fresh_delivered_pair": {
+    "seed": 2026120312,
+    "shots_per_setting": 262144,
+    "booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two": [
+      [
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        -1
+      ]
+    ],
+    "swap_eigenvalue": -1,
+    "odd_swap_probability_from_delivered_amplitudes": "1",
+    "casimir_from_delivered_amplitudes": "4/3",
+    "compiled_centre_operator_error": 3.5780753e-05,
+    "readings": {
+      "occupied_labels": [
+        0,
+        1
+      ],
+      "colour_sites": 2,
+      "weak_sites": 0,
+      "native_colour_triality": 2,
+      "charge_expected": 0.666666667,
+      "measured_charge": 0.677148742,
+      "charge_simultaneous_99_radius": 0.020745026,
+      "signed_pointer_plus_by_port": [
+        159613,
+        147065,
+        147666,
+        159710,
+        147786,
+        152052,
+        152557,
+        147721,
+        159743,
+        152184,
+        151476,
+        159305
+      ],
+      "independent_colour_centre_XY": [
+        -0.499603271,
+        -0.866516113
+      ],
+      "colour_centre_plus_XY": [
+        65588,
+        17496
+      ],
+      "centre_simultaneous_99_radius_including_compilation": 0.009054421,
+      "colour_pair_antisymmetric_clicks": [
+        262144
+      ],
+      "measured_C2_from_swaps": 1.333333333,
+      "weak_rep": "singlet"
+    }
+  },
+  "symmetric_delivered_pair_control": {
+    "seed": 2026120313,
+    "shots_per_setting": 262144,
+    "booked_endpoint_label_amplitudes_in_units_of_inverse_sqrt_two": [
+      [
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        1
+      ]
+    ],
+    "field_and_all_cut_records_equal_to_antisymmetric_arm": true,
+    "signed_charge_pointer_probabilities_equal_on_all_twelve_settings": true,
+    "signed_pointer_plus_by_port": [
+      159351,
+      147755,
+      147509,
+      159641,
+      147043,
+      152024,
+      152219,
+      147406,
+      159357,
+      152077,
+      151761,
+      159332
+    ],
+    "measured_charge": 0.669907206,
+    "charge_simultaneous_99_radius": 0.020745026,
+    "colour_centre_plus_XY": [
+      65401,
+      17676
+    ],
+    "independent_colour_centre_XY": [
+      -0.501029968,
+      -0.865142822
+    ],
+    "centre_simultaneous_99_radius_including_compilation": 0.009054421,
+    "odd_swap_probability_from_delivered_amplitudes": "0",
+    "colour_pair_antisymmetric_clicks": [
+      0
+    ],
+    "swap_eigenvalue": 1,
+    "casimir_from_delivered_amplitudes": "10/3"
+  },
+  "neutral_reference_colours": [
+    41,
+    43,
+    47
+  ],
+  "neutral_reference_lower_weak": 36,
+  "target_ports": [
+    1,
+    3
+  ],
+  "booked_routes": [
+    [
+      41,
+      40,
+      39,
+      0,
+      1
+    ],
+    [
+      43,
+      42,
+      39,
+      0,
+      5,
+      4,
+      3
+    ]
+  ],
+  "region_ports": {
+    "colour_ports": [
+      1,
+      3,
+      9
+    ],
+    "enlarged_colour_ports": [
+      1,
+      3,
+      4,
+      9
+    ],
+    "source_owner": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "deformed_owner_cut": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "partner_owner": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "both_owners": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "bypass": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  "before_separation": {
+    "colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "enlarged_colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          11,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "source_owner": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "deformed_owner_cut": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          15,
+          72,
+          "0",
+          "0"
+        ],
+        [
+          22,
+          68,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "partner_owner": {
+      "outward_inward_thirds": [
+        [
+          39,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "both_owners": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "bypass": {
+      "outward_inward_thirds": [
+        [
+          25,
+          50,
+          "0",
+          "0"
+        ],
+        [
+          27,
+          84,
+          "0",
+          "0"
+        ],
+        [
+          34,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    }
+  },
+  "after_first_colour": {
+    "colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "1",
+          "-1"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "1/3",
+      "turn_modulo_one": "1/3",
+      "phase_product_XY": [
+        -0.5,
+        0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "enlarged_colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "1",
+          "-1"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          11,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "1/3",
+      "turn_modulo_one": "1/3",
+      "phase_product_XY": [
+        -0.5,
+        0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "source_owner": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "1",
+          "-1"
+        ]
+      ],
+      "signed_turns": "1/3",
+      "turn_modulo_one": "1/3",
+      "phase_product_XY": [
+        -0.5,
+        0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "deformed_owner_cut": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          15,
+          72,
+          "0",
+          "0"
+        ],
+        [
+          22,
+          68,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "1",
+          "-1"
+        ]
+      ],
+      "signed_turns": "1/3",
+      "turn_modulo_one": "1/3",
+      "phase_product_XY": [
+        -0.5,
+        0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "partner_owner": {
+      "outward_inward_thirds": [
+        [
+          39,
+          0,
+          "-1",
+          "1"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "-1/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "both_owners": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "bypass": {
+      "outward_inward_thirds": [
+        [
+          25,
+          50,
+          "0",
+          "0"
+        ],
+        [
+          27,
+          84,
+          "0",
+          "0"
+        ],
+        [
+          34,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    }
+  },
+  "after_antisymmetric_pair": {
+    "colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "1",
+          "-1"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          4,
+          "1",
+          "-1"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "enlarged_colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "1",
+          "-1"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          5,
+          "1",
+          "-1"
+        ],
+        [
+          4,
+          11,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "source_owner": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "2",
+          "-2"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "deformed_owner_cut": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          15,
+          72,
+          "0",
+          "0"
+        ],
+        [
+          22,
+          68,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "2",
+          "-2"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "partner_owner": {
+      "outward_inward_thirds": [
+        [
+          39,
+          0,
+          "-2",
+          "2"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "-2/3",
+      "turn_modulo_one": "1/3",
+      "phase_product_XY": [
+        -0.5,
+        0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "both_owners": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "bypass": {
+      "outward_inward_thirds": [
+        [
+          25,
+          50,
+          "0",
+          "0"
+        ],
+        [
+          27,
+          84,
+          "0",
+          "0"
+        ],
+        [
+          34,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    }
+  },
+  "after_native_curl": {
+    "colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "8/9",
+          "-8/9"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          3,
+          4,
+          "7/9",
+          "-7/9"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "exact native flux register"
+    },
+    "enlarged_colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "8/9",
+          "-8/9"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          2,
+          "-1/9",
+          "1/9"
+        ],
+        [
+          4,
+          5,
+          "7/9",
+          "-7/9"
+        ],
+        [
+          4,
+          11,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          9,
+          5,
+          "1/9",
+          "-1/9"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "exact native flux register"
+    },
+    "source_owner": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "2",
+          "-2"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "deformed_owner_cut": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          15,
+          72,
+          "0",
+          "0"
+        ],
+        [
+          22,
+          68,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "2",
+          "-2"
+        ]
+      ],
+      "signed_turns": "2/3",
+      "turn_modulo_one": "2/3",
+      "phase_product_XY": [
+        -0.5,
+        -0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "partner_owner": {
+      "outward_inward_thirds": [
+        [
+          39,
+          0,
+          "-2",
+          "2"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "-2/3",
+      "turn_modulo_one": "1/3",
+      "phase_product_XY": [
+        -0.5,
+        0.866025403784
+      ],
+      "reader": "digital port_record"
+    },
+    "both_owners": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "bypass": {
+      "outward_inward_thirds": [
+        [
+          25,
+          50,
+          "0",
+          "0"
+        ],
+        [
+          27,
+          84,
+          "0",
+          "0"
+        ],
+        [
+          34,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    }
+  },
+  "decoupled_final": {
+    "colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "enlarged_colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          11,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "source_owner": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "deformed_owner_cut": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          15,
+          72,
+          "0",
+          "0"
+        ],
+        [
+          22,
+          68,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "partner_owner": {
+      "outward_inward_thirds": [
+        [
+          39,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "both_owners": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "bypass": {
+      "outward_inward_thirds": [
+        [
+          25,
+          50,
+          "0",
+          "0"
+        ],
+        [
+          27,
+          84,
+          "0",
+          "0"
+        ],
+        [
+          34,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    }
+  },
+  "blank": {
+    "colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          4,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "enlarged_colour_ports": {
+      "outward_inward_thirds": [
+        [
+          1,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          7,
+          "0",
+          "0"
+        ],
+        [
+          1,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          6,
+          "0",
+          "0"
+        ],
+        [
+          3,
+          8,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          2,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          4,
+          11,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          5,
+          "0",
+          "0"
+        ],
+        [
+          9,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "source_owner": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "deformed_owner_cut": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          15,
+          72,
+          "0",
+          "0"
+        ],
+        [
+          22,
+          68,
+          "0",
+          "0"
+        ],
+        [
+          0,
+          39,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "partner_owner": {
+      "outward_inward_thirds": [
+        [
+          39,
+          0,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "both_owners": {
+      "outward_inward_thirds": [
+        [
+          8,
+          34,
+          "0",
+          "0"
+        ],
+        [
+          2,
+          13,
+          "0",
+          "0"
+        ],
+        [
+          46,
+          104,
+          "0",
+          "0"
+        ],
+        [
+          37,
+          110,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    },
+    "bypass": {
+      "outward_inward_thirds": [
+        [
+          25,
+          50,
+          "0",
+          "0"
+        ],
+        [
+          27,
+          84,
+          "0",
+          "0"
+        ],
+        [
+          34,
+          8,
+          "0",
+          "0"
+        ]
+      ],
+      "signed_turns": "0",
+      "turn_modulo_one": "0",
+      "phase_product_XY": [
+        1.0,
+        0.0
+      ],
+      "reader": "digital port_record"
+    }
+  },
+  "equal_flux_on_both_antisymmetric_branches": true,
+  "inverse_exchanges_restore_all_stocks_and_fluxes": true,
+  "scope": "Exact controlled replay on the archived port chart. The starting four-stock reference, interior calibration flux, pair preparation and scheduled full exchanges are supplied. The native exchanges generate all outward flux of the destination. The reported turn is reconstructed from signed electric flux, without an independent coherent colour-loop read."
+}

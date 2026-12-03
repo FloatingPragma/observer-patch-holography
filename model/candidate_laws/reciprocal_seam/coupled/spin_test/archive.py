@@ -1,4 +1,7 @@
-"""Read the paired spin counters from the authenticated v2 reporting shards."""
+"""Read the paired spin counters from the authenticated v2 reporting shards.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import hashlib
 import io
@@ -477,19 +480,12 @@ def count_panel(keys, rows, seed=None, mouths=None, chart=None):
 
 
 def archive_members(root, region, fetch=False):
-    """Fetch only the frozen region if requested and verify its manifest before following paths."""
+    """Verify the supplied private v2 region before following its authenticated shard paths."""
     folder = Path(root) / region
     def member(name, size, digest):
         path = folder / name
-        if fetch and not path.exists():
-            from urllib.request import urlopen
-
-            with urlopen(f"{BASE}/{region}/{name}", timeout=120) as response:
-                body = response.read(size + 1)
-            require(len(body) <= size and hashlib.sha256(body).hexdigest() == digest,
-                    "Downloaded member exceeds its bound or differs from its digest")
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(body)
+        if not path.is_file():
+            raise FileNotFoundError(f"Private v2 archive member required at {path} (SHA-256 {digest})")
         return path
 
     raw = member("manifest.json", 4 << 20, MANIFESTS[region]).read_bytes()
@@ -500,7 +496,7 @@ def archive_members(root, region, fetch=False):
 
 
 def decode_region(root, region, *, fetch=False):
-    """Use <root>/<run>/manifest.json and records/*.jlh downloaded from BASE."""
+    """Use <root>/<run>/manifest.json and records/*.jlh from the archived v2 preparation."""
     manifest, members = archive_members(root, region, fetch)
     entries = [e for e, _ in members]
     size = sum(e["count"] for e in entries)
@@ -532,7 +528,7 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive_directory", type=Path)
-    parser.add_argument("--fetch", action="store_true", help="Download missing declared shards after digest checks")
+    parser.add_argument("--fetch", action="store_true", help="Legacy option. The original private v2 shards must be supplied locally.")
     args = parser.parse_args()
     for region in MANIFESTS:
         _, ledger = read_region(args.archive_directory, region, fetch=args.fetch)

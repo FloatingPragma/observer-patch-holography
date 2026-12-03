@@ -37,8 +37,13 @@
    "provenance": "designed",
    "quantity": "geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses"
   },
+  "electric_seam": {
+   "value": "oriented flux in thirds of e, with charge spectrum [0,1,1,1,0,-3,-3]; a conserving repair or full exchange shifts the same link by the charge entering its first observer",
+   "provenance": "designed",
+   "quantity": "reciprocal endpoint flux, conserved divergence minus charge and independent sharp comparison cohort"
+  },
   "terminal_analyzers": {
-   "value": "24 held-code coordinates or two axes on the formed weak stock and its original partner; independent clock and collar cohorts",
+   "value": "24 held-code coordinates or two axes on the formed weak stock and its original partner, tracing over the electric links after the receiver-frame turn and return; independent clock and collar cohorts",
    "provenance": "designed",
    "quantity": "registered internal detector settings"
   },
@@ -2161,20 +2166,21 @@
       "PR-11"
      ],
      "status": "demonstrated",
-     "note": "On the declared common five-level service the twelve Hermitian generators have positive trace Gram form and span the twelve-dimensional traceless 3+2 block algebra. All 66 brackets close. Native pulse words act on the same code and realize all sixty proper port rotations by conjugation. On the level-13 sphere, 34,524,431 signed detector exposures resolve all twelve directions at the simultaneous 95% threshold. The cell conclusion is the finite Standard Model Lie type. Actual accepted closed paths across the federation have a separate A2 assessment.",
+     "note": "On the declared common five-level service the twelve Hermitian generators have positive trace Gram form and span the twelve-dimensional traceless 3+2 block algebra. All 66 brackets close. Native pulse words act on the same code and realize all sixty proper port rotations by conjugation. The electric held-code calibration resolves ten independent signed pulse responses per compensated chart, and twelve when the 120 chart panels are compared jointly. Its sampled sphere rank requires release-specific detector counts. The earlier twelve-direction sphere confidence bound belongs to the archived pre-electric detector. The cell conclusion is the finite Standard Model Lie type. Actual accepted closed paths across the federation have a separate A2 assessment.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/FINDINGS.md",
       "model/candidate_laws/reciprocal_seam/SPEC.md",
-      "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json"
+      "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json",
+      "model/candidate_laws/reciprocal_seam/coupled/electric-audit.json"
      ],
      "full_credit": {
       "kind": "construction",
       "scope": "Single protected five-level code under the specified common reversible port service",
       "source": "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json",
-      "observer": "A local owner and its held stock reference.",
+      "observer": "An owner compares its returned stock and held reference on matched signed chart preparations.",
       "instrument": "Paired signed current slopes and conjugation of the same matrices by native chart pulse words.",
       "clock": "Matched signed port exposure on the booked code.",
-      "outcomes": "Twelve independent current slopes, 66 closed brackets, rank eleven derived span, and 60 proper maps."
+      "outcomes": "Twelve independent generators, 66 closed brackets, rank eleven derived span and 60 proper maps. On the electric held-reference reader, comparing signed responses across all 120 charts distinguishes twelve directions."
      }
     },
     {
@@ -2899,9 +2905,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L114"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On a fresh Level 202 preparation, two successive passages across the booked gateway deliver a prepared antisymmetric colour pair whose electric meter reads +0.67715 ± 0.02075 e at simultaneous 99% coverage. Reciprocal electric flux across the source and enlarged cuts gives exactly +2/3 of a dual-electric turn, the partner gives −2/3, and enclosing both gives zero. The measured colour-centre phase agrees and the exchange reader gives Casimir 4/3. Local balance entails the enclosing turn and connected flux support. The reference stocks, colour filling and bookings were supplied. The records leave the identification of a carrier-derived localized quark string open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/electric-endpoint.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/electric_endpoint.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/StringEndpoint.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/ColourTurn.lean",
+      "model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean"
+     ]
     },
     {
      "id": "OW-13",

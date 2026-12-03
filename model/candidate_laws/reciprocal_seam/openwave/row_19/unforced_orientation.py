@@ -1,4 +1,7 @@
-"""Measure four source-word frequencies across fresh unforced Level 1 preparations."""
+"""Measure four source-word frequencies across fresh unforced Level 1 preparations.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from hashlib import sha256
 import json
@@ -60,7 +63,7 @@ def same_local_instrument(history, x, y):
 
 
 def acquire(folder, table):
-    native = NativePreparation(folder, table or build_table(folder), level=1, seed=FIRST_SEED)
+    native = NativePreparation(folder, table or build_table(folder), level=1, seed=FIRST_SEED, release="20261201-coupled-v2")
     scheduled = LAW / "runs/scheduled.cpp"
     exe = folder / "scheduled"
     subprocess.run(["c++", "-std=c++17", "-O3", scheduled, "-o", exe], check=True)

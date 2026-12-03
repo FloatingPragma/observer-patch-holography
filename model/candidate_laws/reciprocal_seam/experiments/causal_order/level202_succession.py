@@ -3,6 +3,9 @@
 Usage: python level202_succession.py BUFFERED_REPLAY --output result.json
 Addresses in witnessed events are offsets from the common base. The retained
 halo and the induced subgraph on reporting-core seams are audited separately.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from hashlib import file_digest

@@ -1,10 +1,16 @@
 """Time a full circuit from charge-position records and read a differential phase on reunion."""
+
 import argparse
 from collections import deque
 from hashlib import sha256
 import json
 from math import log, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
 import sys
 
 import numpy as np
@@ -12,10 +18,6 @@ from scipy.linalg import expm
 
 HERE = Path(__file__).resolve().parent
 RESEARCH = next(p for p in HERE.parents if (p/"Lean/Geometry").is_dir())
-COLLIDER = RESEARCH.parent/"large-defect-collider"
-sys.path.insert(0, str(COLLIDER/"science"))
-from birth_centroid import original_arrival
-from birth_zero_exchange import operate
 
 N = 24
 INCOMING = 2**26
@@ -23,7 +25,8 @@ SEED = 20261202513
 
 
 def geometry():
-    data = COLLIDER/"docs/LSS/data"
+    original_arrival = science_module("birth_centroid").original_arrival
+    data = archive_data()
     paths = [data/"compact-cells.json", data/"colour-routes.json", HERE.parent/"chamber.json"]
     raw = [path.read_bytes() for path in paths]
     packet, routes, custody = map(json.loads, raw)
@@ -66,6 +69,7 @@ def geometry():
 
 def analyzer(target, root):
     """Native neighboring splitters collect a unit complex profile onto one port."""
+    operate = science_module("birth_zero_exchange").operate
     phase = np.exp(-1j*np.angle(target))
     amplitudes = abs(target).copy()
     gates = []

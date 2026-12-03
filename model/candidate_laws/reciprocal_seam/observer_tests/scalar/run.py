@@ -1,4 +1,8 @@
-"""Test a singlet-angle prediction at one booked station on matched v3 preparations."""
+"""Test a singlet-angle prediction at one booked station on matched v3 preparations.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 from collections import Counter
 import hashlib
@@ -9,7 +13,7 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam.coupled.native import KERNEL_HASH
+from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import LEGACY_KERNEL_HASH as KERNEL_HASH
 from model.candidate_laws.reciprocal_seam.experiments.neutral_current.native_preparation import NativePreparation, build_table
 from model.candidate_laws.reciprocal_seam.engine import native_inputs
 from model.candidate_laws.reciprocal_seam.experiments.causal_order.versioned_repair import run as run_journal
@@ -79,11 +83,11 @@ def panel(counts, equal, expected, intervals):
 
 
 def audit(work, tables):
-    runner = NativePreparation(work, tables/"tables.bin")
+    runner = NativePreparation(work, tables/"tables.bin", release="20261201-coupled-v2")
     contract = json.loads((tables/"table-contract.json").read_text())
     if runner.kernel_hash != KERNEL_HASH or contract["tables_sha256"] != sha(tables/"tables.bin"):
         raise ValueError("Unexpected native material detector source")
-    archive = CANDIDATE/"runs/level2-seed2026120113.npz"
+    archive = archived_run_path("level2-seed2026120113.npz")
     with np.load(archive) as recorded:
         if not np.array_equal(runner.untreated, recorded["primary_rows"]):
             raise ValueError("Native starting sphere differs from registered v3 input")

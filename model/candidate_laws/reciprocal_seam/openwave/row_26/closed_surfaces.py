@@ -13,6 +13,7 @@ from pathlib import Path
 
 import numpy as np
 from .. import receipts
+from model.candidate_laws.reciprocal_seam_history.source import verified_blob
 
 from .exterior_source_probe import OBSERVATIONS, transfers
 
@@ -82,8 +83,8 @@ def run():
     with np.load(OBSERVATIONS, allow_pickle=False) as data:
         graph, reverse, reference = (data[key] for key in ("neighbors", "reverse", "first_receipts"))
         rows, histories = data["rows"][1], data["histories"][1]
-        native = HERE.parent.parent / "coupled/coupled_run.cpp"
-        require(sha256(native.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+        native = verified_blob("coupled_run.cpp")
+        require(sha256(native).hexdigest()
                 == str(data["native_kernel_sha256"]), "Terminal kernel differs from the archived run")
     n = len(graph)
     require(rows.shape == (80, 2, 80, 48) and histories.shape == (n, 2, n, n)

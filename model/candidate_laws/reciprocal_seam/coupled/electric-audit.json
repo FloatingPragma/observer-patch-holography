@@ -1,0 +1,40 @@
+{
+  "native_pilot_owners": 320,
+  "seed": 2026120113,
+  "chart_trials": 18840,
+  "arms_per_trial": 2,
+  "weak_orientations": 2,
+  "weak_route_cases": 2,
+  "maximum_errors": {
+    "held": 2.220446049250313e-16,
+    "formed_same_seam": 1.2212453270876722e-15,
+    "formed_distinct_seams": 1.2212453270876722e-15
+  },
+  "terminal_draws_checked": 110,
+  "electric_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c",
+  "pilot_counts": {
+    "strict_seams": 20,
+    "nonzero_strict_seams": 12,
+    "quiet_seams": 391,
+    "abstained_seams": 69,
+    "booked_swaps": 55,
+    "nonzero_booked_transfers": 38
+  },
+  "material_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+  "material_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "held_signed_pulse_calibration": {
+    "raw": {
+      "fixed_chart_rank_histogram": {
+        "9": 30,
+        "10": 90
+      },
+      "combined_charts_rank": 12
+    },
+    "corrected": {
+      "fixed_chart_rank_histogram": {
+        "10": 120
+      },
+      "combined_charts_rank": 12
+    }
+  }
+}

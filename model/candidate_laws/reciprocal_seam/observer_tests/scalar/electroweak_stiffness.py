@@ -1,13 +1,16 @@
 """Registered compact-cell exchange spectroscopy and two-mouth electroweak comparisons."""
 
+
 import argparse
 import json
 from pathlib import Path
 
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
+
 import numpy as np
 from scipy.linalg import expm
 
-from ...openwave.row_01.collider_field import fixtures, LDC
+from ...openwave.row_01.collider_field import fixtures
 from ...openwave.row_26.level13_material_probe import graph, exchange
 
 HERE = Path(__file__).resolve().parent
@@ -138,7 +141,7 @@ def stiffness(rng):
 
 
 def chambers():
-    archive = json.loads(LDC.read_text())
+    archive = json.loads(tile_bytes())
     panels = {
         case["formation"]["partner_offset"]: case
         for case in archive["cases"]

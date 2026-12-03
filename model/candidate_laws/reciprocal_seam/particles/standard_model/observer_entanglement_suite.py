@@ -1,10 +1,16 @@
 """Two local weak-stock instruments and delayed joins of their Bell records."""
 
+
 import argparse
 from hashlib import sha256
 import json
 from math import cos, log, pi, sin, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[5]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data
 
 import numpy as np
 
@@ -13,7 +19,6 @@ from model.experiments.joined_seam.replay import DOUBLE, VACANT, WEAK_DOWN, WEAK
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "observer-entanglement-suite.json"
-INPUT = HERE.parents[5] / "large-defect-collider/docs/LSS/data/tagged-recoil-join.json"
 STARTS = 1 << 19
 SEED = 202612031020
 BASIS = ((0., pi / 2), (pi / 4, -pi / 4))
@@ -24,7 +29,7 @@ X = np.array([[0., 1.], [1., 0.]])
 
 
 def source():
-    raw = INPUT.read_bytes()
+    raw = (archive_data() / "tagged-recoil-join.json").read_bytes()
     item = json.loads(raw)["material_source_and_paired_collar"]
     assert item["footprint"] == 4293383343
     original, partner = item["source_and_partner"]

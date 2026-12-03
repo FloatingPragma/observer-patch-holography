@@ -1,0 +1,29 @@
+# Electric comparisons in the sphere and slice
+
+The December 3 electric release measures a sharp primary flux change at each enrolled gateway and repeats the accepted sibling bookings with an idle full exchange and its inverse. The eight signed bytes per owner describe this matched preparation. The outward field change equals the receiving owner's charge change, and the remote observer sees its opposite. The inverse restores the settled field. A quiet service reads zero. An abstention has no field comparison. A balanced initial field with exterior reference charges is required for an absolute enclosed-charge experiment. [Settlement and byte schema](../electric_archive.py) · [Production comparison](electric_run.cpp) · [Electric rule](../SPEC.md#electric-seams)
+
+## What the driven terminal reader sees
+
+Each 48-byte material row records the booked source, service, chart and actual partner. In the raw arm the receiver applies the signed chart and trial. The corrected arm follows the same two operations with the inverse chart. Both arms then return the stock over the booked gateway. This places the correction in the receiver's frame before the return. Each read uses a separate matched preparation. The flux on every operated link is unread in the terminal material comparison. [Native detector](coupled_run.cpp) · [48-byte schema](row_schema.json)
+
+For a five-level stock entering as component i and leaving the receiver as k, the booked gateway retains the change q(k) − q(i) after the exchange and return. In a held-code comparison only amplitudes with the same retained change can interfere. The identity part of its Choi pointer lies in the zero-change sector. The weak X and Y blades therefore give plus probability one half at every registered setting. The diagonal and colour coordinate probabilities follow the calibrated table. The rank and singlet entries of the deposited underlying table describe the pre-trace calibration. The kernel applies the traced effects before generating the release’s terminal bits. For each inverse-chart-compensated panel the signed response of twelve ports on 24 blades has numerical rank ten. Raw panels have rank ten on ninety charts and nine on thirty. Comparing all 120 chart panels together gives rank twelve in each arm. These are calibration ranks at singular-value tolerance 10⁻¹⁰. A measured rank for any sphere or slice requires counts from its actual chart enrollments. [Independent amplitude and calibration audit](electric_audit.py) · [Deposited results](electric-audit.json)
+
+For a strict pair, the forming seam retains q(i) − q(before birth). If the sibling route uses that same seam, its final reading retains q(k) − q(before birth). If it uses another seam, the two final changes distinguish both the initial and final charges. The terminal pair reader therefore loses every correlation with an active X or Y setting. An active Z setting can correlate with any held axis on a shared birth/transport seam, and only with held Z on distinct seams. On a compensated idle turn the original pair registers opposite signs with probabilities one half, one half and one on X, Y and Z. At birth the gauge-preserving meter on both stocks and their shared link reads the relative phase and gives opposite signs on all three axes. Obtaining that phase at a later receiver requires a joint measurement on its transported support. [Dense checks on both signed birth orientations and route cases](electric-audit.json) · [Joint birth meter](../openwave/row_04/flux_phase.py)
+
+## Which earlier results can be compared
+
+| Previous instrument | Comparison on this release |
+| --- | --- |
+| Sharp occupancy, enrollment and service order | Compare cut 0 and cut 1, endpoint custody, addresses and completed origin journals on the same geometry and native preparation seed. |
+| Three-axis original-partner witness, Bell panels and weak rotation scores | Recompute cut 2 with the actual gate, source, chart and paired axes. Sixty-four-bit ballots identify the draws. The former matter-only ideal singlet table cannot supply this measurement. |
+| Single-cell compact Lie type and twelve-port representation | Exact code algebra persists. Separating all twelve calibrated responses takes multiple charts for the current matter-only reader. The reported significance belongs to each actual sampled preparation. |
+| Clock, axial charge, collar, boundary contours and quiet histories | Compare the named preparation and measured effect. The flux, the signed custody collar and the spatial clock have different readouts. |
+| Commissioned collider exchange, ring, work, spectroscopy and ranging campaigns | The dated results describe the archived detector and apparatus. Reusing a station address preserves neither its incoming preparation nor its measurement. Current reproduction requires explicit stock preparation, link updates through every exchange and fresh receiver records. |
+| Native rest-energy calibration | Adding an energy proportional to conserved material load cannot be detected by common fixed-load drives. Electric readings resolve local charge but do not themselves set a rest-energy scale. |
+
+The signed-detector survey reads and hashes the production cut-2 rows, restricts a slice to its certified reporting core and deposits fresh conditional counts. The reported pair denominators retain original partner identity. The chart rank estimate selects its chart using the settings alone, bounds the sampling matrix error jointly across raw and corrected arms at 95% and reports the number of singular values exceeding the bound. [Released count reader](electric_counts.py)
+
+```sh
+python -B -m model.candidate_laws.reciprocal_seam.coupled.electric_audit --verify
+python -B -m model.candidate_laws.reciprocal_seam.coupled.electric_counts MATERIAL_DIRECTORY OUTPUT_DIRECTORY
+```

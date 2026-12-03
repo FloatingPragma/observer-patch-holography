@@ -6,7 +6,6 @@ from hashlib import sha256
 import json
 from math import asin, log, pi, sqrt
 from pathlib import Path
-from urllib.request import urlopen
 
 import numpy as np
 
@@ -123,14 +122,11 @@ def run(raw):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--measurement", type=Path)
+    parser.add_argument("--measurement", type=Path, required=True,
+                        help="Private v3 property-measurements.json from the original commissioned assay")
     parser.add_argument("--verify", action="store_true")
     options = parser.parse_args()
-    if options.measurement:
-        raw = options.measurement.read_bytes()
-    else:
-        with urlopen(PUBLIC, timeout=45) as response:
-            raw = response.read()
+    raw = options.measurement.read_bytes()
     serial = json.dumps(run(raw), indent=2, allow_nan=False) + "\n"
     if options.verify:
         if serial != RESULT.read_text():

@@ -16,7 +16,6 @@ HERE = Path(__file__).resolve().parent
 ENCOUNTERS = HERE.parent / "particle_catalogue" / "encounter-audit.json"
 PHOTON = HERE.parent / "photon-recoil.json"
 BETA = HERE.parents[2] / "row_25" / "entropy-control.json"
-DEFAULT_COLLIDER = HERE.parents[7] / "large-defect-collider/docs/LSS/data"
 
 
 def authenticated(path, digest):
@@ -156,7 +155,7 @@ def control():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, default=Path("/tmp/oph-candidate-audit"))
-    parser.add_argument("--collider-data", type=Path, default=DEFAULT_COLLIDER)
+    parser.add_argument("--collider-data", type=Path, required=True, help="Original archived collider source or data directory for this comparison")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     result = {"native": native_access(args.cache, args.collider_data), "optical_control": control()}

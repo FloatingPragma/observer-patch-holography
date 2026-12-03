@@ -18,7 +18,6 @@ SHOTS_PER_SEAM = 131072
 SEED = 4293383343
 THIS = Path(__file__).resolve()
 ROOT = next(p for p in THIS.parents if (p / "model/candidate_laws").is_dir())
-DEFAULT_DATA = ROOT.parent / "large-defect-collider/docs/LSS/data"
 OFFICIAL = "https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad"
 
 
@@ -209,7 +208,7 @@ def run(data):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", type=Path, default=DEFAULT_DATA)
+    parser.add_argument("--data", type=Path, required=True, help="Original private collider fixture directory for the dated assay")
     parser.add_argument("--verify", action="store_true")
     options = parser.parse_args()
     receipt = json.dumps(run(options.data), indent=2, sort_keys=True) + "\n"

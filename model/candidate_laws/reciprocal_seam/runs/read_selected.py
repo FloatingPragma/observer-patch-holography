@@ -1,4 +1,4 @@
-"""Read a deposited v3 single-observer journal by local version or native origin."""
+"""Read a deposited versioned single-observer journal by local version or native origin."""
 import argparse
 from hashlib import file_digest
 import json
@@ -7,9 +7,9 @@ from pathlib import Path
 import numpy as np
 
 
-def lookup(receipt, version=None, origin=None, limit=20):
+def lookup(receipt, version=None, origin=None, limit=20, journal=None):
     report = json.loads(receipt.read_text())
-    path = receipt.parent / report["journal"]
+    path = journal if journal is not None else receipt.parent / report["journal"]
     with path.open("rb") as archive:
         if file_digest(archive, "sha256").hexdigest() != report["journal_file_sha256"]:
             raise ValueError("Journal archive failed its published digest")
@@ -47,6 +47,7 @@ def lookup(receipt, version=None, origin=None, limit=20):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("receipt", type=Path)
+    cli.add_argument("--journal", type=Path, help="authenticated archive downloaded to another directory")
     selection = cli.add_mutually_exclusive_group(required=True)
     selection.add_argument("--version", type=int)
     selection.add_argument("--origin", type=int)
@@ -55,7 +56,7 @@ if __name__ == "__main__":
     if args.limit < 0:
         cli.error("--limit must be nonnegative")
     try:
-        result = lookup(args.receipt, args.version, args.origin, args.limit)
+        result = lookup(args.receipt, args.version, args.origin, args.limit, args.journal)
     except ValueError as error:
         cli.error(str(error))
     print(json.dumps(result, indent=2))

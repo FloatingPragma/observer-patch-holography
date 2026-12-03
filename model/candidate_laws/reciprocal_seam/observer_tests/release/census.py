@@ -1,4 +1,8 @@
-"""Audit each material observation and any subsequent emit-and-receive path in the registered v3 menu."""
+"""Audit each material observation and any subsequent emit-and-receive path in the registered v3 menu.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 from argparse import ArgumentParser
 from hashlib import file_digest
 import json
@@ -117,8 +121,8 @@ if __name__ == "__main__":
     cli.add_argument("level202", type=Path)
     cli.add_argument("--output", type=Path, default=HERE/"results.json")
     args = cli.parse_args()
-    records = [scan(args.level10, V3/"runs/level10-observer0.json", True),
-               scan(args.level202, V3/"runs/level202-r3000/level202-central.json", False)]
+    records = [scan(args.level10, archived_run_path("level10-observer0.json"), True),
+               scan(args.level202, archived_run_path("level202-r3000/level202-central.json"), False)]
     report = {"release":"20261201-versioned-v3", "material_base":"20261201-coupled-v2", "boards": records}
     args.output.write_text(json.dumps(report, indent=2)+"\n")
     print([(r["level"], r["reporting_terminal_appointments"], r["reporting_received_copies"]) for r in records])

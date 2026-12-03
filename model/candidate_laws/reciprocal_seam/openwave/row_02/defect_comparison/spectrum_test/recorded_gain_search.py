@@ -1,5 +1,7 @@
 """Test charged-family readout rules on recipient-linked archives and LDC clocks."""
 
+
+import argparse
 import csv
 import gzip
 import hashlib
@@ -9,13 +11,14 @@ from collections import defaultdict
 from itertools import combinations
 from pathlib import Path
 
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[7]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
+
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-COLLIDER = HERE.parents[7] / "large-defect-collider"
-sys.path.insert(0, str(COLLIDER / "science"))
-from archive_campaign import Release, Wiring
-from catalogue_birth_coverage import chart_locator
 
 GRAM = np.full((3, 3), -np.sqrt(5) / 20)
 np.fill_diagonal(GRAM, 0.25)
@@ -298,6 +301,9 @@ def clock_search(release, m, errors, all_tags):
 
 
 def main():
+    Release = science_module("archive_campaign").Release
+    Wiring = science_module("archive_campaign").Wiring
+    chart_locator = science_module("catalogue_birth_coverage").chart_locator
     trial_path = HERE.parent / "mass_hypothesis_scan" / "mass-trials.csv.gz"
     target_path = HERE / "weighted-mouths.json"
     band_path = HERE / "family-band.json"
@@ -306,7 +312,7 @@ def main():
     assert list(target["target_central_values_and_quoted_errors_MeV"]) == ["electron", "muon", "tau"]
     w = np.array(target["weight_enclosures_over_input_windows_MeV"])
     observed = get_tags(trial_path)
-    release = Release(COLLIDER / "docs" / "LSS" / "data")
+    release = Release(archive_data())
     metadata = release.manifest("native-wiring/manifest.json")
     charts = release.manifest("material-ports.json")
     assert band["registered_mouths_by_slot"] == charts["material_ports_by_slot"]
@@ -344,4 +350,7 @@ def main():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__,
+        epilog="Set OPH_HISTORICAL_LDC_CHECKOUT to the archived collider checkout used by this comparison.")
+    parser.parse_args()
     main()

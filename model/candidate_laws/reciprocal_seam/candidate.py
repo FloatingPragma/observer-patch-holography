@@ -39,8 +39,13 @@ PARAMETERS = {
         'provenance': 'designed',
         'quantity': 'geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses',
     },
+    'electric_seam': {
+        'value': 'oriented flux in thirds of e, with charge spectrum [0,1,1,1,0,-3,-3]; a conserving repair or full exchange shifts the same link by the charge entering its first observer',
+        'provenance': 'designed',
+        'quantity': 'reciprocal endpoint flux, conserved divergence minus charge and independent sharp comparison cohort',
+    },
     'terminal_analyzers': {
-        'value': '24 held-code coordinates or two axes on the formed weak stock and its original partner; independent clock and collar cohorts',
+        'value': '24 held-code coordinates or two axes on the formed weak stock and its original partner, tracing over the electric links after the receiver-frame turn and return; independent clock and collar cohorts',
         'provenance': 'designed',
         'quantity': 'registered internal detector settings',
     },

@@ -1,9 +1,12 @@
 """Measure a global exchange line and then the original third receiver on matched birth pairs."""
+
 import argparse
 import hashlib
 import json
 import math
 from pathlib import Path
+
+from model.candidate_laws.reciprocal_seam_history.inputs import tile_bytes
 
 import numpy as np
 from scipy.linalg import eigh
@@ -114,7 +117,7 @@ def gate_read(case, source, partner, receiver, seams, gate):
 
 
 def run(tile):
-    raw = tile.read_bytes()
+    raw = tile_bytes(tile)
     check(hashlib.sha256(raw).hexdigest() == RELEASE_SHA, "Released four-observer chart changed")
     packet = json.loads(raw)
     cases = []
@@ -157,7 +160,7 @@ def run(tile):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tile",type=Path,default=HERE.parents[7]/"large-defect-collider/docs/LSS/data/compact-cells.json")
+    parser.add_argument("--tile",type=Path,default=None, help="Optional original compact-cell table; defaults to the authenticated RER wiring")
     parser.add_argument("--verify",action="store_true")
     args = parser.parse_args()
     output = HERE/"tagged-lines.json"

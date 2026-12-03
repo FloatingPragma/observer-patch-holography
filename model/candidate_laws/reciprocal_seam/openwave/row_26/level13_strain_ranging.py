@@ -239,7 +239,7 @@ def compare_gate(center, original, changed):
 
 def run(folder, center, source_sites, gates):
     manifest = folder / "manifest.json"
-    identity = json.loads((RUNS / "level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     if not identity["passed"] or identity["owners_compared_exhaustively"] != 20 * 4**13:
         raise ValueError("Level 13 native material identity failed")
     verify_file(manifest, identity["archived_manifest_sha256"])

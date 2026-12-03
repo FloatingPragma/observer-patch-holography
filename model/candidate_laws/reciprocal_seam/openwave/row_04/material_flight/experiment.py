@@ -1,4 +1,7 @@
-"""Compare the arrival of a unit sharp disturbance with the return of its source reference."""
+"""Compare the arrival of a unit sharp disturbance with the return of its source reference.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -109,7 +112,7 @@ def run(work, table):
     spec = next(s for s in json.loads((RUNS/"manifest.json").read_text())["runs"] if s["level"] == 1)
     archive = RUNS/spec["archive"]
     check(sha256(archive.read_bytes()).hexdigest() == spec["archive_sha256"], "Archive differs")
-    native = NativePreparation(work, table, level=1, seed=spec["seed"])
+    native = NativePreparation(work, table, level=1, seed=spec["seed"], release="20261201-coupled-v2")
     base = native.untreated
     with np.load(archive, allow_pickle=False) as arrays:
         check(np.array_equal(arrays["primary_rows"], base), "Untreated records differ")

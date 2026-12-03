@@ -7,8 +7,9 @@ import subprocess
 from tempfile import TemporaryDirectory
 from time import monotonic
 
-from .coupled.native import BASE_RELEASE, BOUNDARY_HASH, HERE as COUPLED, KERNEL_HASH, PILOT_SEED
-from .experiments.neutral_current.native_preparation import TABLE_HASH, build_table
+from .coupled.native import BASE_RELEASE, BOUNDARY_HASH, HERE as COUPLED, KERNEL_HASH, PILOT_SEED, calibrated_table
+from .electric_archive import acquire as acquire_electric
+from .experiments.neutral_current.native_preparation import TABLE_HASH
 
 
 def digest(path):
@@ -33,11 +34,11 @@ def prepare(folder, level, seed=PILOT_SEED, table=None):
             raise ValueError(f"Geometry digest differs for {name}")
     source, header = COUPLED / "coupled_run.cpp", COUPLED / "boundary_closure.hpp"
     if digest(source) != KERNEL_HASH or digest(header) != BOUNDARY_HASH:
-        raise ValueError("Material producer differs from the registered v2 base")
+        raise ValueError("Material producer differs from the registered electric kernel")
     registered = folder / "base_provenance.json"
     with TemporaryDirectory(prefix="large-native-", dir=folder) as temp:
         work = Path(temp)
-        tables = table.resolve() if table is not None else build_table(work)
+        tables = table.resolve() if table is not None else calibrated_table(work)
         if digest(tables) != TABLE_HASH:
             raise ValueError("Detector table differs from its registered digest")
         if registered.exists():
@@ -47,6 +48,9 @@ def prepare(folder, level, seed=PILOT_SEED, table=None):
                     and saved["kernel_sha256"] == KERNEL_HASH and saved["boundary_header_sha256"] == BOUNDARY_HASH
                     and saved["table_sha256"] == TABLE_HASH and saved["rows_sha256"] == digest(folder/"rows.u8")
                     and saved["summary_sha256"] == digest(folder/"summary.json")):
+                electric = acquire_electric(folder, seed)
+                if saved.get("electric_sha256") != electric["electric_sha256"]:
+                    raise ValueError("Complete-sphere electric cohort differs from the registered preparation")
                 return saved
             raise ValueError("The directory already contains a different certified preparation")
         binary = work / "coupled_run"
@@ -66,15 +70,17 @@ def prepare(folder, level, seed=PILOT_SEED, table=None):
                 or any(sum(report[k]) != statuses[1] for k in
                        ("core_trial_counts", "core_signed_chart_counts", "core_analyzer_counts"))):
             raise ValueError("Native source did not produce consistent complete-sphere totals")
+        electric = acquire_electric(work, seed, geometry=folder)
         receipt = {
             "release": BASE_RELEASE, "level": level, "seed": seed, "owners": n,
             "kernel_sha256": KERNEL_HASH, "boundary_header_sha256": BOUNDARY_HASH,
             "table_sha256": TABLE_HASH, "geometry_sha256": hashes,
             "rows_sha256": digest(work/"rows.u8"), "summary_sha256": digest(work/"summary.json"),
             "row_bytes": 48, "rows_file_bytes": 48*n, "material_execution_seconds": round(elapsed, 3),
+            "electric_sha256": electric["electric_sha256"], "electric_record_bytes": electric["record_bytes"],
         }
         (work/"base_provenance.json").write_text(json.dumps(receipt, indent=2)+"\n")
-        for name in ("rows.u8", "summary.json", "base_provenance.json"):
+        for name in ("rows.u8", "summary.json", "electric.i8", "electric-summary.json", "base_provenance.json"):
             (work/name).replace(folder/name)
     return receipt
 

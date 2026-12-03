@@ -1,4 +1,4 @@
-"""Generate the boundary-certified central v3 history from the deposited buffered replay."""
+"""Generate the boundary-certified central history from the registered electric release."""
 import argparse
 from collections import deque
 import gzip
@@ -19,8 +19,10 @@ sys.path.insert(0, str(RER))
 from model.candidate_laws.reciprocal_seam.experiments.causal_order.level202_primary import HASHES
 from model.candidate_laws.reciprocal_seam.experiments.causal_order.versioned_repair import indices, read, run
 
+from model.candidate_laws.reciprocal_seam import RELEASE
+
 FIELDS = np.dtype([("key", "<u8"), ("version", "<u4"), ("load", "u1"), ("port", "u1")])
-RELEASE = "20261201-versioned-v3"
+
 
 
 def file_hash(path):
@@ -84,8 +86,20 @@ def write_pack(path, origins):
             raise ValueError("Packed central journal differs from simulated records")
 
 
-def replay(folder, output, *, input_hashes=None):
-    verified_inputs = HASHES if input_hashes is None else input_hashes
+def replay(folder, output, *, input_hashes=None, release=RELEASE, base_release=RELEASE):
+    if release != RELEASE or base_release != RELEASE:
+        raise ValueError("An earlier journal needs its explicitly pinned historical producer")
+    if input_hashes is None:
+        geo = json.loads((folder / "geometry.json").read_bytes())
+        candidates = (HERE / "runs/level202-central.json", HERE / "runs/level202-r3000/level202-central.json")
+        expected = [json.loads(path.read_bytes()) for path in candidates]
+        selected = [run for run in expected if run["release"] == RELEASE and run["buffered_owners"] == geo["owners"]
+                    and run["reporting_owners"] == geo["core"] and run["observer_native_address"] == str(geo["center"])]
+        if len(selected) != 1:
+            raise ValueError("The buffered geometry does not identify one current deposited Level 202 run")
+        verified_inputs = selected[0]["inputs_sha256"]
+    else:
+        verified_inputs = input_hashes
     if set(verified_inputs) != set(HASHES):
         raise ValueError("Incomplete buffered material or geometry fingerprint")
     for name, expected in verified_inputs.items():
@@ -127,7 +141,7 @@ def replay(folder, output, *, input_hashes=None):
         write_pack(pack, records)
         trace.write_bytes(gzip.compress(route, mtime=0))
         summary.update({
-            "release": RELEASE, "base_release": "20261201-coupled-v2",
+            "release": release, "base_release": base_release,
             "base_seed": json.loads((folder/"summary.json").read_text())["seed"],
             "level": 202, "observer_native_address": geo["center"], "key_offset_base": geo["address_base"],
             "buffered_owners": geo["owners"], "reporting_owners": geo["core"], "inputs_sha256": verified_inputs,

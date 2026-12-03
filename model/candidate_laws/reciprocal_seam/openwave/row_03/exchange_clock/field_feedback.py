@@ -14,7 +14,7 @@ from model.candidate_laws.reciprocal_seam.electric import CHARGE_THIRDS, Electri
 from model.experiments.joined_seam.replay import VACANT, WEAK_DOWN, WEAK_UP
 from ...row_02.defect_comparison.electron_decision.identity import read_preparations
 from ..local_clock_fringe.carried_hand import PAULI
-from ..local_clock_fringe.observer_readout import LDC, decode_clock, sample_clock
+from ..local_clock_fringe.observer_readout import decode_clock, sample_clock
 from .interference import H
 from .lepton_candidate import FOOTPRINT, OUT as LEPTON, PARTNER, RECEIVER, SOURCE, load_receipts
 
@@ -207,7 +207,7 @@ def run(ldc, material, cache):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ldc", type=Path, default=LDC)
+    parser.add_argument("--ldc", type=Path, required=True, help="Original archived collider checkout used by the clock assay")
     parser.add_argument("--material", type=Path)
     parser.add_argument("--cache", type=Path)
     parser.add_argument("--write", action="store_true")

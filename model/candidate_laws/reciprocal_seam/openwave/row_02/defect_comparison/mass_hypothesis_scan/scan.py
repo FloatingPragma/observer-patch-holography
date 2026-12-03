@@ -1,4 +1,7 @@
-"""Enumerate mass hypotheses for every archived receiving footprint with a corrected Z sign."""
+"""Enumerate mass hypotheses for every archived receiving footprint with a corrected Z sign.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 import argparse
 import csv
 import gzip

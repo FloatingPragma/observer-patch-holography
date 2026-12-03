@@ -424,7 +424,7 @@ def run(cache, center, sources, arms, folder, optical_search):
         == (center, sources, arms),
         "The stress and boundary experiments have different source bookings",
     )
-    identity = json.loads((RUNS / "level13-material-identity.json").read_text())
+    identity = json.loads((RUNS.parent.parent / "reciprocal_seam_history/coupled_v2/level13-material-identity.json").read_text())
     manifest = cache / "manifest.json"
     verify_file(manifest, identity["archived_manifest_sha256"])
     entry = json.loads(manifest.read_text())["shards"][0]

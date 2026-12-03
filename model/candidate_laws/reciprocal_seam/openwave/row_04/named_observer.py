@@ -1,4 +1,7 @@
-"""Replay a one-consent control and evaluate a separately routed weak-meter panel."""
+"""Replay a one-consent control and evaluate a separately routed weak-meter panel.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import argparse
 import ctypes
@@ -11,7 +14,10 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from ...coupled.native import BOUNDARY_HASH, KERNEL_HASH, TABLE_HASH, build_table
+from model.candidate_laws.reciprocal_seam_history.source import stage_sources
+
+from ...coupled.native import BOUNDARY_HASH, TABLE_HASH, build_table
+from ...experiments.neutral_current.native_preparation import LEGACY_KERNEL_HASH as KERNEL_HASH
 from ...engine import native_inputs, observer_journal
 from . import free_meter as meter
 from .blind_localization import locate
@@ -20,7 +26,6 @@ from .blind_localization import locate
 OWNER = 0
 LEFT, RIGHT = 101, 266
 HERE = Path(__file__).resolve().parent
-COUPLED = HERE.parents[1] / "coupled"
 
 
 def digest(data):
@@ -62,14 +67,14 @@ def infer_strict_pairs(graph, received):
     return pairs
 
 
-def score_history(spec):
-    path = meter.RUNS / spec["archive"]
+def score_history(spec, runs):
+    path = runs / spec["archive"]
     meter.check(digest(path.read_bytes()) == spec["archive_sha256"], "Archive digest mismatch")
     with np.load(path, allow_pickle=False) as a:
         received = a["first_receipts"][OWNER]
         predictions = infer_strict_pairs(a["neighbors"], received)
     # Only now open the paired material records to score identity and the later contacts.
-    _, births, _ = meter.release(meter.RUNS, spec)
+    _, births, _ = meter.release(runs, spec)
     truth = {(int(a), int(b)): [int(i), int(j)] for a, b, i, j in births
              if received[a] != 65535 and received[b] != 65535}
     meter.check(all(p in truth for p in predictions), "Single-history prediction failed blind scoring")
@@ -81,12 +86,13 @@ def score_history(spec):
 
 
 def replay(scratch, table, seed, graph, reverse, mouths, slot):
+    coupled = stage_sources(scratch)
     for name, expected in (("coupled_run.cpp", KERNEL_HASH),
                            ("boundary_closure.hpp", BOUNDARY_HASH)):
-        meter.check(digest((COUPLED / name).read_bytes()) == expected, "Changed native input " + name)
+        meter.check(digest((coupled / name).read_bytes()) == expected, "Changed native input " + name)
     meter.check(digest(table.read_bytes()) == TABLE_HASH, "Changed acquisition table")
     shared = scratch / "consent.so"
-    subprocess.run(["c++", "-std=c++17", "-O2", "-shared", "-fPIC", "-I", COUPLED,
+    subprocess.run(["c++", "-std=c++17", "-O2", "-shared", "-fPIC", "-I", coupled,
                     HERE / "observer_consent.cpp", "-o", shared], check=True)
     library = ctypes.CDLL(str(shared))
     acquire = library.replay_consent
@@ -191,16 +197,17 @@ def meter_trial(ports, sites, loads, births, receipt):
     }
 
 
-def run(table):
-    manifest = json.loads((meter.RUNS / "manifest.json").read_text())
+def run(table, runs=meter.RUNS):
+    manifest = json.loads((runs / "manifest.json").read_text())
+    meter.check(manifest["release"] == "20261201-versioned-v3", "The frozen named-observer study needs the v3 --runs directory from Git revision 161baf823dbdb809627b254cf5c2020964460dc2")
     spec = next(r for r in manifest["runs"] if r["level"] == 2)
-    path = meter.RUNS / spec["archive"]
+    path = runs / spec["archive"]
     meter.check(digest(path.read_bytes()) == spec["archive_sha256"], "Archive digest mismatch")
     with np.load(path, allow_pickle=False) as a:
         graph, reverse, mouths, packed, archived = (
             a[key] for key in ("neighbors", "reverse", "mouths", "first_receipts", "primary_rows"))
     slot = int(np.flatnonzero(graph[LEFT] == RIGHT).item())
-    loads, births, _ = meter.release(meter.RUNS, spec)
+    loads, births, _ = meter.release(runs, spec)
     with TemporaryDirectory(prefix="rs-observer-consent-") as dirname:
         scratch = Path(dirname)
         original, withheld = replay(scratch, table or build_table(scratch), spec["seed"],
@@ -211,7 +218,7 @@ def run(table):
     level = next(r for r in panel["runs"] if r["level"] == 2)
     return {"level": 2, "seed": spec["seed"], "archive_sha256": spec["archive_sha256"],
             "kernel_sha256": KERNEL_HASH, "table_sha256": TABLE_HASH,
-            "single_history_certificates": [score_history(r) for r in manifest["runs"] if r["level"] in (1, 2)],
+            "single_history_certificates": [score_history(r, runs) for r in manifest["runs"] if r["level"] in (1, 2)],
             "native_single_history": negative, "additional_classical_meter_collection":
             meter_trial(ports, sites, loads, births, level)}
 
@@ -219,9 +226,10 @@ def run(table):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--table", type=Path, help="Optional hash-verified native acquisition table")
+    parser.add_argument("--runs", type=Path, default=meter.RUNS, help="original v3 run data directory")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    result = run(args.table)
+    result = run(args.table, args.runs)
     if args.verify:
         meter.check(result == json.loads((HERE / "named-observer.json").read_text()), "Receipt mismatch")
     print(json.dumps(result, indent=2))

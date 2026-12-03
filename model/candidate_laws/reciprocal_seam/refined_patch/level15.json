@@ -1,5 +1,5 @@
 {
-  "release": "20261201-versioned-v3",
+  "release": "20261203-electric-seams-v1",
   "level": 15,
   "native_address": "8021184097",
   "face": 7,
@@ -341,6 +341,7 @@
           6,
           9
         ],
+        "terminal_reader": "matter-only, unread electric links; chart compensation at receiver before return exchange",
         "all_core_dependencies_certified": true
       },
       "central_prefix": {
@@ -707,6 +708,7 @@
           6,
           9
         ],
+        "terminal_reader": "matter-only, unread electric links; chart compensation at receiver before return exchange",
         "all_core_dependencies_certified": true
       },
       "central_prefix": {
@@ -741,18 +743,18 @@
       }
     }
   ],
-  "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+  "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
   "boundary_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
   "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
-  "method": "Rooted native adjacency and unique 1152-bit outward-rounded port assignment. Explicit global native addresses are distinct from local uint32 row indices. Unchanged coupled kernel certifies the reporting core, then versioned previous-snapshot copying certifies the central prefix.",
+  "method": "Rooted native adjacency and unique 1152-bit outward-rounded port assignment. Explicit global native addresses are distinct from local uint32 row indices. The registered material kernel certifies the reporting core, then versioned previous-snapshot copying certifies the central prefix.",
   "two_halo_control": {
     "all_core_48_byte_rows_equal": true,
     "all_central_first_receipts_equal": true,
     "complete_distant_route_equal": true
   },
   "archived_sha256": {
-    "level15-native.npz": "1400dd52d883cdd1b2609958b89543014930a49ba8789d29e5fc8227b93426ca",
+    "level15-native.npz": "b3c664f8cdcb9d4b6f4e438d2f98992dee4a1e5bb6aba50721c7ddc3066ddc21",
     "level15-journal.npz": "0714bc4ddd5125039eb2a82589481e545357605a709579c654b85921abe110a1",
-    "level15-route.txt.gz": "f114882ec5b47764efe26afc4844151764a49d6d2fd449d307c2ad47ad0055c2"
+    "level15-route.txt.gz": "009bb65db5cb32123e156422cfc85647c6d3ab44b5204de2347bcf1e6a924e64"
   }
 }

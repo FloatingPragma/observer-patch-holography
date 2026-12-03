@@ -1,4 +1,7 @@
-"""Compare two native observers' expanding journal prefixes across the four entropy preparations."""
+"""Compare two native observers' expanding journal prefixes across the four entropy preparations.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
 
 import argparse
 from collections import Counter
@@ -44,7 +47,7 @@ def acquire(receipt, runs, table):
             level = str(run["level"])
             scratch = work / level
             scratch.mkdir()
-            native = NativePreparation(scratch, table, level=int(level), seed=run["seed"])
+            native = NativePreparation(scratch, table, level=int(level), seed=run["seed"], release="20261201-coupled-v2")
             baseline, _ = journals(native, native.untreated, executable, scratch)
             if sha256(baseline.tobytes()).hexdigest() != run["baseline_first_receipts_array_sha256"]:
                 raise ValueError("The native baseline differs from the published journals")

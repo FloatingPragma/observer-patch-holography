@@ -1,20 +1,22 @@
 """Read the stationary phase of the received Level 202 stock against a parked port."""
+
 import argparse
 from hashlib import sha256
 from itertools import combinations
 import json
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[7]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
 import sys
 
 import numpy as np
 from scipy.linalg import expm
 
 HERE = Path(__file__).resolve().parent
-COLLIDER = HERE.parents[7] / 'large-defect-collider'
-sys.path.insert(0, str(COLLIDER / 'science'))
-from birth_vacancy_recoil import KAPPA, local_generator, vacancy_selector
 
-DATA = COLLIDER / 'docs/LSS/data'
 SEED = 2026120217
 SHOTS = 2**18  # independent banks of already received, re-prepared stocks
 EXPOSURES = (0., 1/8, 3/16)
@@ -36,6 +38,7 @@ def profile(cycle, desired):
 
 
 def prepare(cycle, mode):
+    vacancy_selector = science_module("birth_vacancy_recoil").vacancy_selector
     gates, phases = profile(cycle, mode)
     stock = phases * vacancy_selector(np.eye(12)[cycle[0]], gates)
     np.testing.assert_allclose(stock, mode, atol=2e-13)
@@ -43,6 +46,7 @@ def prepare(cycle, mode):
 
 
 def detector(cycle, mode, stock):
+    vacancy_selector = science_module("birth_vacancy_recoil").vacancy_selector
     gates, phases = profile(cycle, mode)
     combined = vacancy_selector(phases.conj()*stock, gates, inverse=True)
     amplitude = combined[cycle[0]]
@@ -87,8 +91,10 @@ def ramsey(cycle, h, ref, active, gap, rng, radius):
 
 
 def run():
+    KAPPA = science_module("birth_vacancy_recoil").KAPPA
+    local_generator = science_module("birth_vacancy_recoil").local_generator
     files = ['birth-vacancy-recoil.json','birth-zero-exchange.json','compact-cells.json']
-    raw = [(DATA / f).read_bytes() for f in files]
+    raw = [(archive_data() / f).read_bytes() for f in files]
     transfer, birth, geometry = map(json.loads, raw)
     digests = {f: sha256(data).hexdigest() for f, data in zip(files, raw)}
     assert birth['fixture'] == transfer['fixture'] == 4293383343

@@ -7,6 +7,9 @@ partner, that partner is now free. The changed comparisons form one alternating
 path with strictly increasing local service order. An originally unmatched
 extreme never affected a baseline guard and its ablation changes no decision.
 All emitted nonzero witnesses are also checked by direct whole-batch replay.
+
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
 """
 import argparse
 from collections import deque

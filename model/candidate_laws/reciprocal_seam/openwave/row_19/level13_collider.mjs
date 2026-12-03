@@ -3,7 +3,12 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 
-const site = new URL('../../../../../../large-defect-collider/docs/LSS/', import.meta.url);
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+
+const checkout = process.env.OPH_HISTORICAL_LDC_CHECKOUT;
+if (!checkout) throw new Error('Set OPH_HISTORICAL_LDC_CHECKOUT to the archived checkout for this commissioned comparison.');
+const site = pathToFileURL(resolve(checkout, 'docs/LSS') + '/');
 const data = new URL('data/', site);
 const {findIndexedFormation} = await import(new URL('campaign-index-core.js', site));
 const {catalogueCell} = await import(new URL('compact-source.js', site));
@@ -19,7 +24,7 @@ const [geometry, projectors, kernel, source] = await Promise.all([
     readFile(new URL('compact-cells.json', data)),
     readFile(new URL('compact-exchange-audit.json', data)),
     readFile(new URL('engine/material-wave.wasm', site)),
-    readFile(new URL('../../v3/thermal_probes/material/level13-source.json', import.meta.url))
+    readFile(new URL('../../thermal_probes/material/level13-source.json', import.meta.url))
 ]);
 const sourceRecord = JSON.parse(source);
 const geometryPacket = JSON.parse(geometry);

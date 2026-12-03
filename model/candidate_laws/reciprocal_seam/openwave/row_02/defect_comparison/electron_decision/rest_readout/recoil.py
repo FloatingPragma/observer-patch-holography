@@ -1,9 +1,15 @@
 """Opposed tangent-plane impulses and recoil calorimetry on the original free charge."""
+
 import argparse
 from hashlib import sha256
 import json
 from math import log, sqrt
 from pathlib import Path
+
+if not __package__:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[8]))
+from model.candidate_laws.reciprocal_seam_history.inputs import archive_data, science_module
 import sys
 
 import numpy as np
@@ -13,8 +19,6 @@ from scipy.sparse.linalg import expm_multiply
 
 HERE = Path(__file__).resolve().parent
 RESEARCH = next(p for p in HERE.parents if (p/"Lean/Geometry").is_dir())
-sys.path.insert(0, str(RESEARCH.parent/"large-defect-collider/science"))
-from birth_exchange_audit import DATA, graph
 
 FIXTURE = 4293383343
 SAMPLES = 2**23
@@ -27,7 +31,8 @@ E2 = np.array([-3., 2.])/sqrt(13)
 
 
 def apparatus():
-    raw = (DATA/"compact-cells.json").read_bytes()
+    graph = science_module("birth_exchange_audit").graph
+    raw = (archive_data() /"compact-cells.json").read_bytes()
     receipt = json.loads((HERE.parent/"chamber.json").read_bytes())
     assert sha256(raw).hexdigest() == receipt["input_sha256"]["compact-cells.json"]
     geom = json.loads(raw)

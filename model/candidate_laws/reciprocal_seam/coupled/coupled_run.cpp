@@ -243,13 +243,25 @@ struct Run {
         }
         r[33]=hand;
         if(r[2]==1){
-            for(unsigned arm=0;arm<2;++arm)r[31+arm]=outcome(seed,k,50+arm,table.prob(chart,trial,blade,arm));
+            // The two booked exchanges write Q(final)-Q(initial) to the route.
+            // The held-reference effect overlaps |I> only on its zero-shift
+            // sector. Blades 22/23 exchange weak levels of different charge.
+            for(unsigned arm=0;arm<2;++arm){
+                double plus=blade>=22 ? 0.5 : table.prob(chart,trial,blade,arm);
+                r[31+arm]=outcome(seed,k,50+arm,plus);
+            }
         }else{
             unsigned own=choice(seed,k,52,3),held=choice(seed,k,53,3);
             r[34]=own+4*held;
             for(unsigned arm=0;arm<2;++arm){
                 unsigned self=choice(seed,k,54+2*arm,2);
-                double correlate=table.corr(chart,trial,own,held,arm);
+                // At a strict birth the formation flux distinguishes the two
+                // initial weak charges. A distinct route records their change
+                // as well. On the formation seam itself the two shifts add to
+                // Q(final)-Q(preparation), preserving coherences at fixed final
+                // charge. This apparatus reads matter and traces out the links.
+                double correlate=own==2 && (b==partner || held==2)
+                        ? table.corr(chart,trial,own,held,arm) : 0.0;
                 bool equal=outcome(seed,k,55+2*arm,(1+correlate)/2);
                 r[35+arm]=self|((equal?self:1-self)<<1);
             }
@@ -287,7 +299,8 @@ struct Run {
         out<<"{\n\"seed\":"<<seed<<",\"owners_including_halo\":"<<n<<",\"reported_owners\":"<<num_core<<",\"row_bytes\":"<<width<<",\"max_dependency_depth\":"<<maxdepth
            <<",\"processed_gateway_opportunities_all_owners\":"<<offers<<",\"strict_all_owners\":"<<strict<<",\"quiet_all_owners\":"<<quiet<<",\"abstained_all_owners\":"<<abstain<<",\"core_probe_status_counts\":";
         list(out,probe_counts);out<<",\"core_trial_counts\":";list(out,trials);out<<",\"core_signed_chart_counts\":";list(out,charts);out<<",\"core_analyzer_counts\":";list(out,blades);
-        out<<",\"all_core_dependencies_certified\":true}\n";
+        out<<",\"terminal_reader\":\"matter-only, unread electric links; chart compensation at receiver before return exchange\""
+           <<",\"all_core_dependencies_certified\":true}\n";
         if(!out)throw std::runtime_error("cannot write result summary");
     }
 };

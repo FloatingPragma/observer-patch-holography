@@ -1,4 +1,8 @@
-"""Search the complete booked two-stock scalar readout and test its independent clock."""
+"""Search the complete booked two-stock scalar readout and test its independent clock.
+
+Historical replay of the registered December 1 preparation. Its material detector and archive identifiers belong to that acquisition.
+"""
+from model.candidate_laws.reciprocal_seam_history.source import archived_run_path
 import argparse
 import hashlib
 import json
@@ -46,12 +50,12 @@ def response_tables(table):
 
 def collect(directory, level):
     if level == 10:
-        receipt = json.loads((RUNS / "level10-observer0.json").read_text())
+        receipt = json.loads(archived_run_path("level10-observer0.json").read_text())
         n = receipt["reporting_owners"]
         native = receipt["native_input_provenance"]
         pins = {"rows.u8":native["rows_sha256"], **native["geometry_sha256"]}
     else:
-        receipt = json.loads((RUNS / "level202-r3000/level202-central.json").read_text())
+        receipt = json.loads(archived_run_path("level202-r3000/level202-central.json").read_text())
         n, pins = receipt["buffered_owners"], receipt["inputs_sha256"]
     used = ["rows.u8", "neighbors.u32", "reverse.u8"]
     if level == 202:
@@ -156,8 +160,8 @@ def held_control(counts, probabilities):
 
 
 def clock_controls(work, table):
-    native = NativePreparation(work,table)
-    with np.load(RUNS/f"level2-seed{native.seed}.npz") as ar:
+    native = NativePreparation(work,table, release="20261201-coupled-v2")
+    with np.load(archived_run_path(f"level2-seed{native.seed}.npz")) as ar:
         if not np.array_equal(native.untreated, ar["primary_rows"]):
             raise ValueError("Unmodified replay differs from the v3 pilot")
     owners = len(native.graph)

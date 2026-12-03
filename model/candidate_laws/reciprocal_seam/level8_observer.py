@@ -1,4 +1,4 @@
-"""Regenerate and verify observer zero's v3 journal on the complete level-8 sphere."""
+"""Regenerate observer zero’s journal from the complete Level 8 electric sphere."""
 import argparse
 import gzip
 import json
@@ -23,12 +23,13 @@ def replay(output, table=None):
     sphere = prepared_sphere(level, PILOT_SEED, table=table)
     prepared_seconds = monotonic() - start
     n = len(sphere.rows)
-    prior_path = HERE / "experiments/causal_order/depth_sweep_results.json"
-    prior = next(r for r in json.loads(prior_path.read_text())["levels"] if r["level"] == level)
-    native = next(r for r in prior["runs"] if r["seed"] == PILOT_SEED)
-    if (prior["owners"] != n or prior["geometry_sha256"] != sphere.provenance["geometry_sha256"]
-            or native["rows_sha256"] != sphere.provenance["rows_sha256"]):
-        raise ValueError("Full native primary preparation differs from the deposited level-8 run")
+    deposited = json.loads((HERE / "runs/level8-observer0.json").read_bytes())
+    current = deposited["native_input_provenance"]
+    if (deposited["release"] != RELEASE or current["release"] != RELEASE
+            or current["geometry_sha256"] != sphere.provenance["geometry_sha256"]
+            or current["rows_sha256"] != sphere.provenance["rows_sha256"]
+            or current["electric_sha256"] != sphere.electric_summary["electric_sha256"]):
+        raise ValueError("Native geometry, material or electric readout differs from the deposited Level 8 run")
 
     output.mkdir(parents=True, exist_ok=True)
     stem = "level8-observer0"
@@ -76,7 +77,11 @@ def replay(output, table=None):
             "scope": "Preselected observer 0's complete history and closure seal on the complete level-8 sphere.",
             "closure_certified": True, "seal_version": last + 1,
             "method": "Exact per-origin arrival and lowest-slot supplier on all mutually enrolled native gateways. The farthest source was propagated forward in two distinct sender orders. The first twelve receiver versions were separately executed under two asynchronous schedules.",
-            "native_input_provenance": sphere.provenance, "enrolled_seams_on_sphere": native["enrolled"],
+            "native_input_provenance": sphere.provenance,
+            "enrolled_seams_on_sphere": sphere.summary["strict_all_owners"] + sphere.summary["quiet_all_owners"],
+            "selected_material_hex": sphere.rows[owner].tobytes().hex(),
+            "selected_electric_hex": sphere.electric[owner].tobytes().hex(),
+            "selected_observer_cut_2": sphere.observer(owner, 2),
             "load_counts": np.bincount(origins["load"], minlength=3).tolist(),
             "ingress_counts_slots_0_1_2_self": np.bincount(origins["port"], minlength=4).tolist(),
             "asynchronous_control": control, "journal": journal.name, "journal_file_bytes": journal.stat().st_size,
