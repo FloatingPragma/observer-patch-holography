@@ -1,0 +1,710 @@
+{
+  "schema": "oph.ow12.archived-fractional-transfer-contours.v1",
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "component_id": 79044077650042,
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "signed_discovery_sha256": "1751d044ba39a9c3abea913957030860387c67f8bcbe1935c89bd6c0f5c9e0b9",
+  "native_input_sha256": {
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+    "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6"
+  },
+  "rim_receipt": {
+    "url": "https://ldc.floatingpragma.ai/LSS/data/excitations/level202-r7904-rim-transfer.json",
+    "sha256": "0abde1f0105b666ac84129a22cdb63b3670795d8cbe5b63c1dca825b03175889"
+  },
+  "orientation": "For each outward crossing, walk from the right face to the left face using the three native rotating slots. Check the opposite electrode. Begin each reconstructed closed walk at its lowest face ID.",
+  "stages": [
+    "primary sharp change",
+    "booked idle full exchange",
+    "inverse exchange"
+  ],
+  "meter": "The archive stores signed primary flux changes relative to the initial preparation, then the forward and inverse readings on the booked seam. A seam outside the booking retains its primary reading by the native full-exchange rule. A missing primary electrode stays unavailable.",
+  "material_comparison": "Initial and settled charges are archived sharp readings. Subsequent material sums are predicted by swapping those settled charges over the reciprocal booking, then undoing it. Separately prepared matched LDC controls read receiving stock charge.",
+  "cuts": {
+    "source": {
+      "rows": [
+        248
+      ],
+      "reconstructed_closed_contour": [
+        {
+          "faces": [
+            4077649980,
+            4077650605
+          ],
+          "inner_row": 248,
+          "inner_slot": 2,
+          "outer_row": 228,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650605,
+            4077650522
+          ],
+          "inner_row": 248,
+          "inner_slot": 1,
+          "outer_row": 251,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            -1,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650522,
+            4077649980
+          ],
+          "inner_row": 248,
+          "inner_slot": 0,
+          "outer_row": 200,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "enclosing_turns": [
+        "0",
+        "-1/3",
+        "0"
+      ],
+      "booked_turn_change": "-1/3",
+      "booked_change_mod_one": "2/3",
+      "initial_and_settled_stock_thirds": [
+        1,
+        1
+      ],
+      "stock_thirds_from_forward_and_inverse_permutations": [
+        0,
+        1
+      ]
+    },
+    "receiver": {
+      "rows": [
+        251
+      ],
+      "reconstructed_closed_contour": [
+        {
+          "faces": [
+            4077650522,
+            4077650605
+          ],
+          "inner_row": 251,
+          "inner_slot": 2,
+          "outer_row": 248,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            1,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650605,
+            4077650668
+          ],
+          "inner_row": 251,
+          "inner_slot": 1,
+          "outer_row": 250,
+          "outer_slot": 1,
+          "outward_thirds": [
+            null,
+            null,
+            null
+          ],
+          "peer_thirds": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "faces": [
+            4077650668,
+            4077650522
+          ],
+          "inner_row": 251,
+          "inner_slot": 0,
+          "outer_row": 249,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "enclosing_turns": [
+        null,
+        null,
+        null
+      ],
+      "booked_turn_change": null,
+      "booked_change_mod_one": null,
+      "initial_and_settled_stock_thirds": [
+        0,
+        0
+      ],
+      "stock_thirds_from_forward_and_inverse_permutations": [
+        1,
+        0
+      ]
+    },
+    "receiver_plus_one": {
+      "rows": [
+        250,
+        251
+      ],
+      "reconstructed_closed_contour": [
+        {
+          "faces": [
+            4077650522,
+            4077650605
+          ],
+          "inner_row": 251,
+          "inner_slot": 2,
+          "outer_row": 248,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            1,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650605,
+            4077650607
+          ],
+          "inner_row": 250,
+          "inner_slot": 0,
+          "outer_row": 229,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650607,
+            4077650668
+          ],
+          "inner_row": 250,
+          "inner_slot": 2,
+          "outer_row": 253,
+          "outer_slot": 0,
+          "outward_thirds": [
+            3,
+            3,
+            3
+          ],
+          "peer_thirds": [
+            -3,
+            -3,
+            -3
+          ]
+        },
+        {
+          "faces": [
+            4077650668,
+            4077650522
+          ],
+          "inner_row": 251,
+          "inner_slot": 0,
+          "outer_row": 249,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "enclosing_turns": [
+        "1",
+        "4/3",
+        "1"
+      ],
+      "booked_turn_change": "1/3",
+      "booked_change_mod_one": "1/3",
+      "initial_and_settled_stock_thirds": [
+        -3,
+        0
+      ],
+      "stock_thirds_from_forward_and_inverse_permutations": [
+        1,
+        0
+      ]
+    },
+    "receiver_plus_two": {
+      "rows": [
+        250,
+        251,
+        253
+      ],
+      "reconstructed_closed_contour": [
+        {
+          "faces": [
+            4077650522,
+            4077650605
+          ],
+          "inner_row": 251,
+          "inner_slot": 2,
+          "outer_row": 248,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            1,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650605,
+            4077650607
+          ],
+          "inner_row": 250,
+          "inner_slot": 0,
+          "outer_row": 229,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650607,
+            4077650656
+          ],
+          "inner_row": 253,
+          "inner_slot": 2,
+          "outer_row": 245,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650656,
+            4077650668
+          ],
+          "inner_row": 253,
+          "inner_slot": 1,
+          "outer_row": 255,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650668,
+            4077650522
+          ],
+          "inner_row": 251,
+          "inner_slot": 0,
+          "outer_row": 249,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "enclosing_turns": [
+        "0",
+        "1/3",
+        "0"
+      ],
+      "booked_turn_change": "1/3",
+      "booked_change_mod_one": "1/3",
+      "initial_and_settled_stock_thirds": [
+        -3,
+        -3
+      ],
+      "stock_thirds_from_forward_and_inverse_permutations": [
+        -2,
+        -3
+      ]
+    },
+    "both_sides": {
+      "rows": [
+        248,
+        250,
+        251,
+        253
+      ],
+      "reconstructed_closed_contour": [
+        {
+          "faces": [
+            4077649980,
+            4077650605
+          ],
+          "inner_row": 248,
+          "inner_slot": 2,
+          "outer_row": 228,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650605,
+            4077650607
+          ],
+          "inner_row": 250,
+          "inner_slot": 0,
+          "outer_row": 229,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650607,
+            4077650656
+          ],
+          "inner_row": 253,
+          "inner_slot": 2,
+          "outer_row": 245,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650656,
+            4077650668
+          ],
+          "inner_row": 253,
+          "inner_slot": 1,
+          "outer_row": 255,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650668,
+            4077650522
+          ],
+          "inner_row": 251,
+          "inner_slot": 0,
+          "outer_row": 249,
+          "outer_slot": 1,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650522,
+            4077649980
+          ],
+          "inner_row": 248,
+          "inner_slot": 0,
+          "outer_row": 200,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "enclosing_turns": [
+        "0",
+        "0",
+        "0"
+      ],
+      "booked_turn_change": "0",
+      "booked_change_mod_one": "0",
+      "initial_and_settled_stock_thirds": [
+        -2,
+        -2
+      ],
+      "stock_thirds_from_forward_and_inverse_permutations": [
+        -2,
+        -2
+      ]
+    },
+    "bypass": {
+      "rows": [
+        200
+      ],
+      "reconstructed_closed_contour": [
+        {
+          "faces": [
+            4077649980,
+            4077650522
+          ],
+          "inner_row": 200,
+          "inner_slot": 2,
+          "outer_row": 248,
+          "outer_slot": 0,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077650522,
+            4077649982
+          ],
+          "inner_row": 200,
+          "inner_slot": 1,
+          "outer_row": 203,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "faces": [
+            4077649982,
+            4077649980
+          ],
+          "inner_row": 200,
+          "inner_slot": 0,
+          "outer_row": 20,
+          "outer_slot": 2,
+          "outward_thirds": [
+            0,
+            0,
+            0
+          ],
+          "peer_thirds": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "enclosing_turns": [
+        "0",
+        "0",
+        "0"
+      ],
+      "booked_turn_change": "0",
+      "booked_change_mod_one": "0",
+      "initial_and_settled_stock_thirds": [
+        1,
+        1
+      ],
+      "stock_thirds_from_forward_and_inverse_permutations": [
+        1,
+        1
+      ]
+    }
+  },
+  "commissioned_controls": {
+    "source": "Independent matched replicas in the linked LDC rim receipt.",
+    "columns": [
+      "ordinary_sweeps_after_intervention",
+      "receiver_charge_thirds",
+      "source_outward_field_thirds"
+    ],
+    "arms": {
+      "withhold": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "repair": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "exchange": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          2,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  "inference": "The two fully read receiver-side contours gain +1/3 turn at a booked transfer, and the source contour loses 1/3. The single receiver has one unread crossing. The source and bypass already carried a seeded +e/3 stock with zero recorded primary increments. The records establish a differential dual-electric winding. Absolute initial field balance, spontaneous selection of a quark string and the colour representation of this transferred stock remain open. The modulo-one turn is reconstructed from the electrical readings."
+}

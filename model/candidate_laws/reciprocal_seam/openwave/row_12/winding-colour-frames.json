@@ -1,0 +1,154 @@
+{
+  "schema": "oph.ow12.winding-colour-frames.v1",
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "observers": {
+    "home": 48006002,
+    "donor": 48006004,
+    "stationary": 48006007,
+    "booked_mouths_home_donor": [
+      8,
+      10
+    ],
+    "adjacent_mouths_home_stationary": [
+      2,
+      1
+    ]
+  },
+  "colour_frame_register_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "forward_signed_chart": 30,
+  "inverse_signed_chart": 31,
+  "primary_witness": "Raw addresses, depth and booked chart checked in verify_winding_colour_readout.mjs",
+  "arms": {
+    "matched": {
+      "antisymmetric_RG": {
+        "equal_by_basis": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_equal": 0.0,
+        "apparent_odd": 1.0
+      },
+      "symmetric_RG": {
+        "equal_by_basis": [
+          0.0,
+          0.666666666667,
+          0.666666666667,
+          0.666666666667
+        ],
+        "mean_equal": 0.5,
+        "apparent_odd": -0.0
+      },
+      "two_independent_colours": {
+        "equal_by_basis": [
+          0.333333333333,
+          0.333333333333,
+          0.333333333333,
+          0.333333333333
+        ],
+        "mean_equal": 0.333333333333,
+        "apparent_odd": 0.333333333333
+      }
+    },
+    "one_sided_chart_30": {
+      "antisymmetric_RG": {
+        "equal_by_basis": [
+          0.654508497187,
+          0.436338998125,
+          0.359084749531,
+          0.359084749531
+        ],
+        "mean_equal": 0.452254248594,
+        "apparent_odd": 0.095491502813
+      },
+      "symmetric_RG": {
+        "equal_by_basis": [
+          0.654508497187,
+          0.230327668542,
+          0.307581917135,
+          0.307581917135
+        ],
+        "mean_equal": 0.375,
+        "apparent_odd": 0.25
+      },
+      "two_independent_colours": {
+        "equal_by_basis": [
+          0.333333333333,
+          0.333333333333,
+          0.333333333333,
+          0.333333333333
+        ],
+        "mean_equal": 0.333333333333,
+        "apparent_odd": 0.333333333333
+      }
+    },
+    "one_sided_chart_31": {
+      "antisymmetric_RG": {
+        "equal_by_basis": [
+          0.654508497187,
+          0.436338998125,
+          0.359084749531,
+          0.359084749531
+        ],
+        "mean_equal": 0.452254248594,
+        "apparent_odd": 0.095491502813
+      },
+      "symmetric_RG": {
+        "equal_by_basis": [
+          0.654508497187,
+          0.230327668542,
+          0.307581917135,
+          0.307581917135
+        ],
+        "mean_equal": 0.375,
+        "apparent_odd": 0.25
+      },
+      "two_independent_colours": {
+        "equal_by_basis": [
+          0.333333333333,
+          0.333333333333,
+          0.333333333333,
+          0.333333333333
+        ],
+        "mean_equal": 0.333333333333,
+        "apparent_odd": 0.333333333333
+      }
+    },
+    "both_aligned_chart_30": {
+      "antisymmetric_RG": {
+        "equal_by_basis": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_equal": 0.0,
+        "apparent_odd": 1.0
+      },
+      "symmetric_RG": {
+        "equal_by_basis": [
+          0.5,
+          0.12732200375,
+          0.686338998125,
+          0.686338998125
+        ],
+        "mean_equal": 0.5,
+        "apparent_odd": -0.0
+      },
+      "two_independent_colours": {
+        "equal_by_basis": [
+          0.333333333333,
+          0.333333333333,
+          0.333333333333,
+          0.333333333333
+        ],
+        "mean_equal": 0.333333333333,
+        "apparent_odd": 0.333333333333
+      }
+    }
+  },
+  "scope": "These are exact-model probabilities evaluated numerically for ideal bases. The original booked material pointer maps one physical gateway mouth to the other. The original idle electric cohort supplies a full swap and its signed flux. The adjacent spectator shares an enrolled home comparison. The four common colour bases and their joint alignment are a commissioned instrument. The independent-colour mean is unchanged by arbitrary separate local unitaries because the conditional two-stock density is I9/9. Matching that mean alone cannot verify the common frame."
+}

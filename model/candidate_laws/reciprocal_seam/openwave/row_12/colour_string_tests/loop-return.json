@@ -1,0 +1,4468 @@
+{
+  "schema": "oph.rs.closed-colour-return.v1",
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_array_sha256": {
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+    "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "ports.u8": "875401eb7e66e01c1860f7ddba03a4fee3e9e6e16572db42f4bab590355d3afd",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+    "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270"
+  },
+  "neutral_reference_cut_sha256": "7b4ca23d0f8b8244ce49d021c0a852a86fe9aa9bb59cd341fc93be45186815bd",
+  "protocol": {
+    "source": "First complete previously registered neutral-to-colour booking, home 48006002, donor 48006004.",
+    "geometry": "Take both faces adjacent to the booked gateway and the enclosing boundary of the two endpoint stars, grown across abstained boundary edges. Walk each in both senses. Start the incident walks at the booked home mouth and the exterior walk at the earliest boundary owner; within each owner use the lexicographically first shortest internal-port route for the fixed positive face orientation, and reverse that identical route for the other arm.",
+    "reader": "A colour stock entangled with a held conjugate reference reports singlet return. Two independent Ramsey banks read real and imaginary parts of the trace-normalized closed transport relative to the parked original, with identical final ancillary records. A coherent route selector and unmarked pilots are commissioned.",
+    "settings": "Native idle swaps after arrival, locally prepositioned no-delivery tag with idle swaps, positive and negative supplied colour-centre phase, noncentral supplied colour rotation, and deliberate which-way marking.",
+    "active_chart_settings": "In separate banks, replay only registered granted chart words, all geometrically eligible sibling factors, or every uniquely pointed local chart. Outside each declared mask explicitly schedule idle swaps. Match the travel-arm clock by parking the reference clock for the same pulse word durations. Compare source and blank on identical masks.",
+    "seed": 2026120367,
+    "shots_per_independent_bank": 65536,
+    "family_error": 0.01
+  },
+  "local_chart_check": {
+    "register_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+    "signed_chart": 30,
+    "inverse": 31,
+    "fully_recharted_return_equals_common_frame": true,
+    "one_sided_chart_if_applied_as_a_pulse_XY": [
+      -0.333333333333,
+      -0.0
+    ]
+  },
+  "units": "All electric pointers and signed changes in thirds of the electric unit. X and Y are 2P(plus)−1.",
+  "faces": [
+    {
+      "kind": "incident_face",
+      "canonical_injection_edge": [
+        [
+          48006002,
+          8
+        ],
+        [
+          48006004,
+          10
+        ]
+      ],
+      "owner_hops": [
+        {
+          "owner": 48006002,
+          "slot": 1,
+          "mouth": 8,
+          "peer": 48006004,
+          "back": 0,
+          "arrival_mouth": 10,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": 30
+        },
+        {
+          "owner": 48006004,
+          "slot": 1,
+          "mouth": 3,
+          "peer": 48006003,
+          "back": 1,
+          "arrival_mouth": 0,
+          "primary_word": 9,
+          "facing_primary_word": 6,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006003,
+          "slot": 2,
+          "mouth": 2,
+          "peer": 48006006,
+          "back": 0,
+          "arrival_mouth": 1,
+          "primary_word": 6,
+          "facing_primary_word": 9,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006006,
+          "slot": 1,
+          "mouth": 10,
+          "peer": 48006008,
+          "back": 0,
+          "arrival_mouth": 8,
+          "primary_word": 1,
+          "facing_primary_word": 4,
+          "signed_booked_chart_if_measured": 30
+        },
+        {
+          "owner": 48006008,
+          "slot": 1,
+          "mouth": 0,
+          "peer": 48006007,
+          "back": 1,
+          "arrival_mouth": 3,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006007,
+          "slot": 2,
+          "mouth": 1,
+          "peer": 48006002,
+          "back": 0,
+          "arrival_mouth": 2,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        }
+      ],
+      "lifted_ports": [
+        [
+          48006002,
+          8
+        ],
+        [
+          48006004,
+          10
+        ],
+        [
+          48006004,
+          2
+        ],
+        [
+          48006004,
+          3
+        ],
+        [
+          48006003,
+          0
+        ],
+        [
+          48006003,
+          10
+        ],
+        [
+          48006003,
+          2
+        ],
+        [
+          48006006,
+          1
+        ],
+        [
+          48006006,
+          0
+        ],
+        [
+          48006006,
+          10
+        ],
+        [
+          48006008,
+          8
+        ],
+        [
+          48006008,
+          1
+        ],
+        [
+          48006008,
+          0
+        ],
+        [
+          48006007,
+          3
+        ],
+        [
+          48006007,
+          8
+        ],
+        [
+          48006007,
+          1
+        ],
+        [
+          48006002,
+          2
+        ],
+        [
+          48006002,
+          3
+        ]
+      ],
+      "donor_spare": 0,
+      "first_boundary_unavailable": [],
+      "enclosed_face_count": 1,
+      "forward_archived_owner_charges_thirds": [
+        1,
+        0,
+        -3,
+        0,
+        1,
+        1
+      ],
+      "grant_edges": 2
+    },
+    {
+      "kind": "incident_face",
+      "canonical_injection_edge": [
+        [
+          48006002,
+          8
+        ],
+        [
+          48006004,
+          10
+        ]
+      ],
+      "owner_hops": [
+        {
+          "owner": 48006002,
+          "slot": 2,
+          "mouth": 0,
+          "peer": 48006719,
+          "back": 0,
+          "arrival_mouth": 3,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006719,
+          "slot": 1,
+          "mouth": 1,
+          "peer": 48006720,
+          "back": 1,
+          "arrival_mouth": 2,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006720,
+          "slot": 2,
+          "mouth": 8,
+          "peer": 48006717,
+          "back": 1,
+          "arrival_mouth": 10,
+          "primary_word": 1,
+          "facing_primary_word": 4,
+          "signed_booked_chart_if_measured": 31
+        },
+        {
+          "owner": 48006717,
+          "slot": 2,
+          "mouth": 3,
+          "peer": 48006001,
+          "back": 0,
+          "arrival_mouth": 0,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006001,
+          "slot": 1,
+          "mouth": 2,
+          "peer": 48006004,
+          "back": 2,
+          "arrival_mouth": 1,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006004,
+          "slot": 0,
+          "mouth": 10,
+          "peer": 48006002,
+          "back": 1,
+          "arrival_mouth": 8,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": 31
+        }
+      ],
+      "lifted_ports": [
+        [
+          48006002,
+          8
+        ],
+        [
+          48006002,
+          1
+        ],
+        [
+          48006002,
+          0
+        ],
+        [
+          48006719,
+          3
+        ],
+        [
+          48006719,
+          8
+        ],
+        [
+          48006719,
+          1
+        ],
+        [
+          48006720,
+          2
+        ],
+        [
+          48006720,
+          3
+        ],
+        [
+          48006720,
+          8
+        ],
+        [
+          48006717,
+          10
+        ],
+        [
+          48006717,
+          2
+        ],
+        [
+          48006717,
+          3
+        ],
+        [
+          48006001,
+          0
+        ],
+        [
+          48006001,
+          10
+        ],
+        [
+          48006001,
+          2
+        ],
+        [
+          48006004,
+          1
+        ],
+        [
+          48006004,
+          0
+        ],
+        [
+          48006004,
+          10
+        ]
+      ],
+      "donor_spare": 2,
+      "first_boundary_unavailable": [],
+      "enclosed_face_count": 1,
+      "forward_archived_owner_charges_thirds": [
+        1,
+        1,
+        0,
+        -3,
+        -3,
+        0
+      ],
+      "grant_edges": 2
+    },
+    {
+      "kind": "encloses_both",
+      "canonical_injection_edge": [
+        [
+          48005981,
+          2
+        ],
+        [
+          48006025,
+          1
+        ]
+      ],
+      "owner_hops": [
+        {
+          "owner": 48005981,
+          "slot": 0,
+          "mouth": 2,
+          "peer": 48006025,
+          "back": 2,
+          "arrival_mouth": 1,
+          "primary_word": 9,
+          "facing_primary_word": 6,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006025,
+          "slot": 1,
+          "mouth": 3,
+          "peer": 48006028,
+          "back": 2,
+          "arrival_mouth": 0,
+          "primary_word": 10,
+          "facing_primary_word": 10,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006028,
+          "slot": 0,
+          "mouth": 2,
+          "peer": 48006026,
+          "back": 1,
+          "arrival_mouth": 1,
+          "primary_word": 18,
+          "facing_primary_word": 24,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006026,
+          "slot": 0,
+          "mouth": 3,
+          "peer": 48006037,
+          "back": 2,
+          "arrival_mouth": 0,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006037,
+          "slot": 0,
+          "mouth": 2,
+          "peer": 48006031,
+          "back": 2,
+          "arrival_mouth": 1,
+          "primary_word": 9,
+          "facing_primary_word": 6,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006031,
+          "slot": 0,
+          "mouth": 10,
+          "peer": 48005998,
+          "back": 2,
+          "arrival_mouth": 8,
+          "primary_word": 6,
+          "facing_primary_word": 9,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48005998,
+          "slot": 0,
+          "mouth": 0,
+          "peer": 48006006,
+          "back": 2,
+          "arrival_mouth": 3,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006006,
+          "slot": 1,
+          "mouth": 10,
+          "peer": 48006008,
+          "back": 0,
+          "arrival_mouth": 8,
+          "primary_word": 1,
+          "facing_primary_word": 4,
+          "signed_booked_chart_if_measured": 30
+        },
+        {
+          "owner": 48006008,
+          "slot": 1,
+          "mouth": 0,
+          "peer": 48006007,
+          "back": 1,
+          "arrival_mouth": 3,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006007,
+          "slot": 0,
+          "mouth": 10,
+          "peer": 48005995,
+          "back": 2,
+          "arrival_mouth": 8,
+          "primary_word": 1,
+          "facing_primary_word": 4,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48005995,
+          "slot": 0,
+          "mouth": 0,
+          "peer": 48006714,
+          "back": 2,
+          "arrival_mouth": 3,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006714,
+          "slot": 1,
+          "mouth": 10,
+          "peer": 48006716,
+          "back": 0,
+          "arrival_mouth": 8,
+          "primary_word": 9,
+          "facing_primary_word": 6,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006716,
+          "slot": 1,
+          "mouth": 0,
+          "peer": 48006715,
+          "back": 1,
+          "arrival_mouth": 3,
+          "primary_word": 6,
+          "facing_primary_word": 9,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006715,
+          "slot": 2,
+          "mouth": 1,
+          "peer": 48006727,
+          "back": 0,
+          "arrival_mouth": 2,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006727,
+          "slot": 1,
+          "mouth": 8,
+          "peer": 48006728,
+          "back": 1,
+          "arrival_mouth": 10,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006728,
+          "slot": 0,
+          "mouth": 1,
+          "peer": 48006726,
+          "back": 1,
+          "arrival_mouth": 2,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": 31
+        },
+        {
+          "owner": 48006726,
+          "slot": 2,
+          "mouth": 8,
+          "peer": 48006718,
+          "back": 0,
+          "arrival_mouth": 10,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006718,
+          "slot": 1,
+          "mouth": 3,
+          "peer": 48006720,
+          "back": 0,
+          "arrival_mouth": 0,
+          "primary_word": 5,
+          "facing_primary_word": 5,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006720,
+          "slot": 2,
+          "mouth": 8,
+          "peer": 48006717,
+          "back": 1,
+          "arrival_mouth": 10,
+          "primary_word": 1,
+          "facing_primary_word": 4,
+          "signed_booked_chart_if_measured": 31
+        },
+        {
+          "owner": 48006717,
+          "slot": 0,
+          "mouth": 1,
+          "peer": 48006737,
+          "back": 2,
+          "arrival_mouth": 2,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006737,
+          "slot": 0,
+          "mouth": 8,
+          "peer": 48006689,
+          "back": 2,
+          "arrival_mouth": 10,
+          "primary_word": 1,
+          "facing_primary_word": 4,
+          "signed_booked_chart_if_measured": null
+        },
+        {
+          "owner": 48006689,
+          "slot": 0,
+          "mouth": 3,
+          "peer": 48005981,
+          "back": 2,
+          "arrival_mouth": 0,
+          "primary_word": 4,
+          "facing_primary_word": 1,
+          "signed_booked_chart_if_measured": null
+        }
+      ],
+      "lifted_ports": [
+        [
+          48005981,
+          2
+        ],
+        [
+          48006025,
+          1
+        ],
+        [
+          48006025,
+          8
+        ],
+        [
+          48006025,
+          3
+        ],
+        [
+          48006028,
+          0
+        ],
+        [
+          48006028,
+          10
+        ],
+        [
+          48006028,
+          2
+        ],
+        [
+          48006026,
+          1
+        ],
+        [
+          48006026,
+          8
+        ],
+        [
+          48006026,
+          3
+        ],
+        [
+          48006037,
+          0
+        ],
+        [
+          48006037,
+          10
+        ],
+        [
+          48006037,
+          2
+        ],
+        [
+          48006031,
+          1
+        ],
+        [
+          48006031,
+          0
+        ],
+        [
+          48006031,
+          10
+        ],
+        [
+          48005998,
+          8
+        ],
+        [
+          48005998,
+          1
+        ],
+        [
+          48005998,
+          0
+        ],
+        [
+          48006006,
+          3
+        ],
+        [
+          48006006,
+          2
+        ],
+        [
+          48006006,
+          10
+        ],
+        [
+          48006008,
+          8
+        ],
+        [
+          48006008,
+          1
+        ],
+        [
+          48006008,
+          0
+        ],
+        [
+          48006007,
+          3
+        ],
+        [
+          48006007,
+          2
+        ],
+        [
+          48006007,
+          10
+        ],
+        [
+          48005995,
+          8
+        ],
+        [
+          48005995,
+          1
+        ],
+        [
+          48005995,
+          0
+        ],
+        [
+          48006714,
+          3
+        ],
+        [
+          48006714,
+          2
+        ],
+        [
+          48006714,
+          10
+        ],
+        [
+          48006716,
+          8
+        ],
+        [
+          48006716,
+          1
+        ],
+        [
+          48006716,
+          0
+        ],
+        [
+          48006715,
+          3
+        ],
+        [
+          48006715,
+          8
+        ],
+        [
+          48006715,
+          1
+        ],
+        [
+          48006727,
+          2
+        ],
+        [
+          48006727,
+          3
+        ],
+        [
+          48006727,
+          8
+        ],
+        [
+          48006728,
+          10
+        ],
+        [
+          48006728,
+          0
+        ],
+        [
+          48006728,
+          1
+        ],
+        [
+          48006726,
+          2
+        ],
+        [
+          48006726,
+          3
+        ],
+        [
+          48006726,
+          8
+        ],
+        [
+          48006718,
+          10
+        ],
+        [
+          48006718,
+          2
+        ],
+        [
+          48006718,
+          3
+        ],
+        [
+          48006720,
+          0
+        ],
+        [
+          48006720,
+          1
+        ],
+        [
+          48006720,
+          8
+        ],
+        [
+          48006717,
+          10
+        ],
+        [
+          48006717,
+          0
+        ],
+        [
+          48006717,
+          1
+        ],
+        [
+          48006737,
+          2
+        ],
+        [
+          48006737,
+          3
+        ],
+        [
+          48006737,
+          8
+        ],
+        [
+          48006689,
+          10
+        ],
+        [
+          48006689,
+          2
+        ],
+        [
+          48006689,
+          3
+        ],
+        [
+          48005981,
+          0
+        ],
+        [
+          48005981,
+          10
+        ]
+      ],
+      "donor_spare": null,
+      "first_boundary_unavailable": [
+        [
+          48006001,
+          2
+        ],
+        [
+          48006026,
+          2
+        ],
+        [
+          48006714,
+          0
+        ],
+        [
+          48006725,
+          0
+        ]
+      ],
+      "enclosed_face_count": 8,
+      "forward_archived_owner_charges_thirds": [
+        1,
+        -3,
+        0,
+        -3,
+        1,
+        -3,
+        -3,
+        0,
+        1,
+        1,
+        0,
+        0,
+        -3,
+        1,
+        1,
+        -3,
+        1,
+        1,
+        0,
+        -3,
+        -3,
+        0
+      ],
+      "grant_edges": 3
+    }
+  ],
+  "samples": [
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32930,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.004943847656
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16404,
+        61076,
+        65536
+      ],
+      "measured_XY": [
+        -0.499389648438,
+        0.863891601562
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16496,
+        4469,
+        65536
+      ],
+      "measured_XY": [
+        -0.49658203125,
+        -0.863616943359
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43512,
+        32925,
+        7199
+      ],
+      "measured_XY": [
+        0.327880859375,
+        0.004791259766
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32752,
+        32874,
+        65536
+      ],
+      "measured_XY": [
+        -0.00048828125,
+        0.003234863281
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        33079,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.009490966797
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16267,
+        61165,
+        65536
+      ],
+      "measured_XY": [
+        -0.503570556641,
+        0.866607666016
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16377,
+        4428,
+        65536
+      ],
+      "measured_XY": [
+        -0.500213623047,
+        -0.864868164062
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43745,
+        32706,
+        7356
+      ],
+      "measured_XY": [
+        0.334991455078,
+        -0.001892089844
+      ]
+    },
+    {
+      "face": 0,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32893,
+        32623,
+        65536
+      ],
+      "measured_XY": [
+        0.003814697266,
+        -0.004425048828
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32974,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.006286621094
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16263,
+        4359,
+        65536
+      ],
+      "measured_XY": [
+        -0.503692626953,
+        -0.866973876953
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16447,
+        61115,
+        65536
+      ],
+      "measured_XY": [
+        -0.498077392578,
+        0.865081787109
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        -1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43649,
+        32732,
+        7245
+      ],
+      "measured_XY": [
+        0.332061767578,
+        -0.001098632812
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32597,
+        32594,
+        65536
+      ],
+      "measured_XY": [
+        -0.005218505859,
+        -0.005310058594
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32895,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.003875732422
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16317,
+        4460,
+        65536
+      ],
+      "measured_XY": [
+        -0.502044677734,
+        -0.863891601562
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16546,
+        61070,
+        65536
+      ],
+      "measured_XY": [
+        -0.495056152344,
+        0.863708496094
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        -1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43815,
+        32718,
+        7279
+      ],
+      "measured_XY": [
+        0.337127685547,
+        -0.001525878906
+      ]
+    },
+    {
+      "face": 0,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32918,
+        32907,
+        65536
+      ],
+      "measured_XY": [
+        0.004577636719,
+        0.004241943359
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32795,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.000823974609
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16230,
+        4325,
+        65536
+      ],
+      "measured_XY": [
+        -0.504699707031,
+        -0.868011474609
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16449,
+        61227,
+        65536
+      ],
+      "measured_XY": [
+        -0.498016357422,
+        0.868499755859
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        -1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43654,
+        32852,
+        7240
+      ],
+      "measured_XY": [
+        0.332214355469,
+        0.002563476562
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32988,
+        32694,
+        65536
+      ],
+      "measured_XY": [
+        0.006713867188,
+        -0.002258300781
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32903,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.004119873047
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16480,
+        4383,
+        65536
+      ],
+      "measured_XY": [
+        -0.4970703125,
+        -0.866241455078
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16344,
+        61147,
+        65536
+      ],
+      "measured_XY": [
+        -0.501220703125,
+        0.866058349609
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        -1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43623,
+        32894,
+        7227
+      ],
+      "measured_XY": [
+        0.331268310547,
+        0.003845214844
+      ]
+    },
+    {
+      "face": 1,
+      "direction": 1,
+      "along_canonical_injection_edge": false,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32703,
+        32620,
+        65536
+      ],
+      "measured_XY": [
+        -0.001983642578,
+        -0.004516601562
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32588,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        -0.005493164062
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16406,
+        61083,
+        65536
+      ],
+      "measured_XY": [
+        -0.499328613281,
+        0.864105224609
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16199,
+        4398,
+        65536
+      ],
+      "measured_XY": [
+        -0.505645751953,
+        -0.865783691406
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43693,
+        32620,
+        7314
+      ],
+      "measured_XY": [
+        0.333404541016,
+        -0.004516601562
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32612,
+        32812,
+        65536
+      ],
+      "measured_XY": [
+        -0.004760742188,
+        0.001342773438
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32723,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        -0.001373291016
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16237,
+        61139,
+        65536
+      ],
+      "measured_XY": [
+        -0.504486083984,
+        0.865814208984
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16217,
+        4420,
+        65536
+      ],
+      "measured_XY": [
+        -0.505096435547,
+        -0.865112304688
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43645,
+        32952,
+        7184
+      ],
+      "measured_XY": [
+        0.331939697266,
+        0.005615234375
+      ]
+    },
+    {
+      "face": 1,
+      "direction": -1,
+      "along_canonical_injection_edge": true,
+      "preparation": "prepositioned_zero_transfer",
+      "exterior_opening_winding_thirds": 0,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32891,
+        32696,
+        65536
+      ],
+      "measured_XY": [
+        0.003753662109,
+        -0.002197265625
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32887,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.003631591797
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16136,
+        61220,
+        65536
+      ],
+      "measured_XY": [
+        -0.507568359375,
+        0.868286132812
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16358,
+        4377,
+        65536
+      ],
+      "measured_XY": [
+        -0.500793457031,
+        -0.866424560547
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43771,
+        32520,
+        7379
+      ],
+      "measured_XY": [
+        0.335784912109,
+        -0.007568359375
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32673,
+        32913,
+        65536
+      ],
+      "measured_XY": [
+        -0.002899169922,
+        0.004425048828
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32741,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        -0.000823974609
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16334,
+        61095,
+        65536
+      ],
+      "measured_XY": [
+        -0.501525878906,
+        0.864471435547
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16336,
+        4333,
+        65536
+      ],
+      "measured_XY": [
+        -0.50146484375,
+        -0.867767333984
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43838,
+        32611,
+        7425
+      ],
+      "measured_XY": [
+        0.337829589844,
+        -0.004791259766
+      ]
+    },
+    {
+      "face": 2,
+      "direction": 1,
+      "along_canonical_injection_edge": true,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        33219,
+        32845,
+        65536
+      ],
+      "measured_XY": [
+        0.013763427734,
+        0.002349853516
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32854,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.002624511719
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16305,
+        4277,
+        65536
+      ],
+      "measured_XY": [
+        -0.502410888672,
+        -0.869476318359
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16358,
+        61109,
+        65536
+      ],
+      "measured_XY": [
+        -0.500793457031,
+        0.864898681641
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        -1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43661,
+        32724,
+        7322
+      ],
+      "measured_XY": [
+        0.332427978516,
+        -0.001342773438
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "native_transfer",
+      "exterior_opening_winding_thirds": 1,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32677,
+        32970,
+        65536
+      ],
+      "measured_XY": [
+        -0.002777099609,
+        0.006164550781
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "idle",
+      "predicted_XY": [
+        1.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        65536,
+        32871,
+        65536
+      ],
+      "measured_XY": [
+        1.0,
+        0.003143310547
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_plus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        -0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16388,
+        4481,
+        65536
+      ],
+      "measured_XY": [
+        -0.499877929688,
+        -0.863250732422
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_minus_centre",
+      "predicted_XY": [
+        -0.499999999826,
+        0.866025403484
+      ],
+      "predicted_singlet_probability": 0.999999999306,
+      "plus_clicks_XY_and_singlet": [
+        16223,
+        61167,
+        65536
+      ],
+      "measured_XY": [
+        -0.504913330078,
+        0.866668701172
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "imposed_noncentral",
+      "predicted_XY": [
+        0.333334325308,
+        -1.9108e-07
+      ],
+      "predicted_singlet_probability": 0.111111772428,
+      "plus_clicks_XY_and_singlet": [
+        43778,
+        32895,
+        7400
+      ],
+      "measured_XY": [
+        0.335998535156,
+        0.003875732422
+      ]
+    },
+    {
+      "face": 2,
+      "direction": -1,
+      "along_canonical_injection_edge": false,
+      "preparation": "source_withheld",
+      "exterior_opening_winding_thirds": 0,
+      "control": "which_way_marked",
+      "predicted_XY": [
+        0.0,
+        0.0
+      ],
+      "predicted_singlet_probability": 1.0,
+      "plus_clicks_XY_and_singlet": [
+        32782,
+        32931,
+        65536
+      ],
+      "measured_XY": [
+        0.000427246094,
+        0.004974365234
+      ]
+    }
+  ],
+  "active_chart_transport": {
+    "circuits": [
+      {
+        "hop_frames": [
+          {
+            "owners": [
+              48006002,
+              48006004
+            ],
+            "mouth_triples": [
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              8,
+              10
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": 30
+          },
+          {
+            "owners": [
+              48006004,
+              48006003
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                8,
+                0,
+                2
+              ]
+            ],
+            "selected_mouths": [
+              3,
+              0
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006003,
+              48006006
+            ],
+            "mouth_triples": [
+              [
+                8,
+                0,
+                2
+              ],
+              [
+                1,
+                10,
+                3
+              ]
+            ],
+            "selected_mouths": [
+              2,
+              1
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006006,
+              48006008
+            ],
+            "mouth_triples": [
+              [
+                1,
+                10,
+                3
+              ],
+              [
+                8,
+                0,
+                2
+              ]
+            ],
+            "selected_mouths": [
+              10,
+              8
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": 30
+          },
+          {
+            "owners": [
+              48006008,
+              48006007
+            ],
+            "mouth_triples": [
+              [
+                8,
+                0,
+                2
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              0,
+              3
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006007,
+              48006002
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                2,
+                8,
+                0
+              ]
+            ],
+            "selected_mouths": [
+              1,
+              2
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          }
+        ],
+        "controls": [
+          {
+            "setting": "deposited_grants",
+            "canonical_signed_words_or_commissioned_idle": [
+              30,
+              null,
+              null,
+              30,
+              null,
+              null
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32667,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.003082275391
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32830,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.001892089844
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.004974365235
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32720,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.00146484375
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32795,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.000823974609
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.002288818359
+                ]
+              }
+            ]
+          },
+          {
+            "setting": "sibling_geometry",
+            "canonical_signed_words_or_commissioned_idle": [
+              30,
+              31,
+              null,
+              30,
+              31,
+              null
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32815,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.001434326172
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32789,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.000640869141
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.000793457031
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32871,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.003143310547
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32533,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.007171630859
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.010314941406
+                ]
+              }
+            ]
+          },
+          {
+            "setting": "direct_pointed_geometry",
+            "canonical_signed_words_or_commissioned_idle": [
+              30,
+              31,
+              30,
+              30,
+              31,
+              31
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32689,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.002410888672
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32833,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.001983642578
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.00439453125
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32876,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.003295898438
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32535,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.007110595703
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.010406494141
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hop_frames": [
+          {
+            "owners": [
+              48006002,
+              48006719
+            ],
+            "mouth_triples": [
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                3,
+                1,
+                10
+              ]
+            ],
+            "selected_mouths": [
+              0,
+              3
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006719,
+              48006720
+            ],
+            "mouth_triples": [
+              [
+                3,
+                1,
+                10
+              ],
+              [
+                0,
+                2,
+                8
+              ]
+            ],
+            "selected_mouths": [
+              1,
+              2
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006720,
+              48006717
+            ],
+            "mouth_triples": [
+              [
+                0,
+                2,
+                8
+              ],
+              [
+                1,
+                10,
+                3
+              ]
+            ],
+            "selected_mouths": [
+              8,
+              10
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              true,
+              true
+            ],
+            "booked_signed_word": 31
+          },
+          {
+            "owners": [
+              48006717,
+              48006001
+            ],
+            "mouth_triples": [
+              [
+                1,
+                10,
+                3
+              ],
+              [
+                0,
+                2,
+                8
+              ]
+            ],
+            "selected_mouths": [
+              3,
+              0
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006001,
+              48006004
+            ],
+            "mouth_triples": [
+              [
+                0,
+                2,
+                8
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              2,
+              1
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006004,
+              48006002
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                2,
+                8,
+                0
+              ]
+            ],
+            "selected_mouths": [
+              10,
+              8
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": 31
+          }
+        ],
+        "controls": [
+          {
+            "setting": "deposited_grants",
+            "canonical_signed_words_or_commissioned_idle": [
+              null,
+              null,
+              31,
+              null,
+              null,
+              31
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32812,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.001342773438
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32660,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.003295898438
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.004638671876
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32891,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.003753662109
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32827,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.001800537109
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.001953125
+                ]
+              }
+            ]
+          },
+          {
+            "setting": "sibling_geometry",
+            "canonical_signed_words_or_commissioned_idle": [
+              null,
+              30,
+              31,
+              null,
+              30,
+              31
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32709,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.001800537109
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32933,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.005035400391
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.0068359375
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32705,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.001922607422
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32844,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.002319335938
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.00424194336
+                ]
+              }
+            ]
+          },
+          {
+            "setting": "direct_pointed_geometry",
+            "canonical_signed_words_or_commissioned_idle": [
+              30,
+              30,
+              31,
+              31,
+              30,
+              31
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32824,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.001708984375
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32642,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.003845214844
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.005554199219
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32759,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.000274658203
+                    ]
+                  },
+                  {
+                    "preparation": "prepositioned_zero_transfer",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32607,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.004913330078
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.004638671875
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hop_frames": [
+          {
+            "owners": [
+              48005981,
+              48006025
+            ],
+            "mouth_triples": [
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              2,
+              1
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006025,
+              48006028
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                2,
+                8,
+                0
+              ]
+            ],
+            "selected_mouths": [
+              3,
+              0
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006028,
+              48006026
+            ],
+            "mouth_triples": [
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                3,
+                1,
+                10
+              ]
+            ],
+            "selected_mouths": [
+              2,
+              1
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006026,
+              48006037
+            ],
+            "mouth_triples": [
+              [
+                3,
+                1,
+                10
+              ],
+              [
+                2,
+                8,
+                0
+              ]
+            ],
+            "selected_mouths": [
+              3,
+              0
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006037,
+              48006031
+            ],
+            "mouth_triples": [
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              2,
+              1
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006031,
+              48005998
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                0,
+                2,
+                8
+              ]
+            ],
+            "selected_mouths": [
+              10,
+              8
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48005998,
+              48006006
+            ],
+            "mouth_triples": [
+              [
+                0,
+                2,
+                8
+              ],
+              [
+                1,
+                10,
+                3
+              ]
+            ],
+            "selected_mouths": [
+              0,
+              3
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006006,
+              48006008
+            ],
+            "mouth_triples": [
+              [
+                1,
+                10,
+                3
+              ],
+              [
+                8,
+                0,
+                2
+              ]
+            ],
+            "selected_mouths": [
+              10,
+              8
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": 30
+          },
+          {
+            "owners": [
+              48006008,
+              48006007
+            ],
+            "mouth_triples": [
+              [
+                8,
+                0,
+                2
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              0,
+              3
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006007,
+              48005995
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                0,
+                2,
+                8
+              ]
+            ],
+            "selected_mouths": [
+              10,
+              8
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48005995,
+              48006714
+            ],
+            "mouth_triples": [
+              [
+                0,
+                2,
+                8
+              ],
+              [
+                1,
+                10,
+                3
+              ]
+            ],
+            "selected_mouths": [
+              0,
+              3
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006714,
+              48006716
+            ],
+            "mouth_triples": [
+              [
+                1,
+                10,
+                3
+              ],
+              [
+                8,
+                0,
+                2
+              ]
+            ],
+            "selected_mouths": [
+              10,
+              8
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006716,
+              48006715
+            ],
+            "mouth_triples": [
+              [
+                8,
+                0,
+                2
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              0,
+              3
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006715,
+              48006727
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                2,
+                8,
+                0
+              ]
+            ],
+            "selected_mouths": [
+              1,
+              2
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006727,
+              48006728
+            ],
+            "mouth_triples": [
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                1,
+                10,
+                3
+              ]
+            ],
+            "selected_mouths": [
+              8,
+              10
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006728,
+              48006726
+            ],
+            "mouth_triples": [
+              [
+                1,
+                10,
+                3
+              ],
+              [
+                0,
+                2,
+                8
+              ]
+            ],
+            "selected_mouths": [
+              1,
+              2
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              true
+            ],
+            "booked_signed_word": 31
+          },
+          {
+            "owners": [
+              48006726,
+              48006718
+            ],
+            "mouth_triples": [
+              [
+                0,
+                2,
+                8
+              ],
+              [
+                10,
+                3,
+                1
+              ]
+            ],
+            "selected_mouths": [
+              8,
+              10
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006718,
+              48006720
+            ],
+            "mouth_triples": [
+              [
+                10,
+                3,
+                1
+              ],
+              [
+                0,
+                2,
+                8
+              ]
+            ],
+            "selected_mouths": [
+              3,
+              0
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              true,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006720,
+              48006717
+            ],
+            "mouth_triples": [
+              [
+                0,
+                2,
+                8
+              ],
+              [
+                1,
+                10,
+                3
+              ]
+            ],
+            "selected_mouths": [
+              8,
+              10
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              true,
+              true
+            ],
+            "booked_signed_word": 31
+          },
+          {
+            "owners": [
+              48006717,
+              48006737
+            ],
+            "mouth_triples": [
+              [
+                1,
+                10,
+                3
+              ],
+              [
+                8,
+                0,
+                2
+              ]
+            ],
+            "selected_mouths": [
+              1,
+              2
+            ],
+            "pointed_signed_word": 30,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006737,
+              48006689
+            ],
+            "mouth_triples": [
+              [
+                8,
+                0,
+                2
+              ],
+              [
+                3,
+                1,
+                10
+              ]
+            ],
+            "selected_mouths": [
+              8,
+              10
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          },
+          {
+            "owners": [
+              48006689,
+              48005981
+            ],
+            "mouth_triples": [
+              [
+                3,
+                1,
+                10
+              ],
+              [
+                2,
+                8,
+                0
+              ]
+            ],
+            "selected_mouths": [
+              3,
+              0
+            ],
+            "pointed_signed_word": 31,
+            "sibling_source_directions": [
+              false,
+              false
+            ],
+            "booked_signed_word": null
+          }
+        ],
+        "controls": [
+          {
+            "setting": "deposited_grants",
+            "canonical_signed_words_or_commissioned_idle": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              30,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              31,
+              null,
+              null,
+              31,
+              null,
+              null,
+              null
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      -0.333333333333,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 0.111111111111,
+                    "plus_clicks_XY_and_singlet": [
+                      21925,
+                      33001,
+                      7278
+                    ],
+                    "measured_XY": [
+                      -0.330902099609,
+                      0.007110595703
+                    ]
+                  },
+                  {
+                    "preparation": "source_withheld",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      -0.333333333333,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 0.111111111111,
+                    "plus_clicks_XY_and_singlet": [
+                      21749,
+                      32979,
+                      7501
+                    ],
+                    "measured_XY": [
+                      -0.336273193359,
+                      0.006439208984
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.00537109375,
+                  0.000671386719
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      -0.333333333333,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 0.111111111111,
+                    "plus_clicks_XY_and_singlet": [
+                      21987,
+                      32624,
+                      7219
+                    ],
+                    "measured_XY": [
+                      -0.329010009766,
+                      -0.00439453125
+                    ]
+                  },
+                  {
+                    "preparation": "source_withheld",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      -0.333333333333,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 0.111111111111,
+                    "plus_clicks_XY_and_singlet": [
+                      21867,
+                      32764,
+                      7348
+                    ],
+                    "measured_XY": [
+                      -0.332672119141,
+                      -0.000122070312
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.003662109375,
+                  -0.004272460938
+                ]
+              }
+            ]
+          },
+          {
+            "setting": "sibling_geometry",
+            "canonical_signed_words_or_commissioned_idle": [
+              null,
+              30,
+              31,
+              null,
+              null,
+              null,
+              null,
+              30,
+              31,
+              null,
+              null,
+              30,
+              31,
+              null,
+              30,
+              31,
+              null,
+              30,
+              31,
+              null,
+              null,
+              null
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32697,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.002166748047
+                    ]
+                  },
+                  {
+                    "preparation": "source_withheld",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32912,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.00439453125
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.006561279297
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32858,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.002746582031
+                    ]
+                  },
+                  {
+                    "preparation": "source_withheld",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      -0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32766,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -6.1035156e-05
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.002807617187
+                ]
+              }
+            ]
+          },
+          {
+            "setting": "direct_pointed_geometry",
+            "canonical_signed_words_or_commissioned_idle": [
+              30,
+              30,
+              31,
+              30,
+              31,
+              31,
+              30,
+              30,
+              31,
+              31,
+              30,
+              30,
+              31,
+              30,
+              30,
+              31,
+              31,
+              30,
+              31,
+              30,
+              31,
+              31
+            ],
+            "directions": [
+              {
+                "sense": 1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32677,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.002777099609
+                    ]
+                  },
+                  {
+                    "preparation": "source_withheld",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32655,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      -0.003448486328
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  0.000671386719
+                ]
+              },
+              {
+                "sense": -1,
+                "samples": [
+                  {
+                    "preparation": "native_transfer",
+                    "opening_winding_thirds": 1,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32782,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.000427246094
+                    ]
+                  },
+                  {
+                    "preparation": "source_withheld",
+                    "opening_winding_thirds": 0,
+                    "predicted_XY": [
+                      1.0,
+                      0.0
+                    ],
+                    "predicted_singlet_probability": 1.0,
+                    "plus_clicks_XY_and_singlet": [
+                      65536,
+                      32871,
+                      65536
+                    ],
+                    "measured_XY": [
+                      1.0,
+                      0.003143310547
+                    ]
+                  }
+                ],
+                "source_minus_blank_XY": [
+                  0.0,
+                  0.0
+                ],
+                "measured_source_minus_blank_XY": [
+                  0.0,
+                  -0.002716064453
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "plans": [
+      "deposited_grants",
+      "sibling_geometry",
+      "direct_pointed_geometry"
+    ],
+    "seed": 2026120368,
+    "simultaneous_sampling_radius_probability": 0.0087260976,
+    "simultaneous_sampling_radius_XY": 0.0174521953,
+    "simultaneous_sampling_radius_difference_XY": 0.0349043905,
+    "attenuated_ring_controls": {
+      "seed": 2026120369,
+      "settings": [
+        {
+          "sense": 1,
+          "imposed_centre_sign": 0,
+          "predicted_XY": [
+            -0.333333333333,
+            0.0
+          ],
+          "predicted_singlet_probability": 0.111111111111,
+          "plus_clicks_XY_and_singlet": [
+            21921,
+            32704,
+            7240
+          ],
+          "measured_XY": [
+            -0.331024169922,
+            -0.001953125
+          ]
+        },
+        {
+          "sense": 1,
+          "imposed_centre_sign": 1,
+          "predicted_XY": [
+            0.166663864106,
+            -0.288676752367
+          ],
+          "predicted_singlet_probability": 0.111111110956,
+          "plus_clicks_XY_and_singlet": [
+            38430,
+            23275,
+            7324
+          ],
+          "measured_XY": [
+            0.172790527344,
+            -0.289703369141
+          ]
+        },
+        {
+          "sense": 1,
+          "imposed_centre_sign": -1,
+          "predicted_XY": [
+            0.166663864106,
+            0.288676752367
+          ],
+          "predicted_singlet_probability": 0.111111110956,
+          "plus_clicks_XY_and_singlet": [
+            38405,
+            42206,
+            7172
+          ],
+          "measured_XY": [
+            0.172027587891,
+            0.288024902344
+          ]
+        },
+        {
+          "sense": -1,
+          "imposed_centre_sign": 0,
+          "predicted_XY": [
+            -0.333333333333,
+            -0.0
+          ],
+          "predicted_singlet_probability": 0.111111111111,
+          "plus_clicks_XY_and_singlet": [
+            21976,
+            32607,
+            7092
+          ],
+          "measured_XY": [
+            -0.329345703125,
+            -0.004913330078
+          ]
+        },
+        {
+          "sense": -1,
+          "imposed_centre_sign": 1,
+          "predicted_XY": [
+            0.166663864106,
+            0.288676752367
+          ],
+          "predicted_singlet_probability": 0.111111110956,
+          "plus_clicks_XY_and_singlet": [
+            38207,
+            42261,
+            7363
+          ],
+          "measured_XY": [
+            0.165985107422,
+            0.289703369141
+          ]
+        },
+        {
+          "sense": -1,
+          "imposed_centre_sign": -1,
+          "predicted_XY": [
+            0.166663864106,
+            -0.288676752367
+          ],
+          "predicted_singlet_probability": 0.111111110956,
+          "plus_clicks_XY_and_singlet": [
+            38188,
+            23122,
+            7194
+          ],
+          "measured_XY": [
+            0.165405273438,
+            -0.294372558594
+          ]
+        }
+      ],
+      "simultaneous_sampling_radius_XY": 0.0158081928
+    },
+    "scope": "The signed sibling chart pulse changes the raw material tag. An unexposed local frame relabeling cancels on a closed path. The production source delivered no complete active loop. The third plan directly reselects the unique local pointed chart at each boundary, including cross-parent edges. Local reselection is an explicitly supplied operation and gives no unobserved coarse inherited chart or historical booking. Pulse schedules, pilot occupations and elapsed clocks agree across source/blank replicas. The coherent route/park banks require equal final apparatus records."
+  },
+  "collider_calibrations": {
+    "centre": {
+      "angles": [
+        2.0943951023931953,
+        2.0943951023931953,
+        -4.1887902047863905
+      ],
+      "half_step_weights": [
+        3.0652006217559293,
+        -2.617993877991492,
+        -2.617993877991494,
+        3.065200621755926,
+        -2.6179938779914953,
+        -0.4472067437644346,
+        -0.4472067437644338,
+        -2.6179938779914953,
+        3.0652006217559262,
+        -0.44720674376443215,
+        -0.4472067437644325,
+        3.0652006217559267
+      ],
+      "symmetric_steps": 256,
+      "operator_error_bound": 3.5780754e-05
+    },
+    "noncentral": {
+      "angles": [
+        1.5707963267948966,
+        -1.5707963267948966,
+        0
+      ],
+      "half_step_weights": [
+        0.5426967835567651,
+        0.8781018413800897,
+        0.8781018413800908,
+        0.5426967835567647,
+        0.8781018413800904,
+        -1.4207986249368543,
+        -1.4207986249368547,
+        0.8781018413800916,
+        0.5426967835567645,
+        -1.4207986249368563,
+        -1.4207986249368558,
+        0.542696783556764
+      ],
+      "symmetric_steps": 256,
+      "operator_error_bound": 4.178561e-06
+    }
+  },
+  "simultaneous_sampling_radius_probability": 0.0089466234,
+  "simultaneous_sampling_radius_XY": 0.0178932468,
+  "scope": [
+    "The outer circuit encloses both endpoint stars, avoids both endpoints and uses separate pure pilots. Moving the outside probe leaves the interior stocks and source winding intact. A centre-insensitive net result may also arise from enclosing opposite centre fluxes. This geometry cannot resolve a single signed end.",
+    "The two incident material circuits run along enrolled native face edges beside the transferred gateway. The closed electric contour runs on the dual graph and crosses the gateway. An owner-material walk cannot separate adjacent endpoints while avoiding both. These probe circuits do not implement colour transport on that dual contour.",
+    "Both ring senses and internal shortest paths are commissioned in separate replicas. The deposited run booked isolated sibling pairs and did not carry a coherent tag around either complete circuit. The original landing and reciprocal winding are archival; subsequent port occupations and interference counts are simulated on matched preparations.",
+    "Stock transfers within the twelve-port cells and across external gateways use the registered idle full swap. A booked terminal raw chart and an idle electric exchange are different acquired instruments. No signed chart word was invented for ordinary primary edges.",
+    "In the balanced-pilot interferometer the delivered tag is the original donor's conditional colour on this replica, entangled with a held conjugate reference. Other route pilots are identical pure red, with no independent colour reference or origin label available to a detector. The neutral at the donor mouth is swapped to an off-route spare before splitting the two arms. That internal stow changes no exterior pointer. Added pilots change the original total port inventory; the source measurement in this apparatus is the same signed perimeter *change*, not a new archival absolute charge.",
+    "The coherent control performs the scheduled swaps in one branch and parks in the other; clocks and booking schedule are common and no irreversible gate-use pointer identifies the active branch. Independent sharp checks of individual hops are made on other copies. A distinguishing record destroys the phase quadratures; singlet return alone cannot distinguish any uniform centre phase.",
+    "In the original sharp forward branch the donor was neutral. On a material traversal through that resident stock the difference in electric writes alone would mark the moving branch. The archive contains neither this tour nor phase quadratures. The prepositioned comparison supplies the same tag at the dock and a different opening custody; it is a zero-transfer comparison at matching post-stow occupations.",
+    "A null constrains the registered idle material-swap channel on these fixed geometries. It does not constrain a different colour operator, unmeasured dual transport or collective histories beyond this aperture."
+  ]
+}

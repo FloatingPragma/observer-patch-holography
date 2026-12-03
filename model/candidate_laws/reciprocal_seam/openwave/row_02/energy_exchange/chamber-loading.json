@@ -1,0 +1,1773 @@
+{
+  "untreated_birth_and_vacancy_spectrum": {
+    "preparations": {
+      "source": {
+        "release": "20261203-electric-seams-v1",
+        "run": "level202-r3000",
+        "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+        "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+        "native_ports_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+        "source_partner": [
+          1597149965,
+          1597149967
+        ],
+        "archive_rows": [
+          11082974,
+          11082976
+        ],
+        "formation_slots": [
+          1,
+          0
+        ],
+        "formation_mouths": [
+          10,
+          8
+        ],
+        "formation_coin": 0,
+        "conditional_lower_weight_given_coin": "1/2",
+        "weight_of_coin_and_herald_per_strict_birth": "1/4",
+        "enclosed_charge_thirds": [
+          -3,
+          0
+        ]
+      },
+      "blank_owner": 1597149962,
+      "blank_start_end_load": [
+        0,
+        0
+      ],
+      "second_source_partner": [
+        1597173462,
+        1597173463
+      ],
+      "second_formation_rank": 10,
+      "second_mouths": [
+        8,
+        10
+      ],
+      "two_source_graph_distance_in_enrolled_camera": 51
+    },
+    "seed": 2026120381,
+    "trials_per_bank_conditional_on_sharp_input": 524288,
+    "single_line_probability_halfwidth_99pc_simultaneous": 0.00300318,
+    "scope": "Independent simulated seam surveys and spectral analyzers on the unreshaped birth-mouth lower charge, the registered vacant control and two isolated occupied chambers at distinct births. External material couplings are closed. The registered contact operator fixes the chamber energy scale and vacant reading. The apparatus does not read an additional sector-wide matter energy.",
+    "local_seam_survey": {
+      "incident_seams": [
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "squared_contrast_one_counts": [
+        524288,
+        524288,
+        524288,
+        524288,
+        524288
+      ],
+      "odd_counts": [
+        262831,
+        262370,
+        262220,
+        262629,
+        261937
+      ],
+      "remaining_zero_seams": 25,
+      "vacant_chamber_all_thirty_seams_counts": [
+        0,
+        0
+      ],
+      "blank_subtracted_mean": 42.502416611,
+      "simultaneous_99pc_halfwidth": 0.006715314
+    },
+    "single_spectrum": {
+      "line_energies": [
+        40.0,
+        41.381966011,
+        43.0,
+        43.618033989
+      ],
+      "ideal_weights": [
+        0.083333333,
+        0.25,
+        0.416666667,
+        0.25
+      ],
+      "line_counts": [
+        43662,
+        130955,
+        217946,
+        131725
+      ],
+      "measured_mean": 42.501294873,
+      "spectral_mean_halfwidth": 0.010865607,
+      "exact_point_mean": 42.5,
+      "exact_point_variance": 1.25
+    },
+    "vacant_spectrum": {
+      "line_energies": [
+        0.0
+      ],
+      "ideal_weights": [
+        1.0
+      ],
+      "line_counts": [
+        524288
+      ],
+      "measured_mean": 0.0,
+      "spectral_mean_halfwidth": 0.0,
+      "exact_point_mean": 0.0,
+      "exact_point_variance": 0.0
+    },
+    "parked_occupied_spectrum": {
+      "line_energies": [
+        0.0
+      ],
+      "ideal_weights": [
+        1.0
+      ],
+      "line_counts": [
+        524288
+      ],
+      "measured_mean": 0.0,
+      "spectral_mean_halfwidth": 0.0,
+      "exact_point_mean": 0.0,
+      "exact_point_variance": 0.0
+    },
+    "reserved_joint_spectrum": {
+      "line_energies": [
+        80.0,
+        81.381966011,
+        82.763932023,
+        83.0,
+        83.618033989,
+        84.381966011,
+        85.0,
+        86.0,
+        86.618033989,
+        87.236067977
+      ],
+      "ideal_weights": [
+        0.006944444,
+        0.041666667,
+        0.0625,
+        0.069444444,
+        0.041666667,
+        0.208333333,
+        0.125,
+        0.173611111,
+        0.208333333,
+        0.0625
+      ],
+      "line_counts": [
+        3520,
+        21688,
+        32778,
+        36425,
+        22182,
+        109375,
+        65369,
+        91049,
+        109165,
+        32737
+      ],
+      "measured_mean": 85.000800787,
+      "spectral_mean_halfwidth": 0.021731213,
+      "exact_point_mean": 85.0,
+      "exact_point_variance": 2.5
+    },
+    "joint_frequencies_predicted_from_single": [
+      0.006935335,
+      0.041602159,
+      0.06238847,
+      0.069237709,
+      0.041846775,
+      0.207663968,
+      0.125510614,
+      0.172805663,
+      0.208885008,
+      0.063124301
+    ],
+    "largest_reserved_probability_residual": 0.000952289,
+    "joint_prediction_probability_halfwidth": 0.015015899
+  },
+  "balanced_delivery": {
+    "source": {
+      "release": "20261203-electric-seams-v1",
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+      "native_ports_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+      "source_partner": [
+        1597149965,
+        1597149967
+      ],
+      "archive_rows": [
+        11082974,
+        11082976
+      ],
+      "formation_slots": [
+        1,
+        0
+      ],
+      "formation_mouths": [
+        10,
+        8
+      ],
+      "formation_coin": 0,
+      "conditional_lower_weight_given_coin": "1/2",
+      "weight_of_coin_and_herald_per_strict_birth": "1/4",
+      "enclosed_charge_thirds": [
+        -3,
+        0
+      ]
+    },
+    "service_source_receiver": [
+      1597149965,
+      1597149962
+    ],
+    "receiver_is_settled_vacancy": true,
+    "source_exit_receiver_arrival_mouths": [
+      1,
+      2
+    ],
+    "circulation_face": [
+      1597149965,
+      1597149962,
+      1597150009,
+      1597150014,
+      1597150002,
+      1597149957
+    ],
+    "full_chamber_port_map": [
+      3,
+      8,
+      11,
+      0,
+      5,
+      9,
+      10,
+      6,
+      7,
+      1,
+      2,
+      4
+    ],
+    "orbital_ports_0_to_11_source_12_to_23_receiver": [
+      [
+        0,
+        1
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        23,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        23,
+        14
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        12,
+        22
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        12,
+        22
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        17,
+        16
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        17,
+        16
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        21,
+        15
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        21,
+        15
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        18,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        18,
+        14
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        18,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        18,
+        14
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        12,
+        22
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        12,
+        22
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        11,
+        0
+      ]
+    ],
+    "verified_forward_orbital_columns": 24,
+    "field_balance": [
+      {
+        "circulation_thirds": "-3",
+        "outward_link_thirds_before_after": [
+          "-3",
+          "0"
+        ],
+        "field_energy_before_after": [
+          "25/9",
+          "41/18"
+        ],
+        "field_change": "-1/2",
+        "formation_coin": 0,
+        "charge_current_forward_inverse_thirds": [
+          "3",
+          "-3"
+        ],
+        "visited_orbitals_forward": [
+          10,
+          0,
+          1,
+          14,
+          16,
+          14
+        ]
+      },
+      {
+        "circulation_thirds": "-3/2",
+        "outward_link_thirds_before_after": [
+          "-3/2",
+          "3/2"
+        ],
+        "field_energy_before_after": [
+          "37/36",
+          "37/36"
+        ],
+        "field_change": "0",
+        "formation_coin": 0,
+        "charge_current_forward_inverse_thirds": [
+          "3",
+          "-3"
+        ],
+        "visited_orbitals_forward": [
+          10,
+          0,
+          1,
+          14,
+          16,
+          14
+        ]
+      },
+      {
+        "circulation_thirds": "0",
+        "outward_link_thirds_before_after": [
+          "0",
+          "3"
+        ],
+        "field_energy_before_after": [
+          "7/9",
+          "23/18"
+        ],
+        "field_change": "1/2",
+        "formation_coin": 0,
+        "charge_current_forward_inverse_thirds": [
+          "3",
+          "-3"
+        ],
+        "visited_orbitals_forward": [
+          10,
+          0,
+          1,
+          14,
+          16,
+          14
+        ]
+      },
+      {
+        "circulation_thirds": "-3",
+        "outward_link_thirds_before_after": [
+          "-3",
+          "0"
+        ],
+        "field_energy_before_after": [
+          "25/9",
+          "41/18"
+        ],
+        "field_change": "-1/2",
+        "formation_coin": 1,
+        "charge_current_forward_inverse_thirds": [
+          "3",
+          "-3"
+        ],
+        "visited_orbitals_forward": [
+          10,
+          0,
+          1,
+          14,
+          16,
+          14
+        ]
+      },
+      {
+        "circulation_thirds": "-3/2",
+        "outward_link_thirds_before_after": [
+          "-3/2",
+          "3/2"
+        ],
+        "field_energy_before_after": [
+          "37/36",
+          "37/36"
+        ],
+        "field_change": "0",
+        "formation_coin": 1,
+        "charge_current_forward_inverse_thirds": [
+          "3",
+          "-3"
+        ],
+        "visited_orbitals_forward": [
+          10,
+          0,
+          1,
+          14,
+          16,
+          14
+        ]
+      },
+      {
+        "circulation_thirds": "0",
+        "outward_link_thirds_before_after": [
+          "0",
+          "3"
+        ],
+        "field_energy_before_after": [
+          "7/9",
+          "23/18"
+        ],
+        "field_change": "1/2",
+        "formation_coin": 1,
+        "charge_current_forward_inverse_thirds": [
+          "3",
+          "-3"
+        ],
+        "visited_orbitals_forward": [
+          10,
+          0,
+          1,
+          14,
+          16,
+          14
+        ]
+      }
+    ],
+    "seed": 2026120376,
+    "copies_per_seam_effect_given_tag": 1048576,
+    "chamber_meter_records": {
+      "source_occupied": {
+        "port": 10,
+        "seam_contrast_odd_counts": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            1048576,
+            524795
+          ],
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            2,
+            4,
+            0,
+            0
+          ],
+          [
+            2,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            10,
+            1048576,
+            524850
+          ],
+          [
+            2,
+            11,
+            0,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            0
+          ],
+          [
+            3,
+            8,
+            0,
+            0
+          ],
+          [
+            3,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            4,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            11,
+            0,
+            0
+          ],
+          [
+            5,
+            9,
+            0,
+            0
+          ],
+          [
+            5,
+            11,
+            0,
+            0
+          ],
+          [
+            6,
+            7,
+            0,
+            0
+          ],
+          [
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            6,
+            10,
+            1048576,
+            524848
+          ],
+          [
+            7,
+            8,
+            0,
+            0
+          ],
+          [
+            7,
+            10,
+            1048576,
+            524736
+          ],
+          [
+            8,
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            1048576,
+            524916
+          ]
+        ],
+        "estimated_chamber_energy": 42.502579689
+      },
+      "source_vacant": {
+        "port": null,
+        "seam_contrast_odd_counts": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            2,
+            4,
+            0,
+            0
+          ],
+          [
+            2,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            10,
+            0,
+            0
+          ],
+          [
+            2,
+            11,
+            0,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            0
+          ],
+          [
+            3,
+            8,
+            0,
+            0
+          ],
+          [
+            3,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            4,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            11,
+            0,
+            0
+          ],
+          [
+            5,
+            9,
+            0,
+            0
+          ],
+          [
+            5,
+            11,
+            0,
+            0
+          ],
+          [
+            6,
+            7,
+            0,
+            0
+          ],
+          [
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            6,
+            10,
+            0,
+            0
+          ],
+          [
+            7,
+            8,
+            0,
+            0
+          ],
+          [
+            7,
+            10,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            0,
+            0
+          ]
+        ],
+        "estimated_chamber_energy": 0.0
+      },
+      "receiver_vacant": {
+        "port": null,
+        "seam_contrast_odd_counts": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            2,
+            4,
+            0,
+            0
+          ],
+          [
+            2,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            10,
+            0,
+            0
+          ],
+          [
+            2,
+            11,
+            0,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            0
+          ],
+          [
+            3,
+            8,
+            0,
+            0
+          ],
+          [
+            3,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            4,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            11,
+            0,
+            0
+          ],
+          [
+            5,
+            9,
+            0,
+            0
+          ],
+          [
+            5,
+            11,
+            0,
+            0
+          ],
+          [
+            6,
+            7,
+            0,
+            0
+          ],
+          [
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            6,
+            10,
+            0,
+            0
+          ],
+          [
+            7,
+            8,
+            0,
+            0
+          ],
+          [
+            7,
+            10,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            0,
+            0
+          ]
+        ],
+        "estimated_chamber_energy": 0.0
+      },
+      "receiver_occupied": {
+        "port": 2,
+        "seam_contrast_odd_counts": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            1048576,
+            523228
+          ],
+          [
+            2,
+            4,
+            1048576,
+            523673
+          ],
+          [
+            2,
+            6,
+            1048576,
+            524070
+          ],
+          [
+            2,
+            10,
+            1048576,
+            524290
+          ],
+          [
+            2,
+            11,
+            1048576,
+            524577
+          ],
+          [
+            3,
+            4,
+            0,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            0
+          ],
+          [
+            3,
+            8,
+            0,
+            0
+          ],
+          [
+            3,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            4,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            11,
+            0,
+            0
+          ],
+          [
+            5,
+            9,
+            0,
+            0
+          ],
+          [
+            5,
+            11,
+            0,
+            0
+          ],
+          [
+            6,
+            7,
+            0,
+            0
+          ],
+          [
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            6,
+            10,
+            0,
+            0
+          ],
+          [
+            7,
+            8,
+            0,
+            0
+          ],
+          [
+            7,
+            10,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            0,
+            0
+          ]
+        ],
+        "estimated_chamber_energy": 42.498472214
+      },
+      "matching_vacant": {
+        "port": null,
+        "seam_contrast_odd_counts": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            0,
+            0
+          ]
+        ],
+        "estimated_chamber_energy": 0.0
+      },
+      "matching_occupied": {
+        "port": 2,
+        "seam_contrast_odd_counts": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            1048576,
+            524695
+          ],
+          [
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            11,
+            0,
+            0
+          ]
+        ],
+        "estimated_chamber_energy": 8.500388145
+      }
+    },
+    "chamber_excess_source_receiver": {
+      "source": 42.502579689,
+      "receiver": 42.498472214,
+      "matching": 8.500388145
+    },
+    "simultaneous_99pc_excess_halfwidth": {
+      "source": 0.109069453,
+      "receiver": 0.109069453,
+      "matching": 0.048777342
+    },
+    "point_chamber_mean_variance": [
+      42.5,
+      1.25
+    ],
+    "active_matching": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "switch_balance": {
+      "receiver": {
+        "receiver_contacts": 30,
+        "forward_mean_work_out": 0.0,
+        "reverse_mean_work_out": 0.0,
+        "forward_out_from_seam_readings": 0.004107475,
+        "inferred_halfwidth": 0.218138907
+      },
+      "matching": {
+        "receiver_contacts": 6,
+        "forward_mean_work_out": 34.0,
+        "reverse_mean_work_out": -34.0,
+        "forward_out_from_seam_readings": 34.002191544,
+        "inferred_halfwidth": 0.157846796
+      }
+    },
+    "mean_total_work_over_each_isolated_swap_on_off": 0,
+    "scope": "Fresh booked, reversible transfer of the original point and its code between matched chamber readers. The externally applied guide switches and the squared-field budget are evaluated in their respective action units. The balanced panel has zero field change. The switches debit and credit the same chamber expectation. The local seam meter weighs the stated chamber generator; an always-present common stock energy is invisible to this transfer. No independent battery is read."
+  },
+  "work_pointer": {
+    "seed": 2026120390,
+    "trials_per_quadrature_given_tag": 16777216,
+    "pointer": "Commissioned coherent switch read in X/Y on matched copies. The signed Y slope measures the difference of mean contact energies. It supplies a work contrast in exchange units.",
+    "disjoint_clock_start_end": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "1/3",
+        "-2"
+      ]
+    ],
+    "guide_exposure_per_clock_read": "pi/1024",
+    "panels": {
+      "source_switch": {
+        "positive_counts_XY": [
+          16705797,
+          9477593
+        ],
+        "inferred_mean_difference": 42.313805103,
+        "simultaneous_99pc_halfwidth_including_step_error": 0.444148419,
+        "finite_step_error_bound": 0.130180772,
+        "exact_mean_difference_of_contact_operators": 42.5
+      },
+      "receiver_switch": {
+        "positive_counts_XY": [
+          16774337,
+          8605494
+        ],
+        "inferred_mean_difference": 8.427363034,
+        "simultaneous_99pc_halfwidth_including_step_error": 0.315111253,
+        "finite_step_error_bound": 0.001143605,
+        "exact_mean_difference_of_contact_operators": 8.5
+      },
+      "delivery": {
+        "positive_counts_XY": [
+          16731429,
+          9264928
+        ],
+        "inferred_mean_difference": 34.050454036,
+        "simultaneous_99pc_halfwidth_including_step_error": 0.542502496,
+        "finite_step_error_bound": 0.228534848,
+        "exact_mean_difference_of_contact_operators": 34.0
+      },
+      "inverse": {
+        "positive_counts_XY": [
+          16731649,
+          7518837
+        ],
+        "inferred_mean_difference": -33.795984865,
+        "simultaneous_99pc_halfwidth_including_step_error": 0.542502496,
+        "finite_step_error_bound": 0.228534848,
+        "exact_mean_difference_of_contact_operators": -34.0
+      },
+      "matched_chambers": {
+        "positive_counts_XY": [
+          16777216,
+          8388523
+        ],
+        "inferred_mean_difference": -0.003302776,
+        "simultaneous_99pc_halfwidth_including_step_error": 1.355413821,
+        "finite_step_error_bound": 1.041446173,
+        "exact_mean_difference_of_contact_operators": 0.0
+      },
+      "calibrated_extra_bank_shift": {
+        "positive_counts_XY": [
+          16741354,
+          9158935
+        ],
+        "inferred_mean_difference": 29.931970178,
+        "simultaneous_99pc_halfwidth_including_step_error": 0.598684344,
+        "finite_step_error_bound": 0.284716697,
+        "exact_mean_difference_of_contact_operators": 30.0
+      }
+    }
+  },
+  "consistent_total_energy_assignments": [
+    {
+      "offset_per_occupied_stock": 0,
+      "vacancy": 0,
+      "source_open_above_vacancy": 42.5,
+      "source_parked_above_vacancy": 0,
+      "bank_open_above_vacancy": 8.5,
+      "bank_parked_above_vacancy": 0,
+      "observable_switches_and_delivery": [
+        42.5,
+        8.5,
+        34.0
+      ]
+    },
+    {
+      "offset_per_occupied_stock": 1,
+      "vacancy": 0,
+      "source_open_above_vacancy": 43.5,
+      "source_parked_above_vacancy": 1,
+      "bank_open_above_vacancy": 9.5,
+      "bank_parked_above_vacancy": 1,
+      "observable_switches_and_delivery": [
+        42.5,
+        8.5,
+        34.0
+      ]
+    },
+    {
+      "offset_per_occupied_stock": 8,
+      "vacancy": 0,
+      "source_open_above_vacancy": 50.5,
+      "source_parked_above_vacancy": 8,
+      "bank_open_above_vacancy": 16.5,
+      "bank_parked_above_vacancy": 8,
+      "observable_switches_and_delivery": [
+        42.5,
+        8.5,
+        34.0
+      ]
+    }
+  ]
+}

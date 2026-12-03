@@ -29,15 +29,77 @@ The singlet bench validates the sensitivity of a proposed detector. A native mea
 
 If the line and its reference, boundary and recoil costs are measured, the theorem subtracts those contributions and adds the independently measured lower–upper gap to give the charged energy. The one 511 keV anchor applies only after these native measurements establish that dictionary. A held-out independent energy record on a separated pair can then test 1,022 keV, with its interaction accounted for. [One-neutral calibration theorem](../defect_comparison/electron_decision/rest_readout/ConstituentCalibration.lean#L75)
 
+## Direct work with the rank-20 preparation
+
+Use the actual Level 202 birth **1597173417–1597173422** on fresh matched
+preparations. The first reach uses the booked path from **1597173422**
+through the occupied relay **1597173410** to **1597173457**. An external
+archive read verifies the last address's settled vacancy and membership
+in the reporting core. The three booked exchanges deliver the neutral
+stock on both collar coins and restore the relay, while every enrolled
+terminal field reading agrees with its initial reading. Delivering the
+charged alternative changes two seam readings. The inverse restores all
+stocks and seam readings in either case. The chart and source come from
+the archive. The balanced reference fields and these later bookings
+are prepared interventions. [Compiled receiver replay](verify_native_reservoir.mjs)
+
+On a separate matched bank from the same birth, prepare a vacancy at
+**1597173419** on the authenticated six-edge face. Use three signed
+circulations and read the staggered field energy from the link and
+magnetic registers. Each of the four strokes is measured in both directions
+for both collar coins. The blank parks the neutral stock out of the way.
+The compensated change uses three bookings to exchange the two weak
+signs between the receiving aperture and the held partner. The sign change
+at the receiver therefore accompanies a change at the partner. The
+Python and WebAssembly replays agree on all 24 stroke pairs.
+[Field-energy functional](../../row_09/FIELD_SOURCE_THRESHOLD.md#the-field-is-an-independently-measurable-energy-source) · [Complete stroke readings](direct-work.json) · [Compiled replay](verify_closed_work.mjs)
+
+| Forward receiver reading | Field change at −1 circulation | At 0 | At +1 |
+| --- | ---: | ---: | ---: |
+| Vacancy to vacancy | 0 | 0 | 0 |
+| Vacancy to neutral | 0 | 0 | 0 |
+| Vacancy to charged | −1/6 | +1/2 | +7/6 |
+| Charged to neutral with the partner exchanged | −1/3 | −1 | −5/3 |
+
+The entries are in squared-field action units. Reversing the bookings
+reverses the energy changes. Changing circulation changes the field
+reading at a fixed material transition, so assigning that reading to a
+stock energy alone would fail the controls. In the complete compiled
+two-stock census, the additive population-work comparisons have rank one.
+Only the strict birth changes the population vector. The 765 term and
+flux checks give the same results for two positive occupied-stock
+assignments that agree on vacancy, double and the formation balance.
+They give neutral-above-empty energies 2 and 3, charged-minus-neutral
+energies 3 and 1, and charged-above-empty energies 5 and 4. These are
+countermodel assignments in arbitrary units. Each assignment preserves
+the combined matter budget in every delivery stroke. Whatever energy
+is assigned to the receiving aperture is debited from the other
+material stations. [Fixed-sector shift proof](../../row_09/CompensatedReference.lean#L9)
+
+For a complete delivery, let $W$ be measured work out, $R$ the independently
+measured cost of loading the receiving reservoir above its own vacancy,
+and $F+A$ the measured changes in field and other stores, including
+switching, recoil and binding as applicable. Let $G$ be the separately
+calibrated charged-minus-neutral gap on the source aperture. The finite
+balance gives $E_L-E_V=W+R+F+A+G$. A common shift of the two source
+energies and the loading cost preserves both the transfer balance and
+the weak gap. The native replays establish delivery and field balance.
+The independently calibrated $R$ and $G$ readings are still needed.
+[Delivery inference](VacuumReference.lean#L42)
+
 ## Replay
 
 From RER with the sibling Collider checkout:
 
 ```sh
 study=model.candidate_laws.reciprocal_seam.openwave.row_02.vacuum_reference
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
 python3 -B -m "$study.native" --verify
 node model/candidate_laws/reciprocal_seam/openwave/row_02/vacuum_reference/verify_native.mjs
 python3 -B -m "$study.reservoir_scan"
+python3 -B -m "$study.direct_work" --verify
+node model/candidate_laws/reciprocal_seam/openwave/row_02/vacuum_reference/verify_native_reservoir.mjs ../large-defect-collider "$archive"
+node model/candidate_laws/reciprocal_seam/openwave/row_02/vacuum_reference/verify_closed_work.mjs ../large-defect-collider "$archive"
 (cd Lean && lake env lean -DwarningAsError=true \
   ../model/candidate_laws/reciprocal_seam/openwave/row_02/vacuum_reference/VacuumReference.lean)
 ```

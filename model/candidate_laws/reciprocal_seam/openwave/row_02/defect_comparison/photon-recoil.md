@@ -20,9 +20,47 @@ For a native acquisition, compare an empty target, a stationary mass standard, a
 
 On the registered Level 202 slice, all 2,438,101 material copies received by reporting observers travelled one enrolled link. No reporting receiver timed copies from two distinct enrolled ranges. At central receiver 1597151118 the separate two-path emission trial recorded zero booked copy writes from the tested source interventions and has no photon-speed value. At the two named charged candidates 1597149965 and 1597173462 the existing drive and readout resolve an internal sign. They supply no incident/scattered quantum pair. Applying the inverse to either candidate requires a calibrated elastic event. The catalogue identifies where to place that test. [Native flight census](../../../observer_tests/photon/slice-flight-census.json) · [Emission measurement](../../../observer_tests/photon/two-path-emission.json) · [Tagged targets](../recoil.json)
 
+## An independent incoming field signal at the rank-20 aperture
+
+On the final-law radius-3,000 Level 202 slice, observers **1597173417**
+and **1597173422** supply the authenticated birth. The two stock
+alternatives let 1597173417 serve as either the charged or the neutral
+target while the partner holds the other stock. Prepare two faces
+sharing seam **1597173419–1597173416**. After the birth, set the
+circulation on the adjacent launch face to $-1$, $0$ or $+1$ in
+oriented charge-third units. This changes the field while preserving
+all enclosed charges. Use the same ordinary service and field step
+sequence on each preparation. Read the pulse response by subtracting
+each target's own zero-circulation records. The chart and birth are
+archived. The launch and service schedule are controlled replays.
+
+Both signed pulses reach the target at step **1**. The target seam
+**1597173417→1597173419** reads a change of $\pm1/9$ and the target
+face reads $\pm1/3$. For both coins, both pulse signs and all 12 steps,
+the charged and neutral targets give exactly the same pulse response
+on all 15 seams and both faces. All **2,160** ordinary contacts retain
+their stocks and carry zero current. A separately booked exchange
+moves the charged tag to the prepared vacant aperture at 1597173419
+with an outward change of +3 thirds, and its inverse restores the
+records. This checks that the stock and cut detectors could resolve
+the transfer they were looking for. [Compiled incoming-pulse replay](incoming_pulse.mjs)
+
+The field step on a common face chart is additive. With zero material
+current, its iterates act separately on the prepared pulse and the
+background field. The four-way comparison therefore cancels the
+background at every lag, even when the two static charge fields
+differ. The Lean theorem proves this equality using only the field
+update and the quiet-contact premise. The apparatus measures a
+transmitted field disturbance in field-step units. A physical
+Compton measurement still requires a calibrated wave quantum and a
+coincident recoil of the same tag. This exact equality rules out
+extracting it from the tested sharp field comparisons. [Pulse subtraction theorem](IncomingPulse.lean) · [Settled-contact proof](../../row_30/SettledMatter.lean)
+
 From the reverse-engineering-reality checkout, run the Python verification. From its Lean directory, run the proof check.
 
 ~~~sh
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.defect_comparison.photon_recoil --verify
+node model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/incoming_pulse.mjs
 lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/photon_recoil.lean
+lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/IncomingPulse.lean
 ~~~

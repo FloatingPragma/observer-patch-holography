@@ -1,0 +1,1547 @@
+{
+  "schema": "oph.ow12.joint-native-winding-colour.v1",
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "custody_receipt_sha256": "b42ef7bd8901e8071e492b14ded1b9f00659f05d93d841deabbb00cf3525ca02",
+  "perimeter_receipt_sha256": "7b4ca23d0f8b8244ce49d021c0a852a86fe9aa9bb59cd341fc93be45186815bd",
+  "protocol": {
+    "source": "First qualifying neutral-home passage in the original custody census, then the smallest native offset among the eligible stationary neighbours. Incoming stocks in the replica retain three independent five-level references.",
+    "enrollment": "Record all three sharp incoming charges without resolving their colour. Herald home neutral, donor and stationary stock both +e/3. Retain the rejected-charge classes.",
+    "coincidence": "Each final comparison uses a fresh copy. On a single forward copy the observers compare every home perimeter crossing with its facing copy, then compare the delivered and stationary colours in one common compiled basis. Charge, winding and the two local colour results share the same trial. The two colour readouts terminate that copy.",
+    "controls": "Use fresh copies for withholding, full forward and inverse, and an inverse read at the actual donor. Run symmetric and antisymmetric colour-sector controls at the original delivery geometry.",
+    "shots_per_arm": 65536,
+    "seed": 2026120389,
+    "family_error": 0.01,
+    "family_size": 12
+  },
+  "observers": {
+    "home": 48006002,
+    "donor": 48006004,
+    "stationary": 48006007,
+    "booked_mouths_home_donor": [
+      8,
+      10
+    ],
+    "adjacent_mouths_home_stationary": [
+      2,
+      1
+    ]
+  },
+  "original_home_contour": {
+    "owners": [
+      48006002
+    ],
+    "ordered_crossings": [
+      {
+        "inner": [
+          48006002,
+          2
+        ],
+        "outer": [
+          48006719,
+          0
+        ],
+        "dual_faces": [
+          [
+            48005995,
+            0
+          ],
+          [
+            48006001,
+            1
+          ]
+        ],
+        "outward_thirds": [
+          0,
+          0,
+          0
+        ],
+        "facing_thirds": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "inner": [
+          48006002,
+          1
+        ],
+        "outer": [
+          48006004,
+          0
+        ],
+        "dual_faces": [
+          [
+            48006001,
+            1
+          ],
+          [
+            48006002,
+            1
+          ]
+        ],
+        "outward_thirds": [
+          0,
+          1,
+          0
+        ],
+        "facing_thirds": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "inner": [
+          48006002,
+          0
+        ],
+        "outer": [
+          48006007,
+          2
+        ],
+        "dual_faces": [
+          [
+            48006002,
+            1
+          ],
+          [
+            48005995,
+            0
+          ]
+        ],
+        "outward_thirds": [
+          0,
+          0,
+          0
+        ],
+        "facing_thirds": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "unread_crossings": 0,
+    "summed_thirds": [
+      0,
+      1,
+      0
+    ],
+    "turns": [
+      "0",
+      "1/3",
+      "0"
+    ]
+  },
+  "original_forward_home_charge_change_thirds": 1,
+  "exact_five_level_input_words": 125,
+  "exact_joint_incoming_charge_herald": "9/125",
+  "exact_odd_given_forward_and_two_colours": "1/3",
+  "port_calibration": {
+    "symmetric_product_steps": 256,
+    "weights_by_local_basis": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -2.175489849082,
+        1.028923254724,
+        1.028923254724,
+        -2.175489849082,
+        -0.998966083263,
+        0.911279915089,
+        0.911279915089,
+        -0.998966083263,
+        2.350862185432,
+        -1.116609422898,
+        -1.116609422898,
+        2.350862185432
+      ],
+      [
+        0.419393432889,
+        0.021314149888,
+        0.535617448346,
+        0.222947053404,
+        -0.24491752177,
+        1.315496099983,
+        0.99763918101,
+        -0.759220820228,
+        -2.046247290858,
+        0.217104210895,
+        0.534961129868,
+        -1.214087073427
+      ],
+      [
+        0.878758159858,
+        -0.647419134287,
+        -0.133115835829,
+        0.682311780373,
+        0.647419134287,
+        -0.231339025571,
+        -0.549195944544,
+        0.133115835829,
+        -1.196615078831,
+        0.231339025571,
+        0.549195944544,
+        -0.3644548614
+      ]
+    ],
+    "maximum_single_code_operator_error": 7.703872e-06,
+    "conservative_odd_systematic_allowance": 6.1631e-05
+  },
+  "stages": {
+    "forward": {
+      "offered": 65536,
+      "incoming_charge_histogram": [
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            -3
+          ],
+          "shots": 555
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            0
+          ],
+          "shots": 524
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            1
+          ],
+          "shots": 1598
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            -3
+          ],
+          "shots": 567
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "shots": 548
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            1
+          ],
+          "shots": 1611
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            -3
+          ],
+          "shots": 1509
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            0
+          ],
+          "shots": 1539
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            1
+          ],
+          "shots": 4605
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            -3
+          ],
+          "shots": 522
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "shots": 528
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            1
+          ],
+          "shots": 1569
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            -3
+          ],
+          "shots": 527
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            0
+          ],
+          "shots": 495
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            1
+          ],
+          "shots": 1618
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            -3
+          ],
+          "shots": 1644
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            0
+          ],
+          "shots": 1670
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            1
+          ],
+          "shots": 4766
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            -3
+          ],
+          "shots": 1581
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            0
+          ],
+          "shots": 1582
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            1
+          ],
+          "shots": 4815
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            -3
+          ],
+          "shots": 1575
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            0
+          ],
+          "shots": 1593
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            1
+          ],
+          "shots": 4739
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            -3
+          ],
+          "shots": 4630
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            0
+          ],
+          "shots": 4591
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            1
+          ],
+          "shots": 14035
+        }
+      ],
+      "incoming_heralded": 4766,
+      "incoming_refused": 60770,
+      "joint_record": {
+        "outward_thirds_by_ordered_crossing": [
+          0,
+          1,
+          0
+        ],
+        "facing_thirds_by_ordered_crossing": [
+          0,
+          -1,
+          0
+        ],
+        "colour_refusals": 0,
+        "colour_outcomes_by_common_basis": [
+          [
+            137,
+            119,
+            126,
+            127,
+            119,
+            126,
+            127,
+            137,
+            121
+          ],
+          [
+            149,
+            123,
+            134,
+            125,
+            133,
+            126,
+            123,
+            118,
+            121
+          ],
+          [
+            132,
+            128,
+            129,
+            132,
+            147,
+            148,
+            145,
+            148,
+            149
+          ],
+          [
+            125,
+            145,
+            133,
+            151,
+            125,
+            126,
+            123,
+            134,
+            155
+          ]
+        ]
+      },
+      "colour_admitted": 4766,
+      "equal_clicks": 1613,
+      "incoming_admission_99": [
+        0.06501746,
+        0.08042931
+      ],
+      "odd_estimate": 0.32312211,
+      "odd_99_including_compilation": [
+        0.265910289,
+        0.380333941
+      ]
+    },
+    "withheld": {
+      "offered": 65536,
+      "incoming_charge_histogram": [
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            -3
+          ],
+          "shots": 525
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            0
+          ],
+          "shots": 510
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            1
+          ],
+          "shots": 1563
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            -3
+          ],
+          "shots": 545
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "shots": 530
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            1
+          ],
+          "shots": 1600
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            -3
+          ],
+          "shots": 1566
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            0
+          ],
+          "shots": 1597
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            1
+          ],
+          "shots": 4761
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            -3
+          ],
+          "shots": 500
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "shots": 496
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            1
+          ],
+          "shots": 1576
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            -3
+          ],
+          "shots": 486
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            0
+          ],
+          "shots": 497
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            1
+          ],
+          "shots": 1600
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            -3
+          ],
+          "shots": 1616
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            0
+          ],
+          "shots": 1624
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            1
+          ],
+          "shots": 4837
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            -3
+          ],
+          "shots": 1517
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            0
+          ],
+          "shots": 1475
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            1
+          ],
+          "shots": 4699
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            -3
+          ],
+          "shots": 1531
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            0
+          ],
+          "shots": 1532
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            1
+          ],
+          "shots": 4818
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            -3
+          ],
+          "shots": 4655
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            0
+          ],
+          "shots": 4691
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            1
+          ],
+          "shots": 14189
+        }
+      ],
+      "incoming_heralded": 4837,
+      "incoming_refused": 60699,
+      "joint_record": {
+        "outward_thirds_by_ordered_crossing": [
+          0,
+          0,
+          0
+        ],
+        "facing_thirds_by_ordered_crossing": [
+          0,
+          0,
+          0
+        ],
+        "colour_refusals": 4837,
+        "colour_outcomes_by_common_basis": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "colour_admitted": 0,
+      "equal_clicks": 0,
+      "incoming_admission_99": [
+        0.06610084,
+        0.08151269
+      ],
+      "odd_estimate": null,
+      "odd_99_including_compilation": null
+    },
+    "inverse": {
+      "offered": 65536,
+      "incoming_charge_histogram": [
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            -3
+          ],
+          "shots": 544
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            0
+          ],
+          "shots": 506
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            1
+          ],
+          "shots": 1581
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            -3
+          ],
+          "shots": 552
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "shots": 554
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            1
+          ],
+          "shots": 1619
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            -3
+          ],
+          "shots": 1520
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            0
+          ],
+          "shots": 1547
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            1
+          ],
+          "shots": 4756
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            -3
+          ],
+          "shots": 553
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "shots": 538
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            1
+          ],
+          "shots": 1629
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            -3
+          ],
+          "shots": 521
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            0
+          ],
+          "shots": 510
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            1
+          ],
+          "shots": 1530
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            -3
+          ],
+          "shots": 1564
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            0
+          ],
+          "shots": 1561
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            1
+          ],
+          "shots": 4695
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            -3
+          ],
+          "shots": 1560
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            0
+          ],
+          "shots": 1567
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            1
+          ],
+          "shots": 4784
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            -3
+          ],
+          "shots": 1572
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            0
+          ],
+          "shots": 1597
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            1
+          ],
+          "shots": 4654
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            -3
+          ],
+          "shots": 4733
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            0
+          ],
+          "shots": 4639
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            1
+          ],
+          "shots": 14150
+        }
+      ],
+      "incoming_heralded": 4695,
+      "incoming_refused": 60841,
+      "joint_record": {
+        "outward_thirds_by_ordered_crossing": [
+          0,
+          0,
+          0
+        ],
+        "facing_thirds_by_ordered_crossing": [
+          0,
+          0,
+          0
+        ],
+        "colour_refusals": 4695,
+        "colour_outcomes_by_common_basis": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "colour_admitted": 0,
+      "equal_clicks": 0,
+      "incoming_admission_99": [
+        0.06393409,
+        0.07934594
+      ],
+      "odd_estimate": null,
+      "odd_99_including_compilation": null
+    },
+    "inverse_at_donor": {
+      "offered": 65536,
+      "incoming_charge_histogram": [
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            -3
+          ],
+          "shots": 564
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            0
+          ],
+          "shots": 521
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            -3,
+            1
+          ],
+          "shots": 1582
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            -3
+          ],
+          "shots": 552
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "shots": 506
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            0,
+            1
+          ],
+          "shots": 1531
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            -3
+          ],
+          "shots": 1653
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            0
+          ],
+          "shots": 1516
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            -3,
+            1,
+            1
+          ],
+          "shots": 4681
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            -3
+          ],
+          "shots": 521
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "shots": 529
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            -3,
+            1
+          ],
+          "shots": 1547
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            -3
+          ],
+          "shots": 544
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            0
+          ],
+          "shots": 533
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            0,
+            1
+          ],
+          "shots": 1573
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            -3
+          ],
+          "shots": 1617
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            0
+          ],
+          "shots": 1553
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            1
+          ],
+          "shots": 4755
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            -3
+          ],
+          "shots": 1599
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            0
+          ],
+          "shots": 1557
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            -3,
+            1
+          ],
+          "shots": 4694
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            -3
+          ],
+          "shots": 1573
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            0
+          ],
+          "shots": 1559
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            0,
+            1
+          ],
+          "shots": 4651
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            -3
+          ],
+          "shots": 4741
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            0
+          ],
+          "shots": 4680
+        },
+        {
+          "home_donor_neighbour_thirds": [
+            1,
+            1,
+            1
+          ],
+          "shots": 14204
+        }
+      ],
+      "incoming_heralded": 4755,
+      "incoming_refused": 60781,
+      "joint_record": {
+        "outward_thirds_by_ordered_crossing": [
+          0,
+          0,
+          0
+        ],
+        "facing_thirds_by_ordered_crossing": [
+          0,
+          0,
+          0
+        ],
+        "colour_refusals": 0,
+        "colour_outcomes_by_common_basis": [
+          [
+            130,
+            137,
+            129,
+            133,
+            137,
+            132,
+            133,
+            149,
+            143
+          ],
+          [
+            136,
+            132,
+            125,
+            123,
+            132,
+            133,
+            116,
+            137,
+            128
+          ],
+          [
+            139,
+            123,
+            121,
+            124,
+            121,
+            139,
+            143,
+            130,
+            130
+          ],
+          [
+            126,
+            126,
+            127,
+            134,
+            136,
+            142,
+            131,
+            146,
+            132
+          ]
+        ]
+      },
+      "colour_admitted": 4755,
+      "equal_clicks": 1590,
+      "incoming_admission_99": [
+        0.06484962,
+        0.08026147
+      ],
+      "odd_estimate": 0.33123028,
+      "odd_99_including_compilation": [
+        0.273952389,
+        0.388508181
+      ]
+    }
+  },
+  "controls": {
+    "antisymmetric": {
+      "offered": 65536,
+      "incoming_charge_histogram": [
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            1
+          ],
+          "shots": 65536
+        }
+      ],
+      "incoming_heralded": 65536,
+      "incoming_refused": 0,
+      "joint_record": {
+        "outward_thirds_by_ordered_crossing": [
+          0,
+          1,
+          0
+        ],
+        "facing_thirds_by_ordered_crossing": [
+          0,
+          -1,
+          0
+        ],
+        "colour_refusals": 0,
+        "colour_outcomes_by_common_basis": [
+          [
+            0,
+            8223,
+            0,
+            8057,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2726,
+            2782,
+            2764,
+            0,
+            2733,
+            2771,
+            2775,
+            0
+          ],
+          [
+            0,
+            2727,
+            2720,
+            2740,
+            0,
+            2743,
+            2688,
+            2765,
+            0
+          ],
+          [
+            0,
+            2669,
+            2762,
+            2766,
+            0,
+            2713,
+            2742,
+            2670,
+            0
+          ]
+        ]
+      },
+      "colour_admitted": 65536,
+      "equal_clicks": 0,
+      "incoming_admission_99": [
+        0.99229407,
+        1
+      ],
+      "odd_estimate": 1.0,
+      "odd_99_including_compilation": [
+        0.984526519,
+        1
+      ]
+    },
+    "symmetric": {
+      "offered": 65536,
+      "incoming_charge_histogram": [
+        {
+          "home_donor_neighbour_thirds": [
+            0,
+            1,
+            1
+          ],
+          "shots": 65536
+        }
+      ],
+      "incoming_heralded": 65536,
+      "incoming_refused": 0,
+      "joint_record": {
+        "outward_thirds_by_ordered_crossing": [
+          0,
+          1,
+          0
+        ],
+        "facing_thirds_by_ordered_crossing": [
+          0,
+          -1,
+          0
+        ],
+        "colour_refusals": 0,
+        "colour_outcomes_by_common_basis": [
+          [
+            0,
+            8166,
+            0,
+            8200,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3750,
+            893,
+            890,
+            886,
+            3678,
+            859,
+            926,
+            891,
+            3618
+          ],
+          [
+            3523,
+            925,
+            931,
+            933,
+            3598,
+            916,
+            944,
+            929,
+            3544
+          ],
+          [
+            3732,
+            893,
+            904,
+            896,
+            3680,
+            977,
+            898,
+            924,
+            3632
+          ]
+        ]
+      },
+      "colour_admitted": 65536,
+      "equal_clicks": 32755,
+      "incoming_admission_99": [
+        0.99229407,
+        1
+      ],
+      "odd_estimate": 0.00039673,
+      "odd_99_including_compilation": [
+        0,
+        0.015870211
+      ]
+    }
+  },
+  "scope": "Three independently referenced original singles, one source-selected booking and one adjacent stationary stock. The original archive supplies the addresses, charges and reciprocal perimeter. Fresh matched replicas supply same-copy joint winding/colour counts. Withholding and inversion have their own terminal local readouts; a colour refusal leaves the symmetry weight unread."
+}

@@ -1,0 +1,999 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "separation_receipt_sha256": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+  "instrument": "thermal_probes/work/work_probe.py, instrument and trial. Run two independent sharp-load weights from rung 2 in the same commissioned 92-contact chamber.",
+  "standards": {
+    "site": {
+      "weight_half_units": [
+        2,
+        4
+      ],
+      "net_gap_units": 1.0,
+      "final_loads": [
+        1,
+        1
+      ],
+      "secondary_load_excited": 1,
+      "weight_after_secondary_half_units": 2
+    },
+    "bond": {
+      "weight_half_units": [
+        2,
+        3
+      ],
+      "net_gap_units": 0.5,
+      "final_loads": [
+        1,
+        1
+      ],
+      "secondary_load_excited": 0,
+      "weight_after_secondary_half_units": 3
+    }
+  },
+  "routes": {
+    "odd": {
+      "swaps": [
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            33
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            33,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        }
+      ],
+      "final_rung": {
+        "site": 2,
+        "bond": 2
+      },
+      "secondary_loads": {
+        "site": 0,
+        "bond": 0
+      }
+    },
+    "even": {
+      "swaps": [
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            33
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            33,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        }
+      ],
+      "final_rung": {
+        "site": 2,
+        "bond": 2
+      },
+      "secondary_loads": {
+        "site": 0,
+        "bond": 0
+      }
+    },
+    "independent": {
+      "swaps": [
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            33
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            33,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        }
+      ],
+      "final_rung": {
+        "site": 2,
+        "bond": 2
+      },
+      "secondary_loads": {
+        "site": 0,
+        "bond": 0
+      }
+    },
+    "singlet": {
+      "swaps": [
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            33
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            33,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        }
+      ],
+      "final_rung": {
+        "site": 2,
+        "bond": 2
+      },
+      "secondary_loads": {
+        "site": 0,
+        "bond": 0
+      }
+    },
+    "octet": {
+      "swaps": [
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            33
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            33,
+            25
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            25,
+            24
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            24,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            34,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            14
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            14,
+            15
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            15,
+            20
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        },
+        {
+          "moving_sites": [
+            20,
+            34
+          ],
+          "rungs": {
+            "site": 2,
+            "bond": 2
+          }
+        }
+      ],
+      "final_rung": {
+        "site": 2,
+        "bond": 2
+      },
+      "secondary_loads": {
+        "site": 0,
+        "bond": 0
+      }
+    }
+  },
+  "finding": "A full swap permutes site loads. Each sector contains only single and vacant ports, so no (0,2) bond ever contributes. Both weights remain at rung 2 on every move, while an isolated (0,2) to (1,1) calibration raises them to 4 and 3.",
+  "scope": "This calibrated reversible weight responds to sharp site or complementary-bond load, which is identical across the colour comparisons. It does not measure total colour, field or controller work."
+}

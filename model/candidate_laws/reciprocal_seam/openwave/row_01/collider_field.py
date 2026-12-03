@@ -13,7 +13,7 @@ from scipy.sparse.linalg import expm_multiply
 from ..row_26.level13_material_probe import exchange, graph, labeled_generator
 
 HERE = Path(__file__).resolve().parent
-TILE = HERE.parents[4] / "openwave/12/source/compact-cells.json.gz"
+TILE = HERE.parent / "row_12/submission_preparation/source/compact-cells.json.gz"
 SOURCE13 = HERE.parent / "row_19/level13-collider.json"
 OUT = HERE / "collider-field.json"
 CHARGES = (1 / 3, 1 / 3, 1 / 3, -1)

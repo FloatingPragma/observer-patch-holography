@@ -1,0 +1,1628 @@
+{
+  "quiet_repairs": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+    "source_receiver_original_partner": [
+      1597149965,
+      1597149962,
+      1597149967
+    ],
+    "clock_face": [
+      1597149964,
+      1597149953,
+      1597149570,
+      1597149582,
+      1597149577,
+      1597149958
+    ],
+    "seed": 2026120369,
+    "copies_per_quadrature_conditional_on_herald": 1048576,
+    "conditional_preparation": "Lower at source, upper at held partner. Each formation coin with this charge choice has probability 1/4 on the specified double-vacancy input.",
+    "number_of_count_banks": 36,
+    "simultaneous_99pc_probability_halfwidth": 0.0020579576242730365,
+    "simultaneous_99pc_complex_quadrature_radius": 0.005820783166072085,
+    "panels": [
+      {
+        "setting": "launch",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "1",
+            "0"
+          ],
+          "elapsed": 0
+        },
+        "services_source_receiver_shared": [
+          0,
+          0,
+          0
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524054
+        ],
+        "measured_visibility": 1.000000099600579,
+        "measured_phase_rad_mod_two_pi": -0.0004463195504423347,
+        "phase_halfwidth_rad": 0.005820815456303752
+      },
+      {
+        "setting": "dark_4",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-71/81",
+            "16/27"
+          ],
+          "elapsed": 4
+        },
+        "services_source_receiver_shared": [
+          12,
+          4,
+          4
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524545
+        ],
+        "measured_visibility": 1.0000001201424238,
+        "measured_phase_rad_mod_two_pi": 0.0004901885593711849,
+        "phase_halfwidth_rad": 0.0058208153367321274,
+        "phase_minus_launch_rad_mod_two_pi": 0.0009365081098135196,
+        "phase_minus_launch_halfwidth_rad": 0.01164163079303588
+      },
+      {
+        "setting": "dark_9",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          523438
+        ],
+        "measured_visibility": 1.0000013142189805,
+        "measured_phase_rad_mod_two_pi": -0.0016212449174434589,
+        "phase_halfwidth_rad": 0.005820808386163627,
+        "phase_minus_launch_rad_mod_two_pi": -0.0011749253670011242,
+        "phase_minus_launch_halfwidth_rad": 0.011641623842467379
+      },
+      {
+        "setting": "dark_14_reserved",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "4883251/4782969",
+            "3043144/1594323"
+          ],
+          "elapsed": 14
+        },
+        "services_source_receiver_shared": [
+          42,
+          14,
+          14
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524443
+        ],
+        "measured_visibility": 1.0000000437012195,
+        "measured_phase_rad_mod_two_pi": 0.0002956390294727468,
+        "phase_halfwidth_rad": 0.005820815781687267,
+        "phase_minus_launch_rad_mod_two_pi": 0.0007419585799150815,
+        "phase_minus_launch_halfwidth_rad": 0.011641631237991019
+      },
+      {
+        "setting": "dark_9_service_counts_exchanged",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          9,
+          27,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524255
+        ],
+        "measured_visibility": 1.0000000019808795,
+        "measured_phase_rad_mod_two_pi": -6.294250479969149e-05,
+        "phase_halfwidth_rad": 0.005820816024536423,
+        "phase_minus_launch_rad_mod_two_pi": 0.0003833770456426432,
+        "phase_minus_launch_halfwidth_rad": 0.011641631480840174
+      },
+      {
+        "setting": "receiver_positive_quarter",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          1,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          0.5000000000000002,
+          1.0
+        ],
+        "simulated_bright_counts_XY": [
+          523428,
+          1048576
+        ],
+        "measured_visibility": 1.0000013453236578,
+        "measured_phase_rad_mod_two_pi": 1.5724366451479428,
+        "phase_halfwidth_rad": 0.005820808205107459,
+        "phase_minus_launch_rad_mod_two_pi": 1.572882964698385,
+        "phase_minus_launch_halfwidth_rad": 0.01164162366141121
+      },
+      {
+        "setting": "receiver_negative_quarter",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          -1,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          0.5000000000000002,
+          0.0
+        ],
+        "simulated_bright_counts_XY": [
+          525049,
+          0
+        ],
+        "measured_visibility": 1.0000010534144075,
+        "measured_phase_rad_mod_two_pi": -1.5693448355046742,
+        "phase_halfwidth_rad": 0.005820809904272619,
+        "phase_minus_launch_rad_mod_two_pi": -1.568898515954232,
+        "phase_minus_launch_halfwidth_rad": 0.01164162536057637
+      },
+      {
+        "setting": "common_quarter",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          1,
+          1
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          523782
+        ],
+        "measured_visibility": 1.0000004657266626,
+        "measured_phase_rad_mod_two_pi": -0.0009651181085489726,
+        "phase_halfwidth_rad": 0.005820813325128307,
+        "phase_minus_launch_rad_mod_two_pi": -0.000518798558106638,
+        "phase_minus_launch_halfwidth_rad": 0.011641628781432059
+      },
+      {
+        "setting": "marked_quarter",
+        "formation_coin": 0,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          1,
+          0
+        ],
+        "marked": true,
+        "ideal_bright_XY": [
+          0.5000000000000002,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          524468,
+          523972
+        ],
+        "measured_visibility": 0.0006936458210864689,
+        "measured_phase_rad_mod_two_pi": null,
+        "phase_halfwidth_rad": null
+      },
+      {
+        "setting": "launch",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "1",
+            "0"
+          ],
+          "elapsed": 0
+        },
+        "services_source_receiver_shared": [
+          0,
+          0,
+          0
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524427
+        ],
+        "measured_visibility": 1.0000000351446936,
+        "measured_phase_rad_mod_two_pi": 0.000265121453749196,
+        "phase_halfwidth_rad": 0.005820815831493789
+      },
+      {
+        "setting": "dark_4",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-71/81",
+            "16/27"
+          ],
+          "elapsed": 4
+        },
+        "services_source_receiver_shared": [
+          12,
+          4,
+          4
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524539
+        ],
+        "measured_visibility": 1.0000001145981448,
+        "measured_phase_rad_mod_two_pi": 0.0004787444702604522,
+        "phase_halfwidth_rad": 0.005820815369004712,
+        "phase_minus_launch_rad_mod_two_pi": 0.0002136230165112562,
+        "phase_minus_launch_halfwidth_rad": 0.011641631200498501
+      },
+      {
+        "setting": "dark_9",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          525070
+        ],
+        "measured_visibility": 1.0000011123550574,
+        "measured_phase_rad_mod_two_pi": 0.001491545524773944,
+        "phase_halfwidth_rad": 0.005820809561186808,
+        "phase_minus_launch_rad_mod_two_pi": 0.001226424071024748,
+        "phase_minus_launch_halfwidth_rad": 0.011641625392680596
+      },
+      {
+        "setting": "dark_14_reserved",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "4883251/4782969",
+            "3043144/1594323"
+          ],
+          "elapsed": 14
+        },
+        "services_source_receiver_shared": [
+          42,
+          14,
+          14
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          523777
+        ],
+        "measured_visibility": 1.0000004749762192,
+        "measured_phase_rad_mod_two_pi": -0.0009746548427419442,
+        "phase_halfwidth_rad": 0.005820813271287782,
+        "phase_minus_launch_rad_mod_two_pi": -0.0012397762964911404,
+        "phase_minus_launch_halfwidth_rad": 0.011641629102781572
+      },
+      {
+        "setting": "dark_9_service_counts_exchanged",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          9,
+          27,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          0,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          523808
+        ],
+        "measured_visibility": 1.0000004190950706,
+        "measured_phase_rad_mod_two_pi": -0.0009155270879547438,
+        "phase_halfwidth_rad": 0.005820813596565052,
+        "phase_minus_launch_rad_mod_two_pi": -0.0011806485417039398,
+        "phase_minus_launch_halfwidth_rad": 0.01164162942805884
+      },
+      {
+        "setting": "receiver_positive_quarter",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          1,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          0.5000000000000002,
+          1.0
+        ],
+        "simulated_bright_counts_XY": [
+          524659,
+          1048576
+        ],
+        "measured_visibility": 1.0000002503674892,
+        "measured_phase_rad_mod_two_pi": 1.5700887005702342,
+        "phase_halfwidth_rad": 0.005820814578707698,
+        "phase_minus_launch_rad_mod_two_pi": 1.569823579116485,
+        "phase_minus_launch_halfwidth_rad": 0.011641630410201487
+      },
+      {
+        "setting": "receiver_negative_quarter",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          -1,
+          0
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          0.5000000000000002,
+          0.0
+        ],
+        "simulated_bright_counts_XY": [
+          524698,
+          0
+        ],
+        "measured_visibility": 1.0000003057720719,
+        "measured_phase_rad_mod_two_pi": -1.5700143140148553,
+        "phase_halfwidth_rad": 0.005820814256204351,
+        "phase_minus_launch_rad_mod_two_pi": -1.5702794354686045,
+        "phase_minus_launch_halfwidth_rad": 0.01164163008769814
+      },
+      {
+        "setting": "common_quarter",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          1,
+          1
+        ],
+        "marked": false,
+        "ideal_bright_XY": [
+          1.0,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          1048576,
+          524464
+        ],
+        "measured_visibility": 1.0000000563450142,
+        "measured_phase_rad_mod_two_pi": 0.00033569334676523575,
+        "phase_halfwidth_rad": 0.005820815708089241,
+        "phase_minus_launch_rad_mod_two_pi": 7.057189301603976e-05,
+        "phase_minus_launch_halfwidth_rad": 0.01164163153958303
+      },
+      {
+        "setting": "marked_quarter",
+        "formation_coin": 1,
+        "clock": {
+          "start": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-2927/19683",
+            "-16898/6561"
+          ],
+          "elapsed": 9
+        },
+        "services_source_receiver_shared": [
+          27,
+          9,
+          9
+        ],
+        "native_dark_products_receiver_source": [
+          1,
+          1
+        ],
+        "supplied_quarters_receiver_source": [
+          1,
+          0
+        ],
+        "marked": true,
+        "ideal_bright_XY": [
+          0.5000000000000002,
+          0.5000000000000002
+        ],
+        "simulated_bright_counts_XY": [
+          522810,
+          524876
+        ],
+        "measured_visibility": 0.0030339604218100886,
+        "measured_phase_rad_mod_two_pi": null,
+        "phase_halfwidth_rad": null
+      }
+    ],
+    "constant_differential_rate_predictions": [
+      {
+        "formation_coin": 0,
+        "predicted_14_from_4_and_9_rad": -0.003732678394258102,
+        "reserved_observed_minus_predicted_rad": 0.004028317423730849,
+        "joint_99pc_comparison_halfwidth_rad": 0.02328324789074665
+      },
+      {
+        "formation_coin": 1,
+        "predicted_14_from_4_and_9_rad": 0.002504346579287436,
+        "reserved_observed_minus_predicted_rad": -0.00347900142202938,
+        "joint_99pc_comparison_halfwidth_rad": 0.023283247762666107
+      }
+    ],
+    "scope": "Stationary same-tag alternatives on sharp final-law inputs. Each completed quiet comparison preserves its material and electric dressing. The declared active clock face is disjoint from all tag and holding contacts; it advances identically on both alternatives. The coherent staged write, joint adjoint, coarse guard records, signed analyzer controls and Bernoulli counts are a commissioned simulation. Storing a sharp intermediate path reading enters the marked control. Phases describe the receiver relative to the source, modulo two pi. A phase common to both alternatives cancels."
+  },
+  "point_launch_orbital_phase": {
+    "source": {
+      "release": "20261203-electric-seams-v1",
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+      "native_ports_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+      "source_partner": [
+        1597149965,
+        1597149967
+      ],
+      "archive_rows": [
+        11082974,
+        11082976
+      ],
+      "formation_slots": [
+        1,
+        0
+      ],
+      "formation_mouths": [
+        10,
+        8
+      ],
+      "formation_coin": 0,
+      "conditional_lower_weight_given_coin": "1/2",
+      "weight_of_coin_and_herald_per_strict_birth": "1/4",
+      "enclosed_charge_thirds": [
+        -3,
+        0
+      ]
+    },
+    "scope": "Matched heralded births with the original lower stock at its formation mouth in a commissioned isolated all-open guide. The same stock supplies both orbital components. No addressed code or path phase pulse during the hold. Terminal X/Y analyzers and disjoint field-clock appointments are supplied. Counts are simulated.",
+    "clock_observer": 1597149964,
+    "clock_face": [
+      1597149964,
+      1597149953,
+      1597149570,
+      1597149582,
+      1597149577,
+      1597149958
+    ],
+    "guide_exposure_per_field_appointment": "pi/6",
+    "occupied_generator": "40 I + (5 I - A)/2 on the 12 ports, times identity on code",
+    "modal_populations_at_raw_mouth": [
+      "1/12 uniform",
+      "1/4 bright slow",
+      "2/3 other"
+    ],
+    "seed": 2026120371,
+    "shots_per_analyzer_given_birth_herald": 524288,
+    "simultaneous_99pc_sign_halfwidth": 0.005713154008541786,
+    "running_guide_records": [
+      {
+        "field_clock_word": [
+          "1",
+          "0"
+        ],
+        "clock_read": 0,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            163032,
+            11698,
+            349558
+          ],
+          [
+            87650,
+            87181,
+            349457
+          ]
+        ],
+        "signed_xy": [
+          0.2886466979980469,
+          0.0008945465087890625
+        ],
+        "principal_phase_rad": 0.0030990953686045857,
+        "phase_99pc_halfwidth_rad": 0.027994903746075696
+      },
+      {
+        "field_clock_word": [
+          "1/3",
+          "-2"
+        ],
+        "clock_read": 1,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            144478,
+            30815,
+            348995
+          ],
+          [
+            137921,
+            36918,
+            349449
+          ]
+        ],
+        "signed_xy": [
+          0.2167949676513672,
+          0.19264793395996094
+        ],
+        "principal_phase_rad": 0.7264910564875997,
+        "phase_99pc_halfwidth_rad": 0.02786216279100759
+      },
+      {
+        "field_clock_word": [
+          "-5/9",
+          "-8/3"
+        ],
+        "clock_read": 2,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            96153,
+            78435,
+            349700
+          ],
+          [
+            162215,
+            12252,
+            349821
+          ]
+        ],
+        "signed_xy": [
+          0.033794403076171875,
+          0.28603172302246094
+        ],
+        "principal_phase_rad": 1.4531923808859704,
+        "phase_99pc_halfwidth_rad": 0.02805585178615892
+      },
+      {
+        "field_clock_word": [
+          "-29/27",
+          "-14/9"
+        ],
+        "clock_read": 3,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            44579,
+            130469,
+            349240
+          ],
+          [
+            149880,
+            24935,
+            349473
+          ]
+        ],
+        "signed_xy": [
+          -0.16382217407226562,
+          0.2383136749267578
+        ],
+        "principal_phase_rad": 2.1730310218638103,
+        "phase_99pc_halfwidth_rad": 0.027942387338739764
+      },
+      {
+        "field_clock_word": [
+          "-71/81",
+          "16/27"
+        ],
+        "clock_read": 4,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            13776,
+            161366,
+            349146
+          ],
+          [
+            105975,
+            68952,
+            349361
+          ]
+        ],
+        "signed_xy": [
+          -0.2815055847167969,
+          0.07061576843261719
+        ],
+        "principal_phase_rad": 2.895813841442527,
+        "phase_99pc_halfwidth_rad": 0.02784251963965796
+      },
+      {
+        "field_clock_word": [
+          "-23/243",
+          "190/81"
+        ],
+        "clock_read": 5,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            20071,
+            154832,
+            349385
+          ],
+          [
+            53172,
+            121937,
+            349179
+          ]
+        ],
+        "signed_xy": [
+          -0.2570362091064453,
+          -0.13115882873535156
+        ],
+        "principal_phase_rad": -2.669759869984536,
+        "phase_99pc_halfwidth_rad": 0.028002883459150713
+      },
+      {
+        "field_clock_word": [
+          "547/729",
+          "616/243"
+        ],
+        "clock_read": 6,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            59837,
+            114667,
+            349784
+          ],
+          [
+            16916,
+            157143,
+            350229
+          ]
+        ],
+        "signed_xy": [
+          -0.10457992553710938,
+          -0.26746177673339844
+        ],
+        "principal_phase_rad": -1.9435277756270941,
+        "phase_99pc_halfwidth_rad": 0.028137983291987304
+      },
+      {
+        "field_clock_word": [
+          "2395/2187",
+          "754/729"
+        ],
+        "clock_read": 7,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            113332,
+            60624,
+            350332
+          ],
+          [
+            16394,
+            157887,
+            350007
+          ]
+        ],
+        "signed_xy": [
+          0.10053253173828125,
+          -0.26987648010253906
+        ],
+        "principal_phase_rad": -1.2142077085806997,
+        "phase_99pc_halfwidth_rad": 0.028058576056951567
+      },
+      {
+        "field_clock_word": [
+          "4657/6561",
+          "-2528/2187"
+        ],
+        "clock_read": 8,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            153471,
+            20808,
+            350009
+          ],
+          [
+            51758,
+            123840,
+            348690
+          ]
+        ],
+        "signed_xy": [
+          0.2530345916748047,
+          -0.13748550415039062
+        ],
+        "principal_phase_rad": -0.49772074553103024,
+        "phase_99pc_halfwidth_rad": 0.028060494239696296
+      },
+      {
+        "field_clock_word": [
+          "-2927/19683",
+          "-16898/6561"
+        ],
+        "clock_read": 9,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            161248,
+            13639,
+            349401
+          ],
+          [
+            104560,
+            70176,
+            349552
+          ]
+        ],
+        "signed_xy": [
+          0.2815418243408203,
+          0.065582275390625
+        ],
+        "principal_phase_rad": 0.22885861659283824,
+        "phase_99pc_halfwidth_rad": 0.02795313455815643
+      }
+    ],
+    "parked_guide_records": [
+      {
+        "field_clock_word": [
+          "1",
+          "0"
+        ],
+        "clock_read": 0,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            163132,
+            11659,
+            349497
+          ],
+          [
+            87514,
+            87091,
+            349683
+          ]
+        ],
+        "signed_xy": [
+          0.2889118194580078,
+          0.0008068084716796875
+        ],
+        "principal_phase_rad": 0.0027925696356357857,
+        "phase_99pc_halfwidth_rad": 0.027969232632650675
+      },
+      {
+        "field_clock_word": [
+          "-71/81",
+          "16/27"
+        ],
+        "clock_read": 4,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            163174,
+            11641,
+            349473
+          ],
+          [
+            87827,
+            87290,
+            349171
+          ]
+        ],
+        "signed_xy": [
+          0.28902626037597656,
+          0.0010242462158203125
+        ],
+        "principal_phase_rad": 0.003543767707788307,
+        "phase_99pc_halfwidth_rad": 0.027958088678412842
+      },
+      {
+        "field_clock_word": [
+          "-2927/19683",
+          "-16898/6561"
+        ],
+        "clock_read": 9,
+        "counts_X_Y_plus_minus_outside": [
+          [
+            162880,
+            11641,
+            349767
+          ],
+          [
+            87831,
+            87443,
+            349014
+          ]
+        ],
+        "signed_xy": [
+          0.2884654998779297,
+          0.00074005126953125
+        ],
+        "principal_phase_rad": 0.0025654702079128027,
+        "phase_99pc_halfwidth_rad": 0.02801253554916191
+      }
+    ],
+    "first_fit_clock_labels": [
+      0,
+      4
+    ],
+    "observed_rad_per_guide_exposure": 1.381169552377445,
+    "simultaneous_99pc_rate_interval": [
+      1.3545091465533814,
+      1.4078299582015086
+    ],
+    "nine_appointment_phase_advance_rad": 6.50894482840382,
+    "nine_appointment_advance_halfwidth_rad": 0.055948038304232124,
+    "held_out": [
+      {
+        "clock_read": 5,
+        "predicted_rad": 3.618992527961008,
+        "measured_unwrapped_rad": 3.6134254371950503,
+        "absolute_residual": 0.005567090765957516,
+        "simultaneous_tolerance_rad": 0.06980475894524209
+      },
+      {
+        "clock_read": 6,
+        "predicted_rad": 4.342171214479489,
+        "measured_unwrapped_rad": 4.339657531552492,
+        "absolute_residual": 0.0025136829269971628,
+        "simultaneous_tolerance_rad": 0.0838992146245121
+      },
+      {
+        "clock_read": 7,
+        "predicted_rad": 5.065349900997969,
+        "measured_unwrapped_rad": 5.068977598598886,
+        "absolute_residual": 0.003627697600917301,
+        "simultaneous_tolerance_rad": 0.09777916323590978
+      },
+      {
+        "clock_read": 8,
+        "predicted_rad": 5.788528587516449,
+        "measured_unwrapped_rad": 5.785464561648556,
+        "absolute_residual": 0.0030640258678928944,
+        "simultaneous_tolerance_rad": 0.11174043726508792
+      },
+      {
+        "clock_read": 9,
+        "predicted_rad": 6.51170727403493,
+        "measured_unwrapped_rad": 6.512043923772424,
+        "absolute_residual": 0.00033664973749392146,
+        "simultaneous_tolerance_rad": 0.12559243342998144
+      }
+    ],
+    "expected_orbital_gap": "(5-sqrt(5))/2",
+    "invariant_shift_control": "Adding 7 I to the full occupied generator preserves each X/Y/outside probability to 8e-13 at all ten stops."
+  },
+  "uniform_guide_comparison": {
+    "source_and_receiver": [
+      1597149965,
+      1597149962
+    ],
+    "perfect_matching": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "seed": 2026120374,
+    "shots_per_quadrature_conditional_on_tag": 1048576,
+    "formation_coin": 0,
+    "one_clock_appointment_guide_exposure": "pi / 96",
+    "rate_window": "Registered guide spectra lie in [0,45]. Absolute guide rate differences are below the adjacent-read alias limit of 96 radians per guide exposure.",
+    "clock_protocol": "A disjoint field face advances once per declared guide appointment.",
+    "analyzer_protocol": "Commissioned coherent source/receiver stage and uniform orbital at either site. The chamber contacts stay fixed during the blank hold. The inverse orbital preparation and electric stage erase the path at readout.",
+    "clock_and_click_bounds": {
+      "banks": 48,
+      "click_halfwidth": 0.002091020584594378
+    },
+    "panels_source_vs_receiver": {
+      "matching/closed": {
+        "readings": [
+          {
+            "clock_word": [
+              "1",
+              "0"
+            ],
+            "clock_reading": 0,
+            "blank_counts_XY": [
+              1048576,
+              523777
+            ],
+            "angle": -0.0009746548427419442,
+            "angle_halfwidth": 0.0059143310105297916
+          },
+          {
+            "clock_word": [
+              "1/3",
+              "-2"
+            ],
+            "clock_reading": 1,
+            "blank_counts_XY": [
+              1030833,
+              659913
+            ],
+            "angle": 0.26160906468683987,
+            "angle_halfwidth": 0.005913214520339378
+          },
+          {
+            "clock_word": [
+              "-5/9",
+              "-8/3"
+            ],
+            "clock_reading": 2,
+            "blank_counts_XY": [
+              978464,
+              786203
+            ],
+            "angle": 0.5230972237359517,
+            "angle_halfwidth": 0.005914361799334611,
+            "reserved_angle_residual": -0.0010955604804699925
+          },
+          {
+            "clock_word": [
+              "-23/243",
+              "190/81"
+            ],
+            "clock_reading": 5,
+            "blank_counts_XY": [
+              659861,
+              1030544
+            ],
+            "angle": 1.3091404864519045,
+            "angle_halfwidth": 0.005916516055707636,
+            "reserved_angle_residual": -0.0028034563532626233
+          }
+        ],
+        "estimated_angular_rate": 8.02396741220905,
+        "simultaneous_99pc_rate_halfwidth": 0.36142316848939854
+      },
+      "full/closed": {
+        "readings": [
+          {
+            "clock_word": [
+              "1",
+              "0"
+            ],
+            "clock_reading": 0,
+            "blank_counts_XY": [
+              1048576,
+              523640
+            ],
+            "angle": -0.0012359612847105067,
+            "angle_halfwidth": 0.005914329302307982
+          },
+          {
+            "clock_word": [
+              "1/3",
+              "-2"
+            ],
+            "clock_reading": 1,
+            "blank_counts_XY": [
+              660007,
+              1030559
+            ],
+            "angle": 1.3088788224234384,
+            "angle_halfwidth": 0.005915925977132495
+          },
+          {
+            "clock_word": [
+              "-5/9",
+              "-8/3"
+            ],
+            "clock_reading": 2,
+            "blank_counts_XY": [
+              70384,
+              786055
+            ],
+            "angle": 2.6184807860914474,
+            "angle_halfwidth": 0.005917856019617527,
+            "reserved_angle_residual": -0.0005128200401403049
+          },
+          {
+            "clock_word": [
+              "-23/243",
+              "190/81"
+            ],
+            "clock_reading": 5,
+            "blank_counts_XY": [
+              1030684,
+              659483
+            ],
+            "angle": 0.26089009980850164,
+            "angle_halfwidth": 0.005916091531621159,
+            "reserved_angle_residual": -0.005262550267946618
+          }
+        ],
+        "estimated_angular_rate": 40.03415881822488,
+        "simultaneous_99pc_rate_halfwidth": 0.3615059723062932
+      },
+      "closed/full": {
+        "readings": [
+          {
+            "clock_word": [
+              "1",
+              "0"
+            ],
+            "clock_reading": 0,
+            "blank_counts_XY": [
+              1048576,
+              524189
+            ],
+            "angle": -0.00018882751240417028,
+            "angle_halfwidth": 0.005914333714287662
+          },
+          {
+            "clock_word": [
+              "1/3",
+              "-2"
+            ],
+            "clock_reading": 1,
+            "blank_counts_XY": [
+              659472,
+              17904
+            ],
+            "angle": -1.3099205987189182,
+            "angle_halfwidth": 0.005916254429020477
+          },
+          {
+            "clock_word": [
+              "-5/9",
+              "-8/3"
+            ],
+            "clock_reading": 2,
+            "blank_counts_XY": [
+              70450,
+              262524
+            ],
+            "angle": -2.6184228125140305,
+            "angle_halfwidth": 0.005918518746537954,
+            "reserved_angle_residual": 0.0012295574114014052
+          },
+          {
+            "clock_word": [
+              "-23/243",
+              "190/81"
+            ],
+            "clock_reading": 5,
+            "blank_counts_XY": [
+              1031057,
+              387904
+            ],
+            "angle": -0.26289572725951726,
+            "angle_halfwidth": 0.005908559650198426,
+            "reserved_angle_residual": 0.0027666491058704105
+          }
+        ],
+        "estimated_angular_rate": -40.02245481830785,
+        "simultaneous_99pc_rate_halfwidth": 0.3615161438768369
+      },
+      "full/matching": {
+        "readings": [
+          {
+            "clock_word": [
+              "1",
+              "0"
+            ],
+            "clock_reading": 0,
+            "blank_counts_XY": [
+              1048576,
+              524338
+            ],
+            "angle": 9.536743135150443e-05,
+            "angle_halfwidth": 0.005914333792833539
+          },
+          {
+            "clock_word": [
+              "1/3",
+              "-2"
+            ],
+            "clock_reading": 1,
+            "blank_counts_XY": [
+              786522,
+              978299
+            ],
+            "angle": 1.0470148211592303,
+            "angle_halfwidth": 0.0059141751213403855
+          },
+          {
+            "clock_word": [
+              "-5/9",
+              "-8/3"
+            ],
+            "clock_reading": 2,
+            "blank_counts_XY": [
+              262052,
+              978357
+            ],
+            "angle": 2.094525811569345,
+            "angle_halfwidth": 0.005913597346135678,
+            "reserved_angle_residual": 0.0005915366822359935
+          },
+          {
+            "clock_word": [
+              "-23/243",
+              "190/81"
+            ],
+            "clock_reading": 5,
+            "blank_counts_XY": [
+              786664,
+              70192
+            ],
+            "angle": -1.0468614229566826,
+            "angle_halfwidth": 0.005912544078471893,
+            "reserved_angle_residual": 0.0016312481521592267
+          }
+        ],
+        "estimated_angular_rate": 31.991501967332873,
+        "simultaneous_99pc_rate_halfwidth": 0.361452607314687
+      },
+      "full/full": {
+        "readings": [
+          {
+            "clock_word": [
+              "1",
+              "0"
+            ],
+            "clock_reading": 0,
+            "blank_counts_XY": [
+              1048576,
+              523921
+            ],
+            "angle": -0.0006999968339103832,
+            "angle_halfwidth": 0.005914332370713615
+          },
+          {
+            "clock_word": [
+              "1/3",
+              "-2"
+            ],
+            "clock_reading": 1,
+            "blank_counts_XY": [
+              1048576,
+              524437
+            ],
+            "angle": 0.0002841949386378938,
+            "angle_halfwidth": 0.005914333580885547
+          },
+          {
+            "clock_word": [
+              "-5/9",
+              "-8/3"
+            ],
+            "clock_reading": 2,
+            "blank_counts_XY": [
+              1048576,
+              524852
+            ],
+            "angle": 0.0010757442139464719,
+            "angle_halfwidth": 0.005914330397580265,
+            "reserved_angle_residual": -0.00019264249723969888
+          },
+          {
+            "clock_word": [
+              "-23/243",
+              "190/81"
+            ],
+            "clock_reading": 5,
+            "blank_counts_XY": [
+              1048576,
+              523874
+            ],
+            "angle": -0.0007896421698612213,
+            "angle_halfwidth": 0.005914331975811376,
+            "reserved_angle_residual": -0.005010604198692223
+          }
+        ],
+        "estimated_angular_rate": 0.03007468522587507,
+        "simultaneous_99pc_rate_halfwidth": 0.36145740602492255
+      },
+      "closed/closed": {
+        "readings": [
+          {
+            "clock_word": [
+              "1",
+              "0"
+            ],
+            "clock_reading": 0,
+            "blank_counts_XY": [
+              1048576,
+              523867
+            ],
+            "angle": -0.0008029936018242679,
+            "angle_halfwidth": 0.005914331912929547
+          },
+          {
+            "clock_word": [
+              "1/3",
+              "-2"
+            ],
+            "clock_reading": 1,
+            "blank_counts_XY": [
+              1048576,
+              523956
+            ],
+            "angle": -0.0006332396614522913,
+            "angle_halfwidth": 0.005914332633913683
+          },
+          {
+            "clock_word": [
+              "-5/9",
+              "-8/3"
+            ],
+            "clock_reading": 2,
+            "blank_counts_XY": [
+              1048576,
+              523847
+            ],
+            "angle": -0.000841140548696392,
+            "angle_halfwidth": 0.005914331727457747,
+            "reserved_angle_residual": -0.0003776548276160772
+          },
+          {
+            "clock_word": [
+              "-23/243",
+              "190/81"
+            ],
+            "clock_reading": 5,
+            "blank_counts_XY": [
+              1048576,
+              524095
+            ],
+            "angle": -0.00036811826950477924,
+            "angle_halfwidth": 0.005914333418995637,
+            "reserved_angle_residual": -0.0004138943695403941
+          }
+        ],
+        "estimated_angular_rate": 0.00518729831414917,
+        "simultaneous_99pc_rate_halfwidth": 0.3614573630987432
+      }
+    }
+  }
+}

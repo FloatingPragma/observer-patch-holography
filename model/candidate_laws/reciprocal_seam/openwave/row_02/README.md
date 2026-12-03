@@ -10,9 +10,76 @@ The collider figures on this page use the commissioned source at the archived re
 
 **Open on Reciprocal Seam.** The defect census supplies formations with a charged weak-component reading. The mass experiment asks how much energy observers can attribute to that component when it is at rest relative to their apparatus. OpenWave permits one 511 keV anchor. Its M10 review accepts a dynamically held or returning mode and exact energy additivity for separated copies as an independent use of that anchor. The resulting two-copy prediction is 1,022 keV on the benchmark's scale. [Official criterion](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Maintainer decision](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md#5-the-three-rows)
 
-**Electric-release test.** The seam receivers can compare opposite signed transfers at a native birth. A separate driven pointer distinguishes that formation from its starting double and vacancy. Row 2 still requires a dynamical mode that stays localized or returns, a calibrated rest-energy reading on that same mode and an independent prediction that uses the one allowed 511 keV anchor. For the two-copy test, the apparatus must read 1,022 keV for separated copies with the calibration held fixed. The current seam receipts and the driven pointer leave these premises open. Historical collider results retain the scope of their particular commissioned preparations. [Electric pointer and both orientation controls](common-port-electric.json) · [Full criterion and historical decisions](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md#5-the-three-rows)
+**Electric-release test.** The seam receivers compare opposite signed transfers at a native birth. Their later ordinary contacts establish that the charged reading stays at the same aperture throughout the recorded service window. A separate driven pointer distinguishes the formation from its starting double and vacancy. A frame survey and energy reader must establish a rest energy for that same response. The one 511 keV anchor can then predict a second measurement, such as 1,022 keV for two separated copies with negligible interaction. Historical collider results retain the scope of their commissioned preparations. [Native held reading](electric_localization/README.md) · [Electric pointer and orientation controls](common-port-electric.json)
 
-**HOLD for submission.** A supplied exchange instrument reaches a localized compact state at two independent Level 202 births and passes the held-out 1,022 keV comparison with one 511 keV anchor. It changes the preparation and selects a mode absent from the untouched launches. Reciprocal Seam’s native fixed-load records leave an additive energy per load unresolved, even in the full coherent booked detector menu. [Native energy audit and proof](native_mass_identifiability/README.md) · [Commissioned two-copy receipt](defect_comparison/electron_decision/ow02.json)
+**HOLD for submission.** The charge meter identifies what stayed at the birth aperture. The 511 keV assay weighs a compact mode reached by a supplied inward exchange. The untouched birth has exactly zero overlap with the weighed mode. Native comparisons keep the total load fixed, so shifting the assigned energy by a fixed amount per load preserves those readings and changes the amount assigned to a single stock above vacancy. The two-copy check retains its 2:1 ratio under that shift. [Native energy audit and proof](native_mass_identifiability/README.md) · [Same-excitation audit](measurement_audit/README.md) · [Commissioned two-copy receipt](defect_comparison/electron_decision/ow02.json)
+
+## What would count as weighing it in OPH?
+
+The original, unreshaped charge at the rank-one formation mouth yields a
+vacancy-subtracted mean **42.5 exchange units** on the full contact
+chamber. Its spectrum has four lines. A second isolated chamber gives
+the predicted ten-line joint spectrum and a mean of **85.0008 ± 0.0218**.
+Delivering the same charge into a bank with one contact per port leaves
+the field energy unchanged on the balanced preparation and yields **34.050
+± 0.543** units on an independent work pointer. The exact loading theorem
+identifies the remaining unknown as the occupied-minus-vacant energy of
+the parked bank. Every measured contrast is invariant under shifting that
+energy together with the charge at the source. [Original charge, vacuum spectrum and delivery](energy_exchange/README.md#weigh-the-original-charge-against-a-vacancy) · [Loading theorem](energy_exchange/ChamberLoading.lean)
+
+Three fresh measurements tested that last unknown on receiver **1597149962**. A neutral absorber puts the energy difference between the two parked sites within **±0.0210 exchange units**. Delivering the charge changes a nearby field-clock display while its rate relative to a disjoint clock stays exactly **1**. A particle delivered from a filled reference leaves a hole and gives a combined active-contact reading of **17.00007 ± 0.00479**. The split **8.5 + 8.5** and the split **12.5 + 4.5** give identical observer records. The full repair guard excludes the simple on-site conjugation that would force the equal split. These results preserve the measured chamber spectrum and leave one undetermined energy per conserved load. OW-02 remains open on this construction. [Three tests, controls and reproduction](energy_exchange/README.md#three-tests-of-the-parked-receiver) · [Raw counts and records](energy_exchange/parked-reference.json)
+
+A topological defect describes a pattern in the relations between records. Localization is a further observation. A receiver and its neighbours compare where the response recurs relative to the apertures of their apparatus. A native address identifies which observer read it. A physical size requires ranging. OpenWave's review accepts a response held by the dynamics or returned to by it. The observer comparison supplies that content for the recorded window. In OPH, the energy qualifies as a shared fact only if every presentation yielding the same observer records assigns the same energy. [OpenWave maintainer decision](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md#5-the-three-rows) · [Observer record criterion](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L12)
+
+Follow the same tagged response through ordinary repair and compare the energy exchanged with a resting apparatus against its measured reference. Account for the charge reference, fields and controller. Use one reading to set the scale to 511 keV. If independently verified interactions are negligible, observers predict 1,022 keV for two separately prepared tags measured with the same reference. Test that prediction on fresh preparations.
+
+Each observer reads its own clock. For a route comparison, observers first calibrate their clocks on shared reference events. On matched preparations they identify the agreed departure and reunion, then report how much each clock advanced along its assigned history. They can agree on both elapsed readings even when the readings differ. “Proper duration” refers to the elapsed reading for one history under the clock calibration that identifies it with proper time. [Observer clock comparison and proper-time hypotheses](../../CLOCKS.md#which-conclusions-the-clock-theorems-give)
+
+A relative phase can close the same premise. On a rank-20 Level 202 birth, two paths return the tag after five field steps and give identical terminal electric and magnetic readings on the isolated face. The detector resolves supplied phase controls. The separately authenticated radius-7,904 rank-49 replay shows why the aperture matters. An adjacent active face preserves a record of the charged route, even when the tag returns. Field comparison or a calibrated matched return must account for that record before phase is interpreted. The released weak-pair experiment measures recoverable phase contrast under declared coherent field operations. Its detector compares the pair and its field. It leaves open whether the unforced charge tag itself produces a phase proportional to a measured proper-duration difference. [Forward echo and adjoining-face test](https://github.com/FloatingPragma/observer-patch-holography/blob/9ce61465d/model/candidate_laws/reciprocal_seam/openwave/row_02/energy_exchange/README.md) · [Released-pair phase and matched return](https://github.com/FloatingPragma/observer-patch-holography/blob/9ce61465d/model/candidate_laws/reciprocal_seam/openwave/row_04/RELEASED_PHASE.md)
+
+The final-law charge echo has native material and field comparisons at 5, 10 and 15 field steps. A separate reference hexagon dates the matched copies. Under the station-hand and local field-clock protocols the parked and moving observers read equal elapsed intervals. [Echo and clock audit](energy_exchange/README.md#observer-readout-on-the-authenticated-rim) · [Route-local clock comparison](energy_exchange/README.md#compare-observer-clocks-along-the-two-charged-histories)
+
+With the phase drive off, a point launch at the original formation mouth gives **6.509 ± 0.056 radians** of relative orbital phase in nine independently dated guide appointments. Five reserved stops agree with the measured rate. The parked-guide control resolves no advance. A two-site measurement of the same tagged charge also resolves the change from one to five active guide contacts per port and reverses sign when the guide is exchanged. An energy common to both alternatives leaves these probabilities invariant. The observed phases identify the orbital gap and guide energy while the charged rest energy above vacancy requires a separate reference. [Undriven phase acquisitions](energy_exchange/README.md#measure-a-phase-acquired-by-the-tagged-charge) · [Common-phase theorem](native_mass_identifiability/NativeMassIdentifiability.lean#L11)
+
+The common reunion uses the two alternatives of a single native repair. Both
+follow the same 20-booking calendar on the first endpoint, so the charged stock
+travels in one alternative and the neutral stock travels in the other. The
+isolated rim resets in four forward field steps. With a phase-free field lift,
+the joint pair-and-link detector reads the same native birth sign at clock
+exposures 4, 9 and 14. A supplied phase turn and a changed route with residual
+field distinguish the controls. A finite theorem shows that even a proper-time
+signal on these alternatives would give a lower-to-upper gap. The charged
+rest energy also needs the upper-to-vacancy gap from an independently
+calibrated comparison. [Common reunion and measured words](energy_exchange/README.md#reunite-the-two-alternatives-of-one-native-birth) · [Paired phase theorem](energy_exchange/PairedPhaseReference.lean)
+
+The direct route is to read two work differences on the same calibrated
+apparatus. Measure the work for lower versus upper with the charge reference
+included. Then measure upper versus empty with an independently calibrated
+weak-load reservoir. The finite calibration theorem fixes the charged
+single's excess above empty from those two readings. Once the native
+preparation gives that positive resting excess, fix it to 511 keV and measure
+the total excess of two separated copies on fresh preparations. The blank and
+both single-copy controls enter the interaction check. [Calibration theorem](defect_comparison/electron_decision/rest_readout/ConstituentCalibration.lean#L75) · [Reference controls](vacuum_reference/README.md#the-missing-comparison-on-the-candidate) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
+
+The direct-work replay delivered the neutral stock through an occupied relay
+to an authenticated settled vacancy and restored the relay, with all
+terminal electric readings equal. On a matched bank, the field meter read
+zero for neutral delivery and responded with different signs to charged
+delivery as the circulation reversed. The compiled census proves that
+all sharp homogeneous population-work comparisons on the tested operations
+give only one independent energy balance. A calibrated loading cost for
+the receiving reservoir and a separate physical weak gap would identify
+the charged excess. Both remain open. [Common work assay](vacuum_reference/README.md#direct-work-with-the-rank-20-preparation)
+
+The incident-field test launches a transverse signal on an adjoining
+face after the same rank-20 birth. On both collar coins, the signal
+reaches the charge aperture, and a separate booked exchange confirms
+that the detector resolves a moving tag. The ordinary contacts
+leave the tag in place. Subtracting the no-pulse records gives
+identical responses for the charged and neutral target arms on all
+816 field comparisons. The finite all-lag proof explains why this
+field response supplies no recoil-based energy on the tested
+interface. [Incoming field and transfer control](defect_comparison/photon-recoil.md#an-independent-incoming-field-signal-at-the-rank-20-aperture)
 
 **Compact mode access.** Both endpoint addresses at 621,942 indexed births have zero weight on the weighed mode. The native Level 202 terminal audit finds no inward delivery among 2,438,364 bookings. On the weighing apparatus, the compact projector commutes with internal exchange and every exterior gateway exchange, so arbitrary later exposures cannot populate it from a bare gateway. [Exhaustive comparison](compact_selection/README.md)
 
@@ -276,10 +343,42 @@ Score blank as +1 and nonblank as −1. With the singlet partner read along axis
 
 The single-site probabilities determine the relative matrix at all **144** two-site settings. Adding a relative half turn only under the joint drive changes that matrix by exactly **2** in operator norm. Copying the route coin to an unread record gives blank probability ½ for both references. Parking the stock at the source gives 1 for both. A sampler check draws **68,812,800** outcomes from the calculated joint laws at 175 settings with seed 2026120217. Its largest composition discrepancy is **0.03890**, within the simultaneous 99% sampling bound of **0.24090**. The half-turn control gives **2.00776** in those draws. The pulses, quarter-turn reference and final collar reader are supplied apparatus. A free energy contrast requires a phase accumulated under undriven dynamics over an independently read interval. A spatially uniform weak-stock phase cancels from this experiment. [Joint probabilities and sampled counts](reservoir_phase.json) · [Independent joint-probability checks](reservoir_phase_audit.py)
 
+This staging supplies the same charged stock in both temporary
+alternatives, with the original partner held. A physical phase comparison
+could use independently timed stays at the source and the vacant receiver,
+followed by the inverse and a joint collar-and-link readout. Such an
+instrument would need to verify the intermediate current and its exact
+return along with the collar. The original staging circuit used an
+earlier fixture. On the final-law radius-2,582,
+3,000 and 7,904 archives, the reciprocal formation and vacancy-service
+receipts at the same addresses agree. The only acquired clock among
+the three stations is the source's reading of the **formation-partner
+seam** at exposures 98 and 182. The vacant arm
+**1597149965–1597149962** has no acquired clock at either end. A nearby
+booked control has acquired exposures 97 and 181. The three cuts overlap
+and reproduce the same station records. This leaves the same-charge
+proper-duration contrast open. [Final-law clock readback](energy_exchange/staged-clock-aperture.json) · [Readback verifier](energy_exchange/clock_aperture.py)
+
+The electric staging replay now applies one calendar to both alternatives
+and gives a common field reunion. One alternative carries the tagged charge
+around a face and the other parks that same charge at the source. The
+joint adjoint resolves a supplied quarter-turn and loses contrast when a
+rim record distinguishes the alternatives. If observers establish a
+nonzero difference between the two route-clock readings and isolate the
+tag's calibrated rest action, this detector would identify the charged
+energy directly. On sharp timing copies, the parked and moving observers
+read 24 versus 24, 29 versus 29 and 34 versus 34 source-clock pulses.
+Their local field clocks read 4 versus 4, 9 versus 9 and 14 versus 14 face
+appointments. An extra pulse delivered to a station during custody gives
+25 versus 24. The charged rest-action slope is undetermined by the equal
+ordinary readings. [Same-charge electric reunion](energy_exchange/README.md#reunite-two-histories-of-the-same-charged-stock) · [Route clocks and custody controls](energy_exchange/README.md#compare-observer-clocks-along-the-two-charged-histories)
+
 ```sh
 row=model.candidate_laws.reciprocal_seam.openwave.row_02
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
 python -B -O -m "$row.reservoir_phase" --verify
 python -B -O -m "$row.reservoir_phase_audit"
+python -B -m "$row.energy_exchange.clock_aperture" "$archive" --staged --verify
 ```
 
 ## Can an isolated weight supply a charged-stock transition?

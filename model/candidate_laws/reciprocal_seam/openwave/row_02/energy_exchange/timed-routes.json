@@ -1,0 +1,471 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "cameraSha": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "wasmSha": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "tagSource": 1597173417,
+  "clockFace": [
+    1597173418,
+    1597173429,
+    1597173437,
+    1597173434,
+    1597173413,
+    1597173421
+  ],
+  "panels": {
+    "fixedBookings": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        8
+      ],
+      "ordinaryQuietComparisons": [
+        10,
+        5
+      ],
+      "fieldSteps": [
+        10,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ],
+      "armClockRecords": [
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-53621/59049",
+            "-44840/19683"
+          ],
+          "elapsed": 10
+        },
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-23/243",
+            "190/81"
+          ],
+          "elapsed": 5
+        }
+      ],
+      "clockDifference": 5,
+      "bookingDifference": 0
+    },
+    "matchedClock": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        6
+      ],
+      "ordinaryQuietComparisons": [
+        5,
+        5
+      ],
+      "fieldSteps": [
+        5,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ],
+      "armClockRecords": [
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-23/243",
+            "190/81"
+          ],
+          "elapsed": 5
+        },
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-23/243",
+            "190/81"
+          ],
+          "elapsed": 5
+        }
+      ],
+      "clockDifference": 0,
+      "bookingDifference": 2
+    },
+    "crossed": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        6
+      ],
+      "ordinaryQuietComparisons": [
+        10,
+        5
+      ],
+      "fieldSteps": [
+        10,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ],
+      "armClockRecords": [
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-53621/59049",
+            "-44840/19683"
+          ],
+          "elapsed": 10
+        },
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-23/243",
+            "190/81"
+          ],
+          "elapsed": 5
+        }
+      ],
+      "clockDifference": 5,
+      "bookingDifference": 2
+    },
+    "heldOut": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        6
+      ],
+      "ordinaryQuietComparisons": [
+        15,
+        5
+      ],
+      "fieldSteps": [
+        15,
+        5
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ],
+      "armClockRecords": [
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "14012683/14348907",
+            "-637070/4782969"
+          ],
+          "elapsed": 15
+        },
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-23/243",
+            "190/81"
+          ],
+          "elapsed": 5
+        }
+      ],
+      "clockDifference": 10,
+      "bookingDifference": 2
+    },
+    "reversed": {
+      "fieldMatches": true,
+      "apertureOwner": 1597173417,
+      "apertureChargeThirds": "-3",
+      "bookedExchanges": [
+        8,
+        8
+      ],
+      "ordinaryQuietComparisons": [
+        5,
+        10
+      ],
+      "fieldSteps": [
+        5,
+        10
+      ],
+      "signedMaterialAmplitude": [
+        1,
+        1
+      ],
+      "idealReunionPositiveProbabilities": [
+        1,
+        0.5
+      ],
+      "armClockRecords": [
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-23/243",
+            "190/81"
+          ],
+          "elapsed": 5
+        },
+        {
+          "begin": [
+            "1",
+            "0"
+          ],
+          "end": [
+            "-53621/59049",
+            "-44840/19683"
+          ],
+          "elapsed": 10
+        }
+      ],
+      "clockDifference": -5,
+      "bookingDifference": 0
+    }
+  },
+  "sensitivity": {
+    "fixedBookings": {
+      "suppliedPhasePerFiveClockUnits": [
+        0.5,
+        1
+      ],
+      "suppliedPhasePerTwoBookings": [
+        1,
+        0.5
+      ]
+    },
+    "matchedClock": {
+      "suppliedPhasePerFiveClockUnits": [
+        1,
+        0.5
+      ],
+      "suppliedPhasePerTwoBookings": [
+        0.5,
+        1
+      ]
+    },
+    "crossed": {
+      "suppliedPhasePerFiveClockUnits": [
+        0.5,
+        1
+      ],
+      "suppliedPhasePerTwoBookings": [
+        0.5,
+        1
+      ]
+    },
+    "heldOut": {
+      "suppliedPhasePerFiveClockUnits": [
+        0,
+        0.5
+      ],
+      "suppliedPhasePerTwoBookings": [
+        0.5,
+        1
+      ]
+    },
+    "reversed": {
+      "suppliedPhasePerFiveClockUnits": [
+        0.5,
+        0
+      ],
+      "suppliedPhasePerTwoBookings": [
+        1,
+        0.5
+      ]
+    }
+  },
+  "withheldReference": {
+    "fieldMatches": true,
+    "apertureOwner": 1597173417,
+    "apertureChargeThirds": "-3",
+    "bookedExchanges": [
+      8,
+      8
+    ],
+    "ordinaryQuietComparisons": [
+      5,
+      5
+    ],
+    "fieldSteps": [
+      5,
+      5
+    ],
+    "signedMaterialAmplitude": [
+      1,
+      1
+    ],
+    "idealReunionPositiveProbabilities": [
+      1,
+      0.5
+    ],
+    "armClockRecords": [
+      {
+        "begin": [
+          "1",
+          "0"
+        ],
+        "end": [
+          "-71/81",
+          "16/27"
+        ],
+        "elapsed": 4
+      },
+      {
+        "begin": [
+          "1",
+          "0"
+        ],
+        "end": [
+          "-23/243",
+          "190/81"
+        ],
+        "elapsed": 5
+      }
+    ],
+    "clockDifference": -1,
+    "bookingDifference": 0
+  },
+  "oneFaceRangingControl": [
+    {
+      "sourceSeam": [
+        1597173417,
+        1597173419
+      ],
+      "firstStepElectricDifference": [
+        "8/3",
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "-1/3"
+      ],
+      "firstStepMagneticDifference": "-1"
+    },
+    {
+      "sourceSeam": [
+        1597173419,
+        1597173416
+      ],
+      "firstStepElectricDifference": [
+        "-1/3",
+        "8/3",
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "-1/3"
+      ],
+      "firstStepMagneticDifference": "-1"
+    },
+    {
+      "sourceSeam": [
+        1597173416,
+        1597173460
+      ],
+      "firstStepElectricDifference": [
+        "-1/3",
+        "-1/3",
+        "8/3",
+        "-1/3",
+        "-1/3",
+        "-1/3"
+      ],
+      "firstStepMagneticDifference": "-1"
+    },
+    {
+      "sourceSeam": [
+        1597173460,
+        1597173463
+      ],
+      "firstStepElectricDifference": [
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "8/3",
+        "-1/3",
+        "-1/3"
+      ],
+      "firstStepMagneticDifference": "-1"
+    },
+    {
+      "sourceSeam": [
+        1597173463,
+        1597173462
+      ],
+      "firstStepElectricDifference": [
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "8/3",
+        "-1/3"
+      ],
+      "firstStepMagneticDifference": "-1"
+    },
+    {
+      "sourceSeam": [
+        1597173462,
+        1597173417
+      ],
+      "firstStepElectricDifference": [
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "-1/3",
+        "8/3"
+      ],
+      "firstStepMagneticDifference": "-1"
+    }
+  ],
+  "clockMeaning": "Elapsed field-clock units on separately timed route copies. The disjoint clock advances on the apparatus schedule and reads its own two rational words.",
+  "taggedProperTime": null,
+  "taggedPhaseAcquisition": null,
+  "restEnergyAnchor": null
+}

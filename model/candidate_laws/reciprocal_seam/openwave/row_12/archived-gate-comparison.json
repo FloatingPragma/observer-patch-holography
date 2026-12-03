@@ -1,0 +1,1137 @@
+{
+  "schema": "oph.ow12.archived-gate-companion.v1",
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "cohort_protocol_sha256": "564b6613ab8d5586cf459fb80386f682db08cd23e2f214d6e7bb0a8c818c1e14",
+  "original_electric_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+  "forecast_sha256": "d26b8c374a2e0c2fd286de39e6187828089c3f5901a2e1f4a43b07f507df56c0",
+  "original_shot": 0,
+  "window_start": 48006000,
+  "window_size": 512,
+  "retained_single_bookings": 65,
+  "fractional": 34,
+  "signed_counts_thirds": {
+    "-4": 7,
+    "-3": 3,
+    "-1": 10,
+    "0": 25,
+    "1": 11,
+    "3": 3,
+    "4": 6
+  },
+  "exact_vector_matches": {
+    "registered_exchange": 65,
+    "disconnected_field": 25,
+    "reversed_orientation": 25,
+    "same_sign_at_both_owners": 25
+  },
+  "cases": [
+    {
+      "source": 48006002,
+      "receiver": 48006004,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006009,
+      "receiver": 48006012,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 4,
+      "read_forward_thirds": [
+        4,
+        -4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006016,
+      "receiver": 48006013,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006022,
+      "receiver": 48006024,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006037,
+      "receiver": 48006040,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006041,
+      "receiver": 48006044,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006052,
+      "receiver": 48006049,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006070,
+      "receiver": 48006072,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006086,
+      "receiver": 48006088,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006095,
+      "receiver": 48006096,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006105,
+      "receiver": 48006108,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": 3,
+      "read_forward_thirds": [
+        3,
+        -3
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006114,
+      "receiver": 48006116,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": 3,
+      "read_forward_thirds": [
+        3,
+        -3
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006118,
+      "receiver": 48006120,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 4,
+      "read_forward_thirds": [
+        4,
+        -4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006134,
+      "receiver": 48006136,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006142,
+      "receiver": 48006144,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006151,
+      "receiver": 48006152,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 4,
+      "read_forward_thirds": [
+        4,
+        -4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006162,
+      "receiver": 48006164,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006169,
+      "receiver": 48006172,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006179,
+      "receiver": 48006180,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 4,
+      "read_forward_thirds": [
+        4,
+        -4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006184,
+      "receiver": 48006181,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006188,
+      "receiver": 48006185,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006190,
+      "receiver": 48006192,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006195,
+      "receiver": 48006196,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006209,
+      "receiver": 48006212,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 4,
+      "read_forward_thirds": [
+        4,
+        -4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006213,
+      "receiver": 48006216,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006218,
+      "receiver": 48006220,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006225,
+      "receiver": 48006228,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -3,
+      "read_forward_thirds": [
+        -3,
+        3
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006231,
+      "receiver": 48006232,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006236,
+      "receiver": 48006233,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006237,
+      "receiver": 48006240,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006242,
+      "receiver": 48006244,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006251,
+      "receiver": 48006252,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006253,
+      "receiver": 48006256,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006260,
+      "receiver": 48006257,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006271,
+      "receiver": 48006272,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -3,
+      "read_forward_thirds": [
+        -3,
+        3
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006273,
+      "receiver": 48006276,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006279,
+      "receiver": 48006280,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": 3,
+      "read_forward_thirds": [
+        3,
+        -3
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006281,
+      "receiver": 48006284,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006290,
+      "receiver": 48006292,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006299,
+      "receiver": 48006300,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006304,
+      "receiver": 48006301,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006310,
+      "receiver": 48006312,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006325,
+      "receiver": 48006328,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006336,
+      "receiver": 48006333,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006339,
+      "receiver": 48006340,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006344,
+      "receiver": 48006341,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006345,
+      "receiver": 48006348,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006351,
+      "receiver": 48006352,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006359,
+      "receiver": 48006360,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": -3,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 4,
+      "read_forward_thirds": [
+        4,
+        -4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006367,
+      "receiver": 48006368,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006374,
+      "receiver": 48006376,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006379,
+      "receiver": 48006380,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006383,
+      "receiver": 48006384,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006393,
+      "receiver": 48006396,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006406,
+      "receiver": 48006408,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006422,
+      "receiver": 48006424,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006428,
+      "receiver": 48006425,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006440,
+      "receiver": 48006437,
+      "source_slot": 2,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006458,
+      "receiver": 48006460,
+      "source_slot": 1,
+      "receiver_slot": 0,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006475,
+      "receiver": 48006476,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 1,
+      "read_forward_thirds": [
+        1,
+        -1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006479,
+      "receiver": 48006480,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006489,
+      "receiver": 48006492,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 1,
+      "source_change_thirds": 0,
+      "read_forward_thirds": [
+        0,
+        0
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006493,
+      "receiver": 48006496,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 0,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -3,
+      "read_forward_thirds": [
+        -3,
+        3
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006503,
+      "receiver": 48006504,
+      "source_slot": 1,
+      "receiver_slot": 1,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": -3,
+      "source_change_thirds": -4,
+      "read_forward_thirds": [
+        -4,
+        4
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 48006505,
+      "receiver": 48006508,
+      "source_slot": 1,
+      "receiver_slot": 2,
+      "source_charge_thirds": 1,
+      "receiver_charge_thirds": 0,
+      "source_change_thirds": -1,
+      "read_forward_thirds": [
+        -1,
+        1
+      ],
+      "read_return_thirds": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Original sharp single-stock archive on the same gate cohort. The electrical changes are measured against each native starting electrode. The fresh balanced twelve-port chemistry is a different preparation."
+}

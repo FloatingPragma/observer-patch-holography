@@ -49,4 +49,12 @@ theorem pair_route_y_zero (route : List ColourMatrix)
     (pairReturn route.prod i j).im = 0 := by
   simp [pairReturn, Complex.sub_im, Complex.mul_im, route_real route charts]
 
+/-- Interference of the returning colour singlet with the parked reference
+reads the normalized trace. Its imaginary quadrature vanishes for any finite
+word of real material charts, even when its real return changes. -/
+theorem singlet_route_y_zero (route : List ColourMatrix)
+    (charts : ∀ m ∈ route, ∀ i j, (m i j).im = 0) :
+    ((∑ i : Fin 3, route.prod i i) / (3 : ℂ)).im = 0 := by
+  simp [Complex.im_sum, route_real route charts]
+
 end ReciprocalSeam.QuarkColourTurn

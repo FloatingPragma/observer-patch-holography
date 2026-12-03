@@ -1,0 +1,2131 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+    "native_ports_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+    "source_partner": [
+      1597149965,
+      1597149967
+    ],
+    "archive_rows": [
+      11082974,
+      11082976
+    ],
+    "formation_slots": [
+      1,
+      0
+    ],
+    "formation_mouths": [
+      10,
+      8
+    ],
+    "formation_coin": 0,
+    "conditional_lower_weight_given_coin": "1/2",
+    "weight_of_coin_and_herald_per_strict_birth": "1/4",
+    "enclosed_charge_thirds": [
+      -3,
+      0
+    ]
+  },
+  "parked_receiver": 1597149962,
+  "absorption": {
+    "parked_donor": 1597149962,
+    "absorber_owner": 1597149965,
+    "ports_donor_entrance_spare": [
+      2,
+      1,
+      0
+    ],
+    "balanced_outward_flux_donor_then_absorbed_charge_thirds": [
+      "3/2",
+      "-3/2"
+    ],
+    "clock_appointments_neutral_calibrations_and_hold": [
+      {
+        "start": [
+          "1",
+          "0"
+        ],
+        "end": [
+          "1/3",
+          "-2"
+        ],
+        "elapsed": 1
+      },
+      {
+        "start": [
+          "1",
+          "0"
+        ],
+        "end": [
+          "4657/6561",
+          "-2528/2187"
+        ],
+        "elapsed": 8
+      },
+      {
+        "start": [
+          "1",
+          "0"
+        ],
+        "end": [
+          "-269975/531441",
+          "294448/177147"
+        ],
+        "elapsed": 12
+      }
+    ],
+    "clock_scale": "Neutral gap calibration uses .25 exposure per appointment. The absorption gate uses one exposure per appointment.",
+    "trials_per_population_bank_given_tag": 262144,
+    "trials_per_neutral_clock_bank": 2097152,
+    "seed": 2026120394,
+    "gate_exposure": 12.0,
+    "gate_coupling": 0.125,
+    "declared_relative_loading_window": [
+      -1,
+      1
+    ],
+    "bright_analyzer_native_eigenvalues_above_its_parked_charge": [
+      8,
+      9
+    ],
+    "neutral_gap_readings": [
+      {
+        "setting": -1.0,
+        "quarter_and_two_exposure_xy": [
+          [
+            2064412,
+            789561
+          ],
+          [
+            612175,
+            95213
+          ]
+        ],
+        "measured_gap": -1.000037821
+      },
+      {
+        "setting": -0.875,
+        "quarter_and_two_exposure_xy": [
+          [
+            2072315,
+            821449
+          ],
+          [
+            860918,
+            16803
+          ]
+        ],
+        "measured_gap": -0.875354423
+      },
+      {
+        "setting": -0.75,
+        "quarter_and_two_exposure_xy": [
+          [
+            2078710,
+            852865
+          ],
+          [
+            1122783,
+            2683
+          ]
+        ],
+        "measured_gap": -0.749982086
+      },
+      {
+        "setting": -0.625,
+        "quarter_and_two_exposure_xy": [
+          [
+            2084348,
+            886353
+          ],
+          [
+            1378132,
+            53542
+          ]
+        ],
+        "measured_gap": -0.625483165
+      },
+      {
+        "setting": -0.5,
+        "quarter_and_two_exposure_xy": [
+          [
+            2089058,
+            917898
+          ],
+          [
+            1616336,
+            166147
+          ]
+        ],
+        "measured_gap": -0.499535337
+      },
+      {
+        "setting": -0.375,
+        "quarter_and_two_exposure_xy": [
+          [
+            2092499,
+            952051
+          ],
+          [
+            1815516,
+            333505
+          ]
+        ],
+        "measured_gap": -0.375206689
+      },
+      {
+        "setting": -0.31,
+        "quarter_and_two_exposure_xy": [
+          [
+            2093907,
+            968142
+          ],
+          [
+            1901666,
+            438943
+          ]
+        ],
+        "measured_gap": -0.310234557
+      },
+      {
+        "setting": -0.25,
+        "quarter_and_two_exposure_xy": [
+          [
+            2095177,
+            985326
+          ],
+          [
+            1968702,
+            546297
+          ]
+        ],
+        "measured_gap": -0.24983754
+      },
+      {
+        "setting": -0.125,
+        "quarter_and_two_exposure_xy": [
+          [
+            2096685,
+            1016392
+          ],
+          [
+            2064702,
+            790548
+          ]
+        ],
+        "measured_gap": -0.124338471
+      },
+      {
+        "setting": 0.0,
+        "quarter_and_two_exposure_xy": [
+          [
+            2097152,
+            1048920
+          ],
+          [
+            2097152,
+            1047758
+          ]
+        ],
+        "measured_gap": -0.000390053
+      },
+      {
+        "setting": 0.125,
+        "quarter_and_two_exposure_xy": [
+          [
+            2096666,
+            1081191
+          ],
+          [
+            2064433,
+            1308582
+          ]
+        ],
+        "measured_gap": 0.125284187
+      },
+      {
+        "setting": 0.17,
+        "quarter_and_two_exposure_xy": [
+          [
+            2096204,
+            1092672
+          ],
+          [
+            2037239,
+            1399227
+          ]
+        ],
+        "measured_gap": 0.170415402
+      },
+      {
+        "setting": 0.25,
+        "quarter_and_two_exposure_xy": [
+          [
+            2095175,
+            1113408
+          ],
+          [
+            1968557,
+            1551262
+          ]
+        ],
+        "measured_gap": 0.250041055
+      },
+      {
+        "setting": 0.375,
+        "quarter_and_two_exposure_xy": [
+          [
+            2092573,
+            1146509
+          ],
+          [
+            1815918,
+            1763166
+          ]
+        ],
+        "measured_gap": 0.374908206
+      },
+      {
+        "setting": 0.43,
+        "quarter_and_two_exposure_xy": [
+          [
+            2091029,
+            1160357
+          ],
+          [
+            1732532,
+            1843018
+          ]
+        ],
+        "measured_gap": 0.429996546
+      },
+      {
+        "setting": 0.5,
+        "quarter_and_two_exposure_xy": [
+          [
+            2089114,
+            1178810
+          ],
+          [
+            1615110,
+            1930613
+          ]
+        ],
+        "measured_gap": 0.499925929
+      },
+      {
+        "setting": 0.625,
+        "quarter_and_two_exposure_xy": [
+          [
+            2084251,
+            1211475
+          ],
+          [
+            1379573,
+            2043622
+          ]
+        ],
+        "measured_gap": 0.624832735
+      },
+      {
+        "setting": 0.75,
+        "quarter_and_two_exposure_xy": [
+          [
+            2078879,
+            1243455
+          ],
+          [
+            1123217,
+            2094451
+          ]
+        ],
+        "measured_gap": 0.749775042
+      },
+      {
+        "setting": 0.875,
+        "quarter_and_two_exposure_xy": [
+          [
+            2072207,
+            1276328
+          ],
+          [
+            862616,
+            2080361
+          ]
+        ],
+        "measured_gap": 0.874556671
+      },
+      {
+        "setting": 1.0,
+        "quarter_and_two_exposure_xy": [
+          [
+            2064585,
+            1307916
+          ],
+          [
+            612275,
+            2002000
+          ]
+        ],
+        "measured_gap": 0.999982354
+      },
+      {
+        "setting": 7.125,
+        "quarter_and_two_exposure_xy": [
+          [
+            830630,
+            2073978
+          ],
+          [
+            929579,
+            2090465
+          ]
+        ],
+        "measured_gap": 7.125443458
+      },
+      {
+        "setting": 7.25,
+        "quarter_and_two_exposure_xy": [
+          [
+            796984,
+            2066642
+          ],
+          [
+            676977,
+            2028371
+          ]
+        ],
+        "measured_gap": 7.249834452
+      },
+      {
+        "setting": 7.375,
+        "quarter_and_two_exposure_xy": [
+          [
+            765710,
+            2058151
+          ],
+          [
+            445374,
+            1906808
+          ]
+        ],
+        "measured_gap": 7.374899068
+      },
+      {
+        "setting": 7.5,
+        "quarter_and_two_exposure_xy": [
+          [
+            733757,
+            2048847
+          ],
+          [
+            252075,
+            1730852
+          ]
+        ],
+        "measured_gap": 7.499827457
+      },
+      {
+        "setting": 7.625,
+        "quarter_and_two_exposure_xy": [
+          [
+            703701,
+            2038803
+          ],
+          [
+            108400,
+            1512042
+          ]
+        ],
+        "measured_gap": 7.624983104
+      },
+      {
+        "setting": 7.75,
+        "quarter_and_two_exposure_xy": [
+          [
+            671754,
+            2027221
+          ],
+          [
+            22756,
+            1264482
+          ]
+        ],
+        "measured_gap": 7.750259707
+      },
+      {
+        "setting": 7.83,
+        "quarter_and_two_exposure_xy": [
+          [
+            652106,
+            2019548
+          ],
+          [
+            1252,
+            1098514
+          ]
+        ],
+        "measured_gap": 7.830158917
+      },
+      {
+        "setting": 7.875,
+        "quarter_and_two_exposure_xy": [
+          [
+            642811,
+            2015589
+          ],
+          [
+            867,
+            1005197
+          ]
+        ],
+        "measured_gap": 7.874671653
+      },
+      {
+        "setting": 8.0,
+        "quarter_and_two_exposure_xy": [
+          [
+            612061,
+            2002097
+          ],
+          [
+            44814,
+            746689
+          ]
+        ],
+        "measured_gap": 8.000056545
+      },
+      {
+        "setting": 8.125,
+        "quarter_and_two_exposure_xy": [
+          [
+            583088,
+            1988093
+          ],
+          [
+            150573,
+            508108
+          ]
+        ],
+        "measured_gap": 8.124872977
+      },
+      {
+        "setting": 8.23,
+        "quarter_and_two_exposure_xy": [
+          [
+            558787,
+            1975045
+          ],
+          [
+            282806,
+            331615
+          ]
+        ],
+        "measured_gap": 8.230227502
+      },
+      {
+        "setting": 8.25,
+        "quarter_and_two_exposure_xy": [
+          [
+            552303,
+            1972306
+          ],
+          [
+            312797,
+            302304
+          ]
+        ],
+        "measured_gap": 8.250220683
+      },
+      {
+        "setting": 8.375,
+        "quarter_and_two_exposure_xy": [
+          [
+            525178,
+            1956911
+          ],
+          [
+            519466,
+            143640
+          ]
+        ],
+        "measured_gap": 8.374835535
+      },
+      {
+        "setting": 8.5,
+        "quarter_and_two_exposure_xy": [
+          [
+            496604,
+            1940090
+          ],
+          [
+            760706,
+            40552
+          ]
+        ],
+        "measured_gap": 8.500292731
+      },
+      {
+        "setting": 8.625,
+        "quarter_and_two_exposure_xy": [
+          [
+            469859,
+            1921904
+          ],
+          [
+            1019227,
+            455
+          ]
+        ],
+        "measured_gap": 8.625382686
+      },
+      {
+        "setting": 8.75,
+        "quarter_and_two_exposure_xy": [
+          [
+            442528,
+            1903345
+          ],
+          [
+            1279576,
+            25583
+          ]
+        ],
+        "measured_gap": 8.750421483
+      },
+      {
+        "setting": 8.875,
+        "quarter_and_two_exposure_xy": [
+          [
+            415745,
+            1884271
+          ],
+          [
+            1524585,
+            113899
+          ]
+        ],
+        "measured_gap": 8.874900404
+      },
+      {
+        "setting": 9.0,
+        "quarter_and_two_exposure_xy": [
+          [
+            390327,
+            1864041
+          ],
+          [
+            1740754,
+            260230
+          ]
+        ],
+        "measured_gap": 8.99964675
+      },
+      {
+        "setting": 9.07,
+        "quarter_and_two_exposure_xy": [
+          [
+            376491,
+            1852744
+          ],
+          [
+            1844132,
+            366655
+          ]
+        ],
+        "measured_gap": 9.07045908
+      },
+      {
+        "setting": 9.125,
+        "quarter_and_two_exposure_xy": [
+          [
+            365139,
+            1843249
+          ],
+          [
+            1914631,
+            456892
+          ]
+        ],
+        "measured_gap": 9.125099047
+      },
+      {
+        "setting": 9.25,
+        "quarter_and_two_exposure_xy": [
+          [
+            340388,
+            1821869
+          ],
+          [
+            2033884,
+            689315
+          ]
+        ],
+        "measured_gap": 9.249959114
+      },
+      {
+        "setting": 9.29,
+        "quarter_and_two_exposure_xy": [
+          [
+            333313,
+            1814026
+          ],
+          [
+            2059156,
+            770795
+          ]
+        ],
+        "measured_gap": 9.290653965
+      },
+      {
+        "setting": 9.375,
+        "quarter_and_two_exposure_xy": [
+          [
+            316792,
+            1799201
+          ],
+          [
+            2092029,
+            943599
+          ]
+        ],
+        "measured_gap": 9.374643953
+      },
+      {
+        "setting": 9.5,
+        "quarter_and_two_exposure_xy": [
+          [
+            293085,
+            1776009
+          ],
+          [
+            2085477,
+            1205216
+          ]
+        ],
+        "measured_gap": 9.499743895
+      },
+      {
+        "setting": 9.625,
+        "quarter_and_two_exposure_xy": [
+          [
+            270735,
+            1752324
+          ],
+          [
+            2013977,
+            1457653
+          ]
+        ],
+        "measured_gap": 9.62517854
+      },
+      {
+        "setting": 9.75,
+        "quarter_and_two_exposure_xy": [
+          [
+            248960,
+            1727230
+          ],
+          [
+            1883183,
+            1684515
+          ]
+        ],
+        "measured_gap": 9.750334497
+      },
+      {
+        "setting": 9.875,
+        "quarter_and_two_exposure_xy": [
+          [
+            228700,
+            1701523
+          ],
+          [
+            1699753,
+            1869784
+          ]
+        ],
+        "measured_gap": 9.874962404
+      },
+      {
+        "setting": 10.0,
+        "quarter_and_two_exposure_xy": [
+          [
+            208392,
+            1676772
+          ],
+          [
+            1476358,
+            2005720
+          ]
+        ],
+        "measured_gap": 10.000024682
+      }
+    ],
+    "signed_gap_simultaneous_halfwidth": 0.002317695,
+    "frequency_fit_scans": {
+      "parked_to_parked": {
+        "scan_settings": [
+          -1.0,
+          -0.875,
+          -0.75,
+          -0.625,
+          -0.5,
+          -0.375,
+          -0.25,
+          -0.125,
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "scan_counts_donor_even_odd": [
+          [
+            261982,
+            74,
+            88
+          ],
+          [
+            251519,
+            5341,
+            5284
+          ],
+          [
+            235845,
+            13070,
+            13229
+          ],
+          [
+            239971,
+            11082,
+            11091
+          ],
+          [
+            259828,
+            1176,
+            1140
+          ],
+          [
+            247621,
+            7183,
+            7340
+          ],
+          [
+            166476,
+            47917,
+            47751
+          ],
+          [
+            54844,
+            103882,
+            103418
+          ],
+          [
+            1299,
+            130731,
+            130114
+          ],
+          [
+            54757,
+            103863,
+            103524
+          ],
+          [
+            167142,
+            47526,
+            47476
+          ],
+          [
+            247683,
+            7173,
+            7288
+          ],
+          [
+            259717,
+            1252,
+            1175
+          ],
+          [
+            240050,
+            11034,
+            11060
+          ],
+          [
+            236045,
+            12989,
+            13110
+          ],
+          [
+            251376,
+            5416,
+            5352
+          ],
+          [
+            261976,
+            88,
+            80
+          ]
+        ],
+        "reserved_settings": [
+          -0.31,
+          0.17,
+          0.43
+        ],
+        "reserved_counts": [
+          [
+            213908,
+            24121,
+            24115
+          ],
+          [
+            93189,
+            84661,
+            84294
+          ],
+          [
+            260543,
+            768,
+            833
+          ]
+        ],
+        "best_parked_absorber_minus_donor": 0.0,
+        "simultaneous_99pc_gap_interval_on_declared_window": [
+          -0.020996094,
+          0.020996094
+        ],
+        "reserved_probability_lo_hi": [
+          [
+            [
+              0.688991096,
+              0.937433596
+            ],
+            [
+              0.0,
+              0.191509802
+            ],
+            [
+              0.0,
+              0.191509802
+            ]
+          ],
+          [
+            [
+              0.215567259,
+              0.501612453
+            ],
+            [
+              0.213188423,
+              0.428221721
+            ],
+            [
+              0.213188423,
+              0.428221721
+            ]
+          ],
+          [
+            [
+              0.909642444,
+              1.0
+            ],
+            [
+              0.0,
+              0.081184128
+            ],
+            [
+              0.0,
+              0.081184128
+            ]
+          ]
+        ]
+      },
+      "parked_to_bright": {
+        "scan_settings": [
+          7.125,
+          7.25,
+          7.375,
+          7.5,
+          7.625,
+          7.75,
+          7.875,
+          8.0,
+          8.125,
+          8.25,
+          8.375,
+          8.5,
+          8.625,
+          8.75,
+          8.875,
+          9.0,
+          9.125,
+          9.25,
+          9.375,
+          9.5,
+          9.625,
+          9.75,
+          9.875,
+          10.0
+        ],
+        "scan_counts_donor_even_odd": [
+          [
+            253931,
+            6213,
+            2000
+          ],
+          [
+            246531,
+            13545,
+            2068
+          ],
+          [
+            252188,
+            9425,
+            531
+          ],
+          [
+            261756,
+            118,
+            270
+          ],
+          [
+            243673,
+            15638,
+            2833
+          ],
+          [
+            181325,
+            76664,
+            4155
+          ],
+          [
+            103346,
+            156954,
+            1844
+          ],
+          [
+            64711,
+            196661,
+            772
+          ],
+          [
+            92249,
+            164031,
+            5864
+          ],
+          [
+            164787,
+            86050,
+            11307
+          ],
+          [
+            234421,
+            21239,
+            6484
+          ],
+          [
+            262027,
+            56,
+            61
+          ],
+          [
+            234511,
+            6530,
+            21103
+          ],
+          [
+            164466,
+            11657,
+            86021
+          ],
+          [
+            92353,
+            5935,
+            163856
+          ],
+          [
+            64635,
+            805,
+            196704
+          ],
+          [
+            103371,
+            1837,
+            156936
+          ],
+          [
+            181400,
+            4157,
+            76587
+          ],
+          [
+            243829,
+            2753,
+            15562
+          ],
+          [
+            261722,
+            279,
+            143
+          ],
+          [
+            252116,
+            528,
+            9500
+          ],
+          [
+            246300,
+            2139,
+            13705
+          ],
+          [
+            253973,
+            2026,
+            6145
+          ],
+          [
+            261480,
+            420,
+            244
+          ]
+        ],
+        "reserved_settings": [
+          7.83,
+          8.23,
+          9.07,
+          9.29
+        ],
+        "reserved_counts": [
+          [
+            129795,
+            129256,
+            3093
+          ],
+          [
+            151853,
+            99246,
+            11045
+          ],
+          [
+            78944,
+            764,
+            182436
+          ],
+          [
+            205059,
+            4130,
+            52955
+          ]
+        ],
+        "best_parked_absorber_minus_donor": 0.0,
+        "simultaneous_99pc_gap_interval_on_declared_window": [
+          -0.027832031,
+          0.028808594
+        ],
+        "reserved_probability_lo_hi": [
+          [
+            [
+              0.36012218,
+              0.635798815
+            ],
+            [
+              0.350664566,
+              0.63112495
+            ],
+            [
+              0.0,
+              0.08554732
+            ]
+          ],
+          [
+            [
+              0.440535194,
+              0.718531133
+            ],
+            [
+              0.238137317,
+              0.521039456
+            ],
+            [
+              0.0,
+              0.115342251
+            ]
+          ],
+          [
+            [
+              0.197275274,
+              0.415633213
+            ],
+            [
+              0.0,
+              0.076764341
+            ],
+            [
+              0.579613147,
+              0.800741678
+            ]
+          ],
+          [
+            [
+              0.648430621,
+              0.911151983
+            ],
+            [
+              0.0,
+              0.088084086
+            ],
+            [
+              0.074173187,
+              0.335507242
+            ]
+          ]
+        ]
+      },
+      "absorber_only_control": {
+        "scan_settings": [
+          7.125,
+          7.25,
+          7.375,
+          7.5,
+          7.625,
+          7.75,
+          7.875,
+          8.0,
+          8.125,
+          8.25,
+          8.375,
+          8.5,
+          8.625,
+          8.75,
+          8.875,
+          9.0,
+          9.125,
+          9.25,
+          9.375,
+          9.5,
+          9.625,
+          9.75,
+          9.875,
+          10.0
+        ],
+        "scan_counts_donor_even_odd": [
+          [
+            260170,
+            1850,
+            124
+          ],
+          [
+            261519,
+            209,
+            416
+          ],
+          [
+            253922,
+            6305,
+            1917
+          ],
+          [
+            246196,
+            13739,
+            2209
+          ],
+          [
+            252190,
+            9423,
+            531
+          ],
+          [
+            261755,
+            127,
+            262
+          ],
+          [
+            243615,
+            15721,
+            2808
+          ],
+          [
+            181494,
+            76506,
+            4144
+          ],
+          [
+            103445,
+            156887,
+            1812
+          ],
+          [
+            64112,
+            197269,
+            763
+          ],
+          [
+            92070,
+            164162,
+            5912
+          ],
+          [
+            164729,
+            86026,
+            11389
+          ],
+          [
+            234435,
+            21244,
+            6465
+          ],
+          [
+            262001,
+            74,
+            69
+          ],
+          [
+            234379,
+            6546,
+            21219
+          ],
+          [
+            164264,
+            11394,
+            86486
+          ],
+          [
+            92276,
+            6106,
+            163762
+          ],
+          [
+            64283,
+            764,
+            197097
+          ],
+          [
+            103155,
+            1926,
+            157063
+          ],
+          [
+            181519,
+            4125,
+            76500
+          ],
+          [
+            243826,
+            2713,
+            15605
+          ],
+          [
+            261745,
+            269,
+            130
+          ],
+          [
+            252287,
+            541,
+            9316
+          ],
+          [
+            246471,
+            2267,
+            13406
+          ]
+        ],
+        "reserved_settings": [
+          7.83,
+          8.23,
+          9.07,
+          9.29
+        ],
+        "reserved_counts": [
+          [
+            255123,
+            5225,
+            1796
+          ],
+          [
+            66312,
+            195295,
+            537
+          ],
+          [
+            121321,
+            9227,
+            131596
+          ],
+          [
+            69840,
+            528,
+            191776
+          ]
+        ],
+        "best_parked_absorber_minus_donor": 0.25,
+        "simultaneous_99pc_gap_interval_on_declared_window": [
+          0.221191406,
+          0.278808594
+        ],
+        "reserved_probability_lo_hi": [
+          [
+            [
+              0.876225509,
+              1.0
+            ],
+            [
+              0.0,
+              0.114693877
+            ],
+            [
+              0.0,
+              0.081091315
+            ]
+          ],
+          [
+            [
+              0.173054354,
+              0.346989105
+            ],
+            [
+              0.650921704,
+              0.823487396
+            ],
+            [
+              0.0,
+              0.075501992
+            ]
+          ],
+          [
+            [
+              0.328695149,
+              0.598619716
+            ],
+            [
+              0.0,
+              0.111318914
+            ],
+            [
+              0.362072071,
+              0.642635414
+            ]
+          ],
+          [
+            [
+              0.17767974,
+              0.371398508
+            ],
+            [
+              0.0,
+              0.074870333
+            ],
+            [
+              0.62574186,
+              0.820000371
+            ]
+          ]
+        ]
+      }
+    },
+    "scope": "Commissioned coherent neutral-quantum absorber using the registered sharp charge exchange and its compensating electric link. The two-site parked scan and the bright scan read the loading difference between sites. Both ends of a successful transfer carry the same total load. Adding eight to both bare loading costs preserves all pointer probabilities. The neutral quantum calibration fixes its own energy spacing. The absorber's absolute charge loading cost still requires a separate identification."
+  },
+  "clocks": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "near_face": [
+      1597149965,
+      1597149962,
+      1597150009,
+      1597150014,
+      1597150002,
+      1597149957
+    ],
+    "reference_face": [
+      1597149964,
+      1597149953,
+      1597149570,
+      1597149582,
+      1597149577,
+      1597149958
+    ],
+    "reference_owner": 1597149964,
+    "bank": 1597149962,
+    "field_panels_vacant_occupied_by_coin": [
+      {
+        "formation_coin": 0,
+        "bank_load": 0,
+        "bank_enclosed_thirds": "0",
+        "near_step": "1/3",
+        "reference_step": "1/3",
+        "near_read_by_bank": {
+          "outward_seam_readings": [
+            "-1",
+            "0",
+            "4/3",
+            "19/9",
+            "49/27",
+            "52/81",
+            "-152/243",
+            "-833/729",
+            "-1235/2187"
+          ],
+          "initial_kick": "1",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "reference_read": {
+          "outward_seam_readings": [
+            "1",
+            "1/3",
+            "-5/9",
+            "-29/27",
+            "-71/81",
+            "-23/243",
+            "547/729",
+            "2395/2187",
+            "4657/6561"
+          ],
+          "initial_kick": "-2/3",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "near_to_reference_rate_ratio": 1.0
+      },
+      {
+        "formation_coin": 0,
+        "bank_load": 1,
+        "bank_enclosed_thirds": "-3",
+        "near_step": "1/3",
+        "reference_step": "1/3",
+        "near_read_by_bank": {
+          "outward_seam_readings": [
+            "-4",
+            "-8/3",
+            "-8/9",
+            "4/27",
+            "-20/81",
+            "-440/243",
+            "-2552/729",
+            "-9164/2187",
+            "-22436/6561"
+          ],
+          "initial_kick": "4/3",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "reference_read": {
+          "outward_seam_readings": [
+            "1",
+            "1/3",
+            "-5/9",
+            "-29/27",
+            "-71/81",
+            "-23/243",
+            "547/729",
+            "2395/2187",
+            "4657/6561"
+          ],
+          "initial_kick": "-2/3",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "near_to_reference_rate_ratio": 1.0
+      },
+      {
+        "formation_coin": 1,
+        "bank_load": 0,
+        "bank_enclosed_thirds": "0",
+        "near_step": "1/3",
+        "reference_step": "1/3",
+        "near_read_by_bank": {
+          "outward_seam_readings": [
+            "-1",
+            "0",
+            "4/3",
+            "19/9",
+            "49/27",
+            "52/81",
+            "-152/243",
+            "-833/729",
+            "-1235/2187"
+          ],
+          "initial_kick": "1",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "reference_read": {
+          "outward_seam_readings": [
+            "1",
+            "1/3",
+            "-5/9",
+            "-29/27",
+            "-71/81",
+            "-23/243",
+            "547/729",
+            "2395/2187",
+            "4657/6561"
+          ],
+          "initial_kick": "-2/3",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "near_to_reference_rate_ratio": 1.0
+      },
+      {
+        "formation_coin": 1,
+        "bank_load": 1,
+        "bank_enclosed_thirds": "-3",
+        "near_step": "1/3",
+        "reference_step": "1/3",
+        "near_read_by_bank": {
+          "outward_seam_readings": [
+            "-4",
+            "-8/3",
+            "-8/9",
+            "4/27",
+            "-20/81",
+            "-440/243",
+            "-2552/729",
+            "-9164/2187",
+            "-22436/6561"
+          ],
+          "initial_kick": "4/3",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "reference_read": {
+          "outward_seam_readings": [
+            "1",
+            "1/3",
+            "-5/9",
+            "-29/27",
+            "-71/81",
+            "-23/243",
+            "547/729",
+            "2395/2187",
+            "4657/6561"
+          ],
+          "initial_kick": "-2/3",
+          "twice_cosine": "4/3",
+          "held_out_recurrence_errors": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "principal_radians_per_appointment": 0.841068671
+        },
+        "near_to_reference_rate_ratio": 1.0
+      }
+    ],
+    "near_half_step_control": {
+      "formation_coin": 0,
+      "bank_load": 1,
+      "bank_enclosed_thirds": "-3",
+      "near_step": "1/6",
+      "reference_step": "1/3",
+      "near_read_by_bank": {
+        "outward_seam_readings": [
+          "-4",
+          "-11/3",
+          "-55/18",
+          "-245/108",
+          "-931/648",
+          "-2717/3888",
+          "-4147/23328",
+          "5539/139968",
+          "-69715/839808"
+        ],
+        "initial_kick": "1/3",
+        "twice_cosine": "11/6",
+        "held_out_recurrence_errors": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "principal_radians_per_appointment": 0.411137862
+      },
+      "reference_read": {
+        "outward_seam_readings": [
+          "1",
+          "1/3",
+          "-5/9",
+          "-29/27",
+          "-71/81",
+          "-23/243",
+          "547/729",
+          "2395/2187",
+          "4657/6561"
+        ],
+        "initial_kick": "-2/3",
+        "twice_cosine": "4/3",
+        "held_out_recurrence_errors": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "principal_radians_per_appointment": 0.841068671
+      },
+      "near_to_reference_rate_ratio": 0.488827936
+    },
+    "vacant_bank_with_matched_clock_displays": {
+      "formation_coin": 0,
+      "bank_load": 0,
+      "bank_enclosed_thirds": "0",
+      "near_step": "1/3",
+      "reference_step": "1/3",
+      "near_read_by_bank": {
+        "outward_seam_readings": [
+          "-4",
+          "-8/3",
+          "-8/9",
+          "4/27",
+          "-20/81",
+          "-440/243",
+          "-2552/729",
+          "-9164/2187",
+          "-22436/6561"
+        ],
+        "initial_kick": "4/3",
+        "twice_cosine": "4/3",
+        "held_out_recurrence_errors": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "principal_radians_per_appointment": 0.841068671
+      },
+      "reference_read": {
+        "outward_seam_readings": [
+          "1",
+          "1/3",
+          "-5/9",
+          "-29/27",
+          "-71/81",
+          "-23/243",
+          "547/729",
+          "2395/2187",
+          "4657/6561"
+        ],
+        "initial_kick": "-2/3",
+        "twice_cosine": "4/3",
+        "held_out_recurrence_errors": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "principal_radians_per_appointment": 0.841068671
+      },
+      "near_to_reference_rate_ratio": 1.0
+    },
+    "extra_circulations_near_and_rim_thirds": [
+      3,
+      15
+    ],
+    "fresh_journal_vacant_occupied": [
+      {
+        "bank_load_record": 0,
+        "source_first_version_reading_bank_load": 1,
+        "bank_productive_versions": 3,
+        "inclusive_diamond_counts_at_versions_1_2_3": [
+          2,
+          5,
+          7
+        ],
+        "interval_3_to_interval_1_count_ratio": "7/2"
+      },
+      {
+        "bank_load_record": 1,
+        "source_first_version_reading_bank_load": 1,
+        "bank_productive_versions": 3,
+        "inclusive_diamond_counts_at_versions_1_2_3": [
+          2,
+          5,
+          7
+        ],
+        "interval_3_to_interval_1_count_ratio": "7/2"
+      }
+    ],
+    "held_source_bank_seam_control": {
+      "bank_load_record": 1,
+      "source_first_version_reading_bank_load": 5,
+      "bank_productive_versions": 5,
+      "inclusive_diamond_counts_at_versions_1_2_3": [
+        2,
+        4,
+        6
+      ],
+      "interval_3_to_interval_1_count_ratio": "3"
+    },
+    "scope": "Matched final-law preparations park the lower charge at source or deliver it to bank. The bank's clock face includes the transfer seam. Two local exact flux readers resolve its initial display and its recurrence on the discrete frequency branch [0,pi]. The fresh ring journal publishes separate sharp loads after the custody decision. Its complete ancestry comprises the enrolled ring's productive value-supplying and local records. This count comparison has no independently certified 1+3 diamond-volume refinement or law mapping a bank rest energy into the two clock rates. A common energy per stock never enters either reader. No gravitational mass or upper mass bound follows from equal rates."
+  },
+  "particle_and_hole": {
+    "source": {
+      "release": "20261203-electric-seams-v1",
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+      "native_ports_sha256": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+      "source_partner": [
+        1597149965,
+        1597149967
+      ],
+      "archive_rows": [
+        11082974,
+        11082976
+      ],
+      "formation_slots": [
+        1,
+        0
+      ],
+      "formation_mouths": [
+        10,
+        8
+      ],
+      "formation_coin": 0,
+      "conditional_lower_weight_given_coin": "1/2",
+      "weight_of_coin_and_herald_per_strict_birth": "1/4",
+      "enclosed_charge_thirds": [
+        -3,
+        0
+      ]
+    },
+    "donor_rail": [
+      1597149965,
+      1597149957
+    ],
+    "receiver_rail": [
+      1597149962,
+      1597149963
+    ],
+    "extra_lower_source": 1597150002,
+    "births": [
+      {
+        "formation_coin": 0,
+        "six_colour_reference_sites": [
+          1597149959,
+          1597149964,
+          1597149966,
+          1597149956,
+          1597150003,
+          1597149953
+        ],
+        "initial_filled_and_empty_rails": [
+          [
+            5,
+            5
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "transferred_rail_words": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "charged_receiver_and_donor_hole_relative_thirds": [
+          -3,
+          3
+        ],
+        "field_budget_before_and_after": [
+          "65/36",
+          "65/36"
+        ],
+        "transfer_flux_thirds_before_after": [
+          "-3/2",
+          "3/2"
+        ]
+      },
+      {
+        "formation_coin": 1,
+        "six_colour_reference_sites": [
+          1597149959,
+          1597149964,
+          1597149966,
+          1597149956,
+          1597150003,
+          1597149953
+        ],
+        "initial_filled_and_empty_rails": [
+          [
+            5,
+            5
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "transferred_rail_words": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "charged_receiver_and_donor_hole_relative_thirds": [
+          -3,
+          3
+        ],
+        "field_budget_before_and_after": [
+          "65/36",
+          "65/36"
+        ],
+        "transfer_flux_thirds_before_after": [
+          "-3/2",
+          "3/2"
+        ]
+      }
+    ],
+    "local_port_swap_access_for_matched_copies": {
+      "tag_birth_to_delivery": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "tag_birth_to_donor_meter": [
+        [
+          10,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "donor_reference_arrival_to_meter": [
+        [
+          8,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "tag_arrival_to_particle_meter": [
+        [
+          2,
+          10
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    },
+    "trials_per_bank": 524288,
+    "seed": 2026120387,
+    "rail_records": [
+      {
+        "setting": "filled_before",
+        "contrast_squared": 0,
+        "joint_odd_swap_clicks": 0,
+        "contact_mean": 0.0
+      },
+      {
+        "setting": "empty_before",
+        "contrast_squared": 0,
+        "joint_odd_swap_clicks": 0,
+        "contact_mean": 0.0
+      },
+      {
+        "setting": "donor_hole_after",
+        "contrast_squared": 1,
+        "joint_odd_swap_clicks": 261983,
+        "contact_mean": 8.499692917
+      },
+      {
+        "setting": "receiver_particle_after",
+        "contrast_squared": 1,
+        "joint_odd_swap_clicks": 262341,
+        "contact_mean": 8.500375748
+      }
+    ],
+    "inferred_combined_excess": 17.000068665,
+    "simultaneous_99pc_pair_halfwidth": 0.004780756,
+    "occupied_hole_alternatives": [
+      {
+        "offset_per_stock": 0,
+        "contact_on_particle": 8.5,
+        "contact_on_hole": 8.5,
+        "combined_contact_on": 17.0,
+        "contact_parked_particle": 0,
+        "contact_parked_hole": 0,
+        "combined_contact_parked": 0
+      },
+      {
+        "offset_per_stock": 4,
+        "contact_on_particle": 12.5,
+        "contact_on_hole": 4.5,
+        "combined_contact_on": 17.0,
+        "contact_parked_particle": 4,
+        "contact_parked_hole": -4,
+        "combined_contact_parked": 0
+      }
+    ],
+    "five_propagator_exposures": [
+      0.0,
+      0.523598776,
+      0.785398163,
+      1.570796327,
+      3.141592654
+    ],
+    "guard": {
+      "tested_stock_permutations": 5040,
+      "preserving_guard_with_vacancy_to_lower": 0,
+      "partial_trace_of_strict_guard_diagonal": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "local_unitary_scope": "If an independent on-site U on the first factor and V on the second preserve the sharp strict projector, its partial trace must obey U P U-adjoint = P. The vacuum belongs to P; the sharp lower is orthogonal to P. This excludes that sharp image on the full menu."
+    },
+    "scope": "Commissioned filled and empty rails on native enrolled seams. A further sharp lower fills the donor reference, six positive electrodes balance the circuit, and local full swaps bring stocks to the indicated gateway mouths on matched meter copies. The joint odd-swap meter includes the compensating link. A positive charge relative to the filled donor is a hole. An emergent collective particle\u2013antiparticle symmetry giving independent equality of physical rest energies is a separate premise."
+  },
+  "joint_reading_rank": {
+    "energy_columns": [
+      "source_open",
+      "source_parked",
+      "bank_open",
+      "bank_parked",
+      "donor_hole_parked"
+    ],
+    "reading_coefficients": {
+      "source_switch": [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "bank_switch": [
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "delivery_open_to_open": [
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "parked_absorber_minus_parked_donor": [
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "parked_particle_plus_hole": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "clock_rate_response_to_loading_energies": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "exact_rank": 4,
+    "invisible_translation": [
+      1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    "rank_if_additional_premise_is_measured": {
+      "independent_parked_bank_energy": 5,
+      "particle_minus_hole_on_same_reference": 5
+    }
+  }
+}

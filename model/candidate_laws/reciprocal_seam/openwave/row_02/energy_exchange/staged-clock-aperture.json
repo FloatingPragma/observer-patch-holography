@@ -1,0 +1,345 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "clock_units": "booked raw and corrected exposures in pi/6 units",
+  "unacquired": {
+    "clock_quadrature_byte": 255,
+    "exposure_words": [
+      65535,
+      65535
+    ]
+  },
+  "earlier_staging_fixture": {
+    "release": "20261201-versioned-v3",
+    "sha256": "5af5bdddec69a775663aff3e461263326f771ec0392ecb940d13fa6989dc4fbb"
+  },
+  "sharp_electric_scope": "matched sharp electric cohort; primary flux is the change from preparation",
+  "runs": [
+    {
+      "run": "level202-r2582",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "material_sha256": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96",
+      "electric_sha256": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157",
+      "primary_contacts": {
+        "formation": [
+          {
+            "offset": 1597149965,
+            "slot": 1,
+            "gateway_word": 18,
+            "gateway_depth": 1,
+            "home_loads": [
+              2,
+              1
+            ],
+            "settled_charge_thirds": -3,
+            "outward_flux_change_thirds": 0
+          },
+          {
+            "offset": 1597149967,
+            "slot": 0,
+            "gateway_word": 24,
+            "gateway_depth": 1,
+            "home_loads": [
+              0,
+              1
+            ],
+            "settled_charge_thirds": 0,
+            "outward_flux_change_thirds": 0
+          }
+        ],
+        "staged_service": [
+          {
+            "offset": 1597149965,
+            "slot": 0,
+            "gateway_word": 1,
+            "gateway_depth": 2,
+            "home_loads": [
+              2,
+              1
+            ],
+            "settled_charge_thirds": -3,
+            "outward_flux_change_thirds": 0
+          },
+          {
+            "offset": 1597149962,
+            "slot": 2,
+            "gateway_word": 4,
+            "gateway_depth": 2,
+            "home_loads": [
+              0,
+              0
+            ],
+            "settled_charge_thirds": 0,
+            "outward_flux_change_thirds": 0
+          }
+        ]
+      },
+      "station_clock_records": [
+        {
+          "offset": 1597149962,
+          "native_storage_row": 8489717,
+          "status_byte": 2,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597149965,
+          "native_storage_row": 8489720,
+          "status_byte": 1,
+          "clock_quadrature_byte": 4,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 55,
+          "booked_receiver_offset": 1597149967
+        },
+        {
+          "offset": 1597149967,
+          "native_storage_row": 8489722,
+          "status_byte": 3,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        }
+      ],
+      "acquired_clocks_on_staged_service": [],
+      "adjacent_acquired_clock_controls": [
+        {
+          "offset": 1597150009,
+          "native_storage_row": 8489764,
+          "status_byte": 1,
+          "clock_quadrature_byte": 0,
+          "exposure_words": [
+            97,
+            181
+          ],
+          "trial": 17,
+          "booked_receiver_offset": 1597150011
+        }
+      ]
+    },
+    {
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "material_sha256": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+      "electric_sha256": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+      "primary_contacts": {
+        "formation": [
+          {
+            "offset": 1597149965,
+            "slot": 1,
+            "gateway_word": 18,
+            "gateway_depth": 1,
+            "home_loads": [
+              2,
+              1
+            ],
+            "settled_charge_thirds": -3,
+            "outward_flux_change_thirds": 0
+          },
+          {
+            "offset": 1597149967,
+            "slot": 0,
+            "gateway_word": 24,
+            "gateway_depth": 1,
+            "home_loads": [
+              0,
+              1
+            ],
+            "settled_charge_thirds": 0,
+            "outward_flux_change_thirds": 0
+          }
+        ],
+        "staged_service": [
+          {
+            "offset": 1597149965,
+            "slot": 0,
+            "gateway_word": 1,
+            "gateway_depth": 2,
+            "home_loads": [
+              2,
+              1
+            ],
+            "settled_charge_thirds": -3,
+            "outward_flux_change_thirds": 0
+          },
+          {
+            "offset": 1597149962,
+            "slot": 2,
+            "gateway_word": 4,
+            "gateway_depth": 2,
+            "home_loads": [
+              0,
+              0
+            ],
+            "settled_charge_thirds": 0,
+            "outward_flux_change_thirds": 0
+          }
+        ]
+      },
+      "station_clock_records": [
+        {
+          "offset": 1597149962,
+          "native_storage_row": 11082971,
+          "status_byte": 2,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597149965,
+          "native_storage_row": 11082974,
+          "status_byte": 1,
+          "clock_quadrature_byte": 4,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 55,
+          "booked_receiver_offset": 1597149967
+        },
+        {
+          "offset": 1597149967,
+          "native_storage_row": 11082976,
+          "status_byte": 3,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        }
+      ],
+      "acquired_clocks_on_staged_service": [],
+      "adjacent_acquired_clock_controls": [
+        {
+          "offset": 1597150009,
+          "native_storage_row": 11083018,
+          "status_byte": 1,
+          "clock_quadrature_byte": 0,
+          "exposure_words": [
+            97,
+            181
+          ],
+          "trial": 17,
+          "booked_receiver_offset": 1597150011
+        }
+      ]
+    },
+    {
+      "run": "level202-r7904",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "material_sha256": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+      "electric_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+      "primary_contacts": {
+        "formation": [
+          {
+            "offset": 1597149965,
+            "slot": 1,
+            "gateway_word": 18,
+            "gateway_depth": 1,
+            "home_loads": [
+              2,
+              1
+            ],
+            "settled_charge_thirds": -3,
+            "outward_flux_change_thirds": 0
+          },
+          {
+            "offset": 1597149967,
+            "slot": 0,
+            "gateway_word": 24,
+            "gateway_depth": 1,
+            "home_loads": [
+              0,
+              1
+            ],
+            "settled_charge_thirds": 0,
+            "outward_flux_change_thirds": 0
+          }
+        ],
+        "staged_service": [
+          {
+            "offset": 1597149965,
+            "slot": 0,
+            "gateway_word": 1,
+            "gateway_depth": 2,
+            "home_loads": [
+              2,
+              1
+            ],
+            "settled_charge_thirds": -3,
+            "outward_flux_change_thirds": 0
+          },
+          {
+            "offset": 1597149962,
+            "slot": 2,
+            "gateway_word": 4,
+            "gateway_depth": 2,
+            "home_loads": [
+              0,
+              0
+            ],
+            "settled_charge_thirds": 0,
+            "outward_flux_change_thirds": 0
+          }
+        ]
+      },
+      "station_clock_records": [
+        {
+          "offset": 1597149962,
+          "native_storage_row": 82549227,
+          "status_byte": 2,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597149965,
+          "native_storage_row": 82549230,
+          "status_byte": 1,
+          "clock_quadrature_byte": 4,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 55,
+          "booked_receiver_offset": 1597149967
+        },
+        {
+          "offset": 1597149967,
+          "native_storage_row": 82549232,
+          "status_byte": 3,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        }
+      ],
+      "acquired_clocks_on_staged_service": [],
+      "adjacent_acquired_clock_controls": [
+        {
+          "offset": 1597150009,
+          "native_storage_row": 82549274,
+          "status_byte": 1,
+          "clock_quadrature_byte": 0,
+          "exposure_words": [
+            97,
+            181
+          ],
+          "trial": 17,
+          "booked_receiver_offset": 1597150011
+        }
+      ]
+    }
+  ]
+}

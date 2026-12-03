@@ -1,0 +1,292 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "clock_units": "booked raw and corrected exposures in pi/6 units",
+  "unacquired": {
+    "clock_quadrature_byte": 255,
+    "exposure_words": [
+      65535,
+      65535
+    ]
+  },
+  "runs": [
+    {
+      "run": "level202-r2582",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "material_sha256": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96",
+      "rim_records": [
+        {
+          "offset": 1597173417,
+          "native_storage_row": 8513172,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173419,
+          "native_storage_row": 8513174,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173416,
+          "native_storage_row": 8513171,
+          "status_byte": 2,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173460,
+          "native_storage_row": 8513215,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173463,
+          "native_storage_row": 8513218,
+          "status_byte": 3,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173462,
+          "native_storage_row": 8513217,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        }
+      ],
+      "adjacent_acquired_clock_controls": [
+        {
+          "offset": 1597173418,
+          "native_storage_row": 8513173,
+          "status_byte": 1,
+          "clock_quadrature_byte": 4,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 93,
+          "booked_receiver_offset": 1597173419
+        },
+        {
+          "offset": 1597173492,
+          "native_storage_row": 8513247,
+          "status_byte": 1,
+          "clock_quadrature_byte": 0,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 66,
+          "booked_receiver_offset": 1597173495
+        }
+      ]
+    },
+    {
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "material_sha256": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+      "rim_records": [
+        {
+          "offset": 1597173417,
+          "native_storage_row": 11106426,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173419,
+          "native_storage_row": 11106428,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173416,
+          "native_storage_row": 11106425,
+          "status_byte": 2,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173460,
+          "native_storage_row": 11106469,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173463,
+          "native_storage_row": 11106472,
+          "status_byte": 3,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173462,
+          "native_storage_row": 11106471,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        }
+      ],
+      "adjacent_acquired_clock_controls": [
+        {
+          "offset": 1597173418,
+          "native_storage_row": 11106427,
+          "status_byte": 1,
+          "clock_quadrature_byte": 4,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 93,
+          "booked_receiver_offset": 1597173419
+        },
+        {
+          "offset": 1597173492,
+          "native_storage_row": 11106501,
+          "status_byte": 1,
+          "clock_quadrature_byte": 0,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 66,
+          "booked_receiver_offset": 1597173495
+        }
+      ]
+    },
+    {
+      "run": "level202-r7904",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "material_sha256": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+      "rim_records": [
+        {
+          "offset": 1597173417,
+          "native_storage_row": 82572682,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173419,
+          "native_storage_row": 82572684,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173416,
+          "native_storage_row": 82572681,
+          "status_byte": 2,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173460,
+          "native_storage_row": 82572725,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173463,
+          "native_storage_row": 82572728,
+          "status_byte": 3,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        },
+        {
+          "offset": 1597173462,
+          "native_storage_row": 82572727,
+          "status_byte": 7,
+          "clock_quadrature_byte": 255,
+          "exposure_words": [
+            65535,
+            65535
+          ]
+        }
+      ],
+      "adjacent_acquired_clock_controls": [
+        {
+          "offset": 1597173418,
+          "native_storage_row": 82572683,
+          "status_byte": 1,
+          "clock_quadrature_byte": 4,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 93,
+          "booked_receiver_offset": 1597173419
+        },
+        {
+          "offset": 1597173492,
+          "native_storage_row": 82572757,
+          "status_byte": 1,
+          "clock_quadrature_byte": 0,
+          "exposure_words": [
+            98,
+            182
+          ],
+          "trial": 66,
+          "booked_receiver_offset": 1597173495
+        }
+      ]
+    }
+  ]
+}

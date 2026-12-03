@@ -29,7 +29,7 @@ The primary archive gives an ordered strict receipt, later accepted quiet receip
 
 Two independent readers checked the manifest and agreed on all **577,724** strict births with both endpoints in the radius-3,000 reporting core. In **288,965** of these, the newly charged single was at the formerly vacant endpoint. The charged aperture had **546,053** later ordinary contacts with agreed zero current. In **48,262** births, both endpoints had two later ordinary contacts. These totals exclude births with only one reporting endpoint. [Authenticated census](full-r3000.json) · [Registered Level 202 run](../../../RUNS.md#level-202-central-observer)
 
-The reader authenticated the current radius-3,000 data from the research archive. During this audit, the public query endpoint reported the December 1 release and the December 3 download returned HTTP 403 from this environment. The small LDC cameras provide the separately pinned public inputs for the bounded replay above.
+The public radius-3,000 manifest now matches the digest used by both readers, and the public query endpoint reports the same electric release. The separately pinned LDC cameras supply the small inputs for the bounded replay above. [Public run manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r3000/manifest.json) · [Public query coverage](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000)
 
 ## What the 511 keV anchor still needs
 

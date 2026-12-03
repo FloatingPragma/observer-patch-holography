@@ -21,4 +21,12 @@ theorem five_terminal (drive x b : ℚ) :
       ([1, -2, 0, 2, -1] : List ℚ).foldl (step drive) (x,b) := by
   apply Prod.ext <;> simp only [List.foldl_cons, List.foldl_nil, step] <;> ring
 
+/-- Charged and neutral stocks booked on the same four-step calendar produce
+the same terminal circulation and magnetic word from common initial readings.
+The scalar drive is the charge in the corresponding branch. -/
+theorem joint_birth_terminal (charge₁ charge₂ x b : ℚ) :
+    ([3, -7, 7, -3] : List ℚ).foldl (step charge₁) (x, b) =
+      ([3, -7, 7, -3] : List ℚ).foldl (step charge₂) (x, b) := by
+  apply Prod.ext <;> simp only [List.foldl_cons, List.foldl_nil, step] <;> ring
+
 end ReciprocalSeam.ForwardEcho

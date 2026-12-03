@@ -1,0 +1,273 @@
+{
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "station": 48006007,
+  "clock_face_ports": [
+    1,
+    0,
+    5
+  ],
+  "clock_step": "1/3",
+  "cases": [
+    {
+      "receiver": [
+        48006002,
+        2
+      ],
+      "contact_distance": 1,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 1,
+        "return_hand_word": [
+          "1/9",
+          "-5/3"
+        ],
+        "elapsed_hand_read": 2,
+        "timed_echo": 2
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 1,
+        "return_hand_word": [
+          "-13/27",
+          "-16/9"
+        ],
+        "elapsed_hand_read": 3,
+        "timed_echo": 3
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 1,
+        "return_hand_word": [
+          "1/9",
+          "-5/3"
+        ],
+        "elapsed_hand_read": 2,
+        "timed_echo": null
+      }
+    },
+    {
+      "receiver": [
+        48006002,
+        3
+      ],
+      "contact_distance": 2,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 2,
+        "return_hand_word": [
+          "-74/81",
+          "-35/27"
+        ],
+        "elapsed_hand_read": 4,
+        "timed_echo": 4
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 2,
+        "return_hand_word": [
+          "-253/243",
+          "-31/81"
+        ],
+        "elapsed_hand_read": 5,
+        "timed_echo": 5
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 2,
+        "return_hand_word": [
+          "-74/81",
+          "-35/27"
+        ],
+        "elapsed_hand_read": 4,
+        "timed_echo": null
+      }
+    },
+    {
+      "receiver": [
+        48006002,
+        8
+      ],
+      "contact_distance": 3,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 3,
+        "return_hand_word": [
+          "-599/729",
+          "160/243"
+        ],
+        "elapsed_hand_read": 6,
+        "timed_echo": 6
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 3,
+        "return_hand_word": [
+          "-718/2187",
+          "1079/729"
+        ],
+        "elapsed_hand_read": 7,
+        "timed_echo": 7
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 3,
+        "return_hand_word": [
+          "-599/729",
+          "160/243"
+        ],
+        "elapsed_hand_read": 6,
+        "timed_echo": null
+      }
+    },
+    {
+      "receiver": [
+        48006004,
+        10
+      ],
+      "contact_distance": 4,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 4,
+        "return_hand_word": [
+          "1801/6561",
+          "3955/2187"
+        ],
+        "elapsed_hand_read": 8,
+        "timed_echo": 8
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 4,
+        "return_hand_word": [
+          "15467/19683",
+          "10064/6561"
+        ],
+        "elapsed_hand_read": 9,
+        "timed_echo": 9
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 4,
+        "return_hand_word": [
+          "1801/6561",
+          "3955/2187"
+        ],
+        "elapsed_hand_read": 8,
+        "timed_echo": null
+      }
+    },
+    {
+      "receiver": [
+        48006004,
+        0
+      ],
+      "contact_distance": 5,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 5,
+        "return_hand_word": [
+          "61126/59049",
+          "14725/19683"
+        ],
+        "elapsed_hand_read": 10,
+        "timed_echo": 10
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 5,
+        "return_hand_word": [
+          "166427/177147",
+          "-16951/59049"
+        ],
+        "elapsed_hand_read": 11,
+        "timed_echo": 11
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 5,
+        "return_hand_word": [
+          "61126/59049",
+          "14725/19683"
+        ],
+        "elapsed_hand_read": 10,
+        "timed_echo": null
+      }
+    },
+    {
+      "receiver": [
+        48006004,
+        1
+      ],
+      "contact_distance": 6,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 6,
+        "return_hand_word": [
+          "282001/531441",
+          "-217280/177147"
+        ],
+        "elapsed_hand_read": 12,
+        "timed_echo": 12
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 6,
+        "return_hand_word": [
+          "-87838/1594323",
+          "-933841/531441"
+        ],
+        "elapsed_hand_read": 13,
+        "timed_echo": 13
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 6,
+        "return_hand_word": [
+          "282001/531441",
+          "-217280/177147"
+        ],
+        "elapsed_hand_read": 12,
+        "timed_echo": null
+      }
+    },
+    {
+      "receiver": [
+        48006004,
+        9
+      ],
+      "contact_distance": 7,
+      "standard": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 7,
+        "return_hand_word": [
+          "-2977199/4782969",
+          "-2713685/1594323"
+        ],
+        "elapsed_hand_read": 14,
+        "timed_echo": 14
+      },
+      "one_extra_wait": {
+        "remote_tag_acknowledged": true,
+        "outward_hand_read": 7,
+        "return_hand_word": [
+          "-14095453/14348907",
+          "-5163856/4782969"
+        ],
+        "elapsed_hand_read": 15,
+        "timed_echo": 15
+      },
+      "first_transfer_withheld": {
+        "remote_tag_acknowledged": false,
+        "outward_hand_read": 7,
+        "return_hand_word": [
+          "-2977199/4782969",
+          "-2713685/1594323"
+        ],
+        "elapsed_hand_read": 14,
+        "timed_echo": null
+      }
+    }
+  ],
+  "scope": "Elapsed readings from a commissioned colour-tag relay and a local triangular face clock on copies of the same separation chamber. Each completed transfer receives one face-clock exposure. A delayed reply changes elapsed time at fixed distance. No free-flight or proper-length calibration."
+}

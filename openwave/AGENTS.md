@@ -4,6 +4,8 @@
 
 Apply [premise closure on observer records](../AGENTS.md#closing-a-physical-premise) to every row. For an archived run, identify the records the two observers could compare, the instrument that produced them and the precise theorem premise those records establish.
 
+Translate legacy state language into a protocol for observers. Keep the benchmark's physical prediction and spell out the comparison wherever the translation changes what the experiment would measure.
+
 After independent scientific audit of a complete result, create `<n>/PR.md` and include the necessary data
 under that row's decimal number. Record the exact law, evidence pins, replay and candidate-specific controls.
 Link the beginner-friendly Atlas page. A theorem-led result includes a traceable informal derivation and

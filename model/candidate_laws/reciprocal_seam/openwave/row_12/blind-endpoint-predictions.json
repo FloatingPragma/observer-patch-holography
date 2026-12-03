@@ -1,0 +1,4374 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "signed_discovery_sha256": "1751d044ba39a9c3abea913957030860387c67f8bcbe1935c89bd6c0f5c9e0b9",
+  "input_sha256": {
+    "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+    "ports.u8": "875401eb7e66e01c1860f7ddba03a4fee3e9e6e16572db42f4bab590355d3afd",
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6"
+  },
+  "protocol_sha256": "564b6613ab8d5586cf459fb80386f682db08cd23e2f214d6e7bb0a8c818c1e14",
+  "cell_geometry_sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+  "source_window_inclusive": [
+    48006000,
+    48006511
+  ],
+  "screen": {
+    "admitted": 65,
+    "no_initiated_booking": 417,
+    "not_two_retained_singles": 30
+  },
+  "local_icosahedron_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "admissions": [
+    {
+      "source": {
+        "row": 48006002,
+        "key": 1553065049,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006007,
+            1
+          ],
+          [
+            8,
+            48006004,
+            10
+          ],
+          [
+            0,
+            48006719,
+            3
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          7,
+          2,
+          0
+        ]
+      },
+      "receiver": {
+        "row": 48006004,
+        "key": 1553065051,
+        "slot": 0,
+        "gate_port": 10,
+        "gateways": [
+          [
+            10,
+            48006002,
+            8
+          ],
+          [
+            3,
+            48006003,
+            0
+          ],
+          [
+            1,
+            48006001,
+            2
+          ]
+        ],
+        "lower_weak_port": 11,
+        "colour_ports": [
+          10,
+          4,
+          0
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006009,
+        "key": 1553065056,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48011177,
+            10
+          ],
+          [
+            0,
+            48006012,
+            3
+          ],
+          [
+            2,
+            48006105,
+            1
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          3,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006012,
+        "key": 1553065059,
+        "slot": 2,
+        "gate_port": 3,
+        "gateways": [
+          [
+            1,
+            48006010,
+            2
+          ],
+          [
+            10,
+            48006011,
+            8
+          ],
+          [
+            3,
+            48006009,
+            0
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          9,
+          4,
+          2
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        -3
+      ],
+      "predicted_receiver_change_thirds": 3
+    },
+    {
+      "source": {
+        "row": 48006016,
+        "key": 1553065063,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006014,
+            8
+          ],
+          [
+            3,
+            48006015,
+            0
+          ],
+          [
+            1,
+            48006013,
+            2
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          7,
+          6,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006013,
+        "key": 1553065060,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006033,
+            3
+          ],
+          [
+            2,
+            48006016,
+            1
+          ],
+          [
+            8,
+            48011185,
+            10
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          5,
+          4,
+          3
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006022,
+        "key": 1553065069,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006019,
+            8
+          ],
+          [
+            3,
+            48006024,
+            0
+          ],
+          [
+            1,
+            48006014,
+            2
+          ]
+        ],
+        "lower_weak_port": 1,
+        "colour_ports": [
+          0,
+          9,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006024,
+        "key": 1553065071,
+        "slot": 0,
+        "gate_port": 0,
+        "gateways": [
+          [
+            0,
+            48006022,
+            3
+          ],
+          [
+            2,
+            48006023,
+            1
+          ],
+          [
+            8,
+            48006021,
+            10
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          1,
+          9,
+          0
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006037,
+        "key": 1553065084,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006031,
+            1
+          ],
+          [
+            8,
+            48006040,
+            10
+          ],
+          [
+            0,
+            48006026,
+            3
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          1,
+          4,
+          3
+        ]
+      },
+      "receiver": {
+        "row": 48006040,
+        "key": 1553065087,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006038,
+            0
+          ],
+          [
+            1,
+            48006039,
+            2
+          ],
+          [
+            10,
+            48006037,
+            8
+          ]
+        ],
+        "lower_weak_port": 1,
+        "colour_ports": [
+          0,
+          5,
+          9
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006041,
+        "key": 1553065088,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            47957849,
+            1
+          ],
+          [
+            8,
+            48006044,
+            10
+          ],
+          [
+            0,
+            48006809,
+            3
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          1,
+          7,
+          5
+        ]
+      },
+      "receiver": {
+        "row": 48006044,
+        "key": 1553065091,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006042,
+            0
+          ],
+          [
+            1,
+            48006043,
+            2
+          ],
+          [
+            10,
+            48006041,
+            8
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          11,
+          2,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        -3
+      ],
+      "predicted_receiver_change_thirds": 3
+    },
+    {
+      "source": {
+        "row": 48006052,
+        "key": 1553065099,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006050,
+            8
+          ],
+          [
+            3,
+            48006051,
+            0
+          ],
+          [
+            1,
+            48006049,
+            2
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          0,
+          6,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006049,
+        "key": 1553065096,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006813,
+            3
+          ],
+          [
+            2,
+            48006052,
+            1
+          ],
+          [
+            8,
+            48006097,
+            10
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          10,
+          8,
+          3
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006070,
+        "key": 1553065117,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006067,
+            8
+          ],
+          [
+            3,
+            48006072,
+            0
+          ],
+          [
+            1,
+            48006062,
+            2
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          6,
+          0,
+          1
+        ]
+      },
+      "receiver": {
+        "row": 48006072,
+        "key": 1553065119,
+        "slot": 0,
+        "gate_port": 0,
+        "gateways": [
+          [
+            0,
+            48006070,
+            3
+          ],
+          [
+            2,
+            48006071,
+            1
+          ],
+          [
+            8,
+            48006069,
+            10
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          11,
+          10,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006086,
+        "key": 1553065133,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006083,
+            0
+          ],
+          [
+            1,
+            48006088,
+            2
+          ],
+          [
+            10,
+            48006078,
+            8
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          3,
+          1,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006088,
+        "key": 1553065135,
+        "slot": 0,
+        "gate_port": 2,
+        "gateways": [
+          [
+            2,
+            48006086,
+            1
+          ],
+          [
+            8,
+            48006087,
+            10
+          ],
+          [
+            0,
+            48006085,
+            3
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          8,
+          9,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006095,
+        "key": 1553065142,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006062,
+            0
+          ],
+          [
+            1,
+            48006096,
+            2
+          ],
+          [
+            10,
+            48006101,
+            8
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          0,
+          7,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006096,
+        "key": 1553065143,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006094,
+            3
+          ],
+          [
+            2,
+            48006095,
+            1
+          ],
+          [
+            8,
+            48006093,
+            10
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          6,
+          3,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006105,
+        "key": 1553065152,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006009,
+            2
+          ],
+          [
+            10,
+            48006108,
+            8
+          ],
+          [
+            3,
+            48005929,
+            0
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          0,
+          7,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006108,
+        "key": 1553065155,
+        "slot": 2,
+        "gate_port": 8,
+        "gateways": [
+          [
+            0,
+            48006106,
+            3
+          ],
+          [
+            2,
+            48006107,
+            1
+          ],
+          [
+            8,
+            48006105,
+            10
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          11,
+          5,
+          7
+        ]
+      },
+      "gate_charges_thirds": [
+        -3,
+        0
+      ],
+      "predicted_receiver_change_thirds": -3
+    },
+    {
+      "source": {
+        "row": 48006114,
+        "key": 1553065161,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006119,
+            2
+          ],
+          [
+            10,
+            48006116,
+            8
+          ],
+          [
+            3,
+            48005935,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          6,
+          10
+        ]
+      },
+      "receiver": {
+        "row": 48006116,
+        "key": 1553065163,
+        "slot": 0,
+        "gate_port": 8,
+        "gateways": [
+          [
+            8,
+            48006114,
+            10
+          ],
+          [
+            0,
+            48006115,
+            3
+          ],
+          [
+            2,
+            48006113,
+            1
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          8,
+          2,
+          9
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006118,
+        "key": 1553065165,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006115,
+            1
+          ],
+          [
+            8,
+            48006120,
+            10
+          ],
+          [
+            0,
+            48006110,
+            3
+          ]
+        ],
+        "lower_weak_port": 1,
+        "colour_ports": [
+          5,
+          7,
+          9
+        ]
+      },
+      "receiver": {
+        "row": 48006120,
+        "key": 1553065167,
+        "slot": 0,
+        "gate_port": 10,
+        "gateways": [
+          [
+            10,
+            48006118,
+            8
+          ],
+          [
+            3,
+            48006119,
+            0
+          ],
+          [
+            1,
+            48006117,
+            2
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          7,
+          3,
+          9
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006134,
+        "key": 1553065181,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006131,
+            10
+          ],
+          [
+            0,
+            48006136,
+            3
+          ],
+          [
+            2,
+            48006126,
+            1
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          8,
+          3,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006136,
+        "key": 1553065183,
+        "slot": 0,
+        "gate_port": 3,
+        "gateways": [
+          [
+            3,
+            48006134,
+            0
+          ],
+          [
+            1,
+            48006135,
+            2
+          ],
+          [
+            10,
+            48006133,
+            8
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          1,
+          6,
+          0
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006142,
+        "key": 1553065189,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006150,
+            8
+          ],
+          [
+            3,
+            48006144,
+            0
+          ],
+          [
+            1,
+            48006163,
+            2
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          3,
+          4,
+          5
+        ]
+      },
+      "receiver": {
+        "row": 48006144,
+        "key": 1553065191,
+        "slot": 0,
+        "gate_port": 0,
+        "gateways": [
+          [
+            0,
+            48006142,
+            3
+          ],
+          [
+            2,
+            48006143,
+            1
+          ],
+          [
+            8,
+            48006141,
+            10
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          5,
+          3,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006151,
+        "key": 1553065198,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006139,
+            1
+          ],
+          [
+            8,
+            48006152,
+            10
+          ],
+          [
+            0,
+            48006146,
+            3
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          3,
+          1,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006152,
+        "key": 1553065199,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006150,
+            2
+          ],
+          [
+            10,
+            48006151,
+            8
+          ],
+          [
+            3,
+            48006149,
+            0
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          7,
+          8,
+          10
+        ]
+      },
+      "gate_charges_thirds": [
+        -3,
+        1
+      ],
+      "predicted_receiver_change_thirds": -4
+    },
+    {
+      "source": {
+        "row": 48006162,
+        "key": 1553065209,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006167,
+            3
+          ],
+          [
+            2,
+            48006164,
+            1
+          ],
+          [
+            8,
+            48006115,
+            10
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          11,
+          9,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006164,
+        "key": 1553065211,
+        "slot": 0,
+        "gate_port": 1,
+        "gateways": [
+          [
+            1,
+            48006162,
+            2
+          ],
+          [
+            10,
+            48006163,
+            8
+          ],
+          [
+            3,
+            48006161,
+            0
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          5,
+          10,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006169,
+        "key": 1553065216,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48008217,
+            3
+          ],
+          [
+            2,
+            48006172,
+            1
+          ],
+          [
+            8,
+            48011545,
+            10
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          3,
+          9,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006172,
+        "key": 1553065219,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006170,
+            8
+          ],
+          [
+            3,
+            48006171,
+            0
+          ],
+          [
+            1,
+            48006169,
+            2
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          6,
+          3,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006179,
+        "key": 1553065226,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006226,
+            1
+          ],
+          [
+            8,
+            48006180,
+            10
+          ],
+          [
+            0,
+            48006182,
+            3
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          1,
+          9,
+          0
+        ]
+      },
+      "receiver": {
+        "row": 48006180,
+        "key": 1553065227,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006178,
+            2
+          ],
+          [
+            10,
+            48006179,
+            8
+          ],
+          [
+            3,
+            48006177,
+            0
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          10,
+          5,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006184,
+        "key": 1553065231,
+        "slot": 2,
+        "gate_port": 0,
+        "gateways": [
+          [
+            2,
+            48006182,
+            1
+          ],
+          [
+            8,
+            48006183,
+            10
+          ],
+          [
+            0,
+            48006181,
+            3
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          3,
+          4,
+          10
+        ]
+      },
+      "receiver": {
+        "row": 48006181,
+        "key": 1553065228,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006175,
+            8
+          ],
+          [
+            3,
+            48006184,
+            0
+          ],
+          [
+            1,
+            48006170,
+            2
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          11,
+          9,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006188,
+        "key": 1553065235,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006186,
+            0
+          ],
+          [
+            1,
+            48006187,
+            2
+          ],
+          [
+            10,
+            48006185,
+            8
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          2,
+          3,
+          9
+        ]
+      },
+      "receiver": {
+        "row": 48006185,
+        "key": 1553065232,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006361,
+            1
+          ],
+          [
+            8,
+            48006188,
+            10
+          ],
+          [
+            0,
+            48008249,
+            3
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          1,
+          9,
+          7
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        -3
+      ],
+      "predicted_receiver_change_thirds": 3
+    },
+    {
+      "source": {
+        "row": 48006190,
+        "key": 1553065237,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006198,
+            3
+          ],
+          [
+            2,
+            48006192,
+            1
+          ],
+          [
+            8,
+            48006223,
+            10
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          2,
+          11,
+          0
+        ]
+      },
+      "receiver": {
+        "row": 48006192,
+        "key": 1553065239,
+        "slot": 0,
+        "gate_port": 1,
+        "gateways": [
+          [
+            1,
+            48006190,
+            2
+          ],
+          [
+            10,
+            48006191,
+            8
+          ],
+          [
+            3,
+            48006189,
+            0
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          9,
+          2,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006195,
+        "key": 1553065242,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006218,
+            10
+          ],
+          [
+            0,
+            48006196,
+            3
+          ],
+          [
+            2,
+            48006198,
+            1
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          9,
+          2,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006196,
+        "key": 1553065243,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006194,
+            8
+          ],
+          [
+            3,
+            48006195,
+            0
+          ],
+          [
+            1,
+            48006193,
+            2
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          6,
+          0,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006209,
+        "key": 1553065256,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006397,
+            1
+          ],
+          [
+            8,
+            48006212,
+            10
+          ],
+          [
+            0,
+            48006221,
+            3
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          8,
+          2,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006212,
+        "key": 1553065259,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006210,
+            0
+          ],
+          [
+            1,
+            48006211,
+            2
+          ],
+          [
+            10,
+            48006209,
+            8
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          5,
+          1,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006213,
+        "key": 1553065260,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006207,
+            2
+          ],
+          [
+            10,
+            48006216,
+            8
+          ],
+          [
+            3,
+            48006202,
+            0
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          0,
+          6,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006216,
+        "key": 1553065263,
+        "slot": 2,
+        "gate_port": 8,
+        "gateways": [
+          [
+            0,
+            48006214,
+            3
+          ],
+          [
+            2,
+            48006215,
+            1
+          ],
+          [
+            8,
+            48006213,
+            10
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          1,
+          0,
+          8
+        ]
+      },
+      "gate_charges_thirds": [
+        -3,
+        1
+      ],
+      "predicted_receiver_change_thirds": -4
+    },
+    {
+      "source": {
+        "row": 48006218,
+        "key": 1553065265,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006229,
+            0
+          ],
+          [
+            1,
+            48006220,
+            2
+          ],
+          [
+            10,
+            48006195,
+            8
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          11,
+          9,
+          0
+        ]
+      },
+      "receiver": {
+        "row": 48006220,
+        "key": 1553065267,
+        "slot": 0,
+        "gate_port": 2,
+        "gateways": [
+          [
+            2,
+            48006218,
+            1
+          ],
+          [
+            8,
+            48006219,
+            10
+          ],
+          [
+            0,
+            48006217,
+            3
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          0,
+          9,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006225,
+        "key": 1553065272,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006177,
+            2
+          ],
+          [
+            10,
+            48006228,
+            8
+          ],
+          [
+            3,
+            48006205,
+            0
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          11,
+          4,
+          9
+        ]
+      },
+      "receiver": {
+        "row": 48006228,
+        "key": 1553065275,
+        "slot": 2,
+        "gate_port": 8,
+        "gateways": [
+          [
+            0,
+            48006226,
+            3
+          ],
+          [
+            2,
+            48006227,
+            1
+          ],
+          [
+            8,
+            48006225,
+            10
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          3,
+          10
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006231,
+        "key": 1553065278,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006219,
+            3
+          ],
+          [
+            2,
+            48006232,
+            1
+          ],
+          [
+            8,
+            48006226,
+            10
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          1,
+          3,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006232,
+        "key": 1553065279,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006230,
+            0
+          ],
+          [
+            1,
+            48006231,
+            2
+          ],
+          [
+            10,
+            48006229,
+            8
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          10,
+          8,
+          2
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006236,
+        "key": 1553065283,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006234,
+            0
+          ],
+          [
+            1,
+            48006235,
+            2
+          ],
+          [
+            10,
+            48006233,
+            8
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          6,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006233,
+        "key": 1553065280,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006745,
+            1
+          ],
+          [
+            8,
+            48006236,
+            10
+          ],
+          [
+            0,
+            48008345,
+            3
+          ]
+        ],
+        "lower_weak_port": 11,
+        "colour_ports": [
+          5,
+          2,
+          0
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006237,
+        "key": 1553065284,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006281,
+            10
+          ],
+          [
+            0,
+            48006240,
+            3
+          ],
+          [
+            2,
+            48006753,
+            1
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          1,
+          0,
+          8
+        ]
+      },
+      "receiver": {
+        "row": 48006240,
+        "key": 1553065287,
+        "slot": 2,
+        "gate_port": 3,
+        "gateways": [
+          [
+            1,
+            48006238,
+            2
+          ],
+          [
+            10,
+            48006239,
+            8
+          ],
+          [
+            3,
+            48006237,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          6,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006242,
+        "key": 1553065289,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006247,
+            1
+          ],
+          [
+            8,
+            48006244,
+            10
+          ],
+          [
+            0,
+            48008351,
+            3
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          5,
+          3,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006244,
+        "key": 1553065291,
+        "slot": 0,
+        "gate_port": 10,
+        "gateways": [
+          [
+            10,
+            48006242,
+            8
+          ],
+          [
+            3,
+            48006243,
+            0
+          ],
+          [
+            1,
+            48006241,
+            2
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          7,
+          0,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        -3
+      ],
+      "predicted_receiver_change_thirds": 3
+    },
+    {
+      "source": {
+        "row": 48006251,
+        "key": 1553065298,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006778,
+            1
+          ],
+          [
+            8,
+            48006252,
+            10
+          ],
+          [
+            0,
+            48006263,
+            3
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          6,
+          2,
+          9
+        ]
+      },
+      "receiver": {
+        "row": 48006252,
+        "key": 1553065299,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006250,
+            2
+          ],
+          [
+            10,
+            48006251,
+            8
+          ],
+          [
+            3,
+            48006249,
+            0
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          8,
+          6,
+          2
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006253,
+        "key": 1553065300,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006285,
+            3
+          ],
+          [
+            2,
+            48006256,
+            1
+          ],
+          [
+            8,
+            48006385,
+            10
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          3,
+          10,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006256,
+        "key": 1553065303,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006254,
+            8
+          ],
+          [
+            3,
+            48006255,
+            0
+          ],
+          [
+            1,
+            48006253,
+            2
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          3,
+          5,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006260,
+        "key": 1553065307,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006258,
+            0
+          ],
+          [
+            1,
+            48006259,
+            2
+          ],
+          [
+            10,
+            48006257,
+            8
+          ]
+        ],
+        "lower_weak_port": 1,
+        "colour_ports": [
+          5,
+          8,
+          9
+        ]
+      },
+      "receiver": {
+        "row": 48006257,
+        "key": 1553065304,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006781,
+            1
+          ],
+          [
+            8,
+            48006260,
+            10
+          ],
+          [
+            0,
+            48006281,
+            3
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          5,
+          1,
+          8
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006271,
+        "key": 1553065318,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48008370,
+            3
+          ],
+          [
+            2,
+            48006272,
+            1
+          ],
+          [
+            8,
+            48006277,
+            10
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          11,
+          0,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006272,
+        "key": 1553065319,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006270,
+            0
+          ],
+          [
+            1,
+            48006271,
+            2
+          ],
+          [
+            10,
+            48006269,
+            8
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          8,
+          6,
+          9
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006273,
+        "key": 1553065320,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006365,
+            10
+          ],
+          [
+            0,
+            48006276,
+            3
+          ],
+          [
+            2,
+            48006285,
+            1
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          9,
+          5,
+          3
+        ]
+      },
+      "receiver": {
+        "row": 48006276,
+        "key": 1553065323,
+        "slot": 2,
+        "gate_port": 3,
+        "gateways": [
+          [
+            1,
+            48006274,
+            2
+          ],
+          [
+            10,
+            48006275,
+            8
+          ],
+          [
+            3,
+            48006273,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          6,
+          10,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006279,
+        "key": 1553065326,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006267,
+            2
+          ],
+          [
+            10,
+            48006280,
+            8
+          ],
+          [
+            3,
+            48006274,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          11,
+          10
+        ]
+      },
+      "receiver": {
+        "row": 48006280,
+        "key": 1553065327,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006278,
+            1
+          ],
+          [
+            8,
+            48006279,
+            10
+          ],
+          [
+            0,
+            48006277,
+            3
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          2,
+          6,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006281,
+        "key": 1553065328,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006257,
+            0
+          ],
+          [
+            1,
+            48006284,
+            2
+          ],
+          [
+            10,
+            48006237,
+            8
+          ]
+        ],
+        "lower_weak_port": 11,
+        "colour_ports": [
+          2,
+          5,
+          0
+        ]
+      },
+      "receiver": {
+        "row": 48006284,
+        "key": 1553065331,
+        "slot": 2,
+        "gate_port": 2,
+        "gateways": [
+          [
+            8,
+            48006282,
+            10
+          ],
+          [
+            0,
+            48006283,
+            3
+          ],
+          [
+            2,
+            48006281,
+            1
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          4,
+          6,
+          8
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006290,
+        "key": 1553065337,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006295,
+            0
+          ],
+          [
+            1,
+            48006292,
+            2
+          ],
+          [
+            10,
+            48006243,
+            8
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          11,
+          10,
+          3
+        ]
+      },
+      "receiver": {
+        "row": 48006292,
+        "key": 1553065339,
+        "slot": 0,
+        "gate_port": 2,
+        "gateways": [
+          [
+            2,
+            48006290,
+            1
+          ],
+          [
+            8,
+            48006291,
+            10
+          ],
+          [
+            0,
+            48006289,
+            3
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          8,
+          5,
+          3
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006299,
+        "key": 1553065346,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006682,
+            1
+          ],
+          [
+            8,
+            48006300,
+            10
+          ],
+          [
+            0,
+            48006311,
+            3
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          10,
+          3,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006300,
+        "key": 1553065347,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006298,
+            2
+          ],
+          [
+            10,
+            48006299,
+            8
+          ],
+          [
+            3,
+            48006297,
+            0
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          11,
+          1,
+          0
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006304,
+        "key": 1553065351,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006302,
+            8
+          ],
+          [
+            3,
+            48006303,
+            0
+          ],
+          [
+            1,
+            48006301,
+            2
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          0,
+          9,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006301,
+        "key": 1553065348,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006345,
+            3
+          ],
+          [
+            2,
+            48006304,
+            1
+          ],
+          [
+            8,
+            48011617,
+            10
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          1,
+          11,
+          5
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006310,
+        "key": 1553065357,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006307,
+            8
+          ],
+          [
+            3,
+            48006312,
+            0
+          ],
+          [
+            1,
+            48006302,
+            2
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          11,
+          9,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006312,
+        "key": 1553065359,
+        "slot": 0,
+        "gate_port": 0,
+        "gateways": [
+          [
+            0,
+            48006310,
+            3
+          ],
+          [
+            2,
+            48006311,
+            1
+          ],
+          [
+            8,
+            48006309,
+            10
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          0,
+          6,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006325,
+        "key": 1553065372,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006319,
+            8
+          ],
+          [
+            3,
+            48006328,
+            0
+          ],
+          [
+            1,
+            48006314,
+            2
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          3,
+          4,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006328,
+        "key": 1553065375,
+        "slot": 2,
+        "gate_port": 0,
+        "gateways": [
+          [
+            2,
+            48006326,
+            1
+          ],
+          [
+            8,
+            48006327,
+            10
+          ],
+          [
+            0,
+            48006325,
+            3
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          0,
+          1,
+          9
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006336,
+        "key": 1553065383,
+        "slot": 2,
+        "gate_port": 3,
+        "gateways": [
+          [
+            1,
+            48006334,
+            2
+          ],
+          [
+            10,
+            48006335,
+            8
+          ],
+          [
+            3,
+            48006333,
+            0
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          6,
+          8,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006333,
+        "key": 1553065380,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006353,
+            10
+          ],
+          [
+            0,
+            48006336,
+            3
+          ],
+          [
+            2,
+            48006705,
+            1
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          5,
+          3,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        -3,
+        0
+      ],
+      "predicted_receiver_change_thirds": -3
+    },
+    {
+      "source": {
+        "row": 48006339,
+        "key": 1553065386,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006350,
+            10
+          ],
+          [
+            0,
+            48006340,
+            3
+          ],
+          [
+            2,
+            48006342,
+            1
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          3,
+          7,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006340,
+        "key": 1553065387,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006338,
+            8
+          ],
+          [
+            3,
+            48006339,
+            0
+          ],
+          [
+            1,
+            48006337,
+            2
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          8,
+          2,
+          3
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006344,
+        "key": 1553065391,
+        "slot": 2,
+        "gate_port": 2,
+        "gateways": [
+          [
+            8,
+            48006342,
+            10
+          ],
+          [
+            0,
+            48006343,
+            3
+          ],
+          [
+            2,
+            48006341,
+            1
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          9,
+          8,
+          2
+        ]
+      },
+      "receiver": {
+        "row": 48006341,
+        "key": 1553065388,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006335,
+            0
+          ],
+          [
+            1,
+            48006344,
+            2
+          ],
+          [
+            10,
+            48006330,
+            8
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          8,
+          2,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006345,
+        "key": 1553065392,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006321,
+            2
+          ],
+          [
+            10,
+            48006348,
+            8
+          ],
+          [
+            3,
+            48006301,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          10,
+          3,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006348,
+        "key": 1553065395,
+        "slot": 2,
+        "gate_port": 8,
+        "gateways": [
+          [
+            0,
+            48006346,
+            3
+          ],
+          [
+            2,
+            48006347,
+            1
+          ],
+          [
+            8,
+            48006345,
+            10
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          0,
+          4,
+          1
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006351,
+        "key": 1553065398,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006318,
+            2
+          ],
+          [
+            10,
+            48006352,
+            8
+          ],
+          [
+            3,
+            48006357,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          4,
+          3,
+          11
+        ]
+      },
+      "receiver": {
+        "row": 48006352,
+        "key": 1553065399,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006350,
+            1
+          ],
+          [
+            8,
+            48006351,
+            10
+          ],
+          [
+            0,
+            48006349,
+            3
+          ]
+        ],
+        "lower_weak_port": 1,
+        "colour_ports": [
+          5,
+          9,
+          0
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006359,
+        "key": 1553065406,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006347,
+            10
+          ],
+          [
+            0,
+            48006360,
+            3
+          ],
+          [
+            2,
+            48006354,
+            1
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          3,
+          7,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006360,
+        "key": 1553065407,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006358,
+            8
+          ],
+          [
+            3,
+            48006359,
+            0
+          ],
+          [
+            1,
+            48006357,
+            2
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          11,
+          4,
+          10
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006367,
+        "key": 1553065414,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006274,
+            8
+          ],
+          [
+            3,
+            48006368,
+            0
+          ],
+          [
+            1,
+            48006373,
+            2
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          11,
+          1,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006368,
+        "key": 1553065415,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006366,
+            10
+          ],
+          [
+            0,
+            48006367,
+            3
+          ],
+          [
+            2,
+            48006365,
+            1
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          4,
+          8,
+          2
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006374,
+        "key": 1553065421,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006371,
+            10
+          ],
+          [
+            0,
+            48006376,
+            3
+          ],
+          [
+            2,
+            48006366,
+            1
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          0,
+          1,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006376,
+        "key": 1553065423,
+        "slot": 0,
+        "gate_port": 3,
+        "gateways": [
+          [
+            3,
+            48006374,
+            0
+          ],
+          [
+            1,
+            48006375,
+            2
+          ],
+          [
+            10,
+            48006373,
+            8
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          5,
+          3,
+          9
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006379,
+        "key": 1553065426,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006250,
+            8
+          ],
+          [
+            3,
+            48006380,
+            0
+          ],
+          [
+            1,
+            48006391,
+            2
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          7,
+          3,
+          8
+        ]
+      },
+      "receiver": {
+        "row": 48006380,
+        "key": 1553065427,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006378,
+            10
+          ],
+          [
+            0,
+            48006379,
+            3
+          ],
+          [
+            2,
+            48006377,
+            1
+          ]
+        ],
+        "lower_weak_port": 6,
+        "colour_ports": [
+          8,
+          7,
+          10
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006383,
+        "key": 1553065430,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006338,
+            0
+          ],
+          [
+            1,
+            48006384,
+            2
+          ],
+          [
+            10,
+            48006389,
+            8
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          6,
+          1,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006384,
+        "key": 1553065431,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006382,
+            3
+          ],
+          [
+            2,
+            48006383,
+            1
+          ],
+          [
+            8,
+            48006381,
+            10
+          ]
+        ],
+        "lower_weak_port": 11,
+        "colour_ports": [
+          0,
+          2,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006393,
+        "key": 1553065440,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006201,
+            2
+          ],
+          [
+            10,
+            48006396,
+            8
+          ],
+          [
+            3,
+            48006313,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          3,
+          10,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006396,
+        "key": 1553065443,
+        "slot": 2,
+        "gate_port": 8,
+        "gateways": [
+          [
+            0,
+            48006394,
+            3
+          ],
+          [
+            2,
+            48006395,
+            1
+          ],
+          [
+            8,
+            48006393,
+            10
+          ]
+        ],
+        "lower_weak_port": 5,
+        "colour_ports": [
+          1,
+          0,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006406,
+        "key": 1553065453,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006403,
+            1
+          ],
+          [
+            8,
+            48006408,
+            10
+          ],
+          [
+            0,
+            48006398,
+            3
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          1,
+          10,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006408,
+        "key": 1553065455,
+        "slot": 0,
+        "gate_port": 10,
+        "gateways": [
+          [
+            10,
+            48006406,
+            8
+          ],
+          [
+            3,
+            48006407,
+            0
+          ],
+          [
+            1,
+            48006405,
+            2
+          ]
+        ],
+        "lower_weak_port": 11,
+        "colour_ports": [
+          0,
+          10,
+          4
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006422,
+        "key": 1553065469,
+        "slot": 1,
+        "gate_port": 10,
+        "gateways": [
+          [
+            1,
+            48006419,
+            2
+          ],
+          [
+            10,
+            48006424,
+            8
+          ],
+          [
+            3,
+            48006414,
+            0
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          10,
+          6,
+          8
+        ]
+      },
+      "receiver": {
+        "row": 48006424,
+        "key": 1553065471,
+        "slot": 0,
+        "gate_port": 8,
+        "gateways": [
+          [
+            8,
+            48006422,
+            10
+          ],
+          [
+            0,
+            48006423,
+            3
+          ],
+          [
+            2,
+            48006421,
+            1
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          6,
+          11,
+          3
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006428,
+        "key": 1553065475,
+        "slot": 2,
+        "gate_port": 10,
+        "gateways": [
+          [
+            3,
+            48006426,
+            0
+          ],
+          [
+            1,
+            48006427,
+            2
+          ],
+          [
+            10,
+            48006425,
+            8
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          1,
+          5,
+          8
+        ]
+      },
+      "receiver": {
+        "row": 48006425,
+        "key": 1553065472,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            47958041,
+            1
+          ],
+          [
+            8,
+            48006428,
+            10
+          ],
+          [
+            0,
+            48007961,
+            3
+          ]
+        ],
+        "lower_weak_port": 3,
+        "colour_ports": [
+          9,
+          2,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006440,
+        "key": 1553065487,
+        "slot": 2,
+        "gate_port": 2,
+        "gateways": [
+          [
+            8,
+            48006438,
+            10
+          ],
+          [
+            0,
+            48006439,
+            3
+          ],
+          [
+            2,
+            48006437,
+            1
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          5,
+          1,
+          8
+        ]
+      },
+      "receiver": {
+        "row": 48006437,
+        "key": 1553065484,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006431,
+            0
+          ],
+          [
+            1,
+            48006440,
+            2
+          ],
+          [
+            10,
+            48006426,
+            8
+          ]
+        ],
+        "lower_weak_port": 8,
+        "colour_ports": [
+          1,
+          3,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        1
+      ],
+      "predicted_receiver_change_thirds": -1
+    },
+    {
+      "source": {
+        "row": 48006458,
+        "key": 1553065505,
+        "slot": 1,
+        "gate_port": 8,
+        "gateways": [
+          [
+            2,
+            48006469,
+            1
+          ],
+          [
+            8,
+            48006460,
+            10
+          ],
+          [
+            0,
+            48007979,
+            3
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          10,
+          11,
+          1
+        ]
+      },
+      "receiver": {
+        "row": 48006460,
+        "key": 1553065507,
+        "slot": 0,
+        "gate_port": 10,
+        "gateways": [
+          [
+            10,
+            48006458,
+            8
+          ],
+          [
+            3,
+            48006459,
+            0
+          ],
+          [
+            1,
+            48006457,
+            2
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          0,
+          1,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006475,
+        "key": 1553065522,
+        "slot": 1,
+        "gate_port": 3,
+        "gateways": [
+          [
+            10,
+            48006430,
+            8
+          ],
+          [
+            3,
+            48006476,
+            0
+          ],
+          [
+            1,
+            48006487,
+            2
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          3,
+          11,
+          4
+        ]
+      },
+      "receiver": {
+        "row": 48006476,
+        "key": 1553065523,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006474,
+            10
+          ],
+          [
+            0,
+            48006475,
+            3
+          ],
+          [
+            2,
+            48006473,
+            1
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          6,
+          3,
+          10
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        0
+      ],
+      "predicted_receiver_change_thirds": 1
+    },
+    {
+      "source": {
+        "row": 48006479,
+        "key": 1553065526,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006446,
+            0
+          ],
+          [
+            1,
+            48006480,
+            2
+          ],
+          [
+            10,
+            48006485,
+            8
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          3,
+          9,
+          5
+        ]
+      },
+      "receiver": {
+        "row": 48006480,
+        "key": 1553065527,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006478,
+            3
+          ],
+          [
+            2,
+            48006479,
+            1
+          ],
+          [
+            8,
+            48006477,
+            10
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          10,
+          1,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006489,
+        "key": 1553065536,
+        "slot": 1,
+        "gate_port": 0,
+        "gateways": [
+          [
+            8,
+            48006809,
+            10
+          ],
+          [
+            0,
+            48006492,
+            3
+          ],
+          [
+            2,
+            47958169,
+            1
+          ]
+        ],
+        "lower_weak_port": 0,
+        "colour_ports": [
+          5,
+          11,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006492,
+        "key": 1553065539,
+        "slot": 2,
+        "gate_port": 3,
+        "gateways": [
+          [
+            1,
+            48006490,
+            2
+          ],
+          [
+            10,
+            48006491,
+            8
+          ],
+          [
+            3,
+            48006489,
+            0
+          ]
+        ],
+        "lower_weak_port": 2,
+        "colour_ports": [
+          6,
+          3,
+          11
+        ]
+      },
+      "gate_charges_thirds": [
+        -3,
+        1
+      ],
+      "predicted_receiver_change_thirds": -4
+    },
+    {
+      "source": {
+        "row": 48006493,
+        "key": 1553065540,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006537,
+            3
+          ],
+          [
+            2,
+            48006496,
+            1
+          ],
+          [
+            8,
+            48006817,
+            10
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          11,
+          6,
+          0
+        ]
+      },
+      "receiver": {
+        "row": 48006496,
+        "key": 1553065543,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006494,
+            8
+          ],
+          [
+            3,
+            48006495,
+            0
+          ],
+          [
+            1,
+            48006493,
+            2
+          ]
+        ],
+        "lower_weak_port": 4,
+        "colour_ports": [
+          2,
+          3,
+          5
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006503,
+        "key": 1553065550,
+        "slot": 1,
+        "gate_port": 1,
+        "gateways": [
+          [
+            3,
+            48006491,
+            0
+          ],
+          [
+            1,
+            48006504,
+            2
+          ],
+          [
+            10,
+            48006498,
+            8
+          ]
+        ],
+        "lower_weak_port": 7,
+        "colour_ports": [
+          1,
+          8,
+          6
+        ]
+      },
+      "receiver": {
+        "row": 48006504,
+        "key": 1553065551,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006502,
+            3
+          ],
+          [
+            2,
+            48006503,
+            1
+          ],
+          [
+            8,
+            48006501,
+            10
+          ]
+        ],
+        "lower_weak_port": 10,
+        "colour_ports": [
+          2,
+          7,
+          6
+        ]
+      },
+      "gate_charges_thirds": [
+        1,
+        1
+      ],
+      "predicted_receiver_change_thirds": 0
+    },
+    {
+      "source": {
+        "row": 48006505,
+        "key": 1553065552,
+        "slot": 1,
+        "gate_port": 2,
+        "gateways": [
+          [
+            0,
+            48006633,
+            3
+          ],
+          [
+            2,
+            48006508,
+            1
+          ],
+          [
+            8,
+            48006841,
+            10
+          ]
+        ],
+        "lower_weak_port": 1,
+        "colour_ports": [
+          9,
+          5,
+          7
+        ]
+      },
+      "receiver": {
+        "row": 48006508,
+        "key": 1553065555,
+        "slot": 2,
+        "gate_port": 1,
+        "gateways": [
+          [
+            10,
+            48006506,
+            8
+          ],
+          [
+            3,
+            48006507,
+            0
+          ],
+          [
+            1,
+            48006505,
+            2
+          ]
+        ],
+        "lower_weak_port": 9,
+        "colour_ports": [
+          3,
+          8,
+          5
+        ]
+      },
+      "gate_charges_thirds": [
+        0,
+        0
+      ],
+      "predicted_receiver_change_thirds": 0
+    }
+  ]
+}
