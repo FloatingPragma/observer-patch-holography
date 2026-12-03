@@ -27,6 +27,10 @@
           "nonzero_loop_sum": 5
         }
       },
+      "receiver_vacant_before_primary": {
+        "named_birth": 4,
+        "earlier_repair": 1
+      },
       "launches": [
         {
           "birth": [
@@ -57,6 +61,7 @@
             1557806150,
             1557806151
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -76,6 +81,7 @@
             1557806151,
             1557806148
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -94,6 +100,11 @@
             1557806150,
             1557806151,
             1557806149
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806149,
+            1557806151,
+            45
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -132,6 +143,7 @@
             1557806299,
             1557806296
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -151,6 +163,7 @@
             1557806299,
             1557806297
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -178,6 +191,10 @@
           "gradient_voltage": 3,
           "nonzero_loop_sum": 123
         }
+      },
+      "receiver_vacant_before_primary": {
+        "named_birth": 102,
+        "earlier_repair": 24
       },
       "launches": [
         {
@@ -209,6 +226,7 @@
             1557803337,
             1557806214
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -228,6 +246,7 @@
             1557803337,
             1557806214
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -247,6 +266,7 @@
             1557806214,
             1557806215
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -284,6 +304,11 @@
             1557803361,
             1557803363
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557803361,
+            1557803372,
+            26
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -302,6 +327,11 @@
             1557806226,
             1557803361,
             1557803363
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557803361,
+            1557806226,
+            21
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -322,6 +352,7 @@
             1557803363,
             1557803360
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -341,6 +372,7 @@
             1557803363,
             1557803362
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -378,6 +410,7 @@
             1557803364,
             1557803367
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -397,6 +430,7 @@
             1557803367,
             1557803365
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -416,6 +450,7 @@
             1557803367,
             1557803366
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -453,6 +488,11 @@
             1557804353,
             1557804355
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804353,
+            1557804364,
+            28
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -471,6 +511,11 @@
             1557804866,
             1557804353,
             1557804355
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804353,
+            1557804866,
+            20
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -491,6 +536,7 @@
             1557804355,
             1557804352
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -510,6 +556,7 @@
             1557804355,
             1557804354
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -547,6 +594,7 @@
             1557804358,
             1557804364
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -566,6 +614,7 @@
             1557804364,
             1557804353
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -585,6 +634,7 @@
             1557804364,
             1557804367
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -622,6 +672,11 @@
             1557804376,
             1557804900
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804376,
+            1557804379,
+            27
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -640,6 +695,11 @@
             1557804400,
             1557804376,
             1557804900
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804376,
+            1557804400,
+            3
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -660,6 +720,7 @@
             1557804900,
             1557804903
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -679,6 +740,7 @@
             1557804900,
             1557804920
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -716,6 +778,11 @@
             1557804710,
             1557804711
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804710,
+            1557804716,
+            8
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -735,6 +802,7 @@
             1557804710,
             1557804711
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -754,6 +822,7 @@
             1557804711,
             1557804708
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -773,6 +842,7 @@
             1557804711,
             1557804709
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -810,6 +880,7 @@
             1557804713,
             1557804715
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -829,6 +900,7 @@
             1557804713,
             1557804715
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -848,6 +920,7 @@
             1557804715,
             1557804712
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -866,6 +939,11 @@
             1557804713,
             1557804715,
             1557804714
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804714,
+            1557804715,
+            36
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -904,6 +982,7 @@
             1557804722,
             1557804723
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -923,6 +1002,7 @@
             1557804722,
             1557804723
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -942,6 +1022,7 @@
             1557804723,
             1557804720
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -961,6 +1042,7 @@
             1557804723,
             1557804721
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -998,6 +1080,7 @@
             1557804724,
             1557804727
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1017,6 +1100,7 @@
             1557804724,
             1557804727
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1036,6 +1120,11 @@
             1557804727,
             1557804725
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804725,
+            1557804727,
+            15
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1054,6 +1143,11 @@
             1557804724,
             1557804727,
             1557804726
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804726,
+            1557804727,
+            13
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1092,6 +1186,7 @@
             1557804774,
             1557804775
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1110,6 +1205,11 @@
             1557804780,
             1557804774,
             1557804775
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804774,
+            1557804780,
+            11
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1130,6 +1230,7 @@
             1557804775,
             1557804772
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1149,6 +1250,7 @@
             1557804775,
             1557804773
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1186,6 +1288,7 @@
             1557804777,
             1557804782
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1205,6 +1308,7 @@
             1557804777,
             1557804782
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1224,6 +1328,7 @@
             1557804782,
             1557804770
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1243,6 +1348,7 @@
             1557804782,
             1557804783
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1280,6 +1386,7 @@
             1557804865,
             1557804876
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1299,6 +1406,7 @@
             1557804865,
             1557804876
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1317,6 +1425,11 @@
             1557804865,
             1557804876,
             1557804870
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557804870,
+            1557804876,
+            4
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1337,6 +1450,7 @@
             1557804876,
             1557804879
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1374,6 +1488,7 @@
             1557804866,
             1557804867
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1393,6 +1508,7 @@
             1557804866,
             1557804867
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1412,6 +1528,7 @@
             1557804867,
             1557804864
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1431,6 +1548,7 @@
             1557804867,
             1557804865
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1468,6 +1586,7 @@
             1557806105,
             1557806110
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1487,6 +1606,7 @@
             1557806105,
             1557806110
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1505,6 +1625,11 @@
             1557806105,
             1557806110,
             1557806111
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806110,
+            1557806111,
+            32
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1543,6 +1668,7 @@
             1557806122,
             1557806123
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1562,6 +1688,7 @@
             1557806122,
             1557806123
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1581,6 +1708,7 @@
             1557806123,
             1557806120
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1600,6 +1728,7 @@
             1557806123,
             1557806121
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1637,6 +1766,7 @@
             1557806150,
             1557806151
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1656,6 +1786,7 @@
             1557806151,
             1557806148
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1674,6 +1805,11 @@
             1557806150,
             1557806151,
             1557806149
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806149,
+            1557806151,
+            45
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1712,6 +1848,7 @@
             1557806220,
             1557806223
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -1730,6 +1867,11 @@
             1557806220,
             1557806223,
             1557806221
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806221,
+            1557806223,
+            5
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": false,
@@ -1768,6 +1910,7 @@
             1557806228,
             1557806231
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1787,6 +1930,7 @@
             1557806231,
             1557806229
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1806,6 +1950,7 @@
             1557806231,
             1557806230
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1843,6 +1988,7 @@
             1557806249,
             1557806294
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1862,6 +2008,7 @@
             1557806249,
             1557806294
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1881,6 +2028,11 @@
             1557806294,
             1557806295
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806294,
+            1557806295,
+            10
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1899,6 +2051,11 @@
             1557806249,
             1557806294,
             1557806300
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806294,
+            1557806300,
+            16
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1937,6 +2094,7 @@
             1557806257,
             1557806259
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1956,6 +2114,7 @@
             1557806257,
             1557806259
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -1974,6 +2133,11 @@
             1557806257,
             1557806259,
             1557806256
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806256,
+            1557806259,
+            4
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -1994,6 +2158,7 @@
             1557806259,
             1557806258
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2031,6 +2196,7 @@
             1557806298,
             1557806299
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2050,6 +2216,7 @@
             1557806298,
             1557806299
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2069,6 +2236,7 @@
             1557806299,
             1557806296
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2088,6 +2256,7 @@
             1557806299,
             1557806297
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2125,6 +2294,7 @@
             1557806313,
             1557806318
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "gradient_voltage",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2144,6 +2314,7 @@
             1557806318,
             1557806306
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2163,6 +2334,7 @@
             1557806318,
             1557806319
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2200,6 +2372,7 @@
             1557806417,
             1557806419
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2219,6 +2392,7 @@
             1557806417,
             1557806419
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2237,6 +2411,11 @@
             1557806417,
             1557806419,
             1557806416
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806416,
+            1557806419,
+            28
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -2275,6 +2454,7 @@
             1557806424,
             1557806427
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2294,6 +2474,7 @@
             1557806424,
             1557806427
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2313,6 +2494,7 @@
             1557806427,
             1557806425
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2350,6 +2532,7 @@
             1557806582,
             1557806588
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2369,6 +2552,7 @@
             1557806588,
             1557806591
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2406,6 +2590,7 @@
             1557806674,
             1557807009
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "gradient_voltage",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2443,6 +2628,7 @@
             1557806866,
             1557806867
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2462,6 +2648,7 @@
             1557806866,
             1557806867
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2481,6 +2668,7 @@
             1557806867,
             1557806864
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2499,6 +2687,11 @@
             1557806866,
             1557806867,
             1557806865
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806865,
+            1557806867,
+            4
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -2537,6 +2730,7 @@
             1557806872,
             1557806875
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2556,6 +2750,7 @@
             1557806872,
             1557806875
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2574,6 +2769,11 @@
             1557806872,
             1557806875,
             1557806874
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806874,
+            1557806875,
+            28
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -2612,6 +2812,7 @@
             1557806949,
             1557806970
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2631,6 +2832,7 @@
             1557806949,
             1557806970
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2650,6 +2852,7 @@
             1557806970,
             1557806971
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2669,6 +2872,7 @@
             1557806970,
             1557806973
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2706,6 +2910,11 @@
             1557806952,
             1557806964
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806952,
+            1557806955,
+            13
+          ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2724,6 +2933,11 @@
             1557807044,
             1557806952,
             1557806964
+          ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806952,
+            1557807044,
+            36
           ],
           "stationary": "nonzero_loop_sum",
           "face_response": true,
@@ -2744,6 +2958,7 @@
             1557806964,
             1557806932
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2763,6 +2978,7 @@
             1557806964,
             1557806967
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2800,6 +3016,11 @@
             1557806962,
             1557806974
           ],
+          "earlier_repair_if_receiver_already_vacant": [
+            1557806917,
+            1557806962,
+            7
+          ],
           "stationary": "gradient_voltage",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2819,6 +3040,7 @@
             1557806974,
             1557806969
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2838,6 +3060,7 @@
             1557806974,
             1557806975
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2875,6 +3098,7 @@
             1557806984,
             1557807032
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2894,6 +3118,7 @@
             1557806984,
             1557807032
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2913,6 +3138,7 @@
             1557807032,
             1557807012
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": false,
           "squared_norm_floor_millionths": [
@@ -2950,6 +3176,7 @@
             1557806998,
             1557807004
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2969,6 +3196,7 @@
             1557807004,
             1557806993
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -2988,6 +3216,7 @@
             1557807004,
             1557807007
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3025,6 +3254,7 @@
             1557807010,
             1557807011
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3044,6 +3274,7 @@
             1557807011,
             1557807008
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3081,6 +3312,7 @@
             1557807058,
             1557807059
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3100,6 +3332,7 @@
             1557807058,
             1557807059
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3119,6 +3352,7 @@
             1557807059,
             1557807056
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3138,6 +3372,7 @@
             1557807059,
             1557807057
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3175,6 +3410,7 @@
             1557807062,
             1557807063
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3194,6 +3430,7 @@
             1557807062,
             1557807063
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3213,6 +3450,7 @@
             1557807063,
             1557807060
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [
@@ -3232,6 +3470,7 @@
             1557807063,
             1557807061
           ],
+          "earlier_repair_if_receiver_already_vacant": null,
           "stationary": "nonzero_loop_sum",
           "face_response": true,
           "squared_norm_floor_millionths": [

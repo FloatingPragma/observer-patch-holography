@@ -94,12 +94,34 @@ def route_current(index, gateway, donor=None, receiver=None):
     return current
 
 
+def first_repair_with_early_vacancy(schedule, birth, receiver):
+    """Replay the ordinary material contacts with the intended receiver vacant from the start."""
+    a, b, _, first, second, _ = birth
+    stocks = {a: SHARP_STOCKS[first & 3], b: SHARP_STOCKS[second & 3], receiver: VACANT}
+    for p, q, rank, *_ in schedule:
+        # All other sites carry singles. Replacing neutral singles by the
+        # three held colour thirds required by Gauss leaves this guard unchanged.
+        pair = stocks.get(p, WEAK_UP), stocks.get(q, WEAK_UP)
+        terms = repair_terms(*pair)
+        if terms[0].collar is not None:
+            require(all({t.left, t.right} == {WEAK_UP, WEAK_DOWN} for t in terms),
+                    "The first strict contact must consume the only double on every arm")
+            return [p, q, rank]
+        term, = terms
+        require((term.left, term.right, term.amplitude) == (*pair, 1),
+                "Material changed before the first strict comparison")
+    raise ValueError("The scheduled birth was never reached")
+
+
 def panel(camera, radius):
     census = chart(camera, radius)
     sites = {p for p, ring in camera["sites"] if ring <= radius}
     gateways = {(a, b): (a, b, rank, first, second, outward)
                 for a, b, rank, first, second, outward in camera["gateways"]
                 if a in sites and b in sites and rank is not None}
+    schedule = sorted(gateways.values(), key=lambda g: (g[2], g[0], g[1]))
+    appointments = [(p, rank) for a, b, rank, *_ in schedule for p in (a, b)]
+    require(len(appointments) == len(set(appointments)), "Simultaneous ordinary services share a station")
     graph = nx.Graph()
     graph.add_nodes_from(sorted(sites))
     graph.add_edges_from(gateways)
@@ -113,6 +135,7 @@ def panel(camera, radius):
     require(np.max(np.abs(active.T @ active).sum(axis=1)) <= 12, "Uncertified free step")
 
     sources, launches = [], []
+    early_vacancies = Counter()
     for birth in census["births"]:
         a, b = birth["source"]
         gateway = gateways[a, b]
@@ -124,7 +147,16 @@ def panel(camera, radius):
             for start, end in zip(path, path[1:]):
                 expected[index[tuple(sorted((start, end)))]] = 1 if start < end else -1
             require(np.array_equal(native, expected), "Native field and path orientation disagree")
-            sources.append({"birth": [a, b], "rank": gateway[2], "path": path})
+            record = {"birth": [a, b], "rank": gateway[2], "path": path}
+            if receiver is not None:
+                first = first_repair_with_early_vacancy(schedule, gateway, receiver)
+                preempted = first[:2] != [a, b]
+                if preempted:
+                    require(first[2] < gateway[2] and receiver in first[:2],
+                            "Unrelated contact preempted the intended repair")
+                record["earlier_repair_if_receiver_already_vacant"] = first if preempted else None
+                early_vacancies["earlier_repair" if preempted else "named_birth"] += 1
+            sources.append(record)
             launches.append(native)
 
     currents = np.column_stack(launches)
@@ -144,7 +176,8 @@ def panel(camera, radius):
               for kind in counts}
     return {"radius": radius, "owners": len(sites), "enrolled_seams": len(index),
             "components": components, "independent_cycles": len(cycles), "active_faces": len(faces),
-            "harmonic_dimension": len(cycles)-len(faces), "counts": totals, "launches": sources}
+            "harmonic_dimension": len(cycles)-len(faces), "counts": totals,
+            "receiver_vacant_before_primary": dict(early_vacancies), "launches": sources}
 
 
 def result():

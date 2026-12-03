@@ -116,7 +116,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Reciprocal Seam** · 2 partial, 29 open of 31.
+**Reciprocal Seam** · 3 partial, 28 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -151,7 +151,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | Open |
+| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Partial**. Observer records · [Charge-sourced voltage across a booked release](openwave/row_20/terminal-voltage.json) |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) | Open |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | Open |
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | Open |

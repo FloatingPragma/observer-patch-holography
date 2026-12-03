@@ -1,11 +1,12 @@
 from fractions import Fraction
+import json
 
 import networkx as nx
 import numpy as np
 
 from model.candidate_laws.reciprocal_seam.electric import ElectricField
 from model.candidate_laws.reciprocal_seam.openwave.row_20.camera_electrostatics import (
-    boundary_matrix, plane_cycles, projected_norms, route_current,
+    CAMERA, boundary_matrix, panel, plane_cycles, projected_norms, route_current,
 )
 
 
@@ -44,3 +45,13 @@ def test_booked_launch_orientation_on_either_birth_endpoint_and_either_stock_ord
         assert route_current(index, birth).tolist() == [1, 0, 0]
         assert route_current(index, birth, 2, 1).tolist() == [1, 1, 0]
         assert route_current(index, birth, 3, 1).tolist() == [1, 0, -1]
+
+
+def test_vacant_receiver_can_consume_the_rank_49_double_before_the_named_birth():
+    measured = panel(json.loads(CAMERA.read_bytes()), 8)
+    assert measured["receiver_vacant_before_primary"] == {"named_birth": 4, "earlier_repair": 1}
+    a, b = 1557806150, 1557806151
+    launches = {tuple(r["path"]): r for r in measured["launches"] if r["birth"] == [a, b]}
+    earlier = launches[a, b, 1557806149]["earlier_repair_if_receiver_already_vacant"]
+    assert earlier == [1557806149, b, 45]
+    assert launches[a, b, 1557806148]["earlier_repair_if_receiver_already_vacant"] is None
