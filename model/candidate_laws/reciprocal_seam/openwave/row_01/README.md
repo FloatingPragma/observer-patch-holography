@@ -1,5 +1,7 @@
 # Row 1 · Quantized electric charge
 
+**Closed-cut replay.** [A six-seam and a seven-seam boundary read −1 inside and 0 after the same tagged stock crossed out](closed_cut/README.md). The blank reads zero and a prepared third passes as a sensitivity control. This is a one-register-per-seam extension on native Level 202 wiring. The registered law alone supplies no such reading. HOLD remains.
+
 **Latest bounded test.** [One unit against three measured thirds](fragmentation/README.md) compares an authenticated Level 202 birth under native completed primary repair with a same-spectrum interaction that creates three distinct regional deficits. It proves a dynamical exclusion on the native primary domain. The spatial enclosing premise and the submission remain on HOLD.
 
 The OpenWave test asks for integer topological electric charge and an obstruction to separating one unit into two half-charged excitations. A receiver can distinguish the two charges of the registered weak doublet. Showing that a spatially separated daughter must carry an allowed charge requires a measurement or a theorem covering that daughter. [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Maintainer review](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md)
