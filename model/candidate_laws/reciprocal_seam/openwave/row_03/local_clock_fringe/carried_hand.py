@@ -95,7 +95,7 @@ def transport(word):
     return u
 
 
-def station_bank(rng, stages):
+def station_bank(rng, stages, owners=(A,B)):
     H,preps=hand_chip()
     epochs=np.arange(45)*TICK
     menu=np.array([np.concatenate([abs((expm(-1j*t*H)@p)[0])**2 for p in preps]) for t in epochs])
@@ -108,7 +108,7 @@ def station_bank(rng, stages):
     checks={}
     for label,elapsed in stages.items():
         banks=[]
-        for address,bias in zip((A,B),BIASES,strict=True):
+        for address,bias in zip(owners,BIASES,strict=True):
             chips=rng.binomial(SHOTS,menu[[bias,bias+elapsed]])
             fit=np.argmin(np.linalg.norm(chips[:,None]/SHOTS-menu[None,:],axis=2),axis=1)
             assert int(fit[1]-fit[0])==elapsed

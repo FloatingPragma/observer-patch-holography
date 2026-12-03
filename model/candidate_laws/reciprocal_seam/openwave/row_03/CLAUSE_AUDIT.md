@@ -11,6 +11,8 @@ The candidate reviewed here is the Reciprocal Seam v3 release at `97abf81d868bea
 | Proper duration along the tag | The supplied affine control makes 30 station pulses compatible with either 30 or 24 proper pulses. The independent predictions differ by about 1.137 rad. The actual Level 202 receipts record the booking and local exposure. | Open. Independent event measurements of the tagged histories must identify the interval in the theorem. |
 | `ℏω = mc²` | The work meter measures 8 and 9 above a stock-bearing reference. Adding the same energy per conserved stock changes neither work transfer nor interference. The running hand’s own frequency comes from the separate material-clock calibration. | Open. The energy offset above the physical vacuum and its link to the freely carried phase are unidentifiable in the available apparatus. |
 
+The [Level 202 follow-up](exchange_clock/LEVEL202_READOUT.md) reproduces formation-initiated orbital motion before any launch measurement. Its spatial signal has several frequencies. The LDC reads a sharp separate orbital frequency after compact heralding, with a matching seam-energy comparison against the guide reference. The original native weak readout remains flat.
+
 ## Exact theorem attachment
 
 The observer compares local time readings by identifying common events and testing the rate and offset on held-out events. The positive elapsed interval for a future-unit affine history satisfies
