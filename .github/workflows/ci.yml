@@ -179,6 +179,12 @@ jobs:
           done
           python -B -O -W error -m "$pkg.clocks" --reacquire --verify
           python -B -O -W error -m "$pkg.paired_clocks" --verify
+      - name: Measure spatial charge and distinguish two half-current daughters
+        run: |
+          row=model.candidate_laws.reciprocal_seam.openwave.row_01
+          for study in spatial_degree enclosing_stations release_charge_operations; do
+            python -B -O -W error -m "$row.$study" --verify
+          done
       - name: Reproduce bound-pair capture, work and recoil readings
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia

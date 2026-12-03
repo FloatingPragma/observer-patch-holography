@@ -1,0 +1,1032 @@
+{
+  "calibration": "three outward seam thirds per positive turn",
+  "free_ticks": [
+    0,
+    1,
+    3
+  ],
+  "rank49": {
+    "camera_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+    "rank": 49,
+    "birth": [
+      1557806150,
+      1557806151
+    ],
+    "route": [
+      1557806150,
+      1557806857,
+      1557806859
+    ],
+    "exterior_colours": [
+      1557803649,
+      1557803650,
+      1557806669
+    ],
+    "camera_counts": {
+      "physical_hexagons": 396,
+      "physical_gateways": 1296,
+      "enrolled": 1148,
+      "dual_crossings": 985,
+      "independent_cycles": 590
+    },
+    "other_birth_port_has_closed_enclosure": true,
+    "circuits": {
+      "origin": {
+        "owners": [
+          1557806150,
+          1557806156
+        ],
+        "ccw_crossings": [
+          [
+            1557806156,
+            1557806145
+          ],
+          [
+            1557806150,
+            1557806857
+          ],
+          [
+            1557806150,
+            1557806151
+          ],
+          [
+            1557806156,
+            1557806159
+          ]
+        ]
+      },
+      "destination": {
+        "owners": [
+          1557806859
+        ],
+        "ccw_crossings": [
+          [
+            1557806859,
+            1557806857
+          ],
+          [
+            1557806859,
+            1557806858
+          ],
+          [
+            1557806859,
+            1557806856
+          ]
+        ]
+      },
+      "route": {
+        "owners": [
+          1557806150,
+          1557806156,
+          1557806857,
+          1557806859
+        ],
+        "ccw_crossings": [
+          [
+            1557806156,
+            1557806145
+          ],
+          [
+            1557806857,
+            1557806862
+          ],
+          [
+            1557806859,
+            1557806858
+          ],
+          [
+            1557806859,
+            1557806856
+          ],
+          [
+            1557806150,
+            1557806151
+          ],
+          [
+            1557806156,
+            1557806159
+          ]
+        ]
+      },
+      "other_birth_port": {
+        "owners": [
+          1557806151
+        ],
+        "ccw_crossings": [
+          [
+            1557806151,
+            1557806149
+          ],
+          [
+            1557806151,
+            1557806150
+          ],
+          [
+            1557806151,
+            1557806148
+          ]
+        ]
+      }
+    },
+    "heralds": [
+      {
+        "collar": [
+          0,
+          -2
+        ],
+        "amplitude": "1/2",
+        "charged_birth_port": 1557806151
+      },
+      {
+        "collar": [
+          0,
+          -2
+        ],
+        "amplitude": "-1/2",
+        "charged_birth_port": 1557806150
+      },
+      {
+        "collar": [
+          1,
+          -2
+        ],
+        "amplitude": "1/2",
+        "charged_birth_port": 1557806151
+      },
+      {
+        "collar": [
+          1,
+          -2
+        ],
+        "amplitude": "-1/2",
+        "charged_birth_port": 1557806150
+      }
+    ],
+    "branches": [
+      {
+        "charged_birth_port": 1557806150,
+        "records": {
+          "parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 8,
+                "0": 574,
+                "1": 8
+              },
+              "basis_sha256": "74061e0d85e4e649df25c70fb0e85bf3bf66472c6eb4d2f1c020d839f5fef37e"
+            },
+            "enclosures_e": {
+              "origin": "-1",
+              "destination": "0",
+              "route": "-1",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              88,
+              180
+            ]
+          },
+          "transported": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 8,
+                "0": 574,
+                "1": 8
+              },
+              "basis_sha256": "abbb992f8539dcbaf9da82bf2c2f5742109a1ed4a1082e70a26f8cd630592831"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "-1",
+              "route": "-1",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              94,
+              202
+            ]
+          },
+          "transported_minus_parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 16,
+                "0": 558,
+                "1": 16
+              },
+              "basis_sha256": "15bf8b1d1c0b35a66764f9ab1a59a679fc82fcc72bd15baebd1f8cd6ebc2c2b9"
+            },
+            "enclosures_e": {
+              "origin": "1",
+              "destination": "-1",
+              "route": "0",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              11,
+              52
+            ]
+          }
+        }
+      },
+      {
+        "charged_birth_port": 1557806151,
+        "records": {
+          "parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 8,
+                "0": 573,
+                "1": 9
+              },
+              "basis_sha256": "877421f273e803ce8524aff34730d68f340ed6968403d821b1765c06e08b9480"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0",
+              "other_birth_port": "-1"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              89,
+              181
+            ]
+          },
+          "transported": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 8,
+                "0": 573,
+                "1": 9
+              },
+              "basis_sha256": "877421f273e803ce8524aff34730d68f340ed6968403d821b1765c06e08b9480"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0",
+              "other_birth_port": "-1"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              89,
+              181
+            ]
+          },
+          "transported_minus_parked": {
+            "basis": {
+              "period_group_generator_e": "0",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "0": 590
+              },
+              "basis_sha256": "2db3c7078bf9abda6e7bb125a3e570b67c184d3444e182e55459033159bc6844"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "blank": {
+      "basis": {
+        "period_group_generator_e": "0",
+        "circle_section": true,
+        "basis_period_counts_e": {
+          "0": 590
+        },
+        "basis_sha256": "2db3c7078bf9abda6e7bb125a3e570b67c184d3444e182e55459033159bc6844"
+      },
+      "enclosures_e": {
+        "origin": "0",
+        "destination": "0",
+        "route": "0",
+        "other_birth_port": "0"
+      },
+      "changed_enrolled_seams_from_tick_zero": [
+        0,
+        0,
+        0
+      ]
+    },
+    "charged_origin_alias_at_tick_0": {
+      "lifted_turns": -1,
+      "coarse_shortest_arc_degree": 0,
+      "coarse_phases_turns": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "largest_coarse_step_turns": "1",
+      "subdivisions": 3,
+      "largest_fine_step_turns": "1/3",
+      "sub_half_step_degree": -1
+    },
+    "synthetic_field_midpoint": {
+      "basis": {
+        "period_group_generator_e": "1/2",
+        "circle_section": false,
+        "basis_period_counts_e": {
+          "-1/2": 16,
+          "0": 558,
+          "1/2": 16
+        },
+        "basis_sha256": "b2e8ce7303b26762911095070bb667352432bb62552112c4faeb6e174f3e641b"
+      },
+      "enclosures_e": {
+        "origin": "-1/2",
+        "destination": "-1/2",
+        "route": "-1",
+        "other_birth_port": "0"
+      }
+    }
+  },
+  "rank5": {
+    "camera_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+    "rank": 5,
+    "birth": [
+      1557806866,
+      1557806867
+    ],
+    "route": [
+      1557806867,
+      1557806864,
+      1557806496
+    ],
+    "exterior_colours": [
+      1557803288,
+      1557803290,
+      1557804580
+    ],
+    "camera_counts": {
+      "physical_hexagons": 396,
+      "physical_gateways": 1296,
+      "enrolled": 1148,
+      "dual_crossings": 985,
+      "independent_cycles": 590
+    },
+    "other_birth_port_has_closed_enclosure": true,
+    "circuits": {
+      "origin": {
+        "owners": [
+          1557806867
+        ],
+        "ccw_crossings": [
+          [
+            1557806867,
+            1557806864
+          ],
+          [
+            1557806867,
+            1557806865
+          ],
+          [
+            1557806867,
+            1557806866
+          ]
+        ]
+      },
+      "destination": {
+        "owners": [
+          1557806496,
+          1557806498,
+          1557806499
+        ],
+        "ccw_crossings": [
+          [
+            1557806496,
+            1557806864
+          ],
+          [
+            1557806499,
+            1557806497
+          ],
+          [
+            1557806498,
+            1557806510
+          ],
+          [
+            1557806498,
+            1557806545
+          ],
+          [
+            1557806496,
+            1557806544
+          ]
+        ]
+      },
+      "route": {
+        "owners": [
+          1557806496,
+          1557806498,
+          1557806499,
+          1557806864,
+          1557806867
+        ],
+        "ccw_crossings": [
+          [
+            1557806864,
+            1557807040
+          ],
+          [
+            1557806867,
+            1557806865
+          ],
+          [
+            1557806867,
+            1557806866
+          ],
+          [
+            1557806499,
+            1557806497
+          ],
+          [
+            1557806498,
+            1557806510
+          ],
+          [
+            1557806498,
+            1557806545
+          ],
+          [
+            1557806496,
+            1557806544
+          ]
+        ]
+      },
+      "other_birth_port": {
+        "owners": [
+          1557806866
+        ],
+        "ccw_crossings": [
+          [
+            1557806866,
+            1557806867
+          ],
+          [
+            1557806866,
+            1557806878
+          ],
+          [
+            1557806866,
+            1557806497
+          ]
+        ]
+      }
+    },
+    "heralds": [
+      {
+        "collar": [
+          0,
+          -2
+        ],
+        "amplitude": "1/2",
+        "charged_birth_port": 1557806867
+      },
+      {
+        "collar": [
+          0,
+          -2
+        ],
+        "amplitude": "-1/2",
+        "charged_birth_port": 1557806866
+      },
+      {
+        "collar": [
+          1,
+          -2
+        ],
+        "amplitude": "1/2",
+        "charged_birth_port": 1557806867
+      },
+      {
+        "collar": [
+          1,
+          -2
+        ],
+        "amplitude": "-1/2",
+        "charged_birth_port": 1557806866
+      }
+    ],
+    "branches": [
+      {
+        "charged_birth_port": 1557806866,
+        "records": {
+          "parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 5,
+                "0": 581,
+                "1": 4
+              },
+              "basis_sha256": "5d4d0e0d3cc89148c64af3b88fab43bf0eed06633f9db08d032f7123f0448bd9"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0",
+              "other_birth_port": "-1"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              149,
+              288
+            ]
+          },
+          "transported": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 5,
+                "0": 581,
+                "1": 4
+              },
+              "basis_sha256": "5d4d0e0d3cc89148c64af3b88fab43bf0eed06633f9db08d032f7123f0448bd9"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0",
+              "other_birth_port": "-1"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              149,
+              288
+            ]
+          },
+          "transported_minus_parked": {
+            "basis": {
+              "period_group_generator_e": "0",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "0": 590
+              },
+              "basis_sha256": "2db3c7078bf9abda6e7bb125a3e570b67c184d3444e182e55459033159bc6844"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "charged_birth_port": 1557806867,
+        "records": {
+          "parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 4,
+                "0": 581,
+                "1": 5
+              },
+              "basis_sha256": "a781cdd4995a13d33ab2552e4866034b059d2ddf14613c21a1d2d5545e50a64f"
+            },
+            "enclosures_e": {
+              "origin": "-1",
+              "destination": "0",
+              "route": "-1",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              149,
+              288
+            ]
+          },
+          "transported": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 4,
+                "0": 583,
+                "1": 3
+              },
+              "basis_sha256": "c54a1eed5b575c0d4ebcf876af9aea7d42b587401a333f04f0fd77c12b087ebe"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "-1",
+              "route": "-1",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              154,
+              297
+            ]
+          },
+          "transported_minus_parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 2,
+                "0": 588
+              },
+              "basis_sha256": "f35e04aa585d0b2873a6c0714a9bd286e7ae3bf52879136ea095ff07a49b9c7a"
+            },
+            "enclosures_e": {
+              "origin": "1",
+              "destination": "-1",
+              "route": "0",
+              "other_birth_port": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              10,
+              42
+            ]
+          }
+        }
+      }
+    ],
+    "blank": {
+      "basis": {
+        "period_group_generator_e": "0",
+        "circle_section": true,
+        "basis_period_counts_e": {
+          "0": 590
+        },
+        "basis_sha256": "2db3c7078bf9abda6e7bb125a3e570b67c184d3444e182e55459033159bc6844"
+      },
+      "enclosures_e": {
+        "origin": "0",
+        "destination": "0",
+        "route": "0",
+        "other_birth_port": "0"
+      },
+      "changed_enrolled_seams_from_tick_zero": [
+        0,
+        0,
+        0
+      ]
+    },
+    "neutral_origin_alias_at_tick_1": {
+      "lifted_turns": 0,
+      "coarse_shortest_arc_degree": -1,
+      "coarse_phases_turns": [
+        "0",
+        "8/9",
+        "4/9",
+        "0"
+      ],
+      "largest_coarse_step_turns": "5/9",
+      "subdivisions": 2,
+      "largest_fine_step_turns": "5/18",
+      "sub_half_step_degree": 0
+    }
+  },
+  "catalogue_rank1": {
+    "camera_sha256": "81af816003aabdefdb502f1749b8a2e37941bb7ebfdb3f4c05c8b01690dd915c",
+    "rank": 1,
+    "birth": [
+      1431127786,
+      1431127797
+    ],
+    "route": [
+      1431127786,
+      1431127787
+    ],
+    "exterior_colours": [
+      1431127783,
+      1431127788,
+      1431127700
+    ],
+    "camera_counts": {
+      "physical_hexagons": 6,
+      "physical_gateways": 36,
+      "enrolled": 20,
+      "dual_crossings": 8,
+      "independent_cycles": 3
+    },
+    "other_birth_port_has_closed_enclosure": false,
+    "circuits": {
+      "origin": {
+        "owners": [
+          1431127786
+        ],
+        "ccw_crossings": [
+          [
+            1431127786,
+            1431127797
+          ],
+          [
+            1431127786,
+            1431127787
+          ],
+          [
+            1431127786,
+            1431127789
+          ]
+        ]
+      },
+      "destination": {
+        "owners": [
+          1431127787
+        ],
+        "ccw_crossings": [
+          [
+            1431127787,
+            1431127785
+          ],
+          [
+            1431127787,
+            1431127786
+          ],
+          [
+            1431127787,
+            1431127784
+          ]
+        ]
+      },
+      "route": {
+        "owners": [
+          1431127786,
+          1431127787
+        ],
+        "ccw_crossings": [
+          [
+            1431127787,
+            1431127785
+          ],
+          [
+            1431127786,
+            1431127789
+          ],
+          [
+            1431127786,
+            1431127797
+          ],
+          [
+            1431127787,
+            1431127784
+          ]
+        ]
+      }
+    },
+    "heralds": [
+      {
+        "collar": [
+          0,
+          2
+        ],
+        "amplitude": "1/2",
+        "charged_birth_port": 1431127797
+      },
+      {
+        "collar": [
+          0,
+          2
+        ],
+        "amplitude": "-1/2",
+        "charged_birth_port": 1431127786
+      },
+      {
+        "collar": [
+          1,
+          2
+        ],
+        "amplitude": "1/2",
+        "charged_birth_port": 1431127797
+      },
+      {
+        "collar": [
+          1,
+          2
+        ],
+        "amplitude": "-1/2",
+        "charged_birth_port": 1431127786
+      }
+    ],
+    "branches": [
+      {
+        "charged_birth_port": 1431127786,
+        "records": {
+          "parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 1,
+                "0": 1,
+                "1": 1
+              },
+              "basis_sha256": "e0b4c870ab4353911e7d806c83dbe0a67b29936b671d6923ea3265cd6793ce67"
+            },
+            "enclosures_e": {
+              "origin": "-1",
+              "destination": "0",
+              "route": "-1"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              11,
+              11
+            ]
+          },
+          "transported": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "-1": 1,
+                "1": 2
+              },
+              "basis_sha256": "0ed809734630772b05b561fbf4aaeb3e7b5302f8e2283bf7504acb2acb174d4f"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "-1",
+              "route": "-1"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              11,
+              11
+            ]
+          },
+          "transported_minus_parked": {
+            "basis": {
+              "period_group_generator_e": "1",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "0": 2,
+                "1": 1
+              },
+              "basis_sha256": "ef6ba309078c5fea94dfdbdcae0150f0d40964d872bd16af571d29c4ffb93492"
+            },
+            "enclosures_e": {
+              "origin": "1",
+              "destination": "-1",
+              "route": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              6,
+              11
+            ]
+          }
+        }
+      },
+      {
+        "charged_birth_port": 1431127797,
+        "records": {
+          "parked": {
+            "basis": {
+              "period_group_generator_e": "0",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "0": 3
+              },
+              "basis_sha256": "1ba1a5b2afa6614816fb9237e6ab7340772cb103a6238f53fb9e849f64bbc6da"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              11,
+              11
+            ]
+          },
+          "transported": {
+            "basis": {
+              "period_group_generator_e": "0",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "0": 3
+              },
+              "basis_sha256": "1ba1a5b2afa6614816fb9237e6ab7340772cb103a6238f53fb9e849f64bbc6da"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              11,
+              11
+            ]
+          },
+          "transported_minus_parked": {
+            "basis": {
+              "period_group_generator_e": "0",
+              "circle_section": true,
+              "basis_period_counts_e": {
+                "0": 3
+              },
+              "basis_sha256": "1ba1a5b2afa6614816fb9237e6ab7340772cb103a6238f53fb9e849f64bbc6da"
+            },
+            "enclosures_e": {
+              "origin": "0",
+              "destination": "0",
+              "route": "0"
+            },
+            "changed_enrolled_seams_from_tick_zero": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "blank": {
+      "basis": {
+        "period_group_generator_e": "0",
+        "circle_section": true,
+        "basis_period_counts_e": {
+          "0": 3
+        },
+        "basis_sha256": "1ba1a5b2afa6614816fb9237e6ab7340772cb103a6238f53fb9e849f64bbc6da"
+      },
+      "enclosures_e": {
+        "origin": "0",
+        "destination": "0",
+        "route": "0"
+      },
+      "changed_enrolled_seams_from_tick_zero": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "observable_native_colour": {
+    "compensation_sites": [
+      1557804356,
+      1557803650,
+      1557806669
+    ],
+    "enclosures_e": {
+      "colour": "1/3",
+      "charged": "-1"
+    },
+    "whole_camera": {
+      "period_group_generator_e": "1/3",
+      "circle_section": false,
+      "basis_period_counts_e": {
+        "-1": 8,
+        "-1/3": 2,
+        "0": 569,
+        "1/3": 3,
+        "1": 8
+      },
+      "basis_sha256": "dbb0155447cc654f06d9127283ce1672fd37771374f7fcf02e119609d7dc2bb9"
+    },
+    "local_physical_radius_about_route": 4,
+    "local_independent_cycles": 12,
+    "local_camera": {
+      "period_group_generator_e": "1",
+      "circle_section": true,
+      "basis_period_counts_e": {
+        "-1": 2,
+        "0": 9,
+        "1": 1
+      },
+      "basis_sha256": "a67e855f3cbdb32249399e4bd8d70a15b52142d29cd6187f7c0c905945b41fa5"
+    }
+  }
+}
