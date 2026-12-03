@@ -28,3 +28,19 @@ The uint16 array `first_receipts[receiver, origin]` records the receiver's first
 The manifest's joint-reading counts distinguish updates using several ports from updates for which distinct inputs were available exclusively through different ports at the required version. Each example identifies the receiving version and its separate returning values. The depth measures recorded information transfer across enrolled gateways. Its physical duration needs an observer-clock calibration.
 
 The registered Level 202 radius-7,904 slice has 93,721,681 reporting owners. Its compact receipts, conditional detector survey, longest supplier route and independent comparison of the full downloaded archive are deposited together. The journal itself can be read on demand by its registered SHA-256. [Radius-7,904 archive and reproducible checks](level202-r7904/README.md)
+
+## Complete Level 13 electric settlement
+
+All 1,342,177,280 owners have a 48-byte material record and an 8-byte matched sharp electric record. The observer-wide census covers the first two journal comparisons. The complete selected journal belongs to observer 0. The independent decoder read all 1,338,637,098 distinct origin records and checked the 49,151 successive handoffs in its longest supplying route. Observer 0 sealed at version 49,152. [Material and electric digests](level13-material-identity.json) · [Native registry](level13-manifest.json) · [Observer 0](level13-observer0.json) · [Fleet prefix](level13-all-observers-prefix.json) · [Independent decoded evidence](level13-selected-journal-verification.json)
+
+The calibrated material-only idle reader recorded opposite signs in 5,843 of 11,501 X comparisons, 5,760 of 11,463 Y comparisons and all 11,552 Z comparisons. Across 34,524,431 held signed trials the most-enrolled chart was 30. Its 12-by-24 positive-minus-negative blade response had at least ten independently resolved directions in the corrected arm and three in the raw arm, using simultaneous 95% coverage for both arms. [Signed detector counts and conditional calibration](level13-signed-detector/signed-detector-summary.json) · [Binned observations](level13-signed-detector/signed-detector-counts.npz)
+
+Download the complete compressed journal to external storage. The registered file is 784,296,777 bytes with SHA-256 `eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95`. To verify it against the registered sphere use the following command from the RER root. [Download the selected journal](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level13/level13-observer0-journal.npz) · [Full public registry](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level13/manifest.json)
+
+```sh
+runs=model/candidate_laws/reciprocal_seam/runs
+python3 -B -m model.candidate_laws.reciprocal_seam.runs.verify_slice_journal \
+  "$runs/level13-observer0.json" "/path/on/external-disk/level13-observer0-journal.npz" \
+  --route "$runs/level13-observer0-route.txt.gz" --sphere-manifest "$runs/level13-manifest.json" \
+  --sphere-prefix "$runs/level13-all-observers-prefix.json"
+```

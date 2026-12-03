@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import struct
 import sys
+from time import sleep
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from cryptography.hazmat.primitives.serialization import load_pem_public_key
@@ -21,8 +23,15 @@ EXPECTED = {f"level{i}" for i in (1,2,3,4,8,10,13)} | {
 
 
 def get(url):
-    with urlopen(url,timeout=45) as f:
-        return f.read()
+    for attempt in range(5):
+        try:
+            with urlopen(url,timeout=45) as response:
+                return response.read()
+        except HTTPError as error:
+            if attempt == 4 or error.code not in (429, 500, 502, 503, 504):
+                raise
+            error.close()
+            sleep(2 ** attempt)
 
 
 def document(url):
@@ -256,7 +265,7 @@ def main():
     signed_cuts = check_signed_cuts(runs, products, anchor)
     with ThreadPoolExecutor(max_workers=10) as pool:
         download_bytes = sum(pool.map(check_download, sorted(products.items())))
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         checked = list(pool.map(run_check,sorted(runs.items())))
     full_sphere = check_full_sphere()
     for tick in (0,2,3,1500,3000):

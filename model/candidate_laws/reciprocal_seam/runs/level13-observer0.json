@@ -107,8 +107,8 @@
       ]
     ]
   },
-  "release": "20261201-versioned-v3",
-  "base_release": "20261201-coupled-v2",
+  "release": "20261203-electric-seams-v1",
+  "base_release": "20261203-electric-seams-v1",
   "level": 13,
   "base_seed": 2026120113,
   "key_offset_base": "0",
@@ -131,6 +131,7 @@
       "status": "no_single_stock",
       "route_slot": 1,
       "dependency_certificate": true,
+      "reader": "matter only, with all electric links unread; the receiver applies the raw turn or inverse-chart compensation before the return exchange",
       "receiver_comparison_copies": []
     },
     "v3_updates_with_paired_clock_sample": 0,
@@ -141,6 +142,7 @@
       "status": "acquired",
       "route_slot": 1,
       "dependency_certificate": true,
+      "reader": "matter only, with all electric links unread; the receiver applies the raw turn or inverse-chart compensation before the return exchange",
       "signed_chart_index": 30,
       "source_mouth": 3,
       "receiver_mouth": 0,
@@ -169,14 +171,14 @@
       ],
       "receiver_comparison_copies": []
     },
-    "clock_relation": "The two booked material exposures belong to the v2 terminal instrument. A v3 productive commit or closure seal has no measured accompanying material phase in this release."
+    "clock_relation": "The two booked material exposures use the independent spatial hand in the electric release. Journal updates and closure seals have no paired material-clock sample."
   },
   "native_input_provenance": {
-    "release": "20261201-coupled-v2",
+    "release": "20261203-electric-seams-v1",
     "level": 13,
     "seed": 2026120113,
     "owners": 1342177280,
-    "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
     "boundary_header_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
     "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
     "geometry_sha256": {
@@ -184,11 +186,13 @@
       "reverse.u8": "8594d65093ae9a89d1355fc7bafa9f6fd7feb610aad4edcaa5af29bb01667f9e",
       "ports.u8": "08df1b31053319f37dcc21f8b8bd23346eb0767a9bae5e3af4c53169a8ac082d"
     },
-    "rows_sha256": "0d6b0ad78ad8f891f595cf7beb054cdd8e8834140cc9cd2355ead98c0a6bfa07",
-    "summary_sha256": "ce8318a1828efc577de1235a3357e44f34d81ce2092e2114f62fb9113de701fa",
+    "rows_sha256": "1586a86685e20e63bc4d1e9a2a98aed0387a7b672bee2acf3f1fcfae9af0c343",
+    "summary_sha256": "20f8d5b79072e8f53b3f474ff0be68422630b0beeab40020fec58d257eb122b2",
     "row_bytes": 48,
     "rows_file_bytes": 64424509440,
-    "material_execution_seconds": 5186.718
+    "material_execution_seconds": 6021.1,
+    "electric_sha256": "518243f0f92a553776f6cebf6d60ee5a949a792ea82eb87e76502cbff203fe29",
+    "electric_record_bytes": 8
   },
   "native_geometry": {
     "level": 13,
@@ -335,8 +339,8 @@
       "7a7654b8ca88105dd601b790069a94a57dad4bf55c07bba79161be4d459f0957"
     ]
   },
-  "selected_kernel_elapsed_seconds": 398.709,
-  "selected_kernel_sha256": "8b3ff8958fc8d9a74a0b824a58f01c629eaec7bdbafc22040a5b7121bb1960b6",
+  "selected_kernel_elapsed_seconds": 344.44,
+  "selected_kernel_sha256": "f77d559cf8b2faf9e8522edb6a91951ef2189eb5dadfa60e3e1dc19177a343e4",
   "journal": "level13-observer0-journal.npz",
   "journal_file_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
   "journal_file_bytes": 784296777,
