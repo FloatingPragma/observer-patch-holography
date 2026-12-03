@@ -201,7 +201,10 @@ openwave-labs/openwave. Read them in full before such work.
   physical assumptions, units and independent measurements that fix its value.
   OPH may predict the observations by another mechanism. In that case specify
   which joint records agree, which observation distinguishes the explanations,
-  and which clauses of the published row that evidence satisfies.
+  and which clauses of the published row that evidence satisfies. When legacy
+  wording suggests an instrument that OPH does not use, change the experiment
+  to measure the same observable through the observers' own records. Keep the
+  official criterion intact and identify any difference in observable claims.
 - Nothing in this repository authorizes posting upstream, opening an upstream
   pull request, moving the pin or recording a cell award. Never link the private
   OpenWave research repository; `python tools/check_private_links.py` fails on

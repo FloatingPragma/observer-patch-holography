@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4429,
+  "surface_count": 4434,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -15311,6 +15311,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/SEAM_DEPENDENCIES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/boundary_transfer/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -15581,12 +15586,22 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/CLAUSE_AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock/LEVEL202_READOUT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15602,6 +15617,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/CARRIED_HAND.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/CLOCK_AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/OBSERVER_READOUT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
