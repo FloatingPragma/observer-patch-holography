@@ -45,6 +45,8 @@ Opening both birth cells' internal seams and their shared gateway gives the earl
 
 That proves the interference mechanism for the measured oscillations in these apertures. An electron identification would require an independently calibrated relativistic energy gap on the same tagged excitation and a position detector sensitive to both contributions. The $mc^2/\hbar$ rest-phase comparison remains a separate observable in the [Row 3 filing audit](../CLAUSE_AUDIT.md).
 
+The [same comparison on the LDC's receiver-tagged lepton candidate](LEPTON_CANDIDATE.md) gives an interference signal on its open 552-port guide and a single line when one chamber seam is isolated.
+
 ## Replay
 
 From the RER root in the project Python environment:
