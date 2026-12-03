@@ -17,6 +17,8 @@ The [observer readout](local_clock_fringe/OBSERVER_READOUT.md) estimates the rat
 
 The [listed lepton candidate](exchange_clock/LEPTON_CANDIDATE.md) gives the same position-interference mechanism after its original lower detection. Its open-guide return is multigap, and its single-gap chamber comparison follows the isolated seam's energy difference.
 
+The [reciprocal flux controls](exchange_clock/FIELD_FEEDBACK.md) recover a signed phase slope with a supplied action-to-phase term. In the same chamber, the two equilibrium self-field energies agree and the adopted evolving field retains distinguishable early and late crossing records.
+
 ## Exact theorem attachment
 
 The observer compares local time readings by identifying common events and testing the rate and offset on held-out events. The positive elapsed interval for a future-unit affine history satisfies

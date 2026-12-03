@@ -26,6 +26,8 @@ The registered custody route takes the same lower arrival through 15 full swaps 
 
 Three observer-clock pulses after that slot, the parked arm gave **0 of 262,144** home clicks and the swap arm gave **262,144 of 262,144**. Pooling both gives **262,144 of 524,288**. At nine pulses the arms reverse and the pool again gives exactly one half. The arrival detector and local clocks give 1.00140 rad per exchange-time unit, with a 99% interval [0.98524, 1.01756] under the clock calibration. The independent one-unit energy difference predicts that rate in the declared units. The same one-gap interference mechanism works on the listed lepton candidate. The single line belongs to the isolated seam. The open guide's departures and revivals carry multiple gaps. These are material-detector positions, and the candidate's [relativistic rest-energy tests](../../row_02/defect_comparison/electron_decision/rest_readout/README.md) remain the relevant comparison to OpenWave's mass-frequency criterion.
 
+The [field-to-phase follow-up](FIELD_FEEDBACK.md) uses the same received stock to test whether electric flux can account for the clocked phase rate.
+
 ## Replay
 
 From RER with the sibling LDC checkout available:
