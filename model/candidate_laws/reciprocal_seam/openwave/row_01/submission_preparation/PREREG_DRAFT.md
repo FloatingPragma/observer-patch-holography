@@ -1,0 +1,11 @@
+# Proposed confirmatory task for Row 1
+
+**Draft · prospective protocol only.** The Level 202 sources and counts already in the review packet are development and replay evidence. They have been used to design this proposed test. [Independent audit](REVIEW.md)
+
+Before acquiring a confirmatory result, record the owner-approved candidate pin and the registered upstream task. Freeze the new source-selection input at a public manifest with a fresh material seed or independently held-out certified slice. Fix the eligible population to strict births with a mutually enrolled receiver and two complete, disjoint cut neighborhoods. Take the first eligible source in native address order. Failed eligibility and geometry checks are retained with the attempted cohort. Scope the claim to completed charge-preserving release with driven meters applied only at termination. [G0 and G1](../../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
+
+Freeze the outside reference and both cut deformations before looking at outputs. Read the reflected seam sign at both ends and the independent charge calibration. Require zero Gauss residual on the physical preparation. Report both strict heralds, the joint cut outcomes at each stop, and all refusals. The source-free circulation arm must preserve the two measured cut sums while individual link readings can change.
+
+The changed-interaction control keeps the same matter alphabet, initial totals, geometry and charge meters. Require that its predeclared colour-background comparison can produce three individually resolved third-unit excesses while the native rule transports a whole excess. In a separate signed meter calibration, require that the two sharp half-flux references remain distinguishable from the same two marginal means of a whole-unit mixture. Bind both checks to the deciding observable and report any failure. [Same-spectrum control](../fragmentation/README.md) · [Half detector calibration](../FIELD_HALF_CONTROL.md)
+
+The confirmatory claim would fail if a balanced native release produced simultaneous sharp half-unit cut outcomes, if a contour changed its read while enclosing the same charge, or if the deciding control failed to separate the alternatives. Review the exact outgoing evidence after that acquisition.
