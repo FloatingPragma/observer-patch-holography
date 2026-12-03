@@ -1,0 +1,1565 @@
+{
+  "scope": "Same authenticated Level 202 strict birth and local aperture. Separate mode-clock and chamber energy banks. The native wiring supplies the relay test; its hop cadence is a foil, not a calibrated optical channel.",
+  "archive": {
+    "receipt_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+    "table_digests": {
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+    },
+    "compared_rows": {
+      "1597149965": {
+        "peers": [
+          1597149962,
+          1597149967,
+          1597149957
+        ],
+        "enrollment": 7,
+        "primary_bytes": [
+          1,
+          18,
+          5
+        ]
+      },
+      "1597149962": {
+        "peers": [
+          1597150009,
+          1597149963,
+          1597149965
+        ],
+        "enrollment": 7,
+        "primary_bytes": [
+          4,
+          4,
+          4
+        ]
+      },
+      "1597149967": {
+        "peers": [
+          1597149965,
+          1597149966,
+          1597149964
+        ],
+        "enrollment": 7,
+        "primary_bytes": [
+          24,
+          5,
+          5
+        ]
+      },
+      "1597149957": {
+        "peers": [
+          1597149965,
+          1597149959,
+          1597150002
+        ],
+        "enrollment": 7,
+        "primary_bytes": [
+          5,
+          5,
+          5
+        ]
+      },
+      "1597150009": {
+        "peers": [
+          1597150014,
+          1597150011,
+          1597149962
+        ],
+        "enrollment": 7,
+        "primary_bytes": [
+          5,
+          9,
+          1
+        ]
+      },
+      "1597149963": {
+        "peers": [
+          1597149961,
+          1597149962,
+          1597149960
+        ],
+        "enrollment": 6,
+        "primary_bytes": [
+          53,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "local_clock_gaps_rad_per_booked_exposure": [
+    1.381966011250105,
+    3.618033988749895
+  ],
+  "reference_hand_start_programs": [
+    0.19,
+    0.32
+  ],
+  "simultaneous_99pct_bernoulli_error_bound": 0.0005726151643199646,
+  "shots_per_setting": 16777216,
+  "seed": 2026120321,
+  "fringe_and_two_clock_checks": {
+    "source_vacancy_partner": [
+      1597149965,
+      1597149962,
+      1597149967
+    ],
+    "peer_relative_calibration_word": [
+      0,
+      3,
+      0,
+      3,
+      0,
+      3
+    ],
+    "comparisons": [
+      {
+        "mode": "even",
+        "records": [
+          {
+            "fast_clock_difference": -0.000152590886616899,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5134416,
+                      3424425
+                    ],
+                    [
+                      4667907,
+                      4330636
+                    ]
+                  ],
+                  [
+                    [
+                      4703630,
+                      4288040
+                    ],
+                    [
+                      2394821,
+                      5180912
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.2903584512296976,
+                  0.29044691088439706
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4982576,
+                      3833597
+                    ],
+                    [
+                      3770828,
+                      5012346
+                    ]
+                  ],
+                  [
+                    [
+                      4407211,
+                      4603038
+                    ],
+                    [
+                      1355232,
+                      4743451
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.2891573529303614,
+                  0.29059950177101396
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  0,
+                  8386390
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  8390826
+                ]
+              ],
+              [
+                [
+                  4194444,
+                  4194763
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  4195316,
+                  4192693
+                ]
+              ]
+            ],
+            "phase_estimate": -0.00013732910069919058
+          },
+          {
+            "fast_clock_difference": 0.22004283247421486,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5133948,
+                      3421897
+                    ],
+                    [
+                      4668110,
+                      4333497
+                    ]
+                  ],
+                  [
+                    [
+                      4169118,
+                      4788727
+                    ],
+                    [
+                      809973,
+                      4181270
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.510830005545312,
+                  0.5099719905711567
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4982242,
+                      3832748
+                    ],
+                    [
+                      3765707,
+                      5012954
+                    ]
+                  ],
+                  [
+                    [
+                      4406094,
+                      4600466
+                    ],
+                    [
+                      1356360,
+                      4743501
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.2890812214356704,
+                  0.28992915809694186
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  4980976,
+                  3405373
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  4980816,
+                  3410051
+                ]
+              ],
+              [
+                [
+                  74921,
+                  8314613
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  75424,
+                  8312258
+                ]
+              ]
+            ],
+            "phase_estimate": 1.7594852818633315,
+            "rate_from_fast_independent_clock": [
+              7.769721904412197,
+              8.235618462104593
+            ]
+          },
+          {
+            "fast_clock_difference": -0.21972543240344283,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5135162,
+                      3421749
+                    ],
+                    [
+                      4667785,
+                      4332011
+                    ]
+                  ],
+                  [
+                    [
+                      4703971,
+                      4283054
+                    ],
+                    [
+                      2397104,
+                      5185883
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.28995087289093463,
+                  0.2899657256653662
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4987176,
+                      3835874
+                    ],
+                    [
+                      3768588,
+                      5013845
+                    ]
+                  ],
+                  [
+                    [
+                      3788979,
+                      5001759
+                    ],
+                    [
+                      398067,
+                      3134022
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.5099819679055904,
+                  0.509691158068809
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  4982814,
+                  3408407
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  4981171,
+                  3404824
+                ]
+              ],
+              [
+                [
+                  8315503,
+                  74456
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  8312449,
+                  74808
+                ]
+              ]
+            ],
+            "phase_estimate": -1.7597178966021905,
+            "rate_from_fast_independent_clock": [
+              7.78166695855386,
+              8.248950073131972
+            ]
+          },
+          {
+            "fast_clock_difference": 0.13956287639731474,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5132231,
+                      3426126
+                    ],
+                    [
+                      4667229,
+                      4335090
+                    ]
+                  ],
+                  [
+                    [
+                      4251960,
+                      4729998
+                    ],
+                    [
+                      971163,
+                      4388090
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.47911162792173106,
+                  0.4798249186492603
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4983495,
+                      3833196
+                    ],
+                    [
+                      3770216,
+                      5013575
+                    ]
+                  ],
+                  [
+                    [
+                      4277500,
+                      4712818
+                    ],
+                    [
+                      1030458,
+                      4453102
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.3401707431393903,
+                  0.34026204225194556
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  2365355,
+                  6023119
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2368617,
+                  6020125
+                ]
+              ],
+              [
+                [
+                  419431,
+                  7972725
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  417858,
+                  7967202
+                ]
+              ]
+            ],
+            "phase_estimate": 1.1200521688136351,
+            "rate_from_fast_independent_clock": [
+              7.672811332788281,
+              8.410851563760927
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "odd",
+        "records": [
+          {
+            "fast_clock_difference": 0.0002803292002436786,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5134358,
+                      3424803
+                    ],
+                    [
+                      4672173,
+                      4332332
+                    ]
+                  ],
+                  [
+                    [
+                      4705444,
+                      4290014
+                    ],
+                    [
+                      2397645,
+                      5183321
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.2903753992652952,
+                  0.29024200010164986
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4983220,
+                      3833481
+                    ],
+                    [
+                      3768524,
+                      5013376
+                    ]
+                  ],
+                  [
+                    [
+                      4406701,
+                      4606381
+                    ],
+                    [
+                      1357941,
+                      4744942
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.290049332092576,
+                  0.2899616709014062
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  0,
+                  8386439
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  8390777
+                ]
+              ],
+              [
+                [
+                  4194598,
+                  4192877
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  4196185,
+                  4193556
+                ]
+              ]
+            ],
+            "phase_estimate": -0.0002592801989628064
+          },
+          {
+            "fast_clock_difference": 0.2200671986394146,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5136435,
+                      3425185
+                    ],
+                    [
+                      4667587,
+                      4330919
+                    ]
+                  ],
+                  [
+                    [
+                      4171443,
+                      4791253
+                    ],
+                    [
+                      811471,
+                      4182374
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.50992984748416,
+                  0.5099603890548627
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4984622,
+                      3828890
+                    ],
+                    [
+                      3764767,
+                      5013727
+                    ]
+                  ],
+                  [
+                    [
+                      4408300,
+                      4606427
+                    ],
+                    [
+                      1354091,
+                      4745127
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.29112190719926045,
+                  0.28989319041544814
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  5861122,
+                  2525434
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  5864273,
+                  2526387
+                ]
+              ],
+              [
+                [
+                  346768,
+                  8040265
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  346031,
+                  8044152
+                ]
+              ]
+            ],
+            "phase_estimate": 1.979915978788162,
+            "rate_from_fast_independent_clock": [
+              8.743078405946594,
+              9.265383268476139
+            ]
+          },
+          {
+            "fast_clock_difference": -0.21970846795717963,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5136373,
+                      3425777
+                    ],
+                    [
+                      4669148,
+                      4333362
+                    ]
+                  ],
+                  [
+                    [
+                      4702796,
+                      4287234
+                    ],
+                    [
+                      2395718,
+                      5186125
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.2900840041337785,
+                  0.2900965999588095
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4985440,
+                      3835127
+                    ],
+                    [
+                      3767068,
+                      5013380
+                    ]
+                  ],
+                  [
+                    [
+                      3794571,
+                      5005434
+                    ],
+                    [
+                      397048,
+                      3131939
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.50888949382453,
+                  0.5098050679159891
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  5863678,
+                  2525327
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  5863030,
+                  2525181
+                ]
+              ],
+              [
+                [
+                  8042415,
+                  346193
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  8042864,
+                  345744
+                ]
+              ]
+            ],
+            "phase_estimate": -1.9800186961563375,
+            "rate_from_fast_independent_clock": [
+              8.757416459179778,
+              9.281431997923226
+            ]
+          },
+          {
+            "fast_clock_difference": 0.1395330101394725,
+            "independent_hand_records": [
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      5133100,
+                      3422369
+                    ],
+                    [
+                      4667871,
+                      4332886
+                    ]
+                  ],
+                  [
+                    [
+                      4252946,
+                      4730626
+                    ],
+                    [
+                      970450,
+                      4387355
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.48014171222293983,
+                  0.4801824447765167
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              },
+              {
+                "start_end_by_slow_fast_mode_then_cosine_sine_clicks": [
+                  [
+                    [
+                      4984829,
+                      3834390
+                    ],
+                    [
+                      3770038,
+                      5012910
+                    ]
+                  ],
+                  [
+                    [
+                      4280172,
+                      4714522
+                    ],
+                    [
+                      1028059,
+                      4450842
+                    ]
+                  ]
+                ],
+                "elapsed_by_mode": [
+                  0.33969929010067595,
+                  0.3406494346370442
+                ],
+                "simultaneous_halfwidths": [
+                  0.008119576421779118,
+                  0.003101402218867371
+                ]
+              }
+            ],
+            "original_partner_Z_by_reunion_counts_for_both_quadratures": [
+              [
+                [
+                  2910943,
+                  5478910
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2910999,
+                  5476364
+                ]
+              ],
+              [
+                [
+                  200856,
+                  8187633
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  201046,
+                  8187681
+                ]
+              ]
+            ],
+            "phase_estimate": 1.2598535972950553,
+            "rate_from_fast_independent_clock": [
+              8.633663591715171,
+              9.461270922268456
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "relay_geometry_control": {
+    "1597149965": {
+      "neighbors": [
+        1597149962,
+        1597149967,
+        1597149957
+      ],
+      "gateway_light_tick_foil": {
+        "one_hop_roundtrips": [
+          3,
+          3,
+          3
+        ],
+        "neighbor_pair_roundtrips": [
+          5,
+          5,
+          5
+        ],
+        "request_and_echo_event_records": [
+          [
+            [
+              1597149965,
+              0,
+              "launch"
+            ],
+            [
+              1597149962,
+              1,
+              "request"
+            ],
+            [
+              1597149962,
+              2,
+              "turnaround"
+            ],
+            [
+              1597149965,
+              3,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149965,
+              0,
+              "launch"
+            ],
+            [
+              1597149967,
+              1,
+              "request"
+            ],
+            [
+              1597149967,
+              2,
+              "turnaround"
+            ],
+            [
+              1597149965,
+              3,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149965,
+              0,
+              "launch"
+            ],
+            [
+              1597149957,
+              1,
+              "request"
+            ],
+            [
+              1597149957,
+              2,
+              "turnaround"
+            ],
+            [
+              1597149965,
+              3,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149962,
+              0,
+              "launch"
+            ],
+            [
+              1597149965,
+              1,
+              "request"
+            ],
+            [
+              1597149967,
+              2,
+              "request"
+            ],
+            [
+              1597149967,
+              3,
+              "turnaround"
+            ],
+            [
+              1597149965,
+              4,
+              "echo"
+            ],
+            [
+              1597149962,
+              5,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149962,
+              0,
+              "launch"
+            ],
+            [
+              1597149965,
+              1,
+              "request"
+            ],
+            [
+              1597149957,
+              2,
+              "request"
+            ],
+            [
+              1597149957,
+              3,
+              "turnaround"
+            ],
+            [
+              1597149965,
+              4,
+              "echo"
+            ],
+            [
+              1597149962,
+              5,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149967,
+              0,
+              "launch"
+            ],
+            [
+              1597149965,
+              1,
+              "request"
+            ],
+            [
+              1597149957,
+              2,
+              "request"
+            ],
+            [
+              1597149957,
+              3,
+              "turnaround"
+            ],
+            [
+              1597149965,
+              4,
+              "echo"
+            ],
+            [
+              1597149967,
+              5,
+              "echo"
+            ]
+          ]
+        ],
+        "turnaround": 1,
+        "flat_stationary_radar_geometry_slack": -3
+      }
+    },
+    "1597149962": {
+      "neighbors": [
+        1597150009,
+        1597149963,
+        1597149965
+      ],
+      "gateway_light_tick_foil": {
+        "one_hop_roundtrips": [
+          3,
+          3,
+          3
+        ],
+        "neighbor_pair_roundtrips": [
+          5,
+          5,
+          5
+        ],
+        "request_and_echo_event_records": [
+          [
+            [
+              1597149962,
+              0,
+              "launch"
+            ],
+            [
+              1597150009,
+              1,
+              "request"
+            ],
+            [
+              1597150009,
+              2,
+              "turnaround"
+            ],
+            [
+              1597149962,
+              3,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149962,
+              0,
+              "launch"
+            ],
+            [
+              1597149963,
+              1,
+              "request"
+            ],
+            [
+              1597149963,
+              2,
+              "turnaround"
+            ],
+            [
+              1597149962,
+              3,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149962,
+              0,
+              "launch"
+            ],
+            [
+              1597149965,
+              1,
+              "request"
+            ],
+            [
+              1597149965,
+              2,
+              "turnaround"
+            ],
+            [
+              1597149962,
+              3,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597150009,
+              0,
+              "launch"
+            ],
+            [
+              1597149962,
+              1,
+              "request"
+            ],
+            [
+              1597149963,
+              2,
+              "request"
+            ],
+            [
+              1597149963,
+              3,
+              "turnaround"
+            ],
+            [
+              1597149962,
+              4,
+              "echo"
+            ],
+            [
+              1597150009,
+              5,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597150009,
+              0,
+              "launch"
+            ],
+            [
+              1597149962,
+              1,
+              "request"
+            ],
+            [
+              1597149965,
+              2,
+              "request"
+            ],
+            [
+              1597149965,
+              3,
+              "turnaround"
+            ],
+            [
+              1597149962,
+              4,
+              "echo"
+            ],
+            [
+              1597150009,
+              5,
+              "echo"
+            ]
+          ],
+          [
+            [
+              1597149963,
+              0,
+              "launch"
+            ],
+            [
+              1597149962,
+              1,
+              "request"
+            ],
+            [
+              1597149965,
+              2,
+              "request"
+            ],
+            [
+              1597149965,
+              3,
+              "turnaround"
+            ],
+            [
+              1597149962,
+              4,
+              "echo"
+            ],
+            [
+              1597149963,
+              5,
+              "echo"
+            ]
+          ]
+        ],
+        "turnaround": 1,
+        "flat_stationary_radar_geometry_slack": -3
+      }
+    }
+  },
+  "chamber_readouts": {
+    "blank": {
+      "contrast_positive_count": 0,
+      "swap_odd_count": 0,
+      "observed_energy_relative_to_evacuated_rail": 0.0,
+      "simultaneous_energy_halfwidth": 0.005153536478879681,
+      "probability_current_zero": true
+    },
+    "even": {
+      "contrast_positive_count": 16777216,
+      "swap_odd_count": 0,
+      "observed_energy_relative_to_evacuated_rail": 8.0,
+      "simultaneous_energy_halfwidth": 0.005153536478879681,
+      "probability_current_zero": true
+    },
+    "odd": {
+      "contrast_positive_count": 16777216,
+      "swap_odd_count": 16777216,
+      "observed_energy_relative_to_evacuated_rail": 9.0,
+      "simultaneous_energy_halfwidth": 0.005153536478879681,
+      "probability_current_zero": true
+    }
+  },
+  "work_check": {
+    "initial_rung": 2,
+    "outcome_mode_and_rung_by_tried_common_offset": {
+      "0": {
+        "even": [
+          1,
+          1
+        ],
+        "odd": [
+          0,
+          3
+        ]
+      },
+      "11": {
+        "even": [
+          1,
+          1
+        ],
+        "odd": [
+          0,
+          3
+        ]
+      },
+      "-5": {
+        "even": [
+          1,
+          1
+        ],
+        "odd": [
+          0,
+          3
+        ]
+      }
+    },
+    "gap_in_declared_storage_rungs": 1
+  },
+  "rail_to_parked_store_work": {
+    "coupling": 0.010416666666666666,
+    "dwell_in_booked_exposure": 150.79644737231007,
+    "empty_input_has_no_active_transfer_block": true,
+    "mode_and_battery_records": {
+      "even": {
+        "winning_gap_from_new_counts": 8,
+        "gap_scan": [
+          {
+            "battery_gap": 1,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -3.39e-10
+          },
+          {
+            "battery_gap": 2,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -5.38e-10
+          },
+          {
+            "battery_gap": 3,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -9.3e-10
+          },
+          {
+            "battery_gap": 4,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -1.816e-09
+          },
+          {
+            "battery_gap": 5,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -4.303e-09
+          },
+          {
+            "battery_gap": 6,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -1.4523e-08
+          },
+          {
+            "battery_gap": 7,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -1.16116e-07
+          },
+          {
+            "battery_gap": 8,
+            "store_and_battery_up": 16777216,
+            "rail_and_battery_down": 0,
+            "exact_mean_switch_work": -0.0
+          },
+          {
+            "battery_gap": 9,
+            "store_and_battery_up": 1,
+            "rail_and_battery_down": 16777215,
+            "exact_mean_switch_work": 1.16116e-07
+          },
+          {
+            "battery_gap": 10,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": 1.4523e-08
+          },
+          {
+            "battery_gap": 11,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": 4.303e-09
+          },
+          {
+            "battery_gap": 12,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": 1.816e-09
+          }
+        ]
+      },
+      "odd": {
+        "winning_gap_from_new_counts": 9,
+        "gap_scan": [
+          {
+            "battery_gap": 1,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -2.27e-10
+          },
+          {
+            "battery_gap": 2,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -3.39e-10
+          },
+          {
+            "battery_gap": 3,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -5.38e-10
+          },
+          {
+            "battery_gap": 4,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -9.3e-10
+          },
+          {
+            "battery_gap": 5,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -1.816e-09
+          },
+          {
+            "battery_gap": 6,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -4.303e-09
+          },
+          {
+            "battery_gap": 7,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": -1.4523e-08
+          },
+          {
+            "battery_gap": 8,
+            "store_and_battery_up": 4,
+            "rail_and_battery_down": 16777212,
+            "exact_mean_switch_work": -1.16116e-07
+          },
+          {
+            "battery_gap": 9,
+            "store_and_battery_up": 16777216,
+            "rail_and_battery_down": 0,
+            "exact_mean_switch_work": -0.0
+          },
+          {
+            "battery_gap": 10,
+            "store_and_battery_up": 3,
+            "rail_and_battery_down": 16777213,
+            "exact_mean_switch_work": 1.16116e-07
+          },
+          {
+            "battery_gap": 11,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": 1.4523e-08
+          },
+          {
+            "battery_gap": 12,
+            "store_and_battery_up": 0,
+            "rail_and_battery_down": 16777216,
+            "exact_mean_switch_work": 4.303e-09
+          }
+        ]
+      }
+    }
+  },
+  "same_records_rest_offset_examples": {
+    "offsets": [
+      0,
+      4,
+      7
+    ],
+    "even_rail_energy_above_blank": [
+      8,
+      12,
+      15
+    ],
+    "odd_rail_energy_above_blank": [
+      9,
+      13,
+      16
+    ]
+  },
+  "identified_proper_time": null,
+  "identified_physical_rest_energy_above_vacuum": null
+}

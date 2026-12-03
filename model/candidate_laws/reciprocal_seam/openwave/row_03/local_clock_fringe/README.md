@@ -7,6 +7,8 @@ the original partner. This is a commissioned interference experiment on a
 registered source. It uses local booked exposure and an exchange energy gap.
 The physical proper-time and rest-energy identification for **OW-03 remains open**.
 
+A [follow-up on the same Level 202 booking](ATTACHMENTS.md) independently compares the slow and fast local clocks and scans the work battery from 1 to 12 units. Both checks recover the chamber fringe rates. The gateway echo and the vacuum-energy comparison each expose a separate attachment limit.
+
 ## What the observers record
 
 The original strict formation is 1597149965–1597149967. On the subsequent
