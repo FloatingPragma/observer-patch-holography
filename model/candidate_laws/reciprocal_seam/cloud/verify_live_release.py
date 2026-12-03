@@ -95,6 +95,13 @@ def run_check(item):
     if (journal["release"]!=RELEASE or len(journal["readings"])!=1
             or journal["readings"][0]["origin"]!=journal["observer"]):
         raise ValueError(run+" home journal disagrees")
+    by_observer = document(f"{API}/v3/{run}/observers/{journal['observer']}/journal/0?limit=1")
+    if by_observer != journal:
+        raise ValueError(run+" selected and addressed journals disagree")
+    if run in {"level1", "level2", "level3", "level4"}:
+        other = document(f"{API}/v3/{run}/observers/1/journal/0?limit=1")
+        if other["observer"] != "1" or other["readings"][0]["origin"] != "1" or other["release"] != RELEASE:
+            raise ValueError(run+" addressed journal returned another observer")
     return {"run":run,"manifest_sha256":entry["manifest_sha256"],"reporting_owners":manifest["reporting_owners"],
             "row_zero_observer":addr,"selected_journal_last_exact_version":journal["last_exact_version"]}
 

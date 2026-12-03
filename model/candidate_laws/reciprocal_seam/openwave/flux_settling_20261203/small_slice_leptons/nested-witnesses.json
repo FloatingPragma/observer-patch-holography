@@ -1,0 +1,121 @@
+{
+  "run": "level202-r7904",
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "reader_sha256": "f0b003cf3f0b590719a850e5a70b3b7b42fd51ca185eead3ad515aa81588baac",
+  "matches": [
+    {
+      "smaller_run": "level202-r2582",
+      "smaller_component_id": 25824643261484,
+      "large_component_id": 79044643261484,
+      "same_native_face": 4643261487,
+      "signed_collar": -1,
+      "electric_circulation_thirds": null,
+      "large_sqlite": {
+        "file": "formations-194-0956c081c73ffc90.sqlite.gz",
+        "sha256": "0956c081c73ffc90447263ace29efdceee55322f80dfb3c852f08140f9231a4a",
+        "compressed_sha256": "b325348fd4923fc7d5e34f84a1ff7c0658f4a0676cdfa813449fc256091b7fc9",
+        "bytes": 1203817,
+        "expanded": 3895296,
+        "board": "l202",
+        "first": 79044642961742,
+        "last": 79044643591524,
+        "count": 8192
+      },
+      "same_three_formation_records_and_enrolled_receivers": [
+        {
+          "first_oriented_offset": 1547753837,
+          "second_oriented_offset": 1547753834,
+          "large_dense_rows": [
+            42694790,
+            42694787
+          ],
+          "formation_rank": 22,
+          "primary_flux_thirds": 0,
+          "terminal_record": "lower_z",
+          "distinct_receiver_count": 1
+        },
+        {
+          "first_oriented_offset": 1547753845,
+          "second_oriented_offset": 1547753853,
+          "large_dense_rows": [
+            42694798,
+            42694806
+          ],
+          "formation_rank": 5,
+          "primary_flux_thirds": 0,
+          "terminal_record": "transverse",
+          "distinct_receiver_count": 1
+        },
+        {
+          "first_oriented_offset": 1547753850,
+          "second_oriented_offset": 1547753829,
+          "large_dense_rows": [
+            42694803,
+            42694782
+          ],
+          "formation_rank": 36,
+          "primary_flux_thirds": -3,
+          "terminal_record": "no_booked_terminal",
+          "distinct_receiver_count": 0
+        }
+      ]
+    },
+    {
+      "smaller_run": "level202-r3000",
+      "smaller_component_id": 30004293383343,
+      "large_component_id": 79044293383343,
+      "same_native_face": 4293383343,
+      "signed_collar": -1,
+      "electric_circulation_thirds": 3,
+      "large_sqlite": {
+        "file": "formations-26-ccfc2f8d1b2ee8d5.sqlite.gz",
+        "sha256": "ccfc2f8d1b2ee8d5e82312bb0a42363eb3e76b8b990688f6e891d2dfaa3ead1f",
+        "compressed_sha256": "40a186e9fe6e4f07f07f9121febc8e6e5ecdb1306dd2882ebcf4abb36c4ca317",
+        "bytes": 1192277,
+        "expanded": 3796992,
+        "board": "l202",
+        "first": 79044292984281,
+        "last": 79044293610428,
+        "count": 8192
+      },
+      "same_three_formation_records_and_enrolled_receivers": [
+        {
+          "first_oriented_offset": 1431127781,
+          "second_oriented_offset": 1431127789,
+          "large_dense_rows": [
+            6176699,
+            6176707
+          ],
+          "formation_rank": 13,
+          "primary_flux_thirds": 0,
+          "terminal_record": "no_booked_terminal",
+          "distinct_receiver_count": 0
+        },
+        {
+          "first_oriented_offset": 1431127786,
+          "second_oriented_offset": 1431127797,
+          "large_dense_rows": [
+            6176704,
+            6176715
+          ],
+          "formation_rank": 1,
+          "primary_flux_thirds": 3,
+          "terminal_record": "lower_z",
+          "distinct_receiver_count": 1
+        },
+        {
+          "first_oriented_offset": 1431127805,
+          "second_oriented_offset": 1431127802,
+          "large_dense_rows": [
+            6176723,
+            6176720
+          ],
+          "formation_rank": 6,
+          "primary_flux_thirds": 0,
+          "terminal_record": "no_booked_terminal",
+          "distinct_receiver_count": 0
+        }
+      ]
+    }
+  ]
+}

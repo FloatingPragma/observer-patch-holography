@@ -21,8 +21,6 @@ AWS credentials.
 
 <!-- reciprocal-seam-v3-recordings:start -->
 <a id="reciprocal-seam-v3-recordings"></a>
-
-<a id="reciprocal-seam-v3-recordings"></a>
 <a id="joined-law"></a>
 
 ## Reciprocal Seam electric recordings
@@ -95,7 +93,7 @@ The archived records recover every cut through round 1,000. The authorized
 S3 range reader reproduces all 1,001 center cuts and the two shared center
 gateway repairs. [Exact reduction and query](../../model/experiments/interval_echo_consensus/lss202/README.md) ·
 [Run receipt](../../model/experiments/interval_echo_consensus/lss202/results.json) ·
-[Atlas access card](https://floatingpragma.ai/experiments/lss202-data.html#interval-echo-1000)
+[Query and download the archived slice](#query-and-download-the-lss-slice)
 
 #### Query and download the LSS slice
 

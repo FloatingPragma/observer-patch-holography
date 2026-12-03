@@ -1,6 +1,6 @@
 # What excitations enter an individual Reciprocal Seam history?
 
-The [active LDC radius-7904 catalogue](https://ldc.floatingpragma.ai/catalogue.html) identifies strict native formations under the electric law. This page retains the comparison history of explicitly named earlier preparations. A current catalogue entry can be traced to its own formation, signed electric copies and booked receiver. Reusing an older footprint name or energy reading does not identify a current excitation.
+The LDC catalogues identify strict native formations under the electric law, with separate indices for the three measured Level 202 radii. This page retains the comparison history of explicitly named earlier preparations. A current catalogue entry can be traced to its own formation, signed electric copies and booked receiver. The run-scoped formation, enclosing seams and receiver identify its measured preparation. [Current catalogue](https://ldc.floatingpragma.ai/catalogue.html) · [Smaller-cut survey](openwave/flux_settling_20261203/small_slice_leptons/README.md) · [Radius-7,904 census](runs/level202-r7904/catalogue-census.json)
 
 This catalogue uses the named preparations in the dated experiments. A joint electric birth meter measures the three-axis phase in the current law. The ordinary material-only reader retains the idle Z correlation and traces over the electric field. The archived transverse and Bell counts require their original pre-electric reader. [Current detector and evidence scope](coupled/ELECTRIC_READERS.md)
 

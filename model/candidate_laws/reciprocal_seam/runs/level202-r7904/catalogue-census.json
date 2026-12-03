@@ -1,0 +1,82 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "formation_and_display_files_sha256": "c4be78fc32512d0fec0bc108544b580fc39bc21f26a21d7198da3f8a84bb1247",
+  "benches_files_sha256": "13c17cc0a65d2ec09057759dc616a07607cf89ebe07e7a03f1da86ff6658ba3c",
+  "complete_components": {
+    "footprints": 3668264,
+    "seams": 4007686,
+    "deliveries": 514581,
+    "unmapped_owners": 4569
+  },
+  "first_endpoint_primary_flux_thirds": {
+    "-3": 1001052,
+    "0": 2005952,
+    "3": 1000682
+  },
+  "raw_controls": {
+    "-3": {
+      "component_id": 79044077649927,
+      "row": 2,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689282",
+      "partner_row": 3,
+      "partner_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689283",
+      "slot": 1,
+      "opposite_slot": 1,
+      "rank": 3,
+      "first_flux_thirds": -3,
+      "second_flux_thirds": 3
+    },
+    "0": {
+      "component_id": 79044077650018,
+      "row": 32,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689312",
+      "partner_row": 224,
+      "partner_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689504",
+      "slot": 2,
+      "opposite_slot": 0,
+      "rank": 4,
+      "first_flux_thirds": 0,
+      "second_flux_thirds": 0
+    },
+    "3": {
+      "component_id": 79044077650024,
+      "row": 34,
+      "address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689314",
+      "partner_row": 46,
+      "partner_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689326",
+      "slot": 2,
+      "opposite_slot": 0,
+      "rank": 11,
+      "first_flux_thirds": 3,
+      "second_flux_thirds": -3
+    },
+    "third": {
+      "component_id": 79044077650033,
+      "source_row": 37,
+      "receiver_row": 39,
+      "receiver_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689319",
+      "incoming_byte": 16
+    }
+  },
+  "catalogue_scope": {
+    "l202": {
+      "formed_weak_half_station_records": 8019941,
+      "complete_component_strict_seams": 4007686,
+      "distinct_third_excluded_incomplete_footprint": 231,
+      "boundary_truncated_components_in_signed_seam_census": 2590
+    }
+  },
+  "encounter_bench": {
+    "count": 106576,
+    "categories": {
+      "across": 53375,
+      "incomplete": 75,
+      "within": 53126
+    },
+    "bench_manifest_sha256": "602005393059d3bd9439b19dddddb6d3580f68656b944f52e2f969836e524933"
+  },
+  "production_catalogue": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r7904-defect-catalogue/catalogue/catalogue.json"
+}
