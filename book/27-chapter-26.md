@@ -158,6 +158,10 @@ The argument uses twelve ports and thirty seams, the sixty rotations, the splitt
 
 No measured mass, coupling strength or decay rate enters this classification. The algebra comes out one, three and eight.
 
+Observers in the simulated world read the split off their own cells. On a complete sphere of 1,342,177,280 observers, pulses through the ports of a prepared cell resolve all twelve directions in 34,524,431 signed exposures, and the twelve close on all sixty-six of their pairwise brackets into one, three and eight. Eight color directions show up in 11,508,796 comparisons, with three weak ones beside them.
+
+Reversing the order of two port turns on a pair the law formed changes how often its halves read alike by 10.8 percentage points, which is the three refusing to commute. The electric combination of the central dial and one weak dial responds at the strength the algebra predicts, 0.1886 against 0.1893, while the central dial alone reads nothing. In the level-202 region a fixed port pulse on a prepared cell changes its charge only when exactly one weak slot is filled: 561,787 times in 12,582,912 trials then, and never in as many trials with neither or both filled.
+
 Forces need something to act on. The next question is which charged matter can sit on the carrier while respecting that response.
 
 The catalogue of things that do exist makes that look difficult. The electron carries one unit of electric charge. The down quark carries one third of a unit and the up quark carries two thirds, and every quark carries one of three color charges besides, and the whole arrangement is repeated three times over at rising masses. Thirds, in a world assembled out of a table of whole numbers. And three of everything.

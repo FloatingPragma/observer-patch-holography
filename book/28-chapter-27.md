@@ -62,6 +62,8 @@ Two further counts fall out of the same table. The quark pair appears once per c
 
 The fifteen states can be read back without their names. Measure each state's electric charge, its color Casimir and its weak Casimir, and the list sorts itself into six quark-doublet states, three up conjugates, three down conjugates, two lepton-doublet states and one charged-lepton conjugate. Scramble the basis so that unlike sectors are mixed together and the measurements return the same list. The roster is a property of the response, and any observer holding those measurements recovers it.
 
+Observers in the simulated world have read the quark states of the roster that way, on prepared cells. Fill two color slots antisymmetrically and a charge meter reads plus 0.662; add the lower weak slot and it reads minus 0.342. One color alone reads plus 0.333, and one color with the lower weak slot reads minus 0.670. Those are the doublet's plus two thirds and minus one third and the conjugates' plus one third and minus two thirds, each read to within about three hundredths at 99 percent confidence. The antisymmetric pair carries the color Casimir of four thirds, while a symmetric pair with the same charge carries ten thirds, so the Casimir separates what the charge cannot.
+
 Each of the fifteen is one way a particle can twist. Chapter twenty-eight builds a particle as a knot in the transport between carriers: a small core that local repair cannot untie, because the loop around it carries a twist. The twist passes through some of the five slots. A twist through two of them is one of the ten, a twist through four is one of the five, and the hypercharge turn it carries is the sum of the tags of the slots it passes through. The table above is the list of twists that exist.
 
 ## Dirac's holes
@@ -168,6 +170,8 @@ Every entry on that roster is a set of charges. A charge is an answer: what the 
 ## Three copies and three different masses
 
 Three copies with identical charges have no reason to weigh different amounts unless something in the world treats the three directions of the family band differently. The forces cannot be that something, because they act on the five slots and the family band sits outside them. A reference that treated every family alike would leave one mass repeated three times: every invariant way to join a left-handed core to a right-handed one would be a single number times the identity, with three equal values. The exact calculation on the carrier confirms that much.
+
+The simulated observers find the three copies tied in every reading they hold. The charged half of chapter twenty-eight reads the same charge, weak slot and colorlessness whichever family it would be assigned to, and a theorem shows that the bare unit carries no protected label a later reading could use to tell the families apart. The difference has to come from outside the slots.
 
 The reference does not treat them alike. Chapter twenty-eight reads the settled reference as the Higgs field, the background every particle's core is maintained against. When it settled it picked a direction in the two weak slots, and it sits differently on the three directions of the family band. A core occupying one family direction survives a different number of ticks between the repairs that reset it than a core occupying another.
 

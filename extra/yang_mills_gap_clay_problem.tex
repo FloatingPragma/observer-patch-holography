@@ -72,7 +72,9 @@ identification of the two gaps, further needs the stated common-source
 Schwinger-function limit, covariance, locality, noncollapse and a uniform
 physical gap. A theory with a massless photon has no positive global vacuum
 gap. The executable model of Observer Patch
-Holography contains no gauge field and supplies none of these premises.
+Holography carries the Standard Model gauge algebra in its port currents and
+has no link variable; its observers read the colour holonomy as trivial, and
+it supplies none of these premises.
 \end{abstract}
 
 
@@ -114,13 +116,19 @@ gap for the sign-twisted graph Laplacian of one observer-visible seam
 complex~\cite{oph5,ophfpe}; it supplies no compact-gauge repair generator
 \(L^{\Rep}_r\), vacuum projector, ground-state transform, gauge-invariant
 excitation algebra or uniform cofinal bound. The executable model of the
-programme~\cite{ophmodel} runs the reciprocal seam law on the spherical
-federation of twelve-port icosahedral cells. Its common port service gives
+programme~\cite{ophmodel} runs the reciprocal seam law on a fixed sphere of
+twelve-port icosahedral cells, one observer per cell. The ports, seams and cells of the model are hardware of a computation and no space, and a test of the model compares what its observers record with what observers in our world record. Its common port service gives
 each five-level stock twelve traceless generators whose 66 brackets close on
-\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\), and observers
-on the level-13 sphere resolve all twelve directions in 34,524,431 signed
-detector exposures~\cite{ophseamlaw}. The law has no link variables, no Wilson
-action and no Yang--Mills dynamics. The ports, seams and cells of the model are hardware of a computation and no space, and a test of the model compares what its observers record with what observers in our world record. The model is no Yang--Mills source. It supplies no
+\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\). Observers on
+the complete level-13 sphere resolve all twelve directions in 34,524,431
+signed detector exposures and, on prepared five-level stock, the eight colour
+directions in 11,508,796 comparisons~\cite{ophseamlaw}. In a simulated region
+of the level-202 sphere containing 13.5 million observers, prepared
+two-colour fillings separate the antisymmetric antitriplet from the
+symmetric sextet by their quadratic Casimirs, \(4/3\) against
+\(10/3\)~\cite{ophregion}. The law has no link variables, no Wilson action
+and no Yang--Mills dynamics, and Section~\ref{sec:physical-scope} shows that
+its observers read the colour holonomy as trivial. It supplies no
 compact-gauge repair generator, vacuum projector or ground-state transform,
 and its levels, the cell-clock gap \((5-\sqrt5)/2\) among them, are finite
 level spacings that discharge none of these receipts.
@@ -1228,7 +1236,7 @@ contains the vacuum scalars and admits a non-vacuum finite-energy local excitati
 \begin{proof}
 The compact-gauge witness theorem of the Standard Model gauge paper supplies finite
 support-visible gauge-invariant local observables on the receipt-conditional compact-gauge
-branch~\cite{oph2}. The executable model contains no gauge field and supplies neither these Wilson
+branch~\cite{oph2}. The executable model has no link variables and supplies neither these Wilson
 cylinder observables nor non-Abelian Yang--Mills dynamics~\cite{ophmodel}. At finite cutoff the witness gives a
 support-visible gauge-invariant local observable, such as a nonconstant Wilson/plaquette cylinder
 observable, whose vacuum variance is positive. Its GNS vector is orthogonal to the vacuum after
@@ -1507,6 +1515,7 @@ integrals are reproducible with
 \path{code/yang_mills/loop_vacuum_controls.py}.
 
 \section{Physical scope}
+\label{sec:physical-scope}
 
 A Clay-level conclusion through the stated repair-transfer route requires
 the finite transfer receipt and a uniform
@@ -1539,6 +1548,26 @@ supplies neither a vacuum correlation nor control of exponential moments
 as spectral widths grow. Prepared approximants require their own errors
 vanishing at each fixed Euclidean time; their source and retained
 reference cannot be replaced by a different vacuum during the limit.
+
+Observers of the executable model can read the holonomy that a Yang--Mills
+source would carry. A three-colour singlet one of whose stocks is carried
+around a closed loop with colour transport \(W\) returns with amplitude
+\(\operatorname{tr}W/3\), so a singlet detector at the return reads
+\(|\operatorname{tr}W|^2/9\). In the simulated level-202 region, the native
+blank and written operations return the singlet with probability one in both
+orders around two loops; a supplied pair of noncommuting links returns it
+with probability \(1/9\) in one order and one in the cancelling order; and
+commuting or centre-only links return one, because a centre phase leaves the
+rate unchanged (16,777,216 starts per rate, simultaneous 99\% radius below
+\(0.00059\))~\cite{ophregion}. Every product of native half-contacts is a
+combination of stock permutations, and each product that returns the
+original stock acts as the identity on the singlet. The native colour
+holonomy is therefore trivial on these records, and plain stock exchange in
+the same region reproduces the eight-direction colour response, so that
+response identifies no gluon. A Yang--Mills source on this carrier begins
+with a link variable whose holonomy this detector reads as nontrivial; the
+finite transfer receipt and the continuum certificate then concern its
+dynamics.
 
 \begin{thebibliography}{99}
 
@@ -1596,7 +1625,7 @@ B.~M\"uller,
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2075/code/yang_mills}.
 
 \bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 \emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law,
 Agreed Journals and What Observers Measure}, 2026.\\
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/executable_observer_construction.pdf}.
@@ -1605,6 +1634,12 @@ Agreed Journals and What Observers Measure}, 2026.\\
 FloatingPragma,
 \emph{The reciprocal seam law: specification, runs and observer records}, 2026.\\
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
+
+\bibitem{ophregion}
+FloatingPragma,
+\emph{Public simulator of the level-202 region: replays, data files and
+measurement reports}, 2026.\\
+\url{https://ldc.floatingpragma.ai/}.
 
 \bibitem{clay}
 Clay Mathematics Institute,

@@ -102,6 +102,16 @@ attachment. In particular, a finite capacity premise does not evade the trace
 obstruction in Ref.~\cite{chenStanfordTangYang2026}. Finite-dimensionality is
 part of the premise tested there.
 
+The executable model of Observer Patch Holography~\cite{ophmodel} supplies
+the finite objects. Our Universe runs there on the level-202 sphere, a screen
+of fixed size with one observer per triangular cell, so its total sector
+dimension is fixed by construction. Each cell is an icosahedron with twelve
+ports, whose graph Laplacian is the operator of Section~\ref{sec:spectrum}.
+The model's observers read that spectrum through a cell clock on complete simulated
+spheres and in a simulated region of the level-202 sphere, and they read the
+area of a horizon from a shell area and its clock lapse
+(Section~\ref{sec:eos}).
+
 \section{The smooth de Sitter normalization}
 
 Write the horizon shock equation in spacetime dimension \(d\) as
@@ -388,7 +398,12 @@ relative phase of the uniform mode and the bright \(\mathbf3\) mode at one
 port, with gap \((5-\sqrt5)/2\); arrival counts on the complete level-10
 sphere give \(1.381997\) outbound and \(1.381940\) round trip, with
 simultaneous 99\% enclosures \([1.381823,1.382175]\) and
-\([1.381837,1.382028]\). These one-load levels carry no shock reading.
+\([1.381837,1.382028]\). The level-10 calibration of the clock hand,
+transferred without refitting, predicts all 32 held-out click counts in a
+simulated region of the level-202 sphere containing 13.5 million observers,
+with a rate ratio of the two levels between \(0.999752\) and \(1.000186\)
+(simultaneous 99\%)~\cite{ophvacuum}. These one-load levels carry no shock
+reading.
 
 \begin{assumption}[Discrete gauge transport
 \(\mathsf{DS\text{-}GAUGE}\)]
@@ -532,10 +547,10 @@ statement here.
 The material repair of the reciprocal seam law~\cite{ophmodel} acts on the
 loads of the same fixed carrier, conserves total load and lowers the sum of
 squared loads by two at each strict write, so it changes no sector dimension,
-and the domain statement below applies to it. Its observer journals are
-appended in record storage that grows with the enrolled component, so the
-fixed-capacity premise covers them only through a local capacity
-construction.
+and the domain statement below applies to it. Its observer journals copy
+the readings of these loads, version by version, until each journal holds
+the home readings of its whole enrolled component and seals; they are
+records of the loads and act on no sector dimension.
 
 A horizon shock changes the sector dimensions \(d_\alpha\) in
 \[
@@ -607,6 +622,19 @@ with it is no distinctive support, and a confirmed evolving \(w\) would
 contradict the fixed screen together with its cell-area calibration and
 horizon identification.
 
+Observers on the screen can read the horizon of that identification with
+clocks. In a static de Sitter patch, a round shell of proper area \(A_s\)
+whose clock runs at lapse \(q\) against the central observer's lies inside
+a static horizon of area
+\(A_H=A_s/(1-q^2)\), and a screen of fixed area is an interior shell of any
+larger static horizon~\cite{ophsphere}. In the simulated level-202 region an
+added beacon clock delivered seven identified turns to the central observer
+with period ratio \(q=0.999975\), simultaneous 99\% interval \(0.999103\) to
+\(1.000848\), and beacons on two further gateways repeat the
+pattern~\cite{ophvacuum}. Read as a proper redshift on the static branch,
+the interval gives \(A_H/A_s\gtrsim557.69\) and no upper bound, and flat and
+de Sitter geometries fit the same records.
+
 \section{Claim boundary}
 
 \begin{center}
@@ -666,6 +694,16 @@ generator, and one conditional finite kinetic operator. The exact finite
 entropy, transfer, and line-graph identities hold independently of those
 physical attachments.
 
+For observers on the level-202 screen the chain reads as follows. The fixed
+size of the screen fixes its total sector dimension, so every admissible
+transfer of a fraction \(f\) of it to an observer lowers the horizon entropy
+maximum by exactly \(\log(1-f)\), and the vacuum term keeps \(w=-1\). Cell
+clocks read the icosahedral gap \((5-\sqrt5)/2\) on complete spheres, and
+their calibration carries to the level-202 region without refitting. The
+time-advance sign follows once two identifications hold on the same records: the screen is the observer's
+horizon, which a shell lapse resolved below one fixes through
+\(A_H=A_s/(1-q^2)\), and the transferred capacity is the observer's mass.
+
 \begin{thebibliography}{9}
 
 \bibitem{chenStanfordTangYang2026}
@@ -689,14 +727,23 @@ FloatingPragma,
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/code/geometry/ENTROPY_FIRST_LAW_AUDIT.md}
 
 \bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 \emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law,
 Agreed Journals and What Observers Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/executable_observer_construction.pdf}.
 
-\bibitem{ophEinstein}
-B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
+\bibitem{ophvacuum}
+B.~M\"uller,
+\emph{Observer Patch Holography Cosmological Vacuum and Structure Formation:
+Finite Transfer Conditions, Fluctuation Ensembles, and Proto-Objects}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
+
+\bibitem{ophsphere}
+FloatingPragma,
+\emph{Lean module \texttt{ObservedSphere}: theorems
+\texttt{horizon\_area\_from\_shell} and
+\texttt{fixed\_screen\_allows\_larger\_horizon}}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean}.
 
 \end{thebibliography}
 

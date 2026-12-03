@@ -41,10 +41,13 @@ source from imported scales, fitted parameters and diagnostic formulas.
 A reproducible retrospective ledger compares conditional observer-patch
 values with Planck, ACT, SPT, BICEP/Keck, DESI and SPARC measurements.
 It records both agreement and tension, including the conditional tilt,
-fixed-capacity equation of state and capacity normalization. These
-comparisons use seen data and several share the standard cosmological
-baseline. None supplies a joint source-derived cosmological likelihood or
-a likelihood ratio for the full theory.
+the fixed-screen equation of state, and the vacuum amplitude and expansion
+rate predicted by the level-202 screen. The records of a simulated region of
+that sphere fix no expansion rate, radiation temperature or isotope
+abundance, so these comparisons run through the conditional screen values.
+They use seen data, several share the standard cosmological baseline, and
+none supplies a joint source-derived likelihood or a likelihood ratio for
+the full theory.
 
 \end{abstract}
 
@@ -89,7 +92,16 @@ calibration, nuisance parameters, priors and combination rule. Sample
 overlap and shared calibration enter the covariance; a sum of diagonal
 residuals is not the joint likelihood when correlations are present.
 A measured quantity that selects the formula, normalization or applicability
-range is an input to that comparison. For example, conserved modular
+range is an input to that comparison. Simulated records enter on the same
+terms: a run of the executable model is bound by its law, seed, observed
+region, observer, reader and input digest in a public run
+register~\cite{ophatlas}. The central observer of the simulated level-202
+region holds \(13{,}113{,}716\) first arrivals that constant, doubling and
+halving scale factors all fit, and its beacon clock reads a period ratio
+whose 99\% interval \([0.99910304,1.00084828]\) contains one; the region
+holds no calibrated isotopes, recombination signature or radiation
+bath~\cite{ophvacuum}. Its records therefore supply no observable that a
+cosmological likelihood can use without the conditional screen values. For example, conserved modular
 charge in a comoving volume gives \(\rho_A\propto a^{-3}\), and with a
 separate no-exchange continuity law gives a pressureless background. It
 does not fix abundance, perturbations, lensing or nonlinear growth.
@@ -138,13 +150,14 @@ inter-bin covariance and nuisance parameters; they are not a likelihood,
 probability of the theory, or independent fit significance.
 
 \paragraph{What two observers can forecast.}
-Two observers holding the halves of an idle weak singlet pair of the
-reciprocal seam law forecast each other's reading on a common axis. On the
-complete level-13 sphere 34,516 of 34,516 such comparisons read opposite
-signs, while orthogonal axes read equal signs in 34,654 of 69,490
-comparisons~\cite{ophatlas}. The forecast concerns a joint record of two
-observers. A blackbody test would instead measure spectral radiance in
-several frequency bands and sky directions.
+Two observers holding the halves of an idle weak pair of the reciprocal
+seam law forecast each other's reading on a common axis. On the complete
+level-13 sphere 34,516 of 34,516 such comparisons read opposite signs,
+while orthogonal axes read equal signs in 34,654 of 69,490; in the
+simulated level-202 region witnessed pairs read opposite on all three axes
+in 45, 52 and 53 comparisons with none equal~\cite{ophatlas}. The forecast
+concerns a joint record of two observers. A blackbody test would instead
+measure spectral radiance in several frequency bands and sky directions.
 
 \paragraph{Temperature and polarization peak check.}
 We propagate two scalar tilts, $n_s=0.9660215$ from the conditional repair
@@ -192,7 +205,7 @@ Planck 2018 \(0.9649\pm0.0042\) (\(+0.27\sigma\)); SPT-3G with Planck
 \(0.9709\pm0.0038\) (\(-1.28\sigma\)); with lensing and DESI 2024 (DR1)
 BAO \(0.9743\pm0.0034\): lower \(0.612\) percent posterior position in the
 official chains (Gaussian summary \(-2.43\sigma\)) &
-declared-density value at the calibrated grain, like the capacity display \\
+declared-density value at the calibrated cell area \\
 \(\mathrm dn_s/\mathrm d\ln k\) & \(0\) &
 Planck 2018 \(-0.0045\pm0.0067\) (\(+0.67\sigma\)); ACT DR6 with Planck,
 lensing and BAO \(0.0062\pm0.0052\) (\(-1.19\sigma\)) &
@@ -225,6 +238,11 @@ DESI DR2 BAO+CMB gives \((2.968\pm0.040)\times10^{-122}\), placing the
 prediction \(4.28\) posterior standard deviations below the mean. &
 pinned design; BAO distances and stellar ages pinned the integer (fit
 class for those data); tension with BAO+CMB \\
+\(H_0\) & \(66.79\) &
+In \(\mathrm{km\,s^{-1}\,Mpc^{-1}}\): Planck 2018 \(67.4\pm0.5\) (\(-1.2\sigma\)); SH0ES distance ladder
+\(73.04\pm1.04\) (\(-6.0\sigma\)) &
+pinned design with the imported Planck matter fraction \(0.3153\); tension
+with the ladder \\
 \(a_0\) & no source-derived value &
 Registered readings \(1.1847\) and \(1.1790\times10^{-10}\,\mathrm{m\,s^{-2}}\).
 SPARC calibration \(1.161\times10^{-10}\,\mathrm{m\,s^{-2}}\) at
@@ -235,7 +253,8 @@ no theorem fixes the ratio &
 fitted comparison value \\
 \bottomrule
 \end{tabularx}
-\caption{Rows of the cosmology postdiction ledger. Distances are theory
+\caption{Rows of the cosmology postdiction ledger, with the level-202
+amplitude and rate comparisons of the vacuum companion. Distances are theory
 minus measurement in units of the quoted standard deviation; bounds are
 consistent when the value lies below the bound. All data are seen. SPARC
 values are ineligible for scoring the registered acceleration readings.}
@@ -260,10 +279,9 @@ diagnostic \(0.96484\) branch lies at \(0.200\) percent~\cite{act2025,ophpublicd
 These are posterior positions conditional on the fitted baseline, not
 probabilities of OPH or likelihood ratios.
 
-The fixed-capacity point has a \(2.6\) to \(3.9\sigma\) Gaussian-moment
-distance in the stated DESI combinations, and the monotone-capacity branch
-has posterior fractions between \(0.007\) and \(0.11\) percent.
-These comparisons concern the equation of state. The prospective comparison
+The fixed-screen point \((w_0,w_a)=(-1,0)\) has a \(2.6\) to \(3.9\sigma\)
+Gaussian-moment distance in the stated DESI combinations. These
+comparisons concern the equation of state. The prospective comparison
 contracts remain defined by their original registered protocols~\cite{ophladder}.
 A posterior on \(w\) uses the continuity relation under its specified background.
 Inferring the source's screen work requires a physical pressure and volume
@@ -296,6 +314,11 @@ data-use classification.
 
 \section{Theorem scope}
 
+Observers on the level-202 screen would find, under its horizon
+identification, a constant vacuum term \(4.28\) posterior standard
+deviations below the standard BAO+CMB amplitude and a present rate
+\(6.0\) standard deviations below the distance ladder, with the tilt and
+the zero-running, zero-tensor and zero-isocurvature values of the table.
 The screen-spectrum and radial-lift mathematics are conditional theorems.
 One-shell inversion is nonunique; physical source dilation and radial
 cross-covariance tomography are two established sufficient uniqueness routes.
@@ -340,8 +363,10 @@ Journals and What Observers Measure}.
 
 \bibitem{ophatlas}
 FloatingPragma (2026). \emph{The reciprocal seam law: observer records and
-replays}. Atlas \url{https://floatingpragma.ai/experiments/reciprocal-seam-particles.html},
-data register \url{https://floatingpragma.ai/experiments/lss202-data.html} and
+replays}. Records \url{https://floatingpragma.ai/experiments/reciprocal-seam-particles.html}
+and \url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html},
+public run register \url{https://floatingpragma.ai/experiments/lss202-data.html},
+the public simulator of the level-202 region \url{https://ldc.floatingpragma.ai/} and
 model folder
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
 

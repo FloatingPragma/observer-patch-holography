@@ -161,24 +161,40 @@ consistent state. They state when such a settled state is fixed by protected
 observations, how stably that holds under refinement, which schedulers and
 attempt budgets reach it, and when no local repair can construct it. They
 are mathematics on their stated domains and assume no physical
-interpretation of the quotient, the observation map or the scheduler. The
-settling results apply to classical record repair, and the reciprocal seam
-law of the executable model of the theory renews observer journals by such a
-repair. At version \(r\) an observer compares its previous catalogue with its
-enrolled neighbours' previous catalogues and appends each new origin with
-value, supplier and supplier version; a comparison that adds nothing seals
-the journal. The catalogue at version \(r\) holds exactly the origins within
-\(r\) enrolled gateways, so observer \(i\) makes exactly \(e_i\) productive
-updates, its enrolled eccentricity, and seals. Protected origin readings, a
-strictly decreasing count, a local diamond and consistency at irreducibility
-meet the premises of the finite quotient normal-form theorem
+interpretation of the quotient, the observation map or the scheduler.
+
+The settling results apply to classical record repair, and the executable
+model of the theory \citep{ophExecutable} renews its observers' public
+records by such a repair. Its reciprocal seam law runs on a fixed sphere of
+triangular cells, one observer per cell, and three gateways join each cell to
+neighbouring observers; a gateway counts once both observers it joins have
+enrolled it. Each observer keeps a journal. Version 0 holds its own home
+reading. Version \(r\) compares the previous catalogue with the enrolled
+neighbours' version-\((r-1)\) catalogues and appends each new origin with its
+value, supplier and supplier version, and the first comparison that adds
+nothing seals the journal. By induction on the version, the catalogue at
+version \(r\) holds exactly the origins within \(r\) enrolled gateways
+\citep{ophReceiptShells}, so observer \(i\) makes exactly \(e_i\) productive
+updates, its enrolled eccentricity, and seals at version \(e_i+1\). Protected
+home readings, a strictly decreasing count of missing origins, a local
+diamond and consistency at irreducibility meet the premises of the finite
+quotient normal-form theorem
 \citep[Definition~3.5 and Theorem~3.9]{ophConsensusProtocol}: every maximal
-accepted schedule gives one complete public history per observer, and eight
-dispatch orders on 320 observers returned one journal with 7,540 productive
-updates and 320 seals. Comparing against whatever version a neighbour holds
-at the request keeps the final catalogues and makes the journals
-schedule-dependent, with 4 or 317 readings in observer 0's first comparison;
-the local diamond fails once the history belongs to the public output.
+accepted schedule gives each observer one complete public history. The
+simulations match this prediction. Eight dispatch orders on the
+320-observer sphere return one journal with 7,540 productive updates and 320
+seals. On the complete level-13 sphere of 1,342,177,280 observers, observer 0
+holds 1,338,637,098 origins, its own included, and seals at version 49,152,
+the value registered before the run. In a simulation of a region of the
+level-202 sphere containing 13.5 million observers, the central journal is
+certified through version 3,000 with 13,113,716 origins, and each of the
+9,710,871 origins of a shorter certified run through version 2,582 recurs
+with the same value, version and supplier slot \citep{ophSimulationData}. The
+local diamond carries this uniqueness. Comparing against whatever version a
+neighbour holds at the request keeps the final catalogues but makes the
+journals schedule-dependent, with 4 or 317 readings in observer 0's first
+comparison; the local diamond fails once the history belongs to the public
+output.
 
 \subsection{The certificate and its scope}
 
@@ -2571,7 +2587,10 @@ These exclusions are necessary for mathematical correctness.
 \section{Data availability}\label{sec:availability}
 The repository contains the PDF, LaTeX source, bibliography, reproducible build
 receipt, archive manifest, and SHA-256 checksums. The mathematical proofs in
-this manuscript are self-contained. No empirical dataset is used.
+this manuscript are self-contained. No empirical dataset is used. The
+simulation records of the executable model quoted in
+Section~\ref{sec:intro} are published with the model
+\citep{ophSimulationData}.
 
 \section{Conclusion}
 
@@ -2582,6 +2601,18 @@ survive refinement. Existence of a consistent extension, uniqueness,
 positive reach, almost-sure reach, endpoint selection and local
 repairability are separate questions. The theorems and counterexamples
 state exactly which supplied assumptions connect them.
+
+For observers on the screen of the executable model the calculus has a
+direct reading. The protected observation is the set of home readings within
+an observer's enrolled component, and the settled output is its sealed
+journal. The journal theorem makes that output a function of the protected
+observation alone, so two observers of one component who compare sealed
+journals find the same home readings, whatever order the comparisons ran in.
+The complete journals of every observer on the spheres of levels 1 to 4,
+observer 0's sealed journal on the level-13 sphere and the certified central
+prefix of the level-202 region all have this form. A version counts enrolled
+gateways between an origin and its reader. Elapsed time is a separate reading
+of a cell clock, which the normal-form calculus does not supply.
 
 \section*{Statements and Declarations}
 

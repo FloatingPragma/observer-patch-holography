@@ -94,7 +94,7 @@ None of that touches Maupertuis's reading. The recipe is exact. A rule that scor
 
 Start again from the smallest assumption a world can be given.
 
-Something is in a finite configuration. Fix its initial state and the number of steps. A memoryless rule assigns a transition probability to each next configuration, depending on the present configuration. Every allowed move has positive probability; forbidden moves can be left outside the history space. Spatial locality is a further property: the update must depend on the stated neighbouring data, rather than merely on the whole present configuration.
+Something is in a finite configuration. Fix its initial state and the number of steps. A memoryless rule assigns a transition probability to each next configuration, depending on the present configuration. Every allowed move has positive probability; forbidden moves can be left outside the history space. Spatial locality is a further property: the update must depend on the stated neighboring data, rather than merely on the whole present configuration.
 
 That is the whole of the input. There is no action in it, no Lagrangian, no scoring, and nothing that looks at a history.
 
@@ -124,7 +124,7 @@ The tally of improbability is exact for the stated stochastic rule. Its relation
 
 Joseph Plateau lost the sight of both eyes by the end of 1843, at forty-two. Ghent promoted him to full professor a few months later, and for the next four decades his wife Fanny, and afterwards his son and son-in-law, did the seeing for him. They dipped wire frames of every shape into soapy water mixed with glycerine, drew them out, and described aloud exactly what surface had formed. In 1873 he published nearly a thousand pages on the statics of liquids held together by molecular forces alone, every word of it dictated. Jean Taylor proved his rules about how the films meet each other in 1976, a hundred and three years afterward, as consequences of minimizing area.
 
-Dip a bent wire in soap solution and the film can settle into a surface that locally minimizes area under its constraints. Each patch pulls on its neighbours until forces balance. Different stable shapes can exist, and local settling does not guarantee the smallest area among every possible surface. The example explains local equilibration without an area-calculating manager; it does not prove a global optimization theorem.
+Dip a bent wire in soap solution and the film can settle into a surface that locally minimizes area under its constraints. Each patch pulls on its neighbors until forces balance. Different stable shapes can exist, and local settling does not guarantee the smallest area among every possible surface. The example explains local equilibration without an area-calculating manager; it does not prove a global optimization theorem.
 
 The settling is also too fast to see. By the time the frame is steady in your hand the film has finished. What Plateau's family described to him across forty years was the finished surface, every time.
 
