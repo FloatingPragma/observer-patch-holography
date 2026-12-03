@@ -1,10 +1,10 @@
 # Row 12 scientific and filing audit
 
-**HOLD for a full-credit filing.** Reciprocal Seam earns **Partial** locally. The delivered antisymmetric pair carries a measured fractional electric charge and a spatially localized, reconstructed dual-electric winding. On the declared preparation the finite implication is complete. The source stocks and the bookings that separate them were chosen for this test. The packet does not establish that the carrier derives the quark-string source. OpenWave still records **🚧, not yet tested** on M10 and pins Interval Echo. Auditor: Codex, 3 December 2026. [Local assessment](../../model/evaluation/EVIDENCE.md#ow-12) · [Official criterion and regimes][criterion] · [Current M10 entry][m10] · [M10 admission ruling][admission] · [Mandatory checklist][checklist]
+**HOLD for a full-credit filing.** Reciprocal Seam earns **Partial** locally. The delivered antisymmetric pair carries a measured fractional electric charge and a spatially localized, reconstructed dual-electric winding. On the declared preparation the finite implication is complete. The source stocks and the bookings that separate them were chosen for this test. The packet does not establish that the carrier derives the quark-string source. OpenWave still records **🚧, not yet tested** on M10 and pins Interval Echo. Auditor: Codex, 3 December 2026. [Local assessment](../../../../../evaluation/EVIDENCE.md#ow-12) · [Official criterion and regimes][criterion] · [Current M10 entry][m10] · [M10 admission ruling][admission] · [Mandatory checklist][checklist]
 
 ## What the records discharge
 
-The PR draft records the case for partial credit conditional on the separate candidate adoption and in-platform reproduction. Under this workspace's row-release rules only a full-credit request that clears the checklist is submittable. This packet remains a local human-review deliverable. [Filing rules](../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#4-what-may-be-filed) · [Separate candidate proposal][pin]
+The PR draft records the case for partial credit conditional on the separate candidate adoption and in-platform reproduction. Under this workspace's row-release rules only a full-credit request that clears the checklist is submittable. This packet remains a local human-review deliverable. [Filing rules](../../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#4-what-may-be-filed) · [Separate candidate proposal][pin]
 
 The level-202 source is owner 1,431,127,786. Its three outward gateway readings in units of the elementary charge are zero, zero and +2/3 after delivery. The partner reads the opposite sign on the shared nonzero gateway. A neutral enlargement preserves the source sum, and enclosing both gives zero. Native bookings raise the source sum from zero to +1/3 to +2/3. An independently calibrated meter on copies of the delivered pair gives +0.67715 ± 0.02075 at simultaneous 99% coverage. The earlier +0.66453 ± 0.02075 comes from the held-pair panel on the same port layout. The colour-centre quadratures agree with the enclosing turn and the odd exchange projector identifies the antisymmetric pair with Casimir 4/3. [Endpoint receipt][receipt] · [Held-pair counts][held] · [Native replay][replay]
 
@@ -80,9 +80,11 @@ The independent auditor repeated the native Python replay, recomputed the five o
 
 The integrator rebuilt the native dependency tree from `git show` at the separate proposed law pin and reproduced the deposited result with the bundled assay and original sibling collider fixture. The auditor independently decompressed the fixture and verified SHA-256 `5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413`. The bundled electric endpoint receipt matched its research original byte for byte. Lean accepted the bundled enclosing-turn proof with warnings treated as errors. [Full native replay instructions](METHOD_NOTE.md#reproduction) · [Collider input](source/compact-cells.json.gz) · [Enclosing-turn proof](source/StringEndpoint.lean)
 
-### Exact local export
+### Historical export before relocation
 
-The auditor checked the outgoing patch’s 11 paths and its staged result against the base above. The integrator verified every staged path, mode and blob in a fresh index, ran the exported headline and its eight mutations, and checked the nine exported artifacts against their checksums. OpenWave’s roadmap check passed on eight roadmaps covering 31 scoped tables. Its matrix check passed with 217 cells. The separate re-pin remains a dependency of the proposed task. The package requests no change to the existing pin or matrix. [Proposed PR](PR.md) · [Method](METHOD_NOTE.md) · [Proposed task](TASK.md) · [Exact export](upstream.patch)
+The hashes below identify the reviewed version before the move. The original upstream diff is retained byte for byte. [Current research archive checksums](SHA256SUMS)
+
+The auditor checked the outgoing patch’s 11 paths and its staged result against the base above. The integrator verified every staged path, mode and blob in a fresh index, ran the exported headline and its eight mutations, and checked the nine exported artifacts against their checksums. OpenWave’s roadmap check passed on eight roadmaps covering 31 scoped tables. Its matrix check passed with 217 cells. The separate re-pin remains a dependency of the proposed task. The package requests no change to the existing pin or matrix. [Proposed PR](PR_DRAFT.md) · [Method](METHOD_NOTE.md) · [Proposed task](TASK.md) · [Exact export](upstream.patch)
 
 | Reviewed artifact | SHA-256 |
 | --- | --- |
@@ -94,18 +96,18 @@ The auditor checked the outgoing patch’s 11 paths and its staged result agains
 [admission]: https://github.com/openwave-labs/openwave/discussions/712#discussioncomment-19595538
 [criterion]: https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion
 [m10]: https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10
-[pin]: ../PR_Repin_Reciprocal_Seam/PR.md
-[checklist]: ../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#10-mandatory-submission-checklist
+[pin]: ../../../../../../openwave/PR_Repin_Reciprocal_Seam/PR.md
+[checklist]: ../../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#10-mandatory-submission-checklist
 [receipt]: data/electric-endpoint.json
-[replay]: ../../model/candidate_laws/reciprocal_seam/openwave/row_12/electric_endpoint.py
-[research]: ../../model/candidate_laws/reciprocal_seam/openwave/row_12/README.md
-[budget]: ../../model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean
-[turn]: ../../model/candidate_laws/reciprocal_seam/openwave/row_12/StringEndpoint.lean
-[colour]: ../../model/candidate_laws/reciprocal_seam/openwave/row_12/ColourTurn.lean
-[primary]: ../../model/candidate_laws/reciprocal_seam/openwave/row_01/PRIMARY_CHARGE_TRANSPORT.md
-[held]: ../../model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json
-[meter]: ../../model/candidate_laws/reciprocal_seam/particles/standard_model/quark_channels.py
-[pre-field]: ../../model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/README.md
+[replay]: ../../../openwave/row_12/electric_endpoint.py
+[research]: ../../../openwave/row_12/README.md
+[budget]: ../../../openwave/row_01/seam_field/SeamField.lean
+[turn]: ../../../openwave/row_12/StringEndpoint.lean
+[colour]: ../../../openwave/row_12/ColourTurn.lean
+[primary]: ../../../openwave/row_01/PRIMARY_CHARGE_TRANSPORT.md
+[held]: ../../../particles/standard_model/quark-channels.json
+[meter]: ../../../particles/standard_model/quark_channels.py
+[pre-field]: ../../../openwave/row_01/seam_field/README.md
 [electric]: https://github.com/FloatingPragma/observer-patch-holography/commit/161baf823dbdb809627b254cf5c2020964460dc2
 [panel-history]: https://github.com/FloatingPragma/observer-patch-holography/blob/d75e36b9be73fc890359e0db4ad5ddb04f003e84/model/candidate_laws/reciprocal_seam/particles/standard_model/quark_channels.py
 [chart-history]: https://github.com/FloatingPragma/observer-patch-holography/commit/aa0805cd5231d46363106a59be530ccfdd90f2b1

@@ -1,12 +1,14 @@
 # M10 · Row 12 · A two-thirds electric winding on a prepared colour pair
 
+**Archived research draft · HOLD.** The [checklist](CHECKLIST.md) records the partial assessment.
+
 On the Level 202 Reciprocal Seam simulator, observers enclosing a delivered antisymmetric colour pair recorded three outward electric fluxes of **zero, zero and $+2e/3$**. Reading the same gateway from the other side reversed its sign. A separate material detector on fresh copies of that delivery measured **$Q/e=+0.67715\pm0.02075$** at simultaneous 99% coverage. It also resolved the matching colour-centre phase and Casimir $4/3$. [Observer records](data/electric-endpoint.json) · [Illustrated Atlas page](atlas.html)
 
 ### Requested review
 
 Please review the scoped result for **partial credit (⚠️)** if Reciprocal Seam is adopted for M10 and the result is reproduced in-platform. Row 12 asks whether fractional electric charge arises as partial winding on a quark string. This construction realizes the spatial winding of a localized, prepared quark-like colour endpoint. The preparers selected the antisymmetric pair and booked its separation. The model's selection of that configuration from a preparation fixed independently of the row remains open. At the reviewed OpenWave revision the M10 pin is Interval Echo and its Quarks cell is 🚧. The proposed Reciprocal Seam pin is `161baf823dbdb809627b254cf5c2020964460dc2`. [OpenWave criterion, regime and award rules](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#summary-status) · [M10 cell](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#oph-m10) · [Proposed law](https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams)
 
-**Dependency on the separate re-pin PR.** That PR proposes moving M10 from Interval Echo at `09f062f77f7f540f2783f128ae6314c5d8b818ea` to the electric-seam revision above. This row uses that exact revision. We reproduced the delivery and all detector records using the pinned law and the packaged assay. The balanced starting reference, occupied ports and booked exchanges are experimental settings. The official row decision follows adoption of the nominated revision. [Separate re-pin proposal](../PR_Repin_Reciprocal_Seam/PR.md) · [Native reproduction](METHOD_NOTE.md#reproduction)
+**Dependency on the separate re-pin PR.** That PR proposes moving M10 from Interval Echo at `09f062f77f7f540f2783f128ae6314c5d8b818ea` to the electric-seam revision above. This row uses that exact revision. We reproduced the delivery and all detector records using the pinned law and the packaged assay. The balanced starting reference, occupied ports and booked exchanges are experimental settings. The official row decision follows adoption of the nominated revision. [Separate re-pin proposal](../../../../../../openwave/PR_Repin_Reciprocal_Seam/PR.md) · [Native reproduction](METHOD_NOTE.md#reproduction)
 
 ### What the observers can infer
 

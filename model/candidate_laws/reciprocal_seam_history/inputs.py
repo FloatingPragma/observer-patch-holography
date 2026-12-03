@@ -4,7 +4,9 @@ from hashlib import sha256
 import os
 from pathlib import Path
 
-TILE = Path(__file__).resolve().parents[3] / "openwave/12/source/compact-cells.json.gz"
+TILE = Path(__file__).resolve().parents[1] / (
+    "reciprocal_seam/openwave/row_12/submission_preparation/source/compact-cells.json.gz"
+)
 TILE_SHA256 = "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413"
 
 

@@ -11,5 +11,5 @@ Run `shasum -a 256 -c SHA256SUMS` from a filed package directory to verify the a
 
 The [Row 1 preparation packet](1/README.md) contains the charge-quantization draft, evidence and filing HOLD.
 The [Row 4 preparation packet](4/README.md) contains the draft, evidence and filing checklist.
-The [Row 12 review packet](12/PR.md) contains the prepared colour-pair result, its independent replay and the full-credit HOLD. It depends on the separate re-pin.
+The [Row 12 research directory](../model/candidate_laws/reciprocal_seam/openwave/row_12/README.md) holds the partial result, archived draft and replays.
 The [Reciprocal Seam re-pin draft](PR_Repin_Reciprocal_Seam/PR.md) has its own entry.

@@ -1,5 +1,7 @@
 # Row 12 · A two-thirds winding on the prepared colour pair
 
+[Archived draft](submission_preparation/PR_DRAFT.md) · [Filing audit and HOLD](submission_preparation/CHECKLIST.md)
+
 **The electric-seam law produces a localized dual-electric string with a signed turn of +2/3 on the prepared Level 202 colour pair.** On the three seams enclosing the pair, the owner reads zero, zero and $+2e/3$. The neighbouring owners read the opposite signs. The material detector on fresh copies of this delivered pair reads $Q/e=+0.67715\pm0.02075$ at simultaneous 99% coverage, with the matching colour-centre phase and exchange Casimir $4/3$. The earlier $+0.66453\pm0.02075$ belongs to a separately commissioned held pair on the same Level 202 layout. [New seam and material records](electric-endpoint.json) · [Earlier held-pair counts](../../particles/standard_model/quark-channels.json)
 
 ## What an enclosing observer sees
