@@ -1,0 +1,635 @@
+{
+  "law": "Reciprocal Seam v3",
+  "footprint_and_archived_booking": {
+    "component_id": 4293383343,
+    "source_offset": 1431127786,
+    "partner_offset": 1431127797,
+    "receiver_offset": 1431127787,
+    "formation_rank": 1,
+    "bond_work_half_gaps": 1,
+    "disposition": "third_in_core"
+  },
+  "archived_receiver_byte": 18,
+  "archived_weak_Z_charge_code": -1,
+  "native_material_sha256": {
+    "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+  },
+  "held_stock_record_sha256": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
+  "source_faces": [
+    {
+      "station_offsets": [
+        1431127786,
+        1431127797,
+        1431127805,
+        1431127802,
+        1431127781,
+        1431127789
+      ],
+      "signed_sum": -1
+    },
+    {
+      "station_offsets": [
+        1431127786,
+        1431127787,
+        1431127784,
+        1431127796,
+        1431127799,
+        1431127797
+      ],
+      "signed_sum": -1
+    },
+    {
+      "station_offsets": [
+        1431127786,
+        1431127789,
+        1431127791,
+        1431127790,
+        1431127785,
+        1431127787
+      ],
+      "signed_sum": 0
+    }
+  ],
+  "source_star": {
+    "perimeter_edges": 12,
+    "signed_sum": -2,
+    "archive_weak_partner": "boundary"
+  },
+  "one_face_enlargements": [
+    {
+      "added_face_offsets": [
+        1431127697,
+        1431127708,
+        1431127702,
+        1431127785,
+        1431127790,
+        1431127778
+      ],
+      "perimeter_edges": 16,
+      "signed_sum": -2,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127700,
+        1431127784,
+        1431127787,
+        1431127785,
+        1431127702,
+        1431127703
+      ],
+      "perimeter_edges": 14,
+      "signed_sum": -3,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127700,
+        1431127732,
+        1431127720,
+        1431127764,
+        1431127796,
+        1431127784
+      ],
+      "perimeter_edges": 16,
+      "signed_sum": -1,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127764,
+        1431127767,
+        1431127765,
+        1431127798,
+        1431127799,
+        1431127796
+      ],
+      "perimeter_edges": 16,
+      "signed_sum": -2,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127777,
+        1431127779,
+        1431127778,
+        1431127790,
+        1431127791,
+        1431127788
+      ],
+      "perimeter_edges": 16,
+      "signed_sum": -2,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127780,
+        1431127783,
+        1431127781,
+        1431127802,
+        1431127803,
+        1431127800
+      ],
+      "perimeter_edges": 16,
+      "signed_sum": -2,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127781,
+        1431127783,
+        1431127782,
+        1431127788,
+        1431127791,
+        1431127789
+      ],
+      "perimeter_edges": 14,
+      "signed_sum": -1,
+      "archive_weak_partner": "boundary"
+    },
+    {
+      "added_face_offsets": [
+        1431127797,
+        1431127799,
+        1431127798,
+        1431127804,
+        1431127807,
+        1431127805
+      ],
+      "perimeter_edges": 14,
+      "signed_sum": -2,
+      "archive_weak_partner": "interior"
+    },
+    {
+      "added_face_offsets": [
+        1431127801,
+        1431127803,
+        1431127802,
+        1431127805,
+        1431127807,
+        1431127806
+      ],
+      "perimeter_edges": 16,
+      "signed_sum": -1,
+      "archive_weak_partner": "boundary"
+    }
+  ],
+  "independent_graph_ledger_sha256": "328d1379d034a4fb5c256b1f8948bdc1b6b12557c1b187eb34b966324acb0a42",
+  "edge_columns": [
+    "lower_offset",
+    "higher_offset",
+    "lower_endpoint_byte",
+    "higher_endpoint_byte",
+    "signed_increment_lower_to_higher"
+  ],
+  "edge_receipts": [
+    [
+      1431127697,
+      1431127708,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127697,
+      1431127778,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127700,
+      1431127703,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127700,
+      1431127732,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127700,
+      1431127784,
+      24,
+      18,
+      -1
+    ],
+    [
+      1431127702,
+      1431127703,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127702,
+      1431127708,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127702,
+      1431127785,
+      1,
+      4,
+      0
+    ],
+    [
+      1431127720,
+      1431127732,
+      6,
+      9,
+      0
+    ],
+    [
+      1431127720,
+      1431127764,
+      54,
+      57,
+      0
+    ],
+    [
+      1431127764,
+      1431127767,
+      9,
+      6,
+      0
+    ],
+    [
+      1431127764,
+      1431127796,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127765,
+      1431127767,
+      10,
+      10,
+      0
+    ],
+    [
+      1431127765,
+      1431127798,
+      6,
+      9,
+      0
+    ],
+    [
+      1431127777,
+      1431127779,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127777,
+      1431127788,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127778,
+      1431127779,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127778,
+      1431127790,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127780,
+      1431127783,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127780,
+      1431127800,
+      1,
+      4,
+      0
+    ],
+    [
+      1431127781,
+      1431127783,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127781,
+      1431127789,
+      24,
+      18,
+      -1
+    ],
+    [
+      1431127781,
+      1431127802,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127782,
+      1431127783,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127782,
+      1431127788,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127784,
+      1431127787,
+      6,
+      9,
+      0
+    ],
+    [
+      1431127784,
+      1431127796,
+      6,
+      9,
+      0
+    ],
+    [
+      1431127785,
+      1431127787,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127785,
+      1431127790,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127786,
+      1431127787,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127786,
+      1431127789,
+      9,
+      6,
+      0
+    ],
+    [
+      1431127786,
+      1431127797,
+      18,
+      24,
+      1
+    ],
+    [
+      1431127788,
+      1431127791,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127789,
+      1431127791,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127790,
+      1431127791,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127796,
+      1431127799,
+      1,
+      4,
+      0
+    ],
+    [
+      1431127797,
+      1431127799,
+      49,
+      52,
+      0
+    ],
+    [
+      1431127797,
+      1431127805,
+      1,
+      4,
+      0
+    ],
+    [
+      1431127798,
+      1431127799,
+      1,
+      4,
+      0
+    ],
+    [
+      1431127798,
+      1431127804,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127800,
+      1431127803,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127801,
+      1431127803,
+      53,
+      53,
+      0
+    ],
+    [
+      1431127801,
+      1431127806,
+      53,
+      53,
+      0
+    ],
+    [
+      1431127802,
+      1431127803,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127802,
+      1431127805,
+      18,
+      24,
+      1
+    ],
+    [
+      1431127804,
+      1431127807,
+      5,
+      5,
+      0
+    ],
+    [
+      1431127805,
+      1431127807,
+      4,
+      1,
+      0
+    ],
+    [
+      1431127806,
+      1431127807,
+      5,
+      5,
+      0
+    ]
+  ],
+  "held_replica_shots_per_setting": 262144,
+  "held_replica_interior_ports": [
+    1,
+    3,
+    4,
+    5,
+    6
+  ],
+  "held_replica_readings": [
+    {
+      "occupied_labels": [],
+      "measured_charge": 0.0,
+      "charge_simultaneous_99_radius": 0.0,
+      "independent_colour_centre_XY": [
+        1.0,
+        -0.000343323
+      ],
+      "colour_pair_antisymmetric_clicks": [],
+      "measured_C2_from_swaps": 0.0
+    },
+    {
+      "occupied_labels": [
+        3
+      ],
+      "measured_charge": 0.002057126,
+      "charge_simultaneous_99_radius": 0.010372513,
+      "independent_colour_centre_XY": [
+        1.0,
+        0.000213623
+      ],
+      "colour_pair_antisymmetric_clicks": [],
+      "measured_C2_from_swaps": 0.0
+    },
+    {
+      "occupied_labels": [
+        4
+      ],
+      "measured_charge": -0.997748661,
+      "charge_simultaneous_99_radius": 0.010372513,
+      "independent_colour_centre_XY": [
+        1.0,
+        -0.000930786
+      ],
+      "colour_pair_antisymmetric_clicks": [],
+      "measured_C2_from_swaps": 0.0
+    },
+    {
+      "occupied_labels": [
+        0
+      ],
+      "measured_charge": 0.337440905,
+      "charge_simultaneous_99_radius": 0.010372513,
+      "independent_colour_centre_XY": [
+        -0.500892639,
+        0.867218018
+      ],
+      "colour_pair_antisymmetric_clicks": [],
+      "measured_C2_from_swaps": 1.333333333
+    },
+    {
+      "occupied_labels": [
+        0,
+        1
+      ],
+      "measured_charge": 0.664527964,
+      "charge_simultaneous_99_radius": 0.020745026,
+      "independent_colour_centre_XY": [
+        -0.49962616,
+        -0.865478516
+      ],
+      "colour_pair_antisymmetric_clicks": [
+        262144
+      ],
+      "measured_C2_from_swaps": 1.333333333
+    },
+    {
+      "occupied_labels": [
+        3,
+        4
+      ],
+      "measured_charge": -1.008388994,
+      "charge_simultaneous_99_radius": 0.020745026,
+      "independent_colour_centre_XY": [
+        1.0,
+        0.003257751
+      ],
+      "colour_pair_antisymmetric_clicks": [],
+      "measured_C2_from_swaps": 0.0
+    },
+    {
+      "occupied_labels": [
+        0,
+        1,
+        4
+      ],
+      "measured_charge": -0.330257161,
+      "charge_simultaneous_99_radius": 0.03111754,
+      "independent_colour_centre_XY": [
+        -0.501319885,
+        -0.86605835
+      ],
+      "colour_pair_antisymmetric_clicks": [
+        262144
+      ],
+      "measured_C2_from_swaps": 1.333333333
+    }
+  ],
+  "scope": "The archived sharp rims and weak-Z receipt precede the separately prepared port fillings. The Ramsey and swap records contain no spatial contour of those fillings."
+}

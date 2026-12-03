@@ -12,7 +12,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 LAW = HERE.parents[1]
-sys.path.insert(0, str(LAW / "experiments/neutral_current"))
+# The registered weights use the count reader from the material-release archive.
+sys.path[:0] = [str(LAW / "experiments/neutral_current"),
+                str(LAW.parent / "reciprocal_seam_history/experiments/neutral_current")]
 from q_projection import native_weights
 
 # Two carriers and the quiet-contour subset of the Level 202 carrier. For each,
