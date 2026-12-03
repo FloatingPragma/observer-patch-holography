@@ -4,6 +4,8 @@
 
 **Latest bounded test.** [One unit against three measured thirds](fragmentation/README.md) compares an authenticated Level 202 birth under native completed primary repair with a same-spectrum interaction that creates three distinct regional deficits. It proves a dynamical exclusion on the native primary domain. The spatial enclosing premise and the submission remain on HOLD.
 
+[Other rows and the proposed seam field](SEAM_DEPENDENCIES.md) records where these operations carry over, and the exact effect of a sharp link reading on the existing Row 4 singlet detector.
+
 The OpenWave test asks for integer topological electric charge and an obstruction to separating one unit into two half-charged excitations. A receiver can distinguish the two charges of the registered weak doublet. Showing that a spatially separated daughter must carry an allowed charge requires a measurement or a theorem covering that daughter. [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Maintainer review](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md)
 
 ## What the charge measurements establish
