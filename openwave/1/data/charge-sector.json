@@ -1,0 +1,212 @@
+{
+  "supported_nonzero_operations": {
+    "primary": 55,
+    "full_swap": 49
+  },
+  "paired_heralds": {
+    "reachable_paired_words": 240,
+    "shared_operation_branches": 5160,
+    "disjoint_cut_comparisons": 19440
+  },
+  "source": [
+    1597173463,
+    1597173462
+  ],
+  "archived_material_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+  "region_order": [
+    [
+      1597173416,
+      1597173419,
+      1597173428,
+      1597173460
+    ],
+    [
+      1597173416,
+      1597173418,
+      1597173419,
+      1597173428,
+      1597173460
+    ],
+    [
+      1597173396,
+      1597173397,
+      1597173398,
+      1597173399
+    ]
+  ],
+  "initial_face_circulation_added_per_edge_thirds": "1/2",
+  "balanced_history": [
+    {
+      "appointment": "before_birth",
+      "cut_charges_thirds": [
+        0,
+        0,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "charged_strict_birth",
+      "cut_charges_thirds": [
+        0,
+        0,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "arrived_1597173417",
+      "cut_charges_thirds": [
+        0,
+        0,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "face_step_at_1597173417",
+      "cut_charges_thirds": [
+        0,
+        0,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "arrived_1597173419",
+      "cut_charges_thirds": [
+        -3,
+        -3,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "face_step_at_1597173419",
+      "cut_charges_thirds": [
+        -3,
+        -3,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "arrived_1597173416",
+      "cut_charges_thirds": [
+        -3,
+        -3,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "face_step_at_1597173416",
+      "cut_charges_thirds": [
+        -3,
+        -3,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "arrived_1597173428",
+      "cut_charges_thirds": [
+        -3,
+        -3,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "face_step_at_1597173428",
+      "cut_charges_thirds": [
+        -3,
+        -3,
+        0
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "arrived_1597173396",
+      "cut_charges_thirds": [
+        0,
+        0,
+        -3
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "face_step_at_1597173396",
+      "cut_charges_thirds": [
+        0,
+        0,
+        -3
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "arrived_1597173399",
+      "cut_charges_thirds": [
+        0,
+        0,
+        -3
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    },
+    {
+      "appointment": "face_step_at_1597173399",
+      "cut_charges_thirds": [
+        0,
+        0,
+        -3
+      ],
+      "vertices_with_nonzero_gauss_mismatch": 0
+    }
+  ],
+  "half_pattern_local_gauss_mismatch_thirds": {
+    "1597173416": "-3/2",
+    "1597173399": "3/2"
+  },
+  "half_pattern_history": [
+    {
+      "face_updates": 0,
+      "cut_charges_thirds": [
+        "-3/2",
+        "-3/2",
+        "-3/2"
+      ]
+    },
+    {
+      "face_updates": 1,
+      "cut_charges_thirds": [
+        "-3/2",
+        "-3/2",
+        "-3/2"
+      ]
+    },
+    {
+      "face_updates": 2,
+      "cut_charges_thirds": [
+        "-3/2",
+        "-3/2",
+        "-3/2"
+      ]
+    },
+    {
+      "face_updates": 3,
+      "cut_charges_thirds": [
+        "-3/2",
+        "-3/2",
+        "-3/2"
+      ]
+    },
+    {
+      "face_updates": 4,
+      "cut_charges_thirds": [
+        "-3/2",
+        "-3/2",
+        "-3/2"
+      ]
+    }
+  ]
+}
