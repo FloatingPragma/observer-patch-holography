@@ -1,0 +1,41 @@
+{
+  "law": "Reciprocal Seam",
+  "exact_observer_probabilities": {
+    "native": {
+      "opposite_sign": {
+        "X": "1",
+        "Y": "1",
+        "Z": "1"
+      },
+      "both_weak": "1",
+      "singlet": "1"
+    },
+    "quiet_twirl": {
+      "opposite_sign": {
+        "X": "1/2",
+        "Y": "1/2",
+        "Z": "1/2"
+      },
+      "both_weak": "1",
+      "singlet": "1/4"
+    },
+    "phase_reversal": {
+      "opposite_sign": {
+        "X": "0",
+        "Y": "0",
+        "Z": "1"
+      },
+      "both_weak": "1",
+      "singlet": "0"
+    }
+  },
+  "level202_added_meter_readings": {
+    "archive_sha256": "b57e52b2026fb4358390bc69ac56154097a756736ecaeaa46b83cc8519f8f6b4",
+    "formed_pairs": 21,
+    "further_contacts_per_endpoint": 2,
+    "independent_preparations_per_axis": 128,
+    "opposite_sign_reads": 8064,
+    "joint_confidence": 0.99,
+    "singlet_probability_lower_bound_per_pair": 0.970414
+  }
+}

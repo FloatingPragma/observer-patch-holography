@@ -41,6 +41,8 @@ The exchange replay keeps the sharp observations, formation, schedule, gauge fra
 
 ## Independent checks
 
+The [release certificate](RELEASE_CERTIFICATE.md) following this review resolves which microscopic mode the three-axis meter identifies. It also adds an idempotent gauge-covariant quiet control that leaves all ordered sharp readings unchanged and erases the singlet coherence on the first later service. The persistence theorem takes the specified repair rule as a premise. OpenWave's test of how the design was chosen is a separate filing obligation. The effective particle identification and full-credit verdict remain open.
+
 A separate Codex reviewer reconstructed the stock trajectories from the four checksummed small-sphere archives without importing candidate code. The reviewer recovered 302 formations and 555 later endpoint reads, and independently recovered the 20 changed-law Level 2 address pairs. A direct search of observer 0's sign records reproduced the table above. Replacing one sign at station 166 with the outside-weak outcome made the checker reject the altered panel. Exact rational arithmetic reproduced the false-selection bound. The native, unreserved and third-observer results also replayed on the supplied inputs at their stated levels. This is a component review of localization and its controls. The full-row verdict is HOLD. [Compact observer records](quiet-swap-readings.tsv) · [Standard-library checker](check_quiet_swap.py) · [Larger replays](FREE_READOUT.md#reproduction)
 
 ## Reproduce the finite result
