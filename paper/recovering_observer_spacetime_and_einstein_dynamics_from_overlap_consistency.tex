@@ -98,8 +98,9 @@ added guide ranges sources with an exact two-amplitude formula and is
 dispersive. Echo ranges fit no flat slice, and radial ranging leaves the
 area of a shell free. Switching a source changes exchanges within two hops,
 while exterior clocks and relayed messages stay identical and a separately
-prepared probe responds. Correlating two readings lowers their entropy at
-fixed arrival records without fixing the work it costs.
+prepared probe responds. Closed cuts of electric seams read the enclosed
+charge exactly, a Gauss law of the kind gravity requires for the enclosed
+energy. Correlating two readings lowers their entropy at fixed arrival records without fixing the work it costs.
 Section~\ref{sec:reciprocal-seam-spacetime} states what these records
 establish, and Section~\ref{sec:gravity-evidence-integration} which
 measurement on the same region closes each premise of the theorem.
@@ -113,9 +114,13 @@ endpoint enrolls each of its gateways with probability $15/16$, and two
 observers compare records only across a gateway that both have enrolled.
 Every observer is prepared with a load of 0, 1 or 2: a vacancy, a single or a
 double. The reciprocal seam law repairs extremes. On an enrolled gateway a
-strict write turns a double and a vacancy into two singles that share a
-weak pair, and a quiet comparison leaves both loads in place. Each observer
-keeps a journal. Version~0 is its own reading; version $r$ compares the
+strict write turns a double and a vacancy into two singles, a weak pair with
+joint weak and electric correlations, and a quiet comparison leaves both loads
+in place. Every seam is also an electric seam: it carries an oriented flux,
+read with opposite signs at its two ends, and each write term shifts that flux
+by the calibrated charge entering its endpoint, so on a balanced preparation
+the summed outward readings over a closed cut give the charge inside. Each
+observer keeps a journal. Version~0 is its own reading; version $r$ compares the
 observer's version $r-1$ with its enrolled neighbours' versions $r-1$ and
 appends each reading it lacks, with its supplier; the first comparison that
 adds nothing seals the journal. Journal versions count enrolled gateway
@@ -133,8 +138,9 @@ one observer of the level-202 sphere: 13,504,501 reporting observers inside
 a buffer of 96 rings, with the central journal complete to version
 3,000.\footnote{Records, replay code and checksums are public at
 \url{https://floatingpragma.ai/experiments/index.html} and
-\url{https://floatingpragma.ai/experiments/lss202-data.html}; the electric seam simulator and
-settled-record reader is \url{https://ldc.floatingpragma.ai/}.}
+\url{https://floatingpragma.ai/experiments/lss202-data.html}; the public
+simulator of the level-202 region, which runs the electric seams and reads the settled
+records, is \url{https://ldc.floatingpragma.ai/}.}
 A separate simulation of 10,003,960 observers of the same sphere supplies
 one material witness. Some measurements use an added instrument, a guide, a
 meter or a clock program acting on fresh copies of archived preparations;
@@ -1107,7 +1113,16 @@ two-amplitude formula and a held third reading; the guide is a dispersive
 material ruler along one path, native first receipts measure handoffs, and
 echo ranges fit no flat slice. A native three-dimensional reconstruction
 requires independent radial field readings and calibrated bearings on the
-same observer's history.
+same observer's history. The law's electric seams supply a field: on a
+declared face chart with oriented face boundary $C$ and step $h$, the updates
+$B'=B-hC^{\mathsf T}E$ and then $E'=E+hCB'$ evolve the seam flux $E$ and the
+face values $B$ reversibly and keep the Gauss law of Section~\ref{sec:rs-sources},
+and on a one-cell test a held seam that neither charge placement touches
+distinguishes the two placements by $-0.01232\pm0.00514$ model field units
+against the exact $-1/81$, a difference that vanishes with the curl
+disabled~\cite{rsmodel}. The chart and the step belong to the
+declared preparation; a transverse propagating mode of that field, timed at two
+clocked ranges, is the separate test that light-signal ranging needs.
 
 \subsection{Sources: which exchanges change and which probe responds}
 \label{sec:rs-sources}
@@ -1148,9 +1163,9 @@ them before it copies their load values. Redistributing a fixed total load
 on a 320-observer sphere changes none of 8,288 matched clock comparisons. A
 receiver's own settled loads identify the source uniquely in 13 of 6,320
 comparisons, and moving two units across a boundary leaves the joint
-readout law of all its crossing stations identical on 430 of 738 tested
-boundaries, so every classifier of those panels succeeds with probability
-one half. A separately prepared probe responds. Raising the source from
+load and journal readout law of all its crossing stations identical on 430
+of 738 tested boundaries, so every classifier of those archived panels
+succeeds with probability one half. A separately prepared probe responds. Raising the source from
 vacant to double changes where an independently prepared double releases a
 unit in 205 of 6,320 placements, 29 of them with no gateway joining source
 and probe, and a prepared single takes no strict transfer; at fixed total load 44 of 5,848
@@ -1169,10 +1184,23 @@ radii 2 and 3 stay word for word identical.
 A source on this law therefore changes exchanges within two hops, conserves
 every unit across every shell, and leaves exterior clocks and relayed
 messages identical; its exterior response appears in a separately prepared
-probe through chains of changed strict transfers. The Gauss flux of
-Appendix~\ref{app:regional-source-calibrations} requires a probe response that scales
-with the enclosed source and falls with radius at one coupling, measured on
-the same region.
+probe through chains of changed strict transfers.
+
+The law gives its observers one exact Gauss law, for charge. Every seam
+carries an oriented electric flux, and each write term shifts it by the
+calibrated charge entering its endpoint, so strict and quiet repairs, booked
+full exchanges and source-free face steps preserve the outward divergence of
+the flux minus the charge (Lean module \nolinkurl{SeamField} in the law
+folder~\cite{rsmodel}). On a balanced preparation the summed outward readings
+on a closed cut equal the enclosed charge: in the level-202 region closed cuts
+of six and seven seams read $-1$ while a tagged charge is inside and $0$
+after its booked exit, a disjoint cut around the exit stop then reads $-1$,
+and with the seam coupling disconnected every cut reads $0$. A closed boundary
+of this law therefore reads enclosed charge from its link records, while a
+source switch leaves exterior clocks and relayed messages unchanged. The Gauss flux of
+Appendix~\ref{app:regional-source-calibrations} requires the corresponding
+reading for energy: a probe response that scales with the enclosed source and
+falls with radius at one coupling, measured on the same region.
 
 \subsection{Area, entropy and work at fixed volume}
 \label{sec:rs-entropy}
@@ -1209,7 +1237,7 @@ a susceptibility that product inputs predict, and a resting correlation
 moves no weight: all three single swaps that move a stock off the measured
 seam register zero work in both energy assignments, and compression meters
 that match the same single-stock and singlet calibrations give all three
-signs for the connected response. In the level-202 region, on two
+signs for the connected response. In archived level-202 runs, on two
 separately formed weak pairs, an unread random reading of one member raises the
 joint entropy of the pair's later readings from one bit to two while the
 local work meter spends one gap with probability $1/4$ in both arms.
@@ -2919,12 +2947,12 @@ Commun. Math. Phys. \textbf{246}, 359--374 (2004),
 \bibitem{ophmodel}
 B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
 \emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure},
-2026, \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/executable_observer_construction.pdf}.
+2026, \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2076/paper/executable_observer_construction.pdf}.
 
 \bibitem{ophconsensus}
 B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
 \emph{Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics},
-2026, \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/reality_as_consensus_protocol.pdf}.
+2026, \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2076/paper/reality_as_consensus_protocol.pdf}.
 
 \bibitem{rsatlas}
 Pragma Research,
@@ -2939,8 +2967,8 @@ Pragma Research,
 \url{https://floatingpragma.ai/experiments/lss202-data.html}.
 
 \bibitem{rsregion}
-Pragma Research (2026). Source and reports of the separately prepared
-collider apparatus in the cited revision.
+Pragma Research (2026). Source, reports and Lean checks of the separately prepared
+apparatus of the public simulator of the level-202 region, at the cited revision.
 \url{https://github.com/muellerberndt/large-defect-collider/tree/65227738cf94125d9d795f996941efe260d80925/science}.
 
 \bibitem{rsmodel}
@@ -2950,7 +2978,7 @@ Pragma Research,
 
 \bibitem{ophobservers}
 B.~M\"uller et al., \emph{Observers Are All You Need}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2075/paper/observers_are_all_you_need.pdf}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2076/paper/observers_are_all_you_need.pdf}.
 
 \bibitem{bombelli1987}
 L.~Bombelli, J.~Lee, D.~Meyer, and R.~D.~Sorkin,
