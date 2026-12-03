@@ -315,4 +315,3 @@ if __name__ == "__main__":
         (HERE / "exchange-routes.json").write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
     else:
         print(json.dumps(output, indent=2))
-

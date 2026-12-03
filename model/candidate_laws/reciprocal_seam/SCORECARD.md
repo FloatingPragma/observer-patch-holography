@@ -128,7 +128,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 | [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Partial**. Observer records · [Two detector quadratures on an undriven released pair](openwave/row_04/local_visibility.json) |
 | [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) | Open |
 | [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) | Open |
-| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) | Open |
+| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) | **Open**. Observer records · [Two independently prepared charged singles exchange through a junction with positive phase](openwave/row_07/exchange-routes.json) |
 
 ### PARTICLE - FULL SPECTRUM
 

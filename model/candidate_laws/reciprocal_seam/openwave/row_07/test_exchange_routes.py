@@ -118,4 +118,3 @@ def test_native_port_counts_include_all_complementary_heralds_and_match_the_cont
     assert controls["retained_origin_marker"]["plus_probabilities_xy"] == ["1/2", "1/2"]
     assert controls["empty_material"]["plus_probabilities_xy"] == ["1", "1/2"]
     assert [row["probability"] for row in bank["unconditional_native_x_plus"]] == ["3/4"] + ["5/8"] * 5
-
