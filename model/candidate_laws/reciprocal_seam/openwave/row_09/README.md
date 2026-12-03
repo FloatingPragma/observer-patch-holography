@@ -1,5 +1,7 @@
 # What can observers recognize about the neutral weak component?
 
+The radius-7,904 slice now supplies additional receiver records outside the smaller reporting core. A direct field-energy test also distinguishes the neutral from a blank but measures the probe's current rather than a neutral creation threshold. [Larger slice receiver audit](R7904_RECEIVERS.md) · [Independent field-energy controls](FIELD_SOURCE_THRESHOLD.md)
+
 On the corrected Level 202 route, a connected phase detector resolves a deliberate half-turn with full contrast. All 1,413 comparisons using native-stock compensating references agree for two distinct positive neutral-energy assignments at the same parent scale. Identifying an independent cross-sector reference remains open. [Coherent compensated-reference audit](COMPENSATED_REFERENCE.md) · [Joint Row 9 and 30 audit](../RECEIVING_SIGNAL_09_30.md)
 
 **The corrected Level 202 replay follows the measured charge branch.** On the registered shard, all 426 complete strict births have an occupied neutral daughter. A matched detector resolves booked arrival at a genuine vacant receiver. Both reversible work meters extract one calibration gap at formation and zero on relocation of that neutral. Its share of the energy remains open. [Level 202 source, detector and weight audit](SHARD_RECEIVER.md) · [Play the corrected experiment](https://ldc.floatingpragma.ai/?experiment=row-9#experiment-player)
