@@ -10550,6 +10550,43 @@
           "PR-54"
         ]
       }
+    },
+    {
+      "claim_id": "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE",
+      "statement": "Two lower weak singles released from the two named Level 202 preparations exchange with positive phase under commanded swaps through the enrolled junction with the field clock held. Every sharp field reading then closes. The two ring routes leave opposite directed currents on the stopped clock. Of the six equal-clock comparisons, five admit a common coherent field preparation with negative-port probability above 0.997 while the stopped junction has probability zero.",
+      "owner_paper": "model/candidate_laws/reciprocal_seam/openwave/row_07/README.md",
+      "owner_medium": "protocol_record",
+      "tier": "finite_two_core_exchange_on_an_enrolled_camera",
+      "assumptions": [
+        "declared_two_source_exchange_apparatus"
+      ],
+      "imported_results": [
+        "two_path_interference",
+        "integral_cellular_homology",
+        "finite_path_matrix_spectrum"
+      ],
+      "oph_specific_delta": "The two measured source columns and booked charge currents select a field-closed exchange and a separate one-body winding generator on the same six-owner face and spur. A common incident field can imitate the minus sign on every displaced route.",
+      "novelty_type": "finite_exchange_measurement_with_a_matched_field_control",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange_routes.py",
+        "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+        "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange_class.py",
+        "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-class.json",
+        "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing_spectrum.py",
+        "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing-spectrum.json"
+      ],
+      "falsifier": "A nonzero relative field record or a native negative fringe on the stopped junction, a different integral generator pair, or inconsistent full-field translations on the common input refutes the corresponding calculation.",
+      "scope_if_false": "The junction and winding comparisons on this two-source preparation lose the affected interpretation. Physical spin and statistics of other preparations require independent evidence.",
+      "status": "computed_and_replayed_on_the_level_202_two_source_camera",
+      "claim_class": "emitted_artifact",
+      "premise_dependencies": {
+        "classification": "explicit_edges",
+        "consumed": [],
+        "open": [],
+        "boundary": [
+          "PR-47"
+        ]
+      }
     }
   ],
   "claim_context": {
@@ -19643,6 +19680,40 @@
         "mathematical": "An internal seam with a different clear-sector spectrum, or a bank of size 256 admitting a positive ratio below 1/19, contradicts the claimed bound.",
         "physical_identification": "An independently selected parent whose daughter fails the current or inertia comparison would invalidate transfer of this guide result to that source.",
         "phenomenological": "A seeded bank whose signed direction, rod or clock records fail the declared count gates rejects the sampler or decoder. An independent implementation could test the finite instrument probabilities directly."
+      },
+      "depends_on": []
+    },
+    "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE": {
+      "prior_work": {
+        "summary": "Path interference, integer cellular homology and the spectral radius of a path",
+        "overlap": "Born probabilities, the cellular boundary calculation and the tridiagonal matrix estimate are established methods.",
+        "imported_step": "The path meter reads the overlap of two arms. Integer cycle relations classify flat phases, and the path-matrix spectrum bounds the overlap on finite field support.",
+        "citations": [
+          {
+            "work": "Finite-dimensional states, quantum channels and partial traces",
+            "keys": [
+              "nielsen2010quantum"
+            ]
+          },
+          {
+            "work": "Cellular homology over the integers",
+            "keys": [
+              "hatcher2002algebraic"
+            ]
+          },
+          {
+            "work": "Spectral bounds for Hermitian matrices",
+            "keys": [
+              "horn2012matrix"
+            ]
+          }
+        ]
+      },
+      "owner_section": "Preparation and readout, Which phases can the routes distinguish?, and Coherent electric dressing",
+      "falsifiers": {
+        "mathematical": "A failed integral basis check, a second material outcome with identical source herald, or a terminal record inconsistent with the relative translation refutes the corresponding finite result.",
+        "physical_identification": "A calibrated minus on a field-closed exchange of these prepared lower stocks would reject the specified whole-stock exchange description. A different spin-carrying composite requires its own exchange.",
+        "phenomenological": "At the declared settings an independently prepared sharp lower/lower bank resolving a negative junction fringe or nonzero sharp ring visibility would contradict the simulated readouts."
       },
       "depends_on": []
     }
