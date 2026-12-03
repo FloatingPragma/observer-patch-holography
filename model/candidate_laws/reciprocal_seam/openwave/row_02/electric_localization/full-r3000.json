@@ -1,0 +1,107 @@
+{
+  "matching_material_and_signed_electric_core_across_halos": [],
+  "runs": [
+    {
+      "seed": 2026120202,
+      "shot": 0,
+      "native_producer_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+      "chart": {
+        "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+        "center": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "core_radius": 3000,
+        "halo_rings": 96
+      },
+      "source_sha256": {
+        "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+        "electric.i8": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+      },
+      "electric_producer_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+      "core_owners": 13504501,
+      "counts": {
+        "enclosed_births": 577724,
+        "neutral_endpoints_with_later_quiet_contact": 379808,
+        "charged_at_previously_vacant_endpoint": 288965,
+        "charged_endpoints_with_later_quiet_contact": 380302,
+        "neutral_endpoints_with_two_later_quiet_contacts": 165640,
+        "births_with_later_quiet_at_both_ends": 250958,
+        "charged_endpoints_with_two_later_quiet_contacts": 165751,
+        "births_with_two_later_quiet_at_both_ends": 48262
+      },
+      "later_quiet_records_by_born_endpoint": {
+        "neutral": 545448,
+        "charged": 546053
+      },
+      "first_whole_charge_on_vacancy_with_two_later_contacts_each": {
+        "charged_offset": 1430257814,
+        "neutral_offset": 1430257815,
+        "initial_charge_thirds": [
+          0,
+          -3
+        ],
+        "settled_charge_thirds": [
+          -3,
+          0
+        ],
+        "birth_depth": 1,
+        "birth_outward_flux_thirds": [
+          -3,
+          3
+        ],
+        "later_quiet_records": {
+          "charged": [
+            {
+              "peer_offset": 1430257897,
+              "slot": 0,
+              "reciprocal_slot": 2,
+              "book_depth": 5,
+              "outward_and_reversed_flux_thirds": [
+                0,
+                0
+              ],
+              "sharp_load": 1
+            },
+            {
+              "peer_offset": 1430257820,
+              "slot": 2,
+              "reciprocal_slot": 0,
+              "book_depth": 22,
+              "outward_and_reversed_flux_thirds": [
+                0,
+                0
+              ],
+              "sharp_load": 1
+            }
+          ],
+          "neutral": [
+            {
+              "peer_offset": 1430257813,
+              "slot": 0,
+              "reciprocal_slot": 1,
+              "book_depth": 2,
+              "outward_and_reversed_flux_thirds": [
+                0,
+                0
+              ],
+              "sharp_load": 1
+            },
+            {
+              "peer_offset": 1430257812,
+              "slot": 2,
+              "reciprocal_slot": 1,
+              "book_depth": 3,
+              "outward_and_reversed_flux_thirds": [
+                0,
+                0
+              ],
+              "sharp_load": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
