@@ -1,5 +1,7 @@
 # Does the released weak pair keep time?
 
+The [same-tag interference test](local_clock_fringe/README.md) compares two independent local material hands against the original stock's reunion fringe. The two commissioned holding modes give rates of 8 and 9 in booked exposure units and a work comparison resolves their gap of one. Native quiet return gives a flat fringe. The physical proper-time and rest-energy identification remains open.
+
 In a continuous exchange comparison the strict birth has no weak beat, even when all 30 internal cell seams are open. A single weak Z reading at launch starts a beat on the isolated seam, with a rate proportional to exchange strength. The exact symmetry argument and both launch outcomes are in the [exchange clock test](exchange_clock/README.md).
 
 **OpenWave row 3 is open on Reciprocal Seam v3.** OpenWave asks for a self-starting, frequency-rigid internal oscillation at $\omega=mc^2/\hbar$. Two stations can test for a changing internal phase by comparing the signs on their weak detectors. On the row 4 source the predicted phase reading stayed fixed throughout the available ordinary services. The amplitude seen at a particular station fell and recovered during some contacts. The distinction is observable on the same pair. [Official criterion](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L103) · [Pair persistence and prior controls](../row_04/REVIEW.md) · [Model clock and calibration](../../v3/clocks/UNITS.md)
