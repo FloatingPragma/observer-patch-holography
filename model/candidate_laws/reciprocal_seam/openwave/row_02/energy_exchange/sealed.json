@@ -1,0 +1,205 @@
+{
+  "archival_wiring": {
+    "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+    "face": [
+      1569405418,
+      1569405421,
+      1569405423,
+      1569405422,
+      1569405417,
+      1569405419
+    ],
+    "reference_receiver_offset": 1569405421
+  },
+  "source": "co-located gauge-neutral W \u00d7 dual-W singlet or vacancy, plus one classical field face",
+  "scope": "supplied sealed mean-energy control, no identified native single-particle mass",
+  "staggered_field_step": 0.3333333333333333,
+  "bare_field_step_matrix_verified": [
+    [
+      0.3333333333333335,
+      0.33333333333333326
+    ],
+    [
+      -1.9999999999999996,
+      1.0
+    ]
+  ],
+  "arms": [
+    {
+      "synthetic_pair_gap": 2.0,
+      "coupling": 1.0,
+      "field_energy_initial": 8.0,
+      "matter_initial": "vacant",
+      "first_crossing_fit_and_second_held_crossing": [
+        {
+          "clock": 1.3577780620274962,
+          "face_electric": -1.6653345369377348e-16,
+          "face_magnetic": -3.817913120190685,
+          "field_energy": 7.2882302966620855,
+          "field_loss": 0.7117697033379145,
+          "pair_click_probability": 0.35588485166892747,
+          "combined_gap_from_field_loss_and_clicks": 2.0000000000001674,
+          "interaction_energy": 8.025198468389705e-33,
+          "no_feedback_control_field_loss": 1.7763568394002505e-15,
+          "no_feedback_control_pair_click_probability": 0.6351921583732354
+        },
+        {
+          "clock": 3.8182959855783,
+          "face_electric": -7.424616477180734e-16,
+          "face_magnetic": -3.922305999139495,
+          "field_energy": 7.692242175442832,
+          "field_loss": 0.30775782455716794,
+          "pair_click_probability": 0.15387891227852546,
+          "combined_gap_from_field_loss_and_clicks": 2.0000000000007603,
+          "interaction_energy": -2.783812981571007e-31,
+          "no_feedback_control_field_loss": -1.0658141036401503e-14,
+          "no_feedback_control_pair_click_probability": 0.13362383491476137
+        }
+      ],
+      "discrete_observer_records": {
+        "scan_information": "fit the single gap only at tick 4, predict field loss at tick 12 from separate occupancy and X banks",
+        "simultaneous_probability_error_eight_terminal_banks": 0.0026525420229308976,
+        "fit_and_heldout": [
+          {
+            "tick": 4,
+            "field_electric": 0.10523838128521751,
+            "field_magnetic": -3.704661601510241,
+            "source_energy_loss": 0.71464326830875,
+            "shots_per_bank": 524288,
+            "occupied_counts": 186742,
+            "x_positive_counts": 325842,
+            "reported_occupied_probability": 0.3561820983886719,
+            "reported_interaction_energy": 0.0026911269989458066,
+            "interaction_energy_interval": [
+              0.002632372572997261,
+              0.002749881424894352
+            ]
+          },
+          {
+            "tick": 12,
+            "field_electric": -0.7828490793435914,
+            "field_magnetic": -4.398184053210313,
+            "source_energy_loss": -0.0674551892047166,
+            "shots_per_bank": 524288,
+            "occupied_counts": 88579,
+            "x_positive_counts": 89299,
+            "reported_occupied_probability": 0.16895103454589844,
+            "reported_interaction_energy": -0.40408524189939987,
+            "interaction_energy_interval": [
+              -0.407336476879991,
+              -0.4008340069188087
+            ]
+          }
+        ],
+        "inferred_combined_gap_interval": [
+          1.9839037448203867,
+          2.0140067016041736
+        ],
+        "predicted_heldout_field_loss_interval": [
+          -0.07741627480569063,
+          -0.05522325368994152
+        ]
+      },
+      "sealed_max_energy_residual": 6.181721801112872e-13,
+      "splitter_005_max_observable_difference_and_balance_residual": [
+        1.5116759755073872e-07,
+        2.897257189715674e-08
+      ],
+      "splitter_010_max_observable_difference_and_balance_residual": [
+        2.4146173127626014e-06,
+        4.630159899932096e-07
+      ],
+      "disconnected_max_pair_probability": 0.0,
+      "prescribed_field_max_total_energy_gain": 2.955696581335065,
+      "sign_reversal_max_observable_difference": 0.0
+    },
+    {
+      "synthetic_pair_gap": 3.5,
+      "coupling": 1.0,
+      "field_energy_initial": 8.0,
+      "matter_initial": "vacant",
+      "first_crossing_fit_and_second_held_crossing": [
+        {
+          "clock": 1.4047967308085478,
+          "face_electric": 2.220446049250313e-16,
+          "face_magnetic": -3.965525129837569,
+          "field_energy": 7.862694777686635,
+          "field_loss": 0.13730522231336462,
+          "pair_click_probability": 0.03923006351808586,
+          "combined_gap_from_field_loss_and_clicks": 3.500000000001634,
+          "interaction_energy": 1.5535097701047221e-32,
+          "no_feedback_control_field_loss": 1.7763568394002505e-15,
+          "no_feedback_control_pair_click_probability": 0.3489738417891922
+        },
+        {
+          "clock": 3.961413336383275,
+          "face_electric": -6.622306869541461e-16,
+          "face_magnetic": -3.132566816408296,
+          "field_energy": 4.906487429631201,
+          "field_loss": 3.093512570368799,
+          "pair_click_probability": 0.8838607343910293,
+          "combined_gap_from_field_loss_and_clicks": 3.500000000000222,
+          "interaction_energy": 1.4997036423515703e-31,
+          "no_feedback_control_field_loss": 1.1546319456101628e-14,
+          "no_feedback_control_pair_click_probability": 0.5181487533105162
+        }
+      ],
+      "discrete_observer_records": {
+        "scan_information": "fit the single gap only at tick 4, predict field loss at tick 12 from separate occupancy and X banks",
+        "simultaneous_probability_error_eight_terminal_banks": 0.0026525420229308976,
+        "fit_and_heldout": [
+          {
+            "tick": 4,
+            "field_electric": 0.31785441340408094,
+            "field_magnetic": -3.5763914281393046,
+            "source_energy_loss": 0.1648460925098938,
+            "shots_per_bank": 524288,
+            "occupied_counts": 20771,
+            "x_positive_counts": 327758,
+            "reported_occupied_probability": 0.03961753845214844,
+            "reported_interaction_energy": 0.025287918566495374,
+            "interaction_energy_interval": [
+              0.02475193834904293,
+              0.025823898783947818
+            ]
+          },
+          {
+            "tick": 12,
+            "field_electric": -0.13614924036325837,
+            "field_magnetic": -3.251573319756487,
+            "source_energy_loss": 3.1007248636396962,
+            "shots_per_bank": 524288,
+            "occupied_counts": 463058,
+            "x_positive_counts": 370025,
+            "reported_occupied_probability": 0.8832130432128906,
+            "reported_interaction_energy": 0.007628435642618718,
+            "interaction_energy_interval": [
+              0.0075300973386617145,
+              0.007726773946575722
+            ]
+          }
+        ],
+        "inferred_combined_gap_interval": [
+          3.2889029820491498,
+          3.7899139102883534
+        ],
+        "predicted_heldout_field_loss_interval": [
+          2.903608155577014,
+          3.3650810780775484
+        ]
+      },
+      "sealed_max_energy_residual": 6.892264536872972e-13,
+      "splitter_005_max_observable_difference_and_balance_residual": [
+        3.081119368530949e-07,
+        4.1744836920543094e-08
+      ],
+      "splitter_010_max_observable_difference_and_balance_residual": [
+        4.924340450074283e-06,
+        6.673711663296444e-07
+      ],
+      "disconnected_max_pair_probability": 0.0,
+      "prescribed_field_max_total_energy_gain": 4.660939137731669,
+      "sign_reversal_max_observable_difference": 0.0
+    }
+  ]
+}

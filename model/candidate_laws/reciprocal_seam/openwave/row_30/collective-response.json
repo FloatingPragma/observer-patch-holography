@@ -1,0 +1,410 @@
+{
+  "run": "level202-r7904",
+  "source": [
+    1557806150,
+    1557806151
+  ],
+  "herald_weight": "1/2",
+  "occupied_neutral": 1557806151,
+  "source_present_or_removed_double_probe_strict_probabilities": [
+    0,
+    1
+  ],
+  "field_step": "1/3",
+  "receiving_colour_exchange": [
+    1557806886,
+    1557806887
+  ],
+  "receiving_current_e": "-1/3",
+  "calibrated_charge_reference_sites": [
+    1557806886,
+    1557806171,
+    1557806904
+  ],
+  "number_of_joint_read_lags": 19,
+  "number_of_electric_seams": 16,
+  "field_only_divergence_at_all_sites": 0,
+  "independent_modal_read": {
+    "training_lags": [
+      3,
+      4,
+      5
+    ],
+    "holdout_lags": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "held_spatial_lag": 11,
+    "temporal_polynomial_coefficients": [
+      "-568/243",
+      "430/81",
+      "-4",
+      "1"
+    ],
+    "modes": [
+      {
+        "temporal_two_cosine": "sqrt(2)/9 + 4/3",
+        "spatial_two_cosine": "sqrt(2)",
+        "temporal_angle_per_curl_step": 0.7299104960919514,
+        "spatial_angle_per_surveyed_face": 0.7853981633974483,
+        "held_relative_profile": [
+          "1",
+          "sqrt(2)",
+          "1"
+        ],
+        "mode_turns_per_booked_hand_turn": 1.007901442798896
+      },
+      {
+        "temporal_two_cosine": "4/3",
+        "spatial_two_cosine": "0",
+        "temporal_angle_per_curl_step": 0.8410686705679303,
+        "spatial_angle_per_surveyed_face": 1.5707963267948966,
+        "held_relative_profile": [
+          "1",
+          "0",
+          "-1"
+        ],
+        "mode_turns_per_booked_hand_turn": 1.1613948985487317
+      },
+      {
+        "temporal_two_cosine": "4/3 - sqrt(2)/9",
+        "spatial_two_cosine": "-sqrt(2)",
+        "temporal_angle_per_curl_step": 0.9420896231020148,
+        "spatial_angle_per_surveyed_face": 2.356194490192345,
+        "held_relative_profile": [
+          "1",
+          "-sqrt(2)",
+          "1"
+        ],
+        "mode_turns_per_booked_hand_turn": 1.3008903084067585
+      }
+    ]
+  },
+  "clock_control": {
+    "physical_appointment": "A separate port-zero clock exposure pi/6 is booked once per curl update.",
+    "shots_per_quadrature": 4194304,
+    "pointer_records": [
+      {
+        "setting": "booked",
+        "field_lag": 0,
+        "hand_exposures": 0,
+        "positive_port_zero_counts": [
+          1305293,
+          698846
+        ],
+        "principal_hand_phase": -0.00033759875818274287
+      },
+      {
+        "setting": "booked",
+        "field_lag": 1,
+        "hand_exposures": 1,
+        "positive_port_zero_counts": [
+          1152965,
+          1099916
+        ],
+        "principal_hand_phase": 0.7234160521851558
+      },
+      {
+        "setting": "booked",
+        "field_lag": 2,
+        "hand_exposures": 2,
+        "positive_port_zero_counts": [
+          774079,
+          1299642
+        ],
+        "principal_hand_phase": 1.4465160627145348
+      },
+      {
+        "setting": "booked",
+        "field_lag": 3,
+        "hand_exposures": 3,
+        "positive_port_zero_counts": [
+          357264,
+          1197823
+        ],
+        "principal_hand_phase": 2.171558207015323
+      },
+      {
+        "setting": "booked",
+        "field_lag": 4,
+        "hand_exposures": 4,
+        "positive_port_zero_counts": [
+          112167,
+          845822
+        ],
+        "principal_hand_phase": 2.896533139650628
+      },
+      {
+        "setting": "parked",
+        "field_lag": 0,
+        "hand_exposures": 0,
+        "positive_port_zero_counts": [
+          1303569,
+          698210
+        ],
+        "principal_hand_phase": -0.0013906379317177502
+      },
+      {
+        "setting": "parked",
+        "field_lag": 1,
+        "hand_exposures": 0,
+        "positive_port_zero_counts": [
+          1303527,
+          699406
+        ],
+        "principal_hand_phase": 0.0005878365666447543
+      },
+      {
+        "setting": "parked",
+        "field_lag": 2,
+        "hand_exposures": 0,
+        "positive_port_zero_counts": [
+          1305302,
+          700255
+        ],
+        "principal_hand_phase": 0.0019865222275105305
+      },
+      {
+        "setting": "parked",
+        "field_lag": 3,
+        "hand_exposures": 0,
+        "positive_port_zero_counts": [
+          1304496,
+          699966
+        ],
+        "principal_hand_phase": 0.0015118336628665511
+      },
+      {
+        "setting": "parked",
+        "field_lag": 4,
+        "hand_exposures": 0,
+        "positive_port_zero_counts": [
+          1304601,
+          699669
+        ],
+        "principal_hand_phase": 0.0010211093684400323
+      }
+    ],
+    "fitted_hand_radians_per_field_step": 0.7241883631647789,
+    "fitted_intercept": -0.0008395537680657436,
+    "joint_99_slope_halfwidth": 0.005845640490534339,
+    "reference_rate": 0.7235957114090199
+  },
+  "far_field_records": [
+    {
+      "lag": 0,
+      "three_face_magnetic_readings_thirds": [
+        "0",
+        "0",
+        "0"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "0"
+    },
+    {
+      "lag": 1,
+      "three_face_magnetic_readings_thirds": [
+        "-1",
+        "0",
+        "0"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "0"
+    },
+    {
+      "lag": 2,
+      "three_face_magnetic_readings_thirds": [
+        "-4/3",
+        "-1/9",
+        "0"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "0"
+    },
+    {
+      "lag": 3,
+      "three_face_magnetic_readings_thirds": [
+        "-64/81",
+        "-8/27",
+        "-1/81"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-1/4374"
+    },
+    {
+      "lag": 4,
+      "three_face_magnetic_readings_thirds": [
+        "20/81",
+        "-272/729",
+        "-4/81"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-1/729"
+    },
+    {
+      "lag": 5,
+      "three_face_magnetic_readings_thirds": [
+        "7072/6561",
+        "-392/2187",
+        "-623/6561"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-1433/354294"
+    },
+    {
+      "lag": 6,
+      "three_face_magnetic_readings_thirds": [
+        "23036/19683",
+        "14369/59049",
+        "-1912/19683"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-4040/531441"
+    },
+    {
+      "lag": 7,
+      "three_face_magnetic_readings_thirds": [
+        "270833/531441",
+        "36784/59049",
+        "-4000/531441"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-136892/14348907"
+    },
+    {
+      "lag": 8,
+      "three_face_magnetic_readings_thirds": [
+        "-672232/1594323",
+        "3075616/4782969",
+        "249224/1594323"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-292064/43046721"
+    },
+    {
+      "lag": 9,
+      "three_face_magnetic_readings_thirds": [
+        "-43062209/43046721",
+        "2940944/14348907",
+        "12371680/43046721"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "1664636/1162261467"
+    },
+    {
+      "lag": 10,
+      "three_face_magnetic_readings_thirds": [
+        "-12761900/14348907",
+        "-173941441/387420489",
+        "3582280/14348907"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "13223896/1162261467"
+    },
+    {
+      "lag": 11,
+      "three_face_magnetic_readings_thirds": [
+        "-820758112/3486784401",
+        "-1016598808/1162261467",
+        "-15388801/3486784401"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "2997376391/188286357654"
+    },
+    {
+      "lag": 12,
+      "three_face_magnetic_readings_thirds": [
+        "5003793844/10460353203",
+        "-23344447280/31381059609",
+        "-3689636132/10460353203"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "2628163319/282429536481"
+    },
+    {
+      "lag": 13,
+      "three_face_magnetic_readings_thirds": [
+        "223273538176/282429536481",
+        "-3239709320/31381059609",
+        "-154924855151/282429536481"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-112624211489/15251194969974"
+    },
+    {
+      "lag": 14,
+      "three_face_magnetic_readings_thirds": [
+        "478067723380/847288609443",
+        "1609360306145/2541865828329",
+        "-330558021872/847288609443"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-566602610896/22876792454961"
+    },
+    {
+      "lag": 15,
+      "three_face_magnetic_readings_thirds": [
+        "734641755569/22876792454961",
+        "7372200290848/7625597484987",
+        "2258184785984/22876792454961"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-18631711396472/617673396283947"
+    },
+    {
+      "lag": 16,
+      "three_face_magnetic_readings_thirds": [
+        "-9470906093552/22876792454961",
+        "138033852214336/205891132094649",
+        "14393379735472/22876792454961"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "-10305929135744/617673396283947"
+    },
+    {
+      "lag": 17,
+      "three_face_magnetic_readings_thirds": [
+        "-944329988090369/1853020188851841",
+        "-30245393775584/617673396283947",
+        "1509605895980608/1853020188851841"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "502954567281656/50031545098999707"
+    },
+    {
+      "lag": 18,
+      "three_face_magnetic_readings_thirds": [
+        "-1506135165403924/5559060566555523",
+        "-11704300297392001/16677181699666569",
+        "2510586914427152/5559060566555523"
+      ],
+      "far_probe_work_relative_to_zero_lag_in_e_squared_units": "5028566003029456/150094635296999121"
+    }
+  ],
+  "empty_divergence_free_initial_flux_thirds": [
+    "35/68",
+    "-35/68",
+    "35/68",
+    "35/68",
+    "-35/68",
+    "-29/68",
+    "3/34",
+    "-3/34",
+    "-5/68",
+    "3/34",
+    "-3/34",
+    "1/68",
+    "-1/68",
+    "-1/68",
+    "1/68",
+    "-1/68"
+  ],
+  "charged_postbirth_static_flux_thirds": [
+    "117/68",
+    "-117/68",
+    "-87/68",
+    "-87/68",
+    "87/68",
+    "-27/68",
+    "-57/34",
+    "23/34",
+    "-7/68",
+    "45/34",
+    "-45/34",
+    "-53/68",
+    "53/68",
+    "-15/68",
+    "15/68",
+    "-83/68"
+  ],
+  "all_neutral_removed_absolute_field_and_remote_probe_reads_equal": true,
+  "all_empty_transverse_and_birth_time_variations_equal": true
+}

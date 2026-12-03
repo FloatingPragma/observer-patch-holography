@@ -31,4 +31,5 @@ Reproduce from RER with the sibling Collider checkout:
 
 ~~~sh
 .venv/bin/python -B -m model.candidate_laws.reciprocal_seam.openwave.row_09.field_source_threshold --verify
+node model/candidate_laws/reciprocal_seam/openwave/row_09/verify_field_source_threshold.mjs
 ~~~

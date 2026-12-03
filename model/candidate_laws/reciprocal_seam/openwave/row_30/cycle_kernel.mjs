@@ -15,6 +15,7 @@ const camera=decodeCamera(JSON.parse(raw)), cells=new Map(camera.cells.map(c=>[c
 const enrolled=camera.gateways.filter(g=>g.rank!==null);
 const source=enrolled.find(g=>g.a===1597173417 && g.b===1597173422);
 assert(source.strict && source.rank===20 && source.outward===-3);
+assert.deepEqual([cells.get(source.a).electric[7],cells.get(source.b).electric[7]],[-128,-128]);
 const loads=source.receipts.map(x=>x&3);
 assert.deepEqual(loads,[0,2]);
 const terms=materialTerms(kernel,'repair',0,6);
@@ -44,4 +45,4 @@ const rings=JSON.parse(readFileSync(0,'utf8')).map(ring=>{
   });
 });
 process.stdout.write(JSON.stringify({cameraSHA256:sha(raw),wasmSHA256:sha(wasm),source,
-  selectedNeutralHome:source.b,stockGateOutputs:gates,rings}));
+  selectedNeutralHome:source.b,sourceBookedSlots:[-128,-128],stockGateOutputs:gates,rings}));

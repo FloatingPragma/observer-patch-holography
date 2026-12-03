@@ -1,0 +1,314 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "manifest_url": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r3000/manifest.json",
+  "acquisition": "The sham loads, electric flux and service ranks are paired production records. The vacancy intervention is an exact counterfactual replay at the same ranks.",
+  "source_offset": 1597171854,
+  "sham_initial_load": 1,
+  "changed_initial_load": 0,
+  "cells": {
+    "1597171854": {
+      "material_hex": "010101ff05310907040000000800cf118f0b8003d7cd0401ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0080008080010180",
+      "neighbors": [
+        1597171842,
+        1597171855,
+        1597171849
+      ],
+      "reverse": [
+        2,
+        1,
+        0
+      ]
+    },
+    "1597171842": {
+      "material_hex": "010101ff05050507050006000400ecd7da05ab5830de01011e020102016600010100ffffffffffff6200b60007ffff01",
+      "electric_hex": "000000fc00010101",
+      "neighbors": [
+        1597172609,
+        1597171843,
+        1597171854
+      ],
+      "reverse": [
+        2,
+        1,
+        0
+      ]
+    },
+    "1597171855": {
+      "material_hex": "000000ff04340405070000001d002372a0e0bc3a2c260202ffffffffffffffffffffffffff0affffffffffffffffff01",
+      "electric_hex": "0080000000000000",
+      "neighbors": [
+        1597171853,
+        1597171854,
+        1597171852
+      ],
+      "reverse": [
+        1,
+        1,
+        1
+      ]
+    },
+    "1597171849": {
+      "material_hex": "0201020106120107080010001a0078070601d56aa48e0701ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0003008080fd0080",
+      "neighbors": [
+        1597171854,
+        1597171851,
+        1597172614
+      ],
+      "reverse": [
+        2,
+        0,
+        0
+      ]
+    },
+    "1597171851": {
+      "material_hex": "0001020018350905100000001500161a89ac92809bb20302ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "fd8000808000fd80",
+      "neighbors": [
+        1597171849,
+        1597171850,
+        1597171848
+      ],
+      "reverse": [
+        1,
+        1,
+        1
+      ]
+    },
+    "1597172614": {
+      "material_hex": "00010202040518071a0021001d00d63006778f5feb4f0701ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0000008080000080",
+      "neighbors": [
+        1597171849,
+        1597172615,
+        1597172620
+      ],
+      "reverse": [
+        2,
+        1,
+        0
+      ]
+    },
+    "1597171850": {
+      "material_hex": "010101ff053505071c00000005004653ca8bc217956a0401ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0080008080010180",
+      "neighbors": [
+        1597171897,
+        1597171851,
+        1597171853
+      ],
+      "reverse": [
+        2,
+        1,
+        0
+      ]
+    },
+    "1597171848": {
+      "material_hex": "0201020012060507160015001b00a76323b7e56123850701ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0300008080fd0080",
+      "neighbors": [
+        1597172612,
+        1597171851,
+        1597171896
+      ],
+      "reverse": [
+        2,
+        2,
+        0
+      ]
+    },
+    "1597172612": {
+      "material_hex": "0001020204051807070019001600975ca2d417a748a10301ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0000fd808000fd80",
+      "neighbors": [
+        1597172656,
+        1597172615,
+        1597171848
+      ],
+      "reverse": [
+        2,
+        2,
+        0
+      ]
+    },
+    "1597171896": {
+      "material_hex": "010101ff053505051b0000000600bbae140c9c17e3320401ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0080008080010180",
+      "neighbors": [
+        1597171848,
+        1597171899,
+        1597171876
+      ],
+      "reverse": [
+        2,
+        2,
+        0
+      ]
+    },
+    "1597172656": {
+      "material_hex": "010101ff05050107080014000700436121e1045754bf01011e000300036005010106ffffffffffff6200b60001ffff01",
+      "electric_hex": "0000000000000001",
+      "neighbors": [
+        1597172632,
+        1597172659,
+        1597172612
+      ],
+      "reverse": [
+        2,
+        2,
+        0
+      ]
+    },
+    "1597172615": {
+      "material_hex": "010101ff09050507200021001900f954db06f64432100702ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric_hex": "0000008080010180",
+      "neighbors": [
+        1597172613,
+        1597172614,
+        1597172612
+      ],
+      "reverse": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "readings": [
+    {
+      "rank": 4,
+      "holder_before": 1597171854,
+      "peer": 1597171842,
+      "sham_before": [
+        1,
+        1
+      ],
+      "changed_before": [
+        0,
+        1
+      ],
+      "sham_after": [
+        1,
+        1
+      ],
+      "changed_after": [
+        0,
+        1
+      ],
+      "archived_sham_flux_thirds": 0
+    },
+    {
+      "rank": 8,
+      "holder_before": 1597171854,
+      "peer": 1597171849,
+      "sham_before": [
+        1,
+        2
+      ],
+      "changed_before": [
+        0,
+        2
+      ],
+      "sham_after": [
+        1,
+        2
+      ],
+      "changed_after": [
+        1,
+        1
+      ],
+      "archived_sham_flux_thirds": 0
+    },
+    {
+      "rank": 16,
+      "holder_before": 1597171849,
+      "peer": 1597171851,
+      "sham_before": [
+        2,
+        0
+      ],
+      "changed_before": [
+        1,
+        0
+      ],
+      "sham_after": [
+        1,
+        1
+      ],
+      "changed_after": [
+        1,
+        0
+      ],
+      "archived_sham_flux_thirds": 3
+    },
+    {
+      "rank": 21,
+      "holder_before": 1597171851,
+      "peer": 1597171848,
+      "sham_before": [
+        1,
+        2
+      ],
+      "changed_before": [
+        0,
+        2
+      ],
+      "sham_after": [
+        1,
+        2
+      ],
+      "changed_after": [
+        1,
+        1
+      ],
+      "archived_sham_flux_thirds": 0
+    },
+    {
+      "rank": 22,
+      "holder_before": 1597171848,
+      "peer": 1597172612,
+      "sham_before": [
+        2,
+        0
+      ],
+      "changed_before": [
+        1,
+        0
+      ],
+      "sham_after": [
+        1,
+        1
+      ],
+      "changed_after": [
+        1,
+        0
+      ],
+      "archived_sham_flux_thirds": 3
+    },
+    {
+      "rank": 25,
+      "holder_before": 1597172612,
+      "peer": 1597172615,
+      "sham_before": [
+        1,
+        1
+      ],
+      "changed_before": [
+        0,
+        1
+      ],
+      "sham_after": [
+        1,
+        1
+      ],
+      "changed_after": [
+        0,
+        1
+      ],
+      "archived_sham_flux_thirds": 0
+    }
+  ]
+}

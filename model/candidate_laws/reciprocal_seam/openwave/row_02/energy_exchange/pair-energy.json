@@ -1,0 +1,31 @@
+{
+  "scope": "Exact synthetic calibration controls with supplied Lorentz-shell records",
+  "equal_rest_pair": {
+    "measured_rest_pair_total": "156",
+    "opposed_momentum_energy_scale": "160",
+    "measured_moving_pair_total": "356",
+    "earlier_arrival": "tie",
+    "inferred_rest_energy_square_difference": "0",
+    "inferred_energies_charged_and_partner": [
+      "78",
+      "78"
+    ],
+    "held_out_opposed_momentum_energy_scale": "104",
+    "held_out_measured_total": "260",
+    "held_out_predicted_total_keV_after_charged_anchor": "5110/3"
+  },
+  "unequal_rest_pair": {
+    "measured_rest_pair_total": "156",
+    "opposed_momentum_energy_scale": "160",
+    "measured_moving_pair_total": "364",
+    "earlier_arrival": "charged",
+    "inferred_rest_energy_square_difference": "7056",
+    "inferred_energies_charged_and_partner": [
+      "36",
+      "120"
+    ],
+    "held_out_opposed_momentum_energy_scale": "27",
+    "held_out_measured_total": "168",
+    "held_out_predicted_total_keV_after_charged_anchor": "7154/3"
+  }
+}

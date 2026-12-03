@@ -1,0 +1,50 @@
+{
+  "run": "level202-r7904",
+  "manifestDigest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "kernelSHA256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "apertureRadius": 8,
+  "apertures": [
+    {
+      "routeHandoffs": 4050,
+      "center": 1557806886,
+      "owners": 109,
+      "pairedGateways": 144,
+      "births": 2,
+      "laterPairedQuiet": 1,
+      "laterOutsideAperture": 2,
+      "laterQuietToVacancy": 0
+    },
+    {
+      "routeHandoffs": 5800,
+      "center": 1559173894,
+      "owners": 109,
+      "pairedGateways": 144,
+      "births": 3,
+      "laterPairedQuiet": 2,
+      "laterOutsideAperture": 1,
+      "laterQuietToVacancy": 0
+    },
+    {
+      "routeHandoffs": 7105,
+      "center": 1545808051,
+      "owners": 109,
+      "pairedGateways": 144,
+      "births": 4,
+      "laterPairedQuiet": 2,
+      "laterOutsideAperture": 1,
+      "laterQuietToVacancy": 0
+    }
+  ],
+  "controls": {
+    "repair": {
+      "receivedStock": 0,
+      "currentThirds": 0,
+      "doubleProbeStrictProbability": 1
+    },
+    "exchange": {
+      "receivedStock": 4,
+      "currentThirds": 0,
+      "doubleProbeStrictProbability": 0
+    }
+  }
+}

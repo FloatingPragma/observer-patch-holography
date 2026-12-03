@@ -1,0 +1,59 @@
+{
+  "run": "level202-r3000",
+  "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+  "offsets_source_partner_receiver_loaded_probe": [
+    1569405423,
+    1569405422,
+    1569405421,
+    1569405418
+  ],
+  "native_face": [
+    1569405418,
+    1569405421,
+    1569405423,
+    1569405422,
+    1569405417,
+    1569405419
+  ],
+  "field_energy_unit": "native squared-field action unit",
+  "support": {
+    "incoming_fluxes_in_thirds": [
+      "0",
+      "-5/2",
+      "7/3",
+      "1048576"
+    ],
+    "completed_repair_terms_checked": 220,
+    "booked_swap_terms_checked": 196
+  },
+  "empty_receiver_comparisons": [
+    {
+      "incoming_rim_flux_in_e": 0,
+      "observed_field_energy_initial_and_final": "0",
+      "field_steps": 64,
+      "completed_material_comparisons": 768,
+      "occupied_receiver_outcomes": 0
+    },
+    {
+      "incoming_rim_flux_in_e": -1,
+      "observed_field_energy_initial_and_final": "3",
+      "field_steps": 64,
+      "completed_material_comparisons": 768,
+      "occupied_receiver_outcomes": 0
+    },
+    {
+      "incoming_rim_flux_in_e": 1,
+      "observed_field_energy_initial_and_final": "3",
+      "field_steps": 64,
+      "completed_material_comparisons": 768,
+      "occupied_receiver_outcomes": 0
+    },
+    {
+      "incoming_rim_flux_in_e": 1048576,
+      "observed_field_energy_initial_and_final": "3298534883328",
+      "field_steps": 64,
+      "completed_material_comparisons": 768,
+      "occupied_receiver_outcomes": 0
+    }
+  ]
+}
