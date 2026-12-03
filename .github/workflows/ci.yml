@@ -171,6 +171,14 @@ jobs:
       - run: python -m pip install -r model/requirements.txt
       - name: Fetch the archived pre-electric revision
         run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
+      - name: Reproduce exterior number, phase and clock measurements
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe
+          for meter in source scattering scattering_full enclosure; do
+            python -B -O -W error -m "$pkg.$meter" --verify
+          done
+          python -B -O -W error -m "$pkg.clocks" --reacquire --verify
+          python -B -O -W error -m "$pkg.paired_clocks" --verify
       - name: Reproduce bound-pair capture, work and recoil readings
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia

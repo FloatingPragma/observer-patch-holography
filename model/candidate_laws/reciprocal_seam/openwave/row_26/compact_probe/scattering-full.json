@@ -1,0 +1,1229 @@
+{
+  "shots_per_meter": 1048576,
+  "simultaneous_99_percent_bins": 324,
+  "exterior_outcomes": [
+    "zero",
+    "one",
+    "two"
+  ],
+  "fixtures": [
+    {
+      "board": "l202",
+      "footprint": 4293383343,
+      "launch": [
+        1431127785,
+        0
+      ],
+      "two_stock_words": 152076,
+      "active_edges": 1437,
+      "matched_phase_returns": [
+        {
+          "exposure": 2,
+          "center_then_outside": [
+            [
+              -0.0119547286,
+              -0.4425551587
+            ],
+            [
+              -0.0119493653,
+              -0.4425582588
+            ]
+          ]
+        },
+        {
+          "exposure": 4,
+          "center_then_outside": [
+            [
+              0.2591025468,
+              0.0897235316
+            ],
+            [
+              0.2595632198,
+              0.089681399
+            ]
+          ]
+        },
+        {
+          "exposure": 6,
+          "center_then_outside": [
+            [
+              0.2568258969,
+              -0.1452489718
+            ],
+            [
+              0.2577451802,
+              -0.1481463493
+            ]
+          ]
+        }
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "probe_alone": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "probe_alone_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.011098,
+            0.011098
+          ],
+          "source_spread_lower": 0.0,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.011098,
+            0.011098
+          ]
+        },
+        {
+          "exposure": 12,
+          "counts": {
+            "first": [
+              605830,
+              442746,
+              0
+            ],
+            "orthogonal": [
+              623683,
+              424893,
+              0
+            ],
+            "plus": [
+              613347,
+              435229,
+              0
+            ],
+            "plus_i": [
+              614055,
+              434521,
+              0
+            ],
+            "outside": [
+              584727,
+              463849,
+              0
+            ],
+            "probe_alone": [
+              585404,
+              463172,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.57727323,
+            0.59435846
+          ],
+          "outside_vacuum": 0.55821146,
+          "probe_alone_vacuum": 0.55787465,
+          "all_central_sources_minus_outside_interval": [
+            0.008896,
+            0.0483807
+          ],
+          "source_spread_lower": 0.012429,
+          "all_central_sources_minus_probe_alone_interval": [
+            0.0082504,
+            0.0477351
+          ]
+        },
+        {
+          "exposure": 24,
+          "counts": {
+            "first": [
+              853651,
+              194925,
+              0
+            ],
+            "orthogonal": [
+              838401,
+              210171,
+              4
+            ],
+            "plus": [
+              846152,
+              202424,
+              0
+            ],
+            "plus_i": [
+              845797,
+              202775,
+              4
+            ],
+            "outside": [
+              836010,
+              212566,
+              0
+            ],
+            "probe_alone": [
+              840918,
+              207658,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.79984038,
+            0.81367574
+          ],
+          "outside_vacuum": 0.79719747,
+          "probe_alone_vacuum": 0.80176668,
+          "all_central_sources_minus_outside_interval": [
+            -0.008822,
+            0.027926
+          ],
+          "source_spread_lower": 0.0099466,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.0135027,
+            0.0232454
+          ]
+        }
+      ]
+    },
+    {
+      "board": "l202",
+      "footprint": 4290841757,
+      "launch": [
+        1430280586,
+        0
+      ],
+      "two_stock_words": 152076,
+      "active_edges": 1437,
+      "matched_phase_returns": [
+        {
+          "exposure": 2,
+          "center_then_outside": [
+            [
+              -0.0119545521,
+              -0.442555227
+            ],
+            [
+              -0.0119493653,
+              -0.4425582588
+            ]
+          ]
+        },
+        {
+          "exposure": 4,
+          "center_then_outside": [
+            [
+              0.2591692297,
+              0.0897740165
+            ],
+            [
+              0.2595631724,
+              0.089681338
+            ]
+          ]
+        },
+        {
+          "exposure": 6,
+          "center_then_outside": [
+            [
+              0.257300033,
+              -0.1452074488
+            ],
+            [
+              0.257744739,
+              -0.1481489852
+            ]
+          ]
+        }
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "probe_alone": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "probe_alone_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.011098,
+            0.011098
+          ],
+          "source_spread_lower": 0.0,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.011098,
+            0.011098
+          ]
+        },
+        {
+          "exposure": 12,
+          "counts": {
+            "first": [
+              618178,
+              430398,
+              0
+            ],
+            "orthogonal": [
+              609293,
+              439283,
+              0
+            ],
+            "plus": [
+              622147,
+              426429,
+              0
+            ],
+            "plus_i": [
+              614165,
+              434411,
+              0
+            ],
+            "outside": [
+              585050,
+              463526,
+              0
+            ],
+            "probe_alone": [
+              584626,
+              463950,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.57727323,
+            0.59435846
+          ],
+          "outside_vacuum": 0.55787465,
+          "probe_alone_vacuum": 0.55787465,
+          "all_central_sources_minus_outside_interval": [
+            0.0071775,
+            0.0475358
+          ],
+          "source_spread_lower": 0.0076616,
+          "all_central_sources_minus_probe_alone_interval": [
+            0.0075819,
+            0.0479401
+          ]
+        },
+        {
+          "exposure": 24,
+          "counts": {
+            "first": [
+              841787,
+              206789,
+              0
+            ],
+            "orthogonal": [
+              849413,
+              199161,
+              2
+            ],
+            "plus": [
+              839639,
+              208937,
+              0
+            ],
+            "plus_i": [
+              846700,
+              201876,
+              0
+            ],
+            "outside": [
+              840307,
+              208269,
+              0
+            ],
+            "probe_alone": [
+              840619,
+              207957,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.79984038,
+            0.81367574
+          ],
+          "outside_vacuum": 0.80177008,
+          "probe_alone_vacuum": 0.80176668,
+          "all_central_sources_minus_outside_interval": [
+            -0.0128796,
+            0.0229752
+          ],
+          "source_spread_lower": 0.0047242,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.0131772,
+            0.0226777
+          ]
+        }
+      ]
+    },
+    {
+      "board": "l202",
+      "footprint": 4391485517,
+      "launch": [
+        1463828506,
+        10
+      ],
+      "two_stock_words": 152076,
+      "active_edges": 1437,
+      "matched_phase_returns": [
+        {
+          "exposure": 2,
+          "center_then_outside": [
+            [
+              -0.0119545521,
+              -0.442555227
+            ],
+            [
+              -0.0119493653,
+              -0.4425582588
+            ]
+          ]
+        },
+        {
+          "exposure": 4,
+          "center_then_outside": [
+            [
+              0.2591692297,
+              0.0897740165
+            ],
+            [
+              0.2595631724,
+              0.089681338
+            ]
+          ]
+        },
+        {
+          "exposure": 6,
+          "center_then_outside": [
+            [
+              0.257300033,
+              -0.1452074488
+            ],
+            [
+              0.257744739,
+              -0.1481489852
+            ]
+          ]
+        }
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "probe_alone": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "probe_alone_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.011098,
+            0.011098
+          ],
+          "source_spread_lower": 0.0,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.011098,
+            0.011098
+          ]
+        },
+        {
+          "exposure": 12,
+          "counts": {
+            "first": [
+              619022,
+              429554,
+              0
+            ],
+            "orthogonal": [
+              609299,
+              439277,
+              0
+            ],
+            "plus": [
+              606038,
+              442538,
+              0
+            ],
+            "plus_i": [
+              614608,
+              433968,
+              0
+            ],
+            "outside": [
+              585776,
+              462800,
+              0
+            ],
+            "probe_alone": [
+              584867,
+              463709,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.57727323,
+            0.59435846
+          ],
+          "outside_vacuum": 0.55787465,
+          "probe_alone_vacuum": 0.55787465,
+          "all_central_sources_minus_outside_interval": [
+            0.0069338,
+            0.0472053
+          ],
+          "source_spread_lower": 0.0077855,
+          "all_central_sources_minus_probe_alone_interval": [
+            0.0078007,
+            0.0480722
+          ]
+        },
+        {
+          "exposure": 24,
+          "counts": {
+            "first": [
+              841891,
+              206683,
+              2
+            ],
+            "orthogonal": [
+              849060,
+              199515,
+              1
+            ],
+            "plus": [
+              852172,
+              196404,
+              0
+            ],
+            "plus_i": [
+              845773,
+              202801,
+              2
+            ],
+            "outside": [
+              840515,
+              208061,
+              0
+            ],
+            "probe_alone": [
+              841626,
+              206950,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.79984038,
+            0.81367574
+          ],
+          "outside_vacuum": 0.8017702,
+          "probe_alone_vacuum": 0.80176668,
+          "all_central_sources_minus_outside_interval": [
+            -0.0136165,
+            0.0230779
+          ],
+          "source_spread_lower": 0.0052078,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.014676,
+            0.0220184
+          ]
+        }
+      ]
+    },
+    {
+      "board": "l202",
+      "footprint": 4290827250,
+      "launch": [
+        1430275749,
+        8
+      ],
+      "two_stock_words": 152076,
+      "active_edges": 1437,
+      "matched_phase_returns": [
+        {
+          "exposure": 2,
+          "center_then_outside": [
+            [
+              -0.0119545521,
+              -0.442555227
+            ],
+            [
+              -0.0119493653,
+              -0.4425582588
+            ]
+          ]
+        },
+        {
+          "exposure": 4,
+          "center_then_outside": [
+            [
+              0.2591692297,
+              0.0897740165
+            ],
+            [
+              0.2595631724,
+              0.089681338
+            ]
+          ]
+        },
+        {
+          "exposure": 6,
+          "center_then_outside": [
+            [
+              0.257300033,
+              -0.1452074488
+            ],
+            [
+              0.257744739,
+              -0.1481489852
+            ]
+          ]
+        }
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "probe_alone": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "probe_alone_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.011098,
+            0.011098
+          ],
+          "source_spread_lower": 0.0,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.011098,
+            0.011098
+          ]
+        },
+        {
+          "exposure": 12,
+          "counts": {
+            "first": [
+              620308,
+              428268,
+              0
+            ],
+            "orthogonal": [
+              609198,
+              439378,
+              0
+            ],
+            "plus": [
+              606393,
+              442183,
+              0
+            ],
+            "plus_i": [
+              613763,
+              434813,
+              0
+            ],
+            "outside": [
+              585375,
+              463201,
+              0
+            ],
+            "probe_alone": [
+              584160,
+              464416,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.57727323,
+            0.59435846
+          ],
+          "outside_vacuum": 0.55787465,
+          "probe_alone_vacuum": 0.55787465,
+          "all_central_sources_minus_outside_interval": [
+            0.0073003,
+            0.0487338
+          ],
+          "source_spread_lower": 0.0086734,
+          "all_central_sources_minus_probe_alone_interval": [
+            0.008459,
+            0.0498925
+          ]
+        },
+        {
+          "exposure": 24,
+          "counts": {
+            "first": [
+              842170,
+              206406,
+              0
+            ],
+            "orthogonal": [
+              849346,
+              199230,
+              0
+            ],
+            "plus": [
+              852725,
+              195851,
+              0
+            ],
+            "plus_i": [
+              846195,
+              202380,
+              1
+            ],
+            "outside": [
+              841090,
+              207486,
+              0
+            ],
+            "probe_alone": [
+              841485,
+              207091,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.79984038,
+            0.81367574
+          ],
+          "outside_vacuum": 0.8017702,
+          "probe_alone_vacuum": 0.80176668,
+          "all_central_sources_minus_outside_interval": [
+            -0.0141314,
+            0.0230349
+          ],
+          "source_spread_lower": 0.0054691,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.0145081,
+            0.0226582
+          ]
+        }
+      ]
+    },
+    {
+      "board": "l13",
+      "footprint": 1719147,
+      "launch": [
+        573003,
+        2
+      ],
+      "two_stock_words": 152076,
+      "active_edges": 1437,
+      "matched_phase_returns": [
+        {
+          "exposure": 2,
+          "center_then_outside": [
+            [
+              -0.0119545521,
+              -0.442555227
+            ],
+            [
+              -0.0119493653,
+              -0.4425582588
+            ]
+          ]
+        },
+        {
+          "exposure": 4,
+          "center_then_outside": [
+            [
+              0.2591692301,
+              0.0897740164
+            ],
+            [
+              0.2595632201,
+              0.0896813988
+            ]
+          ]
+        },
+        {
+          "exposure": 6,
+          "center_then_outside": [
+            [
+              0.2573000614,
+              -0.1452073376
+            ],
+            [
+              0.257745244,
+              -0.1481462966
+            ]
+          ]
+        }
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "probe_alone": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "probe_alone_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.011098,
+            0.011098
+          ],
+          "source_spread_lower": 0.0,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.011098,
+            0.011098
+          ]
+        },
+        {
+          "exposure": 12,
+          "counts": {
+            "first": [
+              619306,
+              429270,
+              0
+            ],
+            "orthogonal": [
+              610636,
+              437940,
+              0
+            ],
+            "plus": [
+              606012,
+              442564,
+              0
+            ],
+            "plus_i": [
+              614356,
+              434220,
+              0
+            ],
+            "outside": [
+              584421,
+              464155,
+              0
+            ],
+            "probe_alone": [
+              584640,
+              463936,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.57727323,
+            0.59435846
+          ],
+          "outside_vacuum": 0.55819738,
+          "probe_alone_vacuum": 0.55787465,
+          "all_central_sources_minus_outside_interval": [
+            0.008527,
+            0.0497425
+          ],
+          "source_spread_lower": 0.0080812,
+          "all_central_sources_minus_probe_alone_interval": [
+            0.0083182,
+            0.0495336
+          ]
+        },
+        {
+          "exposure": 24,
+          "counts": {
+            "first": [
+              841977,
+              206597,
+              2
+            ],
+            "orthogonal": [
+              849749,
+              198827,
+              0
+            ],
+            "plus": [
+              851968,
+              196607,
+              1
+            ],
+            "plus_i": [
+              847489,
+              201087,
+              0
+            ],
+            "outside": [
+              837407,
+              211169,
+              0
+            ],
+            "probe_alone": [
+              840249,
+              208327,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.79984038,
+            0.81367574
+          ],
+          "outside_vacuum": 0.7983938,
+          "probe_alone_vacuum": 0.80176668,
+          "all_central_sources_minus_outside_interval": [
+            -0.0101074,
+            0.0262359
+          ],
+          "source_spread_lower": 0.0049312,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.0128177,
+            0.0235256
+          ]
+        }
+      ]
+    },
+    {
+      "board": "l13",
+      "footprint": 161780,
+      "launch": [
+        53925,
+        0
+      ],
+      "two_stock_words": 152076,
+      "active_edges": 1437,
+      "matched_phase_returns": [
+        {
+          "exposure": 2,
+          "center_then_outside": [
+            [
+              -0.0119547286,
+              -0.4425551587
+            ],
+            [
+              -0.0119493653,
+              -0.4425582588
+            ]
+          ]
+        },
+        {
+          "exposure": 4,
+          "center_then_outside": [
+            [
+              0.2591025468,
+              0.0897235316
+            ],
+            [
+              0.2595631724,
+              0.089681338
+            ]
+          ]
+        },
+        {
+          "exposure": 6,
+          "center_then_outside": [
+            [
+              0.2568258969,
+              -0.1452489718
+            ],
+            [
+              0.257744739,
+              -0.1481489852
+            ]
+          ]
+        }
+      ],
+      "records": [
+        {
+          "exposure": 0,
+          "counts": {
+            "first": [
+              0,
+              1048576,
+              0
+            ],
+            "orthogonal": [
+              0,
+              1048576,
+              0
+            ],
+            "plus": [
+              0,
+              1048576,
+              0
+            ],
+            "plus_i": [
+              0,
+              1048576,
+              0
+            ],
+            "outside": [
+              0,
+              1048576,
+              0
+            ],
+            "probe_alone": [
+              0,
+              1048576,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.0,
+            0.0
+          ],
+          "outside_vacuum": 0.0,
+          "probe_alone_vacuum": 0.0,
+          "all_central_sources_minus_outside_interval": [
+            -0.011098,
+            0.011098
+          ],
+          "source_spread_lower": 0.0,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.011098,
+            0.011098
+          ]
+        },
+        {
+          "exposure": 12,
+          "counts": {
+            "first": [
+              605053,
+              443523,
+              0
+            ],
+            "orthogonal": [
+              622495,
+              426081,
+              0
+            ],
+            "plus": [
+              614809,
+              433767,
+              0
+            ],
+            "plus_i": [
+              612947,
+              435629,
+              0
+            ],
+            "outside": [
+              585298,
+              463278,
+              0
+            ],
+            "probe_alone": [
+              584777,
+              463799,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.57727323,
+            0.59435846
+          ],
+          "outside_vacuum": 0.55787465,
+          "probe_alone_vacuum": 0.55787465,
+          "all_central_sources_minus_outside_interval": [
+            0.0076464,
+            0.0466672
+          ],
+          "source_spread_lower": 0.012037,
+          "all_central_sources_minus_probe_alone_interval": [
+            0.0081433,
+            0.0471641
+          ]
+        },
+        {
+          "exposure": 24,
+          "counts": {
+            "first": [
+              853027,
+              195549,
+              0
+            ],
+            "orthogonal": [
+              838350,
+              210225,
+              1
+            ],
+            "plus": [
+              845437,
+              203138,
+              1
+            ],
+            "plus_i": [
+              846021,
+              202554,
+              1
+            ],
+            "outside": [
+              840371,
+              208205,
+              0
+            ],
+            "probe_alone": [
+              841176,
+              207400,
+              0
+            ]
+          },
+          "vacuum_eigenvalues": [
+            0.79984038,
+            0.81367574
+          ],
+          "outside_vacuum": 0.80177008,
+          "probe_alone_vacuum": 0.80176668,
+          "all_central_sources_minus_outside_interval": [
+            -0.0130366,
+            0.023179
+          ],
+          "source_spread_lower": 0.0094001,
+          "all_central_sources_minus_probe_alone_interval": [
+            -0.0138044,
+            0.0224113
+          ]
+        }
+      ]
+    }
+  ]
+}
