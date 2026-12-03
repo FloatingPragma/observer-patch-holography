@@ -4,6 +4,7 @@ from functools import lru_cache
 
 import numpy as np
 from scipy.linalg import null_space
+from scipy.stats import binom
 
 from model.executable_model.carrier import CELL_SEAMS
 from .clock_sources import require
@@ -12,6 +13,8 @@ SHOTS = 262144
 TIMES = np.arange(65)/4
 MODES = ("exchange", "positive", "negative", "scalar")
 STRENGTH = .125
+POINTER_SCALE = 2**32
+UNIFORM_SCALE = 2**52
 LEVELS = np.array([(5-np.sqrt(5))/2, (5+np.sqrt(5))/2])
 EDGES = tuple(sorted(tuple(sorted(e)) for e in CELL_SEAMS))
 H = np.zeros((12, 12))
@@ -81,6 +84,15 @@ def clock_law(source, clock, distance, setting):
     return np.column_stack((coherent, mixture))
 
 
+def binary_counts(rng, probabilities):
+    """Draw each binomial bank from a fixed-width, open-interval uniform variate."""
+    law = np.rint(np.asarray(probabilities)*POINTER_SCALE)/POINTER_SCALE
+    require(np.min(law) >= 0 and np.max(law) <= 1, "Invalid binary clock threshold")
+    bits = rng.bit_generator.random_raw(law.shape) >> np.uint64(12)
+    uniform = (bits.astype(np.float64) + .5)/UNIFORM_SCALE
+    return binom.ppf(uniform, SHOTS, law).astype(np.uint32)
+
+
 def acquire(aperture):
     schedule = list(stations(aperture))
     clock = np.empty((len(schedule), 2, 2, len(MODES), len(TIMES), 5), dtype=np.uint32)
@@ -90,12 +102,12 @@ def acquire(aperture):
         for level, source in enumerate(modes(tuple(frames[str(s)]))):
             costs = np.array([abs(source[a]-source[b])**2/2 for a,b in EDGES])
             rng = np.random.default_rng(np.random.SeedSequence([20261202, 2601, s, level]))
-            source_energy[i,level] = rng.binomial(SHOTS, costs)
+            source_energy[i,level] = binary_counts(rng, costs)
             for j, (distance, x) in enumerate(probes):
                 probe = modes(tuple(frames[str(x)]))
                 for k, setting in enumerate(MODES):
                     rng = np.random.default_rng(np.random.SeedSequence([20261202, 2602, s, x, level, k]))
                     law = clock_law(source, probe, distance, setting)
-                    clock[i,j,level,k] = rng.binomial(SHOTS, law)
+                    clock[i,j,level,k] = binary_counts(rng, law)
     return {"schedule": np.array([[s,*probes[0],*probes[1]] for s,probes in schedule], dtype=np.int64),
             "clock": clock, "source_energy": source_energy}

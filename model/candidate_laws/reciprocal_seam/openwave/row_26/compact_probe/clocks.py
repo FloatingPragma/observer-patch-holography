@@ -8,7 +8,7 @@ import numpy as np
 
 from ...receipts import matches
 from tools.strict_json import load
-from .clock_experiment import EDGES, LEVELS, MODES, SHOTS, STRENGTH, TIMES, acquire, modes, stations
+from .clock_experiment import EDGES, LEVELS, MODES, POINTER_SCALE, SHOTS, STRENGTH, TIMES, UNIFORM_SCALE, acquire, modes, stations
 from .clock_sources import HERE, RECEIPT, outward, phase_rate, require
 
 COUNTS = HERE / "clock-counts.npz"
@@ -16,8 +16,8 @@ SUMMARY = HERE / "clocks.json"
 APERTURE_DIGEST = "1768f8814eaa3eb4d458e786c2a3854a6cece42bc996cc88ab9e3c2cf01b9e57"
 DIGESTS = {
     "schedule": "26f761261e157bb5522f57c57499b99ba4874c28afeef32d53a034c98d474885",
-    "clock": "5c04fca36190d1004564d40b544509c03f63a97c8c25fa7315400efa8e73b266",
-    "source_energy": "1424d14f98efe75e5f69da90d529b068dfd04a0b9ba7cdeb3c90cfb9d5840cfb",
+    "clock": "0aa88cd1a0ec286bbefb2f4376ff3a48fd2e293eedfd5e949c5c4aac9652a565",
+    "source_energy": "69cf6ff818459e666609b8c23e2abb92e82f62c9e5c24e6053bcd484804d2cc4",
 }
 
 
@@ -41,15 +41,18 @@ def read(aperture, arrays):
             and all(a.dtype.kind == "u" and a.max() <= SHOTS for a in (freq,energy)),
             "Invalid source-switch counts")
     family = int(freq.size + energy.size + 38*2)
-    eps = np.sqrt(np.log(2*family/.005)/(2*SHOTS))
+    # Each inverse-CDF bank has SHOTS+1 count outcomes on a finite uniform grid.
+    sampling_budget = (freq.size + energy.size)*(SHOTS+1)/UNIFORM_SCALE
+    eps = np.sqrt(np.log(2*family/(.005-sampling_budget))/(2*SHOTS))
+    grid_error = .5/POINTER_SCALE
     gamma = {name: [] for name in MODES}
     records = []
     for i, (s, probes) in enumerate(schedule):
         observed = energy[i].sum(axis=1)/SHOTS
         for counts, source in zip(energy[i], modes(tuple(aperture["frames"][str(s)])), strict=True):
             law = [abs(source[a]-source[b])**2/2 for a,b in EDGES]
-            require(max(abs(counts/SHOTS-law)) <= eps, "Interior source meter rejected")
-        e_radius = np.sqrt(len(EDGES))*eps
+            require(max(abs(counts/SHOTS-law)) <= eps+grid_error, "Interior source meter rejected")
+        e_radius = np.sqrt(len(EDGES))*eps + len(EDGES)*grid_error
         require(np.max(abs(observed-LEVELS)) <= e_radius, "Isolated source energy rejected")
         de = observed[1]-observed[0]
         contrast = (de-2*e_radius, de+2*e_radius)
@@ -67,8 +70,8 @@ def read(aperture, arrays):
                     phi = omega*TIMES
                     quad = np.column_stack((np.cos(phi),-np.cos(phi),np.sin(phi),-np.sin(phi),np.zeros(len(phi))))
                     law = .125 + np.sqrt(5)/20*quad
-                    require(np.max(abs(bank/SHOTS-law)) <= eps, "Internal port frequencies reject the response")
-                    interval = phase_rate(bank, SHOTS, eps, .25, 8.)
+                    require(np.max(abs(bank/SHOTS-law)) <= eps+grid_error, "Internal port frequencies reject the response")
+                    interval = phase_rate(bank, SHOTS, eps+grid_error, .25, 8.)
                     require(interval[0] <= omega <= interval[1], "Clock interval rejects propagation")
                     intervals.append(interval)
                 # The denominator is an independently calibrated isolated clock transition.

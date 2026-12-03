@@ -42,7 +42,7 @@ from model.experiments.joined_seam.replay import (
 from ..row_01.regional_moments import calibrated_turns
 from ..row_04.free_meter import effects
 from .coasting import swap_test
-from ...v3.thermal_probes.work.work_probe import (
+from ...thermal_probes.work.work_probe import (
     INITIAL_WEIGHT, MAX_WEIGHT, before, instrument, observed, require, step, trial,
 )
 

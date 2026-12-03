@@ -13,7 +13,7 @@ from ....experiments.neutral_current.native_preparation import CANDIDATE, Native
 from ..exterior_source_probe import OBSERVATIONS
 
 HERE = Path(__file__).resolve().parent
-RUNS = CANDIDATE / "v3/runs"
+RUNS = CANDIDATE / "runs"
 BASE = RUNS / "level1-seed2026120113.npz"
 OUTER_SHA256 = "a90b0a6d997a1832957be84ca96afca0f6112cc333c2f3d41205a05874a9987d"
 PANELS = HERE / "body-panels.npz"

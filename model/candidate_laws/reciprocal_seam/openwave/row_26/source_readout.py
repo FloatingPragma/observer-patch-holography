@@ -21,7 +21,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from .exterior_source_probe import OBSERVATIONS
-from ...v3.engine import native_inputs
+from ...engine import native_inputs
 
 HERE = Path(__file__).resolve().parent
 MIDDLE = HERE / "source_readout_middle.npz"
