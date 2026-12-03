@@ -49,7 +49,7 @@ def test_model_tests_and_replays_run_once_and_both_gate_ci():
     assert sorted(suites) == ["replays", "tests"] and job["strategy"]["fail-fast"] is False
     assert "model" in _job("ci-ok")["needs"]
     for step in job["steps"]:
-        if "run" in step and not step["run"].startswith("python -m pip install"):
+        if "run" in step and not step["run"].startswith(("python -m pip install", "git fetch")):
             expected = "tests" if step["run"] == "python -B -m pytest -q -W error model" else "replays"
             assert step["if"] == f"matrix.suite == '{expected}'"
     assert sum(s.get("if") == "matrix.suite == 'tests'" for s in job["steps"]) == 1

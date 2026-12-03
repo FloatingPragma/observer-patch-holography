@@ -76,9 +76,6 @@ jobs:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-          filter: blob:none
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
@@ -87,6 +84,8 @@ jobs:
             model/requirements.txt
             model/requirements-tests.txt
       - run: python -m pip install -r model/requirements-tests.txt
+      - name: Fetch the archived pre-electric revision
+        run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
       - name: Reciprocal Seam charged-stock energy and exterior source tests
         if: matrix.suite == 'replays'
         run: |
@@ -164,28 +163,20 @@ jobs:
       OMP_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-          filter: blob:none
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: model/requirements.txt
       - run: python -m pip install -r model/requirements.txt
+      - name: Fetch the archived pre-electric revision
+        run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
       - name: Reproduce bound-pair capture, work and recoil readings
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
           for experiment in capture spectrum release primary; do
             python -B -O -W error -m "$pkg.$experiment" --verify
           done
-      - name: Reproduce released weak-pair stability and charged-route comparisons
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          for experiment in released_phase phase_domain local_visibility catalogue_phase phase_echo; do
-            python -B -O -W error -m "$rows.row_04.$experiment" --verify
-          done
-          python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
       - name: Replay complete comparisons and adversarial controls
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
@@ -193,6 +184,13 @@ jobs:
             python -B -O -W error -m "$rows.$experiment" --verify
           done
           python -B -O -W error -m unittest "$rows.row_02.test_reservoir_balance" "$rows.row_02.reservoir_phase_audit" "$rows.row_26.test_source_readout" "$rows.row_30.test_orientation_transport"
+      - name: Reproduce released weak-pair stability and charged-route comparisons
+        run: |
+          rows=model.candidate_laws.reciprocal_seam.openwave
+          for experiment in released_phase phase_domain local_visibility catalogue_phase phase_echo; do
+            python -B -O -W error -m "$rows.row_04.$experiment" --verify
+          done
+          python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
       - name: Replay independent source probes and the finite work reference
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave

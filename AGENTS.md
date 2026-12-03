@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+## Reciprocal Seam data and Collider
+
+Use `20261203-electric-seams-v1` for current Reciprocal Seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. Full arrays and journals belong on My Passport. [Local archive and Collider instructions](model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
+
 Double-check an exclusion with an independent derivation, implementation or detector control. State precisely which preparation, symmetry sector, observable and calibration it excludes. Keep hypotheses tied when the observer records cannot distinguish them.
 
 ## Closing a physical premise
