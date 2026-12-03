@@ -90,6 +90,40 @@ blank, the matched inside/outside placements and a genuinely fractional
 control would distinguish that claim from a route label or a relayed
 source report. No official grade, repin or submission follows.
 
+### Why the native records do not yet close the row
+
+At the separate rank-10 Level 202 formation **1597173462–1597173463**, the
+first observer's terminal request lost the shared reservation and the second
+was assigned no independent source turn. Both have empty incoming and held
+terminal records. The archive checks each neighbour independently. The
+registered terminal guard also prevents an unrelated source from displacing an
+original formed partner. All later primary contacts at either end are quiet.
+In the rank-13 positive control the detector does have a booked original
+stock. These are different native instruments.
+
+In two conditioned copies of the rank-10 formation, a direct local aperture
+at 1597173462 reads 0 or −1. That aperture is a diagnostic, not an added input
+to the native journal. The birth coin and collar have identical distributions
+in the two conditional copies. They have the same sharp-load records, later
+operations, and any terminal record outside the original pair contracts
+against the same exterior density operator. The journal's successive home
+record unions therefore generate identical readout laws. For any exterior
+effect $E$, the probability difference is
+
+```math
+\operatorname{Tr}[(I\otimes E)(\rho_{0}-\rho_{-1})\otimes\sigma]
+= \operatorname{Tr}(\rho_0-\rho_{-1})\operatorname{Tr}(E\sigma) = 0.
+```
+
+Thus on this fixture **no postprocessing of the current native seam,
+terminal and census records** can infer the released charge at that station.
+The failure is exact on that interface, not a shortage of trials. A booked
+material read elsewhere shows that this is not a prohibition on measuring
+electric charge. A spatial field channel must create a different exterior
+record on this matched comparison before it can close OW-01. [Raw reciprocal
+and terminal records](boundary-visibility.json) · [Source-backed no-go and
+diagnostic](boundary_visibility.py)
+
 ## Reproduce
 
 From the RER checkout, run with NumPy and SymPy. Add
@@ -100,6 +134,7 @@ to regenerate the new compared outcome counts.
 
 ```sh
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.fragmentation.measure --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.fragmentation.boundary_visibility
 (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_01/fragmentation/Fragmentation.lean)
 ```
 

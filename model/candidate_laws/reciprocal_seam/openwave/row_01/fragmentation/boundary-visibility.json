@@ -1,0 +1,274 @@
+{
+  "booked_control": [
+    1430275750,
+    1430275929
+  ],
+  "law": "Reciprocal Seam",
+  "observer_comparisons": {
+    "exact_total_variation_all_native_completed_exterior_records": 0,
+    "native_primary_and_sealed_home_records_change": false,
+    "native_terminal_aperture_on_either_original_pair_member": false,
+    "new_direct_charge_readings_at_first_owner_in_e": [
+      0,
+      -1
+    ]
+  },
+  "refused_formation": [
+    1597173462,
+    1597173463
+  ],
+  "registered_evidence": {
+    "manifest_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+    "observations": {
+      "booked": {
+        "1430275750": {
+          "birth_slot": 0,
+          "closed_load": 1,
+          "edges": [
+            {
+              "peer": 1430275929,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 3,
+              "primary_bytes": [
+                18,
+                24
+              ],
+              "rank": 13,
+              "reciprocal_slots": [
+                0,
+                2
+              ]
+            },
+            {
+              "peer": 1430275751,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 4,
+              "primary_bytes": [
+                6,
+                9
+              ],
+              "rank": 8,
+              "reciprocal_slots": [
+                1,
+                1
+              ]
+            },
+            {
+              "peer": 1430275756,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 7,
+              "primary_bytes": [
+                6,
+                9
+              ],
+              "rank": 12,
+              "reciprocal_slots": [
+                2,
+                0
+              ]
+            }
+          ],
+          "held_partner_terminal_settings_and_bits": [
+            255,
+            255
+          ],
+          "home_load": 2,
+          "incoming_terminal_copies": [
+            255,
+            255,
+            255
+          ],
+          "paired_tag": 2,
+          "terminal_slot": 1,
+          "terminal_status": 1
+        },
+        "1430275929": {
+          "birth_slot": 2,
+          "closed_load": 1,
+          "edges": [
+            {
+              "peer": 1430275934,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 7,
+              "primary_bytes": [
+                1,
+                4
+              ],
+              "rank": 34,
+              "reciprocal_slots": [
+                0,
+                2
+              ]
+            },
+            {
+              "peer": 1430275931,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 3,
+              "primary_bytes": [
+                5,
+                5
+              ],
+              "rank": 15,
+              "reciprocal_slots": [
+                1,
+                0
+              ]
+            },
+            {
+              "peer": 1430275750,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 1,
+              "primary_bytes": [
+                24,
+                18
+              ],
+              "rank": 13,
+              "reciprocal_slots": [
+                2,
+                0
+              ]
+            }
+          ],
+          "held_partner_terminal_settings_and_bits": [
+            2,
+            0
+          ],
+          "home_load": 0,
+          "incoming_terminal_copies": [
+            255,
+            255,
+            255
+          ],
+          "paired_tag": 2,
+          "terminal_slot": 1,
+          "terminal_status": 3
+        }
+      },
+      "held": {
+        "1597173462": {
+          "birth_slot": 1,
+          "closed_load": 1,
+          "edges": [
+            {
+              "peer": 1597173417,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 7,
+              "primary_bytes": [
+                5,
+                5
+              ],
+              "rank": 29,
+              "reciprocal_slots": [
+                0,
+                2
+              ]
+            },
+            {
+              "peer": 1597173463,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 3,
+              "primary_bytes": [
+                24,
+                18
+              ],
+              "rank": 10,
+              "reciprocal_slots": [
+                1,
+                1
+              ]
+            },
+            {
+              "peer": 1597173468,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 7,
+              "primary_bytes": [
+                5,
+                5
+              ],
+              "rank": 30,
+              "reciprocal_slots": [
+                2,
+                0
+              ]
+            }
+          ],
+          "held_partner_terminal_settings_and_bits": [
+            255,
+            255
+          ],
+          "home_load": 0,
+          "incoming_terminal_copies": [
+            255,
+            255,
+            255
+          ],
+          "paired_tag": 2,
+          "terminal_slot": 1,
+          "terminal_status": 7
+        },
+        "1597173463": {
+          "birth_slot": 1,
+          "closed_load": 1,
+          "edges": [
+            {
+              "peer": 1597173461,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 2,
+              "primary_bytes": [
+                1,
+                4
+              ],
+              "rank": 12,
+              "reciprocal_slots": [
+                0,
+                1
+              ]
+            },
+            {
+              "peer": 1597173462,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 7,
+              "primary_bytes": [
+                18,
+                24
+              ],
+              "rank": 10,
+              "reciprocal_slots": [
+                1,
+                1
+              ]
+            },
+            {
+              "peer": 1597173460,
+              "peer_terminal_booking_into_this_observer": false,
+              "peer_terminal_status": 7,
+              "primary_bytes": [
+                5,
+                5
+              ],
+              "rank": 11,
+              "reciprocal_slots": [
+                2,
+                1
+              ]
+            }
+          ],
+          "held_partner_terminal_settings_and_bits": [
+            255,
+            255
+          ],
+          "home_load": 2,
+          "incoming_terminal_copies": [
+            255,
+            255,
+            255
+          ],
+          "paired_tag": 2,
+          "terminal_slot": 2,
+          "terminal_status": 3
+        }
+      }
+    }
+  },
+  "scope": "Matched complementary weak branches on one authenticated terminal-refused strict formation. A defining boundary index inferred only from those existing native records must give the same value in the two charge placements. This does not rule out an added comparison or a field-coupled construction; it does not deny a direct booked stock reading elsewhere."
+}
