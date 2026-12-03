@@ -1,0 +1,264 @@
+{
+  "kernel_sha256": "000560947db08f7aaa06d698092c4b775c3e9f0c7b138b739610e3193c139c28",
+  "candidate": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "runs": [
+    {
+      "camera": "face",
+      "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+      "camera_owners": 10210,
+      "counts": {
+        "complete_births": 419,
+        "charged_at_former_vacancy": 196,
+        "later_reciprocal_quiet_contacts": 408,
+        "witnessed_later_births": 278,
+        "charged_at_former_double": 223,
+        "later_vacant_quiet_peers": 60,
+        "booked_vacant_receivers": 5,
+        "unwitnessed_incident_births": 9,
+        "unpaired_strict_rows": 9
+      },
+      "matched_booked_examples": [
+        {
+          "birth": [
+            1597172602,
+            1597172605
+          ],
+          "birth_rank": 7,
+          "charge_owner": 1597172602,
+          "initial_load_and_charge": [
+            2,
+            -3
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": 0,
+          "quiet": [
+            [
+              14,
+              1597172581
+            ],
+            [
+              15,
+              1597172603
+            ]
+          ],
+          "booked_receiver": 1597172603,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1597169941,
+            1597169949
+          ],
+          "birth_rank": 2,
+          "charge_owner": 1597169941,
+          "initial_load_and_charge": [
+            2,
+            -3
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": 0,
+          "quiet": [
+            [
+              23,
+              1597169943
+            ],
+            [
+              24,
+              1597169974
+            ]
+          ],
+          "booked_receiver": 1597169943,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1597149282,
+            1597149294
+          ],
+          "birth_rank": 4,
+          "charge_owner": 1597149282,
+          "initial_load_and_charge": [
+            2,
+            -3
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": 0,
+          "quiet": [
+            [
+              9,
+              1597149283
+            ]
+          ],
+          "booked_receiver": 1597149283,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1597152866,
+            1597152961
+          ],
+          "birth_rank": 3,
+          "charge_owner": 1597152866,
+          "initial_load_and_charge": [
+            2,
+            -3
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": 0,
+          "quiet": [
+            [
+              14,
+              1597152878
+            ],
+            [
+              15,
+              1597152867
+            ]
+          ],
+          "booked_receiver": 1597152867,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1597150224,
+            1597150400
+          ],
+          "birth_rank": 1,
+          "charge_owner": 1597150224,
+          "initial_load_and_charge": [
+            2,
+            -3
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": 0,
+          "quiet": [
+            [
+              5,
+              1597150227
+            ],
+            [
+              6,
+              1597158432
+            ]
+          ],
+          "booked_receiver": 1597150227,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "camera": "row9",
+      "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+      "camera_owners": 10210,
+      "counts": {
+        "complete_births": 415,
+        "charged_at_former_double": 210,
+        "witnessed_later_births": 250,
+        "charged_at_former_vacancy": 205,
+        "later_reciprocal_quiet_contacts": 367,
+        "later_vacant_quiet_peers": 46,
+        "booked_vacant_receivers": 2,
+        "unwitnessed_incident_births": 11,
+        "unpaired_strict_rows": 10
+      },
+      "matched_booked_examples": [
+        {
+          "birth": [
+            1569296118,
+            1569296124
+          ],
+          "birth_rank": 5,
+          "charge_owner": 1569296118,
+          "initial_load_and_charge": [
+            0,
+            0
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": -3,
+          "quiet": [
+            [
+              14,
+              1569296119
+            ]
+          ],
+          "booked_receiver": 1569296119,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        },
+        {
+          "birth": [
+            1569213569,
+            1569213580
+          ],
+          "birth_rank": 17,
+          "charge_owner": 1569213569,
+          "initial_load_and_charge": [
+            0,
+            0
+          ],
+          "settled_load_and_charge": [
+            1,
+            -3
+          ],
+          "original_birth_outward_flux": -3,
+          "quiet": [],
+          "booked_receiver": 1569213571,
+          "source_outbound_return": [
+            3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "camera": "birth-level2",
+      "camera_sha256": "6e8168ffcfda15e036368a0765b8906f05d1feae728cd26b96fcffc0b3f5524d",
+      "camera_owners": 320,
+      "counts": {
+        "complete_births": 20,
+        "charged_at_former_vacancy": 12,
+        "witnessed_later_births": 14,
+        "charged_at_former_double": 8,
+        "later_reciprocal_quiet_contacts": 20,
+        "later_vacant_quiet_peers": 2
+      },
+      "matched_booked_examples": []
+    }
+  ],
+  "inference": "Joint charge and load select an occupied weak-lower response. Later native contacts preserve it; the assigned booked comparison can move it and return it."
+}
