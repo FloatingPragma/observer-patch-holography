@@ -66,6 +66,8 @@ Change one thing about it. Take a state diagonal in the record basis, which is t
 
 The test has been run with the loopholes closed. The Delft experiment of 2015, the one the prologue met, deposited its records, and they hold 245 rounds that count. The two laboratories won 196 of them, a score of 2.42, past the ceiling of two that any written record with its answers fixed on each side can reach. A world of answer sheets would produce a result that good no more often than about one time in twenty-five. The correlations came from the unwritten layer, where Alice's two questions refuse to commute, and only the outcomes were written down. That layer reaches the full 2√2.
 
+The simulated world shows why the settings have to be free. In the records of the level-202 region, pairs the law wrote, scored on a rectangle of settings chosen before anyone looked at the outcomes, came to 2.89, a figure no quantum state can reach. A classical reader holding the schedule's seed reproduced all 945 pairs, both signs every time, because the routine that wrote each pair knew both settings before it wrote. A score past 2√2 is the mark of settings fixed in advance. Delft drew its settings late and at random at each end, which is what a test of the unwritten layer needs.
+
 ## What the gain tube would have needed
 
 A copier is one fixed machine, chosen in advance, that takes an unknown state in one slot and a blank in the other and hands back the unknown state in both. A machine you have to configure for the state you are about to copy is useless on a photon arriving from a laboratory you cannot see.
