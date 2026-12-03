@@ -96,3 +96,23 @@ class ScatteringTests(unittest.TestCase):
             self.assertLessEqual(lo, 0)
             self.assertGreaterEqual(hi, 0)
             self.assertGreater(read[24]["source_spread_lower"], 0.)
+
+    def test_full_graph_phase_returns_agree_with_exact_ramsey_bounds(self):
+        waves = json.loads((s.HERE/"scattering-full.json").read_text())["fixtures"]
+        phases = json.loads((s.HERE/"enclosure.json").read_text())["readings"]
+        for wave, phase in zip(waves, phases, strict=True):
+            self.assertEqual((wave["board"], wave["footprint"], wave["launch"]),
+                             (phase["board"], phase["footprint"], phase["launch_station_port"]))
+            returns = wave["matched_phase_returns"]
+            self.assertEqual([row["exposure"] for row in returns], [2, 4, 6])
+            for row in returns:
+                # Both readers use H_2 - 6I. They share the launch port and compare
+                # the central orbital and the ring-three orbital in this order.
+                bounds = phase["plus_reading_trillionths_xy_inside_outside_independent"][str(row["exposure"])]
+                for amplitudes, brackets in zip(row["center_then_outside"], bounds[:2], strict=True):
+                    for component, (lower, upper) in zip(amplitudes, brackets, strict=True):
+                        # The stored amplitude has ten decimal places. Changing it
+                        # by half a unit moves (1 + component)/2 by 25 trillionths.
+                        probability = 500_000_000_000 + 50*round(component*10**10)
+                        self.assertLessEqual(lower-25, probability)
+                        self.assertLessEqual(probability, upper+25)
