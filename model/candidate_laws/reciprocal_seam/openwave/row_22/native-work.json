@@ -1,0 +1,168 @@
+{
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "camera_sha256": "bceccd83ecd7e06fe87eea021d729814c8659970ba8254d75c7b3b2455182a81",
+  "donor": 48006004,
+  "home": 48006002,
+  "training_face_sector_infimum": "5/14",
+  "drive_by_tick": [
+    [
+      [
+        [
+          48006001,
+          48006004,
+          48006002,
+          48006719,
+          48006720,
+          48006717
+        ],
+        1
+      ],
+      [
+        [
+          48006002,
+          48006004,
+          48006003,
+          48006006,
+          48006008,
+          48006007
+        ],
+        -1
+      ]
+    ],
+    [
+      [
+        [
+          48006001,
+          48006004,
+          48006002,
+          48006719,
+          48006720,
+          48006717
+        ],
+        -2
+      ],
+      [
+        [
+          48006002,
+          48006004,
+          48006003,
+          48006006,
+          48006008,
+          48006007
+        ],
+        2
+      ]
+    ],
+    [
+      [
+        [
+          48006001,
+          48006004,
+          48006002,
+          48006719,
+          48006720,
+          48006717
+        ],
+        2
+      ],
+      [
+        [
+          48006002,
+          48006004,
+          48006003,
+          48006006,
+          48006008,
+          48006007
+        ],
+        -2
+      ]
+    ],
+    [
+      [
+        [
+          48006001,
+          48006004,
+          48006002,
+          48006719,
+          48006720,
+          48006717
+        ],
+        -1
+      ],
+      [
+        [
+          48006002,
+          48006004,
+          48006003,
+          48006006,
+          48006008,
+          48006007
+        ],
+        1
+      ]
+    ]
+  ],
+  "trials": [
+    {
+      "radius": 4,
+      "wait_only": {
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
+      "closed_drives": {
+        "bookings": 197,
+        "initial_payment": "1/2",
+        "net_payment": "187/486",
+        "field_contrast_budget": "187/486"
+      }
+    },
+    {
+      "radius": 8,
+      "wait_only": {
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
+      "closed_drives": {
+        "bookings": 197,
+        "initial_payment": "1/2",
+        "net_payment": "284/729",
+        "field_contrast_budget": "284/729"
+      }
+    },
+    {
+      "radius": 12,
+      "wait_only": {
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
+      "closed_drives": {
+        "bookings": 197,
+        "initial_payment": "1/2",
+        "net_payment": "565/1458",
+        "field_contrast_budget": "284/729"
+      }
+    },
+    {
+      "radius": 24,
+      "wait_only": {
+        "bookings": 1,
+        "initial_payment": "1/2",
+        "net_payment": "1/2",
+        "field_contrast_budget": "1/2"
+      },
+      "closed_drives": {
+        "bookings": 197,
+        "initial_payment": "1/2",
+        "net_payment": "565/1458",
+        "field_contrast_budget": "284/729"
+      }
+    }
+  ]
+}

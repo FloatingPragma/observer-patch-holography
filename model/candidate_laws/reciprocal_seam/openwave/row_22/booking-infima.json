@@ -1,0 +1,570 @@
+{
+  "camera_sha256": "bceccd83ecd7e06fe87eea021d729814c8659970ba8254d75c7b3b2455182a81",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "control_certificate": {
+    "radius": 24,
+    "reachable_owners": 890,
+    "reachable_seams": 1148,
+    "reachable_faces": 192,
+    "unfilled_cycle_dimension": 67,
+    "gram_row_bound": 12,
+    "prime": 1009,
+    "det_gram_and_9I_minus_gram_mod_p": [
+      135,
+      657
+    ]
+  },
+  "face_backed_components": [
+    {
+      "least_owner": 47957801,
+      "owners": 354,
+      "edges": 473,
+      "faces": 118,
+      "hole_rims": [
+        [
+          48006010,
+          48006012,
+          48006011,
+          48006023,
+          48006024,
+          48006022,
+          48006014,
+          48006016,
+          48006015,
+          48006021
+        ],
+        [
+          48006081,
+          48006093,
+          48006096,
+          48006094,
+          48006083,
+          48006084,
+          48006082,
+          48006127,
+          48006128,
+          48006125
+        ]
+      ],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 47957803,
+      "owners": 14,
+      "edges": 16,
+      "faces": 3,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 47957849,
+      "owners": 25,
+      "edges": 30,
+      "faces": 6,
+      "hole_rims": [],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 48005918,
+      "owners": 6,
+      "edges": 6,
+      "faces": 1,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48005993,
+      "owners": 43,
+      "edges": 53,
+      "faces": 11,
+      "hole_rims": [],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 48005997,
+      "owners": 6,
+      "edges": 6,
+      "faces": 1,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006001,
+      "owners": 32,
+      "edges": 39,
+      "faces": 8,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006049,
+      "owners": 39,
+      "edges": 49,
+      "faces": 11,
+      "hole_rims": [],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 48006250,
+      "owners": 6,
+      "edges": 6,
+      "faces": 1,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006314,
+      "owners": 18,
+      "edges": 21,
+      "faces": 4,
+      "hole_rims": [],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 48006329,
+      "owners": 23,
+      "edges": 28,
+      "faces": 6,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006398,
+      "owners": 6,
+      "edges": 6,
+      "faces": 1,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006507,
+      "owners": 20,
+      "edges": 24,
+      "faces": 5,
+      "hole_rims": [],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 48006585,
+      "owners": 10,
+      "edges": 11,
+      "faces": 2,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006701,
+      "owners": 6,
+      "edges": 6,
+      "faces": 1,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006765,
+      "owners": 10,
+      "edges": 11,
+      "faces": 2,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48006777,
+      "owners": 19,
+      "edges": 23,
+      "faces": 5,
+      "hole_rims": [],
+      "chord_determinant": -1
+    },
+    {
+      "least_owner": 48006782,
+      "owners": 10,
+      "edges": 11,
+      "faces": 2,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48011614,
+      "owners": 6,
+      "edges": 6,
+      "faces": 1,
+      "hole_rims": [],
+      "chord_determinant": 1
+    },
+    {
+      "least_owner": 48011646,
+      "owners": 14,
+      "edges": 16,
+      "faces": 3,
+      "hole_rims": [],
+      "chord_determinant": 1
+    }
+  ],
+  "bookings": [
+    {
+      "donor": 48005948,
+      "home": 48005947,
+      "in_row12_cohort": false,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48005985,
+      "home": 48005988,
+      "in_row12_cohort": false,
+      "infimum": "78716031860196149047169037975519729340594031093744587674005814762249559041344927217/231697561973424982736116624950617924765497368277383621002910275182334775870878630084",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "115848780986712491368058312475308962382748684138691810501455137591167387935439315042",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "224701523001414820379625836616867015683295130130706367098457516780267602519188415915141/662192050856540123266730871217464493141723121168153963550290727192329748391513307625838"
+    },
+    {
+      "donor": 48006004,
+      "home": 48006002,
+      "in_row12_cohort": true,
+      "infimum": "25615/72102",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "12017",
+      "strictly_above_full_gauss": true,
+      "component": 48006001,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "25615/72102"
+    },
+    {
+      "donor": 48006041,
+      "home": 48006044,
+      "in_row12_cohort": true,
+      "infimum": "31571/77422",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "38711",
+      "strictly_above_full_gauss": true,
+      "component": 47957849,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "31571/77422"
+    },
+    {
+      "donor": 48006086,
+      "home": 48006088,
+      "in_row12_cohort": true,
+      "infimum": "3289003618002733218316025928224813946556602617704619503224902985746161662064670688445/7993565888083161904396023560796318404409659205569734924600404493790549767545312737898",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "1332260981347193650732670593466053067401609867594955820766734082298424961257552122983",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "523755688642403773307463430389001973395213370819051346478560784527872999666383726955741/1324384101713080246533461742434928986283446242336307927100581454384659496783026615251676"
+    },
+    {
+      "donor": 48006134,
+      "home": 48006136,
+      "in_row12_cohort": true,
+      "infimum": "141202621419403225074120479814628363783934292746268247346969778260661424897361452457/347546342960137474104174937425926887148246052416075431504365412773502163806317945126",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "263729522348175888784697006191610043964225617527436533394201431982431682355024519106171/662192050856540123266730871217464493141723121168153963550290727192329748391513307625838"
+    },
+    {
+      "donor": 48006144,
+      "home": 48006142,
+      "in_row12_cohort": true,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48006310,
+      "home": 48006312,
+      "in_row12_cohort": true,
+      "infimum": "1294632850451607410368017577513769256925974540533270375808116403431854431725814496721/3127917086641237266937574436833341984334214471744678883539288714961519474256861506134",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "274078741869700852475616783020615344443575545740388091782680156312851942600278968578447/662192050856540123266730871217464493141723121168153963550290727192329748391513307625838"
+    },
+    {
+      "donor": 48006328,
+      "home": 48006325,
+      "in_row12_cohort": true,
+      "infimum": "985/2378",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "1189",
+      "strictly_above_full_gauss": true,
+      "component": 48006314,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "985/2378"
+    },
+    {
+      "donor": 48006341,
+      "home": 48006344,
+      "in_row12_cohort": true,
+      "infimum": "28343/70534",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "35267",
+      "strictly_above_full_gauss": true,
+      "component": 48006329,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "28343/70534"
+    },
+    {
+      "donor": 48006351,
+      "home": 48006352,
+      "in_row12_cohort": true,
+      "infimum": "985/2378",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "1189",
+      "strictly_above_full_gauss": true,
+      "component": 48006314,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "985/2378"
+    },
+    {
+      "donor": 48006380,
+      "home": 48006379,
+      "in_row12_cohort": true,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48006383,
+      "home": 48006384,
+      "in_row12_cohort": true,
+      "infimum": "29199/70534",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "35267",
+      "strictly_above_full_gauss": true,
+      "component": 48006329,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "29199/70534"
+    },
+    {
+      "donor": 48006424,
+      "home": 48006422,
+      "in_row12_cohort": true,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48006505,
+      "home": 48006508,
+      "in_row12_cohort": true,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48006588,
+      "home": 48006585,
+      "in_row12_cohort": false,
+      "infimum": "29/70",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "35",
+      "strictly_above_full_gauss": true,
+      "component": 48006585,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "29/70"
+    },
+    {
+      "donor": 48006710,
+      "home": 48006712,
+      "in_row12_cohort": false,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48006761,
+      "home": 48006764,
+      "in_row12_cohort": false,
+      "infimum": "29/70",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "35",
+      "strictly_above_full_gauss": true,
+      "component": 48006585,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "29/70"
+    },
+    {
+      "donor": 48006799,
+      "home": 48006800,
+      "in_row12_cohort": false,
+      "infimum": "29/70",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "35",
+      "strictly_above_full_gauss": true,
+      "component": 48006765,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "29/70"
+    },
+    {
+      "donor": 48006882,
+      "home": 48006884,
+      "in_row12_cohort": false,
+      "infimum": "5/12",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "2",
+      "strictly_above_full_gauss": true,
+      "component": 48006701,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "5/12"
+    },
+    {
+      "donor": 48006933,
+      "home": 48006936,
+      "in_row12_cohort": false,
+      "infimum": "13955003/33897034",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "16948517",
+      "strictly_above_full_gauss": true,
+      "component": 48005993,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "13955003/33897034"
+    },
+    {
+      "donor": 48011162,
+      "home": 48011164,
+      "in_row12_cohort": false,
+      "infimum": "1072903314861625640344842918026475684302810446567566508132413854433800440352151232727/3127917086641237266937574436833341984334214471744678883539288714961519474256861506134",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "227135429001406857463156026477800448240918959988981380694675600686638876343607798730093/662192050856540123266730871217464493141723121168153963550290727192329748391513307625838"
+    },
+    {
+      "donor": 48011620,
+      "home": 48011619,
+      "in_row12_cohort": false,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": true,
+      "component": null
+    },
+    {
+      "donor": 48011636,
+      "home": 48011634,
+      "in_row12_cohort": false,
+      "infimum": "140774914854398443087147396190520930243646682921667781428798132668543690724199662077/347546342960137474104174937425926887148246052416075431504365412773502163806317945126",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "536446613263847151537491435635557099863000755020007196840339888423812217148615525528247/1324384101713080246533461742434928986283446242336307927100581454384659496783026615251676"
+    },
+    {
+      "donor": 48011664,
+      "home": 48011663,
+      "in_row12_cohort": false,
+      "infimum": "169/408",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "68",
+      "strictly_above_full_gauss": true,
+      "component": 48011646,
+      "integer_windings": [],
+      "sector_box_size": 1,
+      "face_backed_gauss_minimum": "169/408"
+    },
+    {
+      "donor": 48011940,
+      "home": 48011937,
+      "in_row12_cohort": false,
+      "infimum": "134498337386725775411567443419743310506001573417224283149440342370557189985608903703/347546342960137474104174937425926887148246052416075431504365412773502163806317945126",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "256264283376077695287391759652453761086135591533748360219819912403505943235610783750499/662192050856540123266730871217464493141723121168153963550290727192329748391513307625838"
+    },
+    {
+      "donor": 48011968,
+      "home": 48011967,
+      "in_row12_cohort": false,
+      "infimum": "140774914854398443087147396190520930243646682921667781428798132668543690724199662077/347546342960137474104174937425926887148246052416075431504365412773502163806317945126",
+      "attained_on_opening": false,
+      "twice_budget_denominator_without_threes": "57924390493356245684029156237654481191374342069345905250727568795583693967719657521",
+      "strictly_above_full_gauss": true,
+      "component": 47957801,
+      "integer_windings": [
+        0,
+        0
+      ],
+      "sector_box_size": 16,
+      "face_backed_gauss_minimum": "536446613263847151537491435635557099863000755020007196840339888423812217148615525528247/1324384101713080246533461742434928986283446242336307927100581454384659496783026615251676"
+    },
+    {
+      "donor": 48011972,
+      "home": 48011971,
+      "in_row12_cohort": false,
+      "infimum": "1/2",
+      "attained_on_opening": true,
+      "twice_budget_denominator_without_threes": "1",
+      "strictly_above_full_gauss": false,
+      "component": null
+    }
+  ]
+}

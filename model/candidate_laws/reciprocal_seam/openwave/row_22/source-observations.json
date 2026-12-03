@@ -1,0 +1,446 @@
+{
+  "camera_sha256": "bceccd83ecd7e06fe87eea021d729814c8659970ba8254d75c7b3b2455182a81",
+  "cohort_sha256": "7b4ca23d0f8b8244ce49d021c0a852a86fe9aa9bb59cd341fc93be45186815bd",
+  "panels": [
+    {
+      "radius": 4,
+      "owners": 31,
+      "enrolled": 30,
+      "refused": 6,
+      "hexagons": 2,
+      "reached": 27,
+      "seal_version": 9,
+      "certified_distances": 26,
+      "arrival_versions": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 2,
+        "6": 4,
+        "7": 1,
+        "8": 1
+      }
+    },
+    {
+      "radius": 8,
+      "owners": 109,
+      "enrolled": 123,
+      "refused": 21,
+      "hexagons": 15,
+      "reached": 104,
+      "seal_version": 11,
+      "certified_distances": 104,
+      "arrival_versions": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 10,
+        "6": 16,
+        "7": 18,
+        "8": 21,
+        "9": 11,
+        "10": 9
+      }
+    },
+    {
+      "radius": 12,
+      "owners": 235,
+      "enrolled": 289,
+      "refused": 35,
+      "hexagons": 41,
+      "reached": 234,
+      "seal_version": 15,
+      "certified_distances": 234,
+      "arrival_versions": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 10,
+        "6": 16,
+        "7": 18,
+        "8": 21,
+        "9": 26,
+        "10": 27,
+        "11": 30,
+        "12": 34,
+        "13": 15,
+        "14": 18
+      }
+    },
+    {
+      "radius": 16,
+      "owners": 409,
+      "enrolled": 506,
+      "refused": 70,
+      "hexagons": 78,
+      "reached": 396,
+      "seal_version": 20,
+      "certified_distances": 396,
+      "arrival_versions": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 10,
+        "6": 16,
+        "7": 18,
+        "8": 21,
+        "9": 26,
+        "10": 27,
+        "11": 30,
+        "12": 34,
+        "13": 35,
+        "14": 38,
+        "15": 39,
+        "16": 41,
+        "17": 20,
+        "18": 20,
+        "19": 2
+      }
+    },
+    {
+      "radius": 24,
+      "owners": 901,
+      "enrolled": 1149,
+      "refused": 147,
+      "hexagons": 192,
+      "reached": 890,
+      "seal_version": 29,
+      "certified_distances": 886,
+      "arrival_versions": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 10,
+        "6": 16,
+        "7": 18,
+        "8": 21,
+        "9": 26,
+        "10": 27,
+        "11": 30,
+        "12": 34,
+        "13": 35,
+        "14": 38,
+        "15": 39,
+        "16": 41,
+        "17": 42,
+        "18": 47,
+        "19": 53,
+        "20": 56,
+        "21": 63,
+        "22": 66,
+        "23": 67,
+        "24": 68,
+        "25": 36,
+        "26": 31,
+        "27": 3,
+        "28": 4
+      }
+    }
+  ],
+  "outer_camera": {
+    "two_ended_bookings": 157,
+    "booked_endpoints_with_peer_outside": 19,
+    "retained_single_pairs": 110,
+    "signed_impulse_thirds_at_lower_index": {
+      "-4": 7,
+      "-3": 3,
+      "-1": 15,
+      "0": 49,
+      "1": 13,
+      "3": 6,
+      "4": 17
+    },
+    "neutral_colour_bookings": [
+      {
+        "donor": 48005948,
+        "home": 48005947,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48005985,
+        "home": 48005988,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006004,
+        "home": 48006002,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006041,
+        "home": 48006044,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006086,
+        "home": 48006088,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006134,
+        "home": 48006136,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006144,
+        "home": 48006142,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006310,
+        "home": 48006312,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006328,
+        "home": 48006325,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006341,
+        "home": 48006344,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006351,
+        "home": 48006352,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006380,
+        "home": 48006379,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006383,
+        "home": 48006384,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006424,
+        "home": 48006422,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006505,
+        "home": 48006508,
+        "in_row12_cohort": true,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006588,
+        "home": 48006585,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006710,
+        "home": 48006712,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006761,
+        "home": 48006764,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006799,
+        "home": 48006800,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006882,
+        "home": 48006884,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48006933,
+        "home": 48006936,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011162,
+        "home": 48011164,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011620,
+        "home": 48011619,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011636,
+        "home": 48011634,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011664,
+        "home": 48011663,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011940,
+        "home": 48011937,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011968,
+        "home": 48011967,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "donor": 48011972,
+        "home": 48011971,
+        "in_row12_cohort": false,
+        "home_primary_forward_return_thirds": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}
