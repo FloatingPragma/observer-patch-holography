@@ -15,6 +15,8 @@ The [Level 202 follow-up](exchange_clock/LEVEL202_READOUT.md) reproduces formati
 
 The [observer readout](local_clock_fringe/OBSERVER_READOUT.md) estimates the rate from two terminal phase settings and the observer's own clock clicks. The apparatus compares the compact orbital to a guide reference that carries the same conserved stock. Its significant positive rate agrees with the independently observed guide energy.
 
+The [listed lepton candidate](exchange_clock/LEPTON_CANDIDATE.md) gives the same position-interference mechanism after its original lower detection. Its open-guide return is multigap, and its single-gap chamber comparison follows the isolated seam's energy difference.
+
 ## Exact theorem attachment
 
 The observer compares local time readings by identifying common events and testing the rate and offset on held-out events. The positive elapsed interval for a future-unit affine history satisfies

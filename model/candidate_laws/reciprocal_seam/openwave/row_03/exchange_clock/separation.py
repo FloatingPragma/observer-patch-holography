@@ -44,8 +44,8 @@ def orbital_lines(h, vector, adjacency):
     return dc,[(f,c) for f,c in sorted(lines.items()) if abs(c)>1e-10]
 
 
-def single_frequency_obstruction(h, initial, adjacency):
-    # h is 2H, and the unnormalized strict singlet has squared norm two.
+def single_frequency_obstruction(h, initial, adjacency, initial_norm_sq=2):
+    # h is 2H. The unnormalized strict singlet has squared norm two.
     # Expand the two sides of <s|exp(itH) P exp(-itH)|s> at t=0.
     powers = [initial.astype(object)]
     for _ in range(6):
@@ -55,7 +55,7 @@ def single_frequency_obstruction(h, initial, adjacency):
         moment = sum((-1)**(degree//2+j)*comb(degree,j)*
                      (powers[j][adjacency]@powers[degree-j][adjacency])
                      for j in range(degree+1))
-        derivatives.append(Fraction(moment,2**(degree+1)))
+        derivatives.append(Fraction(moment, initial_norm_sq * 2**degree))
     p2,p4,p6 = derivatives
     difference = p2*p6-p4*p4
     assert difference != 0, "One sinusoid has no derivative discrepancy"
