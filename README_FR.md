@@ -87,15 +87,15 @@ aboutit au même journal. [Spécification de la loi](model/candidate_laws/recipr
   tirent dans l’autre sens : l’amplitude du vide de l’ajustement DESI BAO+CMB
   est 4,3 écarts types au-dessus de la nôtre, et les 73,0 ± 1,0 de l’échelle
   des distances sont loin au-dessus de notre taux.
-  [Constantes et comparaisons](https://floatingpragma.ai/experiments/reciprocal-seam-history.html#constants)
+  [Constantes et comparaisons](cosmology/README.md)
 - **Tout un petit univers, et une tranche du nôtre.** Sur une sphère complète
   de 1 342 177 280 observateurs, la loi a tourné jusqu’au bout. Toutes les
   réparations possibles ont eu lieu, et l’observateur 0 a reçu des nouvelles de
   1 338 637 097 autres avant de clore son journal à la version 49 152, la valeur
-  prédite avant l’exécution. Sur la sphère de niveau 202, une parcelle de
-  13,5 millions d’observateurs tourne autour d’un centre, qui recueille
-  13,1 millions de relevés en ses 3 000 premiers tours, exactement ce qu’il
-  recueillerait sur la sphère complète.
+  prédite avant l’exécution. Au niveau 202, la plus grande tranche compte
+  93 721 681 observateurs dans la région couverte. Son observateur central
+  a reçu les registres de 91 149 110 origines distinctes jusqu’à la version
+  7 904. La zone tampon est atteinte pour la première fois à la version 7 905.
   [Histoires des observateurs](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
 - **Des champs sur un écran.** Les observateurs peuvent ajuster des champs
   holographiques effectifs à leurs registres communs dans un continuum 3+1D,
@@ -108,24 +108,25 @@ aboutit au même journal. [Spécification de la loi](model/candidate_laws/recipr
   avec une corrélation faible et électrique conjointe. Lues avec le flux
   électrique de la couture qui les relie, les deux unités donnent des signes
   opposés sur les trois axes, et une preuve montre que chaque contact ordinaire
-  ultérieur préserve cette lecture. Des détecteurs qui lisent les deux unités
-  seules trouvent des signes opposés sur un axe et un accord environ une fois
-  sur deux sur les deux autres ; dans la région de niveau 202, les partenaires
-  d’origine lisent des signes opposés dans 119 comparaisons sur 119 sur cet
-  axe. Dans une réexécution sur une petite sphère, un contrôle qui échange la
-  matière aux contacts calmes ne laisse que cinq paires sur vingt à leur lieu
-  de naissance, contre vingt sous la loi, et deux unités voisines se lient par
-  une unité d’échange d’énergie.
-- **Les charges du Modèle standard.** Des compteurs dans la région de niveau
-  202 lisent les charges du Modèle standard sur le propre code à cinq niveaux de
-  la loi : −0,99647 pour une moitié de paire faible de type lepton, −0,00023
-  pour son partenaire neutre, et +0,66453, −0,33026, −0,66266 et +0,33744 pour
-  les quatre remplissages de couleur de type quark, dont le casimir de couleur
-  4/3 se sépare du 10/3 du sextet. Une impulsion électrique préparée est
-  mesurable à deux passerelles de distance. Le spin, la propagation libre et la
-  pesée sur les mêmes excitations sont les prochaines mesures.
-  [Table du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html) ·
-  [Catalogue des particules](https://floatingpragma.ai/experiments/reciprocal-seam-particles.html)
+  ultérieur préserve cette lecture. Dans la tranche de rayon 7 904, le détecteur
+  matériel a lu des signes opposés dans 394 des 765 comparaisons selon X,
+  411 des 836 comparaisons selon Y, et les 784 comparaisons selon Z. Dans
+  chaque essai, les deux partenaires issus de la réparation ont été mesurés
+  selon le même axe, en l’absence d’échange réservé.
+  [Comptages du détecteur matériel](model/candidate_laws/reciprocal_seam/runs/level202-r7904/signed-detector-summary.json) ·
+  [Comparaison électrique et matérielle conjointe](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
+- **Candidats du Modèle standard.** Dans la tranche de rayon 7 904 au niveau 202,
+  les observateurs ont recensé 3 668 264 empreintes de réparation complètes,
+  réparties en 68 classes. Sur des préparations appariées, ils ont mesuré une
+  charge de +⅓ pour 40 172 245 occupations simples conservées. Une expérience
+  distincte a livré une paire de couleurs antisymétrique préparée. Le contour
+  du site récepteur a indiqué +⅔ et le détecteur de matière a mesuré
+  +0,67715 ± 0,02075 avec une couverture simultanée de 99 %. Le collisionneur
+  précise pour chaque candidat la préparation, les mesures et la comparaison
+  nécessaire pour le distinguer des autres.
+  [Catalogues des trois tranches](https://ldc.floatingpragma.ai/reciprocal-seam-particle-catalogue.html#excitation-classes) ·
+  [Candidats du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html) ·
+  [Paire de couleurs préparée](openwave/12/PR.md)
 - **Ce qu’est la masse.** La masse est l’énergie qu’une excitation porte
   au-dessus du vide, dans son propre référentiel au repos. Chaque écriture de la
   loi conserve la charge totale, et une preuve montre qu’aucun registre natif ne
@@ -180,7 +181,7 @@ Sous des prémisses énoncées, les théorèmes finis donnent :
   enfermer le même volume avec moins d’aire de bord, ce qui est une courbure. Dix
   observateurs en tirent l’équation d’Einstein, et une corrélation supplémentaire
   entre registres ajoute de l’attraction au couplage ordinaire.
-  [La gravité à partir des registres](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html#einstein-tower)
+  [La gravité à partir des registres](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
 ## État de la recherche
 

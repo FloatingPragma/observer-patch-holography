@@ -10,11 +10,14 @@ import tarfile
 import boto3
 
 from .. import RELEASE
-from .electric_publish import SOURCE_ROOT, promote
-from .electric_receipt_notes import OLD, NEW
-from .electric_storage import BUCKET, REGION, upload, write_json
+from .electric_publish import DEST_ROOT, PUBLIC, SOURCE_ROOT, authenticated_json, params, promote, verify
+from .electric_receipt_notes import OLD, NEW, update
+from .electric_storage import BUCKET, REGION, head, upload, write_json
 
 LAW = Path(__file__).resolve().parents[1]
+ARCHIVE = 'source/native-scientific-source.tar.gz'
+SCHEMA = 'source/native-row-schema.json'
+SCHEMA_MEMBER = 'rer/model/candidate_laws/reciprocal_seam/coupled/row_schema.json'
 INPUTS = {
     "science-1.tar.gz":"0bf835b4da614d18fee0afa4b4d38f1b255b45d5b815c90350a168feada4bf62",
     "science-2.tar.gz":"2947e07be2a3da851cde71641661b16ef8070242c2405b43b6e4068119b9052b",
@@ -64,25 +67,58 @@ def build(scratch):
     return archive,{name:sha256(data).hexdigest() for name,data in sorted(entries.items())}
 
 
+def register_schema(client, scratch, index):
+    spec = index['sources'][ARCHIVE]
+    remote = client.get_object(**params(BUCKET,SOURCE_ROOT+ARCHIVE),ChecksumMode='ENABLED')
+    verify(ARCHIVE,remote,spec)
+    with remote['Body'] as stream:
+        raw = stream.read()
+    if sha256(raw).hexdigest() != spec['sha256']:
+        raise ValueError('Source archive bytes disagree with their registration')
+    with tarfile.open(fileobj=BytesIO(raw),mode='r:gz') as archive:
+        member = archive.getmember(SCHEMA_MEMBER)
+        if not member.isfile() or member.size > 65536:
+            raise ValueError('Unexpected native material schema member')
+        data = archive.extractfile(member).read()
+    if sha256(data).hexdigest() != index['scientific_files_sha256'][SCHEMA_MEMBER]:
+        raise ValueError('Direct material schema differs from the enrolled source')
+    schema_file = scratch/'acquired-row-schema.json'
+    schema_file.write_bytes(data)
+    return upload(client,BUCKET,SOURCE_ROOT+SCHEMA,schema_file)
+
+
 def prepare(scratch, publish):
-    archive, entries = build(scratch)
-    client = boto3.client("s3",region_name=REGION)
-    name = "source/native-scientific-source.tar.gz"
-    source = upload(client,BUCKET,SOURCE_ROOT+name,archive)
-    instructions = upload(client,BUCKET,SOURCE_ROOT+"source/replay.md",LAW/"cloud/electric_replay.md")
-    index = {"schema":"oph.reciprocal-seam.observations.sources.v1","release":RELEASE,
-             "sources":{name:source,"source/replay.md":instructions},
+    client = boto3.client('s3',region_name=REGION)
+    prior = head(client,params(BUCKET,SOURCE_ROOT+'sources.json'))
+    if prior:
+        index, initial = authenticated_json(client,'sources.json')
+        if index['release'] != RELEASE:
+            raise ValueError('Different scientific source registration')
+    else:
+        archive, entries = build(scratch)
+        source = upload(client,BUCKET,SOURCE_ROOT+ARCHIVE,archive)
+        instructions = upload(client,BUCKET,SOURCE_ROOT+'source/replay.md',LAW/'cloud/electric_replay.md')
+        index = {"schema":"oph.reciprocal-seam.observations.sources.v1","release":RELEASE,
+             "sources":{ARCHIVE:source,"source/replay.md":instructions},
              "aws_source_bundles_sha256":{"primary":INPUTS["science-1.tar.gz"],"completion":INPUTS["science-2.tar.gz"],
                                           "supplement":INPUTS["supplement-1.tar.gz"],"geometry_lineage":INPUTS["bundle.tar.gz"]},
              "scientific_files_sha256":entries,
              "geometry_inputs":"Native geometry arrays for the actual preparations are in each run manifest. The complete geometry compiler and its angular certificate inputs are in this source archive."}
-    output = scratch/"sources.json"
+    schema = register_schema(client,scratch,index)
+    old_schema = index['sources'].get(SCHEMA)
+    if old_schema and old_schema != schema:
+        raise ValueError('Previously registered direct schema changed')
+    if prior and old_schema is None and head(client,params(PUBLIC,DEST_ROOT+'sources.json')) is not None:
+        raise ValueError('A published scientific source registration is immutable')
+    index['sources'][SCHEMA] = schema
+    output = scratch/'sources.json'
     write_json(output,index)
-    token = upload(client,BUCKET,SOURCE_ROOT+"sources.json",output)
+    token = update(client,'sources.json',initial,index) if prior else upload(client,BUCKET,SOURCE_ROOT+'sources.json',output)
     if publish:
-        for key,spec in ((name,source),("source/replay.md",instructions),("sources.json",token)):
+        for key,spec in (index['sources'] | {'sources.json':token}).items():
             promote(client,key,spec)
-    print(json.dumps({"sha256":token["sha256"],"source_sha256":source["sha256"],"source_bytes":source["bytes"]},indent=2))
+    print(json.dumps({'sha256':token['sha256'],'source_sha256':index['sources'][ARCHIVE]['sha256'],
+                      'source_bytes':index['sources'][ARCHIVE]['bytes'],'material_schema_sha256':schema['sha256']},indent=2))
 
 
 if __name__ == "__main__":

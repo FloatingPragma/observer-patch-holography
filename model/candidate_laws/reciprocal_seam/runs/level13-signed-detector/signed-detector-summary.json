@@ -1,0 +1,82 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "scope": "reporting core; held single signed native pulses and original formed pairs under idle",
+  "seed": 2026120113,
+  "rows_sha256": "1586a86685e20e63bc4d1e9a2a98aed0387a7b672bee2acf3f1fcfae9af0c343",
+  "reporting_owners": 1342177280,
+  "terminal_acquisitions": 242209227,
+  "held_signed_trials": 34524431,
+  "bin_sha256": "e84fd14770a50fcde4f33a60dc2b70a3d52c68443134f2f755593c74a8ce7693",
+  "held_axes": [
+    "signed chart 0..119",
+    "signed trial 1..24",
+    "blade 0..23",
+    "total, raw plus, corrected plus"
+  ],
+  "formed_idle_axes": [
+    "active X,Y,Z",
+    "held X,Y,Z",
+    "total, raw opposite, corrected opposite"
+  ],
+  "formed_idle_equal_axis": {
+    "X": [
+      11501,
+      5766,
+      5843
+    ],
+    "Y": [
+      11463,
+      5845,
+      5760
+    ],
+    "Z": [
+      11552,
+      7598,
+      11552
+    ]
+  },
+  "most_sampled_chart": {
+    "chart": 30,
+    "signed_trials": 26293208,
+    "minimum_setting_count": 45010,
+    "positive_and_negative_fully_sampled_cells": 288,
+    "simultaneous_coverage_two_arms": 0.95,
+    "spectral_error_bound": 0.061986323102311607,
+    "arms": {
+      "raw": {
+        "singular_values": [
+          0.1584913632083183,
+          0.10799812201154278,
+          0.0802856538743695,
+          0.04121279764841323,
+          0.035032266948469025,
+          0.023886923940209043,
+          0.0184664760341944,
+          0.01793271266989199,
+          0.016038842639354293,
+          0.011437090513614223,
+          0.009347769880981743,
+          0.006364639242584975
+        ],
+        "rank_lower_95": 3
+      },
+      "corrected": {
+        "singular_values": [
+          0.6113974486450657,
+          0.3872214022565303,
+          0.38145529667122596,
+          0.3764891717689196,
+          0.3458075803929395,
+          0.20110004222987676,
+          0.17231597844002536,
+          0.16818177611947455,
+          0.16652421380152999,
+          0.11967993990137493,
+          0.014728978518733777,
+          0.008105603215741563
+        ],
+        "rank_lower_95": 10
+      }
+    }
+  }
+}

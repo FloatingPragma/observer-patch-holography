@@ -66,14 +66,14 @@ comparisons happen, every observer ends up with the same history.
   at redshift 0.63. Two fits pull the other way: the DESI BAO+CMB vacuum
   amplitude lies 4.3 standard deviations above ours, and the distance ladder's
   73.0 ± 1.0 lies far above our rate.
-  [Constants and comparisons](https://floatingpragma.ai/experiments/reciprocal-seam-history.html#constants)
+  [Constants and comparisons](cosmology/README.md)
 - **A whole small universe, and a slice of ours.** On a complete sphere of
   1,342,177,280 observers the law ran to the end. Every possible repair
   happened, and observer 0 heard from 1,338,637,097 others before closing its
-  journal at version 49,152, the value predicted before the run. On the
-  level-202 sphere a patch of 13.5 million observers runs around one centre,
-  which collects 13.1 million readings in its first 3,000 rounds, exactly what
-  it would collect on the full sphere.
+  journal at version 49,152, the value predicted before the run. At level 202, the largest cut has 93,721,681
+  reporting observers. Its central observer acquired 91,149,110 distinct
+  origin records through version 7,904, before the buffer first appears at
+  version 7,905.
   [Observer histories](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
 - **Fields from a screen.** Observers can fit effective holographic fields to
   their shared records in a 3+1D continuum, with three dimensions of space and
@@ -85,23 +85,22 @@ comparisons happen, every observer ends up with the same history.
   joint weak and electric correlation. Read together with the electric flux of
   the seam between them, the two units give opposite signs on all three axes,
   and a proof shows that every later ordinary contact preserves this.
-  Detectors that read the two units alone find opposite signs on one axis and
-  agree about half the time on the other two; in the level-202 region original
-  partners read opposite in 119 of 119 comparisons on that axis. In a replay
-  on a small sphere, a control that swapped the material at quiet contacts
-  left only five of twenty pairs at their birth sites, against all twenty
-  under the law.
-  [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
-- **Candidates across the Standard Model.** Meters in the level-202 region read
-  the Standard Model charges on the law's own five-level code: −0.99647 for a
-  lepton-like half of a weak pair, −0.00023 for its neutral partner, and
-  +0.66453, −0.33026, −0.66266 and +0.33744 for the four quark-like colour
-  fillings, whose colour Casimir 4/3 separates from the sextet's 10/3. The
-  Large Defect Collider, the public simulator of the level-202 region, lists
-  candidates for leptons, quarks and bosons; several species can give the same
-  readings, so these are candidate matches.
-  [Explore the collider](https://ldc.floatingpragma.ai/) ·
-  [Standard Model candidates](https://ldc.floatingpragma.ai/standard-model.html)
+  In the radius-7,904 electric run, the material-only detector read opposite
+  signs on 394 of 765 X comparisons, 411 of 836 Y comparisons and all 784
+  Z comparisons between idle formed partners measured along the same axis.
+  [Material detector counts](model/candidate_laws/reciprocal_seam/runs/level202-r7904/signed-detector-summary.json) ·
+  [Joint electric and material comparison](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
+- **Candidates across the Standard Model.** Observers in the radius-7,904
+  level-202 cut recorded 3,668,264 complete repair footprints in 68 classes.
+  On matched sharp preparations they found 40,172,245 retained single stocks
+  with charge +⅓. A separate experiment delivered a prepared antisymmetric
+  colour pair. Its receiving perimeter read +⅔, and a fresh material meter
+  read +0.67715 ± 0.02075 at simultaneous 99% coverage. The Collider links
+  each Standard Model candidate to its preparation, measured records and
+  the comparison needed to distinguish alternatives.
+  [Three Level 202 excitation catalogues](https://ldc.floatingpragma.ai/reciprocal-seam-particle-catalogue.html#excitation-classes) ·
+  [Standard Model candidates](https://ldc.floatingpragma.ai/standard-model.html) ·
+  [Prepared colour endpoint](openwave/12/PR.md)
 - **What mass is.** Mass is the energy an excitation holds above empty space,
   in its own rest frame. Every write of the law conserves the total load, and a
   proof shows that no native record can see an energy added per unit of load:
@@ -149,7 +148,7 @@ Under stated premises, the finite theorems give:
   description that gains entropy must therefore enclose the same volume with
   less boundary area, which is curvature. Ten observers turn that into the
   Einstein equation, and extra correlation between records adds attraction at
-  the ordinary coupling. [Gravity from records](https://floatingpragma.ai/experiments/reciprocal-seam-forces.html#einstein-tower)
+  the ordinary coupling. [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
 ## Research status
 
