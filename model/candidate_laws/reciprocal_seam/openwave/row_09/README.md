@@ -1,5 +1,7 @@
 # What can observers recognize about the neutral weak component?
 
+The three-station observer comparison resolves the neutral at 9.63–9.69% of the parent drop on a chamber polarized with two upper neighbors. The held-out all-vacant chamber reads 35.38–35.45% with the same arriving label. The light fraction belongs to the prepared detector background. [Same-daughter calorimetry](DAUGHTER_CHAMBER.md) · [OpenWave criterion as observer records](../OBSERVER_CRITERIA_09_30.md)
+
 The radius-7,904 slice now supplies additional receiver records outside the smaller reporting core. A direct field-energy test also distinguishes the neutral from a blank but measures the probe's current rather than a neutral creation threshold. [Larger slice receiver audit](R7904_RECEIVERS.md) · [Independent field-energy controls](FIELD_SOURCE_THRESHOLD.md)
 
 On the corrected Level 202 route, a connected phase detector resolves a deliberate half-turn with full contrast. All 1,413 comparisons using native-stock compensating references agree for two distinct positive neutral-energy assignments at the same parent scale. Identifying an independent cross-sector reference remains open. [Coherent compensated-reference audit](COMPENSATED_REFERENCE.md) · [Joint Row 9 and 30 audit](../RECEIVING_SIGNAL_09_30.md)
