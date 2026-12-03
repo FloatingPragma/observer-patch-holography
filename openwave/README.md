@@ -9,5 +9,5 @@ preparations and filings. [Package contents and audit](../docs/OPENWAVE_SUBMISSI
 
 Run `shasum -a 256 -c SHA256SUMS` from a filed package directory to verify the archived files.
 
-The [Row 4 draft and audit](../model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/AUDIT.md)
-are with the tested law. The [Reciprocal Seam re-pin draft](PR_Repin_Reciprocal_Seam/PR.md) has its own entry.
+The [Row 4 preparation packet](4/README.md) contains the draft, evidence and filing checklist.
+The [Reciprocal Seam re-pin draft](PR_Repin_Reciprocal_Seam/PR.md) has its own entry.
