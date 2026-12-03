@@ -8,6 +8,7 @@ from scipy.sparse.linalg import expm_multiply
 
 from model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe import clock_experiment as experiment
 from model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe import clocks
+from model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe import paired_clocks
 from model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe.clock_sources import RECEIPT, phase_rate
 from tools.strict_json import load
 
@@ -38,6 +39,35 @@ def two_home_words(aperture, source, probe):
 
 
 class ClockExperiment(unittest.TestCase):
+    def test_paired_hands_measure_differential_motion_at_matched_appointments(self):
+        shots = 1_000_000
+        # Both observers experience the same irregular, source-dependent phase drift.
+        # Independent constant offsets at each detector and preparation also cancel.
+        def bank(angles):
+            x, y = .2*np.cos(angles), .2*np.sin(angles)
+            return np.rint(shots*np.column_stack((.5+x, .5-x, .5+y, .5-y, np.full(len(x), .5)))).astype(int)
+
+        lo = np.array([.2, 2., -2.7, 1.1])
+        hi = np.array([1.3, -2.9, -.1, 2.4])
+        paired = np.array([[bank(lo), bank(hi)], [bank(lo+.7), bank(hi-1.1)]])
+        lower, upper = paired_clocks.excursion(paired, shots, .0001)
+        self.assertEqual(lower, 0)
+        self.assertLess(upper, .01)
+        altered = hi.copy()
+        altered[2] += np.pi/2
+        paired[0, 1] = bank(altered)
+        bounds = paired_clocks.excursion(paired, shots, .0001)
+        self.assertLessEqual(bounds[0], np.pi/2)
+        self.assertGreaterEqual(bounds[1], np.pi/2)
+        self.assertGreater(bounds[0], 1.55)
+        self.assertEqual(paired_clocks.excursion(paired[:, :, [0, 3, 1, 2]], shots, .0001), bounds)
+
+    def test_paired_hand_receipt_and_source_independent_controls(self):
+        records = paired_clocks.result()
+        self.assertTrue(clocks.matches(clocks.HERE/"paired-clocks.json", records))
+        self.assertEqual(records["source_stations_resolving_a_change"],
+                         {"exchange": 0, "positive": 38, "negative": 38, "scalar": 0})
+
     def test_all_remote_product_energies_under_actual_two_tag_swaps(self):
         aperture = load(RECEIPT)
         frames = aperture["frames"]

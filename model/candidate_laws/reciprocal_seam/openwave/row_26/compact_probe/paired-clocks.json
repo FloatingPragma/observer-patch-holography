@@ -1,0 +1,962 @@
+{
+  "appointments_per_preparation": 65,
+  "simultaneous_coverage": 0.99,
+  "source_stations_resolving_a_change": {
+    "exchange": 0,
+    "positive": 38,
+    "negative": 38,
+    "scalar": 0
+  },
+  "readings": [
+    {
+      "source": 67108866,
+      "clock_stations": [
+        67108867,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.6047338
+        ],
+        "positive": [
+          2.50696267,
+          3.14159266
+        ],
+        "negative": [
+          2.50353211,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60996464
+        ]
+      }
+    },
+    {
+      "source": 67108867,
+      "clock_stations": [
+        67108866,
+        134217785
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61094219
+        ],
+        "positive": [
+          2.51462351,
+          3.14159266
+        ],
+        "negative": [
+          2.47773801,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.6109841
+        ]
+      }
+    },
+    {
+      "source": 67108869,
+      "clock_stations": [
+        67108877,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61287313
+        ],
+        "positive": [
+          2.52582922,
+          3.14159266
+        ],
+        "negative": [
+          2.54303965,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60875625
+        ]
+      }
+    },
+    {
+      "source": 67108871,
+      "clock_stations": [
+        67108876,
+        134217785
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60960459
+        ],
+        "positive": [
+          2.5221908,
+          3.14159266
+        ],
+        "negative": [
+          2.52759989,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61118024
+        ]
+      }
+    },
+    {
+      "source": 67108872,
+      "clock_stations": [
+        67108875,
+        67108871
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60877885
+        ],
+        "positive": [
+          2.4804006,
+          3.14159266
+        ],
+        "negative": [
+          2.49514032,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60290915
+        ]
+      }
+    },
+    {
+      "source": 67108873,
+      "clock_stations": [
+        67108875,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60951583
+        ],
+        "positive": [
+          2.53850363,
+          3.14159266
+        ],
+        "negative": [
+          2.53683276,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.62123122
+        ]
+      }
+    },
+    {
+      "source": 67108874,
+      "clock_stations": [
+        67108877,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60803777
+        ],
+        "positive": [
+          2.53661104,
+          3.14159266
+        ],
+        "negative": [
+          2.53876585,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60975496
+        ]
+      }
+    },
+    {
+      "source": 67108875,
+      "clock_stations": [
+        67108872,
+        67108871
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61147123
+        ],
+        "positive": [
+          2.49442595,
+          3.14159266
+        ],
+        "negative": [
+          2.51080309,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60724219
+        ]
+      }
+    },
+    {
+      "source": 67108876,
+      "clock_stations": [
+        67108879,
+        134217785
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61065418
+        ],
+        "positive": [
+          2.53011759,
+          3.14159266
+        ],
+        "negative": [
+          2.53976521,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61079629
+        ]
+      }
+    },
+    {
+      "source": 67108877,
+      "clock_stations": [
+        67108869,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61110221
+        ],
+        "positive": [
+          2.54854299,
+          3.14159266
+        ],
+        "negative": [
+          2.54119149,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60842965
+        ]
+      }
+    },
+    {
+      "source": 67108878,
+      "clock_stations": [
+        67108873,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61023498
+        ],
+        "positive": [
+          2.53811042,
+          3.14159266
+        ],
+        "negative": [
+          2.55770811,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61797275
+        ]
+      }
+    },
+    {
+      "source": 67108879,
+      "clock_stations": [
+        67108876,
+        134217785
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60188475
+        ],
+        "positive": [
+          2.54048104,
+          3.14159266
+        ],
+        "negative": [
+          2.53252114,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61066482
+        ]
+      }
+    },
+    {
+      "source": 67108912,
+      "clock_stations": [
+        67108915,
+        134217785
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61101087
+        ],
+        "positive": [
+          2.47623187,
+          3.14159266
+        ],
+        "negative": [
+          2.48708821,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.6019895
+        ]
+      }
+    },
+    {
+      "source": 67108913,
+      "clock_stations": [
+        67108915,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61451599
+        ],
+        "positive": [
+          2.50772017,
+          3.14159266
+        ],
+        "negative": [
+          2.49735169,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61346313
+        ]
+      }
+    },
+    {
+      "source": 67108914,
+      "clock_stations": [
+        67108869,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.6085768
+        ],
+        "positive": [
+          2.52215458,
+          3.14159266
+        ],
+        "negative": [
+          2.5074897,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60839011
+        ]
+      }
+    },
+    {
+      "source": 67108915,
+      "clock_stations": [
+        67108912,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60385752
+        ],
+        "positive": [
+          2.51637275,
+          3.14159266
+        ],
+        "negative": [
+          2.50453568,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60589063
+        ]
+      }
+    },
+    {
+      "source": 67108920,
+      "clock_stations": [
+        67108872,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.6046017
+        ],
+        "positive": [
+          2.50851686,
+          3.14159266
+        ],
+        "negative": [
+          2.50575006,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.6027051
+        ]
+      }
+    },
+    {
+      "source": 67108921,
+      "clock_stations": [
+        67108874,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.6062971
+        ],
+        "positive": [
+          2.5540319,
+          3.14159266
+        ],
+        "negative": [
+          2.54519143,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60538007
+        ]
+      }
+    },
+    {
+      "source": 67108923,
+      "clock_stations": [
+        67108920,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61720101
+        ],
+        "positive": [
+          2.52124819,
+          3.14159266
+        ],
+        "negative": [
+          2.52923459,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60831448
+        ]
+      }
+    },
+    {
+      "source": 67108926,
+      "clock_stations": [
+        67108914,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61290585
+        ],
+        "positive": [
+          2.49777879,
+          3.14159266
+        ],
+        "negative": [
+          2.48971127,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60797975
+        ]
+      }
+    },
+    {
+      "source": 67108927,
+      "clock_stations": [
+        67108926,
+        134217738
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60586727
+        ],
+        "positive": [
+          2.52879342,
+          3.14159266
+        ],
+        "negative": [
+          2.50591526,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60808117
+        ]
+      }
+    },
+    {
+      "source": 134217729,
+      "clock_stations": [
+        67108866,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61260203
+        ],
+        "positive": [
+          2.51297672,
+          3.14159266
+        ],
+        "negative": [
+          2.49783265,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60547307
+        ]
+      }
+    },
+    {
+      "source": 134217731,
+      "clock_stations": [
+        134217729,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60782267
+        ],
+        "positive": [
+          2.53794634,
+          3.14159266
+        ],
+        "negative": [
+          2.5490217,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60699689
+        ]
+      }
+    },
+    {
+      "source": 134217732,
+      "clock_stations": [
+        67108872,
+        67108871
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60943781
+        ],
+        "positive": [
+          2.49698034,
+          3.14159266
+        ],
+        "negative": [
+          2.5243537,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61134778
+        ]
+      }
+    },
+    {
+      "source": 134217733,
+      "clock_stations": [
+        134217735,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60949122
+        ],
+        "positive": [
+          2.54578834,
+          3.14159266
+        ],
+        "negative": [
+          2.52948804,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61158117
+        ]
+      }
+    },
+    {
+      "source": 134217734,
+      "clock_stations": [
+        67108873,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61115643
+        ],
+        "positive": [
+          2.53882297,
+          3.14159266
+        ],
+        "negative": [
+          2.53009131,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.6090164
+        ]
+      }
+    },
+    {
+      "source": 134217735,
+      "clock_stations": [
+        134217732,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60412431
+        ],
+        "positive": [
+          2.53639589,
+          3.14159266
+        ],
+        "negative": [
+          2.53863686,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60664651
+        ]
+      }
+    },
+    {
+      "source": 134217738,
+      "clock_stations": [
+        134217739,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61513049
+        ],
+        "positive": [
+          2.51577381,
+          3.14159266
+        ],
+        "negative": [
+          2.51648831,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60014478
+        ]
+      }
+    },
+    {
+      "source": 134217739,
+      "clock_stations": [
+        134217738,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.6106003
+        ],
+        "positive": [
+          2.48714402,
+          3.14159266
+        ],
+        "negative": [
+          2.49202177,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61147355
+        ]
+      }
+    },
+    {
+      "source": 134217740,
+      "clock_stations": [
+        134217729,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60134797
+        ],
+        "positive": [
+          2.5384366,
+          3.14159266
+        ],
+        "negative": [
+          2.52467312,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61219276
+        ]
+      }
+    },
+    {
+      "source": 134217741,
+      "clock_stations": [
+        134217743,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60379661
+        ],
+        "positive": [
+          2.52843345,
+          3.14159266
+        ],
+        "negative": [
+          2.50542695,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61242485
+        ]
+      }
+    },
+    {
+      "source": 134217742,
+      "clock_stations": [
+        134217743,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60469267
+        ],
+        "positive": [
+          2.52077263,
+          3.14159266
+        ],
+        "negative": [
+          2.51046513,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60901828
+        ]
+      }
+    },
+    {
+      "source": 134217743,
+      "clock_stations": [
+        134217740,
+        67108913
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61452429
+        ],
+        "positive": [
+          2.53793199,
+          3.14159266
+        ],
+        "negative": [
+          2.54779482,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61525853
+        ]
+      }
+    },
+    {
+      "source": 134217776,
+      "clock_stations": [
+        134217732,
+        67108871
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.61317783
+        ],
+        "positive": [
+          2.526159,
+          3.14159266
+        ],
+        "negative": [
+          2.5488829,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61879841
+        ]
+      }
+    },
+    {
+      "source": 134217778,
+      "clock_stations": [
+        134217733,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60202011
+        ],
+        "positive": [
+          2.51951577,
+          3.14159266
+        ],
+        "negative": [
+          2.51387592,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60942236
+        ]
+      }
+    },
+    {
+      "source": 134217779,
+      "clock_stations": [
+        134217776,
+        67108871
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60682428
+        ],
+        "positive": [
+          2.54326385,
+          3.14159266
+        ],
+        "negative": [
+          2.54587578,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60541233
+        ]
+      }
+    },
+    {
+      "source": 134217785,
+      "clock_stations": [
+        134217790,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.6129334
+        ],
+        "positive": [
+          2.49339949,
+          3.14159266
+        ],
+        "negative": [
+          2.49879976,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.61069419
+        ]
+      }
+    },
+    {
+      "source": 134217790,
+      "clock_stations": [
+        134217778,
+        67108912
+      ],
+      "max_relative_change_rad": {
+        "exchange": [
+          0.0,
+          0.60894675
+        ],
+        "positive": [
+          2.51451892,
+          3.14159266
+        ],
+        "negative": [
+          2.50675312,
+          3.14159266
+        ],
+        "scalar": [
+          0.0,
+          0.60842937
+        ]
+      }
+    }
+  ]
+}

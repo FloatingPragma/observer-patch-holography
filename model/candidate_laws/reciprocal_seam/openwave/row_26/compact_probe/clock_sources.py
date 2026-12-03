@@ -26,8 +26,8 @@ def require(ok, message):
         raise ValueError(message)
 
 
-def phase_rate(counts, shots, epsilon, dt, max_rate):
-    """Bound a common clock frequency and arbitrary initial phase using every exposure."""
+def clock_phases(counts, shots, epsilon):
+    """Read the wrapped clock hand and its angular uncertainty at each appointment."""
     counts = np.asarray(counts)
     require(counts.ndim == 2 and counts.shape[1] == 5 and len(counts) >= 2
             and counts.dtype.kind in "ui" and np.all(counts >= 0) and np.all(counts <= shots),
@@ -39,12 +39,17 @@ def phase_rate(counts, shots, epsilon, dt, max_rate):
     phasor = (p[:, 0]-p[:, 1]) + 1j*(p[:, 2]-p[:, 3])
     disk = 2*np.sqrt(2)*epsilon
     require(np.all(abs(phasor) > disk), "Clock visibility unresolved")
-    angle = np.arcsin(disk/abs(phasor))
+    return np.angle(phasor), np.arcsin(disk/abs(phasor))
+
+
+def phase_rate(counts, shots, epsilon, dt, max_rate):
+    """Bound a common clock frequency and arbitrary initial phase using every exposure."""
+    wrapped, angle = clock_phases(counts, shots, epsilon)
     require(max_rate*dt + 2*max(angle) < np.pi, "Clock winding unresolved")
-    phase = np.unwrap(np.angle(phasor))
+    phase = np.unwrap(wrapped)
     # At any allowed slope every exposure gives an interval for the intercept.
     # Their intersection exists exactly when every pair intersects.
-    i, j = np.triu_indices(len(p), k=1)
+    i, j = np.triu_indices(len(phase), k=1)
     elapsed = (j-i)*dt
     change, allowance = phase[j]-phase[i], angle[i]+angle[j]
     lo = max(-max_rate, np.max((change-allowance)/elapsed))

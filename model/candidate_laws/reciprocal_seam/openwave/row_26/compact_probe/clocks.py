@@ -94,14 +94,20 @@ def read(aperture, arrays):
             "by_source":records}
 
 
-def verify(reacquire=False):
-    require(sha256(RECEIPT.read_bytes().replace(b"\r\n",b"\n")).hexdigest() == APERTURE_DIGEST,
-            "Clock aperture differs from the native deposit")
-    aperture = load(RECEIPT)
+def count_deposit():
+    """Load the registered appointment labels and detector counts."""
     with np.load(COUNTS, allow_pickle=False) as archive:
         arrays = {name:archive[name] for name in archive.files}
     require(arrays.keys() == DIGESTS.keys() and all(sha256(arrays[name].tobytes()).hexdigest() == digest
             for name,digest in DIGESTS.items()), "Different clock count deposit")
+    return arrays
+
+
+def verify(reacquire=False):
+    require(sha256(RECEIPT.read_bytes().replace(b"\r\n",b"\n")).hexdigest() == APERTURE_DIGEST,
+            "Clock aperture differs from the native deposit")
+    aperture = load(RECEIPT)
+    arrays = count_deposit()
     if reacquire:
         actual = acquire(aperture)
         require(all(np.array_equal(arrays[k], actual[k]) for k in arrays), "Fresh clock counts differ")

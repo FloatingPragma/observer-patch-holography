@@ -2,6 +2,14 @@
 
 At 38 Level 13 stations an observer can switch between two compact preparations with the same weak charge and a measured exchange-energy difference. For each station, two other observers read a clock transition under each source preparation. Their four frequency measurements test whether the normalized rate responds to the source-energy switch. Under homogeneous exchange the common inverse-hop gain lies in **[−0.007788, 0.007900]** in the declared exchange units (rounded outward). Opposite imposed gains of +⅛ and −⅛ give intervals **[0.113468, 0.137332]** and **[−0.137185, −0.113342]**. All three intervals include the value used by the corresponding generator. [Individual source comparisons and joint intervals](clocks.json)
 
+## What can the two observers compare directly?
+
+At each of 65 matched appointments, each clock station counts clicks and misses at its interior port on separate copies, using five settings for each source preparation. Subtracting the click frequencies for opposite preparation phases gives two quadratures and hence the direction of the clock hand. The fifth setting checks the dephased baseline. Each observer compares the hand angle under the high and low source preparations. The two observers subtract their comparisons, then subtract the result at the opening appointment to cancel constant detector phase offsets. The recorded quantity is the largest absolute change of this relative angle on the circle, in radians. Station names pair the records. The reader needs neither the duration between appointments nor the number of hops between stations. The supplied preparation protocol matches the appointments across replicas.
+
+Under homogeneous exchange, **0 of 38** source stations resolve a relative hand change. The largest upper bound across stations is **0.618 radians**, rounded outward. With each signed source-energy coupling, **38 of 38** resolve a change and every lower bound exceeds **2.47 radians**. The symmetric scalar control gives **0 of 38**, although it changes the individual clock rates with distance. This readout measures a magnitude modulo one turn. The rate fit uses additional timing information to distinguish signs. [Paired detector reader](paired_clocks.py) · [Intervals for each station](paired-clocks.json)
+
+The intervals have simultaneous 99% coverage for this comparison under the independent-copy model. At each appointment the reader sums the four angular uncertainties from the two stations and two source preparations, then adds the corresponding uncertainties from the opening appointment. The triangle inequality on the circle bounds the change even when a hand crosses the phase cut. The count bounds cover all clock channels and appointments before taking the maximum. Equal shifts of both hands cancel, and a whole turn between observations gives the same hand direction. [Irregular appointments and single-station phase-change control](test_clocks.py)
+
 ## Preparing and reading the source and clock
 
 Bernhard's Level 13 aperture supplies 124 named stations and 171 pairs of facing ports. Both native endpoints enrolled on 145 of those links. All 38 stations whose three mouths have pairwise separations 1, 2 and 3 supply the source in turn. Within this aperture the nearest reachable *other* clock is one or two enrolled hops away, and the farthest is nine to sixteen. Ties use the smaller station address. Every one of the 124 native mouth triples and both ends of all 171 gateways are checked against five material archive shards. [Aperture and reconstruction](clock_sources.py) · [Addresses and archived calibration intervals](clock-aperture.json)
@@ -34,5 +42,6 @@ The offline replay regenerates the source-switch counts. To reconstruct the orig
 ~~~sh
 pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe
 python -B -O -W error -m "$pkg.clocks" --reacquire --verify
+python -B -O -W error -m "$pkg.paired_clocks" --verify
 python -B -O -W error -m "$pkg.clock_sources" --collider /path/to/large-defect-collider --shards /path/to/level13-shards --verify
 ~~~
