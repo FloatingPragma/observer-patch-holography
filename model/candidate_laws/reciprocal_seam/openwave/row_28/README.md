@@ -8,6 +8,8 @@ With \(P_\star=1.6309682414\), level 202 gives \(\Lambda=1.0708228\times10^{-52}
 
 **Level 202 is held fixed.** Smaller spheres test the readout and same-law transfer, not the choice of level.
 
+Two signed pulses on the rank-49 aperture let separate material clocks time a tagged duration and three field frequencies. The measured stationary transfer gives a duration-to-frequency ratio consistent with one on three source and receiver pairings. A separately routed microscopic field changes the absolute frequencies and reproduces the clock ratio. These records test the clock interpretation entering the expansion comparison. [Native clock and field test](layer2_predictions/same_flight/README.md) · [Held astronomical clock comparisons](layer2_predictions/same_flight/SKY_TEST.md)
+
 The [three-level frontier replay](THREE_LEVEL_FRONTIER.md) tests a boundary count at Levels 8, 10 and 13. The first two windows imitate a static de Sitter waist on each level, but all three held third windows miss. The checked native hands time separate local bookings. The count and the appointments do not calibrate a proper horizon readout.
 
 A [one-gate experiment on Levels 8 and 10](GATED_TAG.md) separates missed reports from a physical horizon: opening one unused reciprocal contact delivers the absent tag at the predicted appointments. The [ruler-free BAO check](BAO_OBSERVER_CHECK.md) separately shows why changing only the vacuum amplitude in the standard distance conversion cannot distinguish the OPH mechanism.

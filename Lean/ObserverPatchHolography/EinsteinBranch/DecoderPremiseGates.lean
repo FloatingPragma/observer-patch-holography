@@ -127,7 +127,7 @@ theorem joint_agreement_weights_differ :
 /-- A common area-volume calibration for completion weights cannot
 assign different completion counts to records with the same geometric
 readings. Applying this to an actual proper boundary requires a proof
-identifying the complete edge algebra, not just a chosen subset. -/
+identifying the measured algebra as the complete edge algebra. -/
 theorem equal_geometry_calibration_requires_equal_fibres
     (p q areaP areaQ volumeP volumeQ eta bias vCoeff : ℝ)
     (hp : 0 < p) (hq : 0 < q) (ha : areaP = areaQ) (hv : volumeP = volumeQ)
