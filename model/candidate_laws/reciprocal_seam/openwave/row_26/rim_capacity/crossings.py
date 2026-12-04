@@ -12,6 +12,7 @@ from scipy.integrate import quad
 from scipy.optimize import brentq
 
 from ...row_19.late_collar_readout import HOME
+from .receipt_verification import verify_receipt
 from .acquire import (
     ARCHIVE,
     MANIFESTS,
@@ -25,6 +26,24 @@ from .acquire import (
 )
 
 HERE = Path(__file__).resolve().parent
+
+# These are quadrature, root-finding and geometric readouts. Booked displacements,
+# curvature, axes, archive records and exact exit probabilities compare exactly.
+MEASURED_FIELDS = {
+    "reference_controls[].volume",
+    "reference_controls[].exit_fractions[]",
+    "reference_controls[].crossing_area",
+    "reference_controls[].independent_area",
+    "equal_volume_round_balls[].proper_radius",
+    "equal_volume_round_balls[].independent_area",
+    "equal_volume_round_balls[].crossing_area",
+    "equal_volume_round_balls[].short_displacements[].exit_fraction",
+    "equal_volume_round_balls[].short_displacements[].estimated_area",
+}
+
+
+def verify(result, path=HERE / "crossings.json"):
+    verify_receipt(path, result, MEASURED_FIELDS, abs_tol=1e-14)
 
 
 def geometric_control(a, c):
@@ -272,13 +291,11 @@ if __name__ == "__main__":
     cli.add_argument("--archive", type=Path, default=ARCHIVE)
     cli.add_argument("--verify", action="store_true")
     args = cli.parse_args()
-    result = json.dumps(measure(args.archive), indent=2) + "\n"
+    result = measure(args.archive)
     if args.verify:
-        require(
-            result == (HERE / "crossings.json").read_text(), "Crossing evidence changed"
-        )
+        verify(result)
         print(
             "Verified both Level 202 cuts, named endpoints, observer 0 custody and equal-volume surface controls."
         )
     else:
-        print(result, end="")
+        print(json.dumps(result, indent=2))
