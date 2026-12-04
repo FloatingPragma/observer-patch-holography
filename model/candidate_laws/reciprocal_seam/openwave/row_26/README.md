@@ -2,6 +2,8 @@
 
 The [Newton/GEM audit](NEWTON_GEM_AUDIT.md) traces the available source, range and clock comparisons through the finite Einstein bound and identifies the inputs needed for the attractive inverse-square conclusion and the coupling.
 
+Two births that passed a common earlier owner supply a repair-selected reference for the entropy test. Their facing electric heads have predicted covariance $+e^2/44$ on the ordinary input ensemble. Observer 0's additional opening record changes the reference in all three Level 202 examples. Counting resolved opening records and weighting the preparation slots give different stationarity tests. [Shared-guard experiment and gravity interpretation](causal_stationarity/guard_reference/README.md)
+
 A Level 202 loop now supplies a reversible, signed source-work control with a held two-current prediction. The consistency test keeps that ordinary budget separate from the independent proper-volume and rim measurements needed for the fixed-volume entropy premise. [One common-region setup](CONSISTENCY_SETUP.md)
 
 The [native reference test](causal_stationarity/SELECTED_REFERENCE.md) reproduces four accepted completions per joint word on the archived two-birth overlap. Native repair leaves a biased word mixture unchanged. Two independent native coins in a commissioned exchange give a positive fair-reference control. This is upstream of the ordinary field controls.
