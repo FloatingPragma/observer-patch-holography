@@ -1,0 +1,4416 @@
+{
+  "calibration": {
+    "stock_labels_with_load_one_and_minus_unit": [
+      5
+    ],
+    "full_swap_field_basis": [
+      [
+        5,
+        4,
+        0
+      ],
+      [
+        4,
+        5,
+        3
+      ]
+    ],
+    "half_swap_charge_odds": [
+      "1/2",
+      "1/2"
+    ],
+    "return_after_half_swap_intact_unread": [
+      "1",
+      "1/2"
+    ]
+  },
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "inner_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "halo_sha256": "ce0d31c8f67577f74d7dadfe7180983676201466ad2c3433eeae716010045f31",
+  "receiver": 1557806886,
+  "reached": 1044,
+  "seal_version": 33,
+  "matched_equal_load_gateways": 753,
+  "births": 37,
+  "heralds_per_preparation": 74,
+  "nearby_references": {
+    "rigid_moved": 11,
+    "best_one_owner_counts": {
+      "1": 63,
+      "1/2": 10,
+      "1/4": 1
+    },
+    "support_size_counts": {
+      "1": 63,
+      "2": 5,
+      "3": 3,
+      "4": 2,
+      "5": 1
+    },
+    "rows": [
+      {
+        "source": [
+          1557803337,
+          1557806214
+        ],
+        "source_rank": 2,
+        "herald": 1557806214,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557803336,
+          1557803339,
+          1557803342
+        ],
+        "native_and_unread_quiet": 1557806214,
+        "rigid_exchange": 1557806214,
+        "half_exchange": [
+          [
+            1557806214,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803337,
+          1557806214
+        ],
+        "source_rank": 2,
+        "herald": 1557803337,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557803336,
+          1557803339,
+          1557803342
+        ],
+        "native_and_unread_quiet": 1557803337,
+        "rigid_exchange": 1557803337,
+        "half_exchange": [
+          [
+            1557803337,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803361,
+          1557803363
+        ],
+        "source_rank": 42,
+        "herald": 1557803363,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557803360,
+          1557803372,
+          1557806226
+        ],
+        "native_and_unread_quiet": 1557803363,
+        "rigid_exchange": 1557803363,
+        "half_exchange": [
+          [
+            1557803363,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803361,
+          1557803363
+        ],
+        "source_rank": 42,
+        "herald": 1557803361,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557803360,
+          1557803372,
+          1557806226
+        ],
+        "native_and_unread_quiet": 1557803361,
+        "rigid_exchange": 1557803361,
+        "half_exchange": [
+          [
+            1557803361,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803364,
+          1557803367
+        ],
+        "source_rank": 23,
+        "herald": 1557803367,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557803365,
+          1557803366,
+          1557803384
+        ],
+        "native_and_unread_quiet": 1557803367,
+        "rigid_exchange": 1557803367,
+        "half_exchange": [
+          [
+            1557803367,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803364,
+          1557803367
+        ],
+        "source_rank": 23,
+        "herald": 1557803364,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557803365,
+          1557803366,
+          1557803384
+        ],
+        "native_and_unread_quiet": 1557803364,
+        "rigid_exchange": 1557803364,
+        "half_exchange": [
+          [
+            1557803364,
+            "1",
+            24
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804353,
+          1557804355
+        ],
+        "source_rank": 39,
+        "herald": 1557804355,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804352,
+          1557804364,
+          1557804866
+        ],
+        "native_and_unread_quiet": 1557804355,
+        "rigid_exchange": 1557804355,
+        "half_exchange": [
+          [
+            1557804355,
+            "1",
+            13
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804353,
+          1557804355
+        ],
+        "source_rank": 39,
+        "herald": 1557804353,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804352,
+          1557804364,
+          1557804866
+        ],
+        "native_and_unread_quiet": 1557804353,
+        "rigid_exchange": 1557804353,
+        "half_exchange": [
+          [
+            1557804353,
+            "1",
+            14
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804358,
+          1557804364
+        ],
+        "source_rank": 10,
+        "herald": 1557804364,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804353,
+          1557804355,
+          1557804367
+        ],
+        "native_and_unread_quiet": 1557804364,
+        "rigid_exchange": 1557804364,
+        "half_exchange": [
+          [
+            1557804364,
+            "1",
+            15
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804358,
+          1557804364
+        ],
+        "source_rank": 10,
+        "herald": 1557804358,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804353,
+          1557804355,
+          1557804367
+        ],
+        "native_and_unread_quiet": 1557804358,
+        "rigid_exchange": 1557804358,
+        "half_exchange": [
+          [
+            1557804358,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804376,
+          1557804900
+        ],
+        "source_rank": 31,
+        "herald": 1557804900,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804377,
+          1557804379,
+          1557804400
+        ],
+        "native_and_unread_quiet": 1557804900,
+        "rigid_exchange": 1557804900,
+        "half_exchange": [
+          [
+            1557804900,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804376,
+          1557804900
+        ],
+        "source_rank": 31,
+        "herald": 1557804376,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804377,
+          1557804379,
+          1557804400
+        ],
+        "native_and_unread_quiet": 1557804376,
+        "rigid_exchange": 1557804376,
+        "half_exchange": [
+          [
+            1557804376,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804710,
+          1557804711
+        ],
+        "source_rank": 11,
+        "herald": 1557804711,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804708,
+          1557804716,
+          1557804889
+        ],
+        "native_and_unread_quiet": 1557804711,
+        "rigid_exchange": 1557804711,
+        "half_exchange": [
+          [
+            1557804711,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804710,
+          1557804711
+        ],
+        "source_rank": 11,
+        "herald": 1557804710,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804708,
+          1557804716,
+          1557804889
+        ],
+        "native_and_unread_quiet": 1557804710,
+        "rigid_exchange": 1557804710,
+        "half_exchange": [
+          [
+            1557804710,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804713,
+          1557804715
+        ],
+        "source_rank": 38,
+        "herald": 1557804715,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804712,
+          1557804714,
+          1557804724
+        ],
+        "native_and_unread_quiet": 1557804715,
+        "rigid_exchange": 1557804715,
+        "half_exchange": [
+          [
+            1557804715,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804713,
+          1557804715
+        ],
+        "source_rank": 38,
+        "herald": 1557804713,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804712,
+          1557804714,
+          1557804724
+        ],
+        "native_and_unread_quiet": 1557804713,
+        "rigid_exchange": 1557804713,
+        "half_exchange": [
+          [
+            1557804713,
+            "1",
+            24
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804722,
+          1557804723
+        ],
+        "source_rank": 30,
+        "herald": 1557804723,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804677,
+          1557804679,
+          1557804734
+        ],
+        "native_and_unread_quiet": 1557804723,
+        "rigid_exchange": 1557804723,
+        "half_exchange": [
+          [
+            1557804723,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804722,
+          1557804723
+        ],
+        "source_rank": 30,
+        "herald": 1557804722,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804677,
+          1557804679,
+          1557804734
+        ],
+        "native_and_unread_quiet": 1557804722,
+        "rigid_exchange": 1557804722,
+        "half_exchange": [
+          [
+            1557804722,
+            "1",
+            17
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804724,
+          1557804727
+        ],
+        "source_rank": 17,
+        "herald": 1557804727,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804692,
+          1557804725,
+          1557804726
+        ],
+        "native_and_unread_quiet": 1557804727,
+        "rigid_exchange": 1557804727,
+        "half_exchange": [
+          [
+            1557804727,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804724,
+          1557804727
+        ],
+        "source_rank": 17,
+        "herald": 1557804724,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804692,
+          1557804725,
+          1557804726
+        ],
+        "native_and_unread_quiet": 1557804724,
+        "rigid_exchange": 1557804715,
+        "half_exchange": [
+          [
+            1557804712,
+            "1/4",
+            22
+          ],
+          [
+            1557804715,
+            "1/4",
+            23
+          ],
+          [
+            1557804724,
+            "1/2",
+            21
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804774,
+          1557804775
+        ],
+        "source_rank": 19,
+        "herald": 1557804775,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804585,
+          1557804590,
+          1557804780
+        ],
+        "native_and_unread_quiet": 1557804775,
+        "rigid_exchange": 1557804772,
+        "half_exchange": [
+          [
+            1557804772,
+            "1/2",
+            25
+          ],
+          [
+            1557804775,
+            "1/2",
+            24
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804774,
+          1557804775
+        ],
+        "source_rank": 19,
+        "herald": 1557804774,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804585,
+          1557804590,
+          1557804780
+        ],
+        "native_and_unread_quiet": 1557804774,
+        "rigid_exchange": 1557804774,
+        "half_exchange": [
+          [
+            1557804774,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804777,
+          1557804782
+        ],
+        "source_rank": 22,
+        "herald": 1557804782,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804689,
+          1557804770,
+          1557804783
+        ],
+        "native_and_unread_quiet": 1557804782,
+        "rigid_exchange": 1557804782,
+        "half_exchange": [
+          [
+            1557804782,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804777,
+          1557804782
+        ],
+        "source_rank": 22,
+        "herald": 1557804777,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804689,
+          1557804770,
+          1557804783
+        ],
+        "native_and_unread_quiet": 1557804777,
+        "rigid_exchange": 1557804776,
+        "half_exchange": [
+          [
+            1557804776,
+            "1/4",
+            21
+          ],
+          [
+            1557804777,
+            "1/2",
+            21
+          ],
+          [
+            1557804779,
+            "1/4",
+            22
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804865,
+          1557804876
+        ],
+        "source_rank": 5,
+        "herald": 1557804876,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804674,
+          1557804870,
+          1557804879
+        ],
+        "native_and_unread_quiet": 1557804876,
+        "rigid_exchange": 1557804876,
+        "half_exchange": [
+          [
+            1557804876,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804865,
+          1557804876
+        ],
+        "source_rank": 5,
+        "herald": 1557804865,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804674,
+          1557804870,
+          1557804879
+        ],
+        "native_and_unread_quiet": 1557804865,
+        "rigid_exchange": 1557804867,
+        "half_exchange": [
+          [
+            1557804865,
+            "1/2",
+            15
+          ],
+          [
+            1557804867,
+            "1/2",
+            14
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804866,
+          1557804867
+        ],
+        "source_rank": 18,
+        "herald": 1557804867,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804352,
+          1557804864,
+          1557804865
+        ],
+        "native_and_unread_quiet": 1557804867,
+        "rigid_exchange": 1557804867,
+        "half_exchange": [
+          [
+            1557804867,
+            "1",
+            14
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804866,
+          1557804867
+        ],
+        "source_rank": 18,
+        "herald": 1557804866,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804352,
+          1557804864,
+          1557804865
+        ],
+        "native_and_unread_quiet": 1557804866,
+        "rigid_exchange": 1557804873,
+        "half_exchange": [
+          [
+            1557804866,
+            "1/2",
+            15
+          ],
+          [
+            1557804873,
+            "1/4",
+            17
+          ],
+          [
+            1557804878,
+            "1/8",
+            16
+          ],
+          [
+            1557804879,
+            "1/8",
+            17
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806105,
+          1557806110
+        ],
+        "source_rank": 33,
+        "herald": 1557806110,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804582,
+          1557806107,
+          1557806111
+        ],
+        "native_and_unread_quiet": 1557806110,
+        "rigid_exchange": 1557806110,
+        "half_exchange": [
+          [
+            1557806110,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806105,
+          1557806110
+        ],
+        "source_rank": 33,
+        "herald": 1557806105,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557804582,
+          1557806107,
+          1557806111
+        ],
+        "native_and_unread_quiet": 1557806105,
+        "rigid_exchange": 1557806105,
+        "half_exchange": [
+          [
+            1557806105,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806122,
+          1557806123
+        ],
+        "source_rank": 27,
+        "herald": 1557806123,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806120,
+          1557806125,
+          1557806133
+        ],
+        "native_and_unread_quiet": 1557806123,
+        "rigid_exchange": 1557806123,
+        "half_exchange": [
+          [
+            1557806123,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806122,
+          1557806123
+        ],
+        "source_rank": 27,
+        "herald": 1557806122,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806120,
+          1557806125,
+          1557806133
+        ],
+        "native_and_unread_quiet": 1557806122,
+        "rigid_exchange": 1557806122,
+        "half_exchange": [
+          [
+            1557806122,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806150,
+          1557806151
+        ],
+        "source_rank": 49,
+        "herald": 1557806151,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806148,
+          1557806149,
+          1557806192
+        ],
+        "native_and_unread_quiet": 1557806151,
+        "rigid_exchange": 1557806151,
+        "half_exchange": [
+          [
+            1557806151,
+            "1",
+            6
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806150,
+          1557806151
+        ],
+        "source_rank": 49,
+        "herald": 1557806150,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806148,
+          1557806149,
+          1557806192
+        ],
+        "native_and_unread_quiet": 1557806150,
+        "rigid_exchange": 1557806150,
+        "half_exchange": [
+          [
+            1557806150,
+            "1",
+            7
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806220,
+          1557806223
+        ],
+        "source_rank": 33,
+        "herald": 1557806223,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806209,
+          1557806213,
+          1557806221
+        ],
+        "native_and_unread_quiet": 1557806223,
+        "rigid_exchange": 1557806223,
+        "half_exchange": [
+          [
+            1557806223,
+            "1",
+            19
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806220,
+          1557806223
+        ],
+        "source_rank": 33,
+        "herald": 1557806220,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806209,
+          1557806213,
+          1557806221
+        ],
+        "native_and_unread_quiet": 1557806220,
+        "rigid_exchange": 1557806220,
+        "half_exchange": [
+          [
+            1557806220,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806228,
+          1557806231
+        ],
+        "source_rank": 1,
+        "herald": 1557806231,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806229,
+          1557806230,
+          1557806260
+        ],
+        "native_and_unread_quiet": 1557806231,
+        "rigid_exchange": 1557806231,
+        "half_exchange": [
+          [
+            1557806231,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806228,
+          1557806231
+        ],
+        "source_rank": 1,
+        "herald": 1557806228,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806229,
+          1557806230,
+          1557806260
+        ],
+        "native_and_unread_quiet": 1557806228,
+        "rigid_exchange": 1557806228,
+        "half_exchange": [
+          [
+            1557806228,
+            "1",
+            15
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806249,
+          1557806294
+        ],
+        "source_rank": 20,
+        "herald": 1557806294,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806251,
+          1557806295,
+          1557806300
+        ],
+        "native_and_unread_quiet": 1557806294,
+        "rigid_exchange": 1557806294,
+        "half_exchange": [
+          [
+            1557806294,
+            "1",
+            12
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806249,
+          1557806294
+        ],
+        "source_rank": 20,
+        "herald": 1557806249,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806251,
+          1557806295,
+          1557806300
+        ],
+        "native_and_unread_quiet": 1557806249,
+        "rigid_exchange": 1557806254,
+        "half_exchange": [
+          [
+            1557806249,
+            "1/2",
+            13
+          ],
+          [
+            1557806254,
+            "1/2",
+            12
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806257,
+          1557806259
+        ],
+        "source_rank": 6,
+        "herald": 1557806259,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806232,
+          1557806256,
+          1557806258
+        ],
+        "native_and_unread_quiet": 1557806259,
+        "rigid_exchange": 1557806259,
+        "half_exchange": [
+          [
+            1557806259,
+            "1",
+            19
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806257,
+          1557806259
+        ],
+        "source_rank": 6,
+        "herald": 1557806257,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806232,
+          1557806256,
+          1557806258
+        ],
+        "native_and_unread_quiet": 1557806257,
+        "rigid_exchange": 1557806234,
+        "half_exchange": [
+          [
+            1557806234,
+            "1/2",
+            19
+          ],
+          [
+            1557806257,
+            "1/2",
+            18
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806298,
+          1557806299
+        ],
+        "source_rank": 6,
+        "herald": 1557806299,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806296,
+          1557806301,
+          1557806321
+        ],
+        "native_and_unread_quiet": 1557806299,
+        "rigid_exchange": 1557806299,
+        "half_exchange": [
+          [
+            1557806299,
+            "1",
+            9
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806298,
+          1557806299
+        ],
+        "source_rank": 6,
+        "herald": 1557806298,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806296,
+          1557806301,
+          1557806321
+        ],
+        "native_and_unread_quiet": 1557806298,
+        "rigid_exchange": 1557806298,
+        "half_exchange": [
+          [
+            1557806298,
+            "1",
+            10
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806313,
+          1557806318
+        ],
+        "source_rank": 16,
+        "herald": 1557806318,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806225,
+          1557806306,
+          1557806319
+        ],
+        "native_and_unread_quiet": 1557806318,
+        "rigid_exchange": 1557806318,
+        "half_exchange": [
+          [
+            1557806318,
+            "1",
+            25
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806313,
+          1557806318
+        ],
+        "source_rank": 16,
+        "herald": 1557806313,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806225,
+          1557806306,
+          1557806319
+        ],
+        "native_and_unread_quiet": 1557806313,
+        "rigid_exchange": 1557806313,
+        "half_exchange": [
+          [
+            1557806313,
+            "1",
+            26
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806417,
+          1557806419
+        ],
+        "source_rank": 45,
+        "herald": 1557806419,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806416,
+          1557806544,
+          1557806944
+        ],
+        "native_and_unread_quiet": 1557806419,
+        "rigid_exchange": 1557806419,
+        "half_exchange": [
+          [
+            1557806419,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806417,
+          1557806419
+        ],
+        "source_rank": 45,
+        "herald": 1557806417,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806416,
+          1557806544,
+          1557806944
+        ],
+        "native_and_unread_quiet": 1557806417,
+        "rigid_exchange": 1557806417,
+        "half_exchange": [
+          [
+            1557806417,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806424,
+          1557806427
+        ],
+        "source_rank": 5,
+        "herald": 1557806427,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806425,
+          1557806448,
+          1557806948
+        ],
+        "native_and_unread_quiet": 1557806427,
+        "rigid_exchange": 1557806427,
+        "half_exchange": [
+          [
+            1557806427,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806424,
+          1557806427
+        ],
+        "source_rank": 5,
+        "herald": 1557806424,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806425,
+          1557806448,
+          1557806948
+        ],
+        "native_and_unread_quiet": 1557806424,
+        "rigid_exchange": 1557806424,
+        "half_exchange": [
+          [
+            1557806424,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806582,
+          1557806588
+        ],
+        "source_rank": 44,
+        "herald": 1557806588,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806549,
+          1557806589,
+          1557806591
+        ],
+        "native_and_unread_quiet": 1557806588,
+        "rigid_exchange": 1557806588,
+        "half_exchange": [
+          [
+            1557806588,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806582,
+          1557806588
+        ],
+        "source_rank": 44,
+        "herald": 1557806582,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806549,
+          1557806589,
+          1557806591
+        ],
+        "native_and_unread_quiet": 1557806582,
+        "rigid_exchange": 1557806582,
+        "half_exchange": [
+          [
+            1557806582,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806674,
+          1557807009
+        ],
+        "source_rank": 28,
+        "herald": 1557807009,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806672,
+          1557806673,
+          1557806675
+        ],
+        "native_and_unread_quiet": 1557807009,
+        "rigid_exchange": 1557807009,
+        "half_exchange": [
+          [
+            1557807009,
+            "1",
+            24
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806674,
+          1557807009
+        ],
+        "source_rank": 28,
+        "herald": 1557806674,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806672,
+          1557806673,
+          1557806675
+        ],
+        "native_and_unread_quiet": 1557806674,
+        "rigid_exchange": 1557806674,
+        "half_exchange": [
+          [
+            1557806674,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806866,
+          1557806867
+        ],
+        "source_rank": 5,
+        "herald": 1557806867,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806496,
+          1557806864,
+          1557806865
+        ],
+        "native_and_unread_quiet": 1557806867,
+        "rigid_exchange": 1557806867,
+        "half_exchange": [
+          [
+            1557806867,
+            "1",
+            15
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806866,
+          1557806867
+        ],
+        "source_rank": 5,
+        "herald": 1557806866,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806496,
+          1557806864,
+          1557806865
+        ],
+        "native_and_unread_quiet": 1557806866,
+        "rigid_exchange": 1557806497,
+        "half_exchange": [
+          [
+            1557806497,
+            "1/2",
+            15
+          ],
+          [
+            1557806866,
+            "1/2",
+            14
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806872,
+          1557806875
+        ],
+        "source_rank": 36,
+        "herald": 1557806875,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806500,
+          1557806874,
+          1557806896
+        ],
+        "native_and_unread_quiet": 1557806875,
+        "rigid_exchange": 1557806875,
+        "half_exchange": [
+          [
+            1557806875,
+            "1",
+            11
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806872,
+          1557806875
+        ],
+        "source_rank": 36,
+        "herald": 1557806872,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806500,
+          1557806874,
+          1557806896
+        ],
+        "native_and_unread_quiet": 1557806872,
+        "rigid_exchange": 1557806872,
+        "half_exchange": [
+          [
+            1557806872,
+            "1",
+            10
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806949,
+          1557806970
+        ],
+        "source_rank": 5,
+        "herald": 1557806970,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806948,
+          1557806951,
+          1557806957
+        ],
+        "native_and_unread_quiet": 1557806970,
+        "rigid_exchange": 1557806965,
+        "half_exchange": [
+          [
+            1557806965,
+            "1/4",
+            19
+          ],
+          [
+            1557806970,
+            "1/2",
+            21
+          ],
+          [
+            1557806973,
+            "1/4",
+            20
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806949,
+          1557806970
+        ],
+        "source_rank": 5,
+        "herald": 1557806949,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806948,
+          1557806951,
+          1557806957
+        ],
+        "native_and_unread_quiet": 1557806949,
+        "rigid_exchange": 1557806949,
+        "half_exchange": [
+          [
+            1557806949,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806952,
+          1557806964
+        ],
+        "source_rank": 37,
+        "herald": 1557806964,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806953,
+          1557806955,
+          1557807044
+        ],
+        "native_and_unread_quiet": 1557806964,
+        "rigid_exchange": 1557806933,
+        "half_exchange": [
+          [
+            1557806932,
+            "1/4",
+            16
+          ],
+          [
+            1557806933,
+            "1/8",
+            18
+          ],
+          [
+            1557806935,
+            "1/8",
+            17
+          ],
+          [
+            1557806964,
+            "1/2",
+            17
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806952,
+          1557806964
+        ],
+        "source_rank": 37,
+        "herald": 1557806952,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806953,
+          1557806955,
+          1557807044
+        ],
+        "native_and_unread_quiet": 1557806952,
+        "rigid_exchange": 1557806952,
+        "half_exchange": [
+          [
+            1557806952,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806962,
+          1557806974
+        ],
+        "source_rank": 13,
+        "herald": 1557806974,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806917,
+          1557806919,
+          1557806925
+        ],
+        "native_and_unread_quiet": 1557806974,
+        "rigid_exchange": 1557806974,
+        "half_exchange": [
+          [
+            1557806974,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806962,
+          1557806974
+        ],
+        "source_rank": 13,
+        "herald": 1557806962,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806917,
+          1557806919,
+          1557806925
+        ],
+        "native_and_unread_quiet": 1557806962,
+        "rigid_exchange": 1557806962,
+        "half_exchange": [
+          [
+            1557806962,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806984,
+          1557807032
+        ],
+        "source_rank": 35,
+        "herald": 1557807032,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806660,
+          1557806987,
+          1557807012
+        ],
+        "native_and_unread_quiet": 1557807032,
+        "rigid_exchange": 1557807032,
+        "half_exchange": [
+          [
+            1557807032,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806984,
+          1557807032
+        ],
+        "source_rank": 35,
+        "herald": 1557806984,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806660,
+          1557806987,
+          1557807012
+        ],
+        "native_and_unread_quiet": 1557806984,
+        "rigid_exchange": 1557806984,
+        "half_exchange": [
+          [
+            1557806984,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806998,
+          1557807004
+        ],
+        "source_rank": 3,
+        "herald": 1557807004,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806996,
+          1557806997,
+          1557806999
+        ],
+        "native_and_unread_quiet": 1557807004,
+        "rigid_exchange": 1557807004,
+        "half_exchange": [
+          [
+            1557807004,
+            "1",
+            9
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806998,
+          1557807004
+        ],
+        "source_rank": 3,
+        "herald": 1557806998,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806996,
+          1557806997,
+          1557806999
+        ],
+        "native_and_unread_quiet": 1557806998,
+        "rigid_exchange": 1557806998,
+        "half_exchange": [
+          [
+            1557806998,
+            "1",
+            10
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557807010,
+          1557807011
+        ],
+        "source_rank": 3,
+        "herald": 1557807011,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557807008,
+          1557807057,
+          1557807059
+        ],
+        "native_and_unread_quiet": 1557807011,
+        "rigid_exchange": 1557807011,
+        "half_exchange": [
+          [
+            1557807011,
+            "1",
+            19
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557807010,
+          1557807011
+        ],
+        "source_rank": 3,
+        "herald": 1557807010,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557807008,
+          1557807057,
+          1557807059
+        ],
+        "native_and_unread_quiet": 1557807010,
+        "rigid_exchange": 1557807010,
+        "half_exchange": [
+          [
+            1557807010,
+            "1",
+            18
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557807058,
+          1557807059
+        ],
+        "source_rank": 7,
+        "herald": 1557807059,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806928,
+          1557807056,
+          1557807057
+        ],
+        "native_and_unread_quiet": 1557807059,
+        "rigid_exchange": 1557807059,
+        "half_exchange": [
+          [
+            1557807059,
+            "1",
+            18
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557807058,
+          1557807059
+        ],
+        "source_rank": 7,
+        "herald": 1557807058,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806928,
+          1557807056,
+          1557807057
+        ],
+        "native_and_unread_quiet": 1557807058,
+        "rigid_exchange": 1557806931,
+        "half_exchange": [
+          [
+            1557806929,
+            "1/4",
+            18
+          ],
+          [
+            1557806931,
+            "1/4",
+            19
+          ],
+          [
+            1557807058,
+            "1/4",
+            17
+          ],
+          [
+            1557807070,
+            "1/8",
+            16
+          ],
+          [
+            1557807071,
+            "1/8",
+            15
+          ]
+        ],
+        "half_paths": 5,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557807062,
+          1557807063
+        ],
+        "source_rank": 7,
+        "herald": 1557807063,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557807060,
+          1557807061,
+          1557807092
+        ],
+        "native_and_unread_quiet": 1557807063,
+        "rigid_exchange": 1557807063,
+        "half_exchange": [
+          [
+            1557807063,
+            "1",
+            14
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557807062,
+          1557807063
+        ],
+        "source_rank": 7,
+        "herald": 1557807062,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557807060,
+          1557807061,
+          1557807092
+        ],
+        "native_and_unread_quiet": 1557807062,
+        "rigid_exchange": 1557807062,
+        "half_exchange": [
+          [
+            1557807062,
+            "1",
+            15
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      }
+    ]
+  },
+  "fixed_references": [
+    1557806174,
+    1557806168,
+    1557806170
+  ],
+  "off_menu_references": {
+    "rigid_moved": 39,
+    "best_one_owner_counts": {
+      "1": 35,
+      "1/2": 32,
+      "1/4": 7
+    },
+    "support_size_counts": {
+      "1": 35,
+      "2": 11,
+      "3": 12,
+      "4": 8,
+      "5": 1,
+      "6": 2,
+      "7": 3,
+      "8": 1,
+      "9": 1
+    },
+    "rows": [
+      {
+        "source": [
+          1557803337,
+          1557806214
+        ],
+        "source_rank": 2,
+        "herald": 1557806214,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806214,
+        "rigid_exchange": 1557806214,
+        "half_exchange": [
+          [
+            1557806214,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803337,
+          1557806214
+        ],
+        "source_rank": 2,
+        "herald": 1557803337,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557803337,
+        "rigid_exchange": 1557803338,
+        "half_exchange": [
+          [
+            1557803330,
+            "1/32",
+            22
+          ],
+          [
+            1557803331,
+            "1/16",
+            23
+          ],
+          [
+            1557803337,
+            "1/4",
+            22
+          ],
+          [
+            1557803338,
+            "1/4",
+            24
+          ],
+          [
+            1557803339,
+            "1/4",
+            23
+          ],
+          [
+            1557803342,
+            "1/8",
+            23
+          ],
+          [
+            1557806209,
+            "1/32",
+            21
+          ]
+        ],
+        "half_paths": 7,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557803361,
+          1557803363
+        ],
+        "source_rank": 42,
+        "herald": 1557803363,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557803363,
+        "rigid_exchange": 1557803363,
+        "half_exchange": [
+          [
+            1557803363,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803361,
+          1557803363
+        ],
+        "source_rank": 42,
+        "herald": 1557803361,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557803361,
+        "rigid_exchange": 1557803361,
+        "half_exchange": [
+          [
+            1557803361,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557803364,
+          1557803367
+        ],
+        "source_rank": 23,
+        "herald": 1557803367,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557803367,
+        "rigid_exchange": 1557806233,
+        "half_exchange": [
+          [
+            1557803366,
+            "1/4",
+            22
+          ],
+          [
+            1557803367,
+            "1/2",
+            23
+          ],
+          [
+            1557806233,
+            "1/4",
+            21
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557803364,
+          1557803367
+        ],
+        "source_rank": 23,
+        "herald": 1557803364,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557803364,
+        "rigid_exchange": 1557803336,
+        "half_exchange": [
+          [
+            1557803336,
+            "1/4",
+            22
+          ],
+          [
+            1557803364,
+            "1/2",
+            24
+          ],
+          [
+            1557803384,
+            "1/4",
+            23
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804353,
+          1557804355
+        ],
+        "source_rank": 39,
+        "herald": 1557804355,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804355,
+        "rigid_exchange": 1557804355,
+        "half_exchange": [
+          [
+            1557804355,
+            "1",
+            13
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804353,
+          1557804355
+        ],
+        "source_rank": 39,
+        "herald": 1557804353,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804353,
+        "rigid_exchange": 1557804353,
+        "half_exchange": [
+          [
+            1557804353,
+            "1",
+            14
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804358,
+          1557804364
+        ],
+        "source_rank": 10,
+        "herald": 1557804364,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804364,
+        "rigid_exchange": 1557804357,
+        "half_exchange": [
+          [
+            1557804357,
+            "1/8",
+            18
+          ],
+          [
+            1557804364,
+            "1/2",
+            15
+          ],
+          [
+            1557804365,
+            "1/8",
+            17
+          ],
+          [
+            1557804367,
+            "1/4",
+            16
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804358,
+          1557804364
+        ],
+        "source_rank": 10,
+        "herald": 1557804358,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804358,
+        "rigid_exchange": 1557804358,
+        "half_exchange": [
+          [
+            1557804358,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804376,
+          1557804900
+        ],
+        "source_rank": 31,
+        "herald": 1557804900,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804900,
+        "rigid_exchange": 1557804900,
+        "half_exchange": [
+          [
+            1557804900,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804376,
+          1557804900
+        ],
+        "source_rank": 31,
+        "herald": 1557804376,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804376,
+        "rigid_exchange": 1557804376,
+        "half_exchange": [
+          [
+            1557804376,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804710,
+          1557804711
+        ],
+        "source_rank": 11,
+        "herald": 1557804711,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804711,
+        "rigid_exchange": 1557804730,
+        "half_exchange": [
+          [
+            1557804708,
+            "1/8",
+            20
+          ],
+          [
+            1557804711,
+            "1/2",
+            21
+          ],
+          [
+            1557804728,
+            "1/8",
+            19
+          ],
+          [
+            1557804729,
+            "1/32",
+            17
+          ],
+          [
+            1557804730,
+            "1/16",
+            19
+          ],
+          [
+            1557804731,
+            "1/32",
+            18
+          ],
+          [
+            1557804888,
+            "1/8",
+            21
+          ]
+        ],
+        "half_paths": 7,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804710,
+          1557804711
+        ],
+        "source_rank": 11,
+        "herald": 1557804710,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804710,
+        "rigid_exchange": 1557804710,
+        "half_exchange": [
+          [
+            1557804710,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804713,
+          1557804715
+        ],
+        "source_rank": 38,
+        "herald": 1557804715,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804715,
+        "rigid_exchange": 1557804712,
+        "half_exchange": [
+          [
+            1557804712,
+            "1/2",
+            22
+          ],
+          [
+            1557804715,
+            "1/2",
+            23
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804713,
+          1557804715
+        ],
+        "source_rank": 38,
+        "herald": 1557804713,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804713,
+        "rigid_exchange": 1557804713,
+        "half_exchange": [
+          [
+            1557804713,
+            "1",
+            24
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804722,
+          1557804723
+        ],
+        "source_rank": 30,
+        "herald": 1557804723,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804723,
+        "rigid_exchange": 1557804723,
+        "half_exchange": [
+          [
+            1557804723,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804722,
+          1557804723
+        ],
+        "source_rank": 30,
+        "herald": 1557804722,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804722,
+        "rigid_exchange": 1557804677,
+        "half_exchange": [
+          [
+            1557804677,
+            "1/2",
+            16
+          ],
+          [
+            1557804722,
+            "1/2",
+            17
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804724,
+          1557804727
+        ],
+        "source_rank": 17,
+        "herald": 1557804727,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804727,
+        "rigid_exchange": 1557804727,
+        "half_exchange": [
+          [
+            1557804727,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804724,
+          1557804727
+        ],
+        "source_rank": 17,
+        "herald": 1557804724,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804724,
+        "rigid_exchange": 1557804695,
+        "half_exchange": [
+          [
+            1557804692,
+            "1/8",
+            20
+          ],
+          [
+            1557804695,
+            "1/4",
+            19
+          ],
+          [
+            1557804712,
+            "1/8",
+            22
+          ],
+          [
+            1557804715,
+            "1/8",
+            23
+          ],
+          [
+            1557804724,
+            "1/4",
+            21
+          ],
+          [
+            1557804776,
+            "1/16",
+            21
+          ],
+          [
+            1557804779,
+            "1/16",
+            22
+          ]
+        ],
+        "half_paths": 7,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557804774,
+          1557804775
+        ],
+        "source_rank": 19,
+        "herald": 1557804775,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804775,
+        "rigid_exchange": 1557804772,
+        "half_exchange": [
+          [
+            1557804772,
+            "1/2",
+            25
+          ],
+          [
+            1557804775,
+            "1/2",
+            24
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804774,
+          1557804775
+        ],
+        "source_rank": 19,
+        "herald": 1557804774,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804774,
+        "rigid_exchange": 1557804774,
+        "half_exchange": [
+          [
+            1557804774,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557804777,
+          1557804782
+        ],
+        "source_rank": 22,
+        "herald": 1557804782,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804782,
+        "rigid_exchange": 1557804783,
+        "half_exchange": [
+          [
+            1557804770,
+            "1/4",
+            19
+          ],
+          [
+            1557804782,
+            "1/4",
+            20
+          ],
+          [
+            1557804783,
+            "1/2",
+            21
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804777,
+          1557804782
+        ],
+        "source_rank": 22,
+        "herald": 1557804777,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804777,
+        "rigid_exchange": 1557804776,
+        "half_exchange": [
+          [
+            1557804776,
+            "1/4",
+            21
+          ],
+          [
+            1557804777,
+            "1/2",
+            21
+          ],
+          [
+            1557804779,
+            "1/4",
+            22
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804865,
+          1557804876
+        ],
+        "source_rank": 5,
+        "herald": 1557804876,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804876,
+        "rigid_exchange": 1557804877,
+        "half_exchange": [
+          [
+            1557804876,
+            "1/2",
+            16
+          ],
+          [
+            1557804877,
+            "1/4",
+            18
+          ],
+          [
+            1557804878,
+            "1/8",
+            16
+          ],
+          [
+            1557804879,
+            "1/8",
+            17
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804865,
+          1557804876
+        ],
+        "source_rank": 5,
+        "herald": 1557804865,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804865,
+        "rigid_exchange": 1557804867,
+        "half_exchange": [
+          [
+            1557804865,
+            "1/2",
+            15
+          ],
+          [
+            1557804867,
+            "1/2",
+            14
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557804866,
+          1557804867
+        ],
+        "source_rank": 18,
+        "herald": 1557804867,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804867,
+        "rigid_exchange": 1557804352,
+        "half_exchange": [
+          [
+            1557804352,
+            "1/4",
+            12
+          ],
+          [
+            1557804864,
+            "1/4",
+            13
+          ],
+          [
+            1557804865,
+            "1/4",
+            15
+          ],
+          [
+            1557804867,
+            "1/4",
+            14
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557804866,
+          1557804867
+        ],
+        "source_rank": 18,
+        "herald": 1557804866,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557804866,
+        "rigid_exchange": 1557804873,
+        "half_exchange": [
+          [
+            1557804866,
+            "1/2",
+            15
+          ],
+          [
+            1557804873,
+            "1/4",
+            17
+          ],
+          [
+            1557804878,
+            "1/8",
+            16
+          ],
+          [
+            1557804879,
+            "1/8",
+            17
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806105,
+          1557806110
+        ],
+        "source_rank": 33,
+        "herald": 1557806110,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806110,
+        "rigid_exchange": 1557806110,
+        "half_exchange": [
+          [
+            1557806110,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806105,
+          1557806110
+        ],
+        "source_rank": 33,
+        "herald": 1557806105,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806105,
+        "rigid_exchange": 1557806107,
+        "half_exchange": [
+          [
+            1557806105,
+            "1/2",
+            23
+          ],
+          [
+            1557806107,
+            "1/2",
+            24
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806122,
+          1557806123
+        ],
+        "source_rank": 27,
+        "herald": 1557806123,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806123,
+        "rigid_exchange": 1557806123,
+        "half_exchange": [
+          [
+            1557806123,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806122,
+          1557806123
+        ],
+        "source_rank": 27,
+        "herald": 1557806122,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806122,
+        "rigid_exchange": 1557806124,
+        "half_exchange": [
+          [
+            1557806122,
+            "1/2",
+            21
+          ],
+          [
+            1557806124,
+            "1/8",
+            24
+          ],
+          [
+            1557806125,
+            "1/4",
+            22
+          ],
+          [
+            1557806127,
+            "1/8",
+            23
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806150,
+          1557806151
+        ],
+        "source_rank": 49,
+        "herald": 1557806151,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806151,
+        "rigid_exchange": 1557806192,
+        "half_exchange": [
+          [
+            1557806148,
+            "1/4",
+            5
+          ],
+          [
+            1557806151,
+            "1/2",
+            6
+          ],
+          [
+            1557806192,
+            "1/4",
+            4
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806150,
+          1557806151
+        ],
+        "source_rank": 49,
+        "herald": 1557806150,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806150,
+        "rigid_exchange": 1557806150,
+        "half_exchange": [
+          [
+            1557806150,
+            "1",
+            7
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806220,
+          1557806223
+        ],
+        "source_rank": 33,
+        "herald": 1557806223,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806223,
+        "rigid_exchange": 1557806223,
+        "half_exchange": [
+          [
+            1557806223,
+            "1",
+            19
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806220,
+          1557806223
+        ],
+        "source_rank": 33,
+        "herald": 1557806220,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806220,
+        "rigid_exchange": 1557806220,
+        "half_exchange": [
+          [
+            1557806220,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806228,
+          1557806231
+        ],
+        "source_rank": 1,
+        "herald": 1557806231,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806231,
+        "rigid_exchange": 1557806230,
+        "half_exchange": [
+          [
+            1557806230,
+            "1/2",
+            17
+          ],
+          [
+            1557806231,
+            "1/2",
+            16
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806228,
+          1557806231
+        ],
+        "source_rank": 1,
+        "herald": 1557806228,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806228,
+        "rigid_exchange": 1557806263,
+        "half_exchange": [
+          [
+            1557806228,
+            "1/2",
+            15
+          ],
+          [
+            1557806260,
+            "1/4",
+            14
+          ],
+          [
+            1557806263,
+            "1/4",
+            15
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806249,
+          1557806294
+        ],
+        "source_rank": 20,
+        "herald": 1557806294,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806294,
+        "rigid_exchange": 1557806294,
+        "half_exchange": [
+          [
+            1557806294,
+            "1",
+            12
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806249,
+          1557806294
+        ],
+        "source_rank": 20,
+        "herald": 1557806249,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806249,
+        "rigid_exchange": 1557806254,
+        "half_exchange": [
+          [
+            1557806249,
+            "1/4",
+            13
+          ],
+          [
+            1557806251,
+            "1/4",
+            14
+          ],
+          [
+            1557806254,
+            "1/2",
+            12
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806257,
+          1557806259
+        ],
+        "source_rank": 6,
+        "herald": 1557806259,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806259,
+        "rigid_exchange": 1557806270,
+        "half_exchange": [
+          [
+            1557806213,
+            "1/8",
+            19
+          ],
+          [
+            1557806258,
+            "1/8",
+            18
+          ],
+          [
+            1557806259,
+            "1/2",
+            19
+          ],
+          [
+            1557806270,
+            "1/4",
+            17
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806257,
+          1557806259
+        ],
+        "source_rank": 6,
+        "herald": 1557806257,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806257,
+        "rigid_exchange": 1557806234,
+        "half_exchange": [
+          [
+            1557806234,
+            "1/2",
+            19
+          ],
+          [
+            1557806257,
+            "1/2",
+            18
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806298,
+          1557806299
+        ],
+        "source_rank": 6,
+        "herald": 1557806299,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806299,
+        "rigid_exchange": 1557806296,
+        "half_exchange": [
+          [
+            1557806296,
+            "1/2",
+            8
+          ],
+          [
+            1557806299,
+            "1/2",
+            9
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806298,
+          1557806299
+        ],
+        "source_rank": 6,
+        "herald": 1557806298,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806298,
+        "rigid_exchange": 1557806326,
+        "half_exchange": [
+          [
+            1557806293,
+            "1/8",
+            10
+          ],
+          [
+            1557806298,
+            "1/4",
+            10
+          ],
+          [
+            1557806301,
+            "1/8",
+            9
+          ],
+          [
+            1557806302,
+            "1/16",
+            7
+          ],
+          [
+            1557806303,
+            "1/16",
+            8
+          ],
+          [
+            1557806321,
+            "1/8",
+            11
+          ],
+          [
+            1557806326,
+            "1/8",
+            11
+          ],
+          [
+            1557806332,
+            "1/8",
+            12
+          ]
+        ],
+        "half_paths": 8,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557806313,
+          1557806318
+        ],
+        "source_rank": 16,
+        "herald": 1557806318,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806318,
+        "rigid_exchange": 1557806307,
+        "half_exchange": [
+          [
+            1557806306,
+            "1/4",
+            24
+          ],
+          [
+            1557806307,
+            "1/4",
+            25
+          ],
+          [
+            1557806318,
+            "1/2",
+            25
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806313,
+          1557806318
+        ],
+        "source_rank": 16,
+        "herald": 1557806313,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806313,
+        "rigid_exchange": 1557806313,
+        "half_exchange": [
+          [
+            1557806313,
+            "1",
+            26
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806417,
+          1557806419
+        ],
+        "source_rank": 45,
+        "herald": 1557806419,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806419,
+        "rigid_exchange": 1557806419,
+        "half_exchange": [
+          [
+            1557806419,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806417,
+          1557806419
+        ],
+        "source_rank": 45,
+        "herald": 1557806417,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806417,
+        "rigid_exchange": 1557806417,
+        "half_exchange": [
+          [
+            1557806417,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806424,
+          1557806427
+        ],
+        "source_rank": 5,
+        "herald": 1557806427,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806427,
+        "rigid_exchange": 1557806951,
+        "half_exchange": [
+          [
+            1557806425,
+            "1/8",
+            21
+          ],
+          [
+            1557806427,
+            "1/2",
+            22
+          ],
+          [
+            1557806430,
+            "1/8",
+            20
+          ],
+          [
+            1557806950,
+            "1/8",
+            22
+          ],
+          [
+            1557806951,
+            "1/8",
+            21
+          ]
+        ],
+        "half_paths": 5,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806424,
+          1557806427
+        ],
+        "source_rank": 5,
+        "herald": 1557806424,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806424,
+        "rigid_exchange": 1557806404,
+        "half_exchange": [
+          [
+            1557806404,
+            "1/4",
+            25
+          ],
+          [
+            1557806424,
+            "1/2",
+            23
+          ],
+          [
+            1557806448,
+            "1/4",
+            24
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806582,
+          1557806588
+        ],
+        "source_rank": 44,
+        "herald": 1557806588,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806588,
+        "rigid_exchange": 1557806588,
+        "half_exchange": [
+          [
+            1557806588,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806582,
+          1557806588
+        ],
+        "source_rank": 44,
+        "herald": 1557806582,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806582,
+        "rigid_exchange": 1557806582,
+        "half_exchange": [
+          [
+            1557806582,
+            "1",
+            21
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806674,
+          1557807009
+        ],
+        "source_rank": 28,
+        "herald": 1557807009,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807009,
+        "rigid_exchange": 1557807009,
+        "half_exchange": [
+          [
+            1557807009,
+            "1",
+            24
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806674,
+          1557807009
+        ],
+        "source_rank": 28,
+        "herald": 1557806674,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806674,
+        "rigid_exchange": 1557806672,
+        "half_exchange": [
+          [
+            1557806672,
+            "1/4",
+            21
+          ],
+          [
+            1557806674,
+            "1/2",
+            23
+          ],
+          [
+            1557806675,
+            "1/4",
+            22
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806866,
+          1557806867
+        ],
+        "source_rank": 5,
+        "herald": 1557806867,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806867,
+        "rigid_exchange": 1557806867,
+        "half_exchange": [
+          [
+            1557806867,
+            "1",
+            15
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806866,
+          1557806867
+        ],
+        "source_rank": 5,
+        "herald": 1557806866,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806866,
+        "rigid_exchange": 1557806497,
+        "half_exchange": [
+          [
+            1557806497,
+            "1/2",
+            15
+          ],
+          [
+            1557806866,
+            "1/2",
+            14
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806872,
+          1557806875
+        ],
+        "source_rank": 36,
+        "herald": 1557806875,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806875,
+        "rigid_exchange": 1557806875,
+        "half_exchange": [
+          [
+            1557806875,
+            "1",
+            11
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806872,
+          1557806875
+        ],
+        "source_rank": 36,
+        "herald": 1557806872,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806872,
+        "rigid_exchange": 1557806872,
+        "half_exchange": [
+          [
+            1557806872,
+            "1",
+            10
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806949,
+          1557806970
+        ],
+        "source_rank": 5,
+        "herald": 1557806970,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806970,
+        "rigid_exchange": 1557806965,
+        "half_exchange": [
+          [
+            1557806965,
+            "1/4",
+            19
+          ],
+          [
+            1557806970,
+            "1/2",
+            21
+          ],
+          [
+            1557806973,
+            "1/4",
+            20
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806949,
+          1557806970
+        ],
+        "source_rank": 5,
+        "herald": 1557806949,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806949,
+        "rigid_exchange": 1557806946,
+        "half_exchange": [
+          [
+            1557806945,
+            "1/32",
+            18
+          ],
+          [
+            1557806946,
+            "1/16",
+            16
+          ],
+          [
+            1557806949,
+            "1/4",
+            20
+          ],
+          [
+            1557806950,
+            "1/8",
+            22
+          ],
+          [
+            1557806951,
+            "1/8",
+            21
+          ],
+          [
+            1557806956,
+            "1/32",
+            19
+          ],
+          [
+            1557806957,
+            "1/4",
+            19
+          ],
+          [
+            1557806958,
+            "1/16",
+            17
+          ],
+          [
+            1557806959,
+            "1/16",
+            18
+          ]
+        ],
+        "half_paths": 9,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557806952,
+          1557806964
+        ],
+        "source_rank": 37,
+        "herald": 1557806964,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806964,
+        "rigid_exchange": 1557806933,
+        "half_exchange": [
+          [
+            1557806932,
+            "1/4",
+            16
+          ],
+          [
+            1557806933,
+            "1/8",
+            18
+          ],
+          [
+            1557806935,
+            "1/8",
+            17
+          ],
+          [
+            1557806964,
+            "1/2",
+            17
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806952,
+          1557806964
+        ],
+        "source_rank": 37,
+        "herald": 1557806952,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806952,
+        "rigid_exchange": 1557806952,
+        "half_exchange": [
+          [
+            1557806952,
+            "1",
+            16
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806962,
+          1557806974
+        ],
+        "source_rank": 13,
+        "herald": 1557806974,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806974,
+        "rigid_exchange": 1557806974,
+        "half_exchange": [
+          [
+            1557806974,
+            "1",
+            22
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806962,
+          1557806974
+        ],
+        "source_rank": 13,
+        "herald": 1557806962,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806962,
+        "rigid_exchange": 1557806962,
+        "half_exchange": [
+          [
+            1557806962,
+            "1",
+            23
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806984,
+          1557807032
+        ],
+        "source_rank": 35,
+        "herald": 1557807032,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807032,
+        "rigid_exchange": 1557807012,
+        "half_exchange": [
+          [
+            1557807012,
+            "1/2",
+            20
+          ],
+          [
+            1557807032,
+            "1/2",
+            21
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557806984,
+          1557807032
+        ],
+        "source_rank": 35,
+        "herald": 1557806984,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806984,
+        "rigid_exchange": 1557806984,
+        "half_exchange": [
+          [
+            1557806984,
+            "1",
+            20
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806998,
+          1557807004
+        ],
+        "source_rank": 3,
+        "herald": 1557807004,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807004,
+        "rigid_exchange": 1557807004,
+        "half_exchange": [
+          [
+            1557807004,
+            "1",
+            9
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557806998,
+          1557807004
+        ],
+        "source_rank": 3,
+        "herald": 1557806998,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557806998,
+        "rigid_exchange": 1557806996,
+        "half_exchange": [
+          [
+            1557806996,
+            "1/4",
+            12
+          ],
+          [
+            1557806998,
+            "1/2",
+            10
+          ],
+          [
+            1557806999,
+            "1/4",
+            11
+          ]
+        ],
+        "half_paths": 3,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557807010,
+          1557807011
+        ],
+        "source_rank": 3,
+        "herald": 1557807011,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807011,
+        "rigid_exchange": 1557807011,
+        "half_exchange": [
+          [
+            1557807011,
+            "1",
+            19
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      },
+      {
+        "source": [
+          1557807010,
+          1557807011
+        ],
+        "source_rank": 3,
+        "herald": 1557807010,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807010,
+        "rigid_exchange": 1557807059,
+        "half_exchange": [
+          [
+            1557807010,
+            "1/2",
+            18
+          ],
+          [
+            1557807057,
+            "1/8",
+            17
+          ],
+          [
+            1557807059,
+            "1/4",
+            18
+          ],
+          [
+            1557807068,
+            "1/8",
+            16
+          ]
+        ],
+        "half_paths": 4,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557807058,
+          1557807059
+        ],
+        "source_rank": 7,
+        "herald": 1557807059,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807059,
+        "rigid_exchange": 1557806931,
+        "half_exchange": [
+          [
+            1557806928,
+            "1/8",
+            20
+          ],
+          [
+            1557806931,
+            "1/8",
+            19
+          ],
+          [
+            1557807056,
+            "1/4",
+            19
+          ],
+          [
+            1557807057,
+            "1/8",
+            17
+          ],
+          [
+            1557807059,
+            "1/4",
+            18
+          ],
+          [
+            1557807068,
+            "1/8",
+            16
+          ]
+        ],
+        "half_paths": 6,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557807058,
+          1557807059
+        ],
+        "source_rank": 7,
+        "herald": 1557807058,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807058,
+        "rigid_exchange": 1557806928,
+        "half_exchange": [
+          [
+            1557806928,
+            "1/8",
+            20
+          ],
+          [
+            1557806929,
+            "1/4",
+            18
+          ],
+          [
+            1557806931,
+            "1/8",
+            19
+          ],
+          [
+            1557807058,
+            "1/4",
+            17
+          ],
+          [
+            1557807070,
+            "1/8",
+            16
+          ],
+          [
+            1557807071,
+            "1/8",
+            15
+          ]
+        ],
+        "half_paths": 6,
+        "best_one_owner": "1/4"
+      },
+      {
+        "source": [
+          1557807062,
+          1557807063
+        ],
+        "source_rank": 7,
+        "herald": 1557807063,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807063,
+        "rigid_exchange": 1557807060,
+        "half_exchange": [
+          [
+            1557807060,
+            "1/2",
+            15
+          ],
+          [
+            1557807063,
+            "1/2",
+            14
+          ]
+        ],
+        "half_paths": 2,
+        "best_one_owner": "1/2"
+      },
+      {
+        "source": [
+          1557807062,
+          1557807063
+        ],
+        "source_rank": 7,
+        "herald": 1557807062,
+        "herald_probability": "1/2",
+        "colour_references": [
+          1557806168,
+          1557806170,
+          1557806174
+        ],
+        "native_and_unread_quiet": 1557807062,
+        "rigid_exchange": 1557807062,
+        "half_exchange": [
+          [
+            1557807062,
+            "1",
+            15
+          ]
+        ],
+        "half_paths": 1,
+        "best_one_owner": "1"
+      }
+    ]
+  }
+}
