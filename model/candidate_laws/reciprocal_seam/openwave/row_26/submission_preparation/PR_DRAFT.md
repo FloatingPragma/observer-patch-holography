@@ -18,6 +18,17 @@ A six-seam work circuit now stores 27 field-energy units with exactly the same f
 
 ## Draft result and exact scope
 
+The twelve-bond source and six-bond exterior ring give a common neutral-probe
+exchange at fifth order, $1837t^5/80$. Its two contributing inward bonds can
+be switched separately. Switching the shared guard every time and the
+private guard on 66/101 of trials matches their mean source energy.
+The first visible order at a fixed vacancy detector changes from two to six.
+Following an earlier contact, the source can also be disconnected before a
+pair of equally charged tags is launched. The material contact cost read on
+the ring then predicts their different arrival probabilities. This resolves
+a material contribution to the motion and leaves the radial GEM strength open.
+[Release, relocation and disconnected-source experiments](../material_equivalence/README.md)
+
 Observers on the commissioned Level 202 three-face electric chart verify 760 exact local seam/face energy balances. A single boundary crossing accounts for the far region's changing electrical storage. Omit that crossing and the budget fails. On the separate two-birth chart observer 1597173422 follows the same native material tag out and back. The ordinary clock calibration predicts the held two-gateway read and distinguishes an added hold, while all sixteen overlap completions return the same signed records. These controls identify an electric energy flux and the scope of a booked timing instrument. Neither gives the complete material stress, the proper radius or the gravitational normalization. [Boundary evidence](../field_budget/README.md) · [Held ruler](../held_ruler/README.md) · [Illustrated criterion](https://floatingpragma.ai/experiments/reciprocal-seam-row-26.html)
 
 On the spherical static weak-field branch the source is independently measured as the enclosed integral of density plus the three principal pressures. The finite static mass and virial identities convert the properly normalized Einstein response to exterior flux and hence to an inward term proportional to that measured active mass divided by the squared proper radius. The published error budget carries residual, boundary, weak-field and refinement errors. The current-odd response tests the separate GEM part. Neither route derives a strength from the present flux or timing results. [Full informal derivation and scope](../NEWTON_GEM_AUDIT.md) · [Formal static flux and virial lemmas](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean#L20)

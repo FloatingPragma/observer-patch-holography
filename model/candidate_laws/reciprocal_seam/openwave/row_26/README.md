@@ -1,5 +1,13 @@
 # Fixed-volume gravity test at observer 13
 
+Opening all twelve material source bonds changes what the two free-calibrated
+probes see. Their mean exchange has a positive fifth-order response. Each
+inward guard bond supplies half of it. Equal-energy switches at different
+guards give different vacancy arrivals. Even after disconnecting the source,
+a retained vacancy scatters two equally charged tags differently, with all
+144 held material-flight probabilities predicted by a local phase calibration.
+[Complete source release and the held receiver tests](material_equivalence/README.md)
+
 **5 December 2026 · Four-dimensional source audit.** A smooth 3+1D description reproduces all 4,753 recorded causal comparisons among 98 events and realizes the six-owner holographic area decrease at fixed proper volume. Two static metrics have the same rest curvature and different moving-observer Einstein contractions. The three-layer Level 202 test detects a source-dependent freely moving material mark. Its timing profile excludes a uniform rescaling on that apparatus. A separate geometry-only control recovers mass from an independent annular volume without fitting acceleration. The same-source normalized matter and metric readings needed to select the Einstein solution on Reciprocal Seam remain open. [Curved chart, source tests, finite proof and decision](shell_mass/README.md)
 
 Five exterior observers recovered every exposed stock on the six-owner cut. On each of twelve openings, reading the two birth outcomes multiplies the guard count by four. Thus the two guards already measure the entire change in this rim capacity. Under the fixed-volume holographic area assignment, raising birth agreement from 6/11 to 25/44 reduces the decoded area by ln(5)/(264η), where η is the ordinary entropy per area. [Both slices, theorem and exact prediction](rim_capacity/README.md#read-every-exposed-stock-on-the-six-owner-cut)
