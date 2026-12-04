@@ -116,7 +116,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Reciprocal Seam** · 1 demonstrated, 5 partial, 25 open of 31.
+**Reciprocal Seam** · 1 demonstrated, 6 partial, 24 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -139,7 +139,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | Open |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | Open |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | Partial |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | Open |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Observer records · [Complete three-tag transfers and breakup tests on the Level 202 chamber](openwave/row_13/transfer-barrier.json) |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | Open |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | Open |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) | Open |

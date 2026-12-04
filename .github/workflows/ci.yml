@@ -69,7 +69,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [tests, replays]
+        suite: [tests, replays, bound-matter]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -137,6 +137,20 @@ jobs:
           python -B -O -W error -m model.experiments.interval_echo_space.shell_spectroscopy
           python -B -O -W error -m model.experiments.interval_echo_space.shell_beats
           python -B -O -W error -m model.candidate_laws.frame_transport.gateway_interference
+      - name: Reproduce bound-pair capture, work and recoil readings
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
+          for experiment in capture spectrum release primary; do
+            python -B -O -W error -m "$pkg.$experiment" --verify
+          done
+      - name: Reproduce three-tag binding, breakup, transport and source readouts
+        if: matrix.suite == 'bound-matter'
+        run: |
+          row=model.candidate_laws.reciprocal_seam.openwave.row_13
+          for reader in archived_sources tagged_composites transfer_barrier pairing_readout dressed_release; do
+            python -B -O -W error -m "$row.$reader" --verify
+          done
       - name: Tests of the model
         if: matrix.suite == 'tests'
         run: python -B -m pytest -q -W error model
@@ -186,12 +200,6 @@ jobs:
           python -B -W error -m "$row.lepton_cut"
           for study in spatial_degree enclosing_stations release_charge_operations; do
             python -B -O -W error -m "$row.$study" --verify
-          done
-      - name: Reproduce bound-pair capture, work and recoil readings
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
-          for experiment in capture spectrum release primary; do
-            python -B -O -W error -m "$pkg.$experiment" --verify
           done
       - name: Replay complete comparisons and adversarial controls
         run: |
