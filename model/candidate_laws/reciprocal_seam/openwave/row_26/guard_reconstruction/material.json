@@ -1,0 +1,582 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "source_receipts_sha256": {
+    "agreed_records/receipt.json": "5d5e96ecb89685d25f5e66160993d38f39d7053aea0332c506d7da73685fb11f",
+    "rim_capacity/marked-material.json": "4f52b1591bfdb227fc3f5ab74b895b9c28c159a5d4562d16853003884cee1749"
+  },
+  "paths": [
+    [
+      1597173358,
+      1597173359,
+      1597173357
+    ],
+    [
+      1597173375,
+      1597173373,
+      1597173370
+    ]
+  ],
+  "ordinary_six_owner_book": {
+    "all_openings": 117649,
+    "both_births": 132,
+    "sign_pair_counts_including_missing": {
+      "-1,-1": 110053,
+      "-1,0": 2034,
+      "-1,1": 2034,
+      "0,-1": 1698,
+      "0,0": 36,
+      "0,1": 30,
+      "1,-1": 1698,
+      "1,0": 30,
+      "1,1": 36
+    }
+  },
+  "conditional_guard_labels": {
+    "shared": [
+      [
+        0.0,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.0
+      ],
+      [
+        0.08333333333333333,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.08333333333333333
+      ]
+    ],
+    "private": [
+      [
+        0.08333333333333333,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.08333333333333333
+      ],
+      [
+        0.08333333333333333,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.08333333333333333
+      ]
+    ],
+    "single": [
+      [
+        0.0,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.0
+      ],
+      [
+        0.0,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.0
+      ]
+    ]
+  },
+  "seed": 260337,
+  "trials_per_colour": 4294967296,
+  "confidence_family": 0.99,
+  "gains_and_witnesses_in_family": 24,
+  "full_record_confidence_family": 0.99,
+  "launch_outcome_rates_in_family": 108,
+  "full_record_rate_half_width": 3.4086319e-05,
+  "read_order": [
+    "red",
+    "green",
+    "other"
+  ],
+  "panels": [
+    {
+      "name": "ordinary",
+      "counts": {
+        "shared": [
+          [
+            897113822,
+            326433261,
+            3071420213
+          ],
+          [
+            326479462,
+            897076059,
+            3071411775
+          ]
+        ],
+        "private": [
+          [
+            824092867,
+            299281822,
+            3171592607
+          ],
+          [
+            299266295,
+            824029332,
+            3171671669
+          ]
+        ],
+        "single": [
+          [
+            984752044,
+            359159939,
+            2951055313
+          ],
+          [
+            359117106,
+            984772649,
+            2951077541
+          ]
+        ]
+      },
+      "material_gains": {
+        "shared": 0.132862147642,
+        "private": 0.122186504537,
+        "single": 0.145664397627
+      },
+      "gain_half_width": 4.4424757e-05,
+      "source_interval": [
+        0.5415051693,
+        0.5490739501
+      ],
+      "full_record_source_interval": [
+        0.5444525892,
+        0.546827943
+      ],
+      "claimed_native_dial_interval": [
+        1.9116210937,
+        1.9138183594
+      ],
+      "forecast_vacant_witness": [
+        0.0451254307,
+        0.0457561626
+      ],
+      "witness_move_quiet": [
+        195246024,
+        4099721272
+      ],
+      "witness_interval": [
+        0.0454278443,
+        0.0454906705
+      ],
+      "generating_settings": {
+        "agreement": 0.5454545454545454,
+        "booked_exposure": 1.913,
+        "faithful": 1.0,
+        "zero_load_penalty": false
+      }
+    },
+    {
+      "name": "held",
+      "counts": {
+        "shared": [
+          [
+            893484158,
+            325069187,
+            3076413951
+          ],
+          [
+            325096466,
+            893448823,
+            3076422007
+          ]
+        ],
+        "private": [
+          [
+            824107385,
+            299249339,
+            3171610572
+          ],
+          [
+            299280954,
+            824073398,
+            3171612944
+          ]
+        ],
+        "single": [
+          [
+            984692427,
+            359152153,
+            2951122716
+          ],
+          [
+            359107209,
+            984785921,
+            2951074166
+          ]
+        ]
+      },
+      "material_gains": {
+        "shared": 0.132337134331,
+        "private": 0.122195399599,
+        "single": 0.145661060931
+      },
+      "gain_half_width": 4.4424757e-05,
+      "source_interval": [
+        0.5640189253,
+        0.5715916515
+      ],
+      "full_record_source_interval": [
+        0.567043324,
+        0.5695734747
+      ],
+      "claimed_native_dial_interval": [
+        1.9123535156,
+        1.9138183594
+      ],
+      "forecast_vacant_witness": [
+        0.0470015771,
+        0.0476326377
+      ],
+      "witness_move_quiet": [
+        203340446,
+        4091626850
+      ],
+      "witness_interval": [
+        0.0473124738,
+        0.0473753
+      ],
+      "generating_settings": {
+        "agreement": 0.5681818181818182,
+        "booked_exposure": 1.913,
+        "faithful": 1.0,
+        "zero_load_penalty": false
+      }
+    },
+    {
+      "name": "held_chart",
+      "counts": {
+        "shared": [
+          [
+            1431390464,
+            377402689,
+            2486174143
+          ],
+          [
+            377411191,
+            1431379313,
+            2486176792
+          ]
+        ],
+        "private": [
+          [
+            1371803199,
+            361745464,
+            2561418633
+          ],
+          [
+            361748468,
+            1371758807,
+            2561460021
+          ]
+        ],
+        "single": [
+          [
+            1509788250,
+            397982387,
+            2387196659
+          ],
+          [
+            397995459,
+            1509779461,
+            2387192376
+          ]
+        ]
+      },
+      "material_gains": {
+        "shared": 0.245398364146,
+        "private": 0.235166874947,
+        "single": 0.258859929745
+      },
+      "gain_half_width": 4.4424757e-05,
+      "source_interval": [
+        0.5644150237,
+        0.5719150708
+      ],
+      "full_record_source_interval": [
+        0.5664307577,
+        0.5696824288
+      ],
+      "claimed_native_dial_interval": null,
+      "forecast_vacant_witness": [
+        0.0470345853,
+        0.0476595893
+      ],
+      "witness_move_quiet": [
+        203357137,
+        4091610159
+      ],
+      "witness_interval": [
+        0.04731636,
+        0.0473791862
+      ],
+      "generating_settings": {
+        "agreement": 0.5681818181818182,
+        "booked_exposure": 2.127,
+        "faithful": 0.72,
+        "zero_load_penalty": false
+      }
+    },
+    {
+      "name": "high_agreement",
+      "counts": {
+        "shared": [
+          [
+            1003531653,
+            356102230,
+            2935333413
+          ],
+          [
+            356126276,
+            1003514444,
+            2935326576
+          ]
+        ],
+        "private": [
+          [
+            986324065,
+            349285481,
+            2959357750
+          ],
+          [
+            349333651,
+            986376824,
+            2959256821
+          ]
+        ],
+        "single": [
+          [
+            1123548884,
+            403710937,
+            2767707475
+          ],
+          [
+            403689519,
+            1123575578,
+            2767702199
+          ]
+        ]
+      },
+      "material_gains": {
+        "shared": 0.150736606563,
+        "private": 0.148322637775,
+        "single": 0.1676059335
+      },
+      "gain_half_width": 4.4424757e-05,
+      "source_interval": [
+        0.8702079594,
+        0.8794231386
+      ],
+      "full_record_source_interval": [
+        0.8735449763,
+        0.8761726914
+      ],
+      "claimed_native_dial_interval": null,
+      "forecast_vacant_witness": [
+        0.0725173299,
+        0.0732852616
+      ],
+      "witness_move_quiet": [
+        313154355,
+        3981812941
+      ],
+      "witness_interval": [
+        0.0728805169,
+        0.0729433431
+      ],
+      "generating_settings": {
+        "agreement": 0.875,
+        "booked_exposure": 1.873,
+        "faithful": 0.88,
+        "zero_load_penalty": false
+      }
+    },
+    {
+      "name": "parked",
+      "counts": {
+        "shared": [
+          [
+            1221350762,
+            740327339,
+            2333289195
+          ],
+          [
+            740298077,
+            1221328652,
+            2333340567
+          ]
+        ],
+        "private": [
+          [
+            1176781661,
+            695815590,
+            2422370045
+          ],
+          [
+            695788470,
+            1176847606,
+            2422331220
+          ]
+        ],
+        "single": [
+          [
+            1279888949,
+            798865611,
+            2216212736
+          ],
+          [
+            798843891,
+            1279868469,
+            2216254936
+          ]
+        ]
+      },
+      "material_gains": {
+        "shared": 0.111997825792,
+        "private": 0.111994474079,
+        "single": 0.111997117754
+      },
+      "gain_half_width": 4.4424757e-05,
+      "source_interval": [
+        0.0,
+        1.0
+      ],
+      "full_record_source_interval": [
+        0.5667456219,
+        0.5693189285
+      ],
+      "claimed_native_dial_interval": null,
+      "forecast_vacant_witness": [
+        0.0,
+        0.0833333334
+      ],
+      "witness_move_quiet": [
+        203370644,
+        4091596652
+      ],
+      "witness_interval": [
+        0.0473195048,
+        0.047382331
+      ],
+      "generating_settings": {
+        "agreement": 0.5681818181818182,
+        "booked_exposure": 0.0,
+        "faithful": 0.72,
+        "zero_load_penalty": false
+      }
+    },
+    {
+      "name": "zero_load_penalty",
+      "counts": {
+        "shared": [
+          [
+            950759127,
+            325092843,
+            3019115326
+          ],
+          [
+            325143891,
+            950736981,
+            3019086424
+          ]
+        ],
+        "private": [
+          [
+            924867977,
+            299259682,
+            3070839637
+          ],
+          [
+            299294599,
+            924830409,
+            3070842288
+          ]
+        ],
+        "single": [
+          [
+            984725644,
+            359121209,
+            2951120443
+          ],
+          [
+            359108884,
+            984722043,
+            2951136369
+          ]
+        ]
+      },
+      "material_gains": {
+        "shared": 0.145665762713,
+        "private": 0.145652343635,
+        "single": 0.145660898881
+      },
+      "gain_half_width": 4.4424757e-05,
+      "source_interval": [
+        0.0,
+        1.0
+      ],
+      "full_record_source_interval": [
+        0.5655073467,
+        0.5700875514
+      ],
+      "claimed_native_dial_interval": [
+        2.0192871093,
+        2.021484375
+      ],
+      "forecast_vacant_witness": [
+        0.0,
+        0.0833333334
+      ],
+      "witness_move_quiet": [
+        203349575,
+        4091617721
+      ],
+      "witness_interval": [
+        0.0473145993,
+        0.0473774255
+      ],
+      "generating_settings": {
+        "agreement": 0.5681818181818182,
+        "booked_exposure": 1.913,
+        "faithful": 1.0,
+        "zero_load_penalty": true
+      }
+    }
+  ],
+  "held_chart_shared_forecast": {
+    "ordinary": [
+      0.2458062658,
+      0.2460744429
+    ],
+    "held": [
+      0.2452727526,
+      0.2455410232
+    ],
+    "observed_shared": [
+      0.2453539393,
+      0.245442789
+    ]
+  }
+}
