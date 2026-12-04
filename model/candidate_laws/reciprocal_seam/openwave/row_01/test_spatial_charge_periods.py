@@ -104,19 +104,23 @@ def test_missing_interior_can_carry_an_independent_period():
     assert abs(d.indices(d.fundamental_cycle(chord))[17]) == 1
 
 
-def test_native_contour_encloses_disconnected_island():
+@pytest.mark.parametrize("removed_rings", [{3}, {1, 2, 3}])
+def test_native_contour_encloses_disconnected_island(removed_rings):
     camera = source_camera()
     _, distances = traverse(camera.physical_neighbors, [HELD[0]])
     full = ScreenDual.from_camera(camera.gateways, camera.edges)
     region = full.measurable_region(p for p, distance in distances.items() if distance <= 6)
     contour, = full.contours(region)
-    owners = {p for p, distance in distances.items() if distance != 3}
+    owners = {p for p, distance in distances.items() if distance not in removed_rings}
     cropped = ScreenDual.from_camera(camera.gateways, camera.edges, owners)
     expected = region & owners
     assert HELD[0] in expected
     assert cropped.indices(contour) == dict.fromkeys(expected, 1)
     reversed_walk = tuple((b, a) for a, b in reversed(contour))
     assert cropped.indices(reversed_walk) == dict.fromkeys(expected, -1)
+    if 1 in removed_rings:
+        with pytest.raises(ValueError, match="edge of the physical camera"):
+            cropped.measurable_region([HELD[0]])
 
 
 def test_missing_or_unresolved_instrument_inputs():

@@ -75,7 +75,9 @@ class ScreenDual:
         for a, b in physical:
             neighbors[a].add(b)
             neighbors[b].add(a)
-        sites = sorted(neighbors)
+        # The crop can retain an owner while omitting all of its incident links.
+        camera_sites = {p for link in all_links for p in link}
+        sites = sorted(camera_sites if selected is None else camera_sites & selected)
         coordinates = screen_coordinates("l202", sites)
         xy = {a: (int(x), int(y)) for a, (x, y, _) in zip(sites, coordinates, strict=True)}
         directions = {(2, -1), (-2, 1), (-1, 2), (1, -2), (1, 1), (-1, -1)}
@@ -84,7 +86,7 @@ class ScreenDual:
         return cls(xy, physical, enrolled_hexagons(neighbors), readings & physical)
 
     def __init__(self, xy, gateways, faces, measured):
-        self.neighbors = defaultdict(set)
+        self.neighbors = {p: set() for p in xy}
         physical = {_edge(a, b) for a, b in gateways}
         for a, b in physical:
             self.neighbors[a].add(b)
@@ -124,7 +126,7 @@ class ScreenDual:
             self.centroids = [tuple(Fraction(sum(xy[p][i] for p in face), len(face)) for i in range(2))
                               for face in self.faces]
 
-        self.boundary = set()
+        self.boundary = {p for p, peers in self.neighbors.items() if not peers}
         self.dual = {}
         self.adjacent = [[] for _ in self.faces]
         for edge in sorted(physical):
