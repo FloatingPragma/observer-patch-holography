@@ -1,0 +1,253 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifestSha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "mountedWiringReceiptSha256": "f5cd3788c7af990062f0a3d561dca975961912c5ba991a2efcff78ef6584f3b6",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "births": [
+    {
+      "a": 1597173462,
+      "b": 1597173463,
+      "slot_a": 1,
+      "slot_b": 1,
+      "rank": 10
+    },
+    {
+      "a": 1597173417,
+      "b": 1597173422,
+      "slot_a": 0,
+      "slot_b": 2,
+      "rank": 20
+    }
+  ],
+  "fullNativeBranchReplays": 448,
+  "wordOrder": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "noReset": [
+    {
+      "input": [
+        0,
+        0
+      ],
+      "branchCountsOutOf16": [
+        16,
+        4
+      ],
+      "acceptedCoinPairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "acceptedChanges": [
+        0,
+        0
+      ]
+    },
+    {
+      "input": [
+        0,
+        1
+      ],
+      "branchCountsOutOf16": [
+        16,
+        4
+      ],
+      "acceptedCoinPairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "acceptedChanges": [
+        0,
+        3
+      ]
+    },
+    {
+      "input": [
+        1,
+        0
+      ],
+      "branchCountsOutOf16": [
+        16,
+        4
+      ],
+      "acceptedCoinPairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "acceptedChanges": [
+        3,
+        0
+      ]
+    },
+    {
+      "input": [
+        1,
+        1
+      ],
+      "branchCountsOutOf16": [
+        16,
+        4
+      ],
+      "acceptedCoinPairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "acceptedChanges": [
+        3,
+        3
+      ]
+    }
+  ],
+  "screenedObserverInterface": "Matched two-sided exits. Late sharp stocks and signed fields coincide at release and after one measured step. Observer collar words are retained separately.",
+  "countsPerInteriorWord": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "referenceUniquelyRequiredOnSameAreaAndVolume": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "biasedPreparationInAndOut": {
+    "weights": [
+      "3/8",
+      "1/8",
+      "1/8",
+      "3/8"
+    ],
+    "pairTransferScoreDifference": "log(3) in the direction from an agreement word to a disagreement word"
+  },
+  "resetPositiveControl": {
+    "fairNativeCoinSquaredWeightsOutOf4": [
+      2,
+      2
+    ],
+    "countsAfterTwoIndependentCoins": [
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "countsAfterOneCommonCoin": [
+      [
+        4,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        4,
+        0
+      ],
+      [
+        0,
+        4,
+        4,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        4
+      ]
+    ],
+    "scope": "Two independent strict reference writes and a commissioned conditional exchange or hold. Not autonomous native equilibration or an area calibration."
+  }
+}

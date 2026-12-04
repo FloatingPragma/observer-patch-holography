@@ -1,0 +1,78 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "cuts": {
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "central_receipt_sha256": "6ea91b500afc1bf5de4e500394901edd3da183e454c4e3d82beee92bded4b037",
+      "centre_native_offset": 1597151118,
+      "bounded_common_prefix_sha256": "b408c0756857d0fcadcbb22742f010a4f6fcbd427421e22c02afbfcc8f9da7b7",
+      "common_prefix_records_by_version": [
+        1,
+        3,
+        5,
+        6,
+        5,
+        9,
+        15
+      ],
+      "common_prefix_records_checked": 44,
+      "exact_local_endpoint_not_proper_time": 3000,
+      "first_halo_version": 3001,
+      "distinct_certified_origins": 13113716,
+      "closed_worldline": false
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "central_receipt_sha256": "8774e4f45dccb4a7ad942af396e649c7e0593d7b905d9a0d9d054588652500da",
+      "centre_native_offset": 1597151118,
+      "bounded_common_prefix_sha256": "b408c0756857d0fcadcbb22742f010a4f6fcbd427421e22c02afbfcc8f9da7b7",
+      "common_prefix_records_by_version": [
+        1,
+        3,
+        5,
+        6,
+        5,
+        9,
+        15
+      ],
+      "common_prefix_records_checked": 44,
+      "exact_local_endpoint_not_proper_time": 7904,
+      "first_halo_version": 7905,
+      "distinct_certified_origins": 91149110,
+      "closed_worldline": false
+    }
+  },
+  "local_placement": {
+    "pairs": 171,
+    "timelike_pairs": 81,
+    "spacelike_pairs": 90,
+    "events": 19,
+    "maximum_chart_time_not_local_version": 400,
+    "order_placement_sha256": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+    "role": "Comparison chart on the same finite records"
+  },
+  "horizon_continuation_controls": {
+    "controls_only": true,
+    "same_flat_optical_prefix_through_any_finite_proper_cut": true,
+    "finite": {
+      "slow_vacuum_tail": {
+        "inverse_time_units": "1/8",
+        "tail_after_transition_integral": "8",
+        "horizon_radius_bounds_open_at_transition_intercept": [
+          "8",
+          "10"
+        ]
+      },
+      "fast_vacuum_tail": {
+        "inverse_time_units": "1",
+        "tail_after_transition_integral": "1",
+        "horizon_radius_bounds_open_at_transition_intercept": [
+          "1",
+          "4"
+        ]
+      }
+    },
+    "constant_optical_rate_tail": "divergent integral, no observer event horizon",
+    "conclusion": "Same finite recent records do not identify either existence or radius without a late-branch/continuation input."
+  }
+}
