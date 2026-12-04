@@ -10,6 +10,8 @@ Select a criterion ID to read its acceptance test and the scope of the evidence.
 
 Several criteria can use the same experiment at different scopes.
 
+**OW-19, OW-26 and OW-27 remain open.** A shared Level 202 test now reads how signed field energy crosses a boundary, identifies an electrical reply at its launch seam and bounds the connected work seen by the two-collar field ledger to exactly zero. The proof chain still needs the corresponding material stress, proper geometry and calibration. [Exact records and row-specific premises](openwave/row_26/field_budget/README.md#which-premises-moved)
+
 ## Common carrier and parameter checks
 
 The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.

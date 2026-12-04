@@ -10,6 +10,8 @@ The [law design study](law_design/README.md) gives the local form of a charge-pr
 
 ## Parallel experiments on mass and gravity
 
+A shared Level 202 replay tracks the field energy through a local boundary and the return of one signed pulse to its sender. It also isolates the field work of the two collar births. The electrical conservation and return controls narrow the missing measurements for all three gravity tracks. [Small common test and remaining premises](row_26/field_budget/README.md)
+
 Two identified Level 202 births supply the joint-record part of the overlap-source theorem on one matched electric chart. The observers' choice to keep a pairing label changes the modular response. The ordinary field comparison provides an exact control for the held-out stress calibration. [Two-collar source test](row_19/TWO_COLLAR_SOURCE.md)
 
 The current row audits test a [neutral below-breakup cohort](row_19/FILTERED_NEUTRAL.md), the [Newton/GEM source and coupling chain](row_26/NEWTON_GEM_AUDIT.md) and [the clock endpoints of a Level 202 field pulse](row_27/FIELD_CLOCK_ENDPOINTS.md). The three official criteria remain open on this candidate.

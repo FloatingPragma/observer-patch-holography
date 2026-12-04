@@ -4,6 +4,8 @@
 
 On the current Level 202 release, two native births give the first joint modular-score input on a matched electric chart. Keeping or dropping the observer's branch label gives distinguishable exact responses, while the measured late material and electric field agree across all four preparations. [Two-collar source and late-reader controls](TWO_COLLAR_SOURCE.md)
 
+The same four arms give different individual electrical work payments but zero connected field work. The stress test must retain the collar information or measure an independent mechanical deformation of the same source. [Four work receipts and controls](../row_26/field_budget/README.md#what-the-observers-read)
+
 The Level 202 neutral three-tag chamber adds a finite bound on a below-breakup cohort. Its energy and retention refer to the commissioned chamber. [Joint charge, energy and connected-occupation test](FILTERED_NEUTRAL.md)
 
 | What observers read | What the tested records establish |

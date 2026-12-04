@@ -2,6 +2,8 @@
 
 On the current Level 202 three-face field chart, the two original booked hands belong to other routes. The signed work receiver and both birth owners have no booked hands in the archive. [Endpoint audit and field controls](FIELD_CLOCK_ENDPOINTS.md)
 
+In the follow-up, the birth observer compares the launch and a signed returning effect on the same seam. The far face responds at field update 3 and the source seam reads the first effect of a parked-versus-responding reflector at update 5. Reversing the circulating signal reverses the reply. The result identifies the electrical round-trip control on one read head. A local proper hand on the same events and an independently identified null channel remain open. [One-seam reply and balance](../row_26/field_budget/README.md#what-the-observers-read)
+
 **Reciprocal Seam, complete 80-observer sphere.** Every observer acquired each switched source’s changed inventory. The other observers’ already enrolled paths and matched terminal hands resolved no source-dependent change. Observers did record different material transfers and different booking outcomes nearby. [Paired experiment and source witness](../row_26/EXTERIOR_SOURCE.md) · [Full observation deposit](../row_26/exterior-source-observations.npz)
 
 ## Three records on the same preparations

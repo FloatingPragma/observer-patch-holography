@@ -4,6 +4,8 @@
 
 ## What the apparatus establishes
 
+On the current Level 202 release, observers can now reconstruct the far region's changing electrical storage from one boundary crossing and an initial reading. All 760 seam and face balances agree on the tested operation. This supplies the free-field energy part of G3 and a separate electrical payment for the source write. It does not identify the matter/actuator work, mechanical traction or their physical normalization. [Local receipts, held boundary control and proof](field_budget/README.md)
+
 On the complete pre-electric 80-observer sphere, 80 source switches gave 12 changed exterior transfers. Across the matched clocks 0 of 1,093 changed their exposure or quadrature bits. The fixed-total relocation repeated this with 23 changed transfers and 0 of 1,076 matched hands changed. Changing the native trial produced changed exposures in all 14 positive controls. These are checks of booked material sensitivity and shared-record continuity on the declared preparations. [Receipt and archive replay](EXTERIOR_SOURCE.md)
 
 The separate Collider two-head survey excludes equal-index quadratic radial trajectories for all 64 configurations and every labeling. Two different clock assignments reproduce the selected scalar range record and give uniform outward motion or outward motion slowing under an inverse-square attraction. Neither schedule was measured at the launches. The latter schedule defines the acceleration parameter and cannot calibrate it. The observer must timestamp each launch and follow an independently identifiable free tag on a surveyed geometry. [Held fifth-harmonic control and both timing assignments](collider_ranging/README.md)

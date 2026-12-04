@@ -1,0 +1,597 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level202R7904ManifestSha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "level202R3000ManifestSha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "units": "field storage and work in squared thirds of charge, no proper time conversion",
+  "sourceSeam": [
+    1557806150,
+    1557806151
+  ],
+  "sourceObserver": 1557806150,
+  "farFace": [
+    1557806168,
+    1557806884,
+    1557806887,
+    1557806886,
+    1557806169,
+    1557806171
+  ],
+  "farRegionSeams": [
+    [
+      1557806884,
+      1557806887
+    ],
+    [
+      1557806886,
+      1557806887
+    ],
+    [
+      1557806169,
+      1557806886
+    ],
+    [
+      1557806169,
+      1557806171
+    ],
+    [
+      1557806168,
+      1557806171
+    ]
+  ],
+  "launchFieldWork": "75/34",
+  "faceAndSeamBalanceChecks": 760,
+  "firstOutwardResponse": {
+    "localUpdate": 3,
+    "emittedOrReceivedSeam": "-4933/4131",
+    "farFace": "-1/81",
+    "parkedReturn": "-4933/4131",
+    "returnContrast": "0"
+  },
+  "firstReturnResponse": {
+    "localUpdate": 5,
+    "emittedOrReceivedSeam": "-547337/334611",
+    "farFace": "-623/6561",
+    "parkedReturn": "-547354/334611",
+    "returnContrast": "1/19683"
+  },
+  "firstInletTransfer": {
+    "update": 3,
+    "influx": "-761/2007666",
+    "receivedStorage": "23937901/17065161",
+    "predictedStorage": "23937901/17065161",
+    "withInletOmittedResidual": "-761/2007666"
+  },
+  "farBudget": [
+    {
+      "update": 1,
+      "influx": "0",
+      "receivedStorage": "811/578",
+      "predictedStorage": "811/578",
+      "withInletOmittedResidual": "0"
+    },
+    {
+      "update": 2,
+      "influx": "0",
+      "receivedStorage": "811/578",
+      "predictedStorage": "811/578",
+      "withInletOmittedResidual": "0"
+    },
+    {
+      "update": 3,
+      "influx": "-761/2007666",
+      "receivedStorage": "23937901/17065161",
+      "predictedStorage": "23937901/17065161",
+      "withInletOmittedResidual": "-761/2007666"
+    },
+    {
+      "update": 4,
+      "influx": "1364/9034497",
+      "receivedStorage": "215464297/153586449",
+      "predictedStorage": "215464297/153586449",
+      "withInletOmittedResidual": "-4121/18068994"
+    },
+    {
+      "update": 5,
+      "influx": "32176081/13172296626",
+      "receivedStorage": "314693938403/223929042642",
+      "predictedStorage": "314693938403/223929042642",
+      "withInletOmittedResidual": "14585936/6586148313"
+    },
+    {
+      "update": 6,
+      "influx": "198510532/177826004451",
+      "receivedStorage": "8503485694969/6046084151334",
+      "predictedStorage": "8503485694969/6046084151334",
+      "withInletOmittedResidual": "592330804/177826004451"
+    },
+    {
+      "update": 7,
+      "influx": "-13806388000/43211719081593",
+      "receivedStorage": "2065877606685467/1469198448774162",
+      "predictedStorage": "2065877606685467/1469198448774162",
+      "withInletOmittedResidual": "130129997372/43211719081593"
+    },
+    {
+      "update": 8,
+      "influx": "19061568913544/1166716415203011",
+      "receivedStorage": "56426788723568105/39668358116902374",
+      "predictedStorage": "56426788723568105/39668358116902374",
+      "withInletOmittedResidual": "22575078842588/1166716415203011"
+    }
+  ],
+  "farBudgetEmptyWithCirculation": [
+    {
+      "update": 1,
+      "influx": "0",
+      "receivedStorage": "5/9248",
+      "gainFromLaunch": "0"
+    },
+    {
+      "update": 2,
+      "influx": "0",
+      "receivedStorage": "5/9248",
+      "gainFromLaunch": "0"
+    },
+    {
+      "update": 3,
+      "influx": "179/4015332",
+      "receivedStorage": "319589/546085152",
+      "gainFromLaunch": "179/4015332"
+    },
+    {
+      "update": 4,
+      "influx": "16673/9034497",
+      "receivedStorage": "11946413/4914766368",
+      "gainFromLaunch": "68303/36137988"
+    },
+    {
+      "update": 5,
+      "influx": "150189725/26344593252",
+      "receivedStorage": "29134737677/3582864682272",
+      "gainFromLaunch": "49995653/6586148313"
+    },
+    {
+      "update": 6,
+      "influx": "791244394/177826004451",
+      "receivedStorage": "1217074867615/96737346421344",
+      "gainFromLaunch": "2141127025/177826004451"
+    },
+    {
+      "update": 7,
+      "influx": "-2646127000/43211719081593",
+      "receivedStorage": "294309699742445/23507175180386592",
+      "gainFromLaunch": "517647740075/43211719081593"
+    },
+    {
+      "update": 8,
+      "influx": "12803407916750/1166716415203011",
+      "receivedStorage": "14911415799758015/634693729870437984",
+      "gainFromLaunch": "26779896898775/1166716415203011"
+    }
+  ],
+  "trace": {
+    "birth": [
+      {
+        "localUpdate": 0,
+        "emittedOrReceivedSeam": "-38/17",
+        "farFace": "0",
+        "parkedReturn": "-38/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 1,
+        "emittedOrReceivedSeam": "-97/51",
+        "farFace": "0",
+        "parkedReturn": "-97/51",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 2,
+        "emittedOrReceivedSeam": "-223/153",
+        "farFace": "0",
+        "parkedReturn": "-223/153",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 3,
+        "emittedOrReceivedSeam": "-4933/4131",
+        "farFace": "-1/81",
+        "parkedReturn": "-4933/4131",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 4,
+        "emittedOrReceivedSeam": "-5273/4131",
+        "farFace": "-4/81",
+        "parkedReturn": "-5273/4131",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 5,
+        "emittedOrReceivedSeam": "-547337/334611",
+        "farFace": "-623/6561",
+        "parkedReturn": "-547354/334611",
+        "returnContrast": "1/19683"
+      },
+      {
+        "localUpdate": 6,
+        "emittedOrReceivedSeam": "-2033623/1003833",
+        "farFace": "-1912/19683",
+        "parkedReturn": "-2034014/1003833",
+        "returnContrast": "23/59049"
+      },
+      {
+        "localUpdate": 7,
+        "emittedOrReceivedSeam": "-59511982/27103491",
+        "farFace": "-4000/531441",
+        "parkedReturn": "-59552425/27103491",
+        "returnContrast": "793/531441"
+      },
+      {
+        "localUpdate": 8,
+        "emittedOrReceivedSeam": "-167108002/81310473",
+        "farFace": "249224/1594323",
+        "parkedReturn": "-167408239/81310473",
+        "returnContrast": "5887/1594323"
+      }
+    ],
+    "quiet": [
+      {
+        "localUpdate": 0,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 1,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 2,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 3,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 4,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 5,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 6,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 7,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 8,
+        "emittedOrReceivedSeam": "13/17",
+        "farFace": "0",
+        "parkedReturn": "13/17",
+        "returnContrast": "0"
+      }
+    ],
+    "reversedCirculation": [
+      {
+        "localUpdate": 0,
+        "emittedOrReceivedSeam": "-41/34",
+        "farFace": "0",
+        "parkedReturn": "-41/34",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 1,
+        "emittedOrReceivedSeam": "-157/102",
+        "farFace": "0",
+        "parkedReturn": "-157/102",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 2,
+        "emittedOrReceivedSeam": "-607/306",
+        "farFace": "0",
+        "parkedReturn": "-607/306",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 3,
+        "emittedOrReceivedSeam": "-18565/8262",
+        "farFace": "1/81",
+        "parkedReturn": "-18565/8262",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 4,
+        "emittedOrReceivedSeam": "-17885/8262",
+        "farFace": "4/81",
+        "parkedReturn": "-17885/8262",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 5,
+        "emittedOrReceivedSeam": "-1208237/669222",
+        "farFace": "623/6561",
+        "parkedReturn": "-1208203/669222",
+        "returnContrast": "-1/19683"
+      },
+      {
+        "localUpdate": 6,
+        "emittedOrReceivedSeam": "-2841487/2007666",
+        "farFace": "1912/19683",
+        "parkedReturn": "-2840705/2007666",
+        "returnContrast": "-23/59049"
+      },
+      {
+        "localUpdate": 7,
+        "emittedOrReceivedSeam": "-67511827/54206982",
+        "farFace": "4000/531441",
+        "parkedReturn": "-67430941/54206982",
+        "returnContrast": "-793/531441"
+      },
+      {
+        "localUpdate": 8,
+        "emittedOrReceivedSeam": "-225391369/162620946",
+        "farFace": "-249224/1594323",
+        "parkedReturn": "-224790895/162620946",
+        "returnContrast": "-5887/1594323"
+      }
+    ],
+    "emptyWithCirculation": [
+      {
+        "localUpdate": 0,
+        "emittedOrReceivedSeam": "-35/68",
+        "farFace": "0",
+        "parkedReturn": "-35/68",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 1,
+        "emittedOrReceivedSeam": "-37/204",
+        "farFace": "0",
+        "parkedReturn": "-37/204",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 2,
+        "emittedOrReceivedSeam": "161/612",
+        "farFace": "0",
+        "parkedReturn": "161/612",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 3,
+        "emittedOrReceivedSeam": "8699/16524",
+        "farFace": "-1/81",
+        "parkedReturn": "8699/16524",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 4,
+        "emittedOrReceivedSeam": "7339/16524",
+        "farFace": "-4/81",
+        "parkedReturn": "7339/16524",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 5,
+        "emittedOrReceivedSeam": "113563/1338444",
+        "farFace": "-623/6561",
+        "parkedReturn": "113495/1338444",
+        "returnContrast": "1/19683"
+      },
+      {
+        "localUpdate": 6,
+        "emittedOrReceivedSeam": "-1225759/4015332",
+        "farFace": "-1912/19683",
+        "parkedReturn": "-1227323/4015332",
+        "returnContrast": "23/59049"
+      },
+      {
+        "localUpdate": 7,
+        "emittedOrReceivedSeam": "-51512137/108413964",
+        "farFace": "-4000/531441",
+        "parkedReturn": "-51673909/108413964",
+        "returnContrast": "793/531441"
+      },
+      {
+        "localUpdate": 8,
+        "emittedOrReceivedSeam": "-108824635/325241892",
+        "farFace": "249224/1594323",
+        "parkedReturn": "-110025583/325241892",
+        "returnContrast": "5887/1594323"
+      }
+    ],
+    "neutralErased": [
+      {
+        "localUpdate": 0,
+        "emittedOrReceivedSeam": "-38/17",
+        "farFace": "0",
+        "parkedReturn": "-38/17",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 1,
+        "emittedOrReceivedSeam": "-97/51",
+        "farFace": "0",
+        "parkedReturn": "-97/51",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 2,
+        "emittedOrReceivedSeam": "-223/153",
+        "farFace": "0",
+        "parkedReturn": "-223/153",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 3,
+        "emittedOrReceivedSeam": "-4933/4131",
+        "farFace": "-1/81",
+        "parkedReturn": "-4933/4131",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 4,
+        "emittedOrReceivedSeam": "-5273/4131",
+        "farFace": "-4/81",
+        "parkedReturn": "-5273/4131",
+        "returnContrast": "0"
+      },
+      {
+        "localUpdate": 5,
+        "emittedOrReceivedSeam": "-547337/334611",
+        "farFace": "-623/6561",
+        "parkedReturn": "-547354/334611",
+        "returnContrast": "1/19683"
+      },
+      {
+        "localUpdate": 6,
+        "emittedOrReceivedSeam": "-2033623/1003833",
+        "farFace": "-1912/19683",
+        "parkedReturn": "-2034014/1003833",
+        "returnContrast": "23/59049"
+      },
+      {
+        "localUpdate": 7,
+        "emittedOrReceivedSeam": "-59511982/27103491",
+        "farFace": "-4000/531441",
+        "parkedReturn": "-59552425/27103491",
+        "returnContrast": "793/531441"
+      },
+      {
+        "localUpdate": 8,
+        "emittedOrReceivedSeam": "-167108002/81310473",
+        "farFace": "249224/1594323",
+        "parkedReturn": "-167408239/81310473",
+        "returnContrast": "5887/1594323"
+      }
+    ]
+  },
+  "twoCollarWork": {
+    "seams": [
+      {
+        "a": 1597173462,
+        "b": 1597173463,
+        "slot_a": 1,
+        "slot_b": 1,
+        "rank": 10
+      },
+      {
+        "a": 1597173417,
+        "b": 1597173422,
+        "slot_a": 0,
+        "slot_b": 2,
+        "rank": 20
+      }
+    ],
+    "armReadings": [
+      {
+        "word": [
+          -2,
+          -2
+        ],
+        "strokes": [
+          {
+            "collar": -2,
+            "current": 0,
+            "fieldWork": "0"
+          },
+          {
+            "collar": -2,
+            "current": 0,
+            "fieldWork": "0"
+          }
+        ],
+        "total": "0"
+      },
+      {
+        "word": [
+          -2,
+          2
+        ],
+        "strokes": [
+          {
+            "collar": -2,
+            "current": 0,
+            "fieldWork": "0"
+          },
+          {
+            "collar": 2,
+            "current": 3,
+            "fieldWork": "3/2"
+          }
+        ],
+        "total": "3/2"
+      },
+      {
+        "word": [
+          2,
+          -2
+        ],
+        "strokes": [
+          {
+            "collar": 2,
+            "current": 3,
+            "fieldWork": "-9/2"
+          },
+          {
+            "collar": -2,
+            "current": 0,
+            "fieldWork": "0"
+          }
+        ],
+        "total": "-9/2"
+      },
+      {
+        "word": [
+          2,
+          2
+        ],
+        "strokes": [
+          {
+            "collar": 2,
+            "current": 3,
+            "fieldWork": "-9/2"
+          },
+          {
+            "collar": 2,
+            "current": 3,
+            "fieldWork": "3/2"
+          }
+        ],
+        "total": "-3"
+      }
+    ],
+    "connectedFieldWork": "0"
+  }
+}
