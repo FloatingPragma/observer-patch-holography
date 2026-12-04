@@ -2,6 +2,8 @@
 
 **HOLD · Criterion-change proposal and research draft.** The current OpenWave row fairly tests whether a model produces a stable, neutral massive excitation. That is a particle test. If the intended target is explaining the extra gravity inferred by observers, requiring that excitation assumes a mechanism that those observations do not measure. Reciprocal Seam does not need a separate dark particle for its proposed explanation. We seek no credit under the current wording and propose no change to the existing mark or pin. [Published criterion](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L121) · [Official cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L454) · [Common audit](../../gravity_submissions/README.md)
 
+On the original cut, the collective signed sum has eight exterior completions at zero and four at either extreme. Retaining both signs separately changes that count to four per pair. This identifies exactly how a choice of compared records changes the entropy split. The independent mechanical stress of the same overlap still needs to be identified. [Matched causal interval and boundary premise](../../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
 ## Proposed observable-first criterion
 
 **With ordinary matter and its gravitational calibration fixed, derive the signed excess gravitational response from the model's own independently identified source. Account for at least one held-out gravitational reading without fitting a new coupling or a source profile to that reading.**
@@ -15,6 +17,8 @@ For a particle explanation, production and free persistence can identify the pro
 3. **Use the same metric response.** Establish the measured Einstein premises on that source. Subtract ordinary-matched Einstein comparisons at the same coupling. The finite result bounds `|Δ(G+Λg) − 8πG_N ΔT_overlap|` by the sum of the residuals. In the static weak spherical exterior, a positive measured enclosed active-stress contrast `ΔM_act = ∫(Δρ + Σ Δp_i) dV` yields the extra inward acceleration `G_N ΔM_act/r²`, with the finite errors propagated. This is the non-particle mechanism. It predicts what clocks, orbits and light will record on the attached optical branch. No direct detection of a microscopic gravitational pull is needed if the measured antecedents already force it. [Full derivation](../GRAVITY_CHAIN.md#the-finite-implication-from-a-local-weighing-to-gravity) · [Machine-checked difference and sign](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L149)
 
 A [late-receiver replay](../LATE_COLLAR_READOUT.md) makes the missing input explicit. Observer 0 can confirm both tagged birth comparisons at the held cut. For the native mechanism, independently establish the signed ordinary-normalized collar coefficient on that decoded proper region or prove it from an equivalent precursor. No directly detectable local gravitational pull is required once the theorem premises are attached.
+
+The [native guard replay](../NATIVE_GUARD_CORRELATION.md) supplies a nonzero joint comparison on the current electric law without imposing an input correlation. Keeping both native births gives the late receiver a measurable selection effect. The source sign or electric covariance is not a normalization of the active stress.
 
 ## What would clear the scientific hold under the proposed test
 

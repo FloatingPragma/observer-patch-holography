@@ -1,0 +1,510 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_sha256": {
+    "aperture.json": "a68e87932dabf243492b7bc8ec3204263558155d0874699294aaae9f3a848174",
+    "primary-reference.json": "2d1307ad85f137121625e246a0f5f67f2d57339bd039274cfdd3df680b444562",
+    "boundary-fibres.json": "30f31d516915271922352fba6cbe8fc3c139f5ec541c7b97912b15c5adafe3cf",
+    "round-trip.json": "25000260fb3d0decd6b45eb69053e12d179c022f9487216e18b008abe121a98c",
+    "readouts.json": "f6d7973e02f8fa0d73ff797a560608f2d8ddcbdba0c429e25802619dd087c8f8"
+  },
+  "inside": [
+    1597173417,
+    1597173462
+  ],
+  "birth_endpoints": [
+    1597173462,
+    1597173463,
+    1597173417,
+    1597173422
+  ],
+  "first_load_and_interval_records": {
+    "receivers": {
+      "1597173417": {
+        "1597173462": [
+          1,
+          2,
+          0
+        ],
+        "1597173463": [
+          2,
+          2,
+          2
+        ],
+        "1597173417": [
+          0,
+          3,
+          0
+        ],
+        "1597173422": [
+          1,
+          0,
+          2
+        ]
+      },
+      "1597173462": {
+        "1597173462": [
+          0,
+          3,
+          0
+        ],
+        "1597173463": [
+          1,
+          1,
+          2
+        ],
+        "1597173417": [
+          1,
+          0,
+          0
+        ],
+        "1597173422": [
+          2,
+          0,
+          2
+        ]
+      }
+    },
+    "sizes": [
+      20,
+      20
+    ],
+    "prepared_load_reports_with_identical_productive_order": {
+      "1597173417": {
+        "0,0": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "0,2": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "2,0": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "2,2": [
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "1597173462": {
+        "0,0": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "0,2": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "2,0": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "2,2": [
+          2,
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    "common_events": [
+      [
+        1597173417,
+        1
+      ],
+      [
+        1597173417,
+        2
+      ],
+      [
+        1597173417,
+        3
+      ],
+      [
+        1597173419,
+        2
+      ],
+      [
+        1597173422,
+        2
+      ],
+      [
+        1597173462,
+        1
+      ],
+      [
+        1597173462,
+        2
+      ],
+      [
+        1597173462,
+        3
+      ],
+      [
+        1597173463,
+        2
+      ],
+      [
+        1597173468,
+        2
+      ]
+    ],
+    "common_pairs": 45,
+    "individual_events": [
+      [
+        [
+          1597173410,
+          2
+        ],
+        [
+          1597173416,
+          2
+        ],
+        [
+          1597173417,
+          0
+        ],
+        [
+          1597173417,
+          1
+        ],
+        [
+          1597173417,
+          2
+        ],
+        [
+          1597173417,
+          3
+        ],
+        [
+          1597173417,
+          4
+        ],
+        [
+          1597173418,
+          2
+        ],
+        [
+          1597173419,
+          1
+        ],
+        [
+          1597173419,
+          2
+        ],
+        [
+          1597173419,
+          3
+        ],
+        [
+          1597173422,
+          1
+        ],
+        [
+          1597173422,
+          2
+        ],
+        [
+          1597173422,
+          3
+        ],
+        [
+          1597173423,
+          2
+        ],
+        [
+          1597173462,
+          1
+        ],
+        [
+          1597173462,
+          2
+        ],
+        [
+          1597173462,
+          3
+        ],
+        [
+          1597173463,
+          2
+        ],
+        [
+          1597173468,
+          2
+        ]
+      ],
+      [
+        [
+          1597173417,
+          1
+        ],
+        [
+          1597173417,
+          2
+        ],
+        [
+          1597173417,
+          3
+        ],
+        [
+          1597173419,
+          2
+        ],
+        [
+          1597173422,
+          2
+        ],
+        [
+          1597173457,
+          2
+        ],
+        [
+          1597173460,
+          2
+        ],
+        [
+          1597173461,
+          2
+        ],
+        [
+          1597173462,
+          0
+        ],
+        [
+          1597173462,
+          1
+        ],
+        [
+          1597173462,
+          2
+        ],
+        [
+          1597173462,
+          3
+        ],
+        [
+          1597173462,
+          4
+        ],
+        [
+          1597173463,
+          1
+        ],
+        [
+          1597173463,
+          2
+        ],
+        [
+          1597173463,
+          3
+        ],
+        [
+          1597173468,
+          1
+        ],
+        [
+          1597173468,
+          2
+        ],
+        [
+          1597173468,
+          3
+        ],
+        [
+          1597173471,
+          2
+        ]
+      ]
+    ]
+  },
+  "union_event_count": 30,
+  "union_pairs": 435,
+  "timelike": 160,
+  "station_xy": {
+    "1597173410": [
+      124,
+      171
+    ],
+    "1597173416": [
+      124,
+      -171
+    ],
+    "1597173417": [
+      96,
+      0
+    ],
+    "1597173418": [
+      222,
+      -75
+    ],
+    "1597173419": [
+      150,
+      -79
+    ],
+    "1597173422": [
+      150,
+      79
+    ],
+    "1597173423": [
+      222,
+      75
+    ],
+    "1597173457": [
+      -28,
+      171
+    ],
+    "1597173460": [
+      -28,
+      -171
+    ],
+    "1597173461": [
+      -126,
+      -75
+    ],
+    "1597173462": [
+      0,
+      0
+    ],
+    "1597173463": [
+      -54,
+      -79
+    ],
+    "1597173468": [
+      -54,
+      79
+    ],
+    "1597173471": [
+      -126,
+      75
+    ]
+  },
+  "time_units_per_local_version_in_witness": 100,
+  "charts": {
+    "surface": {
+      "z_at_1597173422": 0,
+      "x_stretch_y_inverse": "1",
+      "minimum_absolute_squared_interval": "784"
+    },
+    "bulk": {
+      "z_at_1597173422": 20,
+      "x_stretch_y_inverse": "1",
+      "minimum_absolute_squared_interval": "443"
+    },
+    "bulk_shear": {
+      "z_at_1597173422": 20,
+      "x_stretch_y_inverse": "101/100",
+      "minimum_absolute_squared_interval": "12938967671/25502500"
+    }
+  },
+  "kinematic_equal_volume_comparison": {
+    "bulk": {
+      "tetrahedron_volume": "25280",
+      "face_owners": [
+        1597173417,
+        1597173462,
+        1597173422
+      ],
+      "face_area_squared": "15300864",
+      "whole_rim_face_area_squares": [
+        "14379264",
+        "15300864",
+        "17253364",
+        "15294964"
+      ],
+      "whole_rim_area_approximate": 15768.226425107912,
+      "inside_baseline_squared": "9216"
+    },
+    "bulk_shear": {
+      "tetrahedron_volume": "25280",
+      "face_owners": [
+        1597173417,
+        1597173462,
+        1597173422
+      ],
+      "face_area_squared": "382984704/25",
+      "whole_rim_face_area_squares": [
+        "14379264",
+        "382984704/25",
+        "176337462289/10201",
+        "3898956833929/255025"
+      ],
+      "whole_rim_area_approximate": 15773.732370813032,
+      "inside_baseline_squared": "5875776/625"
+    }
+  },
+  "measured_boundary_register": {
+    "total_signs": [
+      -4,
+      0,
+      4
+    ],
+    "exterior_completions": [
+      4,
+      8,
+      4
+    ],
+    "native_probabilities": [
+      "1/4",
+      "1/2",
+      "1/4"
+    ],
+    "resolved_sign_pair_counts": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "direction": "increase probability p of equal inside signs, keep each sign fair",
+    "slope_in_bits_per_unit_p": {
+      "inside": "1",
+      "exterior": "-1"
+    },
+    "matched_portfolios_p": [
+      "1/4",
+      "3/4"
+    ],
+    "inside_difference_bits": "1/2",
+    "exterior_difference_bits": "-1/2"
+  },
+  "held_return_comparison": {
+    "same_native_route_digest_in_all_bins": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b",
+    "booked_exposures_by_total_sign": {
+      "outAndBackForward": {
+        "-4": 6.002940461134084,
+        "0": 6.0024740088509665,
+        "4": 6.0035048796887525
+      },
+      "outAndBackReverse": {
+        "-4": 6.001734892289341,
+        "0": 6.0028667880329,
+        "4": 6.001955645020362
+      },
+      "addedReflectorHold": {
+        "-4": 7.001513977379914,
+        "0": 7.004363255143469,
+        "4": 7.000670408976884
+      }
+    },
+    "simultaneous_99_contrast_bound_booked_exposures": 0.08827923070911466
+  },
+  "scope": "The replayed journal carries first loads. The matched Collider register carries signs and coins. The named cut is shared. Chart lengths and tetrahedron area are comparison predictions. No proper ball, stress or gravitational coupling is calibrated by this test."
+}

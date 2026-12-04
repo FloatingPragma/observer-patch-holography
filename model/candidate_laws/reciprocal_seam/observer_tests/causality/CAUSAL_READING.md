@@ -1,5 +1,7 @@
 # Which Level 202 reading supplies the causal order?
 
+A second exact comparison uses the four actual birth owners of the holographic entropy test. Two inside stations agree on ten shared events. One planar and one nonplanar chart each verify the entire 30-event union, including all 435 strict pair comparisons. A volume-preserving stretch of the nonplanar chart gives a different transverse area. [Named stations, exact chart and entropy comparison](../../openwave/row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
 In OPH the emergent universe of a specified set of observers is the causal history those observers agree on. Each observer can describe it from their own perspective. Their descriptions agree on shared events, causal relations and readings wherever the observers can compare them. [Flagship discussion of agreement](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L524)
 
 Smooth 3+1D spacetime is an effective description of that history when the observers’ records meet the order-and-count theorem’s hypotheses. The exact early fit establishes compatibility of the finite order with the supplied chart. The physical attachment also requires identification of the signal dependencies and calibration of the event counts and local clocks on the same observer set. [Causal precursor and continuum certificate](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1517) · [Source-net order and count proofs](../../../../../paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex)

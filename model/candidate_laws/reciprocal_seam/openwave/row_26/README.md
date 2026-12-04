@@ -1,10 +1,14 @@
 # Fixed-volume gravity test at observer 13
 
+The two inside observers’ intervals now fit a common 30-event surface and bulk chart on the same birth stations as the entropy measurement. A zero inside sum admits eight exterior completions and either extreme admits four. This gives a signed one-bit area target at matched proper volume if the physical edge map holds. [Joined causal and boundary test](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
 The [Newton/GEM audit](NEWTON_GEM_AUDIT.md) traces the available source, range and clock comparisons through the finite Einstein bound and identifies the inputs needed for the attractive inverse-square conclusion and the coupling.
 
 A Level 202 loop now supplies a reversible, signed source-work control with a held two-current prediction. The consistency test keeps that ordinary budget separate from the independent proper-volume and rim measurements needed for the fixed-volume entropy premise. [One common-region setup](CONSISTENCY_SETUP.md)
 
 The [native reference test](causal_stationarity/SELECTED_REFERENCE.md) reproduces four accepted completions per joint word on the archived two-birth overlap. Native repair leaves a biased word mixture unchanged. Two independent native coins in a commissioned exchange give a positive fair-reference control. This is upstream of the ordinary field controls.
+
+The [primary Book replay](causal_stationarity/PRIMARY_REFERENCE.md) now establishes the fair reference on two named Level 202 apertures under the ordinary independent load preparation. Verified native admission and the matched four coin completions saturate the 16-record projection without a commissioned coin reset. This still leaves the complete proper-area algebra to be identified.
 
 A [two-triangle boundary test](causal_stationarity/BOUNDARY_FIBRES.md) measures one, two and four distinct verified coin words on three equal-size carrier rims. An exterior copy adds no independent information when already retained inside. The carrier perimeter does not calibrate the decoded region’s complete holographic area term.
 
