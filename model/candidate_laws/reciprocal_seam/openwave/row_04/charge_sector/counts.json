@@ -1,0 +1,204 @@
+{
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "reporting_owners": 13504501,
+  "owners_including_halo": 14382469,
+  "complete_births": 577724,
+  "peer_load_charge_thirds": {
+    "0,0": 70839,
+    "1,-3": 85705,
+    "1,0": 85813,
+    "1,1": 233214,
+    "2,-3": 70482
+  },
+  "later_charged_home_contacts": 546053,
+  "histories_by_later_contacts": {
+    "0": 197422,
+    "1": 214551,
+    "2": 165751
+  },
+  "all_observed_contacts_force_home_by_totals": 37616,
+  "all_observed_contacts_force_home_with_addressed_loads": 117666,
+  "allowed_home_spectra": {
+    "0,0": {
+      "contact_load_and_charge_only": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "also_preserve_each_owner_load": [
+        [
+          1,
+          -3
+        ]
+      ]
+    },
+    "1,-3": {
+      "contact_load_and_charge_only": [
+        [
+          1,
+          -3
+        ]
+      ],
+      "also_preserve_each_owner_load": [
+        [
+          1,
+          -3
+        ]
+      ]
+    },
+    "1,0": {
+      "contact_load_and_charge_only": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -3
+        ]
+      ],
+      "also_preserve_each_owner_load": [
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "1,1": {
+      "contact_load_and_charge_only": [
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "also_preserve_each_owner_load": [
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "2,-3": {
+      "contact_load_and_charge_only": [
+        [
+          1,
+          -3
+        ],
+        [
+          2,
+          -3
+        ]
+      ],
+      "also_preserve_each_owner_load": [
+        [
+          1,
+          -3
+        ]
+      ]
+    }
+  },
+  "example_by_peer": {
+    "0,0": {
+      "home": 1430257814,
+      "partner": 1430257815,
+      "birth_rank": 1,
+      "peer": 1430257820,
+      "quiet_rank": 22,
+      "slot": 2,
+      "peer_slot": 0
+    },
+    "1,-3": {
+      "home": 1430257814,
+      "partner": 1430257815,
+      "birth_rank": 1,
+      "peer": 1430257897,
+      "quiet_rank": 5,
+      "slot": 0,
+      "peer_slot": 2
+    },
+    "1,0": {
+      "home": 1430258229,
+      "partner": 1430258237,
+      "birth_rank": 2,
+      "peer": 1430258231,
+      "quiet_rank": 26,
+      "slot": 1,
+      "peer_slot": 0
+    },
+    "1,1": {
+      "home": 1430257807,
+      "partner": 1430257806,
+      "birth_rank": 18,
+      "peer": 1430257805,
+      "quiet_rank": 19,
+      "slot": 0,
+      "peer_slot": 1
+    },
+    "2,-3": {
+      "home": 1430257679,
+      "partner": 1430257676,
+      "birth_rank": 7,
+      "peer": 1430257678,
+      "quiet_rank": 8,
+      "slot": 1,
+      "peer_slot": 1
+    }
+  },
+  "opposite_birth_heralds_at_charged_peer": {
+    "born_charge_here": {
+      "native": [
+        "1",
+        "1"
+      ],
+      "full_exchange": [
+        "1",
+        "1"
+      ],
+      "coherent_half_exchange": [
+        "1",
+        "1"
+      ]
+    },
+    "born_charge_at_held_partner": {
+      "native": [
+        "0",
+        "1"
+      ],
+      "full_exchange": [
+        "1",
+        "0"
+      ],
+      "coherent_half_exchange": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  }
+}
