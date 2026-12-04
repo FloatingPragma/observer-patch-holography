@@ -2,6 +2,8 @@
 
 **The same ordinary-mass calibration predicts all three observer comparisons on the published-record spherical construction.** In the held preparation, the inner clock emits once per local unit and the outer clock receives at 0.960442 times that frequency. At a 30° launch angle a pulse bends through 0.312920 radians and returns 0.787218 outer-clock units later than a flat-space signal exchanged between the same angular addresses. Changing the angular light law preserves the clock result and changes both optical results. This identifies which part of the argument depends on how light propagates. All the clock, scope and mirror records here come from a simulation. [Protocol](PROTOCOL.md) · [Recorded ticks and forecast intervals](results.json)
 
+Two stationary beacons at 120 degrees separation also time a pair of individually emitted, off-axis marks in each direction. The held source gives reciprocal frequency ratios of 0.9938361 and 1.0062021 between areal radii 8 and 12. [Two-mark clock transfer, source and replay](TWO_MARKS.md)
+
 | Posted stock | Launch sine | Finite-distance bending (rad) | Excess radar time | Outer received / inner emitted frequency |
 | --- | ---: | ---: | ---: | ---: |
 | Blank | 1/2 | 0 | 0 | 1 |

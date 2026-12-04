@@ -1,0 +1,2383 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "owners": [
+    1557806148,
+    1557806150,
+    1557806151,
+    1557806168,
+    1557806169,
+    1557806171,
+    1557806192,
+    1557806856,
+    1557806857,
+    1557806859,
+    1557806884,
+    1557806886,
+    1557806887,
+    1557806904
+  ],
+  "oriented_edges": [
+    [
+      1557806148,
+      1557806151
+    ],
+    [
+      1557806148,
+      1557806192
+    ],
+    [
+      1557806148,
+      1557806856
+    ],
+    [
+      1557806150,
+      1557806151
+    ],
+    [
+      1557806150,
+      1557806857
+    ],
+    [
+      1557806168,
+      1557806171
+    ],
+    [
+      1557806168,
+      1557806192
+    ],
+    [
+      1557806168,
+      1557806884
+    ],
+    [
+      1557806169,
+      1557806171
+    ],
+    [
+      1557806169,
+      1557806886
+    ],
+    [
+      1557806856,
+      1557806859
+    ],
+    [
+      1557806856,
+      1557806904
+    ],
+    [
+      1557806857,
+      1557806859
+    ],
+    [
+      1557806884,
+      1557806887
+    ],
+    [
+      1557806884,
+      1557806904
+    ],
+    [
+      1557806886,
+      1557806887
+    ]
+  ],
+  "routed_ring": [
+    1557806151,
+    1557806148,
+    1557806856,
+    1557806859,
+    1557806857,
+    1557806150
+  ],
+  "side_owner": 1557806192,
+  "source_hub": 1557806168,
+  "preparations": {
+    "blank": {
+      "electric_storage": "0",
+      "opening_stocks": [
+        4,
+        4,
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "opening_flux": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "star": {
+      "electric_storage": "3/2",
+      "opening_stocks": [
+        4,
+        4,
+        0,
+        5,
+        4,
+        2,
+        3,
+        4,
+        4,
+        4,
+        1,
+        4,
+        4,
+        4
+      ],
+      "opening_flux": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "star_loop": {
+      "electric_storage": "57/2",
+      "opening_stocks": [
+        4,
+        4,
+        0,
+        5,
+        4,
+        2,
+        3,
+        4,
+        4,
+        4,
+        1,
+        4,
+        4,
+        4
+      ],
+      "opening_flux": [
+        -3,
+        0,
+        3,
+        3,
+        -3,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        3,
+        0,
+        -3,
+        0,
+        0,
+        0
+      ]
+    },
+    "relocated_hub": {
+      "electric_storage": "11/2",
+      "opening_stocks": [
+        4,
+        4,
+        0,
+        2,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        1,
+        4,
+        4,
+        4
+      ],
+      "opening_flux": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "outcome_order": [
+    "first_exit",
+    "second_exit",
+    "side_escape"
+  ],
+  "readings": [
+    {
+      "source": "blank",
+      "angle_pi_over_6": 0,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "0",
+            "1",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806859,
+              4,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1",
+            "0",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              4,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              4,
+              "1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              4,
+              "1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "1/2"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1",
+        "0"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "blank",
+      "angle_pi_over_6": 1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/16 + 1/2",
+            "sqrt(3)/16 + 1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "sqrt(3)/16 + 1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "sqrt(3)/16 + 1/4"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "sqrt(3)/16 + 1/4",
+            "sqrt(3)/16 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "sqrt(3)/16 + 1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "sqrt(3)/16 + 1/2"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/8 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 5/8",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              4,
+              "3*sqrt(3)/16 + 5/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 5/8",
+            "1/8 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "3*sqrt(3)/16 + 5/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4",
+        "sqrt(3)/4 + 1/2"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "blank",
+      "angle_pi_over_6": -1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/16 + 1/2",
+            "sqrt(3)/16 + 1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "sqrt(3)/16 + 1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "sqrt(3)/16 + 1/4"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "sqrt(3)/16 + 1/4",
+            "sqrt(3)/16 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "sqrt(3)/16 + 1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "sqrt(3)/16 + 1/2"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 5/8",
+            "1/8 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "3*sqrt(3)/16 + 5/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/8 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 5/8",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              4,
+              "3*sqrt(3)/16 + 5/8"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4",
+        "-1/2 - sqrt(3)/4"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "blank",
+      "angle_pi_over_6": 3,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/8",
+            "5/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "5/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "5/8",
+            "1/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "5/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "5/8",
+            "1/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "5/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/8",
+            "5/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "5/8"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1/2",
+        "-1/2"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star",
+      "angle_pi_over_6": 0,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "0",
+            "1",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806859,
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1",
+            "0",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1",
+        "0"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star",
+      "angle_pi_over_6": 1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/8 + 1/2",
+            "1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/4",
+            "sqrt(3)/8 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3/16 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 9/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "1/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 9/16",
+            "3/16 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "1/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4 - sqrt(3)/8",
+        "3/8 + sqrt(3)/4"
+      ],
+      "normalized_coherence_squared": "sqrt(3)/4 + 1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star",
+      "angle_pi_over_6": -1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/8 + 1/2",
+            "1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/4",
+            "sqrt(3)/8 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 9/16",
+            "3/16 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "1/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3/16 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 9/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "1/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4 - sqrt(3)/8",
+        "-sqrt(3)/4 - 3/8"
+      ],
+      "normalized_coherence_squared": "sqrt(3)/4 + 1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star",
+      "angle_pi_over_6": 3,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/8",
+            "5/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "5/8",
+            "1/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3/8",
+            "3/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3/8",
+            "3/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1/2",
+        "0"
+      ],
+      "normalized_coherence_squared": "1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star_loop",
+      "angle_pi_over_6": 0,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "0",
+            "1",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806859,
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1",
+            "0",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1",
+        "0"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star_loop",
+      "angle_pi_over_6": 1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/8 + 1/2",
+            "1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/4",
+            "sqrt(3)/8 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3/16 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 9/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "1/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 9/16",
+            "3/16 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "1/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4 - sqrt(3)/8",
+        "3/8 + sqrt(3)/4"
+      ],
+      "normalized_coherence_squared": "sqrt(3)/4 + 1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star_loop",
+      "angle_pi_over_6": -1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/8 + 1/2",
+            "1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/4",
+            "sqrt(3)/8 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 9/16",
+            "3/16 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "1/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3/16 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 9/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "1/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4 - sqrt(3)/8",
+        "-sqrt(3)/4 - 3/8"
+      ],
+      "normalized_coherence_squared": "sqrt(3)/4 + 1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "star_loop",
+      "angle_pi_over_6": 3,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/8",
+            "5/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "5/8",
+            "1/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3/8",
+            "3/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3/8",
+            "3/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1/2",
+        "0"
+      ],
+      "normalized_coherence_squared": "1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "relocated_hub",
+      "angle_pi_over_6": 0,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "0",
+            "1",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806859,
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1",
+            "0",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1",
+        "0"
+      ],
+      "normalized_coherence_squared": "1",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "relocated_hub",
+      "angle_pi_over_6": 1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/8 + 1/2",
+            "1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/4",
+            "sqrt(3)/8 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3/16 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 9/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "1/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 9/16",
+            "3/16 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "1/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4 - sqrt(3)/8",
+        "3/8 + sqrt(3)/4"
+      ],
+      "normalized_coherence_squared": "sqrt(3)/4 + 1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "relocated_hub",
+      "angle_pi_over_6": -1,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "sqrt(3)/8 + 1/2",
+            "1/4",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "1/4",
+            "sqrt(3)/8 + 1/2",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/16 + 1/8"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "3*sqrt(3)/16 + 3/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3*sqrt(3)/16 + 9/16",
+            "3/16 - sqrt(3)/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "1/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3/16 - sqrt(3)/16",
+            "3*sqrt(3)/16 + 9/16",
+            "1/4 - sqrt(3)/8"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4 - sqrt(3)/8"
+            ],
+            [
+              1557806856,
+              3,
+              "1/16"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8 - sqrt(3)/16"
+            ],
+            [
+              1557806859,
+              3,
+              "sqrt(3)/4 + 7/16"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8 - sqrt(3)/16"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "-1/4 - sqrt(3)/8",
+        "-sqrt(3)/4 - 3/8"
+      ],
+      "normalized_coherence_squared": "sqrt(3)/4 + 1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "source": "relocated_hub",
+      "angle_pi_over_6": 3,
+      "banks": [
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "1/8",
+            "5/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/2"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 0,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "5/8",
+            "1/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/2"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": 1,
+          "vacancy_probabilities": [
+            "3/8",
+            "3/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "launch_quadrature": 1,
+          "recombiner_sign": -1,
+          "vacancy_probabilities": [
+            "3/8",
+            "3/8",
+            "1/4"
+          ],
+          "vacancy_and_side_stock": [
+            [
+              1557806192,
+              0,
+              "1/4"
+            ],
+            [
+              1557806856,
+              3,
+              "1/4"
+            ],
+            [
+              1557806856,
+              4,
+              "1/8"
+            ],
+            [
+              1557806859,
+              3,
+              "1/4"
+            ],
+            [
+              1557806859,
+              4,
+              "1/8"
+            ]
+          ]
+        }
+      ],
+      "exit_difference_quadratures": [
+        "1/2",
+        "0"
+      ],
+      "normalized_coherence_squared": "1/2",
+      "vacancy_probabilities_after_echo": [
+        "0",
+        "1",
+        "0"
+      ]
+    }
+  ]
+}

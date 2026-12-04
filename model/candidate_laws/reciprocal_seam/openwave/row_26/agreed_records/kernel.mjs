@@ -8,7 +8,7 @@ import {
 
 const collider = new URL('../../../../../../../large-defect-collider/docs/LSS/', import.meta.url);
 const binary = readFileSync(new URL('engine/lss.wasm', collider));
-const reader = readFileSync(new URL('electric-field.js', collider));
+const reader = readFileSync(new URL('electric-field.js', collider), 'utf8').replaceAll('\r\n', '\n');
 const kernel = (await WebAssembly.instantiate(binary)).instance.exports;
 const guard = 1597173357n;
 const exterior = 1597173359n;

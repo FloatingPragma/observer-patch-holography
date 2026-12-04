@@ -402,6 +402,13 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
             ev.assessment.validate_support('OW-02', {'evidence': [], 'show_evidence_on_scorecard': switch}, {}, {})
 
 
+def test_off_axis_clock_receipt_is_attributed_to_the_published_record_dust():
+    receipt = 'model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/dust-clocks.json'
+    for candidate in ('reciprocal_seam', 'interval_echo', 'interval_echo_published_records'):
+        evidence = ev.criterion(ev.evaluate(candidate), 'OW-27')['evidence']
+        assert (receipt in evidence) == (candidate == 'interval_echo_published_records')
+
+
 def test_every_scorecard_requirement_links_to_its_own_evidence_heading():
 
     ledger = ev.HERE / 'EVIDENCE.md'

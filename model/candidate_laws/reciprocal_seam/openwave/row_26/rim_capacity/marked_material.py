@@ -29,12 +29,23 @@ from .acquire import (
     outside_readers,
 )
 from ..agreed_records.replay import read_kernel
+from .receipt_verification import verify_receipt
 
 # Addresses chosen before the response comparison: the two mounted exterior
 # readers, and one other exterior launch neighbour of each. The guard reads the tag.
 PORTS = ((1597173358, OUTSIDE[0], GUARD), (1597173375, OUTSIDE[1], PRIVATE))
 EXPOSURES = (0, 1, 2)
 RED, GREEN, NEUTRAL = 1, 2, 4
+
+MEASURED_FIELDS = {"contrast_gain_by_guard_load[][]"} | {
+    f"conditional_guard_profiles.{guard}.{field}[]"
+    for guard in (GUARD, PRIVATE)
+    for field in ("agree", "disagree", "per_unit_agreement", "ordinary", "held", "held_minus_ordinary")
+}
+
+
+def verify(result, path=HERE / "marked-material.json"):
+    verify_receipt(path, result, MEASURED_FIELDS, abs_tol=2e-16)
 
 
 @cache
@@ -206,14 +217,11 @@ if __name__ == "__main__":
     cli.add_argument("--archive", type=Path, default=ARCHIVE)
     cli.add_argument("--verify", action="store_true")
     args = cli.parse_args()
-    result = json.dumps(readout(args.archive), indent=2) + "\n"
+    result = readout(args.archive)
     if args.verify:
-        require(
-            result == (HERE / "marked-material.json").read_text(),
-            "Material messages differ",
-        )
+        verify(result)
         print(
             "Verified two colour launches, their source-dependent difference, the control guard and blocked paths."
         )
     else:
-        print(result, end="")
+        print(json.dumps(result, indent=2))

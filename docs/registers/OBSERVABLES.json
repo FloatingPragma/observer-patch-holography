@@ -7872,7 +7872,8 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_word_refresh/WordRefresh.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/controller_record_custody/RecordCustody.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refresh_cycle_ledger/RefreshCycle.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/MaterialSink.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/MaterialSink.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/DecoderPremiseGates.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7932,7 +7933,10 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/refresh_cycle_ledger/verify.py",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/records.json.gz",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/__main__.py",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/verify.py"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/native_material_sink/verify.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/stationarity.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/native-paths.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -7952,7 +7956,9 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/CommonClock.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/SourceRays.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/SourceRays.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/AdaptiveOpticalReadout.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/CoherentFluxTranslation.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8029,7 +8035,13 @@
     "code/matched_einstein_limit/native_common_geometry/pixel_effects.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/common_rulers/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row27_metric/source_rays/results.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_response/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_response/pulse-reader.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_response/feedback.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_response/clocks.json",
+    "model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/TWO_MARKS.md",
+    "model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/dust-clocks.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
