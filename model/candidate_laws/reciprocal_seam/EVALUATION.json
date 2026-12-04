@@ -2890,9 +2890,24 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The finite primary event is demonstrated for conjugate weak-stock charge excesses. At a native strict contact both readings return to their reference with probability 1/2. With a curl-free input the clearing branch launches a field pulse. Seven flux readings at one remote seam recover its energy. Equal input field energies with opposite circulation give different radiated energies on the same healed matter, so the two disappearing charges alone do not set a conversion energy. Physical particle and antiparticle rest energies and the positronium photon counts require independent measurements.",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Strict removal of two conjugate charge excesses and calorimetry of the outgoing field",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_08/radiative-readout.json",
+      "observer": "The two rank-49 source owners at Level 202 offsets 1557806150 and 1557806151 and a remote seam at 1557806886–1557806887.",
+      "instrument": "Two signed charge and load readers, the native strict collar, and seven successive signed flux readings on a calibrated three-face aperture.",
+      "clock": "One ordinary service followed by six free field steps of one third. A separate mobile-source comparison varies the incoming material exposure.",
+      "outcomes": "The clearing half gives remote wave energy 35/408 in squared-field units from the curl-free preparation. The nonclearing half is dark. Of 37 archived camera contacts, 20 clear. On matched field replays 14 of those 20 cross the nominated remote detector's finite threshold by tick 64."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/native-channel.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/contact-survey.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/radiative-readout.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/incoming-collision.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/balanced-collision.json"
+     ]
     },
     {
      "id": "OW-09",
@@ -3182,9 +3197,24 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L125"
      ],
-     "status": "open",
-     "note": "Matched Level 202 branches have different signed electric records and identical ordinary material custody through 932 contacts per arm. Booked full swaps move the charge with the same outcome under all three flux preparations. Exact one-cell current and field readings satisfy the finite field action at fixed recorded sources. A reciprocal action and calibrated boost and light-cone comparisons remain open.",
+     "status": "partial",
+     "note": "A planar optical clock and ruler converge to Lorentz boosts with a bounded finite error. Seven receivers distinguish the predicted held waveform from common slicing. At ideal resolution a sharp circulation on the finite screen arrives before the long-wave cone. The existing one-cell action is stationary for fixed measured sources, and the 932 contacts per arm preserve ordinary material custody across the three incoming flux preparations. On both Level 202 cuts the rank-43 repair transfers an electric unit at a gateway omitted by the productive journal order. Neither endpoint has a terminal hand at that contact. The transported material clock on scheduled copies reads its active exposure. A common bulk cone, free material contraction and reciprocal field–matter dynamics require additional physical records.",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Held optical waveforms in a moving planar phase frame",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/phase-frame.json",
+      "observer": "Seven receiving lines on a periodic screen reconstructed from the signed Level 202 field stencil.",
+      "instrument": "Two traveling field phases set a clock and ruler. Local two-sample magnetic readings and a separate array analyzer read held second and third harmonics.",
+      "clock": "A common field calendar and an independently prepared stationary wave pair with matched geometric-mean winding.",
+      "outcomes": "At period 512 the limiting Lorentz boost predicts the held waveform within 0.0161 on a unit-amplitude scale against a bound of 0.0312. Using the measured finite optical clock and ruler gives a maximum error of 0.01338 against a bound of 0.03738. A common-time control with the same ruler and the same clock reading at its moving origin misses by 0.89894. The optical spacing ratio is 0.6 and the moving-origin tick rate is 0.599906."
+     },
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/phase-frame.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/birth-signal.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/journal.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/clock-signal.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/signal-cone.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/chart.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_21/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_21/reciprocity.py",
       "model/candidate_laws/reciprocal_seam/openwave/row_21/action_replay.py"
@@ -3327,7 +3357,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",
-     "note": "HOLD for submission. Two guide paths between the same Level 202 reflectors give distinct measured lengths. Both leave the echo shell. Its proper area remains undetermined. On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon. A proper clock and two verified round-waist areas in any common unit determine the static radius. The two longer Level 202 reflector counts give a ratio of 4.4, above the 99% upper bound of 4.14161 for the proposed area reader.",
+     "note": "HOLD for submission. Two guide paths between the same Level 202 reflectors give distinct measured lengths. Both leave the echo shell. Its proper area remains undetermined. On the registered clock branch, the Level 10 outbound calibration predicts all 32 held-out Level 202 clock counts. Through journal version 16, a flat geometry and two de Sitter radii reproduce the central observer’s 344 sharp readings and the same 84 direct and 46 transverse returns under the specified relay. All three geometries also fit the separate seven-mark beacon comparison. The relative clock calibration supplies no proper-time attachment for that beacon or independent shell area. The horizon amplitude and corresponding acceleration follow if the observer identifies the physical horizon. A proper clock and two verified round-waist areas in any common unit determine the static radius. The two longer Level 202 reflector counts give a ratio of 4.4, above the 99% upper bound of 4.14161 for the proposed area reader. In a rank-49 field flight on commissioned Level 202 wiring, three spectral lines and independently sampled marker intervals give a duration-to-frequency ratio of 0.99851–1.00141 at the controlled frequency ratio near two. The sampled clock duties and scheduled operations are inputs. This tests the clock reader without supplying the physical attachment to the cosmological horizon or a native sky prediction.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_28/BEACON_READBACK.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_28/clock-curvature-test.json",
@@ -3335,7 +3365,9 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_28/transverse_guide.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/shell-lapse.json",
-      "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/ShellLapse.lean"
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/waist_test/ShellLapse.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/layer2_predictions/same_flight/same-flight.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/layer2_predictions/same_flight/sky.json"
      ],
      "demonstrated_measurement": {
       "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
@@ -3412,9 +3444,17 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#L467",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467"
      ],
-     "status": "open",
-     "note": "On a prepared Level 202 face, three different spatial translation settings all give zero relative temporal phase advance under ordinary settled repair. A charged preparation gives distinguishable field histories. A remote field signal can arrive at vacant ports. Physical Klein–Gordon dispersion on a freely propagating matter excitation remains open.",
+     "status": "partial",
+     "note": "One neutral stock disperses on a periodic screen of twelve-port cells with all physical bonds open during flight. The complete spectrum has seven conical doublets and ten flat bands. The lowest doublet gives a massive longitudinal Klein–Gordon limit referenced to its valley, with mass set by the selected transverse phase and a uniform finite error bound. Archived mouth assignments and missing enrollments change the observed signal. The periodic wiring and continuous exposure are specified preparations. Ordinary settled repair gives zero free temporal advance at all three tested spatial settings. A field pulse can reach a vacant receiver.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-spectrum.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/port-graph.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/port-transfer.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/camera-matter.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/matter-readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/matter-transport.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/routed-matter.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/FLUX_RELEASE.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/flux-release.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/flux_release.mjs",
@@ -3428,11 +3468,14 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_30/arrival-reader.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/reconstruction/results.json"
      ],
-     "show_evidence_on_scorecard": true,
      "demonstrated_measurement": {
-      "label": "Three neutral translation settings have zero relative free temporal phase on settled matter",
-      "kind": "mixed",
-      "source": "model/candidate_laws/reciprocal_seam/openwave/row_30/FLUX_RELEASE.md"
+      "label": "Signed neutral-matter frequencies about a conical crossing on a passive twelve-port screen",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-readings.json",
+      "observer": "Material-port observers on the periodic two-cell screen, compared to a stationary neutral at the valley.",
+      "instrument": "Two translation readers, a coarse filter for the branch, a signed phase reader, a material dimer clock on a supplied calendar and terminal stock-load detectors.",
+      "clock": "A common continuous exposure of the internal and gateway bond generators, held fixed during free flight.",
+      "outcomes": "At zero longitudinal offset and transverse offset two, the positive frequency lies between 0.000079925 and 0.000080237 per exchange exposure including dimer calibration uncertainty. The other branch gives a negative reading. Two localized packets arrive on average 8.978 strips to the left and 8.984 to the right after 1,024 clock alternations. Ordinary services give stationary loads."
      }
     },
     {
