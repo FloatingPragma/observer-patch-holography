@@ -1,0 +1,165 @@
+{
+  "coverages": [
+    {
+      "aperture": "archived_enrollment",
+      "cross_checked_native_updates": 24,
+      "nonzero_source_steps_cross_checked": 13,
+      "shutter_return_words": [
+        {
+          "best_template_shift_updates": 0,
+          "exact_early_echo_sha256": "8c97c8fc109172a5c91e870a65abb8d61423e73de8b070639d1b92121ab5ece2",
+          "face_owners": [
+            1557807000,
+            1557807003,
+            1557807002,
+            1557807025,
+            1557807027,
+            1557807024
+          ],
+          "filtered_envelope_peak_index_before_176": 89,
+          "first_signed_echo_update": 14,
+          "late_relative_records_identical": 168,
+          "squared_shape_discrepancy": 0.00324587,
+          "target_face": [
+            0,
+            -5
+          ],
+          "template_shift_boundary_hit": true
+        },
+        {
+          "best_template_shift_updates": 22,
+          "exact_early_echo_sha256": "410ed8886173a076d1316afd9d02fc86ea9c2a0f816045fd4b66b3ab728dd97f",
+          "face_owners": [
+            1557806245,
+            1557806253,
+            1557806255,
+            1557806252,
+            1557806246,
+            1557806247
+          ],
+          "filtered_envelope_peak_index_before_176": 109,
+          "first_signed_echo_update": 18,
+          "late_relative_records_identical": 168,
+          "squared_shape_discrepancy": 0.1772336,
+          "target_face": [
+            2,
+            -5
+          ],
+          "template_shift_boundary_hit": false
+        },
+        {
+          "best_template_shift_updates": 52,
+          "exact_early_echo_sha256": "9c6b02f91867f1d65e3a6e596268c9b2fccc16c24a2e38376f0c38f96a723b9a",
+          "face_owners": [
+            1557806248,
+            1557806292,
+            1557806295,
+            1557806294,
+            1557806249,
+            1557806251
+          ],
+          "filtered_envelope_peak_index_before_176": 151,
+          "first_signed_echo_update": 22,
+          "held_peak_index_prediction_from_first_two": 129,
+          "held_shift_prediction_from_first_two": 44,
+          "late_relative_records_identical": 168,
+          "squared_shape_discrepancy": 0.19762926,
+          "target_face": [
+            4,
+            -5
+          ],
+          "template_shift_boundary_hit": true
+        }
+      ],
+      "untimed_modal_diagnostic": {
+        "modes_below_one_third_numerical": 0,
+        "squared_free_magnetic_modal_amplitude_in_band_fraction_numerical": 0.0
+      }
+    },
+    {
+      "aperture": "all_gateway_rebooking",
+      "cross_checked_native_updates": 24,
+      "nonzero_source_steps_cross_checked": 13,
+      "shutter_return_words": [
+        {
+          "best_template_shift_updates": 32,
+          "exact_early_echo_sha256": "592d0f7e83fc5afcbadf8fc8e577dab419df947ff5982a86870950eacb37c2e2",
+          "face_owners": [
+            1557807000,
+            1557807003,
+            1557807002,
+            1557807025,
+            1557807027,
+            1557807024
+          ],
+          "filtered_envelope_peak_index_before_176": 119,
+          "first_signed_echo_update": 14,
+          "late_relative_records_identical": 168,
+          "squared_shape_discrepancy": 0.01295669,
+          "target_face": [
+            0,
+            -5
+          ],
+          "template_shift_boundary_hit": false
+        },
+        {
+          "best_template_shift_updates": 44,
+          "exact_early_echo_sha256": "42e8b976747f3ed6244d48914a443b026f8c90a9b4f73a8a57a2ef19641303eb",
+          "face_owners": [
+            1557806245,
+            1557806253,
+            1557806255,
+            1557806252,
+            1557806246,
+            1557806247
+          ],
+          "filtered_envelope_peak_index_before_176": 134,
+          "first_signed_echo_update": 18,
+          "late_relative_records_identical": 168,
+          "squared_shape_discrepancy": 0.1605655,
+          "target_face": [
+            2,
+            -5
+          ],
+          "template_shift_boundary_hit": false
+        },
+        {
+          "best_template_shift_updates": 52,
+          "exact_early_echo_sha256": "23b6c62c6a5e508fb077a2ee6a47c3e9d0003a6e10650ba95ff899f7ab69b00f",
+          "face_owners": [
+            1557806248,
+            1557806292,
+            1557806295,
+            1557806294,
+            1557806249,
+            1557806251
+          ],
+          "filtered_envelope_peak_index_before_176": 154,
+          "first_signed_echo_update": 22,
+          "held_peak_index_prediction_from_first_two": 149,
+          "held_shift_prediction_from_first_two": 56,
+          "late_relative_records_identical": 168,
+          "squared_shape_discrepancy": 0.18727014,
+          "target_face": [
+            4,
+            -5
+          ],
+          "template_shift_boundary_hit": true
+        }
+      ],
+      "untimed_modal_diagnostic": {
+        "modes_below_one_third_numerical": 17,
+        "squared_free_magnetic_modal_amplitude_in_band_fraction_numerical": 0.8692389
+      }
+    }
+  ],
+  "input_fraction_power_below_one_third_radian_per_update": 0.92021089,
+  "late_launch_offset_updates": 24,
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "scope": "Integer closed stock drive followed by free field, on static prepared masks. No moving beacon or calibrated light flight. Causal filtered lag fit is diagnostic.",
+  "signed_windings": 406,
+  "source_face": [
+    -2,
+    -5
+  ]
+}

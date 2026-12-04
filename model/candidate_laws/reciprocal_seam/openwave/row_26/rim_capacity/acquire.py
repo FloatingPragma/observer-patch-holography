@@ -63,10 +63,11 @@ POSITIONS = {
 }
 
 
-def outside_readers():
-    instrument = json.loads(
-        subprocess.check_output(["node", str(HERE / "exchange.mjs")], text=True)
-    )
+def outside_readers(seams=None):
+    command = ["node", str(HERE / "exchange.mjs")]
+    if seams is not None:
+        command.append(json.dumps(seams))
+    instrument = json.loads(subprocess.check_output(command, text=True))
     # The established coloured-stock analyser reads two qutrits. Marginalize a
     # stationary comparison partner. Only the receiving observer's outcome is retained.
     readers, _ = local_readers()
