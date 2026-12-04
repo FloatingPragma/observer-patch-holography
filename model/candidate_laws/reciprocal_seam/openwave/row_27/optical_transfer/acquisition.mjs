@@ -120,6 +120,13 @@ function collect(fine) {
     const field = new ElectricField(edges, [], reference);
     const stocks = openingStocks(fine);
     const [left, right] = prepare(field, stocks, branches);
+    // Prove that grouping by the two currents preserves every seam input
+    // to the free update, including on branches sharing a stock exit.
+    const expected = [...initial];
+    expected[birthIndex[0]] += 3 * left.current;
+    expected[birthIndex[1]] += 3 * right.current;
+    const flux = () => edges.map(([a, b]) => showFraction(field.read(a, b)));
+    assert.deepEqual(flux(), expected.map(String));
     const key = [left.current, right.current].join(",");
     const counts = source_counts[left.collar === right.collar ? "equal" : "opposite"];
     counts[key] = (counts[key] ?? 0) + 1;
@@ -127,6 +134,14 @@ function collect(fine) {
     const exit = JSON.stringify([key, labels]);
     if (exits.has(exit)) return;
     exits.add(exit);
+    // Other post-repair stocks can lie on a launch tour. Test the positive
+    // winding on each exit, then undo it before testing the next installation.
+    for (let j = 0; j < installations.length; j++) {
+      launch(field, stocks, j, 1);
+      assert.deepEqual(flux(), expected.map((v, k) => String(v + replay.native.signatures[j][k])));
+      launch(field, stocks, j, -1);
+      assert.deepEqual(flux(), expected.map(String));
+    }
     const before = edges.map(([a, b]) => field.read(a, b));
     relay(field, stocks);
     const shift = edges.map(([a, b], i) => Number(showFraction(subtract(field.read(a,b), before[i]))));

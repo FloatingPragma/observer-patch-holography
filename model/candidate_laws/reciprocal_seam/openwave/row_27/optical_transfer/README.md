@@ -99,12 +99,16 @@ From the OPH root, install the model test requirements. For the native acquisiti
 use the [Collider source](https://github.com/muellerberndt/large-defect-collider/tree/1fe8ebffd533269d62452c7ec92f0a6fc13eb150)
 at commit `1fe8ebffd533269d62452c7ec92f0a6fc13eb150`. The reader verifies both
 the WebAssembly binary and the electric reader. The Python analyses can read
-the deposited signed records directly.
+the deposited signed records directly. Before grouping the 2,112 sharp repair
+outcomes into nine current pairs, the replay verifies every initial seam reading
+on all 85 seams. It also checks each positive winding and its inverse on all
+528 distinct stock exits.
 
 ```sh
 package=model.candidate_laws.reciprocal_seam.openwave.row_27.optical_transfer
 python -m "$package.native" --verify --collider /path/to/large-defect-collider
 python -m "$package.tomography"
+python -m "$package.source_decoder" --verify
 python -m "$package.receiver_clock" --verify
 python -m "$package.angular_radar"
 python -m pytest -q model/candidate_laws/reciprocal_seam/openwave/row_27/optical_transfer
