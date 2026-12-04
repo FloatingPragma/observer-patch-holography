@@ -1,0 +1,2692 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "runs": {
+    "level10": {
+      "captured_prefix_through_3000_sha256": null,
+      "deepest_tag_route": {
+        "farthest_origin_offset": "13631488",
+        "first_ingress": 0,
+        "handoff_slots_along_one_route": [
+          2861,
+          2052,
+          1230
+        ],
+        "matched_handoffs": 6143,
+        "sampled_two_end_native_links": 0
+      },
+      "doubling_growth": [
+        [
+          8,
+          73,
+          298,
+          2.029344
+        ],
+        [
+          16,
+          298,
+          1186,
+          1.99272
+        ],
+        [
+          32,
+          1186,
+          4798,
+          2.016329
+        ],
+        [
+          64,
+          4798,
+          19609,
+          2.031011
+        ],
+        [
+          128,
+          19609,
+          78890,
+          2.008326
+        ],
+        [
+          256,
+          78890,
+          316793,
+          2.005626
+        ],
+        [
+          512,
+          316793,
+          1270259,
+          2.00351
+        ],
+        [
+          1024,
+          1270259,
+          5091447,
+          2.002953
+        ],
+        [
+          2048,
+          5091447,
+          15685717,
+          1.623304
+        ]
+      ],
+      "doubling_growth_columns": [
+        "starting_local_version",
+        "origins_v",
+        "origins_at_2v",
+        "log2_ratio"
+      ],
+      "first_readings": 20916303,
+      "journal_sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+      "last_positive_receipts": 1,
+      "last_productive": 6143,
+      "level": 10,
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "milestone_versions_by_percent_of_captured_reads": {
+        "1": 417,
+        "10": 1314,
+        "25": 2076,
+        "50": 3077,
+        "75": 4097,
+        "90": 4849,
+        "99": 5734
+      },
+      "owners": 20971520,
+      "peak_version_and_receipts": [
+        2269,
+        5419
+      ],
+      "receipt_sha256": "6158b4691ebcab4014f87fad7b8f58ddfcbb008eff6f45934384d7539ee2cb00",
+      "receiver": "0",
+      "reconstructed_raw_words_sha256": "2f160397385b533f7cdf880bd8154a7c9b6249630f86b50315c72503c7b5fed6",
+      "reporting_owners": 20971520,
+      "route_sha256": "df353042f769c9690299f27e9e53e39d6186d95bd8f1b2a523f5ee4d15459669",
+      "run": "level10",
+      "seal": 6144,
+      "total_by_ingress": [
+        8985263,
+        3,
+        11931036,
+        1
+      ],
+      "total_by_sharp_load": [
+        2987349,
+        14939125,
+        2989829
+      ],
+      "total_first_reading_entropy_bits": 1.148955969,
+      "twentile_version_windows": [
+        {
+          "arrivals": 112863,
+          "ingress_counts": [
+            48503,
+            3,
+            64356,
+            1
+          ],
+          "load_counts": [
+            16076,
+            80668,
+            16119
+          ],
+          "local_versions_inclusive": [
+            0,
+            306
+          ],
+          "one_read_entropy_bits": 1.147772771,
+          "share_extreme_load": 0.285257347
+        },
+        {
+          "arrivals": 341400,
+          "ingress_counts": [
+            147090,
+            0,
+            194310,
+            0
+          ],
+          "load_counts": [
+            48672,
+            243910,
+            48818
+          ],
+          "local_versions_inclusive": [
+            307,
+            613
+          ],
+          "one_read_entropy_bits": 1.148474816,
+          "share_extreme_load": 0.285559461
+        },
+        {
+          "arrivals": 570666,
+          "ingress_counts": [
+            245796,
+            0,
+            324870,
+            0
+          ],
+          "load_counts": [
+            81551,
+            407600,
+            81515
+          ],
+          "local_versions_inclusive": [
+            614,
+            920
+          ],
+          "one_read_entropy_bits": 1.148910404,
+          "share_extreme_load": 0.285746829
+        },
+        {
+          "arrivals": 800055,
+          "ingress_counts": [
+            344331,
+            0,
+            455724,
+            0
+          ],
+          "load_counts": [
+            114157,
+            571888,
+            114010
+          ],
+          "local_versions_inclusive": [
+            921,
+            1227
+          ],
+          "one_read_entropy_bits": 1.147614451,
+          "share_extreme_load": 0.285189143
+        },
+        {
+          "arrivals": 1033274,
+          "ingress_counts": [
+            444367,
+            0,
+            588907,
+            0
+          ],
+          "load_counts": [
+            147099,
+            738801,
+            147374
+          ],
+          "local_versions_inclusive": [
+            1228,
+            1535
+          ],
+          "one_read_entropy_bits": 1.147151627,
+          "share_extreme_load": 0.284990235
+        },
+        {
+          "arrivals": 1259756,
+          "ingress_counts": [
+            538440,
+            0,
+            721316,
+            0
+          ],
+          "load_counts": [
+            179319,
+            900120,
+            180317
+          ],
+          "local_versions_inclusive": [
+            1536,
+            1842
+          ],
+          "one_read_entropy_bits": 1.148290661,
+          "share_extreme_load": 0.28548068
+        },
+        {
+          "arrivals": 1488299,
+          "ingress_counts": [
+            630866,
+            0,
+            857433,
+            0
+          ],
+          "load_counts": [
+            211557,
+            1063345,
+            213397
+          ],
+          "local_versions_inclusive": [
+            1843,
+            2149
+          ],
+          "one_read_entropy_bits": 1.148402954,
+          "share_extreme_load": 0.285529991
+        },
+        {
+          "arrivals": 1626363,
+          "ingress_counts": [
+            690798,
+            0,
+            935565,
+            0
+          ],
+          "load_counts": [
+            232161,
+            1161276,
+            232926
+          ],
+          "local_versions_inclusive": [
+            2150,
+            2456
+          ],
+          "one_read_entropy_bits": 1.14942207,
+          "share_extreme_load": 0.285967524
+        },
+        {
+          "arrivals": 1603382,
+          "ingress_counts": [
+            688756,
+            0,
+            914626,
+            0
+          ],
+          "load_counts": [
+            229104,
+            1145399,
+            228879
+          ],
+          "local_versions_inclusive": [
+            2457,
+            2763
+          ],
+          "one_read_entropy_bits": 1.14865211,
+          "share_extreme_load": 0.285635613
+        },
+        {
+          "arrivals": 1593914,
+          "ingress_counts": [
+            684923,
+            0,
+            908991,
+            0
+          ],
+          "load_counts": [
+            227951,
+            1138942,
+            227021
+          ],
+          "local_versions_inclusive": [
+            2764,
+            3071
+          ],
+          "one_read_entropy_bits": 1.14820442,
+          "share_extreme_load": 0.285443255
+        },
+        {
+          "arrivals": 1579354,
+          "ingress_counts": [
+            669295,
+            0,
+            910059,
+            0
+          ],
+          "load_counts": [
+            226056,
+            1127129,
+            226169
+          ],
+          "local_versions_inclusive": [
+            3072,
+            3378
+          ],
+          "one_read_entropy_bits": 1.150275721,
+          "share_extreme_load": 0.286335426
+        },
+        {
+          "arrivals": 1574164,
+          "ingress_counts": [
+            655498,
+            0,
+            918666,
+            0
+          ],
+          "load_counts": [
+            225156,
+            1124044,
+            224964
+          ],
+          "local_versions_inclusive": [
+            3379,
+            3685
+          ],
+          "one_read_entropy_bits": 1.149363956,
+          "share_extreme_load": 0.285942253
+        },
+        {
+          "arrivals": 1570491,
+          "ingress_counts": [
+            645960,
+            0,
+            924531,
+            0
+          ],
+          "load_counts": [
+            225114,
+            1120925,
+            224452
+          ],
+          "local_versions_inclusive": [
+            3686,
+            3992
+          ],
+          "one_read_entropy_bits": 1.150096399,
+          "share_extreme_load": 0.286258247
+        },
+        {
+          "arrivals": 1517764,
+          "ingress_counts": [
+            615035,
+            0,
+            902729,
+            0
+          ],
+          "load_counts": [
+            216691,
+            1084370,
+            216703
+          ],
+          "local_versions_inclusive": [
+            3993,
+            4299
+          ],
+          "one_read_entropy_bits": 1.148447926,
+          "share_extreme_load": 0.285547687
+        },
+        {
+          "arrivals": 1299399,
+          "ingress_counts": [
+            527017,
+            0,
+            772382,
+            0
+          ],
+          "load_counts": [
+            185729,
+            928448,
+            185222
+          ],
+          "local_versions_inclusive": [
+            4300,
+            4607
+          ],
+          "one_read_entropy_bits": 1.14828773,
+          "share_extreme_load": 0.285478902
+        },
+        {
+          "arrivals": 1059234,
+          "ingress_counts": [
+            448398,
+            0,
+            610836,
+            0
+          ],
+          "load_counts": [
+            151414,
+            755770,
+            152050
+          ],
+          "local_versions_inclusive": [
+            4608,
+            4914
+          ],
+          "one_read_entropy_bits": 1.150641833,
+          "share_extreme_load": 0.286493825
+        },
+        {
+          "arrivals": 824022,
+          "ingress_counts": [
+            375048,
+            0,
+            448974,
+            0
+          ],
+          "load_counts": [
+            117763,
+            588097,
+            118162
+          ],
+          "local_versions_inclusive": [
+            4915,
+            5221
+          ],
+          "one_read_entropy_bits": 1.150214137,
+          "share_extreme_load": 0.286309103
+        },
+        {
+          "arrivals": 589249,
+          "ingress_counts": [
+            305264,
+            0,
+            283985,
+            0
+          ],
+          "load_counts": [
+            84255,
+            420912,
+            84082
+          ],
+          "local_versions_inclusive": [
+            5222,
+            5528
+          ],
+          "one_read_entropy_bits": 1.148756386,
+          "share_extreme_load": 0.285680587
+        },
+        {
+          "arrivals": 353883,
+          "ingress_counts": [
+            208568,
+            0,
+            145315,
+            0
+          ],
+          "load_counts": [
+            50515,
+            252651,
+            50717
+          ],
+          "local_versions_inclusive": [
+            5529,
+            5835
+          ],
+          "one_read_entropy_bits": 1.149637835,
+          "share_extreme_load": 0.286060647
+        },
+        {
+          "arrivals": 118771,
+          "ingress_counts": [
+            71310,
+            0,
+            47461,
+            0
+          ],
+          "load_counts": [
+            17009,
+            84830,
+            16932
+          ],
+          "local_versions_inclusive": [
+            5836,
+            6143
+          ],
+          "one_read_entropy_bits": 1.148959459,
+          "share_extreme_load": 0.285768411
+        }
+      ]
+    },
+    "level13": {
+      "captured_prefix_through_3000_sha256": null,
+      "deepest_tag_route": {
+        "farthest_origin_offset": "872415232",
+        "first_ingress": 0,
+        "handoff_slots_along_one_route": [
+          22823,
+          16355,
+          9973
+        ],
+        "matched_handoffs": 49151,
+        "sampled_two_end_native_links": 34
+      },
+      "doubling_growth": [
+        [
+          8,
+          80,
+          302,
+          1.916477
+        ],
+        [
+          16,
+          302,
+          1198,
+          1.988007
+        ],
+        [
+          32,
+          1198,
+          4816,
+          2.007207
+        ],
+        [
+          64,
+          4816,
+          19525,
+          2.019415
+        ],
+        [
+          128,
+          19525,
+          78877,
+          2.014282
+        ],
+        [
+          256,
+          78877,
+          316784,
+          2.005823
+        ],
+        [
+          512,
+          316784,
+          1270389,
+          2.003699
+        ],
+        [
+          1024,
+          1270389,
+          5090142,
+          2.002436
+        ],
+        [
+          2048,
+          5090142,
+          20384263,
+          2.001678
+        ],
+        [
+          4096,
+          20384263,
+          81597429,
+          2.001068
+        ],
+        [
+          8192,
+          81597429,
+          326541310,
+          2.00067
+        ],
+        [
+          16384,
+          326541310,
+          1003953213,
+          1.620355
+        ]
+      ],
+      "doubling_growth_columns": [
+        "starting_local_version",
+        "origins_v",
+        "origins_at_2v",
+        "log2_ratio"
+      ],
+      "first_readings": 1338637098,
+      "journal_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+      "last_positive_receipts": 1,
+      "last_productive": 49151,
+      "level": 13,
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "milestone_versions_by_percent_of_captured_reads": {
+        "1": 3320,
+        "10": 10492,
+        "25": 16587,
+        "50": 24605,
+        "75": 32769,
+        "90": 38790,
+        "99": 45875
+      },
+      "owners": 1342177280,
+      "peak_version_and_receipts": [
+        17732,
+        42911
+      ],
+      "receipt_sha256": "209ab11963ebff215c4871887ef215e2e6b6aef5ba25fb3b32d0b6f249bcf90f",
+      "receiver": "0",
+      "reconstructed_raw_words_sha256": "c29ecd0c4ed211a2307241a522782a811a6320ad15049bb82160fa2f08d7dc0d",
+      "reporting_owners": 1342177280,
+      "route_sha256": "2c2f6e8fa61e1e84da31e1348ad9fed13b854ee3a0b3f2303072912b70408dbd",
+      "run": "level13",
+      "seal": 49152,
+      "total_by_ingress": [
+        751015163,
+        3,
+        587621931,
+        1
+      ],
+      "total_by_sharp_load": [
+        191243397,
+        956169548,
+        191224153
+      ],
+      "total_first_reading_entropy_bits": 1.14883452,
+      "twentile_version_windows": [
+        {
+          "arrivals": 7322449,
+          "ingress_counts": [
+            3817934,
+            3,
+            3504511,
+            1
+          ],
+          "load_counts": [
+            1044946,
+            5231089,
+            1046414
+          ],
+          "local_versions_inclusive": [
+            0,
+            2456
+          ],
+          "one_read_entropy_bits": 1.148591093,
+          "share_extreme_load": 0.285609364
+        },
+        {
+          "arrivals": 22022572,
+          "ingress_counts": [
+            11537094,
+            0,
+            10485478,
+            0
+          ],
+          "load_counts": [
+            3147301,
+            15729094,
+            3146177
+          ],
+          "local_versions_inclusive": [
+            2457,
+            4914
+          ],
+          "one_read_entropy_bits": 1.148973436,
+          "share_extreme_load": 0.285773978
+        },
+        {
+          "arrivals": 36708666,
+          "ingress_counts": [
+            19294119,
+            0,
+            17414547,
+            0
+          ],
+          "load_counts": [
+            5247079,
+            26222005,
+            5239582
+          ],
+          "local_versions_inclusive": [
+            4915,
+            7371
+          ],
+          "one_read_entropy_bits": 1.148738011,
+          "share_extreme_load": 0.285672626
+        },
+        {
+          "arrivals": 51429579,
+          "ingress_counts": [
+            26998248,
+            0,
+            24431331,
+            0
+          ],
+          "load_counts": [
+            7342149,
+            36737966,
+            7349464
+          ],
+          "local_versions_inclusive": [
+            7372,
+            9829
+          ],
+          "one_read_entropy_bits": 1.148719558,
+          "share_extreme_load": 0.285664656
+        },
+        {
+          "arrivals": 66135431,
+          "ingress_counts": [
+            34680324,
+            0,
+            31455107,
+            0
+          ],
+          "load_counts": [
+            9445006,
+            47243290,
+            9447135
+          ],
+          "local_versions_inclusive": [
+            9830,
+            12287
+          ],
+          "one_read_entropy_bits": 1.148705064,
+          "share_extreme_load": 0.285658394
+        },
+        {
+          "arrivals": 80804936,
+          "ingress_counts": [
+            42280158,
+            0,
+            38524778,
+            0
+          ],
+          "load_counts": [
+            11542881,
+            57715518,
+            11546537
+          ],
+          "local_versions_inclusive": [
+            12288,
+            14744
+          ],
+          "one_read_entropy_bits": 1.148900748,
+          "share_extreme_load": 0.285742668
+        },
+        {
+          "arrivals": 95548137,
+          "ingress_counts": [
+            49939586,
+            0,
+            45608551,
+            0
+          ],
+          "load_counts": [
+            13655679,
+            68240449,
+            13652009
+          ],
+          "local_versions_inclusive": [
+            14745,
+            17202
+          ],
+          "one_read_entropy_bits": 1.149034587,
+          "share_extreme_load": 0.285800319
+        },
+        {
+          "arrivals": 103982177,
+          "ingress_counts": [
+            55102082,
+            0,
+            48880095,
+            0
+          ],
+          "load_counts": [
+            14851425,
+            74272083,
+            14858669
+          ],
+          "local_versions_inclusive": [
+            17203,
+            19659
+          ],
+          "one_read_entropy_bits": 1.148854952,
+          "share_extreme_load": 0.285722947
+        },
+        {
+          "arrivals": 102548480,
+          "ingress_counts": [
+            56324187,
+            0,
+            46224293,
+            0
+          ],
+          "load_counts": [
+            14655266,
+            73246066,
+            14647148
+          ],
+          "local_versions_inclusive": [
+            19660,
+            22117
+          ],
+          "one_read_entropy_bits": 1.148899327,
+          "share_extreme_load": 0.285742061
+        },
+        {
+          "arrivals": 101604389,
+          "ingress_counts": [
+            57232121,
+            0,
+            44372268,
+            0
+          ],
+          "load_counts": [
+            14513371,
+            72578779,
+            14512239
+          ],
+          "local_versions_inclusive": [
+            22118,
+            24575
+          ],
+          "one_read_entropy_bits": 1.148738514,
+          "share_extreme_load": 0.285672797
+        },
+        {
+          "arrivals": 101028440,
+          "ingress_counts": [
+            57722597,
+            0,
+            43305843,
+            0
+          ],
+          "load_counts": [
+            14434190,
+            72160888,
+            14433362
+          ],
+          "local_versions_inclusive": [
+            24576,
+            27032
+          ],
+          "one_read_entropy_bits": 1.148887332,
+          "share_extreme_load": 0.285736888
+        },
+        {
+          "arrivals": 100741449,
+          "ingress_counts": [
+            58206019,
+            0,
+            42535430,
+            0
+          ],
+          "load_counts": [
+            14392329,
+            71958806,
+            14390314
+          ],
+          "local_versions_inclusive": [
+            27033,
+            29490
+          ],
+          "one_read_entropy_bits": 1.148820375,
+          "share_extreme_load": 0.285708051
+        },
+        {
+          "arrivals": 100515088,
+          "ingress_counts": [
+            58690870,
+            0,
+            41824218,
+            0
+          ],
+          "load_counts": [
+            14355670,
+            71798617,
+            14360801
+          ],
+          "local_versions_inclusive": [
+            29491,
+            31947
+          ],
+          "one_read_entropy_bits": 1.148785745,
+          "share_extreme_load": 0.285693139
+        },
+        {
+          "arrivals": 97116644,
+          "ingress_counts": [
+            57276398,
+            0,
+            39840246,
+            0
+          ],
+          "load_counts": [
+            13881479,
+            69364615,
+            13870550
+          ],
+          "local_versions_inclusive": [
+            31948,
+            34405
+          ],
+          "one_read_entropy_bits": 1.148940406,
+          "share_extreme_load": 0.285759761
+        },
+        {
+          "arrivals": 82853483,
+          "ingress_counts": [
+            49429680,
+            0,
+            33423803,
+            0
+          ],
+          "load_counts": [
+            11836906,
+            59177299,
+            11839278
+          ],
+          "local_versions_inclusive": [
+            34406,
+            36863
+          ],
+          "one_read_entropy_bits": 1.148940225,
+          "share_extreme_load": 0.28575967
+        },
+        {
+          "arrivals": 67760828,
+          "ingress_counts": [
+            40596358,
+            0,
+            27164470,
+            0
+          ],
+          "load_counts": [
+            9680686,
+            48405195,
+            9674947
+          ],
+          "local_versions_inclusive": [
+            36864,
+            39320
+          ],
+          "one_read_entropy_bits": 1.148677071,
+          "share_extreme_load": 0.285646347
+        },
+        {
+          "arrivals": 52726578,
+          "ingress_counts": [
+            31515437,
+            0,
+            21211141,
+            0
+          ],
+          "load_counts": [
+            7531847,
+            37663565,
+            7531166
+          ],
+          "local_versions_inclusive": [
+            39321,
+            41778
+          ],
+          "one_read_entropy_bits": 1.148758949,
+          "share_extreme_load": 0.285681597
+        },
+        {
+          "arrivals": 37650211,
+          "ingress_counts": [
+            22357479,
+            0,
+            15292732,
+            0
+          ],
+          "load_counts": [
+            5380196,
+            26893852,
+            5376163
+          ],
+          "local_versions_inclusive": [
+            41779,
+            44235
+          ],
+          "one_read_entropy_bits": 1.148782764,
+          "share_extreme_load": 0.285691865
+        },
+        {
+          "arrivals": 22601060,
+          "ingress_counts": [
+            13492057,
+            0,
+            9109003,
+            0
+          ],
+          "load_counts": [
+            3228024,
+            16148130,
+            3224906
+          ],
+          "local_versions_inclusive": [
+            44236,
+            46693
+          ],
+          "one_read_entropy_bits": 1.148370742,
+          "share_extreme_load": 0.285514485
+        },
+        {
+          "arrivals": 7536501,
+          "ingress_counts": [
+            4522415,
+            0,
+            3014086,
+            0
+          ],
+          "load_counts": [
+            1076967,
+            5382242,
+            1077292
+          ],
+          "local_versions_inclusive": [
+            46694,
+            49151
+          ],
+          "one_read_entropy_bits": 1.149134563,
+          "share_extreme_load": 0.285843391
+        }
+      ]
+    },
+    "level202-r3000": {
+      "captured_prefix_through_3000_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+      "deepest_tag_route": {
+        "farthest_origin_offset": "1430349341",
+        "first_ingress": 0,
+        "handoff_slots_along_one_route": [
+          1271,
+          988,
+          741
+        ],
+        "matched_handoffs": 3000,
+        "sampled_two_end_native_links": 0
+      },
+      "doubling_growth": [
+        [
+          8,
+          86,
+          344,
+          2.0
+        ],
+        [
+          16,
+          344,
+          1405,
+          2.03009
+        ],
+        [
+          32,
+          1405,
+          5767,
+          2.037251
+        ],
+        [
+          64,
+          5767,
+          23502,
+          2.026891
+        ],
+        [
+          128,
+          23502,
+          94610,
+          2.009209
+        ],
+        [
+          256,
+          94610,
+          379959,
+          2.005779
+        ],
+        [
+          512,
+          379959,
+          1523685,
+          2.003649
+        ],
+        [
+          1024,
+          1523685,
+          6107011,
+          2.002902
+        ]
+      ],
+      "doubling_growth_columns": [
+        "starting_local_version",
+        "origins_v",
+        "origins_at_2v",
+        "log2_ratio"
+      ],
+      "first_readings": 13113716,
+      "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+      "last_positive_receipts": 8754,
+      "last_productive": 3000,
+      "level": 202,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "milestone_versions_by_percent_of_captured_reads": {
+        "1": 302,
+        "10": 951,
+        "25": 1502,
+        "50": 2123,
+        "75": 2599,
+        "90": 2847,
+        "99": 2985
+      },
+      "owners": 14382469,
+      "peak_version_and_receipts": [
+        2993,
+        8800
+      ],
+      "receipt_sha256": "6ea91b500afc1bf5de4e500394901edd3da183e454c4e3d82beee92bded4b037",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "reconstructed_raw_words_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+      "reporting_owners": 13504501,
+      "route_sha256": "4f1bb24992927cfe59a5a31b95a2d6171c6f2216debc1c3747419975f72281fd",
+      "run": "level202-r3000",
+      "seal": null,
+      "total_by_ingress": [
+        8672660,
+        2945927,
+        1495128,
+        1
+      ],
+      "total_by_sharp_load": [
+        1873696,
+        9368010,
+        1872010
+      ],
+      "total_first_reading_entropy_bits": 1.148645334,
+      "twentile_version_windows": [
+        {
+          "arrivals": 31879,
+          "ingress_counts": [
+            20383,
+            7940,
+            3555,
+            1
+          ],
+          "load_counts": [
+            4549,
+            22758,
+            4572
+          ],
+          "local_versions_inclusive": [
+            0,
+            149
+          ],
+          "one_read_entropy_bits": 1.149759033,
+          "share_extreme_load": 0.286113115
+        },
+        {
+          "arrivals": 97256,
+          "ingress_counts": [
+            62795,
+            23793,
+            10668,
+            0
+          ],
+          "load_counts": [
+            13971,
+            69530,
+            13755
+          ],
+          "local_versions_inclusive": [
+            150,
+            299
+          ],
+          "one_read_entropy_bits": 1.147354393,
+          "share_extreme_load": 0.285082668
+        },
+        {
+          "arrivals": 162892,
+          "ingress_counts": [
+            105405,
+            39803,
+            17684,
+            0
+          ],
+          "load_counts": [
+            23141,
+            116304,
+            23447
+          ],
+          "local_versions_inclusive": [
+            300,
+            449
+          ],
+          "one_read_entropy_bits": 1.14950172,
+          "share_extreme_load": 0.286005451
+        },
+        {
+          "arrivals": 228546,
+          "ingress_counts": [
+            149857,
+            53974,
+            24715,
+            0
+          ],
+          "load_counts": [
+            32905,
+            163204,
+            32437
+          ],
+          "local_versions_inclusive": [
+            450,
+            599
+          ],
+          "one_read_entropy_bits": 1.149262461,
+          "share_extreme_load": 0.285903057
+        },
+        {
+          "arrivals": 293942,
+          "ingress_counts": [
+            193748,
+            67717,
+            32477,
+            0
+          ],
+          "load_counts": [
+            42201,
+            209689,
+            42052
+          ],
+          "local_versions_inclusive": [
+            600,
+            749
+          ],
+          "one_read_entropy_bits": 1.150960655,
+          "share_extreme_load": 0.286631376
+        },
+        {
+          "arrivals": 359297,
+          "ingress_counts": [
+            236802,
+            83304,
+            39191,
+            0
+          ],
+          "load_counts": [
+            51562,
+            256378,
+            51357
+          ],
+          "local_versions_inclusive": [
+            750,
+            899
+          ],
+          "one_read_entropy_bits": 1.150529916,
+          "share_extreme_load": 0.286445475
+        },
+        {
+          "arrivals": 425392,
+          "ingress_counts": [
+            279922,
+            98458,
+            47012,
+            0
+          ],
+          "load_counts": [
+            60768,
+            303902,
+            60722
+          ],
+          "local_versions_inclusive": [
+            900,
+            1049
+          ],
+          "one_read_entropy_bits": 1.148558739,
+          "share_extreme_load": 0.285595404
+        },
+        {
+          "arrivals": 491288,
+          "ingress_counts": [
+            325575,
+            111615,
+            54098,
+            0
+          ],
+          "load_counts": [
+            70010,
+            350928,
+            70350
+          ],
+          "local_versions_inclusive": [
+            1050,
+            1199
+          ],
+          "one_read_entropy_bits": 1.148795834,
+          "share_extreme_load": 0.285698002
+        },
+        {
+          "arrivals": 556585,
+          "ingress_counts": [
+            368786,
+            126647,
+            61152,
+            0
+          ],
+          "load_counts": [
+            79744,
+            397759,
+            79082
+          ],
+          "local_versions_inclusive": [
+            1200,
+            1349
+          ],
+          "one_read_entropy_bits": 1.148003633,
+          "share_extreme_load": 0.285358032
+        },
+        {
+          "arrivals": 621699,
+          "ingress_counts": [
+            411765,
+            141006,
+            68928,
+            0
+          ],
+          "load_counts": [
+            88690,
+            444253,
+            88756
+          ],
+          "local_versions_inclusive": [
+            1350,
+            1499
+          ],
+          "one_read_entropy_bits": 1.148153719,
+          "share_extreme_load": 0.28542108
+        },
+        {
+          "arrivals": 688176,
+          "ingress_counts": [
+            454913,
+            155707,
+            77556,
+            0
+          ],
+          "load_counts": [
+            98314,
+            491501,
+            98361
+          ],
+          "local_versions_inclusive": [
+            1500,
+            1649
+          ],
+          "one_read_entropy_bits": 1.149014609,
+          "share_extreme_load": 0.285791716
+        },
+        {
+          "arrivals": 754118,
+          "ingress_counts": [
+            498787,
+            170163,
+            85168,
+            0
+          ],
+          "load_counts": [
+            107243,
+            539174,
+            107701
+          ],
+          "local_versions_inclusive": [
+            1650,
+            1799
+          ],
+          "one_read_entropy_bits": 1.14723645,
+          "share_extreme_load": 0.285027012
+        },
+        {
+          "arrivals": 819269,
+          "ingress_counts": [
+            542318,
+            183968,
+            92983,
+            0
+          ],
+          "load_counts": [
+            116920,
+            585383,
+            116966
+          ],
+          "local_versions_inclusive": [
+            1800,
+            1949
+          ],
+          "one_read_entropy_bits": 1.148293737,
+          "share_extreme_load": 0.285481325
+        },
+        {
+          "arrivals": 884818,
+          "ingress_counts": [
+            586502,
+            197188,
+            101128,
+            0
+          ],
+          "load_counts": [
+            126087,
+            632690,
+            126041
+          ],
+          "local_versions_inclusive": [
+            1950,
+            2099
+          ],
+          "one_read_entropy_bits": 1.147055827,
+          "share_extreme_load": 0.284948995
+        },
+        {
+          "arrivals": 950592,
+          "ingress_counts": [
+            629613,
+            211351,
+            109628,
+            0
+          ],
+          "load_counts": [
+            136339,
+            678702,
+            135551
+          ],
+          "local_versions_inclusive": [
+            2100,
+            2249
+          ],
+          "one_read_entropy_bits": 1.149546728,
+          "share_extreme_load": 0.286021763
+        },
+        {
+          "arrivals": 1016411,
+          "ingress_counts": [
+            673396,
+            225751,
+            117264,
+            0
+          ],
+          "load_counts": [
+            145179,
+            726128,
+            145104
+          ],
+          "local_versions_inclusive": [
+            2250,
+            2399
+          ],
+          "one_read_entropy_bits": 1.148560332,
+          "share_extreme_load": 0.285596083
+        },
+        {
+          "arrivals": 1081726,
+          "ingress_counts": [
+            715951,
+            240575,
+            125200,
+            0
+          ],
+          "load_counts": [
+            154284,
+            772581,
+            154861
+          ],
+          "local_versions_inclusive": [
+            2400,
+            2549
+          ],
+          "one_read_entropy_bits": 1.149006757,
+          "share_extreme_load": 0.285788638
+        },
+        {
+          "arrivals": 1148310,
+          "ingress_counts": [
+            760510,
+            254268,
+            133532,
+            0
+          ],
+          "load_counts": [
+            164203,
+            820077,
+            164030
+          ],
+          "local_versions_inclusive": [
+            2550,
+            2699
+          ],
+          "one_read_entropy_bits": 1.149126781,
+          "share_extreme_load": 0.285840061
+        },
+        {
+          "arrivals": 1213300,
+          "ingress_counts": [
+            802730,
+            268436,
+            142134,
+            0
+          ],
+          "load_counts": [
+            173337,
+            867019,
+            172944
+          ],
+          "local_versions_inclusive": [
+            2700,
+            2849
+          ],
+          "one_read_entropy_bits": 1.148114414,
+          "share_extreme_load": 0.285404269
+        },
+        {
+          "arrivals": 1288220,
+          "ingress_counts": [
+            852902,
+            284263,
+            151055,
+            0
+          ],
+          "load_counts": [
+            184249,
+            920050,
+            183921
+          ],
+          "local_versions_inclusive": [
+            2850,
+            3000
+          ],
+          "one_read_entropy_bits": 1.149027784,
+          "share_extreme_load": 0.285797457
+        }
+      ]
+    },
+    "level202-r7904": {
+      "captured_prefix_through_3000_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+      "deepest_tag_route": {
+        "farthest_origin_offset": "1360085543",
+        "first_ingress": 2,
+        "handoff_slots_along_one_route": [
+          3149,
+          2610,
+          2145
+        ],
+        "matched_handoffs": 7904,
+        "sampled_two_end_native_links": 0
+      },
+      "doubling_growth": [
+        [
+          8,
+          86,
+          344,
+          2.0
+        ],
+        [
+          16,
+          344,
+          1405,
+          2.03009
+        ],
+        [
+          32,
+          1405,
+          5767,
+          2.037251
+        ],
+        [
+          64,
+          5767,
+          23502,
+          2.026891
+        ],
+        [
+          128,
+          23502,
+          94610,
+          2.009209
+        ],
+        [
+          256,
+          94610,
+          379959,
+          2.005779
+        ],
+        [
+          512,
+          379959,
+          1523685,
+          2.003649
+        ],
+        [
+          1024,
+          1523685,
+          6107011,
+          2.002902
+        ],
+        [
+          2048,
+          6107011,
+          24458789,
+          2.001815
+        ]
+      ],
+      "doubling_growth_columns": [
+        "starting_local_version",
+        "origins_v",
+        "origins_at_2v",
+        "log2_ratio"
+      ],
+      "first_readings": 91149110,
+      "journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+      "last_positive_receipts": 23099,
+      "last_productive": 7904,
+      "level": 202,
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "milestone_versions_by_percent_of_captured_reads": {
+        "1": 793,
+        "10": 2502,
+        "25": 3954,
+        "50": 5590,
+        "75": 6846,
+        "90": 7499,
+        "99": 7865
+      },
+      "owners": 96012001,
+      "peak_version_and_receipts": [
+        7899,
+        23169
+      ],
+      "receipt_sha256": "8774e4f45dccb4a7ad942af396e649c7e0593d7b905d9a0d9d054588652500da",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "reconstructed_raw_words_sha256": "d1a29f55b7dd180340e43a8621693d46a5f5e4abc7f1888c0ae1cad2145db547",
+      "reporting_owners": 93721681,
+      "route_sha256": "24c705baa02020c7c7d8953d11f554f7c1f88dd82c40ac5ecafbe39bfe0bb630",
+      "run": "level202-r7904",
+      "seal": null,
+      "total_by_ingress": [
+        60250698,
+        20161107,
+        10737304,
+        1
+      ],
+      "total_by_sharp_load": [
+        13014337,
+        65111335,
+        13023438
+      ],
+      "total_first_reading_entropy_bits": 1.148711835,
+      "twentile_version_windows": [
+        {
+          "arrivals": 224689,
+          "ingress_counts": [
+            144788,
+            55197,
+            24703,
+            1
+          ],
+          "load_counts": [
+            32091,
+            160460,
+            32138
+          ],
+          "local_versions_inclusive": [
+            0,
+            394
+          ],
+          "one_read_entropy_bits": 1.149166835,
+          "share_extreme_load": 0.285857341
+        },
+        {
+          "arrivals": 679384,
+          "ingress_counts": [
+            446569,
+            158746,
+            74069,
+            0
+          ],
+          "load_counts": [
+            97582,
+            484858,
+            96944
+          ],
+          "local_versions_inclusive": [
+            395,
+            789
+          ],
+          "one_read_entropy_bits": 1.150254044,
+          "share_extreme_load": 0.286327026
+        },
+        {
+          "arrivals": 1134216,
+          "ingress_counts": [
+            748528,
+            260755,
+            124933,
+            0
+          ],
+          "load_counts": [
+            162103,
+            809992,
+            162121
+          ],
+          "local_versions_inclusive": [
+            790,
+            1184
+          ],
+          "one_read_entropy_bits": 1.149167007,
+          "share_extreme_load": 0.285857368
+        },
+        {
+          "arrivals": 1594063,
+          "ingress_counts": [
+            1055491,
+            362006,
+            176566,
+            0
+          ],
+          "load_counts": [
+            227515,
+            1139460,
+            227088
+          ],
+          "local_versions_inclusive": [
+            1185,
+            1580
+          ],
+          "one_read_entropy_bits": 1.147604928,
+          "share_extreme_load": 0.28518509
+        },
+        {
+          "arrivals": 2046531,
+          "ingress_counts": [
+            1354084,
+            460596,
+            231851,
+            0
+          ],
+          "load_counts": [
+            291908,
+            1462106,
+            292517
+          ],
+          "local_versions_inclusive": [
+            1581,
+            1975
+          ],
+          "one_read_entropy_bits": 1.148496292,
+          "share_extreme_load": 0.285568604
+        },
+        {
+          "arrivals": 2501425,
+          "ingress_counts": [
+            1657460,
+            556119,
+            287846,
+            0
+          ],
+          "load_counts": [
+            357673,
+            1787292,
+            356460
+          ],
+          "local_versions_inclusive": [
+            1976,
+            2370
+          ],
+          "one_read_entropy_bits": 1.1483144,
+          "share_extreme_load": 0.28549047
+        },
+        {
+          "arrivals": 2957552,
+          "ingress_counts": [
+            1957975,
+            656224,
+            343353,
+            0
+          ],
+          "load_counts": [
+            422280,
+            2112164,
+            423108
+          ],
+          "local_versions_inclusive": [
+            2371,
+            2765
+          ],
+          "one_read_entropy_bits": 1.149127549,
+          "share_extreme_load": 0.285840452
+        },
+        {
+          "arrivals": 3422442,
+          "ingress_counts": [
+            2264585,
+            755080,
+            402777,
+            0
+          ],
+          "load_counts": [
+            488578,
+            2444877,
+            488987
+          ],
+          "local_versions_inclusive": [
+            2766,
+            3161
+          ],
+          "one_read_entropy_bits": 1.148647836,
+          "share_extreme_load": 0.285633767
+        },
+        {
+          "arrivals": 3870067,
+          "ingress_counts": [
+            2559819,
+            852420,
+            457828,
+            0
+          ],
+          "load_counts": [
+            551677,
+            2765576,
+            552814
+          ],
+          "local_versions_inclusive": [
+            3162,
+            3556
+          ],
+          "one_read_entropy_bits": 1.148088851,
+          "share_extreme_load": 0.28539325
+        },
+        {
+          "arrivals": 4326206,
+          "ingress_counts": [
+            2861306,
+            955347,
+            509553,
+            0
+          ],
+          "load_counts": [
+            619100,
+            3089279,
+            617827
+          ],
+          "local_versions_inclusive": [
+            3557,
+            3951
+          ],
+          "one_read_entropy_bits": 1.149300436,
+          "share_extreme_load": 0.285914956
+        },
+        {
+          "arrivals": 4782136,
+          "ingress_counts": [
+            3166796,
+            1055745,
+            559595,
+            0
+          ],
+          "load_counts": [
+            683237,
+            3415795,
+            683104
+          ],
+          "local_versions_inclusive": [
+            3952,
+            4346
+          ],
+          "one_read_entropy_bits": 1.148842829,
+          "share_extreme_load": 0.285717721
+        },
+        {
+          "arrivals": 5252767,
+          "ingress_counts": [
+            3475076,
+            1161911,
+            615780,
+            0
+          ],
+          "load_counts": [
+            750007,
+            3750533,
+            752227
+          ],
+          "local_versions_inclusive": [
+            4347,
+            4742
+          ],
+          "one_read_entropy_bits": 1.149472189,
+          "share_extreme_load": 0.28598908
+        },
+        {
+          "arrivals": 5693297,
+          "ingress_counts": [
+            3757232,
+            1263889,
+            672176,
+            0
+          ],
+          "load_counts": [
+            812131,
+            4068001,
+            813165
+          ],
+          "local_versions_inclusive": [
+            4743,
+            5137
+          ],
+          "one_read_entropy_bits": 1.148279796,
+          "share_extreme_load": 0.285475358
+        },
+        {
+          "arrivals": 6149512,
+          "ingress_counts": [
+            4056670,
+            1363993,
+            728849,
+            0
+          ],
+          "load_counts": [
+            877531,
+            4393762,
+            878219
+          ],
+          "local_versions_inclusive": [
+            5138,
+            5532
+          ],
+          "one_read_entropy_bits": 1.148361407,
+          "share_extreme_load": 0.28551046
+        },
+        {
+          "arrivals": 6607889,
+          "ingress_counts": [
+            4359497,
+            1459954,
+            788438,
+            0
+          ],
+          "load_counts": [
+            942903,
+            4720896,
+            944090
+          ],
+          "local_versions_inclusive": [
+            5533,
+            5927
+          ],
+          "one_read_entropy_bits": 1.148491993,
+          "share_extreme_load": 0.285566692
+        },
+        {
+          "arrivals": 7079378,
+          "ingress_counts": [
+            4674293,
+            1559007,
+            846078,
+            0
+          ],
+          "load_counts": [
+            1010814,
+            5056509,
+            1012055
+          ],
+          "local_versions_inclusive": [
+            5928,
+            6323
+          ],
+          "one_read_entropy_bits": 1.148896951,
+          "share_extreme_load": 0.285741064
+        },
+        {
+          "arrivals": 7517558,
+          "ingress_counts": [
+            4973109,
+            1648781,
+            895668,
+            0
+          ],
+          "load_counts": [
+            1073698,
+            5368455,
+            1075405
+          ],
+          "local_versions_inclusive": [
+            6324,
+            6718
+          ],
+          "one_read_entropy_bits": 1.149214316,
+          "share_extreme_load": 0.285877808
+        },
+        {
+          "arrivals": 7972734,
+          "ingress_counts": [
+            5272627,
+            1755136,
+            944971,
+            0
+          ],
+          "load_counts": [
+            1139156,
+            5695213,
+            1138365
+          ],
+          "local_versions_inclusive": [
+            6719,
+            7113
+          ],
+          "one_read_entropy_bits": 1.148717453,
+          "share_extreme_load": 0.285663738
+        },
+        {
+          "arrivals": 8428858,
+          "ingress_counts": [
+            5574544,
+            1859596,
+            994718,
+            0
+          ],
+          "load_counts": [
+            1203495,
+            6021210,
+            1204153
+          ],
+          "local_versions_inclusive": [
+            7114,
+            7508
+          ],
+          "one_read_entropy_bits": 1.148670324,
+          "share_extreme_load": 0.285643441
+        },
+        {
+          "arrivals": 8908406,
+          "ingress_counts": [
+            5890249,
+            1960605,
+            1057552,
+            0
+          ],
+          "load_counts": [
+            1270858,
+            6364897,
+            1272651
+          ],
+          "local_versions_inclusive": [
+            7509,
+            7904
+          ],
+          "one_read_entropy_bits": 1.148378525,
+          "share_extreme_load": 0.285517858
+        }
+      ]
+    },
+    "level8": {
+      "captured_prefix_through_3000_sha256": null,
+      "deepest_tag_route": {
+        "farthest_origin_offset": "851968",
+        "first_ingress": 0,
+        "handoff_slots_along_one_route": [
+          734,
+          508,
+          293
+        ],
+        "matched_handoffs": 1535,
+        "sampled_two_end_native_links": 0
+      },
+      "doubling_growth": [
+        [
+          8,
+          67,
+          293,
+          2.128668
+        ],
+        [
+          16,
+          293,
+          1189,
+          2.020776
+        ],
+        [
+          32,
+          1189,
+          4786,
+          2.009072
+        ],
+        [
+          64,
+          4786,
+          19485,
+          2.025472
+        ],
+        [
+          128,
+          19485,
+          78580,
+          2.011798
+        ],
+        [
+          256,
+          78580,
+          315869,
+          2.007092
+        ],
+        [
+          512,
+          315869,
+          980087,
+          1.633583
+        ]
+      ],
+      "doubling_growth_columns": [
+        "starting_local_version",
+        "origins_v",
+        "origins_at_2v",
+        "log2_ratio"
+      ],
+      "first_readings": 1307271,
+      "journal_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+      "last_positive_receipts": 1,
+      "last_productive": 1535,
+      "level": 8,
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "milestone_versions_by_percent_of_captured_reads": {
+        "1": 105,
+        "10": 331,
+        "25": 521,
+        "50": 771,
+        "75": 1025,
+        "90": 1213,
+        "99": 1434
+      },
+      "owners": 1310720,
+      "peak_version_and_receipts": [
+        561,
+        1372
+      ],
+      "receipt_sha256": "38165d05ef5c870fa8a3166df22cd177a4cb482dd8ff58b70921b7dc538d415a",
+      "receiver": "0",
+      "reconstructed_raw_words_sha256": "f7ceb6d1bb7c4588de7d67b7692d671ee522131b0b06eb90d80838376ae82013",
+      "reporting_owners": 1310720,
+      "route_sha256": "cf2fea98db6e3fc75faec26fe31ce3759a1d8701ee8c64ad0c6032cd3eff98d4",
+      "run": "level8",
+      "seal": 1536,
+      "total_by_ingress": [
+        529299,
+        3,
+        777968,
+        1
+      ],
+      "total_by_sharp_load": [
+        186402,
+        933737,
+        187132
+      ],
+      "total_first_reading_entropy_bits": 1.148883798,
+      "twentile_version_windows": [
+        {
+          "arrivals": 6627,
+          "ingress_counts": [
+            2304,
+            3,
+            4319,
+            1
+          ],
+          "load_counts": [
+            918,
+            4792,
+            917
+          ],
+          "local_versions_inclusive": [
+            0,
+            75
+          ],
+          "one_read_entropy_bits": 1.128086454,
+          "share_extreme_load": 0.27689754
+        },
+        {
+          "arrivals": 20901,
+          "ingress_counts": [
+            7570,
+            0,
+            13331,
+            0
+          ],
+          "load_counts": [
+            2984,
+            14886,
+            3031
+          ],
+          "local_versions_inclusive": [
+            76,
+            152
+          ],
+          "one_read_entropy_bits": 1.153615726,
+          "share_extreme_load": 0.287785273
+        },
+        {
+          "arrivals": 35302,
+          "ingress_counts": [
+            13105,
+            0,
+            22197,
+            0
+          ],
+          "load_counts": [
+            5092,
+            25284,
+            4926
+          ],
+          "local_versions_inclusive": [
+            153,
+            229
+          ],
+          "one_read_entropy_bits": 1.144274028,
+          "share_extreme_load": 0.283779956
+        },
+        {
+          "arrivals": 49522,
+          "ingress_counts": [
+            18517,
+            0,
+            31005,
+            0
+          ],
+          "load_counts": [
+            7115,
+            35438,
+            6969
+          ],
+          "local_versions_inclusive": [
+            230,
+            306
+          ],
+          "one_read_entropy_bits": 1.145752346,
+          "share_extreme_load": 0.284398853
+        },
+        {
+          "arrivals": 63909,
+          "ingress_counts": [
+            24330,
+            0,
+            39579,
+            0
+          ],
+          "load_counts": [
+            9109,
+            45758,
+            9042
+          ],
+          "local_versions_inclusive": [
+            307,
+            383
+          ],
+          "one_read_entropy_bits": 1.144872038,
+          "share_extreme_load": 0.284013206
+        },
+        {
+          "arrivals": 77469,
+          "ingress_counts": [
+            29720,
+            0,
+            47749,
+            0
+          ],
+          "load_counts": [
+            11012,
+            55379,
+            11078
+          ],
+          "local_versions_inclusive": [
+            384,
+            459
+          ],
+          "one_read_entropy_bits": 1.147513094,
+          "share_extreme_load": 0.285146317
+        },
+        {
+          "arrivals": 92630,
+          "ingress_counts": [
+            35517,
+            0,
+            57113,
+            0
+          ],
+          "load_counts": [
+            13129,
+            66131,
+            13370
+          ],
+          "local_versions_inclusive": [
+            460,
+            536
+          ],
+          "one_read_entropy_bits": 1.149651692,
+          "share_extreme_load": 0.286073626
+        },
+        {
+          "arrivals": 102117,
+          "ingress_counts": [
+            39496,
+            0,
+            62621,
+            0
+          ],
+          "load_counts": [
+            14584,
+            72841,
+            14692
+          ],
+          "local_versions_inclusive": [
+            537,
+            613
+          ],
+          "one_read_entropy_bits": 1.151095967,
+          "share_extreme_load": 0.286690757
+        },
+        {
+          "arrivals": 101029,
+          "ingress_counts": [
+            40455,
+            0,
+            60574,
+            0
+          ],
+          "load_counts": [
+            14407,
+            71951,
+            14671
+          ],
+          "local_versions_inclusive": [
+            614,
+            690
+          ],
+          "one_read_entropy_bits": 1.153687599,
+          "share_extreme_load": 0.287818349
+        },
+        {
+          "arrivals": 100016,
+          "ingress_counts": [
+            39992,
+            0,
+            60024,
+            0
+          ],
+          "load_counts": [
+            14179,
+            71430,
+            14407
+          ],
+          "local_versions_inclusive": [
+            691,
+            767
+          ],
+          "one_read_entropy_bits": 1.149053859,
+          "share_extreme_load": 0.28581427
+        },
+        {
+          "arrivals": 98118,
+          "ingress_counts": [
+            39747,
+            0,
+            58371,
+            0
+          ],
+          "load_counts": [
+            14001,
+            69828,
+            14289
+          ],
+          "local_versions_inclusive": [
+            768,
+            843
+          ],
+          "one_read_entropy_bits": 1.154854139,
+          "share_extreme_load": 0.288326301
+        },
+        {
+          "arrivals": 98988,
+          "ingress_counts": [
+            40224,
+            0,
+            58764,
+            0
+          ],
+          "load_counts": [
+            14178,
+            70581,
+            14229
+          ],
+          "local_versions_inclusive": [
+            844,
+            920
+          ],
+          "one_read_entropy_bits": 1.151753962,
+          "share_extreme_load": 0.286974179
+        },
+        {
+          "arrivals": 98804,
+          "ingress_counts": [
+            40165,
+            0,
+            58639,
+            0
+          ],
+          "load_counts": [
+            14002,
+            70830,
+            13972
+          ],
+          "local_versions_inclusive": [
+            921,
+            997
+          ],
+          "one_read_entropy_bits": 1.142801527,
+          "share_extreme_load": 0.283126189
+        },
+        {
+          "arrivals": 95536,
+          "ingress_counts": [
+            38914,
+            0,
+            56622,
+            0
+          ],
+          "load_counts": [
+            13640,
+            68227,
+            13669
+          ],
+          "local_versions_inclusive": [
+            998,
+            1074
+          ],
+          "one_read_entropy_bits": 1.149150511,
+          "share_extreme_load": 0.28585036
+        },
+        {
+          "arrivals": 81388,
+          "ingress_counts": [
+            33550,
+            0,
+            47838,
+            0
+          ],
+          "load_counts": [
+            11633,
+            58214,
+            11541
+          ],
+          "local_versions_inclusive": [
+            1075,
+            1151
+          ],
+          "one_read_entropy_bits": 1.146554046,
+          "share_extreme_load": 0.28473485
+        },
+        {
+          "arrivals": 65833,
+          "ingress_counts": [
+            27462,
+            0,
+            38371,
+            0
+          ],
+          "load_counts": [
+            9331,
+            47156,
+            9346
+          ],
+          "local_versions_inclusive": [
+            1152,
+            1227
+          ],
+          "one_read_entropy_bits": 1.144149647,
+          "share_extreme_load": 0.283702702
+        },
+        {
+          "arrivals": 51979,
+          "ingress_counts": [
+            22684,
+            0,
+            29295,
+            0
+          ],
+          "load_counts": [
+            7551,
+            37063,
+            7365
+          ],
+          "local_versions_inclusive": [
+            1228,
+            1304
+          ],
+          "one_read_entropy_bits": 1.151694369,
+          "share_extreme_load": 0.286962042
+        },
+        {
+          "arrivals": 37232,
+          "ingress_counts": [
+            18107,
+            0,
+            19125,
+            0
+          ],
+          "load_counts": [
+            5256,
+            26659,
+            5317
+          ],
+          "local_versions_inclusive": [
+            1305,
+            1381
+          ],
+          "one_read_entropy_bits": 1.144781517,
+          "share_extreme_load": 0.28397615
+        },
+        {
+          "arrivals": 22371,
+          "ingress_counts": [
+            12941,
+            0,
+            9430,
+            0
+          ],
+          "load_counts": [
+            3194,
+            15898,
+            3279
+          ],
+          "local_versions_inclusive": [
+            1382,
+            1458
+          ],
+          "one_read_entropy_bits": 1.157189111,
+          "share_extreme_load": 0.289347816
+        },
+        {
+          "arrivals": 7500,
+          "ingress_counts": [
+            4499,
+            0,
+            3001,
+            0
+          ],
+          "load_counts": [
+            1087,
+            5391,
+            1022
+          ],
+          "local_versions_inclusive": [
+            1459,
+            1535
+          ],
+          "one_read_entropy_bits": 1.138088038,
+          "share_extreme_load": 0.2812
+        }
+      ]
+    }
+  },
+  "same_level202_native_words_through_version_3000": true,
+  "same_version_population": [
+    [
+      64,
+      4816,
+      5767,
+      "5767/4816"
+    ],
+    [
+      128,
+      19525,
+      23502,
+      "23502/19525"
+    ],
+    [
+      256,
+      78877,
+      94610,
+      "94610/78877"
+    ],
+    [
+      512,
+      316784,
+      379959,
+      "379959/316784"
+    ],
+    [
+      1024,
+      1270389,
+      1523685,
+      "507895/423463"
+    ],
+    [
+      2048,
+      5090142,
+      6107011,
+      "6107011/5090142"
+    ],
+    [
+      3000,
+      10928778,
+      13113716,
+      "936694/780627"
+    ],
+    [
+      4096,
+      20384263,
+      24458789,
+      "24458789/20384263"
+    ],
+    [
+      7904,
+      75956708,
+      91149110,
+      "45574555/37978354"
+    ]
+  ],
+  "same_version_population_columns": [
+    "observer_local_version",
+    "level13_first_origins",
+    "level202_first_origins",
+    "ratio_202_to_13"
+  ],
+  "scaled_complete_receiver_comparisons": [
+    {
+      "compared": "level10",
+      "greatest_absolute_difference_of_completion_fractions": 0.001906144,
+      "levels_compared": 1536,
+      "local_versions_at_greatest_difference": [
+        558,
+        2232
+      ],
+      "reference": "level8",
+      "signed_max_difference_point": 0.001906144,
+      "version_multiplier": 4
+    },
+    {
+      "compared": "level13",
+      "greatest_absolute_difference_of_completion_fractions": 0.002476749,
+      "levels_compared": 1536,
+      "local_versions_at_greatest_difference": [
+        550,
+        17600
+      ],
+      "reference": "level8",
+      "signed_max_difference_point": 0.002476749,
+      "version_multiplier": 32
+    },
+    {
+      "compared": "level13",
+      "greatest_absolute_difference_of_completion_fractions": 0.000585637,
+      "levels_compared": 6144,
+      "local_versions_at_greatest_difference": [
+        2186,
+        17488
+      ],
+      "reference": "level10",
+      "signed_max_difference_point": 0.000585637,
+      "version_multiplier": 8
+    }
+  ],
+  "scope": "One named receiver per run. Versions order observer records, not proper time. Loads are first reports on origins, not evolving particle populations."
+}

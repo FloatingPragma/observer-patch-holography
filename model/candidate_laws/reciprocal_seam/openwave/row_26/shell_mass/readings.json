@@ -602,6 +602,7 @@
         "spacelike_pairs": 2454,
         "minimum_absolute_squared_interval": 22918267,
         "coordinate_units_per_original_chart_unit": 1000,
+        "nearest_recorded_event_to_center": 43.13882911021114,
         "smallest_radius_gap_in_chart_units": 2.446724974118311,
         "constant_curvature_witness": {
           "reference_radius": 114,
@@ -611,6 +612,12 @@
           "central_length_scale": 1.000000111988142,
           "sectional_curvature": 5.7447482206293106e-11,
           "rest_einstein_component": 1.7234244661887932e-10,
+          "moving_speed": "4/5",
+          "moving_einstein_uniform_clock": 3.766001611301437e-10,
+          "moving_einstein_varying_clock": 0.0007111114877112722,
+          "proper_clock_radius": "1/2",
+          "uniform_clock_ratio": "1",
+          "varying_clock_ratio": "40001/40000",
           "alternative_lapse_upper_bound": 1.0001
         }
       },

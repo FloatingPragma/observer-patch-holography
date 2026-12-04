@@ -1,0 +1,63 @@
+{
+  "level13": {
+    "neighbour_census_bounds": [
+      {
+        "centre_ingress_slot": 0,
+        "positive_local_versions_bounded": 49152,
+        "shared_final_load_counts": [
+          191243397,
+          956169548,
+          191224153
+        ],
+        "widest_interval": [
+          377036302,
+          377056823
+        ],
+        "widest_interval_as_fraction_of_full_census": 1.533e-05,
+        "widest_interval_at_neighbour_version": 17605
+      },
+      {
+        "centre_ingress_slot": 1,
+        "positive_local_versions_bounded": 49152,
+        "shared_final_load_counts": [
+          191243397,
+          956169548,
+          191224153
+        ],
+        "widest_interval": [
+          378912797,
+          378978132
+        ],
+        "widest_interval_as_fraction_of_full_census": 4.8807e-05,
+        "widest_interval_at_neighbour_version": 17650
+      },
+      {
+        "centre_ingress_slot": 2,
+        "positive_local_versions_bounded": 49152,
+        "shared_final_load_counts": [
+          191243397,
+          956169548,
+          191224153
+        ],
+        "widest_interval": [
+          987922327,
+          987970782
+        ],
+        "widest_interval_as_fraction_of_full_census": 3.6197e-05,
+        "widest_interval_at_neighbour_version": 32376
+      }
+    ],
+    "run_manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+    "scope": "Bounds for cumulative first reads by load, not exact individual neighbour receipt times or proper time."
+  },
+  "level4_control": {
+    "center_positive_versions": 95,
+    "exact_control_neighbours": [
+      1024,
+      3,
+      256
+    ],
+    "known_origins": 5113,
+    "run_manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6"
+  }
+}

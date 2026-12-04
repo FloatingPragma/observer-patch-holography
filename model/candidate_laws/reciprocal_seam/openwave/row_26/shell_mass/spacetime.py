@@ -152,6 +152,8 @@ def expanded_certificate(earlier, owners):
         and min(d for (o, _), d in all_d2.items() if o not in owners) > 115000**2,
         "The six owners no longer occupy the same ball",
     )
+    nearest_event_radius = sqrt(min(all_d2.values())) / 1000
+    require(nearest_event_radius > 2, "A recorded event reaches the clock comparison")
     pairs = []
     order_count = 0
     ticks = []
@@ -176,6 +178,7 @@ def expanded_certificate(earlier, owners):
         spacelike_pairs=len(pairs) - order_count,
         minimum_absolute_squared_interval=min(ticks),
         coordinate_units_per_original_chart_unit=1000,
+        nearest_recorded_event_to_center=nearest_event_radius,
         smallest_radius_gap_in_chart_units=min(
             abs(sqrt(d) / 1000 - 114) for d in all_d2.values()
         ),
@@ -244,6 +247,13 @@ def curved_ball(pairs):
         tensor == sp.diag(3 * K, 4 * e - K, 4 * e - K, 4 * e - K),
         "Independent curvature-jet check failed",
     )
+    velocity = sp.Matrix([sp.Rational(5, 3), sp.Rational(4, 3), 0, 0])
+    moving = sp.expand((velocity.T * tensor * velocity)[0])
+    eps = sp.Rational(1, 10000)
+    require(moving == (59 * K + 64 * e) / 9, "Wrong boosted curvature projection")
+    # Specify the quadratic lapse out to s=1/2. A smooth cutoff from there
+    # to s=1 preserves the existing bound on all null speeds.
+    clock_ratio = 1 + eps * sp.Rational(1, 2) ** 2
     return dict(
         reference_radius=R,
         held_area=area(k),
@@ -252,6 +262,12 @@ def curved_ball(pairs):
         central_length_scale=C,
         sectional_curvature=curvature,
         rest_einstein_component=3 * curvature,
+        moving_speed="4/5",
+        moving_einstein_uniform_clock=float(moving.subs({K: curvature, e: 0})),
+        moving_einstein_varying_clock=float(moving.subs({K: curvature, e: eps})),
+        proper_clock_radius="1/2",
+        uniform_clock_ratio="1",
+        varying_clock_ratio=str(clock_ratio),
         alternative_lapse_upper_bound=1.0001,
     )
 

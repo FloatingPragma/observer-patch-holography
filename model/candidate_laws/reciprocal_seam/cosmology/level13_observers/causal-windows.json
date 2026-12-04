@@ -1,0 +1,520 @@
+{
+  "flat_iid_causal_diamond_interior_pair_expectations": {
+    "2+1": "8/35",
+    "3+1": "1/10"
+  },
+  "release": "20261203-electric-seams-v1",
+  "runs": {
+    "level10": {
+      "bounded_native_rows": 735,
+      "bounded_native_rows_sha256": "ef1f20d47bcdd2942c7c7bcd6643b7db42cde6c1980818351689b4b564f30ce4",
+      "center": {
+        "first_receipts": 664,
+        "independent_archive_receipt_match": true,
+        "independent_native_snapshots_checked": 5737,
+        "receiver_offset": 0,
+        "windows": [
+          {
+            "consultation_events": 19,
+            "consultation_interior_relation_fraction": 0.33823529,
+            "consultation_ordered_pairs": 81,
+            "extra_consultation_relations_on_shared_events": 0,
+            "observer_version_tip": 4,
+            "productive_events": 17,
+            "productive_interior_relation_fraction": 0.36190476,
+            "productive_ordered_pairs": 69
+          },
+          {
+            "consultation_events": 44,
+            "consultation_interior_relation_fraction": 0.36353078,
+            "consultation_ordered_pairs": 398,
+            "extra_consultation_relations_on_shared_events": 0,
+            "observer_version_tip": 6,
+            "productive_events": 36,
+            "productive_interior_relation_fraction": 0.41889483,
+            "productive_ordered_pairs": 304
+          },
+          {
+            "consultation_events": 84,
+            "consultation_interior_relation_fraction": 0.36103583,
+            "consultation_ordered_pairs": 1364,
+            "extra_consultation_relations_on_shared_events": 3,
+            "observer_version_tip": 8,
+            "productive_events": 67,
+            "productive_interior_relation_fraction": 0.41009615,
+            "productive_ordered_pairs": 984
+          },
+          {
+            "consultation_events": 215,
+            "consultation_interior_relation_fraction": 0.36190097,
+            "consultation_ordered_pairs": 8598,
+            "extra_consultation_relations_on_shared_events": 404,
+            "observer_version_tip": 12,
+            "productive_events": 188,
+            "productive_interior_relation_fraction": 0.34827085,
+            "productive_ordered_pairs": 6365
+          },
+          {
+            "consultation_events": 443,
+            "consultation_interior_relation_fraction": 0.33877551,
+            "consultation_ordered_pairs": 33751,
+            "extra_consultation_relations_on_shared_events": 1710,
+            "observer_version_tip": 16,
+            "productive_events": 409,
+            "productive_interior_relation_fraction": 0.31631183,
+            "productive_ordered_pairs": 26949
+          },
+          {
+            "consultation_events": 1379,
+            "consultation_interior_relation_fraction": 0.28689665,
+            "consultation_ordered_pairs": 274554,
+            "extra_consultation_relations_on_shared_events": 7899,
+            "observer_version_tip": 24,
+            "productive_events": 1314,
+            "productive_interior_relation_fraction": 0.2747414,
+            "productive_ordered_pairs": 238907
+          }
+        ]
+      },
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "neighbours": []
+    },
+    "level13": {
+      "bounded_native_rows": 803,
+      "bounded_native_rows_sha256": "83fdde1ea2a1c771bf49eb52df4912e4a29174bc5d8f85ac7072223ae63bc074",
+      "center": {
+        "first_receipts": 672,
+        "independent_archive_receipt_match": true,
+        "independent_native_snapshots_checked": 5766,
+        "receiver_offset": 0,
+        "windows": [
+          {
+            "consultation_events": 19,
+            "consultation_interior_relation_fraction": 0.33823529,
+            "consultation_ordered_pairs": 81,
+            "extra_consultation_relations_on_shared_events": 0,
+            "observer_version_tip": 4,
+            "productive_events": 17,
+            "productive_interior_relation_fraction": 0.36190476,
+            "productive_ordered_pairs": 69
+          },
+          {
+            "consultation_events": 43,
+            "consultation_interior_relation_fraction": 0.37682927,
+            "consultation_ordered_pairs": 392,
+            "extra_consultation_relations_on_shared_events": 3,
+            "observer_version_tip": 6,
+            "productive_events": 37,
+            "productive_interior_relation_fraction": 0.40336134,
+            "productive_ordered_pairs": 311
+          },
+          {
+            "consultation_events": 80,
+            "consultation_interior_relation_fraction": 0.38095238,
+            "consultation_ordered_pairs": 1301,
+            "extra_consultation_relations_on_shared_events": 25,
+            "observer_version_tip": 8,
+            "productive_events": 71,
+            "productive_interior_relation_fraction": 0.385763,
+            "productive_ordered_pairs": 1044
+          },
+          {
+            "consultation_events": 210,
+            "consultation_interior_relation_fraction": 0.35126347,
+            "consultation_ordered_pairs": 7979,
+            "extra_consultation_relations_on_shared_events": 171,
+            "observer_version_tip": 12,
+            "productive_events": 197,
+            "productive_interior_relation_fraction": 0.34094634,
+            "productive_ordered_pairs": 6840
+          },
+          {
+            "consultation_events": 454,
+            "consultation_interior_relation_fraction": 0.31140239,
+            "consultation_ordered_pairs": 32645,
+            "extra_consultation_relations_on_shared_events": 513,
+            "observer_version_tip": 16,
+            "productive_events": 427,
+            "productive_interior_relation_fraction": 0.31110988,
+            "productive_ordered_pairs": 28882
+          },
+          {
+            "consultation_events": 1414,
+            "consultation_interior_relation_fraction": 0.27973249,
+            "consultation_ordered_pairs": 281485,
+            "extra_consultation_relations_on_shared_events": 4319,
+            "observer_version_tip": 24,
+            "productive_events": 1336,
+            "productive_interior_relation_fraction": 0.27860301,
+            "productive_ordered_pairs": 250378
+          }
+        ]
+      },
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "neighbours": [
+        {
+          "center_port": 0,
+          "first_receipts": 688,
+          "independent_archive_receipt_match": false,
+          "independent_native_snapshots_checked": 5928,
+          "pair_relations_agree_on_last_overlap": 775635,
+          "productive_events_in_common_at_last_window": 1246,
+          "receiver_offset": 268435456,
+          "windows": [
+            {
+              "consultation_events": 19,
+              "consultation_interior_relation_fraction": 0.33823529,
+              "consultation_ordered_pairs": 81,
+              "extra_consultation_relations_on_shared_events": 0,
+              "observer_version_tip": 4,
+              "productive_events": 19,
+              "productive_interior_relation_fraction": 0.33823529,
+              "productive_ordered_pairs": 81
+            },
+            {
+              "consultation_events": 43,
+              "consultation_interior_relation_fraction": 0.37682927,
+              "consultation_ordered_pairs": 392,
+              "extra_consultation_relations_on_shared_events": 1,
+              "observer_version_tip": 6,
+              "productive_events": 41,
+              "productive_interior_relation_fraction": 0.38866397,
+              "productive_ordered_pairs": 367
+            },
+            {
+              "consultation_events": 83,
+              "consultation_interior_relation_fraction": 0.35864198,
+              "consultation_ordered_pairs": 1325,
+              "extra_consultation_relations_on_shared_events": 24,
+              "observer_version_tip": 8,
+              "productive_events": 80,
+              "productive_interior_relation_fraction": 0.35631036,
+              "productive_ordered_pairs": 1227
+            },
+            {
+              "consultation_events": 222,
+              "consultation_interior_relation_fraction": 0.33827314,
+              "consultation_ordered_pairs": 8590,
+              "extra_consultation_relations_on_shared_events": 148,
+              "observer_version_tip": 12,
+              "productive_events": 215,
+              "productive_interior_relation_fraction": 0.33506068,
+              "productive_ordered_pairs": 7992
+            },
+            {
+              "consultation_events": 476,
+              "consultation_interior_relation_fraction": 0.30595624,
+              "consultation_ordered_pairs": 35247,
+              "extra_consultation_relations_on_shared_events": 466,
+              "observer_version_tip": 16,
+              "productive_events": 453,
+              "productive_interior_relation_fraction": 0.31335797,
+              "productive_ordered_pairs": 32701
+            },
+            {
+              "consultation_events": 1473,
+              "consultation_interior_relation_fraction": 0.27420932,
+              "consultation_ordered_pairs": 299414,
+              "extra_consultation_relations_on_shared_events": 4543,
+              "observer_version_tip": 24,
+              "productive_events": 1394,
+              "productive_interior_relation_fraction": 0.27695696,
+              "productive_ordered_pairs": 270917
+            }
+          ]
+        },
+        {
+          "center_port": 1,
+          "first_receipts": 660,
+          "independent_archive_receipt_match": false,
+          "independent_native_snapshots_checked": 5593,
+          "pair_relations_agree_on_last_overlap": 639015,
+          "productive_events_in_common_at_last_window": 1131,
+          "receiver_offset": 3,
+          "windows": [
+            {
+              "consultation_events": 15,
+              "consultation_interior_relation_fraction": 0.3974359,
+              "consultation_ordered_pairs": 58,
+              "extra_consultation_relations_on_shared_events": 0,
+              "observer_version_tip": 4,
+              "productive_events": 14,
+              "productive_interior_relation_fraction": 0.43939394,
+              "productive_ordered_pairs": 54
+            },
+            {
+              "consultation_events": 34,
+              "consultation_interior_relation_fraction": 0.41129032,
+              "consultation_ordered_pairs": 269,
+              "extra_consultation_relations_on_shared_events": 6,
+              "observer_version_tip": 6,
+              "productive_events": 31,
+              "productive_interior_relation_fraction": 0.42610837,
+              "productive_ordered_pairs": 232
+            },
+            {
+              "consultation_events": 64,
+              "consultation_interior_relation_fraction": 0.41036489,
+              "consultation_ordered_pairs": 901,
+              "extra_consultation_relations_on_shared_events": 26,
+              "observer_version_tip": 8,
+              "productive_events": 59,
+              "productive_interior_relation_fraction": 0.4122807,
+              "productive_ordered_pairs": 773
+            },
+            {
+              "consultation_events": 179,
+              "consultation_interior_relation_fraction": 0.34938367,
+              "consultation_ordered_pairs": 5797,
+              "extra_consultation_relations_on_shared_events": 138,
+              "observer_version_tip": 12,
+              "productive_events": 170,
+              "productive_interior_relation_fraction": 0.34203023,
+              "productive_ordered_pairs": 5135
+            },
+            {
+              "consultation_events": 402,
+              "consultation_interior_relation_fraction": 0.31062657,
+              "consultation_ordered_pairs": 25589,
+              "extra_consultation_relations_on_shared_events": 440,
+              "observer_version_tip": 16,
+              "productive_events": 387,
+              "productive_interior_relation_fraction": 0.30549242,
+              "productive_ordered_pairs": 23353
+            },
+            {
+              "consultation_events": 1307,
+              "consultation_interior_relation_fraction": 0.27916931,
+              "consultation_ordered_pairs": 240145,
+              "extra_consultation_relations_on_shared_events": 3793,
+              "observer_version_tip": 24,
+              "productive_events": 1242,
+              "productive_interior_relation_fraction": 0.280528,
+              "productive_ordered_pairs": 217977
+            }
+          ]
+        },
+        {
+          "center_port": 2,
+          "first_receipts": 700,
+          "independent_archive_receipt_match": false,
+          "independent_native_snapshots_checked": 6078,
+          "pair_relations_agree_on_last_overlap": 796953,
+          "productive_events_in_common_at_last_window": 1263,
+          "receiver_offset": 67108864,
+          "windows": [
+            {
+              "consultation_events": 20,
+              "consultation_interior_relation_fraction": 0.31372549,
+              "consultation_ordered_pairs": 85,
+              "extra_consultation_relations_on_shared_events": 0,
+              "observer_version_tip": 4,
+              "productive_events": 20,
+              "productive_interior_relation_fraction": 0.31372549,
+              "productive_ordered_pairs": 85
+            },
+            {
+              "consultation_events": 47,
+              "consultation_interior_relation_fraction": 0.34343434,
+              "consultation_ordered_pairs": 431,
+              "extra_consultation_relations_on_shared_events": 0,
+              "observer_version_tip": 6,
+              "productive_events": 44,
+              "productive_interior_relation_fraction": 0.36933798,
+              "productive_ordered_pairs": 403
+            },
+            {
+              "consultation_events": 90,
+              "consultation_interior_relation_fraction": 0.34195402,
+              "consultation_ordered_pairs": 1486,
+              "extra_consultation_relations_on_shared_events": 6,
+              "observer_version_tip": 8,
+              "productive_events": 83,
+              "productive_interior_relation_fraction": 0.36419753,
+              "productive_ordered_pairs": 1343
+            },
+            {
+              "consultation_events": 241,
+              "consultation_interior_relation_fraction": 0.31813227,
+              "consultation_ordered_pairs": 9527,
+              "extra_consultation_relations_on_shared_events": 174,
+              "observer_version_tip": 12,
+              "productive_events": 228,
+              "productive_interior_relation_fraction": 0.32180924,
+              "productive_ordered_pairs": 8635
+            },
+            {
+              "consultation_events": 517,
+              "consultation_interior_relation_fraction": 0.28754486,
+              "consultation_ordered_pairs": 39089,
+              "extra_consultation_relations_on_shared_events": 634,
+              "observer_version_tip": 16,
+              "productive_events": 484,
+              "productive_interior_relation_fraction": 0.29527005,
+              "productive_ordered_pairs": 35193
+            },
+            {
+              "consultation_events": 1560,
+              "consultation_interior_relation_fraction": 0.26993667,
+              "consultation_ordered_pairs": 330524,
+              "extra_consultation_relations_on_shared_events": 5035,
+              "observer_version_tip": 24,
+              "productive_events": 1479,
+              "productive_interior_relation_fraction": 0.26908165,
+              "productive_ordered_pairs": 296261
+            }
+          ]
+        }
+      ]
+    },
+    "level202-r3000": {
+      "bounded_native_rows": 873,
+      "bounded_native_rows_sha256": "1887d599f35db8b47caa5cbc2e6fa16e7e06f852fd617de0e174c85c0007d422",
+      "center": {
+        "first_receipts": 786,
+        "independent_archive_receipt_match": true,
+        "independent_native_snapshots_checked": 6576,
+        "receiver_offset": 1597151118,
+        "windows": [
+          {
+            "consultation_events": 19,
+            "consultation_interior_relation_fraction": 0.33823529,
+            "consultation_ordered_pairs": 81,
+            "extra_consultation_relations_on_shared_events": 0,
+            "observer_version_tip": 4,
+            "productive_events": 19,
+            "productive_interior_relation_fraction": 0.33823529,
+            "productive_ordered_pairs": 81
+          },
+          {
+            "consultation_events": 43,
+            "consultation_interior_relation_fraction": 0.36707317,
+            "consultation_ordered_pairs": 384,
+            "extra_consultation_relations_on_shared_events": 3,
+            "observer_version_tip": 6,
+            "productive_events": 43,
+            "productive_interior_relation_fraction": 0.36341463,
+            "productive_ordered_pairs": 381
+          },
+          {
+            "consultation_events": 78,
+            "consultation_interior_relation_fraction": 0.39087719,
+            "consultation_ordered_pairs": 1267,
+            "extra_consultation_relations_on_shared_events": 19,
+            "observer_version_tip": 8,
+            "productive_events": 78,
+            "productive_interior_relation_fraction": 0.38421053,
+            "productive_ordered_pairs": 1248
+          },
+          {
+            "consultation_events": 200,
+            "consultation_interior_relation_fraction": 0.35589397,
+            "consultation_ordered_pairs": 7338,
+            "extra_consultation_relations_on_shared_events": 117,
+            "observer_version_tip": 12,
+            "productive_events": 200,
+            "productive_interior_relation_fraction": 0.34989489,
+            "productive_ordered_pairs": 7221
+          },
+          {
+            "consultation_events": 456,
+            "consultation_interior_relation_fraction": 0.28423335,
+            "consultation_ordered_pairs": 30137,
+            "extra_consultation_relations_on_shared_events": 435,
+            "observer_version_tip": 16,
+            "productive_events": 455,
+            "productive_interior_relation_fraction": 0.28106624,
+            "productive_ordered_pairs": 29682
+          },
+          {
+            "consultation_events": 1548,
+            "consultation_interior_relation_fraction": 0.24175134,
+            "consultation_ordered_pairs": 291813,
+            "extra_consultation_relations_on_shared_events": 2836,
+            "observer_version_tip": 24,
+            "productive_events": 1509,
+            "productive_interior_relation_fraction": 0.2465775,
+            "productive_ordered_pairs": 282824
+          }
+        ]
+      },
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "neighbours": []
+    },
+    "level8": {
+      "bounded_native_rows": 735,
+      "bounded_native_rows_sha256": "f9658f955a67d4a82db69d6353abecb923e6a232563af2925d7476c58874e3c2",
+      "center": {
+        "first_receipts": 665,
+        "independent_archive_receipt_match": true,
+        "independent_native_snapshots_checked": 5618,
+        "receiver_offset": 0,
+        "windows": [
+          {
+            "consultation_events": 19,
+            "consultation_interior_relation_fraction": 0.33823529,
+            "consultation_ordered_pairs": 81,
+            "extra_consultation_relations_on_shared_events": 0,
+            "observer_version_tip": 4,
+            "productive_events": 17,
+            "productive_interior_relation_fraction": 0.36190476,
+            "productive_ordered_pairs": 69
+          },
+          {
+            "consultation_events": 43,
+            "consultation_interior_relation_fraction": 0.37682927,
+            "consultation_ordered_pairs": 392,
+            "extra_consultation_relations_on_shared_events": 0,
+            "observer_version_tip": 6,
+            "productive_events": 35,
+            "productive_interior_relation_fraction": 0.4375,
+            "productive_ordered_pairs": 298
+          },
+          {
+            "consultation_events": 79,
+            "consultation_interior_relation_fraction": 0.38824334,
+            "consultation_ordered_pairs": 1291,
+            "extra_consultation_relations_on_shared_events": 6,
+            "observer_version_tip": 8,
+            "productive_events": 63,
+            "productive_interior_relation_fraction": 0.43606557,
+            "productive_ordered_pairs": 921
+          },
+          {
+            "consultation_events": 204,
+            "consultation_interior_relation_fraction": 0.35338161,
+            "consultation_ordered_pairs": 7579,
+            "extra_consultation_relations_on_shared_events": 101,
+            "observer_version_tip": 12,
+            "productive_events": 165,
+            "productive_interior_relation_fraction": 0.37483905,
+            "productive_ordered_pairs": 5276
+          },
+          {
+            "consultation_events": 419,
+            "consultation_interior_relation_fraction": 0.33043949,
+            "consultation_ordered_pairs": 29496,
+            "extra_consultation_relations_on_shared_events": 296,
+            "observer_version_tip": 16,
+            "productive_events": 348,
+            "productive_interior_relation_fraction": 0.34052107,
+            "productive_ordered_pairs": 21017
+          },
+          {
+            "consultation_events": 1284,
+            "consultation_interior_relation_fraction": 0.28254666,
+            "consultation_ordered_pairs": 234570,
+            "extra_consultation_relations_on_shared_events": 1198,
+            "observer_version_tip": 24,
+            "productive_events": 1105,
+            "productive_interior_relation_fraction": 0.28760039,
+            "productive_ordered_pairs": 176997
+          }
+        ]
+      },
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "neighbours": []
+    }
+  },
+  "scope": "Versioned protocol relations only, not proper times, dimension or expansion."
+}

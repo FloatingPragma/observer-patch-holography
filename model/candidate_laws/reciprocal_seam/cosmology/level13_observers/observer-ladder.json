@@ -1,0 +1,267 @@
+{
+  "first_receipt_counts": {
+    "level10": 20916303,
+    "level13": 1338637098,
+    "level8": 1307271
+  },
+  "level13_receipt_composition_holdout": {
+    "forecast_from_equal_weight_average_of_smaller_levels": [
+      0.2853242983,
+      0.2847813015,
+      0.2849468898,
+      0.2860778389,
+      0.2861805385,
+      0.2868932092,
+      0.2851872014,
+      0.2851039976,
+      0.2858814684,
+      0.286644639
+    ],
+    "largest_absolute_fraction_error": 0.0011707197499999933,
+    "one_based_window_of_largest_error": 6
+  },
+  "matched_full_history_population_comparisons": [
+    {
+      "compared": "level10",
+      "greatest_absolute_difference_of_completion_fractions": 0.001906144,
+      "levels_compared": 1536,
+      "local_versions_at_greatest_difference": [
+        558,
+        2232
+      ],
+      "reference": "level8",
+      "signed_max_difference_point": 0.001906144,
+      "version_multiplier": 4
+    },
+    {
+      "compared": "level13",
+      "greatest_absolute_difference_of_completion_fractions": 0.002476749,
+      "levels_compared": 1536,
+      "local_versions_at_greatest_difference": [
+        550,
+        17600
+      ],
+      "reference": "level8",
+      "signed_max_difference_point": 0.002476749,
+      "version_multiplier": 32
+    },
+    {
+      "compared": "level13",
+      "greatest_absolute_difference_of_completion_fractions": 0.000585637,
+      "levels_compared": 6144,
+      "local_versions_at_greatest_difference": [
+        2186,
+        17488
+      ],
+      "reference": "level10",
+      "signed_max_difference_point": 0.000585637,
+      "version_multiplier": 8
+    }
+  ],
+  "per_receiver_records": {
+    "level10": {
+      "enrolled_seal_over_two_power_L": 6,
+      "fraction_of_new_reads_with_extreme_opening_load_by_window": [
+        0.2854844,
+        0.2854213221,
+        0.2852596782,
+        0.2857584547,
+        0.2855397186,
+        0.2861391627,
+        0.2859090328,
+        0.2859346918,
+        0.2860470497,
+        0.2859872126
+      ],
+      "geometric_local_version_cutoffs": [
+        0,
+        614,
+        1228,
+        1843,
+        2457,
+        3072,
+        3686,
+        4300,
+        4915,
+        5529,
+        6144
+      ],
+      "window_origin_totals": [
+        454263,
+        1370721,
+        2293030,
+        3114662,
+        3197296,
+        3153518,
+        3088255,
+        2358633,
+        1413271,
+        472654
+      ]
+    },
+    "level13": {
+      "enrolled_seal_over_two_power_L": 6,
+      "fraction_of_new_reads_with_extreme_opening_load_by_window": [
+        0.2857329017,
+        0.2856679753,
+        0.2857047376,
+        0.2857599974,
+        0.2857075891,
+        0.2857224895,
+        0.2857258773,
+        0.2857086867,
+        0.2856858745,
+        0.2855967343
+      ],
+      "geometric_local_version_cutoffs": [
+        0,
+        4915,
+        9830,
+        14745,
+        19660,
+        24576,
+        29491,
+        34406,
+        39321,
+        44236,
+        49152
+      ],
+      "window_origin_totals": [
+        29345021,
+        88138245,
+        146940367,
+        199530314,
+        204152869,
+        201769889,
+        197631732,
+        150614311,
+        90376789,
+        30137561
+      ]
+    },
+    "level8": {
+      "enrolled_seal_over_two_power_L": 6,
+      "fraction_of_new_reads_with_extreme_opening_load_by_window": [
+        0.2851641965,
+        0.2841412808,
+        0.2846341015,
+        0.2863972231,
+        0.2868213584,
+        0.2876472558,
+        0.28446537,
+        0.2842733034,
+        0.2857158871,
+        0.2873020655
+      ],
+      "geometric_local_version_cutoffs": [
+        0,
+        153,
+        307,
+        460,
+        614,
+        768,
+        921,
+        1075,
+        1228,
+        1382,
+        1536
+      ],
+      "window_origin_totals": [
+        27528,
+        84824,
+        141378,
+        194747,
+        201045,
+        197106,
+        194340,
+        147221,
+        89211,
+        29871
+      ]
+    }
+  },
+  "release": "20261203-electric-seams-v1",
+  "scope": "Local first reports and a separate conditional calculation. No physical duration inferred from a journal version.",
+  "vacuum_ladder_conditional_forecast": {
+    "held_de_sitter_optical_waist_ratios_at_matched_HT_0_9": {
+      "2T_over_T": 2.8825066433490063,
+      "4T_over_T": 5.036223692917999,
+      "flat_control": [
+        4,
+        16
+      ]
+    },
+    "held_de_sitter_proper_4_volume_ratios_at_matched_HT_0_9": {
+      "2T_over_T": 11.46725533496288,
+      "4T_over_T": 76.11475418206692,
+      "flat_control": [
+        16,
+        256
+      ]
+    },
+    "level13_conditional_scale_change_over_52_planck_times": 0.003947629558586176,
+    "levels": [
+      {
+        "carrier_cells": 1310720,
+        "has_registered_complete_history": true,
+        "level": 8,
+        "predicted_vacuum_H_per_second": 4.497156354852029e+40,
+        "predicted_vacuum_H_times_tP": 0.0024245280706626936,
+        "predicted_vacuum_Lambda_times_planck_length_squared": 1.763500909629409e-05,
+        "predicted_wait_for_1_percent_scale_change_in_tP": 4.104027902819198,
+        "proper_duration_T_in_tP_for_H_T_0_9": 371.20626108239037
+      },
+      {
+        "carrier_cells": 5242880,
+        "has_registered_complete_history": false,
+        "level": 9,
+        "predicted_vacuum_H_per_second": 2.2485781774260145e+40,
+        "predicted_vacuum_H_times_tP": 0.0012122640353313468,
+        "predicted_vacuum_Lambda_times_planck_length_squared": 4.408752274073523e-06,
+        "predicted_wait_for_1_percent_scale_change_in_tP": 8.208055805638397,
+        "proper_duration_T_in_tP_for_H_T_0_9": 742.4125221647807
+      },
+      {
+        "carrier_cells": 20971520,
+        "has_registered_complete_history": true,
+        "level": 10,
+        "predicted_vacuum_H_per_second": 1.1242890887130072e+40,
+        "predicted_vacuum_H_times_tP": 0.0006061320176656734,
+        "predicted_vacuum_Lambda_times_planck_length_squared": 1.1021880685183807e-06,
+        "predicted_wait_for_1_percent_scale_change_in_tP": 16.416111611276794,
+        "proper_duration_T_in_tP_for_H_T_0_9": 1484.8250443295615
+      },
+      {
+        "carrier_cells": 83886080,
+        "has_registered_complete_history": false,
+        "level": 11,
+        "predicted_vacuum_H_per_second": 5.621445443565036e+39,
+        "predicted_vacuum_H_times_tP": 0.0003030660088328367,
+        "predicted_vacuum_Lambda_times_planck_length_squared": 2.755470171295952e-07,
+        "predicted_wait_for_1_percent_scale_change_in_tP": 32.83222322255359,
+        "proper_duration_T_in_tP_for_H_T_0_9": 2969.650088659123
+      },
+      {
+        "carrier_cells": 335544320,
+        "has_registered_complete_history": false,
+        "level": 12,
+        "predicted_vacuum_H_per_second": 2.810722721782518e+39,
+        "predicted_vacuum_H_times_tP": 0.00015153300441641835,
+        "predicted_vacuum_Lambda_times_planck_length_squared": 6.88867542823988e-08,
+        "predicted_wait_for_1_percent_scale_change_in_tP": 65.66444644510717,
+        "proper_duration_T_in_tP_for_H_T_0_9": 5939.300177318246
+      },
+      {
+        "carrier_cells": 1342177280,
+        "has_registered_complete_history": true,
+        "level": 13,
+        "predicted_vacuum_H_per_second": 1.405361360891259e+39,
+        "predicted_vacuum_H_times_tP": 7.576650220820917e-05,
+        "predicted_vacuum_Lambda_times_planck_length_squared": 1.72216885705997e-08,
+        "predicted_wait_for_1_percent_scale_change_in_tP": 131.32889289021435,
+        "proper_duration_T_in_tP_for_H_T_0_9": 11878.600354636492
+      }
+    ],
+    "premises": "pinned cell scale, full screen identified with proper horizon, expanding flat Einstein vacuum branch"
+  }
+}

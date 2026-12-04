@@ -1,0 +1,371 @@
+{
+  "bin_index": "3 * receiver ingress slot + first sharp load",
+  "finite_verdict": "Each weighted proxy has convex or zero radius increments in its witness window, inconsistent with strict positive de Sitter concavity on this interpretation",
+  "history_counts_sha256": "9d314476345e1dba579a77ac73e7bb425be0d6f568b561a8df77e79749639508",
+  "measurement": "Exact cumulative first receipts in the current journal, not proper area",
+  "release": "20261203-electric-seams-v1",
+  "runs": {
+    "level10": {
+      "cumulative_nonhome_counts": [
+        [
+          1,
+          12,
+          1,
+          1,
+          0,
+          2,
+          2,
+          11,
+          1
+        ],
+        [
+          7328,
+          37309,
+          7462,
+          1,
+          0,
+          2,
+          9883,
+          49353,
+          9798
+        ],
+        [
+          29174,
+          147261,
+          29556,
+          1,
+          0,
+          2,
+          39005,
+          194504,
+          38878
+        ]
+      ],
+      "equally_spaced_local_versions": [
+        5,
+        317,
+        629
+      ],
+      "integer_lower_bounds": [
+        203,
+        695,
+        51,
+        0,
+        0,
+        0,
+        33,
+        27,
+        81
+      ],
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "receiver": "0",
+      "source_journal_sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+      "source_raw_words_sha256": "2f160397385b533f7cdf880bd8154a7c9b6249630f86b50315c72503c7b5fed6",
+      "zero_margin_bins_already_constant": [
+        3,
+        4,
+        5
+      ]
+    },
+    "level13": {
+      "cumulative_nonhome_counts": [
+        [
+          152,
+          766,
+          156,
+          1,
+          0,
+          2,
+          170,
+          777,
+          157
+        ],
+        [
+          202823,
+          1016074,
+          202836,
+          1,
+          0,
+          2,
+          186054,
+          931627,
+          186026
+        ],
+        [
+          790156,
+          3954470,
+          791033,
+          1,
+          0,
+          2,
+          723171,
+          3620534,
+          723680
+        ]
+      ],
+      "equally_spaced_local_versions": [
+        43,
+        1499,
+        2955
+      ],
+      "integer_lower_bounds": [
+        934,
+        1014,
+        2061,
+        0,
+        0,
+        0,
+        1299,
+        881,
+        1051
+      ],
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "receiver": "0",
+      "source_journal_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+      "source_raw_words_sha256": "c29ecd0c4ed211a2307241a522782a811a6320ad15049bb82160fa2f08d7dc0d",
+      "zero_margin_bins_already_constant": [
+        3,
+        4,
+        5
+      ]
+    },
+    "level202-r3000": {
+      "cumulative_nonhome_counts": [
+        [
+          580907,
+          2903564,
+          580834,
+          199910,
+          1002994,
+          200148,
+          98309,
+          490872,
+          97415
+        ],
+        [
+          582579,
+          2912030,
+          582508,
+          200496,
+          1005861,
+          200692,
+          98593,
+          492326,
+          97711
+        ],
+        [
+          584284,
+          2920566,
+          584254,
+          201115,
+          1008740,
+          201239,
+          98884,
+          493784,
+          98012
+        ]
+      ],
+      "equally_spaced_local_versions": [
+        2056,
+        2059,
+        2062
+      ],
+      "integer_lower_bounds": [
+        61,
+        114,
+        138,
+        63,
+        14,
+        3,
+        13,
+        2,
+        9
+      ],
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "source_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+      "source_raw_words_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+      "zero_margin_bins_already_constant": []
+    },
+    "level202-r7904": {
+      "cumulative_nonhome_counts": [
+        [
+          1562697,
+          7814058,
+          1562960,
+          528738,
+          2644386,
+          528649,
+          271388,
+          1357415,
+          270701
+        ],
+        [
+          1599863,
+          8000870,
+          1600084,
+          541096,
+          2706624,
+          541060,
+          278047,
+          1390838,
+          277481
+        ],
+        [
+          1637638,
+          8190235,
+          1637918,
+          553799,
+          2769605,
+          553632,
+          284809,
+          1424698,
+          284352
+        ]
+      ],
+      "equally_spaced_local_versions": [
+        3369,
+        3409,
+        3449
+      ],
+      "integer_lower_bounds": [
+        339,
+        683,
+        542,
+        399,
+        37,
+        33,
+        43,
+        59,
+        13
+      ],
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "source_journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+      "source_raw_words_sha256": "d1a29f55b7dd180340e43a8621693d46a5f5e4abc7f1888c0ae1cad2145db547",
+      "zero_margin_bins_already_constant": []
+    },
+    "level8": {
+      "cumulative_nonhome_counts": [
+        [
+          7830,
+          39138,
+          7774,
+          1,
+          0,
+          2,
+          13240,
+          66150,
+          13008
+        ],
+        [
+          9758,
+          48913,
+          9668,
+          1,
+          0,
+          2,
+          16389,
+          81938,
+          16129
+        ],
+        [
+          11914,
+          59821,
+          11876,
+          1,
+          0,
+          2,
+          19906,
+          99421,
+          19647
+        ]
+      ],
+      "equally_spaced_local_versions": [
+        350,
+        390,
+        430
+      ],
+      "integer_lower_bounds": [
+        28,
+        79,
+        194,
+        0,
+        0,
+        0,
+        58,
+        11,
+        111
+      ],
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "receiver": "0",
+      "source_journal_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+      "source_raw_words_sha256": "f7ceb6d1bb7c4588de7d67b7692d671ee522131b0b06eb90d80838376ae82013",
+      "zero_margin_bins_already_constant": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "separate_4_volume_exclusions": {
+    "level10": {
+      "finite_verdict": "Each weighted cumulative volume proxy has concave increments or a plateau, not a strictly convex de Sitter proper volume.",
+      "twice_middle_minus_outer_counts_by_bin": [
+        304659,
+        1523570,
+        304733,
+        0,
+        0,
+        0,
+        461764,
+        2303545,
+        460216
+      ],
+      "versions": [
+        2047,
+        4095,
+        6143
+      ]
+    },
+    "level13": {
+      "finite_verdict": "Each weighted cumulative volume proxy has concave increments or a plateau, not a strictly convex de Sitter proper volume.",
+      "twice_middle_minus_outer_counts_by_bin": [
+        25859303,
+        129293639,
+        25861108,
+        0,
+        0,
+        0,
+        23097408,
+        115473091,
+        23101748
+      ],
+      "versions": [
+        16383,
+        32767,
+        49151
+      ]
+    },
+    "level8": {
+      "finite_verdict": "Each weighted cumulative volume proxy has concave increments or a plateau, not a strictly convex de Sitter proper volume.",
+      "twice_middle_minus_outer_counts_by_bin": [
+        17211,
+        85774,
+        17795,
+        0,
+        0,
+        0,
+        30372,
+        153492,
+        31027
+      ],
+      "versions": [
+        511,
+        1023,
+        1535
+      ]
+    }
+  },
+  "tested_reader": "Fixed nonnegative ingress/load weights, arbitrary nonnegative constant area offset, and common positive affine clock intervals"
+}
