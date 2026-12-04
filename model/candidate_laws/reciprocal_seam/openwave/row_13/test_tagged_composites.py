@@ -75,3 +75,53 @@ class ThreeTaggedQuarks(unittest.TestCase):
         self.assertEqual(
             self.data["exterior_contact"], {"home_port": 0, "peer_owner": 48006719, "peer_port": 3}
         )
+
+    def test_strict_upper_tail_uses_the_dressed_operator(self):
+        # A separate charged-source expansion stores the literal stock tuple and
+        # sparse signed link list. It sums the odd projector even on identical inputs.
+        _, edges, _ = experiment.chamber()
+        charges = experiment.CHARGE_THIRDS
+        state = {}
+        for port_word, amp in experiment.singlet(experiment.PAIRS).items():
+            stocks = [0] * 36
+            stocks[12 : 12 + len(port_word)] = port_word
+            stocks[23] = 5
+            state[tuple(stocks), ()] = amp
+        source_norm = sum(a * a for a in state.values())
+
+        def action(state):
+            out = Counter()
+            for (stocks, field), amp in state.items():
+                for i, (a, b) in enumerate(edges):
+                    left, right = stocks[a], stocks[b]
+                    out[stocks, field] += (1 + 16 * (bool(left) != bool(right))) * amp
+                    if left == right:
+                        out[stocks, field] -= amp
+                        continue
+                    moved = list(stocks)
+                    moved[a], moved[b] = right, left
+                    written = dict(field)
+                    written[i] = written.get(i, 0) + charges[right] - charges[left]
+                    if not written[i]:
+                        del written[i]
+                    out[tuple(moved), tuple(sorted(written.items()))] -= amp
+            return {k: a for k, a in out.items() if a}
+
+        for root in (202, 220):
+            after = action(state)
+            for k, a in state.items():
+                after[k] = after.get(k, 0) - root * a
+            state = {k: a for k, a in after.items() if a}
+        norm = sum(a * a for a in state.values())
+        twice_h_state = action(state)
+        measured = Fraction(sum(a * twice_h_state.get(k, 0) for k, a in state.items()), 2 * norm)
+        self.assertEqual(Fraction(norm, source_norm), 25826)
+        self.assertEqual(measured, Fraction(1739121, 12913))
+        for name, rayleigh in (("uud", measured), ("udd", Fraction(7181274835, 54408626))):
+            case = self.data[name]
+            row = case["above_breakup_witness"]
+            low = Fraction(row["strictly_above_breakup_weight_at_least"])
+            self.assertEqual(Fraction(row["polynomial_rayleigh_quotient"]), rayleigh)
+            self.assertGreater(rayleigh, case["disconnected_or_independent_floor"])
+            self.assertGreater(low, 0)
+            self.assertLess(low + Fraction(case["subthreshold_spectral_weight_at_least"]), 1)

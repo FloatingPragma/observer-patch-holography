@@ -387,15 +387,16 @@ def read_delivery(camera, name, trial):
     for cell, mean in ((1, means[0]), (2, means[-1])):
         independent, variance, charge, _ = moments(camera.edges, weak, base=12 * cell)
         require(independent == mean and charge == delivered, "Independent link-word calculation disagrees")
-        mass = (breakup - mean) ** 2 / ((breakup - mean) ** 2 + variance)
+        require(mean < breakup, "Cantelli's lower bound requires a mean below the breakup floor")
+        below_floor = (breakup - mean) ** 2 / ((breakup - mean) ** 2 + variance)
         endpoint.append(
             {
                 "owner": camera.owners[cell],
                 "mean": str(mean),
                 "variance": str(variance),
                 "breakup_floor": breakup,
-                "tags_then_below_floor_at_least": str(mass),
-                "below_floor_then_tags_at_least": str(mass**2),
+                "tags_then_below_floor_at_least": str(below_floor),
+                "below_floor_then_tags_at_least": str(below_floor**2),
             }
         )
     return {
@@ -422,6 +423,10 @@ def report():
         "owners": camera.owners,
         "edges": len(camera.edges),
         "mouth_stabilizers": [len(cell.rotations) for cell in camera.cells],
+        "ordered_joint_reading_assumptions": {
+            "instrument": "Ideal Lüders projections for the original tags and for material energy below breakup.",
+            "evidence": "Exact endpoint energy moments give one-sided probability bounds for each test order.",
+        },
         "complete_native_transfers": trials,
     }
 

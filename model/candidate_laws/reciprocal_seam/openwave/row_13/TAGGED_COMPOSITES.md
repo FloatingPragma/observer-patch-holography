@@ -26,9 +26,14 @@ All stocks in these preparations have load one. The vacant replica has energy ze
 | Lower bound for one whole tag separated from the other two | 152 | 144 |
 | Lower bound for three independently prepared tags | 200 | 208 |
 | Lower bound on energy weight strictly below every breakup | $1444/1461$ | $529/531$ |
+| Lower bound on energy weight strictly above the lowest breakup floor | $1.6665\times10^{-8}$ | $8.3854\times10^{-12}$ |
 | Lower bound on one connected occupation at one owner, every exposure | $19/32$ | $23/32$ |
 
-A uniformly red six-colour input has the same charges, weak sites and occupied addresses. Its means are 95 and $175/2$. Both are six units below the corresponding singlet mean at the same occupancy. This control also falls below both common breakup floors and fails all three original pair-odd tests.
+A uniformly red six-colour input has the same charges, weak sites and occupied addresses. Its means are 95 and $175/2$. Both are six units below the corresponding singlet mean at the same occupancy. Each control mean lies below its arm’s breakup floor. The all-red preparation fails all three original pair-odd tests.
+
+The two prepared spectral distributions also extend strictly above 120 and 128, respectively. On the finite 92-seam chamber, apply $P(H)=\prod_r(2H-r)$ to the same sharp-link source $\psi$. Use roots $(202,220)$ in the charged arm and $(187,200,215)$ in the neutral arm. Summing all paths ending in the same complete material and electric word gives 8,598 and 98,448 nonzero coefficients. The exact Rayleigh quotients on $P(H)\psi$ are $1739121/12913>120$ and $7181274835/54408626>128$. A polynomial of the measured operator cannot create spectral support where the original state has none.
+
+For the positive probability bounds in the table, each positive seam term is bounded above by nine times the projector onto at least one occupied endpoint. In each occupation word at most $6n$ seams touch the $n$ stocks, since the maximum port degree is six. Summing these bounds gives $H\le M I$ with $M=54n$. Put $T=120$ or $128$ and normalize $\psi$. The expectation of $(H-T)P(H)^2$ is positive. Its contribution from energies at or below $T$ is nonpositive, while above $T$ its integrand is at most $(M-T)\prod_r\max(|2T-r|,|2M-r|)^2$. Dividing the positive expectation by this upper bound gives the stated lower probability, rounded down. These bounds concern the source energy distribution. Detecting fragmentation requires a separate occupancy readout. [Exact norms and rational probability bounds](tagged-composites.json)
 
 ## Breakup and persistence on a common scale
 

@@ -1,11 +1,13 @@
 """Binding and breakup of three charge-tagged antisymmetric colour pairs."""
 
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 from fractions import Fraction
+from functools import cache
 from hashlib import sha256
 from itertools import combinations, permutations, product
 import json
+from math import prod
 from pathlib import Path
 
 from model.executable_model.carrier import CELL_SEAMS
@@ -149,8 +151,7 @@ def partitions(n, least=1):
             yield (k,) + more
 
 
-def moments(edges, weak_sites, red_control=False, *, base=HOME_BASE):
-    """Exact first two moments of the bonded observable on the complete native sharp-link word."""
+def source_words(edges, weak_sites, red_control, base):
     colours = singlet(PAIRS)
     if red_control:
         colours = {tuple(int(v != 0) for v in next(iter(colours))): 1}
@@ -162,6 +163,12 @@ def moments(edges, weak_sites, red_control=False, *, base=HOME_BASE):
         for w in weak_sites:
             sites[base + w] = 5
         source[tuple(sites)] = amp
+    return source
+
+
+def moments(edges, weak_sites, red_control=False, *, base=HOME_BASE):
+    """Exact first two moments of the bonded observable on the complete native sharp-link word."""
+    source = source_words(edges, weak_sites, red_control, base)
     norm = sum(v * v for v in source.values())
     # From a sharp link reference one application changes at most one seam.
     # Key -1 denotes the unchanged full pointer word.
@@ -184,6 +191,75 @@ def moments(edges, weak_sites, red_control=False, *, base=HOME_BASE):
     charge = sum(CHARGE_THIRDS[v] for v in first)
     boundary = sum(bool(first[a]) != bool(first[b]) for a, b in edges)
     return mean, variance, charge, boundary
+
+
+@cache
+def upper_tail(edges, weak_sites, breakup):
+    """A polynomial in the same dressed material operator tests support strictly above breakup."""
+    source = source_words(edges, weak_sites, False, HOME_BASE)
+    roots = (202, 220) if len(weak_sites) == 1 else (187, 200, 215)
+    labels = (0, 1, 2, 3, 5)
+    currents = {}
+    for left, right in product(labels, repeat=2):
+        term = swap_term(left, right, 0)
+        require(
+            (term.left, term.right, term.amplitude, term.collar) == (right, left, 1, None),
+            "The material exchange differs from the prescribed full booking",
+        )
+        currents[left, right] = term.flux
+    # Three bits per stock. The edge digits encode signed pointer changes relative
+    # to the same input. A fourth action can change one seam at most 16 thirds.
+    # Balanced radix 64 is injective throughout the calculation.
+    require((len(roots) + 1) * max(map(abs, currents.values())) < 32, "Ambiguous signed field digits")
+    bonds = [(3 * a, 3 * b, 6 * i) for i, (a, b) in enumerate(edges)]
+
+    def column(word, field):
+        """Exact nonzero entries of 2H on this material and electric column."""
+        diagonal = 0
+        for left, right, seam in bonds:
+            p, q = (word >> left) & 7, (word >> right) & 7
+            if p == q:
+                continue
+            diagonal += 1 + 2 * KAPPA * (bool(p) != bool(q))
+            different = p ^ q
+            swapped = word ^ (different << left) ^ (different << right)
+            yield (swapped, field + (currents[p, q] << seam)), -1
+        yield (word, field), diagonal
+
+    state = {}
+    for word, amplitude in source.items():
+        packed_word = sum(label << (3 * i) for i, label in enumerate(word))
+        state[packed_word, 0] = amplitude
+    for root in roots:
+        after = defaultdict(int)
+        for (word, field), amp in state.items():
+            after[word, field] -= root * amp
+            for dest, entry in column(word, field):
+                after[dest] += entry * amp
+        state = {key: value for key, value in after.items() if value}
+    norm = sum(v * v for v in state.values())
+    quadratic = 0
+    for key, amplitude in state.items():
+        overlap = sum(entry * state.get(dest, 0) for dest, entry in column(*key))
+        quadratic += amplitude * overlap
+    rayleigh = Fraction(quadratic, 2 * norm)
+    require(rayleigh > breakup, "Polynomial source does not witness above-threshold weight")
+    degrees = Counter(p for edge in edges for p in edge)
+    cap = (KAPPA + 1) * max(degrees.values()) * (6 + len(weak_sites))
+    # 0 <= H <= cap in this number sector. Above T, (E-T) times the squared
+    # polynomial is bounded by the positive denominator below.
+    peak_squared = prod(max(abs(2 * breakup - root), abs(2 * cap - root)) ** 2 for root in roots)
+    bound = (cap - breakup) * peak_squared
+    source_norm = sum(v * v for v in source.values())
+    probability = Fraction(norm, source_norm) * (rayleigh - breakup) / bound
+    return {
+        "roots_of_polynomial_in_2H": list(roots),
+        "joint_words": len(state),
+        "polynomial_norm_squared_on_normalized_source": str(Fraction(norm, source_norm)),
+        "polynomial_rayleigh_quotient": str(rayleigh),
+        "number_sector_energy_cap": cap,
+        "strictly_above_breakup_weight_at_least": str(probability),
+    }
 
 
 def sector(edges, third, weak_sites, across):
@@ -234,6 +310,7 @@ def sector(edges, third, weak_sites, across):
         "subthreshold_spectral_weight_at_least": str(
             (breakup - mean) ** 2 / ((breakup - mean) ** 2 + variance)
         ),
+        "above_breakup_witness": upper_tail(tuple(edges), tuple(weak_sites), breakup),
         "connected_at_every_exposure_at_least": str((breakup - mean) / (breakup - floor)),
         "all_home_gateways_open_mean": str(outer_mean),
         "all_home_gateways_open_variance": str(outer_variance),

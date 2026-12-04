@@ -52,7 +52,9 @@ Each entry averages the same 48 independently drawn angle vectors under the decl
 
 ## Does a below-breakup input contribute to reception?
 
-On the vacant reference the [independent pair plus single](../../particles/COLOUR_BINDING.md) costs at least 104. A sharp chain of three singlet stocks on degree-five ports has eleven boundary links and two internal links, with diagonal energy $11(8+1/2)+2=95.5$. Centre a commissioned spectral filter of width one on this line, with accepted amplitude $F(E)=\exp[-(E-95.5)^2]$. It acts on the original source through the same dressed generator that drives the release. The supremum of $F$ above and including 104 is $\delta=\exp(-72.25)$. Thus the entire high-energy component contaminates any one filtered receiver amplitude vector by norm at most $\delta$, for every character. The table gives **joint** probabilities per original preparation. They include the filter acceptance.
+On the vacant reference the independent pair plus single costs at least 104. A sharp chain of three singlet stocks on degree-five ports has eleven occupied–vacant links and two internal links. Its mean energy is $11(8+1/2)+2=95.5$. Each of the eleven vacancy hops contributes amplitude of magnitude $1/2$ to a distinct occupation, giving energy variance $11/4$. The commissioned filter uses this mean as its centre and has width one. [Independent threshold](../../particles/COLOUR_BINDING.md) · [Dressed hopping matrix](dressed_release.py)
+
+The filter acts on the original triangular source through the dressed generator with accepted amplitude $F(E)=\exp[-(E-95.5)^2]$. The supremum of $F$ above and including 104 is $\delta=\exp(-72.25)$. Thus the entire high-energy component contaminates any one filtered receiver amplitude vector by norm at most $\delta$, for every character. The table gives **joint** probabilities per original preparation. They include the filter acceptance.
 
 | Receiver | Filtered mean at 0 | Filtered mean at 16 | Below-104 joint at 16, lower limit | Below-104 release/hold comparison, lower limit |
 |---|---:|---:|---:|---:|
