@@ -92,16 +92,19 @@ def read_at(circuit, limbs, path, links, faces, calibration, tick):
     if missing_faces:
         register = min(missing_faces)
         omitted = list(circuit.faces[register])
-        blocked = pointer(limbs, opened_links, opened_faces - {register})
+        retained_links, retained_faces = opened_links, opened_faces - {register}
     else:
         register = min(missing_links)
         omitted = list(circuit.edges[register])
-        blocked = pointer(limbs, opened_links - {register}, opened_faces)
-    readings = [pointer(arm, opened_links, opened_faces) for arm in phase_controls(limbs)]
-    readings.append(blocked)
-    require(readings == [1, 0, Fraction(1, 2), Fraction(1, 2)], "Failed phase/control contrast")
+        retained_links, retained_faces = opened_links - {register}, opened_faces
+    controls = phase_controls(limbs)
+    readings = [pointer(arm, opened_links, opened_faces) for arm in controls]
+    blocked = [pointer(arm, retained_links, retained_faces) for arm in controls]
+    require(readings == [1, 0, Fraction(1, 2)], "Failed phase/control contrast")
+    require(blocked == [Fraction(1, 2)] * 3, "The omitted register retained phase contrast")
     return {"tick": tick, "omitted_register": omitted,
-            "opposite_X_intact_flipped_copied_omitted": list(map(str, readings))}
+            "opposite_X_intact_flipped_copied_omitted": list(map(str, [*readings, blocked[0]])),
+            "opposite_X_omitted_intact_flipped_copied": list(map(str, blocked))}
 
 
 def masked_return(circuit, limbs, path, faces, tick):
