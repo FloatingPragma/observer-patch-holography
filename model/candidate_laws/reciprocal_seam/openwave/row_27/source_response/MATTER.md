@@ -1,6 +1,6 @@
 # Which exit records a vacancy in contact with the neutral source?
 
-Two exit observers measure the absence of a stock after recombining two coherent routes. A third observer at the side contact records the local stock on the same trial. Switching Bernhard's neutral star on changes the first exit probability from 0.60825 to 0.71651 at a side exposure of $\pi/6$. The escape probability is 0.03349 in both preparations. The two measured exit contrasts give a source-induced fringe rotation of $\pi/12$ and a reduction in normalized coherence from 1 to $\cos(\pi/12)$. Adding 27 units of circulation at fixed stocks gives the same complete exit and side records as the star alone. [Joint Born probabilities](matter.json) · [Executable](matter.py)
+Two exit observers measure the absence of a stock after recombining two coherent routes. A third observer at the side contact records the local stock on the same trial. Switching Bernhard's neutral star on changes the first exit probability from 0.60825 to 0.71651 at a side exposure of $\pi/6$. The escape probability is 0.03349 in both preparations. The two measured exit contrasts give a source-induced fringe rotation of $\pi/12$ and a reduction in normalized coherence from 1 to $\cos(\pi/12)$. A completed charge tour adds 27 units of stored electric energy at fixed stocks and preserves every exit and side-stock probability. [Joint Born probabilities](matter.json) · [Executable](matter.py)
 
 ## Preparation and instrument
 

@@ -4,7 +4,7 @@ from fractions import Fraction
 from math import cos, sqrt
 
 from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
-from model.candidate_laws.reciprocal_seam.openwave.row_27.source_response import dust_clocks as d
+from . import dust_clocks as d
 
 
 def test_reacquisition_and_held_clock_fraction():

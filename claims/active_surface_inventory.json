@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4583,
+  "surface_count": 4584,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -4422,6 +4422,11 @@
     },
     {
       "path": "model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/TWO_MARKS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

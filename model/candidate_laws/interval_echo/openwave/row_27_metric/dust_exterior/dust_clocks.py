@@ -12,8 +12,8 @@ from scipy.optimize import brentq
 
 from model.candidate_laws.interval_echo_published_records.spherical_dust import exterior_reader
 from model.candidate_laws.interval_echo_published_records.spherical_dust.body import gravitational_mass
-from ...receipts import matches
-from ...row_26.four_routes import dust_light
+from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
+from model.candidate_laws.reciprocal_seam.openwave.row_26.four_routes import dust_light
 
 
 HERE = Path(__file__).resolve().parent
