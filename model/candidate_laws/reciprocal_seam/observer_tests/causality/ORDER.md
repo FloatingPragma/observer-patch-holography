@@ -1,5 +1,7 @@
 # The causal past of two Level 202 observers
 
+The [minimal causal-reading comparison](CAUSAL_READING.md) checks the exact (3+1) chart on both electric cuts and identifies the first direct dependence that separates productive ancestry from all consultations.
+
 Observer 0's first 16 productive updates incorporated 343 other observers' original readings and retained its own. Reproducing each supplying observer's preceding journal exposes the record dependencies behind those 344 origin facts. The complete past of observer 0's sixteenth update contains 1,951 preparation and commit events at the same 344 observers. Its 5,878 direct dependencies comprise 1,607 local preceding snapshots and 4,271 peer snapshots that delivered new readings. [Audit receipt](observer-past.json)
 
 | Central tip version | Events in its past, including the tip | Events between the central preparation and tip, inclusive | Incomparable pairs in that interval |

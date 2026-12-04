@@ -1,0 +1,93 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "placement_sha256": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+  "centre_offset": 1597151118,
+  "replayed_central_first_receipts": 44,
+  "first_receipt_prefix_sha256": "b408c0756857d0fcadcbb22742f010a4f6fcbd427421e22c02afbfcc8f9da7b7",
+  "closed_windows": [
+    {
+      "tip_version": 1,
+      "productive_events": 2,
+      "consultation_events": 2,
+      "productive_pairs": 1,
+      "extra_consultation_pairs_on_shared_events": 0
+    },
+    {
+      "tip_version": 2,
+      "productive_events": 6,
+      "consultation_events": 6,
+      "productive_pairs": 9,
+      "extra_consultation_pairs_on_shared_events": 0
+    },
+    {
+      "tip_version": 3,
+      "productive_events": 10,
+      "consultation_events": 10,
+      "productive_pairs": 27,
+      "extra_consultation_pairs_on_shared_events": 0
+    },
+    {
+      "tip_version": 4,
+      "productive_events": 19,
+      "consultation_events": 19,
+      "productive_pairs": 81,
+      "extra_consultation_pairs_on_shared_events": 0
+    },
+    {
+      "tip_version": 5,
+      "productive_events": 28,
+      "consultation_events": 28,
+      "productive_pairs": 176,
+      "extra_consultation_pairs_on_shared_events": 0
+    },
+    {
+      "tip_version": 6,
+      "productive_events": 43,
+      "consultation_events": 43,
+      "productive_pairs": 381,
+      "extra_consultation_pairs_on_shared_events": 3
+    }
+  ],
+  "nonplanar_chart": {
+    "pairs": 171,
+    "timelike_pairs": 81,
+    "spacelike_pairs": 90
+  },
+  "first_disagreement": {
+    "tip_version": 6,
+    "earlier_record": [
+      1597151117,
+      2
+    ],
+    "later_record": [
+      1597151114,
+      3
+    ],
+    "sender_and_receiver_slots": [
+      0,
+      2
+    ],
+    "local_service_rank": 43,
+    "later_productive_parents": [
+      [
+        1597151114,
+        2
+      ],
+      [
+        1597151161,
+        2
+      ],
+      [
+        1597151115,
+        2
+      ]
+    ],
+    "sender_origins": 6,
+    "sender_origins_already_known_at_receiver": 5,
+    "sender_origins_credited_to_earlier_slots": 1
+  }
+}
