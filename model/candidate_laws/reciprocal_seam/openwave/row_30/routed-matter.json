@@ -1,0 +1,259 @@
+{
+  "physical_routes": {
+    "chart_sha256": "23e8fdfcf11294febfe5e28404d58e48e591859e7598a59940a1653bc550880a",
+    "data_port": 0,
+    "tested_columns_including_parked_reference": 11,
+    "gateways": [
+      {
+        "owners": [
+          1431127786,
+          1431127797
+        ],
+        "mouths": [
+          0,
+          3
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            36,
+            37
+          ],
+          [
+            37,
+            44
+          ],
+          [
+            44,
+            39
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127786,
+          1431127787
+        ],
+        "mouths": [
+          2,
+          1
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127786,
+          1431127789
+        ],
+        "mouths": [
+          8,
+          10
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            24,
+            34
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127787,
+          1431127785
+        ],
+        "mouths": [
+          3,
+          0
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            20,
+            15
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127787,
+          1431127784
+        ],
+        "mouths": [
+          10,
+          8
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            12,
+            22
+          ],
+          [
+            60,
+            61
+          ],
+          [
+            61,
+            68
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127789,
+          1431127791
+        ],
+        "mouths": [
+          3,
+          0
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            32
+          ],
+          [
+            32,
+            27
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127789,
+          1431127781
+        ],
+        "mouths": [
+          1,
+          2
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            24,
+            25
+          ],
+          [
+            48,
+            58
+          ],
+          [
+            58,
+            50
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127797,
+          1431127805
+        ],
+        "mouths": [
+          1,
+          2
+        ],
+        "archived_enrollment": true,
+        "internal_forward_edges": [
+          [
+            36,
+            37
+          ],
+          [
+            108,
+            118
+          ],
+          [
+            118,
+            110
+          ]
+        ]
+      },
+      {
+        "owners": [
+          1431127797,
+          1431127799
+        ],
+        "mouths": [
+          10,
+          8
+        ],
+        "archived_enrollment": false,
+        "internal_forward_edges": [
+          [
+            36,
+            46
+          ],
+          [
+            96,
+            97
+          ],
+          [
+            97,
+            104
+          ]
+        ]
+      }
+    ],
+    "native_seams": 309
+  },
+  "periodic_matching_schedule": {
+    "period": 24,
+    "momentum_blocks": 576,
+    "comparisons": [
+      {
+        "cycles": 32,
+        "complete_exposure": 16,
+        "operator_error_over_all_modes": 0.2758246,
+        "rigorous_upper_bound": 4.5
+      },
+      {
+        "cycles": 128,
+        "complete_exposure": 16,
+        "operator_error_over_all_modes": 0.01713268,
+        "rigorous_upper_bound": 0.28125
+      },
+      {
+        "cycles": 1024,
+        "complete_exposure": 16,
+        "operator_error_over_all_modes": 0.00026753,
+        "rigorous_upper_bound": 0.00439453125
+      }
+    ]
+  }
+}

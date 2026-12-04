@@ -1,4 +1,21 @@
-# Row 30 · Matter-wave dispersion on the Level 202 slice
+# Row 30 · Which matter waves obey a Klein–Gordon relation?
+
+A neutral stock propagating freely on a periodic array of twelve-port cells has seven pairs of conical material bands. On the lowest pair, a supplied coarse energy filter identifies the branch. Independent clock readings then resolve opposite frequency shifts relative to the same stationary material reference. A fixed transverse phase offset gives a massive longitudinal Klein–Gordon limit with a bounded error. All 30 internal bonds and three distinct external mouths are active in each cell throughout flight. The repeated array uses the physical geometry of Level 202 owner 1431127786. Its choice of periodic wiring and continuous material exposure specifies a comparison on the Reciprocal Seam bonds. [Full-port spectral proof](CELL_SPECTRUM.md) · [Held frequencies and packet arrivals](CELL_READINGS.md)
+
+On the repeated physical cell array, two packets reached mean strip displacements of −8.978 and +8.984 after 1,024 clock alternations. The ordinary-service control gave +0.001. At zero longitudinal offset a nonzero transverse winding produced a positive valley-referenced frequency between 0.000079925 and 0.000080237 per exchange exposure after propagating the dimer calibration uncertainty. The opposite branch gave a negative reading. [Measured frequencies and terminal strip counts](cell-readings.json)
+
+**Partial on Reciprocal Seam.** The mass-frequency term here is set by transverse phase, and the dispersed energy is measured relative to a valley reference. The complete Level 1 sphere has 960 physical ports and 105 enrolled gateways. Eliminating the interior ports gives one auxiliary scalar per owner at each frequency. Reconstructing the twelve port amplitudes at a held receiver predicts a load-arrival probability of 0.681742. Direct evolution on the physical ports gave 358,054 arrivals in 524,288 simulated launches. At another receiver, rebooking the missing gateways changed zero arrivals to 357,687. The ordinary one-stock primary sweep gives quiet services throughout. Applying the periodic mass shell to the unmodified release would require its own freely propagating source, clock and spatial readings. [Sphere and resolved gateway comparisons](PORT_GRAPH.md) · [Different input mouths at identical cell load](PORT_TRANSFER.md)
+
+Four internal controls test which features of the apparatus produce these records.
+
+- On a regular screen with one shared register per owner, the transverse sectors include gapped, gapless and flat bands. Three clock bookings resolve the frequency ambiguity of a single booking. [Screen spectrum](MATTER_BAND.md) · [Independent phase measurements](MATTER_READINGS.md)
+- Localized neutral packets with identical initial loads travel in opposite directions. As momentum increases, the positive energy measured against a parked stock can fall while the magnitude measured relative to the valley increases. [Two energy references](MATTER_TRANSPORT.md)
+- The regular Dirac preparation yields over 4.67 million B detections on the enrolled Level 202 aperture and zero on the torus. A dark central receiver can coexist with detections elsewhere. [Open-camera counts](CAMERA_MATTER.md)
+- A sequence of exchanges through the physical ports reproduces the shared-register experiment to a bounded error. The passive spectrum above uses a fixed Hamiltonian throughout the flight. [Routed material](ROUTED_MATTER.md)
+
+Run `python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_30` from the repository root. The tests exercise the deposited records and retain the sharp-primary, driven-guide and field-only controls below.
+
+## Sharp repairs, clocked circuits and field controls
 
 The radius-7,904 three-face comparison resolves three field frequencies in a charged receiver's records. Removing the neutral daughter preserves the complete observed response. An empty field circulation reproduces its time variation. Separately, a signed sharp load difference traverses four ordinary contacts, but the finite material-only transition weights have no nontrivial phase. [Three-face receiver](COLLECTIVE_RESPONSE.md) · [Unbooked load disturbance](SHARP_MATERIAL_DISTURBANCE.md) · [Ordinary spectrum proof](ORDINARY_SPECTRUM.md) · [OpenWave criterion as observer records](../OBSERVER_CRITERIA_09_30.md)
 
