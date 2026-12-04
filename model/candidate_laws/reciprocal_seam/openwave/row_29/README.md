@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+The [Layer 2 receiver test](layer2_receiver/README.md) recovers the same cadence line with opposite sign after a calibrated launch and a held launch. A scalar observer misses that distinction. The experiment predicts 144 held seam increments but does not identify a physical sky direction or proper-clock wavelength.
+
 A released pulse reaches 103 faces on the Level 202 camera after the charge returns and all bookings stop. At a threshold of 1/9, three fixed seam observers identify the sending circuit and its direction even with an error of 1/1000 per measured contrast and eight wrong reports in 140 updates. Any two fixed seams miss a freely evolving field. All 46 tested sets of four faces rule out using their first-arrival delays as Euclidean distances with a common scale. This earns **Partial** internal credit for recoverable source-free electromagnetic propagation. Identifying two transverse modes at one physical momentum and measuring the independently calibrated limiting speed are separate conditions. [Camera receivers and held distance test](WAVE_RECEIVERS.md) · [Electric seam rule](../../SPEC.md#electric-seams) · [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/f08908e375eae6a8cf11414a4c535c69c62a7cd1/MODELS.md#simplest-test-per-criterion)
 
 ## What the receiving observers compare
