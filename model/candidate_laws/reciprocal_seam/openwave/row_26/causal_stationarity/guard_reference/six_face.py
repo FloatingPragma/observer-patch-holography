@@ -13,6 +13,7 @@ from model.candidate_laws.reciprocal_seam.electric import (
     CHARGE_THIRDS, DOUBLE, ElectricField, VACANT, repair_terms, swap_term,
 )
 from model.experiments.joined_seam.replay import LOADS, WEAK_DOWN, WEAK_UP
+from ....receipts import matches
 
 
 HERE = Path(__file__).resolve().parent
@@ -299,7 +300,7 @@ def main():
     if args.record:
         RECEIPT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     else:
-        require(result == saved, "Six-owner guard or regional readout differs from receipt")
+        require(matches(RECEIPT, result), "Six-owner guard or regional readout differs from receipt")
         print("Verified the six-owner guard, every disjoint pair and the four-crossing electric account.")
 
 

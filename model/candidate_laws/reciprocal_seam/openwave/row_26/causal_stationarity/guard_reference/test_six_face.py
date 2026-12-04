@@ -5,12 +5,25 @@ from copy import deepcopy
 from fractions import Fraction
 from itertools import combinations, product
 import json
+import sys
 
 import pytest
 
+from model.candidate_laws.reciprocal_seam.openwave.row_26.causal_stationarity.guard_reference import six_face
 from model.candidate_laws.reciprocal_seam.openwave.row_26.causal_stationarity.guard_reference.six_face import (
     RECEIPT, replay,
 )
+
+
+def test_verifier_rejects_retyped_preparation_count(tmp_path, monkeypatch):
+    record = json.loads(RECEIPT.read_bytes())
+    record["opening_load_words"] = float(record["opening_load_words"])
+    changed = tmp_path / "six-face.json"
+    changed.write_text(json.dumps(record), encoding="utf-8")
+    monkeypatch.setattr(six_face, "RECEIPT", changed)
+    monkeypatch.setattr(sys, "argv", ["six_face", "--verify"])
+    with pytest.raises(ValueError, match="differs from receipt"):
+        six_face.main()
 
 
 def test_full_sharp_inventory_by_disjoint_initial_contrasts():

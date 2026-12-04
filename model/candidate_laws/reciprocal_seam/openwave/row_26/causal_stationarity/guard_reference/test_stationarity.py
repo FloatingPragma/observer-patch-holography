@@ -1,7 +1,19 @@
 from itertools import product
 from math import isclose, log
 
+import pytest
+
+from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
 from model.candidate_laws.reciprocal_seam.openwave.row_26.causal_stationarity.guard_reference import stationarity as s
+
+
+@pytest.mark.parametrize("line_end", [b"\n", b"\r\n"])
+def test_complete_receipt_on_both_checkout_formats(tmp_path, monkeypatch, line_end):
+    receipt = s.HERE / "stationarity.json"
+    original = (s.HERE / "camera.json").read_bytes().replace(b"\r\n", b"\n")
+    (tmp_path / "camera.json").write_bytes(original.replace(b"\n", line_end))
+    monkeypatch.setattr(s, "HERE", tmp_path)
+    assert matches(receipt, s.report())
 
 
 def test_all_guard_menus_on_short_paths():

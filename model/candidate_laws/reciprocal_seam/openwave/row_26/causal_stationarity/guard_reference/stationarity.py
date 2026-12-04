@@ -50,7 +50,8 @@ def entropy_gradient(groups, agreement):
 
 
 def camera_gradients():
-    raw = (HERE / "camera.json").read_bytes()
+    # Bind the repository's LF text representation on both checkout platforms.
+    raw = (HERE / "camera.json").read_bytes().replace(b"\r\n", b"\n")
     source = json.loads(raw)
     arm, = [a for a in source["apertures"] if tuple(map(tuple, a["births"])) == SHARED_GUARD]
     schedule = tuple(map(tuple, arm["schedule"]))
