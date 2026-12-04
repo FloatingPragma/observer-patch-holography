@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from model.candidate_laws.reciprocal_seam.openwave.row_26.guard_reconstruction import material as m
+from model.candidate_laws.reciprocal_seam.openwave.row_26.guard_reconstruction import boundary, material as m, work
 
 
 def test_source_and_receiver_against_birth_book_and_timed_propagator():
@@ -38,6 +38,30 @@ def test_counter_totals_incompatible_records_and_loss_of_contrast():
         gains = dict(shared=0.07 + x * 0.015, private=0.085, single=0.07)
         lower, upper = m.invert(gains, 1e-9)
         assert lower <= x <= upper
+
+
+@pytest.mark.parametrize("reader", [work.measure, boundary.measure], ids=["energy", "boundary"])
+@pytest.mark.parametrize("edited", ["counts", "source_interval", "gain_half_width", "confidence_family"])
+def test_downstream_readers_reject_changed_material_receipts(tmp_path, monkeypatch, reader, edited):
+    recorded = json.loads(m.RECEIPT.read_bytes())
+    held = next(panel for panel in recorded["panels"] if panel["name"] == "held")
+    if edited == "counts":
+        # Preserve both the total and the signed gain in the receiving bank.
+        counts = held["counts"]["shared"][0]
+        counts[0] += 1
+        counts[1] += 1
+        counts[2] -= 2
+    elif edited == "source_interval":
+        held["source_interval"][0] += 0.001
+    elif edited == "gain_half_width":
+        held["gain_half_width"] *= 2
+    else:
+        recorded["confidence_family"] = 0.95
+    changed = tmp_path / "material.json"
+    changed.write_text(json.dumps(recorded), encoding="utf-8")
+    monkeypatch.setattr(m, "RECEIPT", changed)
+    with pytest.raises(ValueError, match="differs from the native acquisition"):
+        reader()
 
 
 def test_complete_finite_banks_predict_an_independent_signed_write():

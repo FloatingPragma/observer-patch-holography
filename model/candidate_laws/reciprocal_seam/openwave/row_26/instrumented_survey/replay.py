@@ -24,6 +24,7 @@ from .aperture import acquisition
 HERE = Path(__file__).resolve().parent
 SPACING = 3
 LAST = 18
+BOOKED_EXPOSURE = 0.4
 
 
 def chronology(data):
@@ -165,11 +166,11 @@ def chronology(data):
     rng = np.random.default_rng(2026120526)
     banks = []
     for a, _, _ in data["installations"]:
-        shots = sample_clock(rng, 0.4 * np.arange(last + 1))
+        shots = sample_clock(rng, BOOKED_EXPOSURE * np.arange(last + 1))
         phases, widths = decode_clock(shots)
         bands = [(float(max(v - widths)), float(min(v + widths))) for v in phases]
         require(
-            all(lo <= 0.4 * i <= hi for i, (lo, hi) in enumerate(bands)),
+            all(lo <= BOOKED_EXPOSURE * i <= hi for i, (lo, hi) in enumerate(bands)),
             "Clock standard differs",
         )
         banks.append(dict(station=a, hits=shots.tolist(), elapsed_bounds=bands))
@@ -185,7 +186,7 @@ def chronology(data):
             normal = emitter[r["reply"]]
             held = emitter[r["held_reply"]]
             require(
-                spacing[0] <= SPACING * 0.4 <= spacing[1] and normal[1] < held[0],
+                spacing[0] <= SPACING * BOOKED_EXPOSURE <= spacing[1] and normal[1] < held[0],
                 "Unresolved clock hold or spacing",
             )
             clock_reads.append(
@@ -229,7 +230,8 @@ def chronology(data):
                     ticks = banks[sender]["elapsed_bounds"]
                     lo, hi = ticks[dist[sender][peer]]
                     zero_lo, zero_hi = ticks[0]
-                    bands.append(((lo - zero_hi) / 0.8, (hi - zero_lo) / 0.8))
+                    round_trip_exposure = 2 * BOOKED_EXPOSURE
+                    bands.append(((lo - zero_hi) / round_trip_exposure, (hi - zero_lo) / round_trip_exposure))
                 lo = max(pair[0] for pair in bands)
                 hi = min(pair[1] for pair in bands)
                 require(0 < lo <= hi, "Reciprocal hand ranges disagree")
@@ -261,7 +263,7 @@ def chronology(data):
         clock_reads=clock_reads,
         clock_per_bank_tail_budget=BUDGET,
         clock_shots_per_quadrature=SHOTS,
-        local_exposure_per_field_appointment=0.4,
+        local_exposure_per_field_appointment=BOOKED_EXPOSURE,
         launches=arms,
         reply_appointments=dist,
         centered_squared_reply_gram_rank=gram.rank(),

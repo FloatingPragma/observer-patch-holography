@@ -37,9 +37,9 @@ def decode_clock(counts):
     times = (angle - angle[0]) / np.array(GAPS)
     epsilon = np.sqrt(np.log(2 * counts.size / BUDGET) / (2 * SHOTS))
     half_angle = np.arcsin(np.sqrt(2) * epsilon / GAIN)
-    upper_step = np.diff(angle, axis=0) + 2 * half_angle
-    assert np.min(np.diff(angle, axis=0) - 2 * half_angle) > 0
-    assert np.max(upper_step) < np.pi
+    step = np.diff(angle, axis=0)
+    if not (step.size and np.all(step > 2 * half_angle) and np.all(step + 2 * half_angle < np.pi)):
+        raise ValueError("Clock phase lift is unresolved between consecutive appointments")
     return times, 2 * half_angle / np.array(GAPS)
 
 

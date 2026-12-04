@@ -10,9 +10,9 @@ from pathlib import Path
 
 import numpy as np
 
-from tools.strict_json import load as load_json
+from tools.strict_json import load as load_json, loads
 from ....electric import repair_terms
-from ...receipts import matches
+from ...receipts import matches, matches_records
 from ..four_routes.guards import BIRTHS, SHARED, census, coarse_rule, load
 from ..rim_capacity import marked_material as material
 
@@ -250,6 +250,15 @@ def measure():
                 full_record_rate_half_width=ceil(full_eps*1e12)/1e12,
                 read_order=["red", "green", "other"], panels=runs,
                 held_chart_shared_forecast=predictions)
+
+
+def verified_material_receipt():
+    """Replay the booked acquisition and bind the exact bytes used by downstream readers."""
+    raw = RECEIPT.read_bytes()
+    recorded = loads(raw.decode("utf-8"))
+    if not matches_records(recorded, measure()):
+        raise ValueError("Material receiver receipt differs from the native acquisition")
+    return recorded, sha256(raw).hexdigest()
 
 
 if __name__ == "__main__":

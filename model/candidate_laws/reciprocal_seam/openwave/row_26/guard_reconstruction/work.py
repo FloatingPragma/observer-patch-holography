@@ -18,13 +18,13 @@ from ..agreed_records.replay import GUARD, PRIVATE, MANIFESTS
 from ..four_routes.guards import BIRTHS, SHARED, census, coarse_rule, load
 from ..rim_capacity.acquire import KAPPA
 from ..rim_capacity.marked_material import GREEN, RED, transfer
+from .material import verified_material_receipt
 
 
 HERE = Path(__file__).resolve().parent
 SURVEY = HERE.parent / "rim_capacity" / "receipt.json"
 STRESS = HERE.parent / "instrumented_survey" / "ordinary-stress.json"
 OUTPUT = HERE / "work.json"
-COLOUR = HERE / "material.json"
 REFINEMENTS = ((0,), (1, 2, 3, 4, 5), (6,))
 OUTCOMES = tuple(product((0, 1), repeat=2))  # squared load contrast, odd-swap bit
 
@@ -122,6 +122,7 @@ def forecast_energy(panel, half_width, counted, energy_error):
 
 
 def measure():
+    material, material_digest = verified_material_receipt()
     survey = load_json(SURVEY)
     source, words = census(SHARED, BIRTHS, coarse_rule())
     owners = source["owners"]
@@ -219,7 +220,7 @@ def measure():
     radius = len(all_bonds) * (KAPPA+1) * sqrt(log(2*len(banks)/0.01)/(2*shots))
     require(all(abs(float(Q(b["counted_energy"]) - Q(b["energy"]))) < radius for b in banks),
             "One or more held energy counts missed the simultaneous forecast")
-    panels = {p["name"]: p for p in load_json(COLOUR)["panels"]}
+    panels = {p["name"]: p for p in material["panels"]}
     forecasts = []
     for name, bank in zip(("ordinary", "held", "high_agreement"), banks, strict=True):
         forecasts.append(forecast_energy(panels[name], panels[name]["gain_half_width"],
@@ -230,6 +231,7 @@ def measure():
             "Held energy discrimination failed")
     return {"survey_sha256": sha256(SURVEY.read_bytes()).hexdigest(),
             "stress_sha256": sha256(STRESS.read_bytes()).hexdigest(),
+            "material_receipt_sha256": material_digest,
             "manifests": MANIFESTS, "guard_bonds": bonds, "all_incident_bonds": all_bonds,
             "bond_outcomes": OUTCOMES,
             "openings": rows, "sharp_agreement_bounds_at_ordinary_joint_guard_law": bounds,

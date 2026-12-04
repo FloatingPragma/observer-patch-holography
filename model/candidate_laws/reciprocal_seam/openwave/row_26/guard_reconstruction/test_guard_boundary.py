@@ -32,7 +32,9 @@ def test_equal_volume_and_all_station_radii(amplitude):
 
 
 def test_both_ends_reject_zero_and_reversal_across_all_tick_phases():
-    arms = b.measure()["comparison_clock_readings"]
+    result = b.measure()
+    assert b.matches(b.HERE / "boundary.json", result)
+    arms = result["comparison_clock_readings"]
     for name, sign in (("contracting", -1), ("flat", 0), ("expanding", 1)):
         amplitude = sign * log(5) * float(b.HELD-b.ORDINARY) / b.AREA
         rate = (1 + amplitude)**(1/3)
@@ -91,6 +93,49 @@ def test_native_clock_tree_recovers_every_directed_reply_and_the_added_wait():
     bounds["BC"] = (0, 8)
     with pytest.raises(ValueError):
         b.arrival_tree.held_forecast(bounds)
+
+
+@pytest.mark.parametrize(("mutation", "error"), [
+    ("station", "different station"),
+    ("duplicate", "Duplicate directed clock reading"),
+    ("missing", "Incomplete directed clock survey"),
+    ("negative_index", "Unknown clock station index"),
+    ("tail_budget", "Wrong clock acquisition calibration"),
+    ("shot_count", "Wrong clock acquisition calibration"),
+    ("exposure", "Wrong clock acquisition calibration"),
+    ("phase_lift", "Clock phase lift is unresolved"),
+    ("hits", "disagree with quadrature counts"),
+])
+def test_clock_certificate_binds_the_named_observer_and_its_acquisition(monkeypatch, mutation, error):
+    path = b.HERE.parent / "instrumented_survey" / "wide-readings.json"
+    wide = json.loads(path.read_bytes())
+    protocol = wide["replay"]
+    banks = protocol["clock_banks"]
+    reads = protocol["clock_reads"]
+    if mutation == "station":
+        banks[0]["station"], banks[1]["station"] = banks[1]["station"], banks[0]["station"]
+    elif mutation == "duplicate":
+        reads.insert(0, reads[0] | {"ordinary_reply_bounds": [-300, -299]})
+    elif mutation == "missing":
+        reads.pop()
+    elif mutation == "negative_index":
+        next(read for read in reads if read["sender"] == 4)["sender"] = -1
+    elif mutation == "tail_budget":
+        protocol["clock_per_bank_tail_budget"] = 0
+    elif mutation == "shot_count":
+        protocol["clock_shots_per_quadrature"] *= 2
+    elif mutation == "exposure":
+        protocol["local_exposure_per_field_appointment"] = 0.400001
+    elif mutation == "phase_lift":
+        bank = banks[0]
+        bank["hits"][-1] = bank["hits"][-2]
+        bank["elapsed_bounds"][-1] = bank["elapsed_bounds"][-2]
+    elif mutation == "hits":
+        banks[0]["hits"], banks[1]["hits"] = banks[1]["hits"], banks[0]["hits"]
+    monkeypatch.setattr(b.arrival_tree, "load", lambda _: wide)
+    manifests = {f"level202-r{k}": v for k, v in wide["manifests"].items()}
+    with pytest.raises(ValueError, match=error):
+        b.arrival_tree.report(path, wide["archive"]["owners"], manifests)
 
 
 def test_waited_clock_rank_needs_the_local_event_ties():

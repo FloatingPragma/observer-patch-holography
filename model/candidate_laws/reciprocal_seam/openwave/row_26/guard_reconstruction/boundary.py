@@ -38,6 +38,7 @@ from pathlib import Path
 
 from ...receipts import matches
 from . import arrival_tree
+from .material import verified_material_receipt
 
 
 HERE = Path(__file__).resolve().parent
@@ -172,9 +173,7 @@ def measure():
     require(13 * (RADIUS/(RADIUS-WIDTH))**2 * log(5)/AREA < 0.5,
             "Conformal metric loses its positivity bound")
     result = {name: readout(sign) for name, sign in (("contracting", -1), ("flat", 0), ("expanding", 1))}
-    material_path = HERE / "material.json"
-    material_bytes = material_path.read_bytes()
-    material = json.loads(material_bytes)
+    material, material_digest = verified_material_receipt()
     require(material["manifest_sha256"] == source["manifests"], "Different source in the material panels")
     intervals = {p["name"]: p["source_interval"] for p in material["panels"]}
     measured = {name: source_count_forecast(intervals["ordinary"], intervals["held"], sign)
@@ -195,7 +194,7 @@ def measure():
         "central_or_boundary_emission_interval_in_its_own_ticks": TICKS,
         "comparison_clock_readings": result,
         "held_minus_ordinary_boundary_counts_from_material_intervals": {
-            "material_receipt_sha256": sha256(material_bytes).hexdigest(),
+            "material_receipt_sha256": material_digest,
             "simultaneous_source_interval_coverage": material["confidence_family"],
             "clock_tick_bands": measured,
         },

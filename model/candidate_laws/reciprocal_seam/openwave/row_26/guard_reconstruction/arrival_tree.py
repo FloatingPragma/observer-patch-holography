@@ -19,10 +19,13 @@ from hashlib import sha256
 from itertools import combinations, product
 from math import ceil, floor
 
+import numpy as np
 from sympy import Matrix
 
 from model.experiments.contact.metric_certificate import gram_integer, leading_minors
 from tools.strict_json import load
+from ...row_03.local_clock_fringe.observer_readout import BUDGET, SHOTS, decode_clock
+from ..instrumented_survey.replay import BOOKED_EXPOSURE
 
 
 NAMES = "ABCDH"
@@ -165,20 +168,54 @@ def report(path, owners, manifests):
             {f"level202-r{k}": v for k, v in wide["manifests"].items()} == manifests,
             "The five-clock survey uses a different source")
     protocol = wide["replay"]
+    stations = [installation[0] for installation in wide["archive"]["installations"]]
+    require(len(stations) == len(set(stations)) == len(NAMES), "Expected five distinct clock installations")
+    require(protocol["clock_per_bank_tail_budget"] == BUDGET
+            and protocol["held_survey"]["simultaneous_clock_tail_budget"] == len(NAMES) * BUDGET
+            and protocol["clock_shots_per_quadrature"] == SHOTS
+            and protocol["local_exposure_per_field_appointment"] == BOOKED_EXPOSURE,
+            "Wrong clock acquisition calibration")
+
+    def station_name(index):
+        require(type(index) is int and 0 <= index < len(NAMES), "Unknown clock station index")
+        return NAMES[index]
+
     raw = {}
+    emitters = set()
     for launch in protocol["launches"]:
-        a = NAMES[launch["emitter_index"]]
+        a = station_name(launch["emitter_index"])
+        require(a not in emitters, "Duplicate station launch")
+        emitters.add(a)
         for detection in launch["remote"]:
-            b = NAMES[detection["station_index"]]
+            b = station_name(detection["station_index"])
             require(a+b not in raw and a != b, "Duplicate directed pair")
             raw[a+b] = (detection["reply"], detection["held_reply"])
-    clocks = {NAMES[d["sender"]]+NAMES[d["receiver"]]: d for d in protocol["clock_reads"]}
-    require(len(raw) == len(clocks) == 20, "Incomplete directed clock survey")
+    clocks = {}
+    for reading in protocol["clock_reads"]:
+        pair = station_name(reading["sender"]) + station_name(reading["receiver"])
+        require(pair not in clocks, "Duplicate directed clock reading")
+        clocks[pair] = reading
+    require(len(raw) == 20 and raw.keys() == clocks.keys(), "Incomplete directed clock survey")
     # Hand intervals are given in units of locally booked exposure. Take the
     # intersection of reciprocal half replies on the common protocol scale.
-    factor = 2 * Fraction(str(protocol["local_exposure_per_field_appointment"]))
-    banks = {name: [[Fraction(v) for v in interval] for interval in bank["elapsed_bounds"]]
-             for name, bank in zip(NAMES, protocol["clock_banks"], strict=True)}
+    factor = 2 * Fraction(str(BOOKED_EXPOSURE))
+    banks = {}
+    for name, owner, bank in zip(NAMES, stations, protocol["clock_banks"], strict=True):
+        require(bank["station"] == owner, "Clock bank attributed to a different station")
+        hits = np.asarray(bank["hits"])
+        require(hits.ndim == 3 and hits.shape[1:] == (2, 2) and hits.dtype.kind in "iu"
+                and np.all((0 <= hits) & (hits <= SHOTS)), "Invalid clock quadrature counts")
+        times, widths = decode_clock(hits)
+        decoded = np.column_stack(((times - widths).max(axis=1), (times + widths).min(axis=1)))
+        archived = np.asarray(bank["elapsed_bounds"])
+        # Preserve both bounds across roundoff in the phase decoder.
+        require(archived.shape == decoded.shape and np.allclose(archived, decoded, rtol=0, atol=1e-13),
+                "Local clock intervals disagree with quadrature counts")
+        booked = np.arange(len(archived)) * BOOKED_EXPOSURE
+        require(np.all((archived[:, 0] <= booked) & (booked <= archived[:, 1])),
+                "Local clock intervals exclude their booked exposure")
+        banks[name] = [(Fraction(min(lo, dlo)), Fraction(max(hi, dhi)))
+                       for (lo, hi), (dlo, dhi) in zip(archived, decoded, strict=True)]
     exact, delayed, measured = {}, {}, {}
     for a, b in combinations(NAMES, 2):
         key, reverse = a+b, b+a
@@ -190,7 +227,8 @@ def report(path, owners, manifests):
             for s in (key, reverse):
                 bank = banks[s[0]]
                 lo, hi = bank[tick]
-                require([lo, hi] == list(map(Fraction, clocks[s][field])), "Wrong local hand for the reply")
+                archived_bank = protocol["clock_banks"][NAMES.index(s[0])]
+                require(archived_bank["elapsed_bounds"][tick] == clocks[s][field], "Wrong local hand for the reply")
                 intervals.append(((lo-bank[0][1])/factor, (hi-bank[0][0])/factor))
             low, high = max(i[0] for i in intervals), min(i[1] for i in intervals)
             require(low <= t <= high, "A receiving clock excludes its registered half reply")
@@ -217,13 +255,13 @@ def report(path, owners, manifests):
 
     return {
         "wide_readings_sha256": sha256(path.read_bytes()).hexdigest(),
-        "emitter_owners": dict(zip(NAMES, [r[0] for r in wide["archive"]["installations"]], strict=True)),
+        "emitter_owners": dict(zip(NAMES, stations, strict=True)),
         "exact_tree_edges_half_reply_units": {k: str(v) for k,v in edges.items()},
         "withheld_ranges": {k: {"predicted_and_observed": str(v),
                                 "predicted_from_other_clock_intervals": outward(intervals[k]),
                                 "reciprocal_measured_interval": outward(measured[k])}
                             for k,v in forecast.items()},
-        "simultaneous_hand_coverage_lower_bound": 1 - len(NAMES)*protocol["clock_per_bank_tail_budget"],
+        "simultaneous_hand_coverage_lower_bound": 1 - len(NAMES)*BUDGET,
         "single_geodesic_AB_upper_bound_and_exact_reading": [str(abs(exact["AC"]-exact["BC"])), str(exact["AB"])],
         "reference_A_gram_leading_minors_ordinary_and_waited": [before, after],
         "geometry_from_finite_hand_intervals": finite_clock_geometry(measured, banks, raw, factor),
