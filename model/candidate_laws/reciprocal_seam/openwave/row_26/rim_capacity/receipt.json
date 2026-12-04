@@ -1,0 +1,1162 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "owners": [
+    1597173349,
+    1597173351,
+    1597173354,
+    1597173357,
+    1597173365,
+    1597173370
+  ],
+  "exterior_receivers": [
+    1597173359,
+    1597173373
+  ],
+  "reader_columns": [
+    [
+      [
+        0,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        null
+      ],
+      [
+        1,
+        -3,
+        null
+      ],
+      [
+        2,
+        -3,
+        null
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        null
+      ],
+      [
+        1,
+        -3,
+        null
+      ],
+      [
+        2,
+        -3,
+        null
+      ]
+    ]
+  ],
+  "misaligned_colour_control": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "conditional_words": [
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "signs": [
+        0,
+        0
+      ],
+      "ordinary_weight": 1,
+      "distinct_full_completions": 1,
+      "distinct_charge_completions": 1,
+      "charge_multiplicities": [
+        1
+      ],
+      "eligible_guard_count": 0
+    },
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        0,
+        0
+      ],
+      "ordinary_weight": 5,
+      "distinct_full_completions": 5,
+      "distinct_charge_completions": 3,
+      "charge_multiplicities": [
+        1,
+        1,
+        3
+      ],
+      "eligible_guard_count": 1
+    },
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "signs": [
+        0,
+        0
+      ],
+      "ordinary_weight": 5,
+      "distinct_full_completions": 5,
+      "distinct_charge_completions": 3,
+      "charge_multiplicities": [
+        1,
+        1,
+        3
+      ],
+      "eligible_guard_count": 1
+    },
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "signs": [
+        0,
+        0
+      ],
+      "ordinary_weight": 25,
+      "distinct_full_completions": 25,
+      "distinct_charge_completions": 9,
+      "charge_multiplicities": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        9
+      ],
+      "eligible_guard_count": 2
+    },
+    {
+      "opening": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "signs": [
+        0,
+        1
+      ],
+      "ordinary_weight": 5,
+      "distinct_full_completions": 5,
+      "distinct_charge_completions": 3,
+      "charge_multiplicities": [
+        1,
+        1,
+        3
+      ],
+      "eligible_guard_count": 1
+    },
+    {
+      "opening": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "signs": [
+        0,
+        1
+      ],
+      "ordinary_weight": 25,
+      "distinct_full_completions": 25,
+      "distinct_charge_completions": 9,
+      "charge_multiplicities": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        9
+      ],
+      "eligible_guard_count": 2
+    },
+    {
+      "opening": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        0
+      ],
+      "ordinary_weight": 25,
+      "distinct_full_completions": 25,
+      "distinct_charge_completions": 9,
+      "charge_multiplicities": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        9
+      ],
+      "eligible_guard_count": 2
+    },
+    {
+      "opening": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "signs": [
+        1,
+        0
+      ],
+      "ordinary_weight": 5,
+      "distinct_full_completions": 5,
+      "distinct_charge_completions": 3,
+      "charge_multiplicities": [
+        1,
+        1,
+        3
+      ],
+      "eligible_guard_count": 1
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "ordinary_weight": 25,
+      "distinct_full_completions": 25,
+      "distinct_charge_completions": 9,
+      "charge_multiplicities": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        9
+      ],
+      "eligible_guard_count": 2
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "ordinary_weight": 5,
+      "distinct_full_completions": 5,
+      "distinct_charge_completions": 3,
+      "charge_multiplicities": [
+        1,
+        1,
+        3
+      ],
+      "eligible_guard_count": 1
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "ordinary_weight": 5,
+      "distinct_full_completions": 5,
+      "distinct_charge_completions": 3,
+      "charge_multiplicities": [
+        1,
+        1,
+        3
+      ],
+      "eligible_guard_count": 1
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "ordinary_weight": 1,
+      "distinct_full_completions": 1,
+      "distinct_charge_completions": 1,
+      "charge_multiplicities": [
+        1
+      ],
+      "eligible_guard_count": 0
+    }
+  ],
+  "comparisons": {
+    "6/11": {
+      "interior_entropy": 2.078478287284529,
+      "interior_change": 0.0,
+      "mean_rim_log_completions": 2.8043236353018415,
+      "mean_charge_only_conditional_entropy": 1.6557744244215449,
+      "rim_change": -0.0,
+      "relative_entropy": 0.0,
+      "joint_entropy": 4.882801922586371
+    },
+    "25/44": {
+      "interior_entropy": 2.0835297050670163,
+      "interior_change": 0.005051417782487189,
+      "mean_rim_log_completions": 2.798227279572924,
+      "mean_charge_only_conditional_entropy": 1.6521749148032372,
+      "rim_change": -0.006096355728917047,
+      "relative_entropy": 0.0010449379464299762,
+      "joint_entropy": 4.8817569846399405
+    },
+    "3/4": {
+      "interior_entropy": 2.0439644406947868,
+      "interior_change": -0.034513846589742325,
+      "mean_rim_log_completions": 2.749456433741588,
+      "mean_charge_only_conditional_entropy": 1.6233788378567757,
+      "rim_change": -0.054867201560253424,
+      "relative_entropy": 0.08938104814999585,
+      "joint_entropy": 4.793420874436375
+    }
+  },
+  "resident_guard_bond_energy": {
+    "calibrated_kappa": 8,
+    "guard_bonds": [
+      [
+        1597173357,
+        1597173354
+      ],
+      [
+        1597173357,
+        1597173359
+      ],
+      [
+        1597173357,
+        1597173349
+      ],
+      [
+        1597173370,
+        1597173349
+      ],
+      [
+        1597173370,
+        1597173371
+      ],
+      [
+        1597173370,
+        1597173373
+      ]
+    ],
+    "readings": [
+      {
+        "opening": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "extreme_guards": 2,
+        "all_six_bonds": "51",
+        "internal_only": "51/2"
+      },
+      {
+        "opening": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        "extreme_guards": 1,
+        "all_six_bonds": "267/10",
+        "internal_only": "87/5"
+      },
+      {
+        "opening": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "extreme_guards": 1,
+        "all_six_bonds": "267/10",
+        "internal_only": "93/10"
+      },
+      {
+        "opening": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "extreme_guards": 0,
+        "all_six_bonds": "12/5",
+        "internal_only": "6/5"
+      },
+      {
+        "opening": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        "extreme_guards": 1,
+        "all_six_bonds": "267/10",
+        "internal_only": "93/10"
+      },
+      {
+        "opening": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          1
+        ],
+        "extreme_guards": 0,
+        "all_six_bonds": "12/5",
+        "internal_only": "6/5"
+      },
+      {
+        "opening": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        "extreme_guards": 0,
+        "all_six_bonds": "12/5",
+        "internal_only": "6/5"
+      },
+      {
+        "opening": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "extreme_guards": 1,
+        "all_six_bonds": "267/10",
+        "internal_only": "93/10"
+      },
+      {
+        "opening": [
+          2,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        "extreme_guards": 0,
+        "all_six_bonds": "12/5",
+        "internal_only": "6/5"
+      },
+      {
+        "opening": [
+          2,
+          0,
+          2,
+          1,
+          0,
+          2
+        ],
+        "extreme_guards": 1,
+        "all_six_bonds": "267/10",
+        "internal_only": "93/10"
+      },
+      {
+        "opening": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "extreme_guards": 1,
+        "all_six_bonds": "267/10",
+        "internal_only": "87/5"
+      },
+      {
+        "opening": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "extreme_guards": 2,
+        "all_six_bonds": "51",
+        "internal_only": "51/2"
+      }
+    ],
+    "energy_per_extra_extreme": "243/10"
+  },
+  "causal_survey": {
+    "positions": {
+      "1597173348": [
+        -19,
+        -160,
+        43
+      ],
+      "1597173349": [
+        -31,
+        -43,
+        61
+      ],
+      "1597173350": [
+        -29,
+        -159,
+        36
+      ],
+      "1597173351": [
+        -41,
+        -110,
+        16
+      ],
+      "1597173354": [
+        -70,
+        1,
+        -41
+      ],
+      "1597173355": [
+        -42,
+        -46,
+        -102
+      ],
+      "1597173356": [
+        77,
+        -95,
+        60
+      ],
+      "1597173357": [
+        0,
+        0,
+        0
+      ],
+      "1597173358": [
+        89,
+        -74,
+        -30
+      ],
+      "1597173359": [
+        71,
+        -40,
+        0
+      ],
+      "1597173365": [
+        -131,
+        -35,
+        0
+      ],
+      "1597173370": [
+        -82,
+        -70,
+        119
+      ],
+      "1597173371": [
+        -22,
+        -105,
+        164
+      ],
+      "1597173373": [
+        -145,
+        -76,
+        69
+      ],
+      "1597173375": [
+        -204,
+        -126,
+        40
+      ]
+    },
+    "named_events": [
+      [
+        1597173348,
+        0
+      ],
+      [
+        1597173349,
+        0
+      ],
+      [
+        1597173350,
+        0
+      ],
+      [
+        1597173351,
+        0
+      ],
+      [
+        1597173354,
+        0
+      ],
+      [
+        1597173355,
+        0
+      ],
+      [
+        1597173356,
+        0
+      ],
+      [
+        1597173357,
+        0
+      ],
+      [
+        1597173358,
+        0
+      ],
+      [
+        1597173359,
+        0
+      ],
+      [
+        1597173365,
+        0
+      ],
+      [
+        1597173370,
+        0
+      ],
+      [
+        1597173371,
+        0
+      ],
+      [
+        1597173373,
+        0
+      ],
+      [
+        1597173375,
+        0
+      ],
+      [
+        1597173349,
+        1
+      ],
+      [
+        1597173351,
+        1
+      ],
+      [
+        1597173354,
+        1
+      ],
+      [
+        1597173357,
+        1
+      ],
+      [
+        1597173359,
+        1
+      ],
+      [
+        1597173365,
+        1
+      ],
+      [
+        1597173370,
+        1
+      ],
+      [
+        1597173373,
+        1
+      ],
+      [
+        1597173349,
+        8
+      ],
+      [
+        1597173351,
+        8
+      ],
+      [
+        1597173354,
+        8
+      ],
+      [
+        1597173357,
+        8
+      ],
+      [
+        1597173359,
+        8
+      ],
+      [
+        1597173365,
+        8
+      ],
+      [
+        1597173370,
+        8
+      ],
+      [
+        1597173373,
+        8
+      ]
+    ],
+    "pair_counts": {
+      "unordered": 250,
+      "ordered": 215
+    },
+    "min_strict_squared_margin": 150,
+    "enrolled_rim": [
+      [
+        1597173351,
+        1597173348
+      ],
+      [
+        1597173351,
+        1597173350
+      ],
+      [
+        1597173354,
+        1597173355
+      ],
+      [
+        1597173357,
+        1597173359
+      ],
+      [
+        1597173365,
+        1597173373
+      ],
+      [
+        1597173370,
+        1597173371
+      ],
+      [
+        1597173370,
+        1597173373
+      ]
+    ],
+    "minimum_squared_radius_from_centre": 6531,
+    "outside_journals": {
+      "1597173359": {
+        "distinct_origins_by_version": [
+          1,
+          4,
+          9,
+          17,
+          27,
+          39,
+          53,
+          69,
+          89
+        ],
+        "source_first_versions": [
+          2,
+          3,
+          2,
+          1,
+          3,
+          3
+        ]
+      },
+      "1597173373": {
+        "distinct_origins_by_version": [
+          1,
+          4,
+          9,
+          16,
+          27,
+          39,
+          53,
+          70,
+          88
+        ],
+        "source_first_versions": [
+          2,
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "observer_zero_published_chart": {
+    "centre": 1597151118,
+    "placement_sha256": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+    "pairs": {
+      "events": 19,
+      "unordered_pairs_checked": 171,
+      "timelike_comparable_pairs": 81,
+      "spacelike_incomparable_pairs": 90,
+      "null_pairs": 0,
+      "minimum_absolute_squared_interval": 208
+    },
+    "releases": {
+      "radii": [
+        {
+          "witness": 1597151106,
+          "squared_chart_radius": 7225,
+          "chart_radius": 85.0,
+          "available_half_width": 3.235746021225244,
+          "inward_gradient_for_unit_mass_length": "1/7225",
+          "zero_gradient": "0"
+        },
+        {
+          "witness": 1597151107,
+          "squared_chart_radius": 22564,
+          "chart_radius": 150.2131818450032,
+          "available_half_width": 0.03992731290862631,
+          "inward_gradient_for_unit_mass_length": "1/22564",
+          "zero_gradient": "0"
+        }
+      ],
+      "fixed_radius_volume_derivative": "16*pi*h**5/15",
+      "fixed_volume_area_derivative": "16*pi*h**4/5",
+      "held_release_controls": [
+        {
+          "gradient_signs": [
+            0,
+            0
+          ],
+          "max_granted_station_range_error": 0.0,
+          "releases": [
+            {
+              "radius": 85.0,
+              "measured_acceleration": 0.0,
+              "returns_at_half_and_full_time": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "radius": 150.2131818450032,
+              "measured_acceleration": 0.0,
+              "returns_at_half_and_full_time": [
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "gradient_signs": [
+            1,
+            1
+          ],
+          "max_granted_station_range_error": 0.0,
+          "releases": [
+            {
+              "radius": 85.0,
+              "measured_acceleration": -0.0001384083045176491,
+              "returns_at_half_and_full_time": [
+                -1.7301038056416473e-05,
+                -6.920415212618991e-05
+              ]
+            },
+            {
+              "radius": 150.2131818450032,
+              "measured_acceleration": -4.43183845201626e-05,
+              "returns_at_half_and_full_time": [
+                -5.539797854225981e-06,
+                -2.2159188887371783e-05
+              ]
+            }
+          ]
+        },
+        {
+          "gradient_signs": [
+            1,
+            -1
+          ],
+          "max_granted_station_range_error": 0.0,
+          "releases": [
+            {
+              "radius": 85.0,
+              "measured_acceleration": -0.0001384083045176491,
+              "returns_at_half_and_full_time": [
+                -1.7301038056416473e-05,
+                -6.920415212618991e-05
+              ]
+            },
+            {
+              "radius": 150.2131818450032,
+              "measured_acceleration": 4.43183845201626e-05,
+              "returns_at_half_and_full_time": [
+                5.539797854225981e-06,
+                2.2159188887371783e-05
+              ]
+            }
+          ]
+        }
+      ],
+      "sources_tested": [
+        "flat exterior",
+        "inward at both releases",
+        "reversed at second release"
+      ]
+    }
+  },
+  "radial_controls": {
+    "radii": [
+      {
+        "witness": 1597173359,
+        "squared_chart_radius": 6641,
+        "chart_radius": 81.49233092751734,
+        "available_half_width": 0.12093495321002479,
+        "inward_gradient_for_unit_mass_length": "1/6641",
+        "zero_gradient": "0"
+      },
+      {
+        "witness": 1597173373,
+        "squared_chart_radius": 31562,
+        "chart_radius": 177.65697284373613,
+        "available_half_width": 3.6312225091628534,
+        "inward_gradient_for_unit_mass_length": "1/31562",
+        "zero_gradient": "0"
+      }
+    ],
+    "fixed_radius_volume_derivative": "16*pi*h**5/15",
+    "fixed_volume_area_derivative": "16*pi*h**4/5",
+    "held_release_controls": [
+      {
+        "gradient_signs": [
+          0,
+          0
+        ],
+        "max_granted_station_range_error": 0.0,
+        "releases": [
+          {
+            "radius": 81.49233092751734,
+            "measured_acceleration": 0.0,
+            "returns_at_half_and_full_time": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "radius": 177.65697284373613,
+            "measured_acceleration": 0.0,
+            "returns_at_half_and_full_time": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "gradient_signs": [
+          1,
+          1
+        ],
+        "max_granted_station_range_error": 0.0,
+        "releases": [
+          {
+            "radius": 81.49233092751734,
+            "measured_acceleration": -0.00015057973777743427,
+            "returns_at_half_and_full_time": [
+              -1.882246630202644e-05,
+              -7.528985416627165e-05
+            ]
+          },
+          {
+            "radius": 177.65697284373613,
+            "measured_acceleration": -3.1683670139652044e-05,
+            "returns_at_half_and_full_time": [
+              -3.9604587698249816e-06,
+              -1.5841835107721636e-05
+            ]
+          }
+        ]
+      },
+      {
+        "gradient_signs": [
+          1,
+          -1
+        ],
+        "max_granted_station_range_error": 0.0,
+        "releases": [
+          {
+            "radius": 81.49233092751734,
+            "measured_acceleration": -0.00015057973777743427,
+            "returns_at_half_and_full_time": [
+              -1.882246630202644e-05,
+              -7.528985416627165e-05
+            ]
+          },
+          {
+            "radius": 177.65697284373613,
+            "measured_acceleration": 3.1683670139652044e-05,
+            "returns_at_half_and_full_time": [
+              3.9604587698249816e-06,
+              1.5841835107721636e-05
+            ]
+          }
+        ]
+      }
+    ],
+    "sources_tested": [
+      "flat exterior",
+      "inward at both releases",
+      "reversed at second release"
+    ]
+  },
+  "sharp_release_readers": {
+    "1597173359": {
+      "booked_partners": [
+        1597173356,
+        1597173357,
+        1597173358
+      ],
+      "checked_local_input_columns": 105,
+      "archived_opening_load": 1
+    },
+    "1597173373": {
+      "booked_partners": [
+        1597173365,
+        1597173370,
+        1597173375
+      ],
+      "checked_local_input_columns": 105,
+      "archived_opening_load": 0
+    }
+  }
+}

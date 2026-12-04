@@ -1,5 +1,7 @@
 # Weighing a correlation on Reciprocal Seam
 
+OPH’s alternate target is the positive additional pull that shared records predict for clocks, galaxy motions and light. The calibrated clock-pair material completes the source-to-gravity proof. In 115 held-out SPARC galaxies the deep profile gives 0.151 dex error, about the same as the empirical radial-acceleration relation. The frozen transfer overshoots six selected diffuse dwarfs and underpredicts six of seven KiDS-bright lensing bins. The new Level 202 rim experiment measures a six-bond resting-energy contrast. Its conversion into non-luminous active stress on the observers’ physical region is unverified. [Proof, source measurements and fit replays](GRAVITY_CHAIN.md#what-orbits-and-light-measure)
+
 On the original cut, the collective signed sum has eight exterior completions at zero and four at either extreme. Retaining both signs separately changes that count to four per pair. This identifies exactly how a choice of compared records changes the entropy split. The independent mechanical stress of the same overlap still needs to be identified. [Joined causal and boundary test](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
 
 **OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
