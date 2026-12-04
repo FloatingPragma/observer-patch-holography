@@ -1,0 +1,457 @@
+{
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "stations": [
+    1597151117,
+    1597151114
+  ],
+  "gateway_rank": 43,
+  "data_and_spectator_ports_by_station": [
+    [
+      [
+        1,
+        0,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ]
+    ]
+  ],
+  "shots_per_bank": 1048576,
+  "registered_marginals": 90,
+  "simultaneous_99_probability_radius_nano": 2273892,
+  "elapsed_read_domain_max_in_pi": 16,
+  "echoes": [
+    {
+      "mouth_receipt": 1048576,
+      "sender_and_capture_store_clicks": {
+        "return": [
+          1048576,
+          0
+        ],
+        "capture": [
+          0,
+          1048576
+        ],
+        "vacant": [
+          0,
+          0
+        ]
+      },
+      "round_trip": {
+        "triangle_and_path_XY_clicks": [
+          [
+            523561,
+            1048576
+          ],
+          [
+            971161,
+            798581
+          ]
+        ],
+        "elapsed_micro": [
+          9421414,
+          9429991
+        ]
+      },
+      "turnaround": {
+        "triangle_and_path_XY_clicks": [
+          [
+            524237,
+            0
+          ],
+          [
+            1039810,
+            620487
+          ]
+        ],
+        "elapsed_micro": [
+          3137240,
+          3145816
+        ]
+      },
+      "half_round_trip_less_delay_micro": [
+        3137799,
+        3146376
+      ]
+    },
+    {
+      "mouth_receipt": 1048576,
+      "sender_and_capture_store_clicks": {
+        "return": [
+          1048576,
+          0
+        ],
+        "capture": [
+          0,
+          1048576
+        ],
+        "vacant": [
+          0,
+          0
+        ]
+      },
+      "round_trip": {
+        "triangle_and_path_XY_clicks": [
+          [
+            523838,
+            1048576
+          ],
+          [
+            970460,
+            799126
+          ]
+        ],
+        "elapsed_micro": [
+          9421062,
+          9429638
+        ]
+      },
+      "turnaround": {
+        "triangle_and_path_XY_clicks": [
+          [
+            523793,
+            0
+          ],
+          [
+            1039902,
+            620919
+          ]
+        ],
+        "elapsed_micro": [
+          3136675,
+          3145251
+        ]
+      },
+      "half_round_trip_less_delay_micro": [
+        3137905,
+        3146482
+      ]
+    }
+  ],
+  "journey": {
+    "at_departure": {
+      "triangle_and_path_XY_clicks": [
+        [
+          1048576,
+          524082
+        ],
+        [
+          1048576,
+          523515
+        ]
+      ],
+      "elapsed_micro": [
+        0,
+        4026
+      ]
+    },
+    "at_far_arrival": {
+      "triangle_and_path_XY_clicks": [
+        [
+          1048576,
+          524415
+        ],
+        [
+          1048576,
+          524007
+        ]
+      ],
+      "elapsed_micro": [
+        0,
+        4450
+      ]
+    },
+    "at_far_reply": {
+      "triangle_and_path_XY_clicks": [
+        [
+          524628,
+          1048576
+        ],
+        [
+          1047608,
+          556494
+        ]
+      ],
+      "elapsed_micro": [
+        1042477,
+        1051053
+      ]
+    },
+    "at_reunion": {
+      "triangle_and_path_XY_clicks": [
+        [
+          524241,
+          1048576
+        ],
+        [
+          1047549,
+          555831
+        ]
+      ],
+      "elapsed_micro": [
+        1042969,
+        1051546
+      ]
+    },
+    "stayed_at_home": {
+      "triangle_and_path_XY_clicks": [
+        [
+          524975,
+          0
+        ],
+        [
+          355500,
+          1020843
+        ]
+      ],
+      "elapsed_micro": [
+        32459709,
+        32468286
+      ]
+    },
+    "parked_duty_control": {
+      "triangle_and_path_XY_clicks": [
+        [
+          525046,
+          1048576
+        ],
+        [
+          1047601,
+          556414
+        ]
+      ],
+      "elapsed_micro": [
+        1041945,
+        1050522
+      ]
+    },
+    "outward_clock": {
+      "triangle_and_path_XY_clicks": [
+        [
+          524394,
+          0
+        ],
+        [
+          843034,
+          940685
+        ]
+      ],
+      "elapsed_micro": [
+        15703810,
+        15712386
+      ]
+    },
+    "inward_clock": {
+      "triangle_and_path_XY_clicks": [
+        [
+          524010,
+          0
+        ],
+        [
+          842720,
+          940758
+        ]
+      ],
+      "elapsed_micro": [
+        15703322,
+        15711898
+      ]
+    },
+    "turn_clock": {
+      "triangle_and_path_XY_clicks": [
+        [
+          524796,
+          1048576
+        ],
+        [
+          1047634,
+          556256
+        ]
+      ],
+      "elapsed_micro": [
+        1042263,
+        1050840
+      ]
+    }
+  },
+  "joint_reunion": {
+    "two_stock_dimension": 276,
+    "panels": [
+      {
+        "layout": "triangle",
+        "X_both_bright_dark_order": [
+          262363,
+          262061,
+          261962,
+          262190
+        ],
+        "Y_both_bright_dark_order": [
+          0,
+          1048576,
+          0,
+          0
+        ]
+      },
+      {
+        "layout": "path",
+        "X_both_bright_dark_order": [
+          355924,
+          691672,
+          320,
+          660
+        ],
+        "Y_both_bright_dark_order": [
+          541835,
+          14666,
+          478997,
+          13078
+        ]
+      }
+    ],
+    "clock_marginals": 8,
+    "transported_elapsed_micro": [
+      1042736,
+      1051313
+    ],
+    "stationary_elapsed_micro": [
+      32458883,
+      32467459
+    ]
+  },
+  "uniform_radar_leg_speed_over_echo_speed_micro": [
+    199715,
+    200358
+  ],
+  "uniform_radar_leg_rapidity_micro": [
+    202435,
+    203105
+  ],
+  "uniform_radar_leg_reunion_micro": [
+    31812528,
+    31842070
+  ],
+  "passive_early_arrivals": [
+    {
+      "exposure_in_pi": [
+        0,
+        1
+      ],
+      "forward_reverse_full_and_gated": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "simultaneous_probability_bounds_nano": [
+        [
+          0,
+          10342
+        ],
+        [
+          0,
+          10342
+        ]
+      ]
+    },
+    {
+      "exposure_in_pi": [
+        1,
+        4
+      ],
+      "forward_reverse_full_and_gated": [
+        [
+          2,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "simultaneous_probability_bounds_nano": [
+        [
+          5,
+          15065
+        ],
+        [
+          2494,
+          31826
+        ]
+      ]
+    },
+    {
+      "exposure_in_pi": [
+        1,
+        2
+      ],
+      "forward_reverse_full_and_gated": [
+        [
+          23,
+          0
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      "simultaneous_probability_bounds_nano": [
+        [
+          7902,
+          47342
+        ],
+        [
+          4277,
+          37649
+        ]
+      ]
+    },
+    {
+      "exposure_in_pi": [
+        1,
+        1
+      ],
+      "forward_reverse_full_and_gated": [
+        [
+          36,
+          0
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "simultaneous_probability_bounds_nano": [
+        [
+          15642,
+          64354
+        ],
+        [
+          9022,
+          50029
+        ]
+      ]
+    }
+  ]
+}

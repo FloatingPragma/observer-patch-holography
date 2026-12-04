@@ -1,0 +1,16 @@
+# Which physical records support the six-appointment comparison?
+
+The same central observer at offset 1597151118 has 64 owners within six physical gateway crossings on each of the radius-3,000 and radius-7,904 Level 202 cuts. Of the 81 physical gateways with both ends in this chart, 70 carry bilateral appointments. An internal face incident on the disputed service has six enrolled sides. Across the same service the other face has five. The central first-receipt journal credits 44 distinct origins through the sixth appointment. These archived data specify the wiring, votes, material loads and receiver records for the intervention. [Compact native rows and journal prefix](chart.json) · [Two order readings](../../../observer_tests/causality/CAUSAL_READING.md)
+
+At the disputed contact the source at 1597151117 uses slot 0, physical mouth 1. Its peer at 1597151114 uses slot 2, physical mouth 2. Both recorded service rank 43. Following the physical faces by advancing one slot to either side of the reverse slot gives the following paths. Each number in the paths is the last four digits of an owner offset with prefix 159715.
+
+- 1117 → 1114 → 1115 → 1113 → 1118 → 1119 → 1117. The service ranks are 43, 5, 3, 6, 19 and 20.
+- 1117 → 1114 → 1161 → 1166 → 1154 → 1109 → 1117. The first five ranks are 43, 41, 39, 11 and 10. Only one end voted for the last appointment, which has rank zero.
+
+Ten chart owners have terminal status 1 and a booked clock hand. The disputed sender and receiver record statuses 3 and 7. Owner 1115 has a hand on a different comparison with peer 1112. Its exposures 98 and 182 in units of π/6 belong to the two detector preparations on that booking. Associating either exposure with the disputed service requires an additional timed intervention. [Field-clock record decoding](../../row_27/FIELD_CLOCK_ENDPOINTS.md)
+
+## Read the two cuts
+
+The acquisition finds the central owner in each cut’s own page index and follows all three physical gateways at every interior owner, including refusals. At each owner the public key, core bit, local ports, reverse slots, peer indices and 48-byte material row and eight signed electric bytes enter the comparison. The cut-specific row indices are retained. The geometry, material words, paired electric changes and addresses agree across the cuts. The central API versions index supplies eight offsets into the first 396 bytes of its version-entry stream. The three fields of each decoded first receipt are appointment, local ingress slot and load. Both archives give the same bytes and reproduce the prefix digest in Bernhard’s causal comparison. [Range reader and decoder](chart.py) · [Versioned archive manifests](../../../runs/manifest.json)
+
+The reader verifies the two full manifest digests, the complete versions and physical page-index objects, and the lengths, byte ranges and decoded values of the sampled members. The large member hashes in each manifest apply to the entire object. Reacquisition compares only the requested pages with the deposit. From the repository root, run `python -B -m model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order.chart --reacquire` for the public inputs. Omit the flag for an offline comparison.
