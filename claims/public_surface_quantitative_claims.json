@@ -6590,6 +6590,54 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_07/README.md",
+      "heading": "## Preparation and readout",
+      "label_column": "Exchange arm versus matched reference",
+      "comparison_column": "Sharp lower/lower overlap magnitude",
+      "rows": [
+        {
+          "label": "Junction, field held during six bookings",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE"
+          }
+        },
+        {
+          "label": "Forward or reverse ring, field held",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE"
+          }
+        },
+        {
+          "label": "Junction, one field update per booking",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE"
+          }
+        },
+        {
+          "label": "Forward ring, one update per booking",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE"
+          }
+        },
+        {
+          "label": "Reverse ring, one update per booking",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-RECIPROCAL-SEAM-DRESSED-EXCHANGE"
+          }
+        }
+      ]
     }
   ]
 }

@@ -2848,8 +2848,23 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Two independently charge-identified lower singles exchange with relative phase +1 on a field-closed junction. Ring exchange also tests one-body winding. An identical coherent field preparation produces a near-negative fringe on five displaced route and clock comparisons while preserving +1 on the junction. The two measured proper cell half-turns commute on the signed field coordinates. The weak pulse control changes charge sector. These experiments exclude an intrinsic minus from the tested electric dressing; the electron spin-statistics target requires a physical spin or occupation sign on the transported excitation.",
+     "demonstrated_measurement": {
+      "label": "Two independently prepared charged singles exchange through a junction with positive phase",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+      "observer": "The Level 202 camera supplies two strict births at ranks 10 and 5, with the mobile lower singles staged at 1557804353 and 1557804867.",
+      "instrument": "A coherent path pointer compares six commanded vacancy swaps on replicas. The complete material and electric records determine interference in two independently chosen quadratures.",
+      "clock": "Six bookings per arm with the field held, or with one native face update after each booking.",
+      "outcomes": "The field-closed exchange has unit bright probability. Clock-held ring exchange writes opposite currents in its two directions. Five charged route and clock pairs leave distinguishable field records and split both sharp-input ports equally."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-class.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing-spectrum.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/rotation.json"
+     ]
     },
     {
      "id": "OW-08",
