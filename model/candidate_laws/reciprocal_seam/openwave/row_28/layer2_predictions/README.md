@@ -47,7 +47,11 @@ The ordinary same-clock value is one. The power remap gives Q=(1+s)^(b−1), eve
 
 [Standard drift derivation](https://arxiv.org/abs/astro-ph/9802122) · [Earlier work on distance and redshift remapping](https://doi.org/10.1093/mnras/stx1550) · [Sky-fitted comparison and prior sensitivity](../../../../mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md) · [DES supernova durations](https://arxiv.org/abs/2406.05050)
 
-## Smallest current-law next test
+## A marked field flight and independent local clocks
+
+The [same-flight experiment](same_flight/README.md) implements the two marks, separate material hands and held receiving station on the rank-49 aperture. With a two-to-one frequency ratio manufactured by the clock duties, three independently resolved field modes give a duration-to-frequency ratio consistent with one and exclude 0.9902 for this apparatus. The same test distinguishes a change confined to the receiving hand’s marker window. An [independent astronomical comparison](same_flight/SKY_TEST.md) measures the limited sensitivity of published supernova clocks to that difference. The [repeated-epoch light flights](REPEATED_EPOCH.md) identify the second-derivative comparison that breaks the single-epoch power degeneracy on a stable receiver clock.
+
+## Physical requirements for the sky interpretation
 
 1. **Book one identifiable source and one late receiver.** Verify the current 20261203-electric-seams-v1 manifest. Hold the source and receiving ports fixed. Compare a line to a calibrated local reference, and label two independent emission timing markers coupled to the same flight, with independently calibrated local clocks. Include a parked source and an alternate receiver cadence. Do not infer a line from a missing mode, or a duration from its own reciprocal frequency.
 2. **Discharge the premise.** Existing native three-face controls predict the born line's phase and direction of launch on the chart. They distinguish cadence, not physical clocks, wavelengths or angles. A certified comparison of the same source and two clocks could yield Q directly; carry units, error and tracer/line dependence to the inference. If the effect is universal on this construction, freeze it before testing a second spectral transition and a new source pairing. If Q=1 at the required precision, this specific clock rescue fails. It does not refute other sources of late gravity.
