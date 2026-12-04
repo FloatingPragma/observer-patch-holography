@@ -43,16 +43,29 @@ def test_ci_runs_every_lane_once():
     assert "ci_lanes.py run --tier push --profile model --buckets 1 --bucket 0" in model
 
 
-def test_model_tests_and_replays_run_once_and_both_gate_ci():
+def test_model_tests_and_replay_suites_run_once_and_gate_ci():
     job = _job("model")
     suites = job["strategy"]["matrix"]["suite"]
-    assert sorted(suites) == ["replays", "tests"] and job["strategy"]["fail-fast"] is False
+    assert sorted(suites) == ["bound-matter", "replays", "tests"] and job["strategy"]["fail-fast"] is False
     assert "model" in _job("ci-ok")["needs"]
+    bound_packages = (
+        "model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia",
+        "model.candidate_laws.reciprocal_seam.openwave.row_13",
+    )
+    occurrences = Counter()
     for step in job["steps"]:
         if "run" in step and not step["run"].startswith(("python -m pip install", "git fetch")):
-            expected = "tests" if step["run"] == "python -B -m pytest -q -W error model" else "replays"
+            command = step["run"]
+            matching = [package for package in bound_packages if package in command]
+            occurrences.update(matching)
+            expected = "bound-matter" if matching else "replays"
+            if command == "python -B -m pytest -q -W error model":
+                expected = "tests"
             assert step["if"] == f"matrix.suite == '{expected}'"
     assert sum(s.get("if") == "matrix.suite == 'tests'" for s in job["steps"]) == 1
+    assert occurrences == Counter(bound_packages)
+    remaining = "\n".join(step.get("run", "") for step in _job("reciprocal-measurements")["steps"])
+    assert all(package not in remaining for package in bound_packages)
 
 
 def test_every_referenced_repository_path_exists():
