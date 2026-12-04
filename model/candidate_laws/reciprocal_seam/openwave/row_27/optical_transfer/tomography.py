@@ -10,6 +10,9 @@ from pathlib import Path
 import numpy as np
 import sympy as sp
 
+from tools.strict_json import load, loads
+from ...receipts import matches
+
 
 HERE = Path(__file__).resolve().parent
 SURVEY = HERE.parents[1] / "row_26/instrumented_survey/wide-readings.json"
@@ -193,7 +196,7 @@ def report(native):
     from .face_gains import recover
 
     source = SURVEY.read_bytes().replace(b"\r\n", b"\n")
-    survey = json.loads(source)
+    survey = loads(source.decode("utf-8"))
     archive = survey["archive"]
     require(native["survey_sha256_lf"] == sha256(source).hexdigest()
             and native["manifests"] == survey["manifests"]
@@ -232,12 +235,12 @@ def main():
     parser.add_argument("--native", type=Path, default=HERE / "native.json", help="Collider transfer acquisition")
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
-    result = report(json.loads(args.native.read_bytes()))
+    result = report(load(args.native))
     dest = HERE / "tomography.json"
     if args.write:
-        dest.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+        dest.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
     else:
-        require(result == json.loads(dest.read_bytes()), "Tomography deposit differs")
+        require(matches(dest, result), "Tomography deposit differs")
     print(json.dumps({k: result[k] for k in ("spectrum", "shutters")}, indent=2))
 
 

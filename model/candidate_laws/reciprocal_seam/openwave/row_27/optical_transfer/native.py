@@ -6,6 +6,9 @@ import json
 from pathlib import Path
 import subprocess
 
+from tools.strict_json import loads
+from ...receipts import matches
+
 HERE = Path(__file__).resolve().parent
 SURVEY = HERE.parents[1] / "row_26/instrumented_survey/wide-readings.json"
 RECEIPT = HERE / "native.json"
@@ -13,18 +16,27 @@ DEFAULT_COLLIDER = HERE.parents[6] / "large-defect-collider"
 LAST = 36
 
 
+def load_inputs(native_path=RECEIPT, survey_path=SURVEY):
+    """Bind the deposited facing readouts to the same survey used for acquisition."""
+    survey_bytes = survey_path.read_bytes().replace(b"\r\n", b"\n")
+    native_bytes = native_path.read_bytes().replace(b"\r\n", b"\n")
+    native = loads(native_bytes.decode("utf-8"))
+    if native["survey_sha256_lf"] != hashlib.sha256(survey_bytes).hexdigest():
+        raise ValueError("Optical acquisition used a different survey")
+    return native, loads(survey_bytes.decode("utf-8")), hashlib.sha256(native_bytes).hexdigest()
+
+
 def acquire(collider=None):
     """Acquire complete signed endpoint records in the survey's installation order."""
-    survey = json.loads(SURVEY.read_bytes())
+    source = SURVEY.read_bytes().replace(b"\r\n", b"\n")
+    survey = loads(source.decode("utf-8"))
     request = json.dumps({"survey": survey, "last": LAST}).encode()
     output = subprocess.check_output(
         ["node", str(HERE / "acquisition.mjs"), str(collider or DEFAULT_COLLIDER)],
         input=request,
     )
-    result = json.loads(output)
-    result["survey_sha256_lf"] = hashlib.sha256(
-        SURVEY.read_bytes().replace(b"\r\n", b"\n")
-    ).hexdigest()
+    result = loads(output.decode("utf-8"))
+    result["survey_sha256_lf"] = hashlib.sha256(source).hexdigest()
     return result
 
 
@@ -54,8 +66,8 @@ def main():
                 parts.append(",\n".join("      " + json.dumps(row) for row in rows))
                 parts.append("\n    ]")
             parts.append("\n  " + ("}" if is_dict else "]"))
-        RECEIPT.write_text("".join(parts) + "\n}\n", encoding="utf-8")
-    elif result != json.loads(RECEIPT.read_bytes()):
+        RECEIPT.write_text("".join(parts) + "\n}\n", encoding="utf-8", newline="\n")
+    elif not matches(RECEIPT, result):
         raise ValueError("The Collider records differ from the deposited acquisition")
     print("Five signed launches and their facing receivers agree across all nine current pairs.")
 

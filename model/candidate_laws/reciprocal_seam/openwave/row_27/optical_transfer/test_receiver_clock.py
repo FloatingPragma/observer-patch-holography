@@ -2,6 +2,7 @@ import json
 from fractions import Fraction as Q
 from unittest import TestCase
 
+from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
 from model.candidate_laws.reciprocal_seam.openwave.row_27.optical_transfer import gain_interval
 from model.candidate_laws.reciprocal_seam.openwave.row_27.optical_transfer import receiver_clock as receiver
 
@@ -9,7 +10,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_27.optical_transfer impor
 class ReceiverClockTest(TestCase):
     def test_deposited_receiver_records(self):
         run = receiver.run()
-        self.assertEqual(run, json.loads(receiver.RECEIPT.read_bytes()))
+        self.assertTrue(matches(receiver.RECEIPT, run))
         readings = run["directed_receiver_records"]
         self.assertEqual(len({(r["sender"], r["receiver"]) for r in readings}), 20)
         first = readings[0]
@@ -39,6 +40,12 @@ class ReceiverClockTest(TestCase):
                     if low <= observed[1] and observed[0] <= high:
                         fits.append(threshold)
             self.assertEqual(bool(fits), key == "signed")
+
+    def test_repeated_hand_reading_has_no_resolved_phase_advance(self):
+        bank = json.loads(receiver.SURVEY.read_bytes())["replay"]["clock_banks"][1]
+        bank["hits"][2] = bank["hits"][1]
+        with self.assertRaisesRegex(ValueError, "ordered phase lift"):
+            receiver.decode_bank(bank)
 
     def test_latching_threshold_and_unbounded_gain(self):
         self.assertEqual(receiver.first_marks([0, -1, 0, 1, -3], 1, 2), [1, 4])

@@ -2,19 +2,18 @@
 
 import argparse
 from fractions import Fraction as Q
-from hashlib import sha256
 import json
 from math import ceil, floor
 from pathlib import Path
 
 import numpy as np
 
+from ...receipts import matches
 from ...row_03.local_clock_fringe.observer_readout import BUDGET, SHOTS, decode_clock
 from .gain_interval import continuous_control
+from .native import RECEIPT as NATIVE, SURVEY, load_inputs
 
 HERE = Path(__file__).resolve().parent
-SURVEY = HERE.parents[1] / "row_26/instrumented_survey/wide-readings.json"
-NATIVE = HERE / "native.json"
 RECEIPT = HERE / "receiver-clock.json"
 LOW, HIGH = Q(1, 1000), Q(1, 100)
 MICRO = 10**6
@@ -138,15 +137,11 @@ def analyse(survey, native):
 
 
 def run():
-    survey, native = [p.read_bytes().replace(b"\r\n", b"\n") for p in (SURVEY, NATIVE)]
-    source_digest = sha256(survey).hexdigest()
-    optical_data = json.loads(native)
-    if source_digest != optical_data["survey_sha256_lf"]:
-        raise ValueError("Optical acquisition used a different survey")
+    native, survey, digest = load_inputs(NATIVE, SURVEY)
     return {
-        "survey_sha256_lf": source_digest,
-        "native_sha256_lf": sha256(native).hexdigest(),
-        **analyse(json.loads(survey), optical_data),
+        "survey_sha256_lf": native["survey_sha256_lf"],
+        "native_sha256_lf": digest,
+        **analyse(survey, native),
     }
 
 
@@ -160,6 +155,6 @@ if __name__ == "__main__":
     if args.write:
         RECEIPT.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n",
                            encoding="utf-8", newline="\n")
-    elif result != json.loads(RECEIPT.read_bytes()):
+    elif not matches(RECEIPT, result):
         raise SystemExit("Local clock receipt differs")
     print("Verified the five receivers' threshold timings.")

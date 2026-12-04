@@ -3,11 +3,14 @@
 import argparse
 from collections import Counter
 from fractions import Fraction as Q
+from itertools import product
 import json
 
 import sympy as sp
 
-from .native import HERE, RECEIPT, SURVEY
+from ....electric import repair_terms
+from ...receipts import matches
+from .native import HERE, RECEIPT, SURVEY, load_inputs
 
 # Column-pivoted QR on the transpose of the ordinary six-template calibration
 # selected these six rows per receiver. Certify their gain using rational arithmetic.
@@ -24,6 +27,37 @@ OUTPUT = HERE / "source-decoding.json"
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def source_calibration(archive):
+    """Enumerate the two recorded birth outcomes with the OPH repair law."""
+    groups = {"equal": Counter(), "opposite": Counter()}
+    indices = [(archive["owners"].index(a), archive["owners"].index(b))
+               for a, b in archive["primary_pairs"]]
+    births = [i for i, edge in enumerate(archive["primary_pairs"]) if edge in archive["birth_pairs"]]
+    require([archive["primary_pairs"][i] for i in births] == archive["birth_pairs"],
+            "The primary booking must contain both births in receiver order")
+    for word in archive["primary_openings"]:
+        for fine in product(*[((0,), range(1, 6), (6,))[load] for load in word]):
+            branches = [(fine, ())]
+            for k, (a, b) in enumerate(indices):
+                exits = []
+                for stocks, records in branches:
+                    terms = repair_terms(stocks[a], stocks[b])
+                    for term in terms:
+                        birth = term.collar is not None
+                        require(birth == (k in births) and term.flux % 3 == 0 and
+                                Q(term.amplitude)**2 == (Q(1, 4) if birth else 1),
+                                "The sharp repair branches have different weights or birth labels")
+                        next_stocks = list(stocks)
+                        next_stocks[a], next_stocks[b] = term.left, term.right
+                        pair = ((term.collar[1], term.flux // 3),) if birth else ()
+                        exits.append((next_stocks, records + pair))
+                branches = exits
+            require(len(branches) == 16, "Each opening must have sixteen equally weighted outcomes")
+            for _, ((sign_i, i), (sign_j, j)) in branches:
+                groups["equal" if sign_i == sign_j else "opposite"][f"{i},{j}"] += 1
+    return groups
 
 
 def outside_readout(native, survey):
@@ -59,9 +93,12 @@ def outside_readout(native, survey):
         set(backgrounds) == set(native["broadcast_with_marks"]) == set(native["broadcast_backgrounds"]) == bins,
         "Missing source class",
     )
-    # Each preparation has 16 equiprobable coin/stock records. Reweight the
-    # already measured within-collar laws without conditioning away zeros.
     groups = native["source_counts"]
+    require(isinstance(groups, dict) and set(groups) == {"equal", "opposite"} and
+            all(isinstance(row, dict) and set(row) <= bins and
+                all(type(n) is int and n > 0 for n in row.values()) for row in groups.values()),
+            "Source counts require occupied current bins with positive integer multiplicities")
+    require(groups == source_calibration(archive), "Recorded within-collar counts differ from the repair law")
     total = sum(sum(c.values()) for c in groups.values())
     ordinary = Q(sum(groups["equal"].values()), total)
     require(ordinary == Q(6, 11) and total == 2112, "Wrong primary booking weights")
@@ -117,7 +154,10 @@ def outside_readout(native, survey):
             for key, weight in probabilities.items():
                 raw_law[passive[key]] += weight
                 remote[relayed[key]] += weight
-            require(sum(remote.values()) == 1, "A primary reading was lost")
+            require(sum(remote.values()) == 1 and
+                    all(remote[i, j] == probabilities[f"{i},{j}"]
+                        for i, j in product((-1, 0, 1), repeat=2)),
+                    "The reconstructed joint law differs from its calibrated source")
             passive_laws[arm] = raw_law
             mean_l = sum(x*p for (x, y), p in remote.items())
             mean_r = sum(y*p for (x, y), p in remote.items())
@@ -141,10 +181,20 @@ def outside_readout(native, survey):
         "relay_face": archive["instrument_faces"][4],
         "relay_owner": left[1], "relay_reserve": left[0],
         "independent_marks_in_held_trial": marks,
+        "within_collar_current_counts": groups,
+        "reconstructed_joint_probabilities_by_current_pair": {
+            arm: {key: str(p) for key, p in law.items()} for arm, law in weights.items()
+        },
         "reconstructed_covariance_in_e_squared": summary,
         "held_minus_ordinary_covariance": str(Q(summary["held"]) - Q(summary["ordinary"])),
         "receivers": results,
     }
+
+
+def run(native_path=RECEIPT, survey_path=SURVEY):
+    native, survey, native_digest = load_inputs(native_path, survey_path)
+    return {"native_sha256_lf": native_digest, "survey_sha256_lf": native["survey_sha256_lf"],
+            **outside_readout(native, survey)}
 
 
 def main():
@@ -153,10 +203,10 @@ def main():
     mode.add_argument("--write", action="store_true")
     mode.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    result = outside_readout(json.loads(RECEIPT.read_bytes()), json.loads(SURVEY.read_bytes()))
+    result = run()
     if args.write:
-        OUTPUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    elif result != json.loads(OUTPUT.read_bytes()):
+        OUTPUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
+    elif not matches(OUTPUT, result):
         raise ValueError("Remote source decoding differs from the deposited result")
     print("Five receivers recover the two relayed currents, including the zero outcomes.")
 

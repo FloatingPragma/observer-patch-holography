@@ -36,7 +36,7 @@ The five stations distinguish every pair of the 18 shutter settings. Of the 153
 pairwise distinctions, 75 first appear at booking 1, 62 at booking 2, 14 at
 booking 4 and two at booking 6. With all five launches available, each of the
 first four receivers can distinguish the entire set on its own by booking 12.
-The smallest maximum separation of any two templates through booking 12 is
+Using all five receivers jointly, the smallest maximum separation of any two templates through booking 12 is
 $1035901/1162261467$ in units of $e/3$. An absolute error below half that
 separation in every *subtracted* reading preserves nearest-template identification.
 [Complete comparison](tomography.json)
@@ -47,7 +47,9 @@ The first eight readings on the five-by-five circuit determine all 17 gains
 uniquely for the measured panels. The ordinary and held source preparations
 give gain one on every face. A separately acquired
 change of curl step from $1/3$ to $1/2$ gives $9/4$ on every face in this
-parameterization. The two recovered settings predict 725 withheld readings
+parameterization. For a common step $h$ and multiplier $w_i$ on face $i$,
+the measured coefficient is $9h^2w_i$. Multiplying $h$ by $c>0$ and dividing
+every $w_i$ by $c^2$ preserves the records. The two recovered settings predict 725 withheld readings
 each at bookings 8 through 36. Thus **every nontrivial static change of these face gains
 is excluded by the exact ordinary records**, even allowing compensating
 changes on other faces. Quantitative bounds for noisy simultaneous gain

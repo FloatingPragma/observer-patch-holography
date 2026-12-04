@@ -9,6 +9,7 @@ from pathlib import Path
 
 from mpmath.ctx_iv import MPIntervalContext
 
+from tools.strict_json import loads
 from model.candidate_laws.interval_echo_published_records.spherical_dust.body import gravitational_mass
 from ...receipts import matches
 from ...row_26.four_routes import dust_light
@@ -156,7 +157,7 @@ def survey(calibration, held_returns):
 
 def experiment():
     raw = (dust_light.DUST / "exterior_reader.json").read_bytes()
-    source = json.loads(raw)
+    source = loads(raw.decode("utf-8"))
     masses = {name: gravitational_mass(sum(map(Q, counts)))
               for name, counts in source["ordinary_and_collar_counts"].items()}
     # The collar-blind action uses ordinary stock on the held preparation.
