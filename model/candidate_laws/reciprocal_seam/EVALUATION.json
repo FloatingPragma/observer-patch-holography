@@ -3366,9 +3366,17 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#L467",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467"
      ],
-     "status": "open",
-     "note": "On a prepared Level 202 face, three different spatial translation settings all give zero relative temporal phase advance under ordinary settled repair. A charged preparation gives distinguishable field histories. A remote field signal can arrive at vacant ports. Physical Klein–Gordon dispersion on a freely propagating matter excitation remains open.",
+     "status": "partial",
+     "note": "One neutral stock disperses on a periodic screen of twelve-port cells with all physical bonds open during flight. The complete spectrum has seven conical doublets and ten flat bands. The lowest doublet gives a massive longitudinal Klein–Gordon limit referenced to its valley, with mass set by the selected transverse phase and a uniform finite error bound. Archived mouth assignments and missing enrollments change the observed signal. The periodic wiring and continuous exposure are specified preparations. Three spatial settings still give zero free temporal advance under ordinary settled repair. A field pulse can reach a vacant receiver.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-spectrum.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/port-graph.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/port-transfer.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/camera-matter.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/matter-readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/matter-transport.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_30/routed-matter.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/FLUX_RELEASE.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/flux-release.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/flux_release.mjs",
@@ -3382,11 +3390,14 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_30/arrival-reader.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/reconstruction/results.json"
      ],
-     "show_evidence_on_scorecard": true,
      "demonstrated_measurement": {
-      "label": "Three neutral translation settings have zero relative free temporal phase on settled matter",
-      "kind": "mixed",
-      "source": "model/candidate_laws/reciprocal_seam/openwave/row_30/FLUX_RELEASE.md"
+      "label": "Signed neutral-matter frequencies about a conical crossing on a passive twelve-port screen",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-readings.json",
+      "observer": "Material-port observers on the periodic two-cell screen, compared to a stationary neutral at the valley.",
+      "instrument": "Two signed translation readers, a phase reference, a calibrated material clock and terminal stock-load detectors.",
+      "clock": "A common continuous exposure of the internal and gateway bond generators, held fixed during free flight.",
+      "outcomes": "At zero longitudinal offset and transverse offset two, the positive frequency lies between 0.000079967 and 0.000080131 in exchange units. The other branch gives a negative reading. Two localized packets arrive on average 8.978 strips to the left and 8.984 to the right after 1,024 clock alternations. Ordinary services give stationary loads."
      }
     },
     {

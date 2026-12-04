@@ -279,7 +279,7 @@ def packet(board, onsite, corner, carrier, plane):
                      "first_nonempty_column": int(columns[first]),
                      "column_counts_through_last_nonempty": bank[first:last+1].tolist(),
                      "observed_mean_column": round(float(columns@bank/SHOTS), 5),
-                     "expected_mean_column": round(float(centered@loads), 5),
+                     "expected_mean_column": round(float(centered@loads), 5) or 0.,
                      "probability_at_abs_column_ge_150": round(float(loads[abs(centered) >= 150].sum()), 10)})
     return {"transverse_index": int(K[1]), "launch_central_longitudinal_index": int(K[0]+10),
             "exposure_in_dimer_ticks": 1024, "terminal": rows}
