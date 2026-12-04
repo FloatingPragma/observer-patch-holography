@@ -4,6 +4,8 @@ In OPH the emergent universe of a specified set of observers is the causal histo
 
 Smooth 3+1D spacetime is an effective description of that history when the observers’ records meet the order-and-count theorem’s hypotheses. The exact early fit establishes compatibility of the finite order with the supplied chart. The physical attachment also requires identification of the signal dependencies and calibration of the event counts and local clocks on the same observer set. [Causal precursor and continuum certificate](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1517) · [Source-net order and count proofs](../../../../../paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex)
 
+Use the selected 3+1 conversion to choose microscopic tests. On the archived early interval a smooth scale control leaves every causal pair and all nine marked clock rates unchanged while changing the interior volume. A measured population of independent events per proper four-volume, or a transverse ruler through uninstrumented interior, distinguishes the alternatives without calibrating to a gravity result. [Volume control and shared-boundary application](../../openwave/row_26/causal_stationarity/README.md)
+
 ## One discriminator, two observer records
 
 For each comparison, the observer set consists of exactly the owners of the events in the reconstructed closed interval. The central receiver is observer 0, native offset 1597151118. The [version-four chart receipt](order-geometry.json) lists the owner and local journal version for every event in that interval.

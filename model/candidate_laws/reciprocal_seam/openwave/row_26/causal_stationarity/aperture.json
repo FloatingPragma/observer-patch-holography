@@ -1,0 +1,777 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "runManifestSha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "cameraSha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "evidenceSourceSha256": "f5cd3788c7af990062f0a3d561dca975961912c5ba991a2efcff78ef6584f3b6",
+  "bothBirthsMatchedHeraldProbability": "1/4 in each incoming word",
+  "recordedCompletionsPerWord": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "physicalCalibration": "none for area, volume or elapsed proper time",
+  "recordEquilibrium": {
+    "capacityMatchedWords": 2.772588722239781,
+    "edgeTermGivenAnyWord": 1.3862943611198906,
+    "entropyDeficitAtThreeQuartersAgreement": 0.1308120359411371,
+    "entropyIncreaseSlopeForWeakerAgreementAtThreeQuarters": 1.0986122886681096
+  },
+  "twoLaunchControls": [
+    {
+      "launch": [
+        1597173468,
+        1597173462
+      ],
+      "receive": [
+        1597173422,
+        1597173410
+      ],
+      "current": -1,
+      "records": [
+        {
+          "step": 0,
+          "stroke": "-1",
+          "sham": "-1",
+          "contrast": "0"
+        },
+        {
+          "step": 1,
+          "stroke": "-14/9",
+          "sham": "-5/3",
+          "contrast": "1/9"
+        },
+        {
+          "step": 2,
+          "stroke": "-62/27",
+          "sham": "-23/9",
+          "contrast": "7/27"
+        }
+      ]
+    },
+    {
+      "launch": [
+        1597173422,
+        1597173410
+      ],
+      "receive": [
+        1597173468,
+        1597173462
+      ],
+      "current": 4,
+      "records": [
+        {
+          "step": 0,
+          "stroke": "2",
+          "sham": "2",
+          "contrast": "0"
+        },
+        {
+          "step": 1,
+          "stroke": "8/9",
+          "sham": "4/3",
+          "contrast": "-4/9"
+        },
+        {
+          "step": 2,
+          "stroke": "-16/27",
+          "sham": "4/9",
+          "contrast": "-28/27"
+        }
+      ]
+    }
+  ],
+  "orientationNormalization": "same physical seam reads, opposite signed face circulation under reversed chart",
+  "matchingReads": [
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            -2,
+            2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 0,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "weight": "1/16 given input word",
+      "localCopies": [
+        {
+          "owners": [
+            1597173462,
+            1597173463
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "owners": [
+            1597173417,
+            1597173422
+          ],
+          "bothSignedCollarRecords": [
+            2,
+            -2
+          ],
+          "coin": 1,
+          "bothElectricRecords": [
+            "2",
+            "-2"
+          ]
+        }
+      ]
+    }
+  ]
+}

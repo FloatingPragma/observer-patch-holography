@@ -1,0 +1,68 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "causal_deposit_sha256": "6ebe7c0ba2715009ee041707c3d76c411e70e4b13c8bfe3169a72323e6e99339",
+  "order_placement_sha256": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+  "endpoint_records": [
+    [
+      1597151118,
+      0
+    ],
+    [
+      1597151118,
+      4
+    ]
+  ],
+  "midpoint_chart_time": 200,
+  "station_lines_with_equal_local_clock_rates": 9,
+  "pair_relations_preserved_by_conformal_map": 171,
+  "distinct_station_abscissas_over_R": [
+    "-41/100",
+    "-7/20",
+    "-19/100",
+    "0",
+    "3/8",
+    "3/4"
+  ],
+  "conformal_profile": "Omega(u)=1+P(u)/(4 P(-1)), P(u)=product_i (u-u_i)^2",
+  "common_coordinate_diamond": {
+    "midpoint_proper_volume": {
+      "ratio_exact": "60021865326004177045857563901097540796464262358886793/59704759038960486745514990421070055403982036075974720",
+      "percent_increase": 0.5311239709329734
+    },
+    "proper_four_volume": {
+      "ratio_exact": "6809822592891902068894235340248253440123170297518571181554467624103279535137/6799651648389307425654741010075637142922449769922306397207338347256189203200",
+      "percent_increase": 0.1495803760035843
+    },
+    "midpoint_boundary_proper_area": {
+      "ratio_exact": "190815970173528772963302859450617763/186934777416231421725512505767978352",
+      "percent_increase": 2.0762283032308306
+    }
+  },
+  "fixed_track_control": {
+    "from": 1597151118,
+    "to": 1597151106,
+    "flat_length": 85,
+    "same_marked_track_proper_length": {
+      "ratio_exact": "1047125163779609377/1047123578449428480",
+      "percent_increase": 0.00015139857544269446
+    }
+  },
+  "rim_track_control": {
+    "from": 1597151118,
+    "to_chart_point": [
+      -200,
+      0,
+      0
+    ],
+    "flat_length": 200,
+    "same_marked_track_proper_length": {
+      "ratio_exact": "4192848051014427527/4123336691225131380",
+      "percent_increase": 1.6858036341592768
+    }
+  },
+  "scope": "Two smooth completions of a finite recorded causal interval. Neither is selected here as the physical metric. No identification with the separate two-birth aperture."
+}
