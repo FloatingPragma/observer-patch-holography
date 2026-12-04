@@ -10,6 +10,37 @@ from model.experiments.joined_seam.replay import LOADS
 from model.candidate_laws.reciprocal_seam.openwave.row_26.causal_stationarity.guard_reference import camera
 
 
+def test_two_control_apertures_against_the_independent_native_book():
+    book = json.loads((camera.HERE.parent / "primary-reference.json").read_bytes())
+    report = camera.reproduce()
+    assert book["run_manifest_sha256"][report["run"]] == report["manifest_sha256"]
+    assert book["same_on_both_cuts"]
+    rows = report["source_rows"]
+    for label, births in (("ordinary", camera.ORIGINAL), ("held", camera.COFACIAL)):
+        control = book["readings"][label]
+        arm, = [a for a in report["apertures"] if a["births"] == births]
+        assert [tuple(sorted(edge)) for edge in control["observing_births"]] == list(births)
+        assert arm["two_birth_probability"] == control[
+            "positive_birth_likelihood_given_fixed_book_and_independent_loads"]
+        reversed_heads = [int(edge[0] != birth[0])
+                          for edge, birth in zip(control["observing_births"], births, strict=True)]
+        counts = control["weighted_accepted_independent_load_words"]
+        for (x, y), weight in zip(control["word_order"], counts, strict=True):
+            slot = 2 * (x ^ reversed_heads[0]) + (y ^ reversed_heads[1])
+            assert arm["unreported_guards_summed"]["weights"][slot] == weight
+        ranks = dict(zip(arm["schedule"], arm["service_ranks"], strict=True))
+        assert len(ranks) == len(control["dependency_receipts"])
+        for entry in control["dependency_receipts"]:
+            a, b = entry["endpoints"]
+            assert ranks[tuple(sorted((a, b)))] == entry["native_rank"]
+            word = rows[a]["words"][rows[a]["peers"].index(b)]
+            assert [word & 3, (word >> 2) & 3, word >> 4] == entry["preload_and_decision"]
+        for entry in control["certified_signed_electric_receipts"]:
+            a, b = entry["ordered_endpoints"]
+            flux = [rows[u]["flux"][rows[u]["peers"].index(v)] for u, v in ((a, b), (b, a))]
+            assert flux == entry["outward_charge_thirds"]
+
+
 def test_original_and_shared_owner_histories():
     saved = json.loads((camera.HERE / "camera.json").read_bytes())
     assert json.loads(json.dumps(camera.reproduce())) == saved

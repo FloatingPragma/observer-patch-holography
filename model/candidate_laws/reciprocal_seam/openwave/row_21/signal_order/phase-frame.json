@@ -1,0 +1,1257 @@
+{
+  "field_step": "1/3",
+  "source_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "calibration_rim": [
+    1557806997,
+    1557807030,
+    1557807036,
+    1557807025,
+    1557807002,
+    1557807005
+  ],
+  "integer_circulation_scale": "max(2^24, 2*N^2)",
+  "sharp_circuit_front": [
+    {
+      "face_offset": [
+        1,
+        0
+      ],
+      "first_update": 1,
+      "first_magnetic_contrast": "1"
+    },
+    {
+      "face_offset": [
+        2,
+        0
+      ],
+      "first_update": 2,
+      "first_magnetic_contrast": "1/9"
+    },
+    {
+      "face_offset": [
+        3,
+        0
+      ],
+      "first_update": 3,
+      "first_magnetic_contrast": "1/81"
+    },
+    {
+      "face_offset": [
+        4,
+        0
+      ],
+      "first_update": 4,
+      "first_magnetic_contrast": "1/729"
+    },
+    {
+      "face_offset": [
+        5,
+        0
+      ],
+      "first_update": 5,
+      "first_magnetic_contrast": "1/6561"
+    },
+    {
+      "face_offset": [
+        6,
+        0
+      ],
+      "first_update": 6,
+      "first_magnetic_contrast": "1/59049"
+    }
+  ],
+  "panels": [
+    {
+      "period": 64,
+      "frames": [
+        {
+          "right_left_rest_windings": [
+            4,
+            -1,
+            2
+          ],
+          "rapidity_limit": 0.69314718,
+          "frame_matrix": [
+            [
+              1.24647281,
+              -0.75093868
+            ],
+            [
+              -0.7450709,
+              1.25
+            ]
+          ],
+          "speed_fraction": 0.59605672,
+          "equal_time_spacing_ratio": 0.8,
+          "moving_origin_tick_rate": 0.79887076,
+          "held_station_m_n_and_update": [
+            4,
+            -2,
+            16
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.19327757,
+              -0.98114412
+            ],
+            [
+              0.42399152,
+              -0.90566616
+            ]
+          ],
+          "equal_lab_time_clock_product_real": 0.38268343,
+          "two_local_clock_product": [
+            0.3826798,
+            0.9238893
+          ],
+          "lorentz_matrix_error": 0.00608607,
+          "uniform_matrix_error_ceiling": 0.0161677,
+          "metric_defect": 0.00491082
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -4,
+            6
+          ],
+          "rapidity_limit": 0.40546511,
+          "frame_matrix": [
+            [
+              1.07464629,
+              -0.42142567
+            ],
+            [
+              -0.39918217,
+              1.08333333
+            ]
+          ],
+          "speed_fraction": 0.36847585,
+          "equal_time_spacing_ratio": 0.92307692,
+          "moving_origin_tick_rate": 0.91936111,
+          "held_station_m_n_and_update": [
+            4,
+            -2,
+            16
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.98352815,
+              -0.18075503
+            ],
+            [
+              -0.19327757,
+              0.98114412
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -0.38268343,
+          "two_local_clock_product": [
+            -0.3826835,
+            0.9238797
+          ],
+          "lorentz_matrix_error": 0.01964377,
+          "uniform_matrix_error_ceiling": 0.07284971,
+          "metric_defect": 0.02111704
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -1,
+            3
+          ],
+          "rapidity_limit": 1.09861229,
+          "frame_matrix": [
+            [
+              1.63290279,
+              -1.33709619
+            ],
+            [
+              -1.29507827,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": 0.77704696,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59391626,
+          "held_station_m_n_and_update": [
+            4,
+            -2,
+            16
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.98352815,
+              -0.18075503
+            ],
+            [
+              0.42399152,
+              -0.90566616
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -1.0000078,
+            -7.1e-06
+          ],
+          "lorentz_matrix_error": 0.05108491,
+          "uniform_matrix_error_ceiling": 0.11207648,
+          "metric_defect": 0.02739425
+        },
+        {
+          "right_left_rest_windings": [
+            1,
+            -9,
+            3
+          ],
+          "rapidity_limit": -1.09861229,
+          "frame_matrix": [
+            [
+              1.63290279,
+              1.33709619
+            ],
+            [
+              1.29507827,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": -0.77704696,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59391626,
+          "held_station_m_n_and_update": [
+            4,
+            -2,
+            16
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.94020996,
+              -0.3405954
+            ],
+            [
+              -0.82327253,
+              0.56764632
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -1.0000072,
+            -8.3e-06
+          ],
+          "lorentz_matrix_error": 0.05108491,
+          "uniform_matrix_error_ceiling": 0.11207648,
+          "metric_defect": 0.02739425
+        }
+      ],
+      "composition_error": 0.02455637,
+      "inverse_error": 0.1011626,
+      "held_probes_in_three_to_one_frame": [
+        {
+          "measured_windings": [
+            2,
+            1
+          ],
+          "frequency_in_measured_frame": 0.95107213,
+          "continuum_doppler_forecast": 0.88675135,
+          "fractional_null_residual": 0.1500993
+        },
+        {
+          "measured_windings": [
+            -2,
+            -1
+          ],
+          "frequency_in_measured_frame": 4.87610508,
+          "continuum_doppler_forecast": 4.88675135,
+          "fractional_null_residual": -0.00537982
+        },
+        {
+          "measured_windings": [
+            1,
+            2
+          ],
+          "frequency_in_measured_frame": 2.9135886,
+          "continuum_doppler_forecast": 2.88675135,
+          "fractional_null_residual": 0.00298398
+        },
+        {
+          "measured_windings": [
+            3,
+            -1
+          ],
+          "frequency_in_measured_frame": 1.4669261,
+          "continuum_doppler_forecast": 1.34258546,
+          "fractional_null_residual": 0.25543868
+        }
+      ],
+      "held_waveform": {
+        "update": 16,
+        "receiver_columns": [
+          0,
+          4,
+          -12,
+          -8,
+          -4,
+          8,
+          12
+        ],
+        "measured": [
+          0.3454655,
+          -0.4508582,
+          -0.0117729,
+          0.5600793,
+          0.9655441,
+          -0.586581,
+          -0.5773367
+        ],
+        "lorentz_forecast": [
+          0.7184601,
+          0.0103703,
+          -0.2177993,
+          0.1068171,
+          0.5388275,
+          -0.4045165,
+          -0.2067377
+        ],
+        "common_slice_forecast": [
+          -0.1449643,
+          0.5145907,
+          -0.2367919,
+          -0.0803049,
+          0.6123754,
+          0.4800146,
+          -0.151607
+        ],
+        "two_sample_local_readings": [
+          0.3454652,
+          -0.4508587,
+          -0.0117725,
+          0.5600793,
+          0.9655437,
+          -0.5865812,
+          -0.5773365
+        ],
+        "max_local_projection_difference": 4e-07,
+        "max_lorentz_error": 0.4612285,
+        "uniform_error_ceiling": 1.9916936,
+        "max_common_slice_error": 1.0665957,
+        "measured_phase_frame": {
+          "origin_column_at_read": 5.86085521,
+          "origin_elapsed_updates": 9.50266013,
+          "forecast": [
+            0.706674,
+            0.025828,
+            -0.1550847,
+            0.293922,
+            0.5689726,
+            -0.5663753,
+            -0.3371925
+          ],
+          "common_time_forecast": [
+            -0.1536653,
+            0.4134389,
+            -0.2401093,
+            -0.2268063,
+            0.5517322,
+            0.5510357,
+            -0.1259639
+          ],
+          "max_error": 0.4766862,
+          "uniform_error_ceiling": 2.3924404,
+          "max_common_time_error": 1.1376168
+        }
+      }
+    },
+    {
+      "period": 128,
+      "frames": [
+        {
+          "right_left_rest_windings": [
+            4,
+            -1,
+            2
+          ],
+          "rapidity_limit": 0.69314718,
+          "frame_matrix": [
+            [
+              1.24912068,
+              -0.75023437
+            ],
+            [
+              -0.74876951,
+              1.25
+            ]
+          ],
+          "speed_fraction": 0.59901561,
+          "equal_time_spacing_ratio": 0.8,
+          "moving_origin_tick_rate": 0.79971858,
+          "held_station_m_n_and_update": [
+            8,
+            -4,
+            32
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.18234717,
+              -0.98323421
+            ],
+            [
+              0.42383439,
+              -0.9057397
+            ]
+          ],
+          "equal_lab_time_clock_product_real": 0.38268343,
+          "two_local_clock_product": [
+            0.3826911,
+            0.9238791
+          ],
+          "lorentz_matrix_error": 0.00151861,
+          "uniform_matrix_error_ceiling": 0.00402242,
+          "metric_defect": 0.0012241
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -4,
+            6
+          ],
+          "rapidity_limit": 0.40546511,
+          "frame_matrix": [
+            [
+              1.08120408,
+              -0.41784256
+            ],
+            [
+              -0.41232803,
+              1.08333333
+            ]
+          ],
+          "speed_fraction": 0.38061049,
+          "equal_time_spacing_ratio": 0.92307692,
+          "moving_origin_tick_rate": 0.92216882,
+          "held_station_m_n_and_update": [
+            8,
+            -4,
+            32
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.99855235,
+              -0.05378859
+            ],
+            [
+              -0.18234717,
+              0.98323421
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -0.38268343,
+          "two_local_clock_product": [
+            -0.3826837,
+            0.9238797
+          ],
+          "lorentz_matrix_error": 0.00486201,
+          "uniform_matrix_error_ceiling": 0.01776446,
+          "metric_defect": 0.00519658
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -1,
+            3
+          ],
+          "rapidity_limit": 1.09861229,
+          "frame_matrix": [
+            [
+              1.65830879,
+              -1.3342713
+            ],
+            [
+              -1.32383573,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": 0.79430144,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59849518,
+          "held_station_m_n_and_update": [
+            8,
+            -4,
+            32
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.99855235,
+              -0.05378859
+            ],
+            [
+              0.42383439,
+              -0.9057397
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -1.0000028,
+            7.1e-06
+          ],
+          "lorentz_matrix_error": 0.01266664,
+          "uniform_matrix_error_ceiling": 0.02732994,
+          "metric_defect": 0.00675878
+        },
+        {
+          "right_left_rest_windings": [
+            1,
+            -9,
+            3
+          ],
+          "rapidity_limit": -1.09861229,
+          "frame_matrix": [
+            [
+              1.65830879,
+              1.3342713
+            ],
+            [
+              1.32383573,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": -0.79430144,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59849518,
+          "held_station_m_n_and_update": [
+            8,
+            -4,
+            32
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.94015086,
+              -0.34075852
+            ],
+            [
+              -0.74411741,
+              0.66804886
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -0.9999932,
+            -3.1e-06
+          ],
+          "lorentz_matrix_error": 0.01266664,
+          "uniform_matrix_error_ceiling": 0.02732994,
+          "metric_defect": 0.00675878
+        }
+      ],
+      "composition_error": 0.00608004,
+      "inverse_error": 0.02527497,
+      "held_probes_in_three_to_one_frame": [
+        {
+          "measured_windings": [
+            2,
+            1
+          ],
+          "frequency_in_measured_frame": 0.90258519,
+          "continuum_doppler_forecast": 0.88675135,
+          "fractional_null_residual": 0.04072962
+        },
+        {
+          "measured_windings": [
+            -2,
+            -1
+          ],
+          "frequency_in_measured_frame": 4.88407809,
+          "continuum_doppler_forecast": 4.88675135,
+          "fractional_null_residual": -0.00134099
+        },
+        {
+          "measured_windings": [
+            1,
+            2
+          ],
+          "frequency_in_measured_frame": 2.89333164,
+          "continuum_doppler_forecast": 2.88675135,
+          "fractional_null_residual": 0.00073487
+        },
+        {
+          "measured_windings": [
+            3,
+            -1
+          ],
+          "frequency_in_measured_frame": 1.3731692,
+          "continuum_doppler_forecast": 1.34258546,
+          "fractional_null_residual": 0.07117625
+        }
+      ],
+      "held_waveform": {
+        "update": 32,
+        "receiver_columns": [
+          0,
+          8,
+          -24,
+          -16,
+          -8,
+          16,
+          24
+        ],
+        "measured": [
+          0.6041131,
+          0.0879591,
+          -0.0932775,
+          0.376828,
+          0.5205916,
+          -0.5790133,
+          -0.4536008
+        ],
+        "lorentz_forecast": [
+          0.6573435,
+          -0.0283444,
+          -0.1709644,
+          0.1026981,
+          0.5545399,
+          -0.3958283,
+          -0.2249882
+        ],
+        "common_slice_forecast": [
+          -0.1525712,
+          0.5220255,
+          -0.2417135,
+          -0.0833963,
+          0.6240393,
+          0.4867222,
+          -0.1591023
+        ],
+        "two_sample_local_readings": [
+          0.6041097,
+          0.0879589,
+          -0.0932774,
+          0.3768291,
+          0.5205917,
+          -0.5790144,
+          -0.4536003
+        ],
+        "max_local_projection_difference": 3.5e-06,
+        "max_lorentz_error": 0.2741299,
+        "uniform_error_ceiling": 0.4979234,
+        "max_common_slice_error": 1.0657355,
+        "measured_phase_frame": {
+          "origin_column_at_read": 11.98199322,
+          "origin_elapsed_updates": 19.15184576,
+          "forecast": [
+            0.6666413,
+            -0.022391,
+            -0.1481582,
+            0.1420172,
+            0.558976,
+            -0.4383172,
+            -0.2564975
+          ],
+          "common_time_forecast": [
+            -0.1539072,
+            0.4987067,
+            -0.2430284,
+            -0.1210721,
+            0.6114475,
+            0.50801,
+            -0.1521578
+          ],
+          "max_error": 0.2348109,
+          "uniform_error_ceiling": 0.5979892,
+          "max_common_time_error": 1.0870233
+        }
+      }
+    },
+    {
+      "period": 256,
+      "frames": [
+        {
+          "right_left_rest_windings": [
+            4,
+            -1,
+            2
+          ],
+          "rapidity_limit": 0.69314718,
+          "frame_matrix": [
+            [
+              1.24978033,
+              -0.75005857
+            ],
+            [
+              -0.74969249,
+              1.25
+            ]
+          ],
+          "speed_fraction": 0.59975399,
+          "equal_time_spacing_ratio": 0.8,
+          "moving_origin_tick_rate": 0.7999297,
+          "held_station_m_n_and_update": [
+            16,
+            -8,
+            64
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.17961588,
+              -0.98373682
+            ],
+            [
+              0.42379511,
+              -0.90575808
+            ]
+          ],
+          "equal_lab_time_clock_product_real": 0.38268343,
+          "two_local_clock_product": [
+            0.3826721,
+            0.9239986
+          ],
+          "lorentz_matrix_error": 0.00037947,
+          "uniform_matrix_error_ceiling": 0.0010044,
+          "metric_defect": 0.0003058
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -4,
+            6
+          ],
+          "rapidity_limit": 0.40546511,
+          "frame_matrix": [
+            [
+              1.08280371,
+              -0.41695978
+            ],
+            [
+              -0.41558411,
+              1.08333333
+            ]
+          ],
+          "speed_fraction": 0.38361611,
+          "equal_time_spacing_ratio": 0.92307692,
+          "moving_origin_tick_rate": 0.92285122,
+          "held_station_m_n_and_update": [
+            16,
+            -8,
+            64
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.9997557,
+              -0.02210277
+            ],
+            [
+              -0.17961588,
+              0.98373682
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -0.38268343,
+          "two_local_clock_product": [
+            -0.3826822,
+            0.923878
+          ],
+          "lorentz_matrix_error": 0.00121237,
+          "uniform_matrix_error_ceiling": 0.00441398,
+          "metric_defect": 0.00129392
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -1,
+            3
+          ],
+          "rapidity_limit": 1.09861229,
+          "frame_matrix": [
+            [
+              1.66458253,
+              -1.33356765
+            ],
+            [
+              -1.33096322,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": 0.79857793,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59962483,
+          "held_station_m_n_and_update": [
+            16,
+            -8,
+            64
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.9997557,
+              -0.02210277
+            ],
+            [
+              0.42379511,
+              -0.90575808
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -1.0001037,
+            -5.54e-05
+          ],
+          "lorentz_matrix_error": 0.00315992,
+          "uniform_matrix_error_ceiling": 0.00679073,
+          "metric_defect": 0.00168398
+        },
+        {
+          "right_left_rest_windings": [
+            1,
+            -9,
+            3
+          ],
+          "rapidity_limit": -1.09861229,
+          "frame_matrix": [
+            [
+              1.66458253,
+              1.33356765
+            ],
+            [
+              1.33096322,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": -0.79857793,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59962483,
+          "held_station_m_n_and_update": [
+            16,
+            -8,
+            64
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.94013608,
+              -0.34079929
+            ],
+            [
+              -0.72256305,
+              0.69130502
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -1.0000618,
+            -9.74e-05
+          ],
+          "lorentz_matrix_error": 0.00315992,
+          "uniform_matrix_error_ceiling": 0.00679073,
+          "metric_defect": 0.00168398
+        }
+      ],
+      "composition_error": 0.00151621,
+      "inverse_error": 0.00631707,
+      "held_probes_in_three_to_one_frame": [
+        {
+          "measured_windings": [
+            2,
+            1
+          ],
+          "frequency_in_measured_frame": 0.89069438,
+          "continuum_doppler_forecast": 0.88675135,
+          "fractional_null_residual": 0.01039657
+        },
+        {
+          "measured_windings": [
+            -2,
+            -1
+          ],
+          "frequency_in_measured_frame": 4.8860823,
+          "continuum_doppler_forecast": 4.88675135,
+          "fractional_null_residual": -0.000335
+        },
+        {
+          "measured_windings": [
+            1,
+            2
+          ],
+          "frequency_in_measured_frame": 2.88838834,
+          "continuum_doppler_forecast": 2.88675135,
+          "fractional_null_residual": 0.00018298
+        },
+        {
+          "measured_windings": [
+            3,
+            -1
+          ],
+          "frequency_in_measured_frame": 1.35019994,
+          "continuum_doppler_forecast": 1.34258546,
+          "fractional_null_residual": 0.01829544
+        }
+      ],
+      "held_waveform": {
+        "update": 64,
+        "receiver_columns": [
+          0,
+          16,
+          -48,
+          -32,
+          -16,
+          32,
+          48
+        ],
+        "measured": [
+          0.6500765,
+          -0.0086639,
+          -0.1234256,
+          0.1593247,
+          0.5374764,
+          -0.4552369,
+          -0.2715706
+        ],
+        "lorentz_forecast": [
+          0.6402908,
+          -0.0374919,
+          -0.159502,
+          0.1029579,
+          0.5562582,
+          -0.3936328,
+          -0.2296026
+        ],
+        "common_slice_forecast": [
+          -0.1546932,
+          0.5235591,
+          -0.2428791,
+          -0.0842277,
+          0.6267278,
+          0.488083,
+          -0.1611805
+        ],
+        "two_sample_local_readings": [
+          0.6500748,
+          -0.0086685,
+          -0.1234201,
+          0.1593251,
+          0.5374753,
+          -0.455238,
+          -0.2715689
+        ],
+        "max_local_projection_difference": 5.5e-06,
+        "max_lorentz_error": 0.0616041,
+        "uniform_error_ceiling": 0.1244809,
+        "max_common_slice_error": 0.9433199,
+        "measured_phase_frame": {
+          "origin_column_at_read": 24.09300786,
+          "origin_elapsed_updates": 38.37598914,
+          "forecast": [
+            0.6433693,
+            -0.0359378,
+            -0.1534766,
+            0.112079,
+            0.5572926,
+            -0.4043215,
+            -0.2373817
+          ],
+          "common_time_forecast": [
+            -0.154969,
+            0.5178638,
+            -0.2432261,
+            -0.0936882,
+            0.6237575,
+            0.4936175,
+            -0.1594222
+          ],
+          "max_error": 0.0509154,
+          "uniform_error_ceiling": 0.1494875,
+          "max_common_time_error": 0.9488544
+        }
+      }
+    },
+    {
+      "period": 512,
+      "frames": [
+        {
+          "right_left_rest_windings": [
+            4,
+            -1,
+            2
+          ],
+          "rapidity_limit": 0.69314718,
+          "frame_matrix": [
+            [
+              1.24994509,
+              -0.75001464
+            ],
+            [
+              -0.74992313,
+              1.25
+            ]
+          ],
+          "speed_fraction": 0.5999385,
+          "equal_time_spacing_ratio": 0.8,
+          "moving_origin_tick_rate": 0.79998243,
+          "held_station_m_n_and_update": [
+            32,
+            -16,
+            128
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.17893315,
+              -0.98386123
+            ],
+            [
+              0.42378529,
+              -0.90576268
+            ]
+          ],
+          "equal_lab_time_clock_product_real": 0.38268343,
+          "two_local_clock_product": [
+            0.3824731,
+            0.9239313
+          ],
+          "lorentz_matrix_error": 9.486e-05,
+          "uniform_matrix_error_ceiling": 0.00025103,
+          "metric_defect": 7.644e-05
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -4,
+            6
+          ],
+          "rapidity_limit": 0.40546511,
+          "frame_matrix": [
+            [
+              1.0832011,
+              -0.41673989
+            ],
+            [
+              -0.41639616,
+              1.08333333
+            ]
+          ],
+          "speed_fraction": 0.38436569,
+          "equal_time_spacing_ratio": 0.92307692,
+          "moving_origin_tick_rate": 0.92302058,
+          "held_station_m_n_and_update": [
+            32,
+            -16,
+            128
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.99989925,
+              -0.01419445
+            ],
+            [
+              -0.17893315,
+              0.98386123
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -0.38268343,
+          "two_local_clock_product": [
+            -0.3826819,
+            0.9238824
+          ],
+          "lorentz_matrix_error": 0.00030289,
+          "uniform_matrix_error_ceiling": 0.00110181,
+          "metric_defect": 0.00032315
+        },
+        {
+          "right_left_rest_windings": [
+            9,
+            -1,
+            3
+          ],
+          "rapidity_limit": 1.09861229,
+          "frame_matrix": [
+            [
+              1.66614597,
+              -1.3333919
+            ],
+            [
+              -1.33274108,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": 0.79964465,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59990627,
+          "held_station_m_n_and_update": [
+            32,
+            -16,
+            128
+          ],
+          "held_right_left_quadratures": [
+            [
+              -0.99989925,
+              -0.01419445
+            ],
+            [
+              0.42378529,
+              -0.90576268
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -0.9999694,
+            -0.0002117
+          ],
+          "lorentz_matrix_error": 0.00078955,
+          "uniform_matrix_error_ceiling": 0.0016951,
+          "metric_defect": 0.00042064
+        },
+        {
+          "right_left_rest_windings": [
+            1,
+            -9,
+            3
+          ],
+          "rapidity_limit": -1.09861229,
+          "frame_matrix": [
+            [
+              1.66614597,
+              1.3333919
+            ],
+            [
+              1.33274108,
+              1.66666667
+            ]
+          ],
+          "speed_fraction": -0.79964465,
+          "equal_time_spacing_ratio": 0.6,
+          "moving_origin_tick_rate": 0.59990627,
+          "held_station_m_n_and_update": [
+            32,
+            -16,
+            128
+          ],
+          "held_right_left_quadratures": [
+            [
+              0.94013238,
+              -0.34080948
+            ],
+            [
+              -0.71707253,
+              0.69699855
+            ]
+          ],
+          "equal_lab_time_clock_product_real": -1.0,
+          "two_local_clock_product": [
+            -1.0002099,
+            4.66e-05
+          ],
+          "lorentz_matrix_error": 0.00078955,
+          "uniform_matrix_error_ceiling": 0.0016951,
+          "metric_defect": 0.00042064
+        }
+      ],
+      "composition_error": 0.00037881,
+      "inverse_error": 0.00157915,
+      "held_probes_in_three_to_one_frame": [
+        {
+          "measured_windings": [
+            2,
+            1
+          ],
+          "frequency_in_measured_frame": 0.88773614,
+          "continuum_doppler_forecast": 0.88675135,
+          "fractional_null_residual": 0.00261276
+        },
+        {
+          "measured_windings": [
+            -2,
+            -1
+          ],
+          "frequency_in_measured_frame": 4.88658404,
+          "continuum_doppler_forecast": 4.88675135,
+          "fractional_null_residual": -8.374e-05
+        },
+        {
+          "measured_windings": [
+            1,
+            2
+          ],
+          "frequency_in_measured_frame": 2.88716009,
+          "continuum_doppler_forecast": 2.88675135,
+          "fractional_null_residual": 4.57e-05
+        },
+        {
+          "measured_windings": [
+            3,
+            -1
+          ],
+          "frequency_in_measured_frame": 1.34448711,
+          "continuum_doppler_forecast": 1.34258546,
+          "fractional_null_residual": 0.00460594
+        }
+      ],
+      "held_waveform": {
+        "update": 128,
+        "receiver_columns": [
+          0,
+          32,
+          -96,
+          -64,
+          -32,
+          64,
+          96
+        ],
+        "measured": [
+          0.6398255,
+          -0.0329821,
+          -0.1467787,
+          0.1160579,
+          0.5515922,
+          -0.4091366,
+          -0.2400818
+        ],
+        "lorentz_forecast": [
+          0.6359267,
+          -0.039744,
+          -0.1566731,
+          0.103091,
+          0.5565342,
+          -0.3930825,
+          -0.2307591
+        ],
+        "common_slice_forecast": [
+          -0.1552372,
+          0.5239225,
+          -0.2431666,
+          -0.0844391,
+          0.6273858,
+          0.4884037,
+          -0.1617125
+        ],
+        "two_sample_local_readings": [
+          0.6398479,
+          -0.0329634,
+          -0.1467985,
+          0.1160469,
+          0.5516104,
+          -0.4091298,
+          -0.2400898
+        ],
+        "max_local_projection_difference": 2.23e-05,
+        "max_lorentz_error": 0.0160541,
+        "uniform_error_ceiling": 0.0311203,
+        "max_common_slice_error": 0.8975403,
+        "measured_phase_frame": {
+          "origin_column_at_read": 48.25038092,
+          "origin_elapsed_updates": 76.78800291,
+          "forecast": [
+            0.6367428,
+            -0.0393523,
+            -0.1551496,
+            0.1053239,
+            0.5567902,
+            -0.3957579,
+            -0.2326973
+          ],
+          "common_time_forecast": [
+            -0.1553024,
+            0.5225072,
+            -0.2432543,
+            -0.0868065,
+            0.6266546,
+            0.4898004,
+            -0.1612718
+          ],
+          "max_error": 0.0133787,
+          "uniform_error_ceiling": 0.0373713,
+          "max_common_time_error": 0.8989371
+        }
+      }
+    }
+  ]
+}

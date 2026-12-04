@@ -1,0 +1,299 @@
+{
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "preparation": "one electrically neutral upper on vacant physical ports",
+  "aperture_owners": 64,
+  "physical_ports": 768,
+  "enrolled_gateways": 70,
+  "issued_per_bank": 1048576,
+  "registered_marginals": 38,
+  "owner_weight_exponent": "-2*mu*r+t*sinh(mu)",
+  "first_radius_with_at_most_one_percent_chance_of_any_click": [
+    {
+      "exposure": 0.25,
+      "radius": 4
+    },
+    {
+      "exposure": 1,
+      "radius": 5
+    },
+    {
+      "exposure": 2,
+      "radius": 7
+    },
+    {
+      "exposure": 4,
+      "radius": 9
+    },
+    {
+      "exposure": 8,
+      "radius": 12
+    },
+    {
+      "exposure": 16,
+      "radius": 18
+    }
+  ],
+  "full_aperture_releases": [
+    {
+      "source": 1597151117,
+      "source_port": 1,
+      "reachable_owners": 63,
+      "maximum_enrolled_distance": 10,
+      "shell_banks": [
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 1,
+          "arrived": 231909,
+          "computed_probability_1e12": 221023941889,
+          "analytic_ceiling_1e12": 405812119524
+        },
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 2,
+          "arrived": 7,
+          "computed_probability_1e12": 6292690,
+          "analytic_ceiling_1e12": 12515781270
+        },
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 3,
+          "arrived": 0,
+          "computed_probability_1e12": 15,
+          "analytic_ceiling_1e12": 129574754
+        },
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 0,
+          "analytic_ceiling_1e12": 2098
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 1,
+          "arrived": 718759,
+          "computed_probability_1e12": 684922989029,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 2,
+          "arrived": 360,
+          "computed_probability_1e12": 357767545,
+          "analytic_ceiling_1e12": 164683476353
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 3,
+          "arrived": 0,
+          "computed_probability_1e12": 15041,
+          "analytic_ceiling_1e12": 7301840826
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 0,
+          "analytic_ceiling_1e12": 1992028
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 1,
+          "arrived": 877661,
+          "computed_probability_1e12": 836895028884,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 2,
+          "arrived": 12739,
+          "computed_probability_1e12": 12123920744,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 3,
+          "arrived": 8,
+          "computed_probability_1e12": 10221013,
+          "analytic_ceiling_1e12": 271876884488
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 0,
+          "analytic_ceiling_1e12": 1499174015
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 1,
+          "arrived": 564776,
+          "computed_probability_1e12": 538359794939,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 2,
+          "arrived": 18845,
+          "computed_probability_1e12": 17907825102,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 3,
+          "arrived": 1331,
+          "computed_probability_1e12": 1345453620,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 2991,
+          "analytic_ceiling_1e12": 393973431146
+        }
+      ]
+    },
+    {
+      "source": 1597151114,
+      "source_port": 2,
+      "reachable_owners": 63,
+      "maximum_enrolled_distance": 11,
+      "shell_banks": [
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 1,
+          "arrived": 231478,
+          "computed_probability_1e12": 221004376473,
+          "analytic_ceiling_1e12": 405812119524
+        },
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 2,
+          "arrived": 1,
+          "computed_probability_1e12": 3219328,
+          "analytic_ceiling_1e12": 12515781270
+        },
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 3,
+          "arrived": 0,
+          "computed_probability_1e12": 4,
+          "analytic_ceiling_1e12": 129574754
+        },
+        {
+          "exposure": 1,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 0,
+          "analytic_ceiling_1e12": 2098
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 1,
+          "arrived": 718570,
+          "computed_probability_1e12": 685005085392,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 2,
+          "arrived": 199,
+          "computed_probability_1e12": 182872510,
+          "analytic_ceiling_1e12": 164683476353
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 3,
+          "arrived": 0,
+          "computed_probability_1e12": 3927,
+          "analytic_ceiling_1e12": 7301840826
+        },
+        {
+          "exposure": 2,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 0,
+          "analytic_ceiling_1e12": 1992028
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 1,
+          "arrived": 870792,
+          "computed_probability_1e12": 830752020841,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 2,
+          "arrived": 6485,
+          "computed_probability_1e12": 6240988177,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 3,
+          "arrived": 0,
+          "computed_probability_1e12": 2686935,
+          "analytic_ceiling_1e12": 271876884488
+        },
+        {
+          "exposure": 4,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 0,
+          "analytic_ceiling_1e12": 1499174015
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 1,
+          "arrived": 555849,
+          "computed_probability_1e12": 530319124418,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 2,
+          "arrived": 9540,
+          "computed_probability_1e12": 9077832714,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 3,
+          "arrived": 369,
+          "computed_probability_1e12": 360521864,
+          "analytic_ceiling_1e12": 1000000000000
+        },
+        {
+          "exposure": 8,
+          "minimum_owner_distance": 5,
+          "arrived": 0,
+          "computed_probability_1e12": 1018,
+          "analytic_ceiling_1e12": 393973431146
+        }
+      ]
+    }
+  ],
+  "interface_current_banks": [
+    {
+      "receiver_to_source_amplitude_imaginary_sign": -1,
+      "receiver_clicks_at_0_pi_over_6_pi_over_2": [
+        524381,
+        262589,
+        0
+      ]
+    },
+    {
+      "receiver_to_source_amplitude_imaginary_sign": 1,
+      "receiver_clicks_at_0_pi_over_6_pi_over_2": [
+        524609,
+        786185,
+        1048576
+      ]
+    }
+  ]
+}

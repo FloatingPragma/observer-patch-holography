@@ -17,13 +17,13 @@ DURATIONS = (2, 4, 8)
 SHELL_FRACTION = 1 / 32
 
 
-def inventory(home, neighbors):
-    """Only an enrolled distance ball is needed for the literal STOP-round replay."""
+def inventory(home, neighbors, *, stop=STOP):
+    """Only an enrolled distance ball is needed for the bounded relay replay."""
     depth = {home: 0}
     queue = deque([home])
     while queue:
         source = queue.popleft()
-        if depth[source] == STOP:
+        if depth[source] == stop:
             continue
         for peer in neighbors(source).values():
             if peer not in depth:
@@ -56,15 +56,15 @@ def assigned_flight_times(home, owners, horizon):
     return flight
 
 
-def relay(home, depths, row, neighbors, flight):
+def relay(home, depths, row, neighbors, flight, *, stop=STOP):
     acquired = {owner: {owner: (0, 3, int(row(owner)[1][0]))} for owner in depths}
     fresh = {owner: [owner] for owner in depths}
     parents = {}
     longest = 0.0
-    for version in range(1, STOP+1):
+    for version in range(1, stop+1):
         updated = {}
         for target, depth in depths.items():
-            if depth + version > STOP:
+            if depth + version > stop:
                 continue
             newly_read = []
             suppliers = []
@@ -88,7 +88,7 @@ def relay(home, depths, row, neighbors, flight):
 
     # Only recorded productive comparisons in the central tip's past
     # may forward a conditional challenge or acknowledgment.
-    tip = (home, STOP)
+    tip = (home, stop)
     past = {tip}
     pending = [tip]
     successors = defaultdict(list)

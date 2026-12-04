@@ -1,0 +1,208 @@
+{
+  "run": "level1",
+  "release": "20261203-electric-seams-v1",
+  "public_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "local_complete_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "owner_count": 80,
+  "port_count": 960,
+  "owners_by_internal_edges_between_their_three_physical_mouths": {
+    "0": 56,
+    "1": 24
+  },
+  "rebooked_congruent_mouth_control_counts": [
+    [
+      40.57,
+      0
+    ],
+    [
+      40.62,
+      80
+    ],
+    [
+      41.53,
+      160
+    ],
+    [
+      42.37,
+      320
+    ],
+    [
+      46.25,
+      720
+    ],
+    [
+      50.71,
+      831
+    ],
+    [
+      51.27,
+      840
+    ],
+    [
+      52.43,
+      960
+    ]
+  ],
+  "records": [
+    {
+      "wiring": "archived_enrollment",
+      "active_gateway_count": 105,
+      "owners_by_active_degree": {
+        "1": 3,
+        "2": 24,
+        "3": 53
+      },
+      "states_below_exchange_energy": [
+        [
+          40.57,
+          44
+        ],
+        [
+          40.62,
+          80
+        ],
+        [
+          41.53,
+          165
+        ],
+        [
+          42.37,
+          303
+        ],
+        [
+          46.25,
+          750
+        ],
+        [
+          50.71,
+          839
+        ],
+        [
+          51.27,
+          855
+        ],
+        [
+          52.43,
+          960
+        ]
+      ],
+      "held_loads": [
+        {
+          "source_owner_port": [
+            0,
+            1
+          ],
+          "target_owner_and_entry_port": [
+            3,
+            2
+          ],
+          "elapsed_exchange_exposure": 2.0,
+          "cayley_steps": 256,
+          "issued": 524288,
+          "arrived": 358054,
+          "scalar_forecast_probability": 0.681742,
+          "direct_port_probability": 0.681973,
+          "forecast_error_upper": 0.006978353,
+          "simultaneous_99_sampling_radius": 0.002524865
+        },
+        {
+          "source_owner_port": [
+            2,
+            3
+          ],
+          "target_owner_and_entry_port": [
+            3,
+            0
+          ],
+          "elapsed_exchange_exposure": 2.0,
+          "cayley_steps": 256,
+          "issued": 524288,
+          "arrived": 0,
+          "scalar_forecast_probability": 7.02554e-25,
+          "direct_port_probability": 7.03297e-25,
+          "forecast_error_upper": 0.006978353,
+          "simultaneous_99_sampling_radius": 0.002524865
+        }
+      ]
+    },
+    {
+      "wiring": "rebook_all_geometric_gateways",
+      "active_gateway_count": 120,
+      "owners_by_active_degree": {
+        "3": 80
+      },
+      "states_below_exchange_energy": [
+        [
+          40.57,
+          24
+        ],
+        [
+          40.62,
+          80
+        ],
+        [
+          41.53,
+          160
+        ],
+        [
+          42.37,
+          296
+        ],
+        [
+          46.25,
+          720
+        ],
+        [
+          50.71,
+          818
+        ],
+        [
+          51.27,
+          840
+        ],
+        [
+          52.43,
+          960
+        ]
+      ],
+      "held_loads": [
+        {
+          "source_owner_port": [
+            0,
+            1
+          ],
+          "target_owner_and_entry_port": [
+            3,
+            2
+          ],
+          "elapsed_exchange_exposure": 2.0,
+          "cayley_steps": 256,
+          "issued": 524288,
+          "arrived": 356679,
+          "scalar_forecast_probability": 0.681299,
+          "direct_port_probability": 0.681529,
+          "forecast_error_upper": 0.006978353,
+          "simultaneous_99_sampling_radius": 0.002524865
+        },
+        {
+          "source_owner_port": [
+            2,
+            3
+          ],
+          "target_owner_and_entry_port": [
+            3,
+            0
+          ],
+          "elapsed_exchange_exposure": 2.0,
+          "cayley_steps": 256,
+          "issued": 524288,
+          "arrived": 357687,
+          "scalar_forecast_probability": 0.681297,
+          "direct_port_probability": 0.681527,
+          "forecast_error_upper": 0.006978353,
+          "simultaneous_99_sampling_radius": 0.002524865
+        }
+      ]
+    }
+  ]
+}

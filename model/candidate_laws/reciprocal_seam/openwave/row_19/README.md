@@ -1,6 +1,10 @@
 # Weighing a correlation on Reciprocal Seam
 
+On the original cut, the collective signed sum has eight exterior completions at zero and four at either extreme. Retaining both signs separately changes that count to four per pair. This identifies exactly how a choice of compared records changes the entropy split. The independent mechanical stress of the same overlap still needs to be identified. [Joined causal and boundary test](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
 **OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
+
+A [native guard comparison](NATIVE_GUARD_CORRELATION.md) produces a joint correlation from independent ordinary loads conditioned on both real births. Its signed collar covariance is −1/3 and the guard–flux covariance is −1/4, in their respective record units. Observer 0 receives all five inputs needed for this comparison on both mounted cuts. These are record and electric proxies, not calibrated resting stress.
 
 The [late-receiver comparison](LATE_COLLAR_READOUT.md) distinguishes two things the dark-matter paper needs. A late observer can confirm the joint comparison on archived Level 202 routes with tagged copies. To infer the additional pull, the same signed reading must be identified with physically normalized overlap stress. The paper completes that second step on a separate declared clock-pair material.
 

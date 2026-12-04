@@ -1,5 +1,11 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+A released comparison source changes 84 of 91 raw readings, including the same seam at the same appointment as the probe. Subtracting the background preserves the complete tagged pulse. The all-step result holds for a moving background on the booked field schedule. [Crossing control and proof](../row_26/neutral_field_source/README.md#release-the-source-directly-into-the-signal-path)
+
+The sender and far station now timestamp the same two signed marks on local two-frequency hands. The return, two directional seam records and the ratio of received to emitted intervals give no resolved neutral-source shift on the fixed circuit. A deliberate wait and opposite launch side are resolved. Bulk null-path, proper-clock and angle attachment remain open. [Source, clocks and proof](../row_26/neutral_field_source/README.md)
+
+Two named observers on the same four birth stations now share an exact 3+1D order placement. Two equally consistent bulk drawings give their inside baseline lengths as 96 and 96.96 chart units. The independently calibrated booked return resolves a wait but has identical native route receipts for all three signed-source bins. [Joined causal and boundary test](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
 On the separate radius-3,000 two-birth chart, the ordinary port-zero calibration measures an identified material tag’s booked return, including an added hold at the reflector. None of the ten owners had a native hand, and both neighbouring archive hands timed different events. The tagged signal is material and the exposure is commissioned. [Calibrated and held return records](../row_26/held_ruler/README.md)
 
 On the current Level 202 three-face field chart, the two original booked hands belong to other routes. The signed work receiver and both birth owners have no booked hands in the archive. [Endpoint audit and field controls](FIELD_CLOCK_ENDPOINTS.md)

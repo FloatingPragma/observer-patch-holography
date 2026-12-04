@@ -1,5 +1,7 @@
 # Which shared records can set the volume of a Level 202 region?
 
+On the two original inside owners we now have the causal interval, a repair-selected reference and a nonzero first-order information trade on the same birth stations. The interior sum and its exterior completions exchange one bit per unit increase in agreement at the reference. The area calibration has an independent, falsifiable one-bit target. [Shared birth diamond](SHARED_BIRTH_DIAMOND.md)
+
 The same observed causal history can guide the experiment. It specifies the named observers, events and accessible causal region. On the published smooth-spacetime branch the order supplies the local light-cone structure and an independently calibrated event density sets the volume scale. The area and entropy must then be read on the same surveyed region. No additional dynamical gravity derivation is needed for that test. [OPH order-and-count certificate](../../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1585) · [Fixed-volume stationarity proof](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L39) · [Frozen comparisons](PROTOCOL.md)
 
 ## Account for every matched completion at the two births

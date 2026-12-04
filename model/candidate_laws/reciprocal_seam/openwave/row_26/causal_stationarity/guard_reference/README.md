@@ -8,6 +8,8 @@ The prediction holds on fresh preparations with the archived bookings, when the 
 
 With the initial single-versus-extreme mask visible, the same native guard gives exact equality, exact opposition or independent signs, according to which owners are connected by the recorded contacts. On one six-owner face, reversing the service order changes which pair of births excludes equal opening signs. [Mask theorem and complete spheres](MASK.md) · [All preparations on the six-owner face](SIX_FACE.md)
 
+The independent native replay on the original and cofacial controls gives 1,548 and six accepted preparations per sign word, respectively. Both controls agree with the camera on the enrolled contacts, ranks, two-ended electric readings and absolute birth probabilities. The shared earlier owner occurs on three other contact histories. The one-bit interior and exterior entropy exchange on the original two stations uses a different reader and the fair reference at those stations. [Native controls on both archive cuts](../PRIMARY_REFERENCE.md) · [Entropy comparison at the original two stations](../SHARED_BIRTH_DIAMOND.md)
+
 ## Prediction on complete spheres
 
 The Level 1 test uses the native initializer and primary service on 262,144 consecutive seeds. Bookings select the paths before their stocks or signs are read. The seven bins in every block retain both one-birth directions and all zero-birth paths. The controls use the same owners' instruments and the same seed range. [Frozen predictions and path definitions](NATIVE_TEST.md) · [Kernel, seed blocks and counts](native-paths.json)
@@ -28,3 +30,5 @@ python -B -m pytest -q model/candidate_laws/reciprocal_seam/openwave/row_26/caus
 ## What this establishes for gravity
 
 The observers can resolve a signed covariance of the ordinary electric transfer on this interface. They can also distinguish counting input slots from counting the opening records the boundary owners can report. The resulting entropy derivatives differ at the same repair-selected reference. Applying the fixed-volume Einstein theorem requires an independent proper-volume and rim calibration for these readers and a source map to ordinary stress. The resulting force must satisfy the OpenWave inverse-square test with the model's own coupling. [Entropy and ordered-path law](STATIONARITY.md) · [Newton and GEM premise chain](../../NEWTON_GEM_AUDIT.md)
+
+The separate neutral-source experiment measures 27 units of stored electric energy in one circuit and 54 in two separated circuits at both tested separations. Its connected electric interaction is zero. The two-birth current covariance therefore supplies a detector prediction with a distinct preparation and observable. Neither experiment determines a gravitational coupling. [Neutral source and optical response](../../neutral_field_source/README.md)

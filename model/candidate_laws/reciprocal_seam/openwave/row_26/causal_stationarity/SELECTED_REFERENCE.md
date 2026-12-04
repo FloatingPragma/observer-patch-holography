@@ -2,6 +2,8 @@
 
 **The original Level 202 two-birth aperture does not select it.** The two owners at each birth can compare the signed collider collar, the closing stocks, and the coin read at both ends. The Collider's shipped native kernel gives each of the four incoming collar words **four** equally weighted accepted completions. It accepts exactly one quarter of the outcomes for *each* incoming word. Conditioning on the same material exit keeps every original incoming probability unchanged. A fair preparation gives the saturated record reference. A biased preparation does not become fair. [Native branch and clock-independent records](selected-reference.json)
 
+The later [primary Book experiment](PRIMARY_REFERENCE.md) independently tests where a fair incoming law can come from. Under the ordinary independent sharp load preparation it now verifies the fair conditional reference on two named apertures before filtering their four coin completions. This is a different test from asking this same flat herald to erase a supplied bias.
+
 ## Which comparison was made?
 
 Keep the radius-3,000 electric run, the two archived birth seams **1597173462–1597173463** and **1597173417–1597173422**, and the matched physical apparatus of the earlier experiment. The signed later electric fields and stock readings at release and after one field step agree among all accepted words. The accepted coin pairs are 00, 01, 10 and 11 for every retained collar word. Keeping each endpoint's receipt matters: their individually fair signs can hide a shared bias. [Earlier authenticated experiment](../../row_19/TWO_COLLAR_SOURCE.md)

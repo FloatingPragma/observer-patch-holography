@@ -14,6 +14,7 @@ from scipy.optimize import brentq
 
 OM = 0.3153  # External fiducial matter fraction, not a native result.
 FIT_B = 0.98579  # Retrospective BAO+CMB phenomenology, not native.
+LEVEL202_H0 = 66.79120221169119  # Fixed flat-vacuum comparison, km/s/Mpc.
 C_CM_S = 29979245800
 MPC_KM = 3.0856775814913673e19
 JULIAN_YEAR = 31557600
@@ -90,7 +91,7 @@ def report():
         # observation precision. Geometry and transfer identical here except H0.
         factor = 10 * JULIAN_YEAR / MPC_KM * C_CM_S * (1 - hubble(s)/(1+s))
         standard_forecast.append({"spectral_s": s,
-           "oph_fixed_flat_vacuum_cm_per_s_after_10_years": 66.79120221169119*factor,
+           "oph_fixed_flat_vacuum_cm_per_s_after_10_years": LEVEL202_H0*factor,
            "planck_fixed_flat_cm_per_s_after_10_years": 67.4*factor})
     return {"scope": "One receiver epoch and first proper-time derivatives only. Ordinary flat comparator can use arbitrary positive H_eff; not a fit of flat LambdaCDM. No native or observed redshift drift. The nonlinear remap is a synthetic control; the power exponent was fit retrospectively under borrowed transfer.",
             "inputs":{"external_matter_fraction": OM, "retrospective_exponent": FIT_B},

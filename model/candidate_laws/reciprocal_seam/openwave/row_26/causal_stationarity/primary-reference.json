@@ -1,0 +1,575 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "same_on_both_cuts": true,
+  "reference_scope": "Exact under independent seven-slot ordinary initialization on the finite support, conditional on the archived Book and both births. Not a claim of independent pseudorandom results conditional on a common seed.",
+  "separate_matched_exit": "Each retained two-birth orientation has the same accepted probability 1/4 under the prior certified Collider term; after that exit its four coin pairs also have equal weight.",
+  "readings": {
+    "ordinary": {
+      "observing_births": [
+        [
+          1597173462,
+          1597173463
+        ],
+        [
+          1597173417,
+          1597173422
+        ]
+      ],
+      "dependency_receipts": [
+        {
+          "endpoints": [
+            1597173418,
+            1597173419
+          ],
+          "native_rank": 6,
+          "preload_and_decision": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "endpoints": [
+            1597173462,
+            1597173463
+          ],
+          "native_rank": 10,
+          "preload_and_decision": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "endpoints": [
+            1597173417,
+            1597173419
+          ],
+          "native_rank": 16,
+          "preload_and_decision": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "endpoints": [
+            1597173422,
+            1597173423
+          ],
+          "native_rank": 18,
+          "preload_and_decision": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "endpoints": [
+            1597173410,
+            1597173422
+          ],
+          "native_rank": 19,
+          "preload_and_decision": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "endpoints": [
+            1597173417,
+            1597173422
+          ],
+          "native_rank": 20,
+          "preload_and_decision": [
+            0,
+            2,
+            1
+          ]
+        }
+      ],
+      "certified_signed_electric_receipts": [
+        {
+          "ordered_endpoints": [
+            1597173418,
+            1597173419
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173462,
+            1597173463
+          ],
+          "outward_charge_thirds": [
+            -3,
+            3
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173417,
+            1597173419
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173422,
+            1597173423
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173410,
+            1597173422
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173417,
+            1597173422
+          ],
+          "outward_charge_thirds": [
+            -3,
+            3
+          ]
+        }
+      ],
+      "guard_initial_archived_load": {
+        "1597173410": 1,
+        "1597173418": 1,
+        "1597173419": 1,
+        "1597173423": 1
+      },
+      "all_archived_initial_loads_on_primary_support": {
+        "1597173410": 1,
+        "1597173417": 0,
+        "1597173418": 1,
+        "1597173419": 1,
+        "1597173422": 2,
+        "1597173423": 1,
+        "1597173462": 0,
+        "1597173463": 2
+      },
+      "fixed_guard_outcomes": {
+        "(0, 0)": {
+          "accepted": true,
+          "selected_birth_reads": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        "(0, 1)": {
+          "accepted": true,
+          "selected_birth_reads": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ]
+        },
+        "(1, 0)": {
+          "accepted": true,
+          "selected_birth_reads": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        "(1, 1)": {
+          "accepted": true,
+          "selected_birth_reads": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "weighted_accepted_independent_load_words": [
+        1548,
+        1548,
+        1548,
+        1548
+      ],
+      "accepted_sharp_patterns": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "accepted_primary_orientations_normalized": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "word_order": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "actual_seed_used_for_book": 2026120202,
+      "positive_birth_likelihood_given_fixed_book_and_independent_loads": "6192/5764801",
+      "causally_enumerated_cases_plus_baseline": 325,
+      "native_cpp_directed_endpoint_reads_verified": 3900,
+      "sign_readings": {
+        "variance_first": 4,
+        "variance_second": 4,
+        "covariance": 0,
+        "variance_sum": 8
+      }
+    },
+    "held": {
+      "observing_births": [
+        [
+          1597173373,
+          1597173375
+        ],
+        [
+          1597173374,
+          1597173369
+        ]
+      ],
+      "dependency_receipts": [
+        {
+          "endpoints": [
+            1597173372,
+            1597173375
+          ],
+          "native_rank": 1,
+          "preload_and_decision": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "endpoints": [
+            1597173373,
+            1597173375
+          ],
+          "native_rank": 2,
+          "preload_and_decision": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "endpoints": [
+            1597173374,
+            1597173375
+          ],
+          "native_rank": 3,
+          "preload_and_decision": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "endpoints": [
+            1597173369,
+            1597173374
+          ],
+          "native_rank": 5,
+          "preload_and_decision": [
+            0,
+            2,
+            1
+          ]
+        }
+      ],
+      "certified_signed_electric_receipts": [
+        {
+          "ordered_endpoints": [
+            1597173372,
+            1597173375
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173373,
+            1597173375
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173374,
+            1597173375
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "ordered_endpoints": [
+            1597173369,
+            1597173374
+          ],
+          "outward_charge_thirds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "guard_initial_archived_load": {
+        "1597173372": 2
+      },
+      "all_archived_initial_loads_on_primary_support": {
+        "1597173369": 0,
+        "1597173372": 2,
+        "1597173373": 0,
+        "1597173374": 2,
+        "1597173375": 2
+      },
+      "fixed_guard_outcomes": {
+        "(0, 0)": {
+          "accepted": true,
+          "selected_birth_reads": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "competing_earlier_read": [
+            2,
+            2,
+            0
+          ]
+        },
+        "(0, 1)": {
+          "accepted": true,
+          "selected_birth_reads": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "competing_earlier_read": [
+            2,
+            2,
+            0
+          ]
+        },
+        "(1, 0)": {
+          "accepted": false,
+          "selected_birth_reads": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "competing_earlier_read": [
+            2,
+            0,
+            1
+          ]
+        },
+        "(1, 1)": {
+          "accepted": false,
+          "selected_birth_reads": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "competing_earlier_read": [
+            2,
+            0,
+            1
+          ]
+        }
+      },
+      "weighted_accepted_independent_load_words": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "accepted_sharp_patterns": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "accepted_primary_orientations_normalized": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "word_order": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "actual_seed_used_for_book": 2026120202,
+      "positive_birth_likelihood_given_fixed_book_and_independent_loads": "24/16807",
+      "causally_enumerated_cases_plus_baseline": 13,
+      "native_cpp_directed_endpoint_reads_verified": 104,
+      "sign_readings": {
+        "variance_first": 4,
+        "variance_second": 4,
+        "covariance": 0,
+        "variance_sum": 8
+      },
+      "guard_and_first_collar": {
+        "guard": 1597173372,
+        "weighted_joint_counts_negative_then_positive_vs_load012": [
+          [
+            0,
+            10,
+            2
+          ],
+          [
+            2,
+            10,
+            0
+          ]
+        ],
+        "guard_score": "load minus one",
+        "first_collar_sign": "minus or plus two",
+        "covariance_after_conditioning_both_births": "-1/3",
+        "guard_covariance_with_born_primary_flux_in_charge_thirds": "-1/4",
+        "guard_covariance_with_primary_flux_squared": "0",
+        "covariance_after_shuffling_confirmed_guard_records_at_same_marginals": "0",
+        "archived_first_receipts_all_five_owners_version_slot_load": {
+          "1597173373": [
+            54,
+            0,
+            0
+          ],
+          "1597173375": [
+            55,
+            0,
+            2
+          ],
+          "1597173372": [
+            56,
+            0,
+            2
+          ],
+          "1597173374": [
+            56,
+            0,
+            2
+          ],
+          "1597173369": [
+            57,
+            0,
+            0
+          ]
+        },
+        "first_complete_receiver_version_not_time": 57
+      }
+    }
+  }
+}
