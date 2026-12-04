@@ -2,6 +2,8 @@
 
 **OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
 
+The [late-receiver comparison](LATE_COLLAR_READOUT.md) distinguishes two things the dark-matter paper needs. A late observer can confirm the joint comparison on archived Level 202 routes with tagged copies. To infer the additional pull, the same signed reading must be identified with physically normalized overlap stress. The paper completes that second step on a separate declared clock-pair material.
+
 On the current Level 202 release, two native births give the first joint modular-score input on a matched electric chart. Keeping or dropping the observer's branch label gives distinguishable exact responses, while the measured late material and electric field agree across all four preparations. [Two-collar source and late-reader controls](TWO_COLLAR_SOURCE.md)
 
 The same four arms give different individual electrical work payments but zero connected field work. The stress test must retain the collar information or measure an independent mechanical deformation of the same source. [Four work receipts and controls](../row_26/field_budget/README.md#what-the-observers-read)

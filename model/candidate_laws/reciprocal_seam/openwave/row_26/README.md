@@ -6,6 +6,8 @@ A Level 202 loop now supplies a reversible, signed source-work control with a he
 
 The [native reference test](causal_stationarity/SELECTED_REFERENCE.md) reproduces four accepted completions per joint word on the archived two-birth overlap. Native repair leaves a biased word mixture unchanged. Two independent native coins in a commissioned exchange give a positive fair-reference control. This is upstream of the ordinary field controls.
 
+A [two-triangle boundary test](causal_stationarity/BOUNDARY_FIBRES.md) measures one, two and four distinct verified coin words on three equal-size carrier rims. An exterior copy adds no independent information when already retained inside. The carrier perimeter does not calibrate the decoded region’s complete holographic area term.
+
 Reversing the booked current around the middle face of the rank-49 Level 202 chart leaves the remote impulse delay and full response identical in both directions. The source-odd, direction-odd timing comparison detects an independently inserted delay. [Signed current and reciprocal probe](SIGNED_LOOP.md)
 
 On six graphs from the pre-electric Collider exchange apparatus, an exterior observer can distinguish two preparations of a compact charge by launching a second weak tag and counting the return. The same meter also distinguishes preparations at equal charge, address and energy. In a separate experiment, 38 source observers switch their measured internal energy while near and far observers compare clock rates. Homogeneous exchange gives a source-dependent clock gain consistent with zero. Opposite imposed energy couplings produce resolved rate changes of opposite signs. [Exterior readings and remote clocks](compact_probe/README.md)

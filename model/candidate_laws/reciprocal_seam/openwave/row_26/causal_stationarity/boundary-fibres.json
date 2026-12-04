@@ -1,0 +1,110 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "reference_sha256": "89f0ce55480c8e8b102fcbaa07fa35e5dfe8e5b11c9532277d35c3498653f0bd",
+  "mounted_core_rows_sha256": "dbf29d4c90bd1388829cd74ec04f06310d022e2ef80dd7f3bdae081c205415a8",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "survey": "Two equilateral-chart carrier triangles and four unit boundary sides in every arm; neither bulk proper volume nor bulk proper area is inferred.",
+  "cuts": {
+    "1": {
+      "owners": [
+        1597173410,
+        1597173422
+      ],
+      "native_perimeter_sides": [
+        [
+          1597173410,
+          1597173411
+        ],
+        [
+          1597173410,
+          1597173457
+        ],
+        [
+          1597173422,
+          1597173417
+        ],
+        [
+          1597173422,
+          1597173423
+        ]
+      ],
+      "independently_compared_birth_slots": [
+        1
+      ],
+      "new_coin_word_options_given_only_sharp_interior": 2,
+      "record_weights_given_matched_exit": [
+        "1/2",
+        "1/2"
+      ],
+      "exterior_options_given_interior_node_has_same_coin_copy": 1
+    },
+    "0": {
+      "owners": [
+        1597173410,
+        1597173457
+      ],
+      "native_perimeter_sides": [
+        [
+          1597173410,
+          1597173411
+        ],
+        [
+          1597173410,
+          1597173422
+        ],
+        [
+          1597173457,
+          1597173459
+        ],
+        [
+          1597173457,
+          1597173468
+        ]
+      ],
+      "independently_compared_birth_slots": [],
+      "new_coin_word_options_given_only_sharp_interior": 1,
+      "record_weights_given_matched_exit": [
+        "1"
+      ],
+      "exterior_options_given_interior_node_has_same_coin_copy": 1
+    },
+    "2": {
+      "owners": [
+        1597173417,
+        1597173462
+      ],
+      "native_perimeter_sides": [
+        [
+          1597173417,
+          1597173419
+        ],
+        [
+          1597173417,
+          1597173422
+        ],
+        [
+          1597173462,
+          1597173463
+        ],
+        [
+          1597173462,
+          1597173468
+        ]
+      ],
+      "independently_compared_birth_slots": [
+        0,
+        1
+      ],
+      "new_coin_word_options_given_only_sharp_interior": 4,
+      "record_weights_given_matched_exit": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "exterior_options_given_interior_node_has_same_coin_copy": 1
+    }
+  },
+  "calibration": "0 and 1 witnessed independent coin channels",
+  "held_predicted_word_count": 4
+}

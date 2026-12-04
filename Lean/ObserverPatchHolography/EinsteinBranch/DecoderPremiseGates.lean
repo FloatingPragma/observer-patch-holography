@@ -107,6 +107,40 @@ theorem optical_tail_budget (f : ℝ → ℝ) (k hMin hMax : ℝ)
   rw [hv hMin hmin] at upper
   exact ⟨hf,lower,upper⟩
 
+/-- Recorded joint weights from the held, more-agreeing preparation.
+This is a declared comparison ensemble, not a repair-selected vacuum. -/
+noncomputable def agreementWeight (a b : Bool) : ℝ :=
+  if a = b then 3 / 8 else 1 / 8
+
+/-- Either one-record marginal agrees with the independent fair control. -/
+theorem one_ended_weights_agree (a : Bool) :
+    agreementWeight a false + agreementWeight a true = 1 / 2 ∧
+    agreementWeight false a + agreementWeight true a = 1 / 2 := by
+  cases a <;> norm_num [agreementWeight]
+
+/-- An observer retaining the two-ended comparison can distinguish the
+joint law even though either endpoint alone cannot. -/
+theorem joint_agreement_weights_differ :
+    agreementWeight false false + agreementWeight true true ≠ (1 / 2 : ℝ) := by
+  norm_num [agreementWeight]
+
+/-- A common area-volume calibration for completion weights cannot
+assign different completion counts to records with the same geometric
+readings. Applying this to an actual proper boundary requires a proof
+identifying the complete edge algebra, not just a chosen subset. -/
+theorem equal_geometry_calibration_requires_equal_fibres
+    (p q areaP areaQ volumeP volumeQ eta bias vCoeff : ℝ)
+    (hp : 0 < p) (hq : 0 < q) (ha : areaP = areaQ) (hv : volumeP = volumeQ)
+    (left : Real.log p - eta * areaP = bias + vCoeff * volumeP)
+    (right : Real.log q - eta * areaQ = bias + vCoeff * volumeQ) : p = q := by
+  apply Real.log_injOn_pos hp hq
+  rw [ha, hv] at left
+  linarith
+
+assert_no_sorry one_ended_weights_agree
+assert_no_sorry joint_agreement_weights_differ
+assert_no_sorry equal_geometry_calibration_requires_equal_fibres
+
 assert_no_sorry biased_three_to_one_slope
 assert_no_sorry optical_tail_budget
 assert_no_sorry flatHerald_preserves_weight

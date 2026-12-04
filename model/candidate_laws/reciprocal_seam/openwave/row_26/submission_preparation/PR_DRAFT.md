@@ -12,6 +12,8 @@ The same Level 202 chart resolves opposite signed electrical circulation and hol
 
 The finite [reference-selection proof](../causal_stationarity/SELECTED_REFERENCE.md) and exact native replay show that all four incoming words retain their probabilities under the matched acceptance rule. A selected fair distribution, or a different decoded boundary with matching completion weights, must be established on the same proper region before applying the fixed-volume stationarity theorem.
 
+The [matched-cut replay](../causal_stationarity/BOUNDARY_FIBRES.md) counts 1, 2 and 4 distinct independent coin words on the same carrier perimeter. It excludes this partial readout as a geometric area proxy and verifies that copies do not add capacity. Stationarity still needs the selected reference and the full proper-area boundary of the same observer region.
+
 ## What would clear the scientific hold
 
 The Newton limit itself is already derived. The missing part is the same-source attachment of Reciprocal Seam records to that Einstein branch. Start on the smallest accessible LDC aperture with reversible work or force, supported-source and boundary receipts, and an independently surveyed proper region. For a whole stationary compact source the finite virial identity can remove the unknown integrated pressure if the measured outer traction moment and bulk-force residual vanish or are bounded. More copies of the present booked return will not resolve this attachment because every matched return receipt was identical. A larger slice helps later with shared-frame, exterior and refinement checks after a suitable reader works locally. [Whole-source simplification](../../row_19/GRAVITY_CHAIN.md#measuring-an-entire-supported-source)
