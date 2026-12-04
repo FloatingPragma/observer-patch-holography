@@ -73,6 +73,8 @@ def face_records(size, winding, last):
 def read_winding(values):
     amplitudes = np.abs(np.fft.fft(values))
     peak = int(np.argmax(amplitudes))
+    if not np.isfinite(amplitudes[peak]) or amplitudes[peak] == 0:
+        raise ValueError("The stations measured no finite phase amplitude")
     if amplitudes[peak] < 4*np.partition(amplitudes, -2)[-2]:
         raise ValueError("The stations cannot identify a unique signed translation")
     return (peak+len(values)//2) % len(values)-len(values)//2

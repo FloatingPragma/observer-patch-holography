@@ -2,6 +2,7 @@
 
 from fractions import Fraction
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.electric import ElectricField
 from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
@@ -35,6 +36,9 @@ def test_native_port_readers_recover_all_translated_strip_records():
 
 
 def test_launch_resolution_survives_fine_refinement():
+    with pytest.raises(ValueError, match="no finite phase amplitude"):
+        frame.read_winding(np.zeros(8))
+    assert frame.read_winding(np.ones(8)) == 0
     rows = frame.face_records(65536, (1, 0), 1)
     next(rows)
     cosine, sine = next(rows)
