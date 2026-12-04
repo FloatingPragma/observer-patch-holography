@@ -1,0 +1,45 @@
+# What the particle counters actually count
+
+The latest flux release supplies a population of **registered readings**, not a census of electrons, quarks or other Standard Model species. A local observer reads prepared and settled load and sharp charge. Two linked observers corroborate a strict formation. A separately booked receiver can then record a corrected weak sign. Observer 0’s journal tells which origins it learned about. That journal does not record the local electric shots or any species detector, and its versions are not elapsed time.
+
+## Stocks, pairs and deliveries
+
+The three Level 202 catalogues each contain nine occupied stock histories. There are two unreacted loads (vacancy and double), three retained single-stock charge values (−e, 0 and +e/3), and four formed weak-half records (initial vacancy or double crossed with final −e or 0). The **same** sharp charge can label a prepared single, a newly formed weak half or an unreacted double. Load and the corroborated repair distinguish the histories.
+
+| Level 202 reporting core | Retained single −e / 0 / +e/3 | Formed half −e / 0 | Strict pairs on complete footprints | Distinct third deliveries, lower / upper Z |
+| --- | ---: | ---: | ---: | ---: |
+| Radius 2,582 | 1,430,433 / 1,429,457 / 4,286,417 | 428,151 / 428,166 | 427,361 | 9,121 / 9,191 |
+| Radius 3,000 | 1,931,082 / 1,930,234 / 5,785,970 | 577,951 / 577,909 | 576,998 | 12,311 / 12,389 |
+| Radius 7,904 | 13,388,705 / 13,388,371 / 40,172,245 | 4,009,968 / 4,009,973 | 4,007,686 | 85,776 / 85,748 |
+
+Each strict repair consumes a vacancy and a double and writes two distinct weak halves. The joint sharp shot assigns one charged and one neutral half regardless of whether the electric *change* is zero. In the largest complete-footprint census, **2,005,952 of 4,007,686** formations have zero primary electric change despite forming both halves. Accordingly, complete-sphere counts are exactly one half of each sign per strict pair. Levels 1, 2, 3, 4, 8, 10 and 13 record **3, 20, 61, 218, 56,001, 899,851 and 57,481,380** pairs respectively. Their formed-owner fraction settles to the observed **8.545–8.582%** range on Levels 8–13. This is a finite range in related preparations, not a universal scaling result. [Sphere ledger, denominators and seed control](sphere_census.md)
+
+In an open core, seeing both partners and seeing their whole footprint are different coverage requirements. At radius 7,904, 4,569 formed endpoint records lack a complete footprint. The observed five more neutral than charged endpoints imply at least five partners outside the reporting core. The split-pair endpoint count is **between five and 4,569**, inclusive and odd. It is not determined by the number of endpoint records missing the complete perimeter. The three apertures overlap on one preparation. They reveal 35, 38 and 68 different signed footprint signatures as the inspected area grows. These are geometrical and readout classes, not new species at each larger size. [Registered catalogue and independent verifier](../openwave/flux_settling_20261203/excitation_catalogue/README.md)
+
+## Why a terminal weak sign is not a population label
+
+Of the 4,007,686 complete-footprint strict pairs in the largest slice, **2,863,787** have no terminal acquisition, **629,318** have the original partner as receiver and **514,581** have a distinct third receiver. Only **171,524** of those third deliveries have a Z analyser. Thus about **4.28%** of the complete-footprint strict pairs supply the third-observer Z comparison. The instrument selects routes and settings, and a lower reading on that subset should not be multiplied up to get a lepton count.
+
+The raw witness for footprint **79044096602096** has source offset **1365534112**, preparation partner **1365534480** and terminal receiver **1365534115**. The charge shot reads neutral on that source and −e on its partner. In the separately booked drive and compensated terminal arm, the source and receiver agree on **lower Z**. There is no contradiction. The two instruments act on matched preparations, and the signed Z outcome is a different record. The three catalogued run windows all contain directly checked distinctions of this kind. Both terminal signs occur in every registered footprint shape, so shape does not supply a weak-component assignment either.
+
+On Level 13 the corrected **idle** material-only reader reports opposite results in **11,552/11,552** matched Z trials, but **5,843/11,501** X and **5,760/11,463** Y trials. In the largest Level 202 cut the corresponding counts are **784/784**, **394/765** and **411/836**. The sign of a weak comparison is not physical spin. Moreover this reader omits the electric link, which distinguishes the two charge assignments. Tracing out orthogonal link records erases their phase. A coherent joint birth comparison can distinguish the phase, while a mixture of the two opposite-Z assignments agrees with these ideal matter-only effects. Carrying and reuniting the link with the same transported stock would be an additional experiment. [Current electric reader and joint/dropped-link distinction](../coupled/ELECTRIC_READERS.md)
+
+## Small tests that could change an assignment
+
+| Candidate | What survives the current comparisons | Small next discriminator and its control |
+| --- | --- | --- |
+| Charged weak half | Lower Z and code charge −e do not split electron, muon, tau or a nonfermionic alternative. | On the named charged source, add a transportable physical frame and a held phase reference. Require an independently charge-preserving rotation or field-closed exchange with a sign calibration. The existing native two-lower junction returned **+1** and detected a supplied −1 on the same apparatus. More counts of that unchanged junction cannot rescue the bare assignment. A changed dressed source needs its own readout. |
+| Three charged families | The marked-face electrode data admit exact positive responses with either two or three distinct rates. | Retain the same charged birth and measure both coherent phase quadratures of the three-position response, with inverse and zero-phase controls. Then test attachment of the response to that stock and compare a calibrated rest-clock reading on the same release. Even three lines would not alone name the flavours. |
+| Neutral weak half | Upper Z by itself does not split active flavours, conjugate channels or a neutral nonfermion. | Use one named upper arrival, with a matched charged-current control and a calibrated helicity or flavour-sensitive receiving comparison. Verify the detector actually distinguishes the supplied alternatives before surveying their occurrence. |
+| Retained +e/3 stock | The electric effect groups three colour code labels and does not resolve the physical colour representation or flavour of a natural stock. Its sign is compatible with down-type conjugates, not a direct +2e/3 up-type charge measurement. | Apply the phase-sensitive colour-centre and representation control to one **naturally selected** retained stock after a named transport. Distinguish same-charge alternatives using a matched symmetry control. The separate two-colour +2e/3 endpoint test already did this for its supplied pair, not for the census population. |
+
+The bare exchange obstruction, charged face null comparison and prepared colour benchmark are on different observer instruments. They should not be blended into one species certificate. [Field-closed junction](../openwave/row_07/README.md) · [Three-mark face discriminator](../openwave/flux_settling_20261203/small_slice_leptons/README.md) · [Measured colour hypotheses](../openwave/flux_settling_20261203/excitation_catalogue/README.md#which-particle-hypotheses-the-records-distinguish)
+
+If two hypothetical species give the same distribution of records on a detector, moving one count from one species to the other cannot change the predicted count table. Collecting more of the same records does not remove this exact ambiguity. An abundance comparison needs a discriminating response on the same source, calibrated completeness and selection, and a common population denominator. A comparison to early-universe baryon or isotope abundances further requires identified reaction products, not the count of prepared colour-code outcomes.
+
+The bounded audit verifies all eleven run manifests. It recounts the whole L1–L4 stock and terminal ledgers and the L15 reporting stocks directly, checks the larger closed totals against both mounted summaries, and checks each slice’s nine indexed categories and nominated weak examples against mounted rows. It verifies the release-matched detector bins separately. The complete large-stock populations come from the previous full authenticated replays rather than newly streaming the large arrays. [Machine audit and manifest SHA-256s](particle-census-audit.json)
+
+```sh
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
+python3 -B -m model.candidate_laws.reciprocal_seam.cosmology.particle_census_audit "$archive" --verify
+```

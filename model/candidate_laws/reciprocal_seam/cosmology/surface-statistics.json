@@ -1,0 +1,251 @@
+{
+  "level13_central_sealed_component": {
+    "stations": 1338637098,
+    "initial_nonunit_outside": 1012231,
+    "formed_count_bounds": [
+      113950530,
+      114962760
+    ],
+    "formed_share_bounds": [
+      0.0851242881063498,
+      0.08588045271699171
+    ],
+    "scope": "A repair uses both extreme endpoints in one enrolled component. Subtract the maximum formed share among all outside stations."
+  },
+  "release": "20261203-electric-seams-v1",
+  "input_sha256": {
+    "sphere_material.json": "7791782ff891dd480e037c722e6f285991caff8f7615717b2ff39dc68a297e32",
+    "defects.json": "e154bebf192e0ab7e8724ea214adba9dec0acc1c8933e7f7c5f63ea0a52a60f0",
+    "provenance.json": "a48ed10b5543cefb4e4a56d094028e2ce67b2fdfb17b2d0dcbd067221991f192",
+    "settled.json": "a637357befad5541ae087a0775ae7e03dbc6861dd04bfae92653e63aa12bc636"
+  },
+  "complete_spheres": {
+    "level1": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 80,
+      "formed_negative": 3,
+      "formed_neutral": 3,
+      "formed_share": 0.075,
+      "seed": 2026120113,
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3"
+    },
+    "level2": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 320,
+      "formed_negative": 20,
+      "formed_neutral": 20,
+      "formed_share": 0.125,
+      "seed": 2026120113,
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+    },
+    "level3": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 1280,
+      "formed_negative": 61,
+      "formed_neutral": 61,
+      "formed_share": 0.0953125,
+      "seed": 2026120113,
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135"
+    },
+    "level4": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 5120,
+      "formed_negative": 218,
+      "formed_neutral": 218,
+      "formed_share": 0.08515625,
+      "seed": 2026120113,
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6"
+    },
+    "level8": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 1310720,
+      "formed_negative": 56001,
+      "formed_neutral": 56001,
+      "formed_share": 0.08545074462890626,
+      "seed": 2026120113,
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce"
+    },
+    "level10": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 20971520,
+      "formed_negative": 899851,
+      "formed_neutral": 899851,
+      "formed_share": 0.08581647872924805,
+      "seed": 2026120113,
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b"
+    },
+    "level13": {
+      "scope": "All reporting owners on a complete sphere, through primary settlement",
+      "stations": 1342177280,
+      "formed_negative": 57481380,
+      "formed_neutral": 57481380,
+      "formed_share": 0.08565393090248108,
+      "seed": 2026120113,
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45"
+    }
+  },
+  "open_level202_windows_same_preparation": [
+    {
+      "run": "level202-r2582",
+      "seed": 2026120202,
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "reporting_core": {
+        "stations": 10003960,
+        "formed_negative": 428151,
+        "formed_neutral": 428166,
+        "formed_share": 0.08559780326990511,
+        "retained_third": 4286417,
+        "retained_third_share": 0.4284720250780691
+      },
+      "heard_from": {
+        "stations": 9710871,
+        "formed_negative": 416430,
+        "formed_neutral": 416431,
+        "formed_share": 0.08576583913018719,
+        "retained_third": 4160931,
+        "retained_third_share": 0.4284817499892646
+      },
+      "not_heard_from": {
+        "stations": 293089,
+        "formed_negative": 11721,
+        "formed_neutral": 11735,
+        "formed_share": 0.08003029796409965,
+        "retained_third": 125486,
+        "retained_third_share": 0.42814981114951434
+      }
+    },
+    {
+      "run": "level202-r3000",
+      "seed": 2026120202,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "reporting_core": {
+        "stations": 13504501,
+        "formed_negative": 577951,
+        "formed_neutral": 577909,
+        "formed_share": 0.08559072267831296,
+        "retained_third": 5785970,
+        "retained_third_share": 0.42844752279258597
+      },
+      "heard_from": {
+        "stations": 13113716,
+        "formed_negative": 562520,
+        "formed_neutral": 562517,
+        "formed_share": 0.08579086202568365,
+        "retained_third": 5619017,
+        "retained_third_share": 0.4284839628980832
+      },
+      "not_heard_from": {
+        "stations": 390785,
+        "formed_negative": 15431,
+        "formed_neutral": 15392,
+        "formed_share": 0.07887457297490948,
+        "retained_third": 166953,
+        "retained_third_share": 0.4272246887674808
+      }
+    },
+    {
+      "run": "level202-r7904",
+      "seed": 2026120202,
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "reporting_core": {
+        "stations": 93721681,
+        "formed_negative": 4009968,
+        "formed_neutral": 4009973,
+        "formed_share": 0.08557188597588214,
+        "retained_third": 40172245,
+        "retained_third_share": 0.4286334236792018
+      },
+      "heard_from": {
+        "stations": 91149110,
+        "formed_negative": 3908637,
+        "formed_neutral": 3908648,
+        "formed_share": 0.08576370081945946,
+        "retained_third": 39071044,
+        "retained_third_share": 0.4286497586207918
+      },
+      "not_heard_from": {
+        "stations": 2572571,
+        "formed_negative": 101331,
+        "formed_neutral": 101325,
+        "formed_share": 0.07877566838777239,
+        "retained_third": 1101201,
+        "retained_third_share": 0.4280546581610381
+      }
+    }
+  ],
+  "level15_patch_note": "Not a closed sphere. A separate native geometry control; exclude it from the extrapolation.",
+  "outer_level202_band": {
+    "scope": "Centre's origin list, joined to each station's separate sharp detector reading. A band in arrival order, not an epoch of pair formation or a physical sky.",
+    "first_version": 4097,
+    "last_version": 7904,
+    "total": {
+      "stations": 66690321,
+      "formed_negative": 2860191,
+      "formed_neutral": 2860205,
+      "formed_share": 0.08577550556399331,
+      "retained_third": 28589091,
+      "retained_third_share": 0.42868426139379356
+    },
+    "sectors": [
+      {
+        "stations": 11116459,
+        "formed_negative": 477311,
+        "formed_neutral": 477268,
+        "formed_share": 0.08587077953510196,
+        "retained_third": 4765601,
+        "retained_third_share": 0.42869775348427047
+      },
+      {
+        "stations": 11114880,
+        "formed_negative": 476171,
+        "formed_neutral": 476203,
+        "formed_share": 0.08568459578510969,
+        "retained_third": 4762903,
+        "retained_third_share": 0.4285159174008176
+      },
+      {
+        "stations": 11112711,
+        "formed_negative": 475983,
+        "formed_neutral": 475979,
+        "formed_share": 0.08566424520533289,
+        "retained_third": 4762927,
+        "retained_third_share": 0.42860171563896515
+      },
+      {
+        "stations": 11114212,
+        "formed_negative": 476352,
+        "formed_neutral": 476355,
+        "formed_share": 0.08571970734407441,
+        "retained_third": 4765741,
+        "retained_third_share": 0.428797021327288
+      },
+      {
+        "stations": 11115294,
+        "formed_negative": 477590,
+        "formed_neutral": 477610,
+        "formed_share": 0.08593564866570332,
+        "retained_third": 4766236,
+        "retained_third_share": 0.4287998140220133
+      },
+      {
+        "stations": 11116765,
+        "formed_negative": 476784,
+        "formed_neutral": 476790,
+        "formed_share": 0.08577801185866572,
+        "retained_third": 4765683,
+        "retained_third_share": 0.42869332939933513
+      }
+    ]
+  },
+  "bulk_rate_check": {
+    "complete_levels": [
+      "level8",
+      "level10",
+      "level13"
+    ],
+    "equal_weight_formed_share_from_complete_levels": 0.08564038475354513,
+    "largest_level202_reporting_core_formed_share": 0.08557188597588214,
+    "difference_in_percentage_points": 0.006849877766298973,
+    "scope": "Retrospective scale-transfer check. Shared seed within the complete spheres, one other seed for the three nested apertures. Not a sampling interval or an estimate for the unobserved surface."
+  }
+}

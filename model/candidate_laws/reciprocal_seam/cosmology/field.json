@@ -1,0 +1,45 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "field_manifest_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "input_series_sha256": "a71b1a979ffde4db89ca52dccc89ef3e5367af75c05ffe04e9b40208066e6056",
+  "field_clock_step": "1/3",
+  "chart_radius": 10,
+  "number_of_seams": 193,
+  "number_of_faces": 27,
+  "address_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "source_offset": "1597173462",
+  "ticks_after_initial_reading": 3000,
+  "reciprocal_pairs_checked": 6002,
+  "curl_off_readings_e_over_3": [
+    0,
+    0
+  ],
+  "max_absolute_modal_prediction_error_e_over_3": 8.477385460281539e-13,
+  "receivers": [
+    {
+      "offsets": [
+        "1597173408",
+        "1597173411"
+      ],
+      "first_change_tick": 2,
+      "min_e_over_3": -0.4632289214398133,
+      "max_e_over_3": 0.29328679070698543,
+      "sign_reversals_between_nonzero_readings": 717,
+      "last_500_ticks_peak_to_peak_e_over_3": 0.7320227406518116
+    },
+    {
+      "offsets": [
+        "1597173328",
+        "1597173456"
+      ],
+      "first_change_tick": 3,
+      "min_e_over_3": -0.3364848039984419,
+      "max_e_over_3": 0.3780875822428996,
+      "sign_reversals_between_nonzero_readings": 869,
+      "last_500_ticks_peak_to_peak_e_over_3": 0.7110220227802606
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "centre_offset": 1597151118,
+  "run_manifest_sha256": {
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47"
+  },
+  "closed_interval_start_end": [
+    [
+      1597151118,
+      0
+    ],
+    [
+      1597151118,
+      4
+    ]
+  ],
+  "direct_covers": 38,
+  "measurements": {
+    "event_count": 19,
+    "stations": 9,
+    "events_by_version": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "closed_comparable_pairs": 81,
+    "closed_total_pairs": 171,
+    "interior_chain_counts_sizes_1_to_4": [
+      17,
+      46,
+      33,
+      0
+    ],
+    "interior_total_unordered_sets_sizes_1_to_4": [
+      17,
+      136,
+      680,
+      2380
+    ],
+    "width": 9,
+    "one_maximal_width_witness": [
+      [
+        1597150785,
+        2
+      ],
+      [
+        1597150790,
+        2
+      ],
+      [
+        1597151106,
+        2
+      ],
+      [
+        1597151107,
+        2
+      ],
+      [
+        1597151113,
+        2
+      ],
+      [
+        1597151115,
+        2
+      ],
+      [
+        1597151117,
+        2
+      ],
+      [
+        1597151118,
+        2
+      ],
+      [
+        1597151119,
+        2
+      ]
+    ],
+    "central_midpoint_closed_subinterval_sizes": [
+      6,
+      6
+    ],
+    "interior_midpoint_candidates_best_smaller_closed_size": 6
+  },
+  "dependency_controls": {
+    "canonical": {
+      "added_events": [],
+      "dropped_events": [],
+      "added_comparisons": [],
+      "dropped_comparisons": []
+    },
+    "reverse": {
+      "added_events": [],
+      "dropped_events": [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151119,
+          3
+        ]
+      ],
+      "added_comparisons": [],
+      "dropped_comparisons": [
+        [
+          [
+            1597151106,
+            1
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151113,
+            1
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151117,
+            2
+          ],
+          [
+            1597151118,
+            4
+          ]
+        ],
+        [
+          [
+            1597151117,
+            2
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151118,
+            0
+          ],
+          [
+            1597151117,
+            2
+          ]
+        ],
+        [
+          [
+            1597151118,
+            0
+          ],
+          [
+            1597151119,
+            2
+          ]
+        ],
+        [
+          [
+            1597151118,
+            0
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151118,
+            1
+          ],
+          [
+            1597151119,
+            2
+          ]
+        ],
+        [
+          [
+            1597151118,
+            1
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151118,
+            2
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151119,
+            1
+          ],
+          [
+            1597151117,
+            2
+          ]
+        ],
+        [
+          [
+            1597151119,
+            1
+          ],
+          [
+            1597151119,
+            2
+          ]
+        ],
+        [
+          [
+            1597151119,
+            1
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151119,
+            2
+          ],
+          [
+            1597151118,
+            3
+          ]
+        ],
+        [
+          [
+            1597151119,
+            2
+          ],
+          [
+            1597151118,
+            4
+          ]
+        ],
+        [
+          [
+            1597151119,
+            2
+          ],
+          [
+            1597151119,
+            3
+          ]
+        ],
+        [
+          [
+            1597151119,
+            3
+          ],
+          [
+            1597151118,
+            4
+          ]
+        ]
+      ]
+    },
+    "all_fresh": {
+      "added_events": [],
+      "dropped_events": [],
+      "added_comparisons": [],
+      "dropped_comparisons": []
+    },
+    "full_consultation": {
+      "added_events": [],
+      "dropped_events": [],
+      "added_comparisons": [],
+      "dropped_comparisons": []
+    }
+  },
+  "one_space_flat_order_obstruction": {
+    "required_adjacent_antichain_pairs": [
+      [
+        [
+          1597151106,
+          1
+        ],
+        [
+          1597151118,
+          1
+        ]
+      ],
+      [
+        [
+          1597151113,
+          1
+        ],
+        [
+          1597151118,
+          1
+        ]
+      ],
+      [
+        [
+          1597151119,
+          1
+        ],
+        [
+          1597151118,
+          1
+        ]
+      ]
+    ],
+    "linear_sortings_examined": 24,
+    "passing_sortings": 0
+  },
+  "productivity_credit_controls_identical_central_known_origin_counts": [
+    1,
+    4,
+    9,
+    15,
+    20
+  ],
+  "range_test_four_stations_home_first": [
+    1597151118,
+    1597151106,
+    1597151113,
+    1597151119
+  ],
+  "planar_assignment": {
+    "squared_distances": [
+      [
+        0,
+        5625,
+        5669,
+        5669
+      ],
+      [
+        5625,
+        0,
+        16994,
+        16994
+      ],
+      [
+        5669,
+        16994,
+        0,
+        16900
+      ],
+      [
+        5669,
+        16994,
+        16900,
+        0
+      ]
+    ],
+    "spatial_gram_determinant": 0,
+    "verified_eigenvalue_lower_bound_for_positive_fixture": null,
+    "sufficient_common_absolute_error_bound_on_six_squared_distances": null
+  },
+  "nonplanar_assignment": {
+    "squared_distances": [
+      [
+        0,
+        7225,
+        5669,
+        5669
+      ],
+      [
+        7225,
+        0,
+        18594,
+        18594
+      ],
+      [
+        5669,
+        18594,
+        0,
+        16900
+      ],
+      [
+        5669,
+        18594,
+        16900,
+        0
+      ]
+    ],
+    "spatial_gram_determinant": 39045760000,
+    "verified_eigenvalue_lower_bound_for_positive_fixture": 479,
+    "sufficient_common_absolute_error_bound_on_six_squared_distances": "479/4"
+  }
+}

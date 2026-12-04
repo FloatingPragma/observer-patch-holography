@@ -1,0 +1,1320 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "catalogue_sha256": "ee56043a4217bc850349d01222ff3b3aa857cf2a870c18bf35d565d9aa7c2512",
+  "audits_sha256": "819ccb00cf5b8a9ce39e99eafef7a1eff0ddf6f882c88b5547a84f2961abd71e",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "runs": {
+    "level1": {
+      "station_count": 80,
+      "selected_material_electric_sha256": "8c7cefcfe02b822f2a163371abc78a31696c4c9a96cb69e927ff139a54edd078",
+      "internal_enrolled_seams": 105,
+      "total_load_two_primary": {
+        "strict": 3,
+        "quiet_11_to_11": 53,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            0,
+            0,
+            0
+          ],
+          "2_0": [
+            0,
+            3,
+            0
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.0,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.0
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 14,
+        "omitted_external_receiver": 0,
+        "nonzero_outward_flux_changes": 11,
+        "restored_prior_written_flux": 14,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 13,
+            "nonzero_outward_changes": 10,
+            "delta_by_charge_thirds": {
+              "-1": 1,
+              "-3": 1,
+              "-4": 3,
+              "0": 3,
+              "1": 3,
+              "3": 2
+            }
+          },
+          "2": {
+            "bookings": 1,
+            "nonzero_outward_changes": 1,
+            "delta_by_charge_thirds": {
+              "4": 1
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 0,
+          "zero": 3,
+          "positive": 11
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 23,
+          "receiver_index": 20,
+          "return_path_of_closed_enrolled_cycle": [
+            20,
+            6,
+            7,
+            5,
+            21,
+            23
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 79,
+        "eligible_enrolled_seams": 102,
+        "complete_enrolled_faces": 16,
+        "complete_native_faces_before_enrollment": 39,
+        "nonzero_initial_curl_faces": 0,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 6,
+          "6,0": 10
+        },
+        "initial_squared_curl": 0,
+        "nonzero_implied_first_stroke_seams": 0,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "whole_small_sphere_field_readiness": {
+        "stations": 80,
+        "eligible_enrolled_seams": 105,
+        "complete_enrolled_faces": 18,
+        "complete_native_faces_before_enrollment": 42,
+        "nonzero_initial_curl_faces": 0,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 7,
+          "6,0": 11
+        },
+        "initial_squared_curl": 0,
+        "nonzero_implied_first_stroke_seams": 0,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": null
+    },
+    "level2": {
+      "station_count": 320,
+      "selected_material_electric_sha256": "5422cdf69920606162d8469322c4797a3e64eb4ea250c49c497abce8a84d8134",
+      "internal_enrolled_seams": 411,
+      "total_load_two_primary": {
+        "strict": 20,
+        "quiet_11_to_11": 226,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            3,
+            2,
+            0
+          ],
+          "2_0": [
+            0,
+            6,
+            9
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.811278124,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.32451125
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 55,
+        "omitted_external_receiver": 0,
+        "nonzero_outward_flux_changes": 38,
+        "restored_prior_written_flux": 55,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 49,
+            "nonzero_outward_changes": 33,
+            "delta_by_charge_thirds": {
+              "-1": 4,
+              "-3": 6,
+              "-4": 9,
+              "0": 16,
+              "1": 10,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "2": {
+            "bookings": 6,
+            "nonzero_outward_changes": 5,
+            "delta_by_charge_thirds": {
+              "-3": 3,
+              "0": 1,
+              "3": 2
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 2,
+          "zero": 17,
+          "positive": 36
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 34,
+          "receiver_index": 35,
+          "return_path_of_closed_enrolled_cycle": [
+            35,
+            32,
+            48,
+            51,
+            49,
+            34
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 139,
+        "eligible_enrolled_seams": 166,
+        "complete_enrolled_faces": 23,
+        "complete_native_faces_before_enrollment": 57,
+        "nonzero_initial_curl_faces": 2,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 2,
+          "6,0": 19,
+          "6,3": 2
+        },
+        "initial_squared_curl": 18,
+        "nonzero_implied_first_stroke_seams": 12,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "whole_small_sphere_field_readiness": {
+        "stations": 320,
+        "eligible_enrolled_seams": 411,
+        "complete_enrolled_faces": 68,
+        "complete_native_faces_before_enrollment": 162,
+        "nonzero_initial_curl_faces": 11,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 6,
+          "6,0": 51,
+          "6,3": 11
+        },
+        "initial_squared_curl": 99,
+        "nonzero_implied_first_stroke_seams": 62,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": null
+    },
+    "level3": {
+      "station_count": 1280,
+      "selected_material_electric_sha256": "685d2fd3a42aa5140c407ed05211d1dc558b47fe684e2d72a62f0b75a4a5b70a",
+      "internal_enrolled_seams": 1671,
+      "total_load_two_primary": {
+        "strict": 61,
+        "quiet_11_to_11": 938,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            19,
+            12,
+            0
+          ],
+          "2_0": [
+            0,
+            16,
+            14
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999806133,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.452235866
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 223,
+        "omitted_external_receiver": 0,
+        "nonzero_outward_flux_changes": 153,
+        "restored_prior_written_flux": 223,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 207,
+            "nonzero_outward_changes": 138,
+            "delta_by_charge_thirds": {
+              "-1": 31,
+              "-3": 16,
+              "-4": 35,
+              "0": 69,
+              "1": 24,
+              "3": 13,
+              "4": 19
+            }
+          },
+          "2": {
+            "bookings": 16,
+            "nonzero_outward_changes": 15,
+            "delta_by_charge_thirds": {
+              "-3": 4,
+              "0": 1,
+              "3": 7,
+              "4": 4
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 6,
+          "zero": 70,
+          "positive": 147
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 23,
+          "receiver_index": 20,
+          "return_path_of_closed_enrolled_cycle": [
+            20,
+            52,
+            55,
+            54,
+            21,
+            23
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 146,
+        "eligible_enrolled_seams": 178,
+        "complete_enrolled_faces": 26,
+        "complete_native_faces_before_enrollment": 55,
+        "nonzero_initial_curl_faces": 4,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 1,
+          "6,0": 21,
+          "6,3": 4
+        },
+        "initial_squared_curl": 36,
+        "nonzero_implied_first_stroke_seams": 23,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "whole_small_sphere_field_readiness": {
+        "stations": 1280,
+        "eligible_enrolled_seams": 1671,
+        "complete_enrolled_faces": 281,
+        "complete_native_faces_before_enrollment": 642,
+        "nonzero_initial_curl_faces": 30,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 5,
+          "6,0": 246,
+          "6,3": 30
+        },
+        "initial_squared_curl": 270,
+        "nonzero_implied_first_stroke_seams": 171,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": null
+    },
+    "level4": {
+      "station_count": 5120,
+      "selected_material_electric_sha256": "1fd9df0615b1b05e991cf7f235c4cb3df5784ae7b302c088a1d1703881647c7d",
+      "internal_enrolled_seams": 6789,
+      "total_load_two_primary": {
+        "strict": 218,
+        "quiet_11_to_11": 3782,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            55,
+            56,
+            0
+          ],
+          "2_0": [
+            0,
+            46,
+            61
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999757129,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.464640639
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 905,
+        "omitted_external_receiver": 0,
+        "nonzero_outward_flux_changes": 576,
+        "restored_prior_written_flux": 905,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 855,
+            "nonzero_outward_changes": 536,
+            "delta_by_charge_thirds": {
+              "-1": 128,
+              "-3": 58,
+              "-4": 147,
+              "0": 319,
+              "1": 83,
+              "3": 54,
+              "4": 66
+            }
+          },
+          "2": {
+            "bookings": 50,
+            "nonzero_outward_changes": 40,
+            "delta_by_charge_thirds": {
+              "-3": 14,
+              "0": 10,
+              "1": 4,
+              "3": 15,
+              "4": 7
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 13,
+          "zero": 329,
+          "positive": 563
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 23,
+          "receiver_index": 20,
+          "return_path_of_closed_enrolled_cycle": [
+            20,
+            52,
+            55,
+            54,
+            21,
+            23
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 146,
+        "eligible_enrolled_seams": 175,
+        "complete_enrolled_faces": 24,
+        "complete_native_faces_before_enrollment": 55,
+        "nonzero_initial_curl_faces": 2,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 1,
+          "6,0": 21,
+          "6,3": 2
+        },
+        "initial_squared_curl": 18,
+        "nonzero_implied_first_stroke_seams": 12,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "whole_small_sphere_field_readiness": {
+        "stations": 5120,
+        "eligible_enrolled_seams": 6789,
+        "complete_enrolled_faces": 1246,
+        "complete_native_faces_before_enrollment": 2562,
+        "nonzero_initial_curl_faces": 123,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 6,
+          "5,3": 2,
+          "6,0": 1117,
+          "6,3": 119,
+          "6,6": 2
+        },
+        "initial_squared_curl": 1161,
+        "nonzero_implied_first_stroke_seams": 690,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": null
+    },
+    "level8": {
+      "station_count": 11713,
+      "selected_material_electric_sha256": "f41e23c3eb631b2ae33e7045e17c4e3d4d328bbbdc4a76872f75071f9fece866",
+      "internal_enrolled_seams": 15296,
+      "total_load_two_primary": {
+        "strict": 480,
+        "quiet_11_to_11": 8594,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            117,
+            126,
+            0
+          ],
+          "2_0": [
+            0,
+            120,
+            117
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999887287,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.512280055
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 2105,
+        "omitted_external_receiver": 20,
+        "nonzero_outward_flux_changes": 1316,
+        "restored_prior_written_flux": 2105,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 1965,
+            "nonzero_outward_changes": 1197,
+            "delta_by_charge_thirds": {
+              "-1": 312,
+              "-3": 124,
+              "-4": 309,
+              "0": 768,
+              "1": 193,
+              "3": 98,
+              "4": 161
+            }
+          },
+          "2": {
+            "bookings": 140,
+            "nonzero_outward_changes": 119,
+            "delta_by_charge_thirds": {
+              "-3": 40,
+              "0": 21,
+              "1": 13,
+              "3": 49,
+              "4": 17
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 35,
+          "zero": 789,
+          "positive": 1281
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 23,
+          "receiver_index": 20,
+          "return_path_of_closed_enrolled_cycle": [
+            20,
+            52,
+            55,
+            54,
+            21,
+            23
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 146,
+        "eligible_enrolled_seams": 171,
+        "complete_enrolled_faces": 20,
+        "complete_native_faces_before_enrollment": 55,
+        "nonzero_initial_curl_faces": 0,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 1,
+          "6,0": 19
+        },
+        "initial_squared_curl": 0,
+        "nonzero_implied_first_stroke_seams": 0,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": 96
+    },
+    "level10": {
+      "station_count": 11713,
+      "selected_material_electric_sha256": "ec3e2dbdec7d688cf7df4936614a75e15c12f96cb1701046dccb4f8d5cf3ad0f",
+      "internal_enrolled_seams": 15316,
+      "total_load_two_primary": {
+        "strict": 497,
+        "quiet_11_to_11": 8454,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            127,
+            128,
+            0
+          ],
+          "2_0": [
+            0,
+            119,
+            123
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999506408,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.49650582
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 2080,
+        "omitted_external_receiver": 24,
+        "nonzero_outward_flux_changes": 1315,
+        "restored_prior_written_flux": 2080,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 1944,
+            "nonzero_outward_changes": 1196,
+            "delta_by_charge_thirds": {
+              "-1": 314,
+              "-3": 111,
+              "-4": 317,
+              "0": 748,
+              "1": 185,
+              "3": 105,
+              "4": 164
+            }
+          },
+          "2": {
+            "bookings": 136,
+            "nonzero_outward_changes": 119,
+            "delta_by_charge_thirds": {
+              "-3": 48,
+              "0": 17,
+              "1": 15,
+              "3": 39,
+              "4": 17
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 35,
+          "zero": 765,
+          "positive": 1280
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 23,
+          "receiver_index": 20,
+          "return_path_of_closed_enrolled_cycle": [
+            20,
+            52,
+            55,
+            54,
+            21,
+            23
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 146,
+        "eligible_enrolled_seams": 176,
+        "complete_enrolled_faces": 24,
+        "complete_native_faces_before_enrollment": 55,
+        "nonzero_initial_curl_faces": 0,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 1,
+          "6,0": 23
+        },
+        "initial_squared_curl": 0,
+        "nonzero_implied_first_stroke_seams": 0,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": 96
+    },
+    "level13": {
+      "station_count": 11713,
+      "selected_material_electric_sha256": "769d8d8f4ef870003fc7a75b5d5ad640635df1d4d66a15bbaa9b67d9e81df6bc",
+      "internal_enrolled_seams": 15296,
+      "total_load_two_primary": {
+        "strict": 504,
+        "quiet_11_to_11": 8420,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            124,
+            120,
+            0
+          ],
+          "2_0": [
+            0,
+            119,
+            141
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999272896,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.474200361
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 2083,
+        "omitted_external_receiver": 30,
+        "nonzero_outward_flux_changes": 1303,
+        "restored_prior_written_flux": 2083,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 1940,
+            "nonzero_outward_changes": 1179,
+            "delta_by_charge_thirds": {
+              "-1": 304,
+              "-3": 115,
+              "-4": 304,
+              "0": 761,
+              "1": 180,
+              "3": 106,
+              "4": 170
+            }
+          },
+          "2": {
+            "bookings": 143,
+            "nonzero_outward_changes": 124,
+            "delta_by_charge_thirds": {
+              "-3": 49,
+              "0": 19,
+              "1": 17,
+              "3": 40,
+              "4": 18
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 40,
+          "zero": 780,
+          "positive": 1263
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 23,
+          "receiver_index": 20,
+          "return_path_of_closed_enrolled_cycle": [
+            20,
+            52,
+            55,
+            54,
+            21,
+            23
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 146,
+        "eligible_enrolled_seams": 170,
+        "complete_enrolled_faces": 18,
+        "complete_native_faces_before_enrollment": 55,
+        "nonzero_initial_curl_faces": 1,
+        "faces_by_native_size_and_abs_curl": {
+          "5,0": 1,
+          "6,0": 16,
+          "6,3": 1
+        },
+        "initial_squared_curl": 9,
+        "nonzero_implied_first_stroke_seams": 6,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "seed": 2026120113,
+      "observer": "0",
+      "gateway_radius": 96
+    },
+    "level15-patch": {
+      "station_count": 235,
+      "selected_material_electric_sha256": "a9baae6c6814c12b346d7054fc5a98eaabc347ccdeb4601a684798f580c545dc",
+      "internal_enrolled_seams": 279,
+      "total_load_two_primary": {
+        "strict": 12,
+        "quiet_11_to_11": 169,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            4,
+            2,
+            0
+          ],
+          "2_0": [
+            0,
+            4,
+            2
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 1.0,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.459147917
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 36,
+        "omitted_external_receiver": 3,
+        "nonzero_outward_flux_changes": 24,
+        "restored_prior_written_flux": 36,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 34,
+            "nonzero_outward_changes": 22,
+            "delta_by_charge_thirds": {
+              "-1": 6,
+              "-3": 3,
+              "-4": 3,
+              "0": 12,
+              "1": 3,
+              "3": 2,
+              "4": 5
+            }
+          },
+          "2": {
+            "bookings": 2,
+            "nonzero_outward_changes": 2,
+            "delta_by_charge_thirds": {
+              "1": 1,
+              "4": 1
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 0,
+          "zero": 12,
+          "positive": 24
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 2101,
+          "receiver_index": 2103,
+          "return_path_of_closed_enrolled_cycle": [
+            2103,
+            2102,
+            2105,
+            2107,
+            2106,
+            2101
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": 4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "-4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "-2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 166,
+        "eligible_enrolled_seams": 194,
+        "complete_enrolled_faces": 31,
+        "complete_native_faces_before_enrollment": 60,
+        "nonzero_initial_curl_faces": 2,
+        "faces_by_native_size_and_abs_curl": {
+          "6,0": 29,
+          "6,3": 2
+        },
+        "initial_squared_curl": 18,
+        "nonzero_implied_first_stroke_seams": 12,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "57cf393b54b819c891e53d6f06eaceea0b7e3d39dd1227ee5f955fde180a2c75",
+      "seed": 2026120113,
+      "observer": "8021184097",
+      "gateway_radius": 12
+    },
+    "level202-r2582": {
+      "station_count": 13969,
+      "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa",
+      "internal_enrolled_seams": 18173,
+      "total_load_two_primary": {
+        "strict": 593,
+        "quiet_11_to_11": 10165,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            137,
+            158,
+            0
+          ],
+          "2_0": [
+            0,
+            146,
+            152
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999981538,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.512071198
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 2511,
+        "omitted_external_receiver": 23,
+        "nonzero_outward_flux_changes": 1611,
+        "restored_prior_written_flux": 2511,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 2327,
+            "nonzero_outward_changes": 1451,
+            "delta_by_charge_thirds": {
+              "-1": 386,
+              "-3": 109,
+              "-4": 377,
+              "0": 876,
+              "1": 256,
+              "3": 115,
+              "4": 208
+            }
+          },
+          "2": {
+            "bookings": 184,
+            "nonzero_outward_changes": 160,
+            "delta_by_charge_thirds": {
+              "-3": 59,
+              "0": 24,
+              "1": 21,
+              "3": 56,
+              "4": 24
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 42,
+          "zero": 900,
+          "positive": 1569
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 8488948,
+          "receiver_index": 8488950,
+          "return_path_of_closed_enrolled_cycle": [
+            8488950,
+            8488949,
+            8488952,
+            8488954,
+            8488953,
+            8488948
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 166,
+        "eligible_enrolled_seams": 198,
+        "complete_enrolled_faces": 24,
+        "complete_native_faces_before_enrollment": 60,
+        "nonzero_initial_curl_faces": 3,
+        "faces_by_native_size_and_abs_curl": {
+          "6,0": 21,
+          "6,3": 3
+        },
+        "initial_squared_curl": 27,
+        "nonzero_implied_first_stroke_seams": 18,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "seed": 2026120202,
+      "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "gateway_radius": 96
+    },
+    "level202-r3000": {
+      "station_count": 13969,
+      "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa",
+      "internal_enrolled_seams": 18173,
+      "total_load_two_primary": {
+        "strict": 593,
+        "quiet_11_to_11": 10165,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            137,
+            158,
+            0
+          ],
+          "2_0": [
+            0,
+            146,
+            152
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999981538,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.512071198
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 2511,
+        "omitted_external_receiver": 23,
+        "nonzero_outward_flux_changes": 1611,
+        "restored_prior_written_flux": 2511,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 2327,
+            "nonzero_outward_changes": 1451,
+            "delta_by_charge_thirds": {
+              "-1": 386,
+              "-3": 109,
+              "-4": 377,
+              "0": 876,
+              "1": 256,
+              "3": 115,
+              "4": 208
+            }
+          },
+          "2": {
+            "bookings": 184,
+            "nonzero_outward_changes": 160,
+            "delta_by_charge_thirds": {
+              "-3": 59,
+              "0": 24,
+              "1": 21,
+              "3": 56,
+              "4": 24
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 42,
+          "zero": 900,
+          "positive": 1569
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 11082202,
+          "receiver_index": 11082204,
+          "return_path_of_closed_enrolled_cycle": [
+            11082204,
+            11082203,
+            11082206,
+            11082208,
+            11082207,
+            11082202
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 166,
+        "eligible_enrolled_seams": 198,
+        "complete_enrolled_faces": 24,
+        "complete_native_faces_before_enrollment": 60,
+        "nonzero_initial_curl_faces": 3,
+        "faces_by_native_size_and_abs_curl": {
+          "6,0": 21,
+          "6,3": 3
+        },
+        "initial_squared_curl": 27,
+        "nonzero_implied_first_stroke_seams": 18,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "seed": 2026120202,
+      "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "gateway_radius": 96
+    },
+    "level202-r7904": {
+      "station_count": 13969,
+      "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa",
+      "internal_enrolled_seams": 18173,
+      "total_load_two_primary": {
+        "strict": 593,
+        "quiet_11_to_11": 10165,
+        "fixed_load_sector_coarse_labels": [
+          "02",
+          "11",
+          "20"
+        ],
+        "same_law_11_to_02_or_20": 0,
+        "strict_pre_orientation_recipient_load_0_2_or_2_0_by_flux_minus3_zero_plus3": {
+          "0_2": [
+            137,
+            158,
+            0
+          ],
+          "2_0": [
+            0,
+            146,
+            152
+          ]
+        },
+        "bits_of_pre_orientation_given_strict_material_output": 0.999981538,
+        "bits_of_pre_orientation_given_strict_material_output_and_primary_flux": 0.512071198
+      },
+      "post_settlement_full_exchange_inverse": {
+        "both_ends_recorded": 2511,
+        "omitted_external_receiver": 23,
+        "nonzero_outward_flux_changes": 1611,
+        "restored_prior_written_flux": 2511,
+        "charge_change_by_source_payload_1_held_2_formed": {
+          "1": {
+            "bookings": 2327,
+            "nonzero_outward_changes": 1451,
+            "delta_by_charge_thirds": {
+              "-1": 386,
+              "-3": 109,
+              "-4": 377,
+              "0": 876,
+              "1": 256,
+              "3": 115,
+              "4": 208
+            }
+          },
+          "2": {
+            "bookings": 184,
+            "nonzero_outward_changes": 160,
+            "delta_by_charge_thirds": {
+              "-3": 59,
+              "0": 24,
+              "1": 21,
+              "3": 56,
+              "4": 24
+            }
+          }
+        },
+        "two_times_zero_reference_stroke_energy_by_sign": {
+          "negative": 42,
+          "zero": 900,
+          "positive": 1569
+        },
+        "absolute_energy_not_identified_example": {
+          "source_index": 82548458,
+          "receiver_index": 82548460,
+          "return_path_of_closed_enrolled_cycle": [
+            82548460,
+            82548459,
+            82548462,
+            82548464,
+            82548463,
+            82548458
+          ],
+          "prior_written_change": 0,
+          "booking_written_change": -4,
+          "energy_contrasts_for_different_unread_references": [
+            {
+              "unread_reference": "4",
+              "on_stroke_energy_change": "-8"
+            },
+            {
+              "unread_reference": "0",
+              "on_stroke_energy_change": "8"
+            },
+            {
+              "unread_reference": "2",
+              "on_stroke_energy_change": "0"
+            }
+          ]
+        }
+      },
+      "matched_radius10_field_readiness": {
+        "stations": 166,
+        "eligible_enrolled_seams": 198,
+        "complete_enrolled_faces": 24,
+        "complete_native_faces_before_enrollment": 60,
+        "nonzero_initial_curl_faces": 3,
+        "faces_by_native_size_and_abs_curl": {
+          "6,0": 21,
+          "6,3": 3
+        },
+        "initial_squared_curl": 27,
+        "nonzero_implied_first_stroke_seams": 18,
+        "prepared_field_premise": "Use the written settled flux as E(0), set initial magnetic field to zero, declare only closed enrolled rims in this chart"
+      },
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "seed": 2026120202,
+      "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "gateway_radius": 96
+    }
+  },
+  "source_free_field_chart": {
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "field_manifest_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+    "ticks_sha256": "a71b1a979ffde4db89ca52dccc89ef3e5367af75c05ffe04e9b40208066e6056",
+    "field_ticks": 3000,
+    "faces": 27,
+    "curl_rank": 27,
+    "seams": 193,
+    "receiver_pairs_checked": 6002,
+    "matched_raw_initial_chart": true,
+    "energy_checks_exact": 3001,
+    "inverse_checks_exact": 3000,
+    "initial_squared_curl": 54,
+    "staggered_energy_in_squared_thirds": "18",
+    "staggered_curl_channel_energy_exact": "21562528351304226105/5722649951418811177",
+    "staggered_curl_channel_energy": 3.76792719,
+    "staggered_static_energy": 14.23207281,
+    "staggered_curl_channel_share": 0.209329288,
+    "nonzero_readings_in_final_500_frames_by_receiver": [
+      500,
+      500
+    ],
+    "clock": "Field integration ticks of one declared source-free chart only"
+  }
+}

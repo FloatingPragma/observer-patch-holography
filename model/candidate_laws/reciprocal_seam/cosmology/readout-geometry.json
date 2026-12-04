@@ -1,0 +1,135 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "source_digests_sha256": {
+    "order_uncompressed": "7d7e67d8540c8c94da3d727141be924e5cba4ee040f4a5a0f563d7481debfac2",
+    "short_witness": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+    "bearing": "ff2e0335a96463b36378964773b170de2ee12ccbbc295e8c6567d38d446b035f",
+    "fifth_landmark": "e607424dc2f0aae5e5eeb0eeb2357bbaf99612a00cc9d14debc5ec73949da05b",
+    "clocked_tours": "71c6b4016602817ecd2e4c7a3c4a19a986f9c8eb592c26afa02d598181f46323",
+    "arrival_resolution": "bfd352d25be5183e4ff0640e68b2d31528e712702b468decc797945db8b41129"
+  },
+  "home": 1597151118,
+  "target_and_two_references": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "matched_closed_interval": {
+    "first_version": 0,
+    "last_version": 4,
+    "events": 19,
+    "comparable_pairs": 81,
+    "incomparable_pairs": 90
+  },
+  "supplied_placements_not_measurements": {
+    "planar_rays_xyz": [
+      [
+        75,
+        0,
+        0
+      ],
+      [
+        -38,
+        -65,
+        0
+      ],
+      [
+        -38,
+        65,
+        0
+      ]
+    ],
+    "nonplanar_rays_xyz": [
+      [
+        75,
+        0,
+        40
+      ],
+      [
+        -38,
+        -65,
+        0
+      ],
+      [
+        -38,
+        65,
+        0
+      ]
+    ],
+    "target_elevation_degrees": [
+      0,
+      28.07248694
+    ],
+    "target_ranges_chart_units": [
+      75.0,
+      85.0
+    ],
+    "nonplanar_unit_bearing_gram_det_exact": "1561830400/9287755129"
+  },
+  "held_geometric_calibration_controls": {
+    "fifth_landmark_resolving_comparisons_same_threshold": 27,
+    "fifth_landmark_planar_shifted_can_match": {
+      "training_matches": 171,
+      "five_held_matches": 3055
+    },
+    "largest_held_arrival_disagreement_in_versions": 0.09445803,
+    "clocked_tours_ratio_joint99_lower": 1.918527643,
+    "prompt_euclidean_limit_for_this_instrument": 1.866025404
+  },
+  "future_angle_requirement": {
+    "scope": "New calibrated look directions at the same receiver and frame. Not a measurement from these journals or from port labels.",
+    "degree_band_around_each_nonplanar_prediction": 2,
+    "nominal_pair_angles_degrees": [
+      116.44384725,
+      116.44384725,
+      119.37757355
+    ],
+    "maximum_cosine_error_used": "7/200",
+    "gram_determinant_lower_bound_conservative": 0.01986,
+    "criterion": "If simultaneous angle bands lie inside these windows, every planar Gram is excluded in the declared common spatial frame."
+  },
+  "seconds_if_assigned": {
+    "planck_time_seconds_nominal": "5.391247E-44",
+    "area_in_planck_length_squared": "1.6309682414",
+    "scope": "Rows label elapsed time only under one duration per journal update. The row of 52 may separately be read as actual booked pulses in the beacon instrument. No common cosmic origin or phase hand per archived update is measured.",
+    "clock_scaling_table": [
+      {
+        "frames": 1,
+        "planck_per_update_seconds": "5.391247E-44",
+        "cell_crossing_per_update_seconds": "6.88512741594E-44"
+      },
+      {
+        "frames": 4,
+        "planck_per_update_seconds": "2.1564988E-43",
+        "cell_crossing_per_update_seconds": "2.75405096637E-43"
+      },
+      {
+        "frames": 48,
+        "planck_per_update_seconds": "2.58779856E-42",
+        "cell_crossing_per_update_seconds": "3.30486115965E-42"
+      },
+      {
+        "frames": 52,
+        "planck_per_update_seconds": "2.80344844E-42",
+        "cell_crossing_per_update_seconds": "3.58026625629E-42"
+      },
+      {
+        "frames": 3000,
+        "planck_per_update_seconds": "1.6173741000E-40",
+        "cell_crossing_per_update_seconds": "2.06553822478E-40"
+      },
+      {
+        "frames": 7904,
+        "planck_per_update_seconds": "4.2612416288E-40",
+        "cell_crossing_per_update_seconds": "5.44200470956E-40"
+      },
+      {
+        "frames": 49151,
+        "planck_per_update_seconds": "2.64985181297E-39",
+        "cell_crossing_per_update_seconds": "3.38410897621E-39"
+      }
+    ],
+    "vacuum_H_times_7904_planck_times_if_horizon_and_clock_assigned": "7.6322931492E-58"
+  }
+}

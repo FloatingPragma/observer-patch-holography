@@ -1,0 +1,682 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "run_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "nested_run": "level202-r3000",
+  "nested_run_manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "source_kernel_sha256": [
+    "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+    "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5"
+  ],
+  "seed": 2026120202,
+  "centre_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "source_journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+  "nested_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "full_material_sha256_registered_in_manifest": {
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+    "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432"
+  },
+  "native_verification": "Compact receipts, route and whole NPZ streams verified by SHA-256. Partial native arrays read by bounded addressing. Enrolled edges corroborated by paired slot identities, service ranks and both endpoint material readings. Reconstructed productive orders agree on both acquisitions.",
+  "witness_route_at_7904": {
+    "origin_offset": 1360085543,
+    "origin_load": 0,
+    "central_receiving_slot": 2,
+    "recorded_route_sha256": "24c705baa02020c7c7d8953d11f554f7c1f88dd82c40ac5ecafbe39bfe0bb630",
+    "handoffs": 7904,
+    "events": 7905,
+    "comparable_pairs": 31240560,
+    "ordering_fraction": 1,
+    "independent_dispatch": {
+      "dispatch_orders": 2,
+      "matched_handoffs_in_each_order": 7904,
+      "received_sharp_load": 0,
+      "visited_core_owners_in_each_order": 35315159
+    }
+  },
+  "productive_order_description": "Each event is one local commit. Its direct edges cite its own preceding commit plus whichever earlier peer snapshots supplied a new tagged reading in lowest-slot priority. Source ancestry at noncentral stations is reconstructed on bounded bilaterally witnessed preparations. Every central first reading (address, version, port, initial load) is compared to both original archives. No equal-version comparisons are edges.",
+  "productive_tip_version": 48,
+  "archived_central_firsts_matched_in_each_cut": 3207,
+  "independent_short_prefix_receipt_sha256": "3b41b899997aff0ea2aab922dfdfc8c3d801d2f5000612e92c803dacd01c339d",
+  "independent_short_prefix_spans_matched": [
+    4,
+    8,
+    16
+  ],
+  "productive_order_uncompressed_sha256": "7d7e67d8540c8c94da3d727141be924e5cba4ee040f4a5a0f563d7481debfac2",
+  "productive_intervals": [
+    {
+      "span_versions": 4,
+      "past_including_tip": {
+        "events": 49,
+        "stations": 20,
+        "comparable_pairs": 313,
+        "ordering_fraction": 0.266156462585034
+      },
+      "closed_diamond": {
+        "events": 19,
+        "stations": 9,
+        "comparable_pairs": 81,
+        "ordering_fraction": 0.47368421052631576
+      },
+      "open_diamond": {
+        "events": 17,
+        "stations": 9,
+        "comparable_pairs": 46,
+        "ordering_fraction": 0.3382352941176471
+      }
+    },
+    {
+      "span_versions": 8,
+      "past_including_tip": {
+        "events": 271,
+        "stations": 86,
+        "comparable_pairs": 5910,
+        "ordering_fraction": 0.16154161541615417
+      },
+      "closed_diamond": {
+        "events": 78,
+        "stations": 20,
+        "comparable_pairs": 1248,
+        "ordering_fraction": 0.4155844155844156
+      },
+      "open_diamond": {
+        "events": 76,
+        "stations": 20,
+        "comparable_pairs": 1095,
+        "ordering_fraction": 0.38421052631578945
+      }
+    },
+    {
+      "span_versions": 16,
+      "past_including_tip": {
+        "events": 1951,
+        "stations": 344,
+        "comparable_pairs": 220001,
+        "ordering_fraction": 0.11565456242032357
+      },
+      "closed_diamond": {
+        "events": 455,
+        "stations": 85,
+        "comparable_pairs": 29682,
+        "ordering_fraction": 0.28737958077165127
+      },
+      "open_diamond": {
+        "events": 453,
+        "stations": 85,
+        "comparable_pairs": 28775,
+        "ordering_fraction": 0.28106624470101
+      }
+    },
+    {
+      "span_versions": 24,
+      "past_including_tip": {
+        "events": 6304,
+        "stations": 786,
+        "comparable_pairs": 2155114,
+        "ordering_fraction": 0.10847676676403388
+      },
+      "closed_diamond": {
+        "events": 1509,
+        "stations": 187,
+        "comparable_pairs": 282824,
+        "ordering_fraction": 0.24857398491456215
+      },
+      "open_diamond": {
+        "events": 1507,
+        "stations": 187,
+        "comparable_pairs": 279809,
+        "ordering_fraction": 0.24657750330242842
+      }
+    },
+    {
+      "span_versions": 32,
+      "past_including_tip": {
+        "events": 14758,
+        "stations": 1405,
+        "comparable_pairs": 11269945,
+        "ordering_fraction": 0.10349663004787417
+      },
+      "closed_diamond": {
+        "events": 3543,
+        "stations": 329,
+        "comparable_pairs": 1514182,
+        "ordering_fraction": 0.2413172489379094
+      },
+      "open_diamond": {
+        "events": 3541,
+        "stations": 329,
+        "comparable_pairs": 1507099,
+        "ordering_fraction": 0.24045985924369412
+      }
+    },
+    {
+      "span_versions": 48,
+      "past_including_tip": {
+        "events": 48836,
+        "stations": 3207,
+        "comparable_pairs": 118795414,
+        "ordering_fraction": 0.09962271973093985
+      },
+      "closed_diamond": {
+        "events": 11693,
+        "stations": 737,
+        "comparable_pairs": 16349380,
+        "ordering_fraction": 0.23917541011507218
+      },
+      "open_diamond": {
+        "events": 11691,
+        "stations": 737,
+        "comparable_pairs": 16325997,
+        "ordering_fraction": 0.23891506550299818
+      }
+    }
+  ],
+  "fixed_span_productive_intervals_ending_by_version_48": [
+    {
+      "span_versions": 4,
+      "counts_by_start_versions": [
+        {
+          "interior_events": 17,
+          "comparable_pairs": 46,
+          "start_versions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "span_versions": 8,
+      "counts_by_start_versions": [
+        {
+          "interior_events": 76,
+          "comparable_pairs": 1095,
+          "start_versions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "span_versions": 16,
+      "counts_by_start_versions": [
+        {
+          "interior_events": 453,
+          "comparable_pairs": 28775,
+          "start_versions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "span_versions": 24,
+      "counts_by_start_versions": [
+        {
+          "interior_events": 1507,
+          "comparable_pairs": 279809,
+          "start_versions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "interior_events": 1506,
+          "comparable_pairs": 279787,
+          "start_versions": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "span_versions": 32,
+      "counts_by_start_versions": [
+        {
+          "interior_events": 3541,
+          "comparable_pairs": 1507099,
+          "start_versions": [
+            0,
+            1
+          ]
+        },
+        {
+          "interior_events": 3540,
+          "comparable_pairs": 1506608,
+          "start_versions": [
+            2
+          ]
+        },
+        {
+          "interior_events": 3539,
+          "comparable_pairs": 1506205,
+          "start_versions": [
+            3
+          ]
+        },
+        {
+          "interior_events": 3539,
+          "comparable_pairs": 1506160,
+          "start_versions": [
+            4
+          ]
+        },
+        {
+          "interior_events": 3539,
+          "comparable_pairs": 1506110,
+          "start_versions": [
+            5
+          ]
+        },
+        {
+          "interior_events": 3536,
+          "comparable_pairs": 1505637,
+          "start_versions": [
+            6
+          ]
+        },
+        {
+          "interior_events": 3534,
+          "comparable_pairs": 1505273,
+          "start_versions": [
+            7
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1505001,
+          "start_versions": [
+            8
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1504821,
+          "start_versions": [
+            9
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1504571,
+          "start_versions": [
+            10
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1504493,
+          "start_versions": [
+            11
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1504374,
+          "start_versions": [
+            12
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1504272,
+          "start_versions": [
+            13
+          ]
+        },
+        {
+          "interior_events": 3533,
+          "comparable_pairs": 1504145,
+          "start_versions": [
+            14,
+            15
+          ]
+        },
+        {
+          "interior_events": 3529,
+          "comparable_pairs": 1503480,
+          "start_versions": [
+            16
+          ]
+        }
+      ]
+    }
+  ],
+  "equal_native_chart_radius_control": {
+    "groups_by_equal_squared_radius_and_preparation_load": 892,
+    "groups_with_multiple_sources": 603,
+    "multiple_source_groups_with_different_arrival_versions": 458,
+    "largest_difference_in_first_arrival_versions": 12,
+    "squared_radius_in_native_chart_units": 5202,
+    "sharp_load": 1,
+    "early": {
+      "origin_offset": 1597152651,
+      "relative_barycentric_vector": [
+        -51,
+        0,
+        51
+      ],
+      "first_version": 36,
+      "receiving_slot": 1,
+      "supplier_offset": 1597151119
+    },
+    "late": {
+      "origin_offset": 1597158412,
+      "relative_barycentric_vector": [
+        0,
+        51,
+        -51
+      ],
+      "first_version": 48,
+      "receiving_slot": 0,
+      "supplier_offset": 1597151106
+    },
+    "scope": "Tests the supplied native equilateral placement with common emission version and one isotropic range-to-arrival law without source-specific delays. The records compare versions and loads. The positions belong to the declared chart."
+  },
+  "full_consultation_order_description": "Retain every enrolled preceding-version consultation as an enabling dependency, even when it produces no individual new reading. Two commits separated by l versions are ordered if and only if l is positive and the enrolled graph distance is at most l. The equivalent distance and explicit ancestry counts agree at span 16.",
+  "local_no_seal_certification": "Every included station is at most 128 enrolled hops from the centre. Its least hop distance to the 7,904-hop witness is therefore at least 7,776, beyond any local version used in this census.",
+  "central_full_consultation_intervals": [
+    {
+      "span_versions": 16,
+      "endpoint_separation_in_enrolled_hops": 0,
+      "start_offset": 1597151118,
+      "end_offset": 1597151118,
+      "stations": 86,
+      "closed_diamond": {
+        "events": 456,
+        "comparable_pairs": 30137,
+        "ordering_fraction": 0.29050510892616155
+      },
+      "open_diamond": {
+        "events": 454,
+        "comparable_pairs": 29228,
+        "ordering_fraction": 0.28423335375519054
+      }
+    },
+    {
+      "span_versions": 32,
+      "endpoint_separation_in_enrolled_hops": 0,
+      "start_offset": 1597151118,
+      "end_offset": 1597151118,
+      "stations": 344,
+      "closed_diamond": {
+        "events": 3660,
+        "comparable_pairs": 1588178,
+        "ordering_fraction": 0.23718415703774062
+      },
+      "open_diamond": {
+        "events": 3658,
+        "comparable_pairs": 1580861,
+        "ordering_fraction": 0.236349680570961
+      }
+    },
+    {
+      "span_versions": 48,
+      "endpoint_separation_in_enrolled_hops": 0,
+      "start_offset": 1597151118,
+      "end_offset": 1597151118,
+      "stations": 786,
+      "closed_diamond": {
+        "events": 12366,
+        "comparable_pairs": 17710620,
+        "ordering_fraction": 0.2316543168892648
+      },
+      "open_diamond": {
+        "events": 12364,
+        "comparable_pairs": 17685891,
+        "ordering_fraction": 0.23140571161384615
+      }
+    },
+    {
+      "span_versions": 64,
+      "endpoint_separation_in_enrolled_hops": 0,
+      "start_offset": 1597151118,
+      "end_offset": 1597151118,
+      "stations": 1405,
+      "closed_diamond": {
+        "events": 29671,
+        "comparable_pairs": 99237539,
+        "ordering_fraction": 0.22545312083736146
+      },
+      "open_diamond": {
+        "events": 29669,
+        "comparable_pairs": 99178200,
+        "ordering_fraction": 0.22534869048380923
+      }
+    },
+    {
+      "span_versions": 96,
+      "endpoint_separation_in_enrolled_hops": 0,
+      "start_offset": 1597151118,
+      "end_offset": 1597151118,
+      "stations": 3207,
+      "closed_diamond": {
+        "events": 101367,
+        "comparable_pairs": 1141123082,
+        "ordering_fraction": 0.22211279801872602
+      },
+      "open_diamond": {
+        "events": 101365,
+        "comparable_pairs": 1140920351,
+        "ordering_fraction": 0.22208210108336274
+      }
+    },
+    {
+      "span_versions": 128,
+      "endpoint_separation_in_enrolled_hops": 0,
+      "start_offset": 1597151118,
+      "end_offset": 1597151118,
+      "stations": 5767,
+      "closed_diamond": {
+        "events": 243531,
+        "comparable_pairs": 6529994194,
+        "ordering_fraction": 0.22020950969566666
+      },
+      "open_diamond": {
+        "events": 243529,
+        "comparable_pairs": 6529507135,
+        "ordering_fraction": 0.2201967014421381
+      }
+    }
+  ],
+  "tilted_full_consultation_intervals": [
+    {
+      "span_versions": 48,
+      "endpoint_separation_in_enrolled_hops": 12,
+      "start_offset": 1597151118,
+      "end_offset": 1597150340,
+      "stations": 740,
+      "closed_diamond": {
+        "events": 11316,
+        "comparable_pairs": 15243135,
+        "ordering_fraction": 0.23809857409223673
+      },
+      "open_diamond": {
+        "events": 11314,
+        "comparable_pairs": 15220506,
+        "ordering_fraction": 0.23782917248465454
+      }
+    },
+    {
+      "span_versions": 48,
+      "endpoint_separation_in_enrolled_hops": 12,
+      "start_offset": 1597151118,
+      "end_offset": 1597151139,
+      "stations": 774,
+      "closed_diamond": {
+        "events": 11602,
+        "comparable_pairs": 15653130,
+        "ordering_fraction": 0.2325963524208015
+      },
+      "open_diamond": {
+        "events": 11600,
+        "comparable_pairs": 15629929,
+        "ordering_fraction": 0.23233169625205502
+      }
+    },
+    {
+      "span_versions": 48,
+      "endpoint_separation_in_enrolled_hops": 12,
+      "start_offset": 1597151118,
+      "end_offset": 1597172489,
+      "stations": 741,
+      "closed_diamond": {
+        "events": 11405,
+        "comparable_pairs": 15418639,
+        "ordering_fraction": 0.23709562363114015
+      },
+      "open_diamond": {
+        "events": 11403,
+        "comparable_pairs": 15395832,
+        "ordering_fraction": 0.2368279731037646
+      }
+    }
+  ],
+  "productive_open_diamond_slope_24_to_48": 2.9556470152923695,
+  "consultation_open_diamond_slope_64_to_128": 3.0370653756152137,
+  "flat_uniform_sprinkling_references": {
+    "2+1": 0.22857142857142856,
+    "3+1": 0.1,
+    "definition": "Strict comparable pairs divided by all unordered pairs of distinct events. These values use uniform event volume density on one contained Lorentzian Alexandrov interval. The native comparisons use journal versions and native station counts."
+  }
+}

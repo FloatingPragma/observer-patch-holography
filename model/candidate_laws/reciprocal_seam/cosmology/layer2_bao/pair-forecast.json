@@ -1,0 +1,81 @@
+{
+  "scope": "Optical countermodels of the finite recorded handoff order and assigned reference optics. No native line, sky angle, DESI fit or late cosmological epoch is measured.",
+  "design_sha256": "eda2dccd418a7077a5f67c27d8f3ca4d98523ca5eaf0f2a447d966417be010ae",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_sha256": {
+    "order_uncompressed": "7d7e67d8540c8c94da3d727141be924e5cba4ee040f4a5a0f563d7481debfac2",
+    "original_placement": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+    "clock_endpoint_receipt": "2cd7913c2ff305dfc8cf0b860684bdb1ca166cc33efa99ae1e782e12794e96bf"
+  },
+  "native_observer_offsets": {
+    "receiver": 1597151118,
+    "target": 1597151106,
+    "references": [
+      1597151119,
+      1597151113
+    ],
+    "reserved_pair": [
+      1597151106,
+      1597151119
+    ]
+  },
+  "central_own_version": 4,
+  "common_assigned_central_elapsed_time_in_chart_units": 400,
+  "common_optical_reference_pair_angle_degrees": 119.377573547,
+  "common_optical_reference_wavelength_over_rest": [
+    1,
+    1
+  ],
+  "cosine_cut": "-12/25",
+  "wavelength_ratio_cut": "101/100",
+  "exact_gate_certificate": {
+    "moving_emission_time_exact_open_bracket": [
+      "300",
+      "320"
+    ],
+    "static_pair_cosine_squared": "1444/5669",
+    "moving_pair_cosine_squared_upper_bound": "227587396/1120245421"
+  },
+  "alternative_predictions_not_measurements": {
+    "stationary_planar": {
+      "common_order_pairs_checked": 171,
+      "min_abs_squared_interval": "208",
+      "target_emission_chart_time": 325.0,
+      "reserved_pair_cosine": -0.504696587,
+      "reserved_pair_angle_degrees": 120.311213227,
+      "reserved_pair_wavelength_ratio_larger_to_smaller": 1.0,
+      "bin": [
+        "angle_above_cut",
+        "line_below_cut"
+      ]
+    },
+    "raised_receding": {
+      "common_order_pairs_checked": 171,
+      "min_abs_squared_interval": "208",
+      "target_emission_chart_time": 311.249788979,
+      "reserved_pair_cosine": -0.450529464,
+      "reserved_pair_angle_degrees": 116.777658886,
+      "reserved_pair_wavelength_ratio_larger_to_smaller": 1.01805711,
+      "bin": [
+        "angle_below_cut",
+        "line_above_cut"
+      ]
+    }
+  },
+  "separate_rank49_archive_clock_check": {
+    "clocked_terminal_owners": [
+      1557806856,
+      1557806887
+    ],
+    "birth_edge": [
+      1557806150,
+      1557806151
+    ],
+    "work_receiver": 1557806886,
+    "birth_or_remote_work_receiver_with_terminal_hand": false
+  }
+}
