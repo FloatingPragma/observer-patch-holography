@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+A six-seam work circuit now stores 27 field-energy units with exactly the same final stocks. Two separated circuits store 54 at both two and four enrolled face crossings. The electrical interaction is zero. A different static neutral source stores 3/2 units. The static GEM inference still requires a physical active mass and an independently normalized radial gravitational flux on the decoded source. [Source, clocks and proof](../row_26/neutral_field_source/README.md)
+
 The two inside observers’ intervals now fit a common 30-event surface and bulk chart on the same birth stations as the entropy measurement. A zero inside sum admits eight exterior completions and either extreme admits four. This gives a signed one-bit area target at matched proper volume if the physical edge map holds. [Joined causal and boundary test](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
 
 The [Newton/GEM audit](NEWTON_GEM_AUDIT.md) traces the available source, range and clock comparisons through the finite Einstein bound and identifies the inputs needed for the attractive inverse-square conclusion and the coupling.

@@ -1,6 +1,10 @@
 # From a weighed source to an exterior release
 
+The exhaustive native material test checks all 147 operation and stock menus. Every branch outcome is independent of incoming electric flux on this instrument, with 612 verified receipts. For a fixed booking and branch history the stock trajectories therefore agree by induction. A bulk free-fall claim needs a demonstrated source dependence in the proper geometry, the choice of physical motion, or both. [Source and branch tests](neutral_field_source/README.md)
+
 **OpenWave 26 stays open.** The criterion asks for inward \(1/r^2\) acceleration between masses on the gravitoelectromagnetic (GEM) branch, with the strength credited when the model derives it. A probe observer can test the static part by releasing the same prepared tag at independently surveyed radii and comparing its timed early displacement before and after changing a weighed source. A matched source-current comparison tests the off-diagonal metric response of the GEM branch. Such a comparison needs the stress-current record, with the same normalization as the rest-energy record. [Official criterion](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L130)
+
+A six-seam work circuit now stores 27 field-energy units with exactly the same final stocks. Two separated circuits store 54 at both two and four enrolled face crossings. The electrical interaction is zero. A different static neutral source stores 3/2 units. The static GEM inference still requires a physical active mass and an independently normalized radial gravitational flux on the decoded source. On the spherical static branch, a proof of the correctly normalized gravitoelectric flux law and its coupling to the free body is sufficient for the inverse-square claim. A separate current-reversal experiment is needed only to claim a measured current-dependent response. [Two-potential weak-field route and exact limitations](neutral_field_source/README.md#the-two-microscopic-responses-that-would-decide-both-rows)
 
 ## What the apparatus establishes
 
