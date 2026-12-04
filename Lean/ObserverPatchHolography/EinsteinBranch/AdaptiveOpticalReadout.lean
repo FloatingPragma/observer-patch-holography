@@ -76,7 +76,7 @@ theorem record_paired (k : Exposure V I O) (b p : V) :
   · simp only [paired, map_add, map_sub]
     exact (energy_parity _ _).2
 
-/-- A prefix lists the most recent record first. Returning none parks the
+/-- A prefix stores the records in reverse acquisition order. Returning none parks the
 apparatus for the rest of the finite comparison. -/
 noncomputable def transcript (choose : List O → Option (Exposure V I O))
     (drive : List O → V) : ℕ → List O → Arms V → List O
