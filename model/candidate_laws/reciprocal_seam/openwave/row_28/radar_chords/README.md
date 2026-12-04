@@ -8,6 +8,8 @@ Because the screen formula scales as \(4^{-L}\) at common physical calibration, 
 
 **Pilot result.** On the current Level 202 electric release a sender can clock an autonomous, passive face response before any journal delivery. Two near responses can be mistaken for positive optical curvature. A held third rules that interpretation out exactly. A second aperture repeats the check with an autonomous electric phase hand and needs no assigned clock rate. [Passive returns, clock records and held result](PASSIVE_FRONT.md)
 
+For the **expansion rate** rather than static optical curvature, the relevant readout is the frequency ratio of the same outgoing and returned packet on one observer clock. [Long-wavelength experiment, held returns, and the expansion-rate derivation](../expansion_packet/README.md)
+
 ## The deciding measurement
 
 Keep the Level 202 capacity fixed. For one late-stage receiving observer choose two repeatable, noncollinear sightlines. Use reflectors A and B at three static settings along those same two sightlines. Only the central observer timestamps launches and returns. This observer must be independently identified as the geodesic centre of the reflectors' static patch. The label *observer 0* does not establish that. A supported off-centre clock would read a rescaled optical curvature and therefore require an independent lapse correction outside this protocol. The stations retain the pulse identity and the order of visits so they can compare the central record. No common clock or calibrated angular separation is required.

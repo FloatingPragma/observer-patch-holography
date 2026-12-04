@@ -1,0 +1,55 @@
+{
+  "lamp_band_required_lambda_max": 1,
+  "r3000_declared": {
+    "components": [
+      26,
+      1
+    ],
+    "faces": 27,
+    "field_chart_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+    "five_to_power": 95367431640625,
+    "max_row_sum_of_B_power": 830281484412,
+    "no_normal_mode_at_lambda_1_or_below_proved": true,
+    "power": 20,
+    "run_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47"
+  },
+  "r7904_archived_enrollment": {
+    "components": [
+      103,
+      27,
+      16,
+      12,
+      8,
+      5,
+      4,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "faces": 188,
+    "five_to_power": 95367431640625,
+    "max_row_sum_of_B_power": 94827802540385,
+    "no_normal_mode_at_lambda_1_or_below_proved": true,
+    "power": 20,
+    "run_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "r7904_rebooked_control": {
+    "base_run_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "components": [
+      396
+    ],
+    "faces": 396,
+    "five_to_power": 95367431640625,
+    "low_mode_positive_rayleigh_upper_bound_exact": "16415953694440753185485646290886/201129844724010162220856016010109",
+    "low_mode_rayleigh_upper_bound_display": 0.08161868626193533,
+    "max_row_sum_of_B_power": 3636169811123108,
+    "no_normal_mode_at_lambda_1_or_below_proved": false,
+    "power": 20
+  },
+  "release": "20261203-electric-seams-v1",
+  "scope": "Finite planar chart normal modes of the same free electric law, not full slice, open radiation or expansion."
+}
