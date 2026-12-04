@@ -1,0 +1,368 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "calibration_levels": [
+    8,
+    10
+  ],
+  "held_level": 13,
+  "spacing_scale_assumed_for_test": "2**(L-8) in declared one-hop appointments; not a proper clock",
+  "positive_de_sitter_detector_control": {
+    "ratios_to_first": [
+      "81/25",
+      "49/9"
+    ],
+    "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+    "cT_over_R_from_first_two": 0.6931471805599455,
+    "third_ratio_predicted_from_first_two": 5.444444444444443,
+    "held_third_matches_exactly": true
+  },
+  "shifted_third_waist_control": {
+    "ratios_to_first": [
+      "81/25",
+      "205/36"
+    ],
+    "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+    "cT_over_R_from_first_two": 0.6931471805599455,
+    "third_ratio_predicted_from_first_two": 5.444444444444443,
+    "held_third_matches_exactly": false
+  },
+  "frontier_tests": {
+    "enrolled_link_route": {
+      "level_shape_tests": {
+        "8": {
+          "ratios_to_first": [
+            "10/7",
+            "13/7"
+          ],
+          "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+          "cT_over_R_from_first_two": 2.317063531713793,
+          "third_ratio_predicted_from_first_two": 1.4795004862244598,
+          "held_third_matches_exactly": false
+        },
+        "10": {
+          "ratios_to_first": [
+            "13/6",
+            "35/12"
+          ],
+          "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+          "cT_over_R_from_first_two": 1.3829937837628847,
+          "third_ratio_predicted_from_first_two": 2.6170593068704977,
+          "held_third_matches_exactly": false
+        },
+        "13": {
+          "ratios_to_first": [
+            "136/61",
+            "198/61"
+          ],
+          "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+          "cT_over_R_from_first_two": 1.3328417336066944,
+          "third_ratio_predicted_from_first_two": 2.7375386764886693,
+          "held_third_matches_exactly": false
+        }
+      },
+      "calibration_levels_8_and_10_give_one_scaled_clock_gain": false,
+      "level_13_matches_level_8_ratio_at_scaled_window": false,
+      "level_13_matches_level_10_ratio_at_scaled_window": false
+    },
+    "all_native_ports_control": {
+      "level_shape_tests": {
+        "8": {
+          "ratios_to_first": [
+            "17/10",
+            "12/5"
+          ],
+          "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+          "cT_over_R_from_first_two": 1.8604772164484669,
+          "third_ratio_predicted_from_first_two": 1.8448940155211844,
+          "held_third_matches_exactly": false
+        },
+        "10": {
+          "ratios_to_first": [
+            "59/31",
+            "87/31"
+          ],
+          "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+          "cT_over_R_from_first_two": 1.6237140761921203,
+          "third_ratio_predicted_from_first_two": 2.1564553806982314,
+          "held_third_matches_exactly": false
+        },
+        "13": {
+          "ratios_to_first": [
+            "451/227",
+            "675/227"
+          ],
+          "finite_positive_smooth_de_sitter_fit_to_first_two": true,
+          "cT_over_R_from_first_two": 1.5410412240597315,
+          "third_ratio_predicted_from_first_two": 2.29517978228263,
+          "held_third_matches_exactly": false
+        }
+      },
+      "calibration_levels_8_and_10_give_one_scaled_clock_gain": false,
+      "level_13_matches_level_8_ratio_at_scaled_window": false,
+      "level_13_matches_level_10_ratio_at_scaled_window": false
+    }
+  },
+  "runs": {
+    "8": {
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "receiver": 0,
+      "registered_screen_owners": 1310720,
+      "archived_home_terminal_clock_fields": {
+        "status": 8,
+        "quadrature": 255,
+        "exposure_words": [
+          65535,
+          65535
+        ]
+      },
+      "nearest_observers_with_archived_terminal_bookings": [
+        {
+          "observer": 65539,
+          "booked_peer": 65536,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 9,
+          "enrolled_route_crossings": 2
+        },
+        {
+          "observer": 196608,
+          "booked_peer": 196611,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 8,
+          "enrolled_route_crossings": 2
+        },
+        {
+          "observer": 262145,
+          "booked_peer": 262147,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 9,
+          "enrolled_route_crossings": 3
+        }
+      ],
+      "sampled_reciprocal_records": 76,
+      "sampled_input_bytes_sha256": "3624f0b4f8f32d6ee4b325cb7682ef181b00561f42da589b9aadbb17662b437c",
+      "enrolled_link_route": [
+        {
+          "receiver_round_trip_appointments": 4,
+          "outward_boundary_links": 7,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 2,
+          "boundary_links_sha256": "2902b77a0b590041755f6baa420b23f37a71fd1dd262fbdbb20c1e3483c4137d",
+          "owners_who_can_return": 9
+        },
+        {
+          "receiver_round_trip_appointments": 8,
+          "outward_boundary_links": 10,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 1,
+          "boundary_links_sha256": "55d81331e072388c7f047a57aba55f2676e2a054b12c8df37263ba01ca245c69",
+          "owners_who_can_return": 21
+        },
+        {
+          "receiver_round_trip_appointments": 12,
+          "outward_boundary_links": 13,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 2,
+          "boundary_links_sha256": "af8aaebc70e18289feb56f4360bf9a3d646e21baf80a2488db778d85275b8da8",
+          "owners_who_can_return": 42
+        }
+      ],
+      "all_native_ports_control": [
+        {
+          "receiver_round_trip_appointments": 4,
+          "outward_boundary_links": 10,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 2,
+          "boundary_links_sha256": "b89920cb46fd39a09f5a21a1748445681b64ea43b8b3f361693cbe132fcdfd37",
+          "owners_who_can_return": 10
+        },
+        {
+          "receiver_round_trip_appointments": 8,
+          "outward_boundary_links": 17,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 2,
+          "boundary_links_sha256": "459f865363aee283b4b4a900c28638f0909c8c82f9035351e5bfcbda2d9286bd",
+          "owners_who_can_return": 29
+        },
+        {
+          "receiver_round_trip_appointments": 12,
+          "outward_boundary_links": 24,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 3,
+          "boundary_links_sha256": "8f2919aad308f0dbdc4dbebc6a547f17838e67f0a03cfd675bdc4bb4cfa3a969",
+          "owners_who_can_return": 58
+        }
+      ]
+    },
+    "10": {
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "receiver": 0,
+      "registered_screen_owners": 20971520,
+      "archived_home_terminal_clock_fields": {
+        "status": 2,
+        "quadrature": 255,
+        "exposure_words": [
+          65535,
+          65535
+        ]
+      },
+      "nearest_observers_with_archived_terminal_bookings": [
+        {
+          "observer": 4194307,
+          "booked_peer": 4194304,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 9,
+          "enrolled_route_crossings": 2
+        },
+        {
+          "observer": 3145731,
+          "booked_peer": 3145728,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 10,
+          "enrolled_route_crossings": 3
+        },
+        {
+          "observer": 2097153,
+          "booked_peer": 2097155,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 10,
+          "enrolled_route_crossings": 4
+        }
+      ],
+      "sampled_reciprocal_records": 832,
+      "sampled_input_bytes_sha256": "ec6415b16b4efcf75a650f8ba21685160ba50a0c3d618daf3d94b184f64f8fc9",
+      "enrolled_link_route": [
+        {
+          "receiver_round_trip_appointments": 16,
+          "outward_boundary_links": 24,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 4,
+          "boundary_links_sha256": "4a1fa30a30608f018e73f886a22e26644ea47d5068f4775e73e81ecf2a654a0b",
+          "owners_who_can_return": 73
+        },
+        {
+          "receiver_round_trip_appointments": 32,
+          "outward_boundary_links": 52,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 7,
+          "boundary_links_sha256": "5e4ec8a1a356688e870a7de8207283f772d8344554b844c6d1e9e0569af81d7d",
+          "owners_who_can_return": 298
+        },
+        {
+          "receiver_round_trip_appointments": 48,
+          "outward_boundary_links": 70,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 11,
+          "boundary_links_sha256": "fab36b8673dac7098fd87aabcac5e2abde26a7bb376f4ce350002f295bb1001f",
+          "owners_who_can_return": 664
+        }
+      ],
+      "all_native_ports_control": [
+        {
+          "receiver_round_trip_appointments": 16,
+          "outward_boundary_links": 31,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 4,
+          "boundary_links_sha256": "c9ed8b73d1a5105afee0021c38d24aafb8344a65a378beddde8e3291daece3cb",
+          "owners_who_can_return": 97
+        },
+        {
+          "receiver_round_trip_appointments": 32,
+          "outward_boundary_links": 59,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 7,
+          "boundary_links_sha256": "67a63211f643c50512487442cced4ffe88a61bf2ca852bc527534cd48b05e1ee",
+          "owners_who_can_return": 353
+        },
+        {
+          "receiver_round_trip_appointments": 48,
+          "outward_boundary_links": 87,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 9,
+          "boundary_links_sha256": "52ed2a2fce406b0c92c6cc332bdedd16f3fa032985ee09db03e3e0bb454df3dd",
+          "owners_who_can_return": 769
+        }
+      ]
+    },
+    "13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "receiver": 0,
+      "registered_screen_owners": 1342177280,
+      "archived_home_terminal_clock_fields": {
+        "status": 2,
+        "quadrature": 255,
+        "exposure_words": [
+          65535,
+          65535
+        ]
+      },
+      "nearest_observers_with_archived_terminal_bookings": [
+        {
+          "observer": 67108864,
+          "booked_peer": 67108867,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 10,
+          "enrolled_route_crossings": 1
+        },
+        {
+          "observer": 268435456,
+          "booked_peer": 268435459,
+          "raw_exposure_word": 98,
+          "corrected_exposure_word": 182,
+          "peer_detector_copy": 8,
+          "enrolled_route_crossings": 1
+        },
+        {
+          "observer": 134217728,
+          "booked_peer": 134217731,
+          "raw_exposure_word": 107,
+          "corrected_exposure_word": 191,
+          "peer_detector_copy": 11,
+          "enrolled_route_crossings": 2
+        }
+      ],
+      "sampled_reciprocal_records": 46948,
+      "sampled_input_bytes_sha256": "4822b781947034bf6904ebd1ebbc5938bac7557318dae68ab9a5da35d9d8fb0f",
+      "enrolled_link_route": [
+        {
+          "receiver_round_trip_appointments": 128,
+          "outward_boundary_links": 183,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 20,
+          "boundary_links_sha256": "ba6ddb888592a3991aa3de9e7cb2ab26d07560dee57a76ed81f77f19f06437ba",
+          "owners_who_can_return": 4816
+        },
+        {
+          "receiver_round_trip_appointments": 256,
+          "outward_boundary_links": 408,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 58,
+          "boundary_links_sha256": "68dd80cfd22644afe326ed467745872bf8330496762597e3b7dd9240f190f6fb",
+          "owners_who_can_return": 19525
+        },
+        {
+          "receiver_round_trip_appointments": 384,
+          "outward_boundary_links": 594,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 74,
+          "boundary_links_sha256": "bad67197d9a5104741595d72ee4d246ed65426312065906c3655e6fbfd9ccef4",
+          "owners_who_can_return": 44185
+        }
+      ],
+      "all_native_ports_control": [
+        {
+          "receiver_round_trip_appointments": 128,
+          "outward_boundary_links": 227,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 21,
+          "boundary_links_sha256": "fa3b8ed574ee704d714278d254d8d52e3d56dc154922eaf3beec1048757cd79e",
+          "owners_who_can_return": 5249
+        },
+        {
+          "receiver_round_trip_appointments": 256,
+          "outward_boundary_links": 451,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 48,
+          "boundary_links_sha256": "7b8374de3c14d647f1720b0098c2fe4d69523caffd88ece5ed516f3e41eec4ad",
+          "owners_who_can_return": 20737
+        },
+        {
+          "receiver_round_trip_appointments": 384,
+          "outward_boundary_links": 675,
+          "crossing_links_with_a_booked_terminal_hand_on_the_same_link": 71,
+          "boundary_links_sha256": "102ee15b8e186590bd30506116148e234bef741d796fc1528d6503a45be76100",
+          "owners_who_can_return": 46465
+        }
+      ]
+    }
+  }
+}

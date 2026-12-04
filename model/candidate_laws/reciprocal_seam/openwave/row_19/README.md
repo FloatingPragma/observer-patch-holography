@@ -6,6 +6,8 @@ On the current Level 202 release, two native births give the first joint modular
 
 The same four arms give different individual electrical work payments but zero connected field work. The stress test must retain the collar information or measure an independent mechanical deformation of the same source. [Four work receipts and controls](../row_26/field_budget/README.md#what-the-observers-read)
 
+With both births on a single six-link face, more agreement adds 3/16 units of circulating field storage. The two ordinary repair payments and incoming field account for the entire change. This is a held electrical control for a resting-stress detector, not dark-sector stress. [Cofacial work experiment](COFACIAL_WORK.md)
+
 Counting both allowed coins at each birth gives four boundary completions per joint orientation word. That constant count cannot compensate the nonzero entropy slope around the biased reference. Two separate electric launches on the rim also give identical arrival responses for all sixteen completions. [Shared-region stationarity comparison](../row_26/causal_stationarity/README.md)
 
 The Level 202 neutral three-tag chamber adds a finite bound on a below-breakup cohort. Its energy and retention refer to the commissioned chamber. [Joint charge, energy and connected-occupation test](FILTERED_NEUTRAL.md)

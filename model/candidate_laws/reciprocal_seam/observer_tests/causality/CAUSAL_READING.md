@@ -6,6 +6,8 @@ Smooth 3+1D spacetime is an effective description of that history when the obser
 
 Use the selected 3+1 conversion to choose microscopic tests. On the archived early interval a smooth scale control leaves every causal pair and all nine marked clock rates unchanged while changing the interior volume. A measured population of independent events per proper four-volume, or a transverse ruler through uninstrumented interior, distinguishes the alternatives without calibrating to a gravity result. [Volume control and shared-boundary application](../../openwave/row_26/causal_stationarity/README.md)
 
+Standard causal-set chain and subinterval counts already distinguish the two later readouts at the same event count on both archived cuts. They offer geometry tests after calibration, and do not measure the independent overlap stress. [Small-diamond chain replay](CHAIN_READOUT.md)
+
 ## One discriminator, two observer records
 
 For each comparison, the observer set consists of exactly the owners of the events in the reconstructed closed interval. The central receiver is observer 0, native offset 1597151118. The [version-four chart receipt](order-geometry.json) lists the owner and local journal version for every event in that interval.

@@ -1,0 +1,360 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "archive_manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "tested_owner_counts_by_link_distance": {
+    "0": 10,
+    "1": 10,
+    "2": 12
+  },
+  "verified_bookings_by_link_distance": {
+    "1": 5,
+    "2": 2
+  },
+  "verified_native_bookings_touching_source_chart": 0,
+  "sampled_records_sha256": "9ac6acef6611e5e3a29ac1ef59d71a10b6c69c35ea6bca9ab5931b86b2dcb48e",
+  "records": [
+    {
+      "owner": 1597173322,
+      "links_to_source_chart": 0,
+      "terminal_status": 2,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173362,
+      "links_to_source_chart": 0,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173365,
+      "links_to_source_chart": 0,
+      "terminal_status": 3,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173369,
+      "links_to_source_chart": 0,
+      "terminal_status": 8,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173370,
+      "links_to_source_chart": 0,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173371,
+      "links_to_source_chart": 0,
+      "terminal_status": 3,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173372,
+      "links_to_source_chart": 0,
+      "terminal_status": 2,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173373,
+      "links_to_source_chart": 0,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173374,
+      "links_to_source_chart": 0,
+      "terminal_status": 3,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173375,
+      "links_to_source_chart": 0,
+      "terminal_status": 3,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173317,
+      "links_to_source_chart": 1,
+      "terminal_status": 2,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173323,
+      "links_to_source_chart": 1,
+      "terminal_status": 1,
+      "quadrature_byte": 8,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173320,
+      "detector_copy": 11,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173325,
+      "links_to_source_chart": 1,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173349,
+      "links_to_source_chart": 1,
+      "terminal_status": 1,
+      "quadrature_byte": 2,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173351,
+      "detector_copy": 18,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173354,
+      "links_to_source_chart": 1,
+      "terminal_status": 1,
+      "quadrature_byte": 0,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173355,
+      "detector_copy": 18,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173361,
+      "links_to_source_chart": 1,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173363,
+      "links_to_source_chart": 1,
+      "terminal_status": 1,
+      "quadrature_byte": 13,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173360,
+      "detector_copy": 9,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173366,
+      "links_to_source_chart": 1,
+      "terminal_status": 1,
+      "quadrature_byte": 0,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173367,
+      "detector_copy": 8,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173367,
+      "links_to_source_chart": 1,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173368,
+      "links_to_source_chart": 1,
+      "terminal_status": 4,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173319,
+      "links_to_source_chart": 2,
+      "terminal_status": 2,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173320,
+      "links_to_source_chart": 2,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173321,
+      "links_to_source_chart": 2,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173327,
+      "links_to_source_chart": 2,
+      "terminal_status": 1,
+      "quadrature_byte": 12,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173324,
+      "detector_copy": 9,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173333,
+      "links_to_source_chart": 2,
+      "terminal_status": 2,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173338,
+      "links_to_source_chart": 2,
+      "terminal_status": 2,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173348,
+      "links_to_source_chart": 2,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173351,
+      "links_to_source_chart": 2,
+      "terminal_status": 3,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173355,
+      "links_to_source_chart": 2,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173357,
+      "links_to_source_chart": 2,
+      "terminal_status": 1,
+      "quadrature_byte": 5,
+      "exposures": [
+        98,
+        182
+      ],
+      "booked_peer": 1597173359,
+      "detector_copy": 8,
+      "touches_source_chart": false
+    },
+    {
+      "owner": 1597173360,
+      "links_to_source_chart": 2,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "owner": 1597173364,
+      "links_to_source_chart": 2,
+      "terminal_status": 7,
+      "quadrature_byte": 255,
+      "exposures": [
+        65535,
+        65535
+      ]
+    }
+  ]
+}

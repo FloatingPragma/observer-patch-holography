@@ -1,0 +1,614 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "archiveManifestSha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "cameraSha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "ownersInOrder": [
+    1597173373,
+    1597173375,
+    1597173374,
+    1597173369,
+    1597173371,
+    1597173370,
+    1597173365,
+    1597173372,
+    1597173362,
+    1597173322
+  ],
+  "seamsInOrder": [
+    [
+      1597173373,
+      1597173375
+    ],
+    [
+      1597173375,
+      1597173374
+    ],
+    [
+      1597173374,
+      1597173369
+    ],
+    [
+      1597173369,
+      1597173371
+    ],
+    [
+      1597173371,
+      1597173370
+    ],
+    [
+      1597173370,
+      1597173373
+    ],
+    [
+      1597173373,
+      1597173365
+    ],
+    [
+      1597173375,
+      1597173372
+    ],
+    [
+      1597173374,
+      1597173362
+    ],
+    [
+      1597173369,
+      1597173322
+    ]
+  ],
+  "nativeBirthRanks": [
+    2,
+    5
+  ],
+  "pickupSeam": [
+    1597173375,
+    1597173374
+  ],
+  "nativePickupRank": 3,
+  "arbitraryCommissionedUpdate": "1/3, not a proper duration",
+  "energyUnit": "square of charge-third; no physical energy gain assumed",
+  "exitHeraldProbability": "1/4 per shot in any arm, retaining both coin values on each selected material exit",
+  "staticExitReference": {
+    "stocks": [
+      4,
+      5,
+      4,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "signedSeams": [
+      "3/2",
+      "-1/2",
+      "1/2",
+      "-3/2",
+      "-1/2",
+      "1/2",
+      "-1",
+      "-1",
+      "-1",
+      "-1"
+    ],
+    "curl": "0",
+    "magnetic": "0",
+    "fieldBudget": "19/4"
+  },
+  "referencePickupWork": "3",
+  "held11FromSingleCurrentShots": {
+    "signedSeams": [
+      "5/2",
+      "1/2",
+      "3/2",
+      "-1/2",
+      "1/2",
+      "3/2",
+      "-1",
+      "-1",
+      "-1",
+      "-1"
+    ],
+    "excessStorage": "3",
+    "nextMagnetic": "-2",
+    "nextPickupWork": "4"
+  },
+  "contrasts": {
+    "moreAgreement": {
+      "weightsOutOf16": [
+        6,
+        2,
+        2,
+        6
+      ],
+      "staticIncomingStorage": "-3/16",
+      "twoNativeRepairPayments": "3/8",
+      "releasedFieldStorage": "3/16",
+      "signedPickupWork": "0",
+      "afterAccountingForMeasuredIncomingStorageAndElectricalPayments": "0"
+    },
+    "lessAgreement": {
+      "weightsOutOf16": [
+        2,
+        6,
+        6,
+        2
+      ],
+      "staticIncomingStorage": "3/16",
+      "twoNativeRepairPayments": "-3/8",
+      "releasedFieldStorage": "-3/16",
+      "signedPickupWork": "0",
+      "afterAccountingForMeasuredIncomingStorageAndElectricalPayments": "0"
+    }
+  },
+  "shots": [
+    {
+      "word": [
+        0,
+        0
+      ],
+      "initial": {
+        "stocks": [
+          0,
+          6,
+          0,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "3/2",
+          "-1/2",
+          "1/2",
+          "-3/2",
+          "-1/2",
+          "1/2",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "0",
+        "magnetic": "0",
+        "fieldBudget": "19/4"
+      },
+      "records": [
+        {
+          "coin": 0,
+          "collar": -2,
+          "currentThirds": 0,
+          "prior": "3/2",
+          "outward": "3/2",
+          "peer": "-3/2",
+          "work": "0"
+        },
+        {
+          "coin": 0,
+          "collar": -2,
+          "currentThirds": 0,
+          "prior": "1/2",
+          "outward": "1/2",
+          "peer": "-1/2",
+          "work": "0"
+        }
+      ],
+      "release": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "3/2",
+          "-1/2",
+          "1/2",
+          "-3/2",
+          "-1/2",
+          "1/2",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "0",
+        "magnetic": "0",
+        "fieldBudget": "19/4"
+      },
+      "afterOneFieldUpdate": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "3/2",
+          "-1/2",
+          "1/2",
+          "-3/2",
+          "-1/2",
+          "1/2",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "0",
+        "magnetic": "0",
+        "fieldBudget": "19/4"
+      },
+      "pickupWork": "3",
+      "circulatingStorage": "0",
+      "repairWork": "0"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "initial": {
+        "stocks": [
+          0,
+          6,
+          6,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "2",
+          "0",
+          "-2",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "0",
+        "magnetic": "0",
+        "fieldBudget": "7"
+      },
+      "records": [
+        {
+          "coin": 0,
+          "collar": -2,
+          "currentThirds": 0,
+          "prior": "2",
+          "outward": "2",
+          "peer": "-2",
+          "work": "0"
+        },
+        {
+          "coin": 0,
+          "collar": 2,
+          "currentThirds": 3,
+          "prior": "-2",
+          "outward": "1",
+          "peer": "-1",
+          "work": "-3/2"
+        }
+      ],
+      "release": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "2",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "3",
+        "magnetic": "0",
+        "fieldBudget": "11/2"
+      },
+      "afterOneFieldUpdate": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "5/3",
+          "-1/3",
+          "2/3",
+          "-4/3",
+          "-1/3",
+          "2/3",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "1",
+        "magnetic": "-1",
+        "fieldBudget": "11/2"
+      },
+      "pickupWork": "7/2",
+      "circulatingStorage": "3/4",
+      "repairWork": "-3/2"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "initial": {
+        "stocks": [
+          6,
+          0,
+          0,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "0",
+        "magnetic": "0",
+        "fieldBudget": "4"
+      },
+      "records": [
+        {
+          "coin": 0,
+          "collar": 2,
+          "currentThirds": 3,
+          "prior": "-1",
+          "outward": "2",
+          "peer": "-2",
+          "work": "3/2"
+        },
+        {
+          "coin": 0,
+          "collar": -2,
+          "currentThirds": 0,
+          "prior": "1",
+          "outward": "1",
+          "peer": "-1",
+          "work": "0"
+        }
+      ],
+      "release": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "2",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "3",
+        "magnetic": "0",
+        "fieldBudget": "11/2"
+      },
+      "afterOneFieldUpdate": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "5/3",
+          "-1/3",
+          "2/3",
+          "-4/3",
+          "-1/3",
+          "2/3",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "1",
+        "magnetic": "-1",
+        "fieldBudget": "11/2"
+      },
+      "pickupWork": "7/2",
+      "circulatingStorage": "3/4",
+      "repairWork": "3/2"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "initial": {
+        "stocks": [
+          6,
+          0,
+          6,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "-1/2",
+          "1/2",
+          "-3/2",
+          "-1/2",
+          "1/2",
+          "3/2",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "0",
+        "magnetic": "0",
+        "fieldBudget": "19/4"
+      },
+      "records": [
+        {
+          "coin": 0,
+          "collar": 2,
+          "currentThirds": 3,
+          "prior": "-1/2",
+          "outward": "5/2",
+          "peer": "-5/2",
+          "work": "3"
+        },
+        {
+          "coin": 0,
+          "collar": 2,
+          "currentThirds": 3,
+          "prior": "-3/2",
+          "outward": "3/2",
+          "peer": "-3/2",
+          "work": "0"
+        }
+      ],
+      "release": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "5/2",
+          "1/2",
+          "3/2",
+          "-1/2",
+          "1/2",
+          "3/2",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "6",
+        "magnetic": "0",
+        "fieldBudget": "31/4"
+      },
+      "afterOneFieldUpdate": {
+        "stocks": [
+          4,
+          5,
+          4,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signedSeams": [
+          "11/6",
+          "-1/6",
+          "5/6",
+          "-7/6",
+          "-1/6",
+          "5/6",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "curl": "2",
+        "magnetic": "-2",
+        "fieldBudget": "31/4"
+      },
+      "pickupWork": "4",
+      "circulatingStorage": "3",
+      "repairWork": "3"
+    }
+  ]
+}
