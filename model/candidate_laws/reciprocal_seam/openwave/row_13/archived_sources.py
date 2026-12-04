@@ -267,6 +267,61 @@ def release_controls(owners, wedges):
     raise ValueError("No accessible disjoint connected terminal")
 
 
+def load_pockets(owners, home, routes, ports, weak_ports):
+    """Follow original stocks and the change in each signed pointer during one loading arm."""
+    # Local chamber port IDs are distinct from the archive's storage row IDs.
+    pockets = list(range(12))
+    check(set(owners).isdisjoint(pockets), "Archive and chamber register names overlap")
+    named = {p: p for p in owners} | dict.fromkeys(pockets)
+    labels = {None: 0}
+    for p, r in owners.items():
+        if r.material[1] == 1:
+            labels[p] = r.colour or {0: 4, -3: 5}[r.settled]
+        else:
+            labels[p] = {0: 0, 2: 6}[r.material[1]]
+        check(CHARGE_THIRDS[labels[p]] == r.settled, "Wrong archived input charge")
+    flux = Counter()
+
+    def exchange(a, b):
+        edge = tuple(sorted((a, b)))
+        orientation = 1 if a < b else -1
+        left, right = labels[named[a]], labels[named[b]]
+        term = swap_term(left, right, orientation * flux[edge])
+        check((term.left, term.right, term.amplitude) == (right, left, 1), "Incomplete loading exchange")
+        flux[edge] = orientation * term.flux
+        named[a], named[b] = named[b], named[a]
+
+    assigned = ports + weak_ports
+    sources = []
+    swaps = 0
+    for route, pocket in zip(routes, assigned, strict=True):
+        source = route[0]
+        sources.append(source)
+        there = list(zip(route, route[1:]))
+        program = there + there[:-1][::-1]
+        for a, b in program:
+            exchange(a, b)
+        exchange(home, pocket)
+        for a, b in reversed(program):
+            exchange(a, b)
+        swaps += 2 * len(program)
+    check(all(named[p] == (None if p in sources else p) for p in owners), "Displaced a source spectator")
+    check([named[p] for p in assigned] == sources and all(named[p] is None for p in set(pockets) - set(assigned)),
+          "Staging lost an original stock or filled an unused port")
+    divergence = Counter()
+    for (a, b), delta in flux.items():
+        divergence[a] += delta
+        divergence[b] -= delta
+    for p, origin in named.items():
+        before = owners[p].settled if p in owners else 0
+        check(divergence[p] == CHARGE_THIRDS[labels[origin]] - before, "Loading current violates local Gauss balance")
+    weak = sum(labels[named[p]] == 5 for p in pockets)
+    total = sum(divergence[p] for p in pockets)
+    check(weak == len(weak_ports) and total == 6 - 3 * weak, "Wrong weak load or chamber charge")
+    return {"inter_owner_swaps": swaps, "loading_port_swaps": len(assigned),
+            "weak_stocks": weak, "chamber_charge_thirds": total}
+
+
 def chamber_sources(owners):
     """Commission a transfer from six separately recorded stocks into the tagged collider preparation."""
     cells, _, _ = chamber()
@@ -311,28 +366,16 @@ def chamber_sources(owners):
         success = Fraction(int(labels in accepted), norm)
         # A return over the same contacts restores each intermediary owner after
         # exchanging the source stock with the vacant receiving register.
-        named = {p: p for p in owners}
-        pockets = {p: None for p in ports + [WEAK_C, WEAK_B]}
-        swaps = 0
         routes = []
-        for p, pocket in zip(sources, pockets, strict=True):
+        for p in sources:
             route = [p]
             while route[-1] != home:
                 route.append(parent[route[-1]])
             routes.append(route)
-            there = list(zip(route, route[1:]))
-            program = there + there[:-1][::-1]
-            for a, b in program:
-                named[a], named[b] = named[b], named[a]
-            # One supplied exchange couples the home data register to this pocket.
-            named[home], pockets[pocket] = pockets[pocket], named[home]
-            for a, b in reversed(program):
-                named[a], named[b] = named[b], named[a]
-            swaps += 2 * len(program)
-            check(pockets[pocket] == p and named[p] is None, "Staging lost the original stock")
-        check(all(named[p] == (None if p in sources else p) for p in owners), "Displaced a source spectator")
         counts = {}
-        for arm in ("uud", "udd"):
+        loading = {}
+        for arm, weak_ports in (("uud", [WEAK_C]), ("udd", [WEAK_C, WEAK_B])):
+            loading[arm] = load_pockets(owners, home, routes[:6 + len(weak_ports)], ports, weak_ports)
             clicks = int(rng.binomial(copies, float(success)))
             counts[arm] = {"accepted": clicks, "rejected": copies - clicks}
         records.append(
@@ -341,7 +384,7 @@ def chamber_sources(owners):
                 "colour_rows": sources[:6],
                 "lower_weak_rows": sources[6:],
                 "route_hops": [len(route) - 1 for route in routes],
-                "routing_swaps_for_udd": swaps,
+                "loading": loading,
                 "basis": list(labels),
                 "projector_probability": str(success),
                 "commissioned_clicks": counts,

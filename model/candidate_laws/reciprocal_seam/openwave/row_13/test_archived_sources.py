@@ -76,6 +76,12 @@ class ArchivedSources(unittest.TestCase):
             self.assertEqual(Fraction(g["projector_probability"]), Fraction(int(passes), 48))
             if passes:
                 positive.append(g["group"])
+            for arm, weak in (("uud", 1), ("udd", 2)):
+                loaded = g["loading"][arm]
+                bound = 6 + weak
+                swaps = sum(2 * max(0, 2 * h - 1) for h in g["route_hops"][:bound])
+                self.assertEqual(loaded, {"inter_owner_swaps": swaps, "loading_port_swaps": bound,
+                                          "weak_stocks": weak, "chamber_charge_thirds": 6 - 3 * weak})
             for counts in g["commissioned_clicks"].values():
                 self.assertEqual(sum(counts.values()), 4096)
                 if not passes:
