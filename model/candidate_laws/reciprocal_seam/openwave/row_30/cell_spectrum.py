@@ -19,6 +19,8 @@ from .port_transfer import MANIFEST_SHA, port_board
 OUT = Path(__file__).with_name("cell-spectrum.json")
 Y = sp.Symbol("y")  # y = twice the material energy minus 85
 LOW, HIGH = sp.Rational(-381, 100), sp.Rational(-377, 100)
+# Taylor remainder for the energy E=(85+F^{-1}(z))/2 on the lowest pair.
+INVERSE_REMAINDER = sp.Rational(51, 4*176**3)
 
 
 def twice_onsite():
@@ -84,7 +86,6 @@ def report():
         raise ValueError("The interval cannot contain the complete lowest pair")
     for expr in (first-176, 180-first, 51-second, 51+second):
         positive_on_low_interval(expr)
-    inverse_error = sp.Rational(51, 4*176**3)
     roots = p.intervals(eps=sp.Rational(1, 10**13))
     if len(roots) != 7 or p.count_roots(-sp.oo, LOW) or flat.count_roots(-sp.oo, HIGH):
         raise ValueError("A cone is missing or the lowest valley contains another line")
@@ -113,7 +114,7 @@ def report():
                 r = hypot(k, sqrt(3)*eta/2)
                 remainder = eta**2/4 + k**2/2
                 # The slope bound s < 1/352 and the inverse error bound are both exact.
-                error = spacing * (remainder/352 + float(inverse_error)*(r+spacing*remainder)**2)
+                error = spacing * (remainder/352 + float(INVERSE_REMAINDER)*(r+spacing*remainder)**2)
                 if max(abs(abs(w) - speed*r) for w in predicted) > error + 2e-9:
                     raise ValueError("Neutral material energy lies outside the proved cone bound")
                 panels.append({"period": period, "transverse_offset": eta, "longitudinal_offset": k,
@@ -125,7 +126,7 @@ def report():
             "Q_descending": list(map(int, q.all_coeffs())), "flat_descending": list(map(int, flat.all_coeffs())),
             "valley_doublets": cones, "flat_bands_including_multiplicity": flat.degree(),
             "lowest_twice_energy_interval": ["81.19", "81.23"],
-            "uniform_quadratic_inverse_remainder": str(inverse_error), "refinement": panels}
+            "uniform_quadratic_inverse_remainder": str(INVERSE_REMAINDER), "refinement": panels}
 
 
 if __name__ == "__main__":

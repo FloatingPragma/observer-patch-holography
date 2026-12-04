@@ -22,13 +22,13 @@ L(y)&=(y-1)^4(y^3-19y^2+13y+41)(y^3-17y^2+11y+37).
 \end{aligned}
 $$
 
-At either valley, $\rho=0$. All seven roots of $P$ are real and simple, and none coincides with a root of $Q$ or $L$. As a result each pair has nonzero first-order splitting in every direction away from the valley. The ten eigenvalues of $L$, including four at $E=43$, stay fixed throughout the zone. On the lowest pair the valley energy lies in $[40.6046176983,40.6046176984]$. Each of its two slopes has magnitude $s=1/(2|F'(y_*)|)\simeq0.0028113373$ per unit of $\rho$. Other pairs have different slopes, reaching about 0.023811 at the sixth valley line. The proof predicts all seven crossings. The physical receiver experiment addresses the lowest one. [Exact derivation](cell_spectrum.py) · [Independent full matrices](test_cell_spectrum.py)
+The Bloch symbol has two valleys at $(u,v)=\pm(4\pi/3,2\pi/3)$ modulo full turns. An untwisted $N$-period array contains both exactly when $3$ divides $N$. At either valley, $\rho=0$. All seven roots of $P$ are real and simple, and none coincides with a root of $Q$ or $L$. As a result each pair has nonzero first-order splitting in every direction away from the valley. The ten eigenvalues of $L$, including four at $E=43$, stay fixed throughout the zone. On the lowest pair the valley energy lies in $[40.6046176983,40.6046176984]$. Each of its two slopes has magnitude $s=1/(2|F'(y_*)|)\simeq0.0028113373$ per unit of $\rho$. Other pairs have different slopes, reaching about 0.023811 at the sixth valley line. The proof predicts all seven crossings. The physical receiver experiment addresses the lowest one. [Exact derivation](cell_spectrum.py) · [Independent full matrices](test_cell_spectrum.py)
 
 ## A bound for the massive longitudinal reading
 
 On $81.19\le x\le81.23$, exact rational root counts give $176<F'<180$ and $|F''|<51$, with derivatives in $y=x-85$. The endpoint values bracket $[-3,3]$. Thus the lowest two branches are the unique inverse images $F(y)=\pm\rho$ on that interval throughout the zone. Relative to the valley reference, the departure of either signed energy from $\pm s\rho$ is at most $C\rho^2$, with $C=51/(4\cdot176^3)$. This is Taylor's bound for the inverse function, including the factor of two from $x=2E$.
 
-Choose $v=2\pi/3+a\eta$, $u=\pi+v/2+ak$, and the clock $\tau=at$ for a refinement with $a=2\pi/N$. The two primitive translations determine $u,v$. Define $r=\sqrt{k^2+3\eta^2/4}$ and $B=k^2/2+\eta^2/4$. The identity $\rho=|2\cos(v/2)-e^{-iak}|$ and Taylor remainders for the two terms give $|\rho-ar|\le a^2 B$. Hence on the declared mode family
+Choose $v=2\pi/3+a\eta$, $u=\pi+v/2+ak$, and the clock $\tau=at$ for a refinement with $a=2\pi/N$. The two primitive translations determine $u,v$. On the untwisted refinement with $3\mid N$, the two winding indices are $N/3+\eta$ and $2N/3+k+\eta/2$. Thus $\eta$ and $k+\eta/2$ must be integers. Define $r=\sqrt{k^2+3\eta^2/4}$ and $B=k^2/2+\eta^2/4$. The identity $\rho=|2\cos(v/2)-e^{-iak}|$ and Taylor remainders for the two terms give $|\rho-ar|\le a^2 B$. Hence on the declared mode family
 
 $$
 \left|\frac{|E_\pm-E_*|}{a}-s r\right|

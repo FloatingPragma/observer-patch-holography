@@ -13,7 +13,7 @@
   ],
   "shots_per_bank": 33554432,
   "uniform_draw_bins": 4294967296,
-  "confidence_marginals": 267,
+  "confidence_marginals": 270,
   "reference_dimer": {
     "alternations_and_position": [
       [
@@ -75,6 +75,10 @@
     ],
     "calibration_ticks_and_right_clicks": [
       [
+        0.25,
+        4910232
+      ],
+      [
         0.5,
         16782652
       ],
@@ -86,6 +90,11 @@
         3,
         33554432
       ]
+    ],
+    "controller_max_exposure_per_tick_in_pi": 4,
+    "quarter_clock_exposure_per_tick_nano": [
+      3137469362,
+      3143220694
     ]
   },
   "K_current_positive_negative_zero": [
@@ -100,6 +109,10 @@
   "same_K_arms_longest_XY_bright": [
     33554432,
     16775865
+  ],
+  "quarter_turn_reference_XY_bright": [
+    16776577,
+    33554432
   ],
   "held": [
     {
@@ -123,6 +136,10 @@
       ],
       "mouth_symbol_prediction_nano": [
         45492,
+        46420
+      ],
+      "finite_magnitude_prediction_nano": [
+        45491,
         46420
       ],
       "signed_clock": [
@@ -190,6 +207,10 @@
           "signed_frequency_nano": [
             -46075,
             -45919
+          ],
+          "measured_clock_signed_frequency_nano": [
+            -46136,
+            -45895
           ]
         },
         {
@@ -256,6 +277,10 @@
           "signed_frequency_nano": [
             45917,
             46073
+          ],
+          "measured_clock_signed_frequency_nano": [
+            45893,
+            46134
           ]
         }
       ]
@@ -282,6 +307,10 @@
       "mouth_symbol_prediction_nano": [
         79164,
         80778
+      ],
+      "finite_magnitude_prediction_nano": [
+        79162,
+        80780
       ],
       "signed_clock": [
         {
@@ -348,6 +377,10 @@
           "signed_frequency_nano": [
             -80124,
             -79960
+          ],
+          "measured_clock_signed_frequency_nano": [
+            -80230,
+            -79918
           ]
         },
         {
@@ -414,6 +447,10 @@
           "signed_frequency_nano": [
             79967,
             80131
+          ],
+          "measured_clock_signed_frequency_nano": [
+            79925,
+            80237
           ]
         }
       ]
@@ -440,6 +477,10 @@
       "mouth_symbol_prediction_nano": [
         156075,
         159256
+      ],
+      "finite_magnitude_prediction_nano": [
+        156067,
+        159263
       ],
       "signed_clock": [
         {
@@ -506,6 +547,10 @@
           "signed_frequency_nano": [
             -157897,
             -157702
+          ],
+          "measured_clock_signed_frequency_nano": [
+            -158105,
+            -157620
           ]
         },
         {
@@ -572,6 +617,10 @@
           "signed_frequency_nano": [
             157719,
             157914
+          ],
+          "measured_clock_signed_frequency_nano": [
+            157637,
+            158122
           ]
         }
       ]
@@ -598,6 +647,10 @@
       "mouth_symbol_prediction_nano": [
         121082,
         123550
+      ],
+      "finite_magnitude_prediction_nano": [
+        121077,
+        123554
       ],
       "signed_clock": [
         {
@@ -664,6 +717,10 @@
           "signed_frequency_nano": [
             -122499,
             -122342
+          ],
+          "measured_clock_signed_frequency_nano": [
+            -122660,
+            -122278
           ]
         },
         {
@@ -730,6 +787,10 @@
           "signed_frequency_nano": [
             122365,
             122521
+          ],
+          "measured_clock_signed_frequency_nano": [
+            122301,
+            122683
           ]
         }
       ]

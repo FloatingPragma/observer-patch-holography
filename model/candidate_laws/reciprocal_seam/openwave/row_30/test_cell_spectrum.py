@@ -63,3 +63,29 @@ def test_predicted_branches_against_independent_complex_held_phase_matrix():
         moving.extend(np.roots(np.asarray(coeff, dtype=float)))
     np.testing.assert_allclose(actual, 85 + np.sort(np.array([*stationary, *moving])), rtol=0, atol=1e-8)
     assert matches(study.OUT, study.report())
+
+
+def test_real_space_untwisted_arrays_contain_both_valleys_only_at_allowed_periods():
+    # Assemble the two finite arrays from actual bonds without inserting Bloch phases.
+    # Each allowed valley contributes two lines at each of the seven energies.
+    p, _, _ = study.polynomials()
+    valley_energies = [(85 + float((lo+hi)/2))/2
+                       for (lo, hi), _ in p.intervals(eps=sp.Rational(1, 10**12))]
+    internal = study.port_board().internal_edges
+    for period, multiplicity in ((3, 4), (4, 0)):
+        sites = np.arange(24*period**2).reshape(period, period, 2, 12)
+        bonds = []
+        for m in range(period):
+            for n in range(period):
+                for cell in sites[m, n]:
+                    bonds.extend((cell[i], cell[j]) for i, j in internal)
+                for mouth, dm, dn in ((0, 0, 0), (2, -1, 0), (8, 0, -1)):
+                    neighbour = sites[(m+dm) % period, (n+dn) % period, 1, mouth]
+                    bonds.append((sites[m, n, 0, mouth], neighbour))
+        left, right = np.array(bonds).T
+        degrees = np.bincount(np.concatenate((left, right)), minlength=sites.size)
+        hamiltonian = np.diag(8.5*degrees)
+        hamiltonian[left, right] = hamiltonian[right, left] = -.5
+        levels = np.linalg.eigvalsh(hamiltonian)
+        for energy in valley_energies:
+            assert np.count_nonzero(abs(levels-energy) < 1e-8) == multiplicity

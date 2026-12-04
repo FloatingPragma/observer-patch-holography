@@ -14,6 +14,7 @@ from model.experiments.joined_seam.replay import VACANT, WEAK_UP
 from ...electric import repair_terms
 from ..receipts import matches
 from . import port_transfer
+from .cell_spectrum import INVERSE_REMAINDER
 
 
 OUT = Path(__file__).with_name("cell-readings.json")
@@ -39,6 +40,11 @@ def counts(name, probabilities):
 def bright(name, contrast):
     probability = (1 + float(contrast))/2
     return counts(name, [probability, 1-probability])[0]
+
+
+def path_counts(label, target, reference):
+    overlap = np.vdot(target, reference)
+    return [bright(label+"X", overlap.real), bright(label+"Y", overlap.imag)]
 
 
 def bonds(board):
@@ -138,10 +144,18 @@ def dimer_hand():
             stamps.append([tick, position])
     spectrum, columns = eigh(h)
     controls = []
-    for ticks in (.5, 1, 3):
+    for ticks in (.25, .5, 1, 3):
         state = columns @ (np.exp(-1j*pi*ticks*spectrum)*columns[0].conj())
         controls.append([ticks, counts(f"dimer/{ticks}", abs(state)**2)[1]])
-    return {"alternations_and_position": stamps, "calibration_ticks_and_right_clicks": controls}
+    # For tick duration T, the quarter-tick transfer probability is sin²(T/8).
+    # The controller's range 0 <= T <= 4*pi selects its increasing branch.
+    quarter_clicks = dict(controls)[.25]
+    duration = [8*asin(sqrt(p)) for p in binomial_interval(quarter_clicks)]
+    if not 0 < duration[0] <= pi <= duration[1] < 3*pi:
+        raise ValueError("Quarter-tick counts do not resolve the commissioned dimer scale")
+    return {"alternations_and_position": stamps, "calibration_ticks_and_right_clicks": controls,
+            "controller_max_exposure_per_tick_in_pi": 4,
+            "quarter_clock_exposure_per_tick_nano": nano_bounds(duration)}
 
 
 def binomial_interval(clicks):
@@ -199,7 +213,7 @@ def nano_bounds(pair):
     return [floor(pair[0]*1e9), ceil(pair[1]*1e9)]
 
 
-def spectroscopy(board, onsite, corner, carrier, plane, slope, direction):
+def spectroscopy(board, onsite, corner, carrier, plane, slope, direction, tick_duration_nano):
     signed = sources(corner, plane, direction)
     signed = np.column_stack([prepare_cell(board, s) for s in signed.T])
     indices = K + direction
@@ -208,8 +222,13 @@ def spectroscopy(board, onsite, corner, carrier, plane, slope, direction):
     displacement = np.asarray(measured) - K
     du, dv = displacement
     length = tau/N*sqrt((du-dv/2)**2 + .75*dv**2)
+    measured_u, measured_v = tau*np.asarray(measured)/N
+    symbol = abs(1+np.exp(-1j*measured_u)+np.exp(-1j*measured_v))
+    # Both signed branches share this bound on their magnitudes. Only the
+    # translation and current banks supply measured inputs to the forecast.
+    remainder = float(INVERSE_REMAINDER)*symbol**2
+    forecast = (max(0., slope[0]*symbol-remainder), slope[1]*symbol+remainder)
     u, v = tau*indices/N
-    symbol = abs(1+np.exp(-1j*u)+np.exp(-1j*v))
     h0 = block(onsite, *corner) - 40*np.eye(24)
     e0, vectors0 = eigh(h0)
     e, vectors = eigh(block(onsite, u, v) - 40*np.eye(24))
@@ -230,17 +249,24 @@ def spectroscopy(board, onsite, corner, carrier, plane, slope, direction):
             # K reference on the other path. All 24 components reach the combiner.
             target = vectors @ (np.exp(-1j*t*(e-carrier))*coeff)
             reference = vectors0 @ (np.exp(-1j*t*(e0-carrier))*ref)
-            overlap = np.vdot(target, reference)
-            readings.append([bright(f"{label}/{ticks}/X", overlap.real),
-                             bright(f"{label}/{ticks}/Y", overlap.imag)])
+            readings.append(path_counts(f"{label}/{ticks}/", target, reference))
         interval = phase_interval(readings, failed)
         if not interval[0] <= e[band][0]-carrier <= interval[1] or interval[0]*interval[1] <= 0:
             raise ValueError("Clock fails to resolve the signed line")
+        observed = sorted(sign*bound for bound in interval)
+        if max(forecast[0], observed[0]) > min(forecast[1], observed[1]):
+            raise ValueError("Held clock and spatial forecast disagree")
+        nominal = nano_bounds(interval)
+        # Reconstruct radians per exposure from the measured phase per tick.
+        # Both deposited endpoints carry a factor of 10^9, which cancels.
+        calibrated = [pi*f/t for f in nominal for t in tick_duration_nano]
         rows.append({"branch": sign, "coarse_window_failures": failed,
-                     "XY_bright_by_dimer_tick": readings, "signed_frequency_nano": nano_bounds(interval)})
+                     "XY_bright_by_dimer_tick": readings, "signed_frequency_nano": nominal,
+                     "measured_clock_signed_frequency_nano": nano_bounds((min(calibrated), max(calibrated)))})
     return {"translation_XY_bright": spatial, "measured_indices": measured,
             "linear_cone_prediction_nano": nano_bounds(np.asarray(slope)*length),
             "mouth_symbol_prediction_nano": nano_bounds(np.asarray(slope)*symbol),
+            "finite_magnitude_prediction_nano": nano_bounds(forecast),
             "signed_clock": rows}
 
 
@@ -291,19 +317,27 @@ def result():
     corner, carrier, plane = at_corner(onsite)
     clicks, slope = slope_calibration(corner, plane)
     reference = prepare_cell(board, sources(corner, plane, (1, 0))[:, 0])
-    e, modes = eigh(block(onsite, *corner) - 40*np.eye(24))
-    reference = modes @ (np.exp(-1j*pi*HAND_TICKS[-1]*(e-carrier)) * (modes.conj().T @ reference))
-    same = np.vdot(reference, reference)
-    marginals = 2 + len(OFFSETS)*(4 + 2*(1 + 2*len(HAND_TICKS))) + 2 + 3 + 3*4
+    h0 = block(onsite, *corner) - 40*np.eye(24)
+    if np.linalg.norm(h0 @ reference - carrier*reference) > 1e-12:
+        raise ValueError("The reference is outside the stationary corner doublet")
+    # The reference stays fixed in the carrier frame. Evolve the other arm
+    # through all 24 components, then calibrate both analyzer quadratures.
+    e, modes = eigh(h0)
+    target = modes @ (np.exp(-1j*pi*HAND_TICKS[-1]*(e-carrier)) * (modes.conj().T @ reference))
+    hand = dimer_hand()
+    dimer_banks = len(hand["calibration_ticks_and_right_clicks"])
+    marginals = 2 + len(OFFSETS)*(4 + 2*(1 + 2*len(HAND_TICKS))) + 4 + dimer_banks + 3*4
     if marginals > MAX_BANKS:
         raise ValueError("Registered comparison exceeds the simultaneous confidence budget")
     return {"chart_manifest_sha256": port_transfer.MANIFEST_SHA, "source_owner": board.offsets[0],
             "period": N, "K_indices": K.tolist(), "mouths_same_minus_m_minus_n": [0, 2, 8],
             "shots_per_bank": SHOTS, "uniform_draw_bins": GRID, "confidence_marginals": marginals,
-            "reference_dimer": dimer_hand(),
+            "reference_dimer": hand,
             "K_current_positive_negative_zero": clicks, "calibrated_cone_slope_nano": nano_bounds(slope),
-            "same_K_arms_longest_XY_bright": [bright("same-X", same.real), bright("same-Y", same.imag)],
-            "held": [spectroscopy(board, onsite, corner, carrier, plane, slope, d) for d in OFFSETS],
+            "same_K_arms_longest_XY_bright": path_counts("same-", target, reference),
+            "quarter_turn_reference_XY_bright": path_counts("quarter-turn-", target, 1j*reference),
+            "held": [spectroscopy(board, onsite, corner, carrier, plane, slope, d,
+                                  hand["quarter_clock_exposure_per_tick_nano"]) for d in OFFSETS],
             "strip_packet": packet(board, onsite, corner, carrier, plane)}
 
 
