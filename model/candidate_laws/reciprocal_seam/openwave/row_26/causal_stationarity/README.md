@@ -1,5 +1,7 @@
 # Which shared records can set the volume of a Level 202 region?
 
+On the two original inside owners we now have the causal interval, a repair-selected reference and a nonzero first-order information trade on the same birth stations. The interior sum and its exterior completions exchange one bit per unit increase in agreement at the reference. The area calibration has an independent, falsifiable one-bit target. [Shared birth diamond](SHARED_BIRTH_DIAMOND.md)
+
 The same observed causal history can guide the experiment. It specifies the named observers, events and accessible causal region. On the published smooth-spacetime branch the order supplies the local light-cone structure and an independently calibrated event density sets the volume scale. The area and entropy must then be read on the same surveyed region. No additional dynamical gravity derivation is needed for that test. [OPH order-and-count certificate](../../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1585) · [Fixed-volume stationarity proof](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L39) · [Frozen comparisons](PROTOCOL.md)
 
 ## Account for every matched completion at the two births
@@ -13,6 +15,8 @@ At three-quarters agreement the local marginal words are still fair. A slight we
 The [reference-selection replay](SELECTED_REFERENCE.md) independently checks the full native branch table. The matched exit has the same likelihood on each input word, so it does not select the full-probability reference. Two independently booked conditional exchanges give a fair reference control. The native output coin register itself is fair conditional on each input.
 
 Three [matched native carrier cuts](BOUNDARY_FIBRES.md) have the same side count but resolve 0, 1 or 2 independent crossing coins. Both endpoint readings confirm each coin, so counting a second copy as a second capacity does not work. This is a check of the boundary record convention before applying the proper-area theorem.
+
+Earlier primary services can select the incoming reference. On three Level 202 contact histories, conditioning on two births that survived comparisons with a common owner gives 6/11 agreement between their facing signs. Keeping that owner's archived opening single gives 1/2. Signed flux and outgoing weak charge together recover the incoming stock at both ends of all 428 two-ended births in the camera. The two-head current predicts a joint electric reading, with proper boundary area and material stress requiring separate calibrations. [Experiment, complete-sphere controls and entropy measurements](guard_reference/README.md)
 
 ## Read an independent response on the same aperture
 

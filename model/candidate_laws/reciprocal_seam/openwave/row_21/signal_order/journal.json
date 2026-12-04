@@ -1,0 +1,736 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "centre": 1597151118,
+  "version": 6,
+  "central_archived_receipts": 44,
+  "replayed_snapshots": 122,
+  "source_reference": {
+    "archive_offset": 1430349341,
+    "load": 0,
+    "native_central_arrival": 3000
+  },
+  "events_in_matrix_order": [
+    [
+      1597151118,
+      0
+    ],
+    [
+      1597151106,
+      1
+    ],
+    [
+      1597151113,
+      1
+    ],
+    [
+      1597151118,
+      1
+    ],
+    [
+      1597151119,
+      1
+    ],
+    [
+      1597150785,
+      2
+    ],
+    [
+      1597150790,
+      2
+    ],
+    [
+      1597151106,
+      2
+    ],
+    [
+      1597151107,
+      2
+    ],
+    [
+      1597151113,
+      2
+    ],
+    [
+      1597151115,
+      2
+    ],
+    [
+      1597151117,
+      2
+    ],
+    [
+      1597151118,
+      2
+    ],
+    [
+      1597151119,
+      2
+    ],
+    [
+      1597150785,
+      3
+    ],
+    [
+      1597150787,
+      3
+    ],
+    [
+      1597150790,
+      3
+    ],
+    [
+      1597150796,
+      3
+    ],
+    [
+      1597151104,
+      3
+    ],
+    [
+      1597151105,
+      3
+    ],
+    [
+      1597151106,
+      3
+    ],
+    [
+      1597151107,
+      3
+    ],
+    [
+      1597151112,
+      3
+    ],
+    [
+      1597151113,
+      3
+    ],
+    [
+      1597151114,
+      3
+    ],
+    [
+      1597151115,
+      3
+    ],
+    [
+      1597151117,
+      3
+    ],
+    [
+      1597151118,
+      3
+    ],
+    [
+      1597151119,
+      3
+    ],
+    [
+      1597150785,
+      4
+    ],
+    [
+      1597150790,
+      4
+    ],
+    [
+      1597151106,
+      4
+    ],
+    [
+      1597151107,
+      4
+    ],
+    [
+      1597151113,
+      4
+    ],
+    [
+      1597151115,
+      4
+    ],
+    [
+      1597151117,
+      4
+    ],
+    [
+      1597151118,
+      4
+    ],
+    [
+      1597151119,
+      4
+    ],
+    [
+      1597151106,
+      5
+    ],
+    [
+      1597151113,
+      5
+    ],
+    [
+      1597151118,
+      5
+    ],
+    [
+      1597151119,
+      5
+    ],
+    [
+      1597151118,
+      6
+    ]
+  ],
+  "matrix": [
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "010101010101010101010101010101010101010101010101010101010101010101010101010101010101",
+      "productive_receiver_bits_hex": "0x7fffffffffe",
+      "fresh_receiver_bits_hex": "0x7fffffffffe"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000200040200000002000202000102020402000200000002020201040202020202020402020202",
+      "productive_receiver_bits_hex": "0x7fff8bed1a0",
+      "fresh_receiver_bits_hex": "0x7fff8bed1a0"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000002000004020002000000020200000100020402020002010102010104020102010104020102",
+      "productive_receiver_bits_hex": "0x7fffbd31640",
+      "fresh_receiver_bits_hex": "0x7fffbd31640"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000020002000004020100020000000202000200020104020102020202020104020202040204",
+      "productive_receiver_bits_hex": "0x7fffeb17280",
+      "fresh_receiver_bits_hex": "0x7fffeb17280"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000101030000000000000100000100000101030101010101000101030101010301",
+      "productive_receiver_bits_hex": "0x7fffc903800",
+      "fresh_receiver_bits_hex": "0x7fffd903800"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000904000200000300000000000000000901030200000002000301020202",
+      "productive_receiver_bits_hex": "0x7d1e012c000",
+      "fresh_receiver_bits_hex": "0x7d1e012c000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000000070200000000000100000000000107000001010000000001000000",
+      "productive_receiver_bits_hex": "0x7d660830000",
+      "fresh_receiver_bits_hex": "0x7d660830000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000200000000000a040000000000040002000a0403000004040a03040404",
+      "productive_receiver_bits_hex": "0x7f3a8304000",
+      "fresh_receiver_bits_hex": "0x7f3a8304000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000003030108000000000000000100010800000001000101010101",
+      "productive_receiver_bits_hex": "0x7d1a03c0000",
+      "fresh_receiver_bits_hex": "0x7d1a03c0000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000040000000000000900030001000004010009030001000109010001",
+      "productive_receiver_bits_hex": "0x7f6ca810000",
+      "fresh_receiver_bits_hex": "0x7f6ca810000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000000000000040203090000000002000002090201000102010101",
+      "productive_receiver_bits_hex": "0x7de43c00000",
+      "fresh_receiver_bits_hex": "0x7de43c00000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000000000000000600020000000000000601020100010201",
+      "productive_receiver_bits_hex": "0x7f814000000",
+      "fresh_receiver_bits_hex": "0x7fc15000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000200000300000009030102020203020209030203090309",
+      "productive_receiver_bits_hex": "0x7fff8900000",
+      "fresh_receiver_bits_hex": "0x7fff8900000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000000000000000101060000010000000101060100010601",
+      "productive_receiver_bits_hex": "0x7fa9c000000",
+      "fresh_receiver_bits_hex": "0x7fa9c000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000000000000001000030000000000000300030003",
+      "productive_receiver_bits_hex": "0x540a0000000",
+      "fresh_receiver_bits_hex": "0x540a0000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000000000000000200000000000000000200000002",
+      "productive_receiver_bits_hex": "0x44020000000",
+      "fresh_receiver_bits_hex": "0x44020000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000000000000000e000002000000000002000000",
+      "productive_receiver_bits_hex": "0x58240000000",
+      "fresh_receiver_bits_hex": "0x58240000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000000000404000000000000000303000003",
+      "productive_receiver_bits_hex": "0x4c060000000",
+      "fresh_receiver_bits_hex": "0x4c060000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000000000000000200000000000000000000",
+      "productive_receiver_bits_hex": "0x44100000000",
+      "fresh_receiver_bits_hex": "0x44100000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000000000000000300000000000300000003",
+      "productive_receiver_bits_hex": "0x44100000000",
+      "fresh_receiver_bits_hex": "0x44100000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000200100400000003001002030303",
+      "productive_receiver_bits_hex": "0x7d1a0000000",
+      "fresh_receiver_bits_hex": "0x7d1a0000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000000020f00000000000200020002",
+      "productive_receiver_bits_hex": "0x54180000000",
+      "fresh_receiver_bits_hex": "0x54180000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000000000000030000000003000003",
+      "productive_receiver_bits_hex": "0x48400000000",
+      "fresh_receiver_bits_hex": "0x48400000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000400000f03000100010f010001",
+      "productive_receiver_bits_hex": "0x7d640000000",
+      "fresh_receiver_bits_hex": "0x7d640000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000000040600000004000504",
+      "productive_receiver_bits_hex": "0x68c00000000",
+      "fresh_receiver_bits_hex": "0x68c00000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000000004100000000004020002",
+      "productive_receiver_bits_hex": "0x58600000000",
+      "fresh_receiver_bits_hex": "0x58600000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000b00030000020302",
+      "productive_receiver_bits_hex": "0x72800000000",
+      "fresh_receiver_bits_hex": "0x72800000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000002000300000f0402030f040f",
+      "productive_receiver_bits_hex": "0x7f280000000",
+      "fresh_receiver_bits_hex": "0x7f280000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000002010b0100010b01",
+      "productive_receiver_bits_hex": "0x7f800000000",
+      "fresh_receiver_bits_hex": "0x7f800000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000000000500000005",
+      "productive_receiver_bits_hex": "0x44000000000",
+      "fresh_receiver_bits_hex": "0x44000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000000000003000000",
+      "productive_receiver_bits_hex": "0x48000000000",
+      "fresh_receiver_bits_hex": "0x48000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000000001700050005",
+      "productive_receiver_bits_hex": "0x54000000000",
+      "fresh_receiver_bits_hex": "0x54000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000300000003",
+      "productive_receiver_bits_hex": "0x44000000000",
+      "fresh_receiver_bits_hex": "0x44000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000000000018020002",
+      "productive_receiver_bits_hex": "0x58000000000",
+      "fresh_receiver_bits_hex": "0x58000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000000007000003",
+      "productive_receiver_bits_hex": "0x48000000000",
+      "fresh_receiver_bits_hex": "0x48000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000000000504",
+      "productive_receiver_bits_hex": "0x60000000000",
+      "fresh_receiver_bits_hex": "0x60000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000202140314",
+      "productive_receiver_bits_hex": "0x7c000000000",
+      "fresh_receiver_bits_hex": "0x7c000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "0000021202",
+      "productive_receiver_bits_hex": "0x70000000000",
+      "fresh_receiver_bits_hex": "0x70000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "00000008",
+      "productive_receiver_bits_hex": "0x40000000000",
+      "fresh_receiver_bits_hex": "0x40000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "000003",
+      "productive_receiver_bits_hex": "0x40000000000",
+      "fresh_receiver_bits_hex": "0x40000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "001d",
+      "productive_receiver_bits_hex": "0x40000000000",
+      "fresh_receiver_bits_hex": "0x40000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "04",
+      "productive_receiver_bits_hex": "0x40000000000",
+      "fresh_receiver_bits_hex": "0x40000000000"
+    },
+    {
+      "carried_origin_counts_at_later_indices_u8_hex": "",
+      "productive_receiver_bits_hex": "0x0",
+      "fresh_receiver_bits_hex": "0x0"
+    }
+  ],
+  "event_pairs_examined": 903,
+  "carried_rank_histogram": [
+    [
+      0,
+      540
+    ],
+    [
+      1,
+      122
+    ],
+    [
+      2,
+      103
+    ],
+    [
+      3,
+      48
+    ],
+    [
+      4,
+      38
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      15,
+      6
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      23,
+      1
+    ],
+    [
+      24,
+      1
+    ],
+    [
+      29,
+      1
+    ]
+  ],
+  "productive_pairs": 381,
+  "fresh_pairs": 384,
+  "fresh_without_productive_pair_indices": [
+    [
+      4,
+      24
+    ],
+    [
+      11,
+      24
+    ],
+    [
+      11,
+      34
+    ]
+  ],
+  "productive_without_single_lineage_pairs": [
+    [
+      4,
+      34
+    ],
+    [
+      6,
+      36
+    ],
+    [
+      6,
+      38
+    ],
+    [
+      6,
+      40
+    ],
+    [
+      6,
+      41
+    ],
+    [
+      6,
+      42
+    ],
+    [
+      9,
+      37
+    ],
+    [
+      9,
+      41
+    ],
+    [
+      11,
+      39
+    ],
+    [
+      13,
+      33
+    ],
+    [
+      13,
+      39
+    ],
+    [
+      16,
+      40
+    ],
+    [
+      16,
+      42
+    ],
+    [
+      18,
+      38
+    ],
+    [
+      18,
+      42
+    ],
+    [
+      23,
+      41
+    ],
+    [
+      28,
+      39
+    ],
+    [
+      30,
+      42
+    ]
+  ],
+  "nontransitive_lineage_witness": {
+    "source_middle_receiver_indices": [
+      4,
+      12,
+      34
+    ],
+    "source_to_middle_origins": [
+      1597151117
+    ],
+    "middle_to_receiver_origins": [
+      1597150785,
+      1597151107
+    ]
+  },
+  "disputed_gateway": {
+    "source": [
+      1597151117,
+      2
+    ],
+    "receiver": [
+      1597151114,
+      3
+    ],
+    "slot": 2,
+    "source_words": [
+      [
+        1597151114,
+        0
+      ],
+      [
+        1597151115,
+        1
+      ],
+      [
+        1597151117,
+        2
+      ],
+      [
+        1597151118,
+        2
+      ],
+      [
+        1597151119,
+        1
+      ],
+      [
+        1597151161,
+        1
+      ]
+    ],
+    "receiver_previous_words": [
+      [
+        1597151112,
+        1
+      ],
+      [
+        1597151113,
+        1
+      ],
+      [
+        1597151114,
+        0
+      ],
+      [
+        1597151115,
+        1
+      ],
+      [
+        1597151117,
+        2
+      ],
+      [
+        1597151119,
+        1
+      ],
+      [
+        1597151161,
+        1
+      ],
+      [
+        1597151163,
+        2
+      ],
+      [
+        1597151166,
+        0
+      ]
+    ],
+    "native_new_origins_and_slots": [
+      [
+        1597150788,
+        1
+      ],
+      [
+        1597150790,
+        1
+      ],
+      [
+        1597151118,
+        1
+      ],
+      [
+        1597151154,
+        0
+      ],
+      [
+        1597151160,
+        0
+      ],
+      [
+        1597151162,
+        0
+      ],
+      [
+        1597151167,
+        0
+      ]
+    ],
+    "existing_address_offers": 4096,
+    "distinct_receiver_catalogues": 1,
+    "opening_load_version_slot_and_receiver_reading": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        2
+      ]
+    ],
+    "whole_consultation_omitted_same_complete_window": true,
+    "fresh_load_first_slot_and_receiver_reading": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "one_version_late_detected_at_registered_event": false
+  }
+}

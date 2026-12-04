@@ -1,0 +1,912 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "electric_i8_sha256": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+  "operator_sources": {
+    "electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+    "replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806"
+  },
+  "current_bins_in_e": [
+    -1,
+    0,
+    1
+  ],
+  "archive_checks": {
+    "camera_owners": 10210,
+    "two_ended_births": 428,
+    "sorted_birth_and_electric_readings_sha256": "a8eb77c90df3ab889fc8dcd61524965f670ade3cb8948859da531e8478ffb51e",
+    "counts_by_left_double_bit_and_current_minus_zero_plus": [
+      [
+        98,
+        120,
+        0
+      ],
+      [
+        0,
+        106,
+        104
+      ]
+    ]
+  },
+  "apertures": [
+    {
+      "selection": "original_lexical",
+      "oriented_births": [
+        [
+          1597173462,
+          1597173463
+        ],
+        [
+          1597173417,
+          1597173422
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        -3,
+        -3
+      ],
+      "archived_released_left_charge_thirds": [
+        -3,
+        -3
+      ],
+      "archived_recovered_double_bits": [
+        0,
+        0
+      ],
+      "sign_agreement": "1/2",
+      "sign_word_probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "joint_current_e": [
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ]
+      ],
+      "covariance_e_squared": "0",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "cofacial_lexical",
+      "oriented_births": [
+        [
+          1597173373,
+          1597173375
+        ],
+        [
+          1597173369,
+          1597173374
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        0,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        0,
+        0
+      ],
+      "archived_recovered_double_bits": [
+        0,
+        0
+      ],
+      "sign_agreement": "1/2",
+      "sign_word_probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "joint_current_e": [
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ]
+      ],
+      "covariance_e_squared": "0",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "cofacial_registered_electrical_orientation",
+      "oriented_births": [
+        [
+          1597173373,
+          1597173375
+        ],
+        [
+          1597173374,
+          1597173369
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        0,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        0,
+        -3
+      ],
+      "archived_recovered_double_bits": [
+        0,
+        1
+      ],
+      "sign_agreement": "1/2",
+      "sign_word_probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "joint_current_e": [
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ]
+      ],
+      "covariance_e_squared": "0",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "bridge_A_lexical",
+      "oriented_births": [
+        [
+          1597173349,
+          1597173351
+        ],
+        [
+          1597173354,
+          1597173365
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        3,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        0,
+        -3
+      ],
+      "archived_recovered_double_bits": [
+        1,
+        1
+      ],
+      "sign_agreement": "6/11",
+      "sign_word_probabilities": [
+        "3/11",
+        "5/22",
+        "5/22",
+        "3/11"
+      ],
+      "joint_current_e": [
+        [
+          "3/44",
+          "1/8",
+          "5/88"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "5/88",
+          "1/8",
+          "3/44"
+        ]
+      ],
+      "covariance_e_squared": "1/44",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "3/11",
+          "1/2",
+          "5/22"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "5/22",
+          "1/2",
+          "3/11"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "bridge_A_shared_owner_facing",
+      "oriented_births": [
+        [
+          1597173349,
+          1597173351
+        ],
+        [
+          1597173354,
+          1597173365
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        3,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        0,
+        -3
+      ],
+      "archived_recovered_double_bits": [
+        1,
+        1
+      ],
+      "sign_agreement": "6/11",
+      "sign_word_probabilities": [
+        "3/11",
+        "5/22",
+        "5/22",
+        "3/11"
+      ],
+      "joint_current_e": [
+        [
+          "3/44",
+          "1/8",
+          "5/88"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "5/88",
+          "1/8",
+          "3/44"
+        ]
+      ],
+      "covariance_e_squared": "1/44",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "3/11",
+          "1/2",
+          "5/22"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "5/22",
+          "1/2",
+          "3/11"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "bridge_B_lexical",
+      "oriented_births": [
+        [
+          1597169941,
+          1597169949
+        ],
+        [
+          1597169969,
+          1597169980
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        0,
+        3
+      ],
+      "archived_released_left_charge_thirds": [
+        -3,
+        0
+      ],
+      "archived_recovered_double_bits": [
+        1,
+        1
+      ],
+      "sign_agreement": "5/11",
+      "sign_word_probabilities": [
+        "5/22",
+        "3/11",
+        "3/11",
+        "5/22"
+      ],
+      "joint_current_e": [
+        [
+          "5/88",
+          "1/8",
+          "3/44"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "3/44",
+          "1/8",
+          "5/88"
+        ]
+      ],
+      "covariance_e_squared": "-1/44",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "5/22",
+          "1/2",
+          "3/11"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "3/11",
+          "1/2",
+          "5/22"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "bridge_B_shared_owner_facing",
+      "oriented_births": [
+        [
+          1597169949,
+          1597169941
+        ],
+        [
+          1597169969,
+          1597169980
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        0,
+        3
+      ],
+      "archived_released_left_charge_thirds": [
+        0,
+        0
+      ],
+      "archived_recovered_double_bits": [
+        0,
+        1
+      ],
+      "sign_agreement": "6/11",
+      "sign_word_probabilities": [
+        "3/11",
+        "5/22",
+        "5/22",
+        "3/11"
+      ],
+      "joint_current_e": [
+        [
+          "3/44",
+          "1/8",
+          "5/88"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "5/88",
+          "1/8",
+          "3/44"
+        ]
+      ],
+      "covariance_e_squared": "1/44",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "3/11",
+          "1/2",
+          "5/22"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "5/22",
+          "1/2",
+          "3/11"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "bridge_C_lexical",
+      "oriented_births": [
+        [
+          1597175061,
+          1597175069
+        ],
+        [
+          1597175093,
+          1597175095
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        0,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        -3,
+        0
+      ],
+      "archived_recovered_double_bits": [
+        1,
+        0
+      ],
+      "sign_agreement": "5/11",
+      "sign_word_probabilities": [
+        "5/22",
+        "3/11",
+        "3/11",
+        "5/22"
+      ],
+      "joint_current_e": [
+        [
+          "5/88",
+          "1/8",
+          "3/44"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "3/44",
+          "1/8",
+          "5/88"
+        ]
+      ],
+      "covariance_e_squared": "-1/44",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "5/22",
+          "1/2",
+          "3/11"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "3/11",
+          "1/2",
+          "5/22"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "bridge_C_shared_owner_facing",
+      "oriented_births": [
+        [
+          1597175061,
+          1597175069
+        ],
+        [
+          1597175095,
+          1597175093
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        0,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        -3,
+        -3
+      ],
+      "archived_recovered_double_bits": [
+        1,
+        1
+      ],
+      "sign_agreement": "6/11",
+      "sign_word_probabilities": [
+        "3/11",
+        "5/22",
+        "5/22",
+        "3/11"
+      ],
+      "joint_current_e": [
+        [
+          "3/44",
+          "1/8",
+          "5/88"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "5/88",
+          "1/8",
+          "3/44"
+        ]
+      ],
+      "covariance_e_squared": "1/44",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "3/11",
+          "1/2",
+          "5/22"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "5/22",
+          "1/2",
+          "3/11"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "forced_equal_mask_visible",
+      "oriented_births": [
+        [
+          1597158625,
+          1597158627
+        ],
+        [
+          1597158630,
+          1597158631
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        -3,
+        0
+      ],
+      "archived_released_left_charge_thirds": [
+        -3,
+        0
+      ],
+      "archived_recovered_double_bits": [
+        0,
+        0
+      ],
+      "sign_agreement": "1",
+      "sign_word_probabilities": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "joint_current_e": [
+        [
+          "1/8",
+          "1/8",
+          "0"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "0",
+          "1/8",
+          "1/8"
+        ]
+      ],
+      "covariance_e_squared": "1/4",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "0",
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "selection": "forced_opposite_mask_visible",
+      "oriented_births": [
+        [
+          1597150737,
+          1597150914
+        ],
+        [
+          1597150742,
+          1597150748
+        ]
+      ],
+      "archived_signed_increment_thirds": [
+        -3,
+        3
+      ],
+      "archived_released_left_charge_thirds": [
+        -3,
+        0
+      ],
+      "archived_recovered_double_bits": [
+        0,
+        1
+      ],
+      "sign_agreement": "0",
+      "sign_word_probabilities": [
+        "0",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "joint_current_e": [
+        [
+          "0",
+          "1/8",
+          "1/8"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "1/8",
+          "1/8",
+          "0"
+        ]
+      ],
+      "covariance_e_squared": "-1/4",
+      "second_current_given_first_minus_zero_plus": [
+        [
+          "0",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      ],
+      "released_left_charge_probabilities_mm_m0_0m_00": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "magnitudes_00_01_10_11": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    }
+  ],
+  "parked_two_link_instrument": {
+    "active_births": 0,
+    "signed_increment_thirds": [
+      0,
+      0
+    ],
+    "probability_zero_on_both": "1"
+  }
+}

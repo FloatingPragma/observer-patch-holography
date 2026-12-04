@@ -1,6 +1,16 @@
 # OW-26 draft · Derive the inward pull and its strength from observer records
 
+Two outside observers can distinguish all 132 joint records of the six-owner preparation. Their completion counts give a stationary information budget for every interior probability transfer. A separate measurement of the six bonds at the guards gives the same change in regional opening score. On a five-face field source, a freely spreading neutral probe moved appreciably and its full position distribution agreed at source energies 0, 27 and 108. An independent causal-chart test preserves station clocks and radii while changing release acceleration. OW‑26 remains open on the physical source-to-motion implication. [Direct acquisitions and theorem audit](../rim_capacity/README.md)
+
+Two birth pairs and their shared neighbour now supply a direct finite implication. At sign agreement x the next witness gains one unit with probability x/12 when prepared vacant, or loses one with the same probability when prepared double. The mean squared charge increment divided by two is 3x/16 across balanced challenges. It calibrates the change in the six-owner opening score on this family. OW‑26 still needs an implication for the measured inward acceleration of released masses at different radii and a value of G from the law. [Observer records and direct proofs](../agreed_records/README.md)
+
+Six reciprocal ranges on the original birth aperture describe a line. A four-beacon survey has positive three-dimensional volume, but a fifth owner makes a common flat placement impossible. On Mario Poneder’s six-owner overlap the ordinary entropy slope is ln(5)/6. The unmarked causal links supply no long-range static response. A local guard transmits only one seventh of an incoming distribution contrast per unread step. The earlier ten-frame proof and its two calibrated source examples verify on their own domains. [Four routes, measured outcomes and source scope](../four_routes/README.md)
+
 **HOLD · Research draft only.** OpenWave asks for attraction with an inverse-square radial dependence between masses on the GEM route. The strength is credited only if it follows without fitting. The official cell is 🚧. [Official test](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L130) · [Current cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L462) · [Pin and common audit](../../gravity_submissions/README.md)
+
+The two inside observers’ intervals now fit a common 30-event surface and bulk chart on the same birth stations as the entropy measurement. A zero inside sum admits eight exterior completions and either extreme admits four. This gives a signed one-bit area target at matched proper volume if the physical edge map holds. [Matched causal interval and boundary premise](../../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
+A six-seam work circuit now stores 27 field-energy units with exactly the same final stocks. Two separated circuits store 54 at both two and four enrolled face crossings. The electrical interaction is zero. A different static neutral source stores 3/2 units. The static GEM inference still requires a physical active mass and an independently normalized radial gravitational flux on the decoded source. [Complete mounted and Collider comparison](../../row_26/neutral_field_source/README.md)
 
 ## Draft result and exact scope
 
@@ -13,6 +23,8 @@ The same Level 202 chart resolves opposite signed electrical circulation and hol
 The finite [reference-selection proof](../causal_stationarity/SELECTED_REFERENCE.md) and exact native replay show that all four incoming words retain their probabilities under the matched acceptance rule. A selected fair distribution, or a different decoded boundary with matching completion weights, must be established on the same proper region before applying the fixed-volume stationarity theorem.
 
 The [matched-cut replay](../causal_stationarity/BOUNDARY_FIBRES.md) counts 1, 2 and 4 distinct independent coin words on the same carrier perimeter. It excludes this partial readout as a geometric area proxy and verifies that copies do not add capacity. Stationarity still needs the selected reference and the full proper-area boundary of the same observer region.
+
+The [new primary Book replay](../causal_stationarity/PRIMARY_REFERENCE.md) proves a selected fair reference on the restricted 16-record projection. It holds the admitted Book and ordinary independent initialization fixed. That result cannot calibrate the proper area or supply the complete regional stress by itself.
 
 ## What would clear the scientific hold
 

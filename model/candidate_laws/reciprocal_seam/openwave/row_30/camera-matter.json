@@ -1,0 +1,689 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "run": "level202-r7904",
+  "center": 1557806886,
+  "radius": 24,
+  "prime": 65521,
+  "shots_per_bank": 16777216,
+  "seed": 300492,
+  "counter_cdf_grid": 1099511627776,
+  "charts": {
+    "archived_enrollment": {
+      "edges": 1148,
+      "owners": 901,
+      "A_sites": 432,
+      "interior_B": 1557804352,
+      "interior_depth": 4,
+      "irregular_B": 1557806174,
+      "irregular_degree": 2,
+      "dirac_first_amplitude_order_on_B": {
+        "1": 195,
+        "2": 139,
+        "3": 94,
+        "4": 27,
+        "5": 10
+      },
+      "dirac_B_dark_at_all_times": 4,
+      "interior_first_amplitude_order": 5,
+      "rank_of_twice_H_minus_51I": 901,
+      "pure_sublattice_columns": [
+        "side",
+        "degree",
+        "sites",
+        "nullity"
+      ],
+      "pure_sublattice_lines": [
+        [
+          "A",
+          0,
+          1,
+          1
+        ],
+        [
+          "A",
+          1,
+          8,
+          0
+        ],
+        [
+          "A",
+          2,
+          129,
+          0
+        ],
+        [
+          "A",
+          3,
+          294,
+          0
+        ],
+        [
+          "B",
+          0,
+          4,
+          4
+        ],
+        [
+          "B",
+          1,
+          52,
+          1
+        ],
+        [
+          "B",
+          2,
+          143,
+          0
+        ],
+        [
+          "B",
+          3,
+          270,
+          0
+        ]
+      ],
+      "compact_control": [
+        {
+          "leaves": [
+            1557803280,
+            1557803281
+          ],
+          "receiver": 1557803283,
+          "relative_sign": -1,
+          "probability_at_one_eighth": 0.0,
+          "arrivals": 0
+        },
+        {
+          "leaves": [
+            1557803280,
+            1557803281
+          ],
+          "receiver": 1557803283,
+          "relative_sign": 1,
+          "probability_at_one_eighth": 0.0052597362,
+          "arrivals": 87504
+        }
+      ],
+      "terminal_bins": [
+        "interior_B",
+        "irregular_B",
+        "other_B",
+        "A"
+      ],
+      "readings": [
+        {
+          "mode": [
+            0,
+            0
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.4646313992,
+          "camera_probabilities": [
+            0.0010754609,
+            7.91581e-05,
+            0.201385285,
+            0.797460096
+          ],
+          "receiver_counts": [
+            18051,
+            1308,
+            3375890,
+            13381967
+          ]
+        },
+        {
+          "mode": [
+            0,
+            0
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.0199148567,
+          "camera_probabilities": [
+            2.92655e-05,
+            4.76376e-05,
+            0.3467484776,
+            0.6531746193
+          ],
+          "receiver_counts": [
+            508,
+            830,
+            5820135,
+            10955743
+          ]
+        },
+        {
+          "mode": [
+            0,
+            0
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.0780730206,
+          "camera_probabilities": [
+            0.0001284588,
+            2.87482e-05,
+            0.506135148,
+            0.4937076449
+          ],
+          "receiver_counts": [
+            2216,
+            485,
+            8488842,
+            8285673
+          ]
+        },
+        {
+          "mode": [
+            32,
+            16
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.0,
+          "camera_probabilities": [
+            0.0,
+            2.08902e-05,
+            0.0426046331,
+            0.9573744767
+          ],
+          "receiver_counts": [
+            0,
+            354,
+            715457,
+            16061405
+          ]
+        },
+        {
+          "mode": [
+            32,
+            16
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.0,
+          "camera_probabilities": [
+            1.4482e-06,
+            1.28675e-05,
+            0.2787617874,
+            0.721223897
+          ],
+          "receiver_counts": [
+            21,
+            215,
+            4673893,
+            12103087
+          ]
+        },
+        {
+          "mode": [
+            32,
+            16
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.0,
+          "camera_probabilities": [
+            0.0002987835,
+            3.29643e-05,
+            0.3430519188,
+            0.6566163334
+          ],
+          "receiver_counts": [
+            4988,
+            586,
+            5753377,
+            11018265
+          ]
+        },
+        {
+          "mode": [
+            31,
+            14
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.0029543481,
+          "camera_probabilities": [
+            6.8433e-06,
+            1.59977e-05,
+            0.0440614434,
+            0.9559157156
+          ],
+          "receiver_counts": [
+            122,
+            292,
+            739310,
+            16037492
+          ]
+        },
+        {
+          "mode": [
+            31,
+            14
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.0465746119,
+          "camera_probabilities": [
+            0.0001341247,
+            9.1395e-06,
+            0.2950404518,
+            0.7048162839
+          ],
+          "receiver_counts": [
+            2260,
+            150,
+            4947484,
+            11827322
+          ]
+        },
+        {
+          "mode": [
+            31,
+            14
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.1776216698,
+          "camera_probabilities": [
+            0.0014128599,
+            2.90174e-05,
+            0.3701527653,
+            0.6284053573
+          ],
+          "receiver_counts": [
+            23559,
+            517,
+            6209057,
+            10544083
+          ]
+        },
+        {
+          "mode": [
+            33,
+            14
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.0081209438,
+          "camera_probabilities": [
+            1.88035e-05,
+            8.2876e-06,
+            0.0458703431,
+            0.9541025658
+          ],
+          "receiver_counts": [
+            328,
+            130,
+            770092,
+            16006666
+          ]
+        },
+        {
+          "mode": [
+            33,
+            14
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.124727398,
+          "camera_probabilities": [
+            0.0002954845,
+            3.4272e-06,
+            0.3112945698,
+            0.6884065185
+          ],
+          "receiver_counts": [
+            4850,
+            55,
+            5223912,
+            11548399
+          ]
+        },
+        {
+          "mode": [
+            33,
+            14
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.4366818968,
+          "camera_probabilities": [
+            0.0013379942,
+            1.63226e-05,
+            0.392583707,
+            0.6060619762
+          ],
+          "receiver_counts": [
+            22576,
+            273,
+            6588294,
+            10166073
+          ]
+        }
+      ]
+    },
+    "all_gateway_rebooking": {
+      "edges": 1296,
+      "owners": 901,
+      "A_sites": 432,
+      "interior_B": 1557806886,
+      "interior_depth": 24,
+      "irregular_B": 1557803281,
+      "irregular_degree": 1,
+      "dirac_first_amplitude_order_on_B": {
+        "1": 72,
+        "3": 66,
+        "5": 60,
+        "7": 54,
+        "9": 48,
+        "11": 42,
+        "13": 36,
+        "15": 30,
+        "17": 24,
+        "19": 18,
+        "21": 12,
+        "23": 6
+      },
+      "dirac_B_dark_at_all_times": 1,
+      "interior_first_amplitude_order": null,
+      "rank_of_twice_H_minus_51I": 901,
+      "pure_sublattice_columns": [
+        "side",
+        "degree",
+        "sites",
+        "nullity"
+      ],
+      "pure_sublattice_lines": [
+        [
+          "A",
+          0,
+          0,
+          0
+        ],
+        [
+          "A",
+          1,
+          0,
+          0
+        ],
+        [
+          "A",
+          2,
+          0,
+          0
+        ],
+        [
+          "A",
+          3,
+          432,
+          0
+        ],
+        [
+          "B",
+          0,
+          0,
+          0
+        ],
+        [
+          "B",
+          1,
+          39,
+          0
+        ],
+        [
+          "B",
+          2,
+          33,
+          0
+        ],
+        [
+          "B",
+          3,
+          397,
+          0
+        ]
+      ],
+      "compact_control": [],
+      "terminal_bins": [
+        "interior_B",
+        "irregular_B",
+        "other_B",
+        "A"
+      ],
+      "readings": [
+        {
+          "mode": [
+            0,
+            0
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.4646313992,
+          "camera_probabilities": [
+            0.0010755356,
+            5.2704e-06,
+            0.4315124489,
+            0.5674067451
+          ],
+          "receiver_counts": [
+            18002,
+            95,
+            7237141,
+            9521978
+          ]
+        },
+        {
+          "mode": [
+            0,
+            0
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.0199148567,
+          "camera_probabilities": [
+            4.60992e-05,
+            5.488e-07,
+            0.0740025869,
+            0.9259507651
+          ],
+          "receiver_counts": [
+            727,
+            7,
+            1239528,
+            15536954
+          ]
+        },
+        {
+          "mode": [
+            0,
+            0
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.0780730206,
+          "camera_probabilities": [
+            0.0001807246,
+            1.557e-06,
+            0.1688643109,
+            0.8309534075
+          ],
+          "receiver_counts": [
+            2982,
+            34,
+            2834672,
+            13939528
+          ]
+        },
+        {
+          "mode": [
+            32,
+            16
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.0,
+          "camera_probabilities": [
+            0.0,
+            6.4404e-06,
+            0.0009827034,
+            0.9990108561
+          ],
+          "receiver_counts": [
+            0,
+            115,
+            16603,
+            16760498
+          ]
+        },
+        {
+          "mode": [
+            32,
+            16
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.0,
+          "camera_probabilities": [
+            0.0,
+            7.4933e-06,
+            0.000958005,
+            0.9990345017
+          ],
+          "receiver_counts": [
+            0,
+            131,
+            15914,
+            16761171
+          ]
+        },
+        {
+          "mode": [
+            32,
+            16
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.0,
+          "camera_probabilities": [
+            0.0,
+            1.9444e-06,
+            0.0015032665,
+            0.9984947891
+          ],
+          "receiver_counts": [
+            0,
+            31,
+            25137,
+            16752048
+          ]
+        },
+        {
+          "mode": [
+            31,
+            14
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.0029543481,
+          "camera_probabilities": [
+            6.8388e-06,
+            6.3845e-06,
+            0.0036917563,
+            0.9962950204
+          ],
+          "receiver_counts": [
+            99,
+            103,
+            61626,
+            16715388
+          ]
+        },
+        {
+          "mode": [
+            31,
+            14
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.0465746119,
+          "camera_probabilities": [
+            0.0001078116,
+            6.6154e-06,
+            0.0415573026,
+            0.9583282704
+          ],
+          "receiver_counts": [
+            1832,
+            103,
+            698004,
+            16077277
+          ]
+        },
+        {
+          "mode": [
+            31,
+            14
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.1776216698,
+          "camera_probabilities": [
+            0.0004111613,
+            1.5751e-06,
+            0.1404072989,
+            0.8591799647
+          ],
+          "receiver_counts": [
+            6933,
+            29,
+            2354346,
+            14415908
+          ]
+        },
+        {
+          "mode": [
+            33,
+            14
+          ],
+          "exposure": 0.5,
+          "periodic_B_per_cell": 0.0081209438,
+          "camera_probabilities": [
+            1.87985e-05,
+            6.3594e-06,
+            0.0084284334,
+            0.9915464087
+          ],
+          "receiver_counts": [
+            298,
+            101,
+            140771,
+            16636046
+          ]
+        },
+        {
+          "mode": [
+            33,
+            14
+          ],
+          "exposure": 2,
+          "periodic_B_per_cell": 0.124727398,
+          "camera_probabilities": [
+            0.0002887208,
+            6.2729e-06,
+            0.1097525193,
+            0.889952487
+          ],
+          "receiver_counts": [
+            4775,
+            127,
+            1840634,
+            14931680
+          ]
+        },
+        {
+          "mode": [
+            33,
+            14
+          ],
+          "exposure": 4,
+          "periodic_B_per_cell": 0.4366818968,
+          "camera_probabilities": [
+            0.0010108377,
+            3.1836e-06,
+            0.3445186031,
+            0.6544673755
+          ],
+          "receiver_counts": [
+            16726,
+            54,
+            5780417,
+            10980019
+          ]
+        }
+      ]
+    }
+  }
+}

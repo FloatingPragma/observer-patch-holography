@@ -1,0 +1,262 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "contact": [
+    1557806150,
+    1557806151
+  ],
+  "contact_rank": 49,
+  "lead_from_contact": [
+    1557806151,
+    1557806149,
+    1557806194
+  ],
+  "lead_enrollment_ranks": [
+    45,
+    33
+  ],
+  "twice_material_generator": [
+    [
+      17,
+      -1,
+      0
+    ],
+    [
+      -1,
+      34,
+      -1
+    ],
+    [
+      0,
+      -1,
+      17
+    ]
+  ],
+  "field_clock_step": "1/3",
+  "far_seam": [
+    1557806886,
+    1557806887
+  ],
+  "far_calorimeter_by_position_and_outcome": [
+    {
+      "strict_other": {
+        "probability": "1/2",
+        "far_seam_flux_e": [
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51"
+        ],
+        "far_wave_energy": "0",
+        "probability_of_zero_lead_energy": "1/3"
+      },
+      "cleared": {
+        "probability": "1/2",
+        "far_seam_flux_e": [
+          "13/51",
+          "13/51",
+          "13/51",
+          "3176/12393",
+          "3244/12393",
+          "273355/1003833",
+          "852569/3011499"
+        ],
+        "far_wave_energy": "35/408",
+        "probability_of_zero_lead_energy": "1"
+      }
+    },
+    {
+      "no_contact": {
+        "probability": "1",
+        "far_seam_flux_e": [
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51"
+        ],
+        "far_wave_energy": "0",
+        "probability_of_zero_lead_energy": "0"
+      }
+    },
+    {
+      "no_contact": {
+        "probability": "1",
+        "far_seam_flux_e": [
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51",
+          "13/51"
+        ],
+        "far_wave_energy": "0",
+        "probability_of_zero_lead_energy": "0"
+      }
+    }
+  ],
+  "fast_period_in_exchange_exposures": "4*pi/sqrt(297)",
+  "outer_gate_periods": 74,
+  "outer_gate_arrival_strict_lower_bound": "0.999970",
+  "middle_gate_joint_probability_exact": "2/297",
+  "trials": [
+    {
+      "preparation": "outer_launch",
+      "launch_owner": 1557806194,
+      "material_exposure": 53.95893373,
+      "mouth_middle_outer_probabilities": [
+        0.999970865,
+        0.0,
+        2.9135e-05
+      ],
+      "joint_probabilities": {
+        "cleared": 0.499985433,
+        "strict_other": 0.499985433,
+        "no_contact": 2.9135e-05,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.666647244,
+      "expected_free_wave_energy_per_preparation": 0.042890907,
+      "expected_lead_field_energy_change_during_flight": -0.999970865
+    },
+    {
+      "preparation": "outer_half_exposure",
+      "launch_owner": 1557806194,
+      "material_exposure": 26.979466865,
+      "mouth_middle_outer_probabilities": [
+        0.502698826,
+        0.0,
+        0.497301174
+      ],
+      "joint_probabilities": {
+        "cleared": 0.251349413,
+        "strict_other": 0.251349413,
+        "no_contact": 0.497301174,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.335132551,
+      "expected_free_wave_energy_per_preparation": 0.021561837,
+      "expected_lead_field_energy_change_during_flight": -0.502698826
+    },
+    {
+      "preparation": "middle_launch",
+      "launch_owner": 1557806149,
+      "material_exposure": 0.36458739,
+      "mouth_middle_outer_probabilities": [
+        0.013468013,
+        0.973063973,
+        0.013468013
+      ],
+      "joint_probabilities": {
+        "cleared": 0.006734007,
+        "strict_other": 0.006734007,
+        "no_contact": 0.986531987,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.008978676,
+      "expected_free_wave_energy_per_preparation": 0.000577672,
+      "expected_lead_field_energy_change_during_flight": 0.0
+    },
+    {
+      "preparation": "midpoint_which_end_record",
+      "launch_owner": 1557806194,
+      "material_exposure": 53.95893373,
+      "mouth_middle_outer_probabilities": [
+        0.499985433,
+        0.0,
+        0.500014567
+      ],
+      "joint_probabilities": {
+        "cleared": 0.249992716,
+        "strict_other": 0.249992716,
+        "no_contact": 0.500014567,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.333323622,
+      "expected_free_wave_energy_per_preparation": 0.021445454,
+      "expected_lead_field_energy_change_during_flight": -0.499985433
+    },
+    {
+      "preparation": "closed_mouth_bond",
+      "launch_owner": 1557806194,
+      "material_exposure": 53.95893373,
+      "mouth_middle_outer_probabilities": [
+        0.0,
+        0.925775787,
+        0.074224213
+      ],
+      "joint_probabilities": {
+        "cleared": 0.0,
+        "strict_other": 0.0,
+        "no_contact": 1.0,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.0,
+      "expected_free_wave_energy_per_preparation": 0.0,
+      "expected_lead_field_energy_change_during_flight": -0.462887893
+    },
+    {
+      "preparation": "withheld_contact",
+      "launch_owner": 1557806194,
+      "material_exposure": 53.95893373,
+      "mouth_middle_outer_probabilities": [
+        0.999970865,
+        0.0,
+        2.9135e-05
+      ],
+      "joint_probabilities": {
+        "cleared": 0.0,
+        "strict_other": 0.0,
+        "no_contact": 0.0,
+        "service_withheld": 1.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.0,
+      "expected_free_wave_energy_per_preparation": 0.0,
+      "expected_lead_field_energy_change_during_flight": -0.999970865
+    },
+    {
+      "preparation": "separated_zero_exposure",
+      "launch_owner": 1557806194,
+      "material_exposure": 0.0,
+      "mouth_middle_outer_probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_probabilities": {
+        "cleared": 0.0,
+        "strict_other": 0.0,
+        "no_contact": 1.0,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.0,
+      "expected_free_wave_energy_per_preparation": 0.0,
+      "expected_lead_field_energy_change_during_flight": 0.0
+    },
+    {
+      "preparation": "stationary_at_contact",
+      "launch_owner": 1557806151,
+      "material_exposure": 0.0,
+      "mouth_middle_outer_probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "joint_probabilities": {
+        "cleared": 0.5,
+        "strict_other": 0.5,
+        "no_contact": 0.0,
+        "service_withheld": 0.0
+      },
+      "zero_lead_energy_probability_after_tag_read": 0.666666667,
+      "expected_free_wave_energy_per_preparation": 0.042892157,
+      "expected_lead_field_energy_change_during_flight": 0.0
+    }
+  ]
+}

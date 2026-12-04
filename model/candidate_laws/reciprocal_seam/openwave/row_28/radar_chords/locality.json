@@ -1,0 +1,179 @@
+{
+  "identical_records_sha256": "f69f45dbc2da000ec63f7c01afb729744552576a5f83448d5aead646ca9235b6",
+  "oriented_faces_by_role": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      1,
+      0,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      2,
+      1,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      3,
+      2,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      4,
+      3,
+      15,
+      16,
+      17,
+      18
+    ],
+    [
+      5,
+      4,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      5,
+      21,
+      22,
+      23,
+      6
+    ]
+  ],
+  "records_per_run": 3276,
+  "release": "20261203-electric-seams-v1",
+  "runs": {
+    "level10": {
+      "authenticated_material_shards": [
+        "geometry.json",
+        "neighbors.u32",
+        "reverse.u8",
+        "rows.u8",
+        "electric.i8"
+      ],
+      "edges": 30,
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "matched_owner_offsets": [
+        16533747,
+        16533745,
+        16533722,
+        16533723,
+        16533720,
+        16533744,
+        16533746,
+        16533758,
+        16533759,
+        16533756,
+        16533750,
+        16533717,
+        16533725,
+        16533727,
+        16533726,
+        16533721,
+        16533590,
+        16533591,
+        16533588,
+        16533620,
+        16533608,
+        16533700,
+        16533703,
+        16533701
+      ]
+    },
+    "level202-r3000": {
+      "authenticated_material_shards": [
+        "geometry.json",
+        "keys.u64",
+        "core-mask.u8",
+        "neighbors.u32",
+        "reverse.u8",
+        "rows.u8",
+        "electric.i8"
+      ],
+      "edges": 30,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "matched_owner_offsets": [
+        1597170299,
+        1597170297,
+        1597170250,
+        1597170251,
+        1597170248,
+        1597170296,
+        1597170298,
+        1597170301,
+        1597170303,
+        1597170302,
+        1597170290,
+        1597170245,
+        1597170253,
+        1597170255,
+        1597170254,
+        1597170249,
+        1597149574,
+        1597149575,
+        1597149572,
+        1597149616,
+        1597149592,
+        1597170276,
+        1597170279,
+        1597170277
+      ]
+    },
+    "level8": {
+      "authenticated_material_shards": [
+        "geometry.json",
+        "neighbors.u32",
+        "reverse.u8",
+        "rows.u8",
+        "electric.i8"
+      ],
+      "edges": 30,
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "matched_owner_offsets": [
+        955296,
+        954960,
+        955088,
+        955040,
+        955216,
+        955344,
+        955299,
+        955297,
+        954962,
+        954963,
+        954961,
+        955090,
+        955091,
+        955089,
+        955042,
+        955043,
+        955041,
+        955218,
+        955219,
+        955217,
+        955346,
+        955347,
+        955345,
+        955298
+      ]
+    }
+  },
+  "scope": "Commissioned matched stock and flux on an enrolled parked chart. No proper time assigned."
+}

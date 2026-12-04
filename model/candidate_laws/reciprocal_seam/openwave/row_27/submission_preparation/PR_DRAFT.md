@@ -1,6 +1,18 @@
 # OW-27 draft · Compare light and clocks on one measured geometry
 
+The static spherical Einstein branch fixes the released-body acceleration, two-clock frequency shift, sender-timed round-trip delay and distant light bending from the independently determined mass and coupling. On the five-face Reciprocal Seam reader both tags arrive at appointments 4 and 9 for stored energies 0, 27 and 108. The reply remains at 8 and moves to 9 with a deliberate wait. Separate clock samples resolve that wait in all three arms. [Derivation and measured optical controls](../../row_26/rim_capacity/README.md#what-clocks-and-light-record-on-the-einstein-branch)
+
+The original 3+1 order conversion of observer 0 and the independent six-owner chart each admit smooth descriptions giving identical stationary clocks, light bearings and radial ranges at the named stations, and different accelerations on free release. The nearby six-bond source meter and the moving field-probe control are genuine observer comparisons. The metric row still requires a source-dependent physical optical or clock reading. [Both chart controls](../../row_26/rim_capacity/README.md#give-the-causal-decoder-even-the-surveyed-radii)
+
+At an existing Level 202 contact, increasing two birth reports’ agreement from 6/11 to 3/4 changes the witness’s probability of receiving a mark from 10/11 to 7/8. On the delivered marks the same chart and trial retain exposures 98 outward and 182 on return. This proves a change in jointly counted marks per opportunity. A gravitational clock comparison requires a prediction for elapsed proper ticks between identified events. A bending comparison requires a source-dependent change in the observed bearing. [Named witnesses, native rules and proofs](../../row_26/agreed_records/README.md)
+
+On the independently weighed 27-unit source the local intensity detector registers the same tag at exposure 0.320 or 0.872 depending on polarity. Reversing the tag and averaging the two readings isolates the source-independent signal. The earlier spherical-dust clock and ray controls pass on their declared source. A proper clock and calibrated optical metric on this Reciprocal Seam region still require evidence. [Four routes, measured outcomes and source scope](../../row_26/four_routes/README.md)
+
 **HOLD · Research draft only.** OpenWave asks for light bending and the gravitational clock or propagation-delay phenomena on the model's metric. The official cell is 🚧. [Official test](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L131) · [Current cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L463) · [Pin and common audit](../../gravity_submissions/README.md)
+
+Two named observers on the same four birth stations now share an exact 3+1D order placement. Two equally consistent bulk drawings give their inside baseline lengths as 96 and 96.96 chart units. The independently calibrated booked return resolves a wait but has identical native route receipts for all three signed-source bins. [Matched causal interval and boundary premise](../../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)
+
+The sender and far station now timestamp the same two signed marks on local two-frequency hands. The return, two directional seam records and the ratio of received to emitted intervals give no resolved neutral-source shift on the fixed circuit. A deliberate wait and opposite launch side are resolved. Bulk null-path, proper-clock and angle attachment remain open. [Complete mounted and Collider comparison](../../row_26/neutral_field_source/README.md)
 
 ## Draft result and exact scope
 

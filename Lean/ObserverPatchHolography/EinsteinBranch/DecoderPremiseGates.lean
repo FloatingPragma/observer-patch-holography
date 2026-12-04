@@ -127,7 +127,7 @@ theorem joint_agreement_weights_differ :
 /-- A common area-volume calibration for completion weights cannot
 assign different completion counts to records with the same geometric
 readings. Applying this to an actual proper boundary requires a proof
-identifying the complete edge algebra, not just a chosen subset. -/
+identifying the measured algebra as the complete edge algebra. -/
 theorem equal_geometry_calibration_requires_equal_fibres
     (p q areaP areaQ volumeP volumeQ eta bias vCoeff : ℝ)
     (hp : 0 < p) (hq : 0 < q) (ha : areaP = areaQ) (hv : volumeP = volumeQ)
@@ -137,6 +137,49 @@ theorem equal_geometry_calibration_requires_equal_fibres
   rw [ha, hv] at left
   linarith
 
+/-- Extend a primary path by an initially empty, single or double owner.
+The entries count the surviving left-to-right preparations by the load
+at the active end. An unread strict service deposits both opposite-load
+possibilities in the single sector. A confirmed quiet service omits them. -/
+def extendGuardPath (single : ℕ) (quiet : Bool) (x : ℕ × ℕ × ℕ) : ℕ × ℕ × ℕ :=
+  (x.1 + x.2.1, single * (x.1 + x.2.1 + x.2.2) +
+    (if quiet then 0 else x.1 + x.2.2), x.2.1 + x.2.2)
+
+/-- Every word of quiet and unread interior receipts preserves one
+excess completion for the matching orientation. The first terminal
+birth has survived its first guard, selecting counts (1, single, 0). -/
+theorem guard_path_signed_excess (single : ℕ) (menu : List Bool) :
+    let x := menu.foldl (fun w q => extendGuardPath single q w) (1, single, 0)
+    x.1 = x.2.2 + 1 := by
+  have extend (x : ℕ × ℕ × ℕ) (q : Bool) (hx : x.1 = x.2.2 + 1) :
+      (extendGuardPath single q x).1 = (extendGuardPath single q x).2.2 + 1 := by
+    change x.1 + x.2.1 = x.2.1 + x.2.2 + 1
+    omega
+  have allWords (steps : List Bool) (x : ℕ × ℕ × ℕ) (hx : x.1 = x.2.2 + 1) :
+      (steps.foldl (fun w q => extendGuardPath single q w) x).1 =
+      (steps.foldl (fun w q => extendGuardPath single q w) x).2.2 + 1 := by
+    induction steps generalizing x with
+    | nil => exact hx
+    | cons q qs ih => exact ih _ (extend x q hx)
+  exact allWords menu _ rfl
+
+/-- The source weights an unresolved single load by its preparation
+multiplicity. Counting the two distinct load completions at agreement
+and one at disagreement gives a stationary contrast only at unit
+multiplicity. A proper-area reading requires a separate source map. -/
+theorem guard_record_stationarity (m : ℝ) (hm : 0 < m) :
+    Real.log 2 - Real.log ((m + 1) / m) = 0 ↔ m = 1 := by
+  constructor
+  · intro h
+    have he := Real.log_injOn_pos (by norm_num : (0 : ℝ) < 2)
+      (div_pos (by linarith : 0 < m + 1) hm) (sub_eq_zero.mp h)
+    have hmul := (eq_div_iff hm.ne').mp he
+    linarith
+  · rintro rfl
+    norm_num
+
+assert_no_sorry guard_path_signed_excess
+assert_no_sorry guard_record_stationarity
 assert_no_sorry one_ended_weights_agree
 assert_no_sorry joint_agreement_weights_differ
 assert_no_sorry equal_geometry_calibration_requires_equal_fibres

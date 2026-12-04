@@ -1,0 +1,426 @@
+{
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "source": [
+    1597173349,
+    1597173351,
+    1597173354,
+    1597173357,
+    1597173365,
+    1597173370
+  ],
+  "incident_and_crossing_bonds": [
+    [
+      1597173348,
+      1597173351
+    ],
+    [
+      1597173349,
+      1597173351
+    ],
+    [
+      1597173349,
+      1597173357
+    ],
+    [
+      1597173349,
+      1597173370
+    ],
+    [
+      1597173350,
+      1597173351
+    ],
+    [
+      1597173354,
+      1597173355
+    ],
+    [
+      1597173354,
+      1597173357
+    ],
+    [
+      1597173354,
+      1597173365
+    ],
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173365,
+      1597173373
+    ],
+    [
+      1597173370,
+      1597173371
+    ],
+    [
+      1597173370,
+      1597173373
+    ]
+  ],
+  "fine_source_preparations": 132,
+  "columns": [
+    "load contrast squared",
+    "odd exchange projector",
+    "squared primary flux over two"
+  ],
+  "per_unit_agreement": [
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1/6",
+      "1/60",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1/6",
+      "1/60",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1/6",
+      "1/60",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "responding_bonds": [
+    [
+      1597173349,
+      1597173357
+    ],
+    [
+      1597173354,
+      1597173357
+    ],
+    [
+      1597173357,
+      1597173359
+    ]
+  ],
+  "source_slopes": [
+    "1/2",
+    "1/20",
+    "0"
+  ],
+  "native_material_energy_slope": "81/20",
+  "ordinary_single_bond_contrast": "81/10",
+  "paired_current_transfer": {
+    "ordinary": {
+      "current_left": "0",
+      "current_right": "0",
+      "current_product": "1/44",
+      "equal_transfers": "3/22",
+      "energy": "513/44",
+      "agreement": "6/11",
+      "extreme_guards": "17/66",
+      "signed_joint_probabilities": [
+        [
+          "0.06818181818181818",
+          "0.125",
+          "0.056818181818181816"
+        ],
+        [
+          "0.125",
+          "1/4",
+          "0.125"
+        ],
+        [
+          "0.056818181818181816",
+          "0.125",
+          "0.06818181818181818"
+        ]
+      ]
+    },
+    "held": {
+      "current_left": "0",
+      "current_right": "0",
+      "current_product": "3/88",
+      "equal_transfers": "25/176",
+      "energy": "10341/880",
+      "agreement": "25/44",
+      "extreme_guards": "23/88",
+      "signed_joint_probabilities": [
+        [
+          "0.07102272727272728",
+          "0.125",
+          "0.05397727272727273"
+        ],
+        [
+          "0.125",
+          "1/4",
+          "0.125"
+        ],
+        [
+          "0.05397727272727273",
+          "0.125",
+          "0.07102272727272728"
+        ]
+      ]
+    },
+    "equal_sign_mix": {
+      "current_left": "0",
+      "current_right": "0",
+      "current_product": "0",
+      "equal_transfers": "1/8",
+      "energy": "459/40",
+      "agreement": "1/2",
+      "extreme_guards": "1/4",
+      "signed_joint_probabilities": [
+        [
+          "0.0625",
+          "0.125",
+          "0.0625"
+        ],
+        [
+          "0.125",
+          "1/4",
+          "0.125"
+        ],
+        [
+          "0.0625",
+          "0.125",
+          "0.0625"
+        ]
+      ]
+    },
+    "initial_guard_single": {
+      "current_left": "0",
+      "current_right": "0",
+      "current_product": "0",
+      "equal_transfers": "1/8",
+      "energy": "189/20",
+      "agreement": "1/2",
+      "extreme_guards": "1/6",
+      "signed_joint_probabilities": [
+        [
+          "0.0625",
+          "0.125",
+          "0.0625"
+        ],
+        [
+          "0.125",
+          "1/4",
+          "0.125"
+        ],
+        [
+          "0.0625",
+          "0.125",
+          "0.0625"
+        ]
+      ]
+    },
+    "held_covariance_change_in_e_squared": "1/88",
+    "predicted_material_energy_change": "81/880",
+    "measured_material_energy_change": "81/880",
+    "coarse_openings": [
+      {
+        "loads": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "extreme_guards": "2",
+        "mean_energy": "54"
+      },
+      {
+        "loads": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        "extreme_guards": "1",
+        "mean_energy": "297/10"
+      },
+      {
+        "loads": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "extreme_guards": "1",
+        "mean_energy": "297/10"
+      },
+      {
+        "loads": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "extreme_guards": "0",
+        "mean_energy": "27/5"
+      },
+      {
+        "loads": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        "extreme_guards": "1",
+        "mean_energy": "297/10"
+      },
+      {
+        "loads": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          1
+        ],
+        "extreme_guards": "0",
+        "mean_energy": "27/5"
+      },
+      {
+        "loads": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        "extreme_guards": "0",
+        "mean_energy": "27/5"
+      },
+      {
+        "loads": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "extreme_guards": "1",
+        "mean_energy": "297/10"
+      },
+      {
+        "loads": [
+          2,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        "extreme_guards": "0",
+        "mean_energy": "27/5"
+      },
+      {
+        "loads": [
+          2,
+          0,
+          2,
+          1,
+          0,
+          2
+        ],
+        "extreme_guards": "1",
+        "mean_energy": "297/10"
+      },
+      {
+        "loads": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "extreme_guards": "1",
+        "mean_energy": "297/10"
+      },
+      {
+        "loads": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "extreme_guards": "2",
+        "mean_energy": "54"
+      }
+    ]
+  },
+  "known_strain_response_controls": [
+    {
+      "contrast_gain_derivative": "0",
+      "exchange_gain_derivative": "0",
+      "active_energy_slope": "81/20"
+    },
+    {
+      "contrast_gain_derivative": "2",
+      "exchange_gain_derivative": "-1",
+      "active_energy_slope": "31/10"
+    },
+    {
+      "contrast_gain_derivative": "9",
+      "exchange_gain_derivative": "0",
+      "active_energy_slope": "-9/20"
+    }
+  ],
+  "scope": "All enrolled load-contrast and exchange terms touching the six prepared owners. Exterior comparison pilots are upper singles. Primary flux is a relative, zero-increment reference. Mechanical stress needs an independently surveyed reversible dilation, boundary work accounting and transport of the same source. Controls on hypothetical gain derivatives are not a native pressure measurement."
+}

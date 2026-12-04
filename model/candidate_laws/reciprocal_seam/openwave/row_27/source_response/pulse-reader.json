@@ -1,0 +1,275 @@
+{
+  "four_route_sha256": "6c25855767edeb57d85e9896d2465b94cb80f4669f12a2d7f610a9825bda5cad",
+  "phase_source_sha256": "f3530dc7c920694708979008bd6736ac953e801cddd214e7d9a6584a86c3c524",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "right_seam": [
+    1557806884,
+    1557806168
+  ],
+  "threshold": "1/36",
+  "right_tour_phase_calibration": [
+    "-2/3",
+    "59/27"
+  ],
+  "six_hand_joint_coverage_at_least": 0.97,
+  "cases": [
+    {
+      "source": -1,
+      "withheld": 0,
+      "excess_plus_minus": [
+        "5/18",
+        "-1/6"
+      ],
+      "bits_plus_minus": [
+        true,
+        false
+      ],
+      "local_hand_counts": [
+        [
+          [
+            314013,
+            233637
+          ],
+          [
+            250280,
+            305822
+          ]
+        ],
+        [
+          [
+            275497,
+            287984
+          ],
+          [
+            84968,
+            296970
+          ]
+        ]
+      ],
+      "decoded_withheld_and_source": [
+        0,
+        -1
+      ]
+    },
+    {
+      "source": -1,
+      "withheld": 1,
+      "excess_plus_minus": [
+        "-107/162",
+        "125/162"
+      ],
+      "bits_plus_minus": [
+        false,
+        true
+      ],
+      "local_hand_counts": [
+        [
+          [
+            312788,
+            233462
+          ],
+          [
+            250377,
+            306445
+          ]
+        ],
+        [
+          [
+            275640,
+            287444
+          ],
+          [
+            85133,
+            295725
+          ]
+        ],
+        [
+          [
+            170231,
+            326553
+          ],
+          [
+            99796,
+            43391
+          ]
+        ]
+      ],
+      "decoded_withheld_and_source": [
+        1,
+        -1
+      ]
+    },
+    {
+      "source": 0,
+      "withheld": 0,
+      "excess_plus_minus": [
+        "1/18",
+        "1/18"
+      ],
+      "bits_plus_minus": [
+        true,
+        true
+      ],
+      "local_hand_counts": [
+        [
+          [
+            314460,
+            233094
+          ],
+          [
+            250511,
+            306842
+          ]
+        ],
+        [
+          [
+            274636,
+            287780
+          ],
+          [
+            84652,
+            295612
+          ]
+        ]
+      ],
+      "decoded_withheld_and_source": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": 0,
+      "withheld": 1,
+      "excess_plus_minus": [
+        "11/162",
+        "7/162"
+      ],
+      "bits_plus_minus": [
+        true,
+        true
+      ],
+      "local_hand_counts": [
+        [
+          [
+            314068,
+            233386
+          ],
+          [
+            250207,
+            306019
+          ]
+        ],
+        [
+          [
+            275321,
+            287545
+          ],
+          [
+            85162,
+            296454
+          ]
+        ],
+        [
+          [
+            170776,
+            325959
+          ],
+          [
+            100423,
+            43317
+          ]
+        ]
+      ],
+      "decoded_withheld_and_source": [
+        1,
+        0
+      ]
+    },
+    {
+      "source": 1,
+      "withheld": 0,
+      "excess_plus_minus": [
+        "-1/6",
+        "5/18"
+      ],
+      "bits_plus_minus": [
+        false,
+        true
+      ],
+      "local_hand_counts": [
+        [
+          [
+            313889,
+            234276
+          ],
+          [
+            249088,
+            306308
+          ]
+        ],
+        [
+          [
+            275667,
+            288089
+          ],
+          [
+            84709,
+            296646
+          ]
+        ]
+      ],
+      "decoded_withheld_and_source": [
+        0,
+        1
+      ]
+    },
+    {
+      "source": 1,
+      "withheld": 1,
+      "excess_plus_minus": [
+        "43/54",
+        "-37/54"
+      ],
+      "bits_plus_minus": [
+        true,
+        false
+      ],
+      "local_hand_counts": [
+        [
+          [
+            313212,
+            233602
+          ],
+          [
+            249142,
+            305756
+          ]
+        ],
+        [
+          [
+            275739,
+            288007
+          ],
+          [
+            84791,
+            296651
+          ]
+        ],
+        [
+          [
+            169996,
+            326157
+          ],
+          [
+            100559,
+            43022
+          ]
+        ]
+      ],
+      "decoded_withheld_and_source": [
+        1,
+        1
+      ]
+    }
+  ]
+}

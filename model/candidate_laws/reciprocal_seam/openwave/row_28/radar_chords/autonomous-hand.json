@@ -1,0 +1,199 @@
+{
+  "chart_roles": [
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      -1,
+      6
+    ],
+    [
+      0,
+      5
+    ]
+  ],
+  "enrolled_seams": 46,
+  "field_clock_seam": [
+    1557806849,
+    1557806860
+  ],
+  "launch_hand_pair": [
+    "1",
+    "1"
+  ],
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "owner": 1557806849,
+  "phase_cosine_per_step": "11/18",
+  "raw_hand_readings": [
+    "1",
+    "2/9",
+    "-19/27",
+    "-757/729",
+    "-3532/6561",
+    "7007/19683",
+    "477769/531441",
+    "3166318/4782969",
+    "-5311087/43046721",
+    "-11171495/14348907",
+    "-2636609164/3486784401",
+    "-2854650317/31381059609"
+  ],
+  "raw_hand_swing_and_offset": [
+    "-45/7",
+    "3/7"
+  ],
+  "records": [
+    {
+      "decoded_hand_ticks": [
+        2,
+        2,
+        3
+      ],
+      "latched_hand_pairs": [
+        [
+          "2/9",
+          "-59/81"
+        ],
+        [
+          "2/9",
+          "-59/81"
+        ],
+        [
+          "-59/81",
+          "-811/729"
+        ]
+      ],
+      "leading_normalized_signed_words": [
+        "1/81",
+        "1/81",
+        "2/729"
+      ],
+      "prepared_faces": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "subtracted_cross_ticks": "1"
+    },
+    {
+      "decoded_hand_ticks": [
+        4,
+        4,
+        6
+      ],
+      "latched_hand_pairs": [
+        [
+          "-811/729",
+          "-4142/6561"
+        ],
+        [
+          "-811/729",
+          "-4142/6561"
+        ],
+        [
+          "20129/59049",
+          "556921/531441"
+        ]
+      ],
+      "leading_normalized_signed_words": [
+        "1/6561",
+        "1/6561",
+        "2/531441"
+      ],
+      "prepared_faces": [
+        [
+          2,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "subtracted_cross_ticks": "2"
+    },
+    {
+      "decoded_hand_ticks": [
+        6,
+        6,
+        10
+      ],
+      "latched_hand_pairs": [
+        [
+          "20129/59049",
+          "556921/531441"
+        ],
+        [
+          "20129/59049",
+          "556921/531441"
+        ],
+        [
+          "-316389331/387420489",
+          "-3831976622/3486784401"
+        ]
+      ],
+      "leading_normalized_signed_words": [
+        "1/531441",
+        "1/531441",
+        "2/3486784401"
+      ],
+      "prepared_faces": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "subtracted_cross_ticks": "4"
+    }
+  ],
+  "release": "20261203-electric-seams-v1",
+  "scope": "Matched local signed field contrasts. Autonomous phase, no physical proper tick or optical ray claimed.",
+  "signal_seams": [
+    [
+      1557806849,
+      1557806466
+    ],
+    [
+      1557806849,
+      1557806851
+    ]
+  ]
+}

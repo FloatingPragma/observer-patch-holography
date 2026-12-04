@@ -1,0 +1,72 @@
+{
+  "spectral_remap_exponent": 0.98579,
+  "DES_commit": "8ebec41f9a4c82dbccd0eaea700ac4ba91e5baca",
+  "DES_input_sha256": {
+    "iBAND_pickled_data": "166287a0a4c59519949751e1f14bb0c0b9256227cfecda02254d2bad2e214a75",
+    "iBAND_pickled_data_non_deredshifted": "be8f95c197bdf231be3111564470e4057bd069284c3f734a7d808a2d4f093260"
+  },
+  "DES_cached_columns_sha256": "e9ba6a6aad57380d5bd2b22718623d366717462df5f24686513be183a42eba2f",
+  "age_transcription_sha256": "7259f8ada45fc850113559ad042db850b2e4cdb788ff01137c0f373c724e0ebb",
+  "DES_i_band": {
+    "scaled_rows": 1466,
+    "unscaled_rows": 1501,
+    "common_objects": 1466,
+    "common_failing_width_error_cut": 1,
+    "low_and_high_counts": [
+      651,
+      814
+    ],
+    "redshift_range": [
+      0.07411,
+      1.12212
+    ],
+    "high_minus_low_mean_log_one_plus_s": 0.2005187837,
+    "scaled_and_unscaled_high_minus_low_mean_log_width": [
+      0.19606385,
+      0.152000692
+    ],
+    "scaled_and_unscaled_held_residuals_ordinary": [
+      -0.0044549337,
+      -0.0485180917
+    ],
+    "scaled_and_unscaled_held_residuals_remap": [
+      -0.0016055618,
+      -0.0456687198
+    ],
+    "paired_reference_contrast_shift": 0.044063158,
+    "two_fixed_forecasts_separation": 0.0028493719,
+    "absolute_shift_over_forecast_separation": 15.4641651934
+  },
+  "spectral_ages": {
+    "nearby_and_distant_spectra_objects": [
+      22,
+      13
+    ],
+    "calibrations_and_held_scores": {
+      "ordinary": {
+        "nearby_gain": 0.9704927543,
+        "gain_sd": 0.0198863179,
+        "held_chi2": 4.6280303458,
+        "held_minus_twice_log_density": -26.9926535085
+      },
+      "remap": {
+        "nearby_gain": 0.970299368,
+        "gain_sd": 0.0198824016,
+        "held_chi2": 4.3902400027,
+        "held_minus_twice_log_density": -27.2283324344
+      },
+      "constant_rate": {
+        "nearby_gain": 0.9568714099,
+        "gain_sd": 0.019611129,
+        "held_chi2": 59.895561373,
+        "held_minus_twice_log_density": 28.4683139358
+      }
+    },
+    "maximum_linear_mean_separation_in_ordinary_sd": 0.1113296106,
+    "conditional_predictive_KL_in_both_directions_nats": [
+      0.0061852068,
+      0.0061982791
+    ],
+    "equal_prior_success_ceiling_any_rule": 0.5278055903
+  }
+}

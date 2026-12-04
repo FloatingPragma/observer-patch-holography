@@ -1,0 +1,405 @@
+{
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "service_columns": [
+    "rank",
+    "owner",
+    "peer",
+    "owner_load",
+    "peer_load",
+    "strict",
+    "outward_flux_thirds"
+  ],
+  "incident_services": [
+    [
+      5,
+      1597151114,
+      1597151115,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      20,
+      1597151117,
+      1597151119,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      41,
+      1597151114,
+      1597151161,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      43,
+      1597151117,
+      1597151114,
+      2,
+      0,
+      1,
+      3
+    ]
+  ],
+  "birth": {
+    "preparations": {
+      "double": [
+        {
+          "stocks": [
+            4,
+            5
+          ],
+          "loads": [
+            1,
+            1
+          ],
+          "outward_flux_thirds": [
+            3,
+            -3
+          ],
+          "collar": [
+            0,
+            2
+          ],
+          "amplitude": "1/2",
+          "probability": "1/4"
+        },
+        {
+          "stocks": [
+            5,
+            4
+          ],
+          "loads": [
+            1,
+            1
+          ],
+          "outward_flux_thirds": [
+            0,
+            0
+          ],
+          "collar": [
+            0,
+            2
+          ],
+          "amplitude": "-1/2",
+          "probability": "1/4"
+        },
+        {
+          "stocks": [
+            4,
+            5
+          ],
+          "loads": [
+            1,
+            1
+          ],
+          "outward_flux_thirds": [
+            3,
+            -3
+          ],
+          "collar": [
+            1,
+            2
+          ],
+          "amplitude": "1/2",
+          "probability": "1/4"
+        },
+        {
+          "stocks": [
+            5,
+            4
+          ],
+          "loads": [
+            1,
+            1
+          ],
+          "outward_flux_thirds": [
+            0,
+            0
+          ],
+          "collar": [
+            1,
+            2
+          ],
+          "amplitude": "-1/2",
+          "probability": "1/4"
+        }
+      ],
+      "same_charge_single": [
+        {
+          "stocks": [
+            5,
+            0
+          ],
+          "loads": [
+            1,
+            0
+          ],
+          "outward_flux_thirds": [
+            0,
+            0
+          ],
+          "collar": null,
+          "amplitude": "1",
+          "probability": "1"
+        }
+      ],
+      "withheld_vacancy": [
+        {
+          "stocks": [
+            0,
+            0
+          ],
+          "loads": [
+            0,
+            0
+          ],
+          "outward_flux_thirds": [
+            0,
+            0
+          ],
+          "collar": null,
+          "amplitude": "1",
+          "probability": "1"
+        }
+      ]
+    },
+    "archived_charge_thirds_after": [
+      0,
+      -3
+    ],
+    "archived_donor_outward_flux_thirds": 3,
+    "compatible_collar_outcomes": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "compatible_probability": "1/2",
+    "equal_prior_success_at_receiver": {
+      "loads": "1",
+      "outward_flux_thirds": "3/4"
+    }
+  },
+  "field": {
+    "complete_physical_faces": 18,
+    "enrolled_faces": [
+      [
+        1597150784,
+        1597150787,
+        1597150785,
+        1597151106,
+        1597151107,
+        1597151104
+      ],
+      [
+        1597150785,
+        1597150796,
+        1597150790,
+        1597151113,
+        1597151118,
+        1597151106
+      ],
+      [
+        1597151108,
+        1597151111,
+        1597151109,
+        1597151154,
+        1597151155,
+        1597151152
+      ],
+      [
+        1597151113,
+        1597151115,
+        1597151114,
+        1597151117,
+        1597151119,
+        1597151118
+      ]
+    ],
+    "strict_services_on_active_faces": [
+      [
+        1597151114,
+        1597151117,
+        43
+      ]
+    ],
+    "archived_face_curl_thirds": [
+      0,
+      0,
+      0,
+      -3
+    ],
+    "seam_count": 22,
+    "receiving_oriented_seams": [
+      [
+        1597150784,
+        1597150787
+      ],
+      [
+        1597150785,
+        1597150796
+      ],
+      [
+        1597151108,
+        1597151111
+      ],
+      [
+        1597151113,
+        1597151115
+      ]
+    ],
+    "booked_circuit_control": {
+      "preparation_seams": 70,
+      "charge_circuit_owners": [
+        1597150788,
+        1597150832,
+        1597150808,
+        1597151140,
+        1597151160,
+        1597151163,
+        1597151161,
+        1597151114,
+        1597151115,
+        1597151112
+      ],
+      "bilateral_service_ranks_in_booked_order": [
+        8,
+        6,
+        37,
+        34,
+        35,
+        40,
+        41,
+        5,
+        4,
+        42
+      ],
+      "parked_reference_owners": [
+        1597150791,
+        1597150789,
+        1597150834
+      ],
+      "source_receiver_load_after_return": 0,
+      "changed_seams_after_return": 10,
+      "rank_43_flux_change_after_return": 0,
+      "face_curl_thirds_after_return": [
+        0,
+        0,
+        0,
+        -3
+      ],
+      "magnetic_readings_after_updates": [
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1/9",
+          "0",
+          "4/3"
+        ],
+        [
+          "1/81",
+          "8/27",
+          "0",
+          "64/81"
+        ],
+        [
+          "4/81",
+          "272/729",
+          "0",
+          "-20/81"
+        ],
+        [
+          "623/6561",
+          "392/2187",
+          "0",
+          "-7072/6561"
+        ],
+        [
+          "1912/19683",
+          "-14369/59049",
+          "0",
+          "-23036/19683"
+        ]
+      ]
+    },
+    "rational_initial_field_control": {
+      "cycle_dimension": 4,
+      "independent_face_boundaries": 4,
+      "receiving_seam": [
+        1597150784,
+        1597150787
+      ],
+      "required_outward_flux_thirds": "-1/68"
+    },
+    "vacant_circulation_preparation": [
+      "-1/68",
+      "-3/34",
+      "0",
+      "-35/68"
+    ],
+    "field_step": "1/3",
+    "magnetic_readings_after_updates": [
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1/9",
+        "0",
+        "4/3"
+      ],
+      [
+        "1/81",
+        "8/27",
+        "0",
+        "64/81"
+      ],
+      [
+        "4/81",
+        "272/729",
+        "0",
+        "-20/81"
+      ],
+      [
+        "623/6561",
+        "392/2187",
+        "0",
+        "-7072/6561"
+      ],
+      [
+        "1912/19683",
+        "-14369/59049",
+        "0",
+        "-23036/19683"
+      ]
+    ],
+    "first_nonzero_field_update": [
+      3,
+      2,
+      null,
+      1
+    ]
+  }
+}
