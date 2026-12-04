@@ -1,0 +1,587 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "source": [
+    1557806150,
+    1557806151,
+    49,
+    24,
+    18,
+    -3
+  ],
+  "barycentric_sum": 196608,
+  "owners": 901,
+  "axial_basis": [
+    [
+      3,
+      0,
+      -3
+    ],
+    [
+      0,
+      3,
+      -3
+    ]
+  ],
+  "field_step": "1/3",
+  "chart_momentum_unit": "quarter turn per primitive face-center translation",
+  "charts": {
+    "archived_enrollment": {
+      "seams": 1148,
+      "faces": 188,
+      "reference_stations": [
+        1557804705,
+        1557804893,
+        1557804894
+      ],
+      "interior_counts_by_radius": [
+        188,
+        10,
+        0
+      ],
+      "experiments": [
+        {
+          "phase_quarter_turns": [
+            0,
+            0
+          ],
+          "curl_eigenvalue": 0,
+          "predicted_response_per_unit_weight": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            178,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              11,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "0",
+            "observed": "-3"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            1,
+            0
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            165,
+            185,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              12,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "-4",
+            "observed": "-5"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            0,
+            1
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            172,
+            187,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              11,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "4",
+            "observed": "5"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            3,
+            0
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            165,
+            185,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              12,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "-4",
+            "observed": "-5"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            2,
+            0
+          ],
+          "curl_eigenvalue": 8,
+          "predicted_response_per_unit_weight": [
+            "-8",
+            "-80/9",
+            "-152/81",
+            "4960/729",
+            "61912/6561",
+            "217360/59049",
+            "-2841272/531441",
+            "-46018880/4782969",
+            "-230045768/43046721",
+            "1427071600/387420489",
+            "32904423208/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            143,
+            181,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              11,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "8",
+            "observed": "7"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            1,
+            1
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            171,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188,
+            188
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              11,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "0",
+            "observed": "-2"
+          }
+        }
+      ]
+    },
+    "all_gateway_rebooking": {
+      "seams": 1296,
+      "faces": 396,
+      "reference_stations": [
+        1557804705,
+        1557804893,
+        1557804894
+      ],
+      "interior_counts_by_radius": [
+        396,
+        330,
+        270,
+        216,
+        168,
+        126,
+        90,
+        60,
+        36,
+        18,
+        6,
+        0
+      ],
+      "experiments": [
+        {
+          "phase_quarter_turns": [
+            0,
+            0
+          ],
+          "curl_eigenvalue": 0,
+          "predicted_response_per_unit_weight": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            66,
+            126,
+            180,
+            228,
+            270,
+            306,
+            336,
+            360,
+            378,
+            390,
+            396
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              10,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "0",
+            "observed": "-2"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            1,
+            0
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            66,
+            126,
+            180,
+            228,
+            270,
+            306,
+            336,
+            360,
+            378,
+            390,
+            396
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              10,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "4",
+            "observed": "5"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            0,
+            1
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            66,
+            126,
+            180,
+            228,
+            270,
+            306,
+            336,
+            360,
+            378,
+            390,
+            396
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              12,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "4",
+            "observed": "5"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            3,
+            0
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            66,
+            126,
+            180,
+            228,
+            270,
+            306,
+            336,
+            360,
+            378,
+            390,
+            396
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              10,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "4",
+            "observed": "5"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            2,
+            0
+          ],
+          "curl_eigenvalue": 8,
+          "predicted_response_per_unit_weight": [
+            "-8",
+            "-80/9",
+            "-152/81",
+            "4960/729",
+            "61912/6561",
+            "217360/59049",
+            "-2841272/531441",
+            "-46018880/4782969",
+            "-230045768/43046721",
+            "1427071600/387420489",
+            "32904423208/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            26,
+            58,
+            96,
+            140,
+            190,
+            244,
+            294,
+            334,
+            364,
+            384,
+            394
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              12,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "-8",
+            "observed": "-7"
+          }
+        },
+        {
+          "phase_quarter_turns": [
+            1,
+            1
+          ],
+          "curl_eigenvalue": 4,
+          "predicted_response_per_unit_weight": [
+            "-4",
+            "-56/9",
+            "-460/81",
+            "-1904/729",
+            "10604/6561",
+            "302680/59049",
+            "3378596/531441",
+            "22783264/4782969",
+            "45299420/43046721",
+            "-1211252504/387420489",
+            "-20626788076/3486784401"
+          ],
+          "disagreements_on_all_faces_at_successive_updates": [
+            66,
+            126,
+            180,
+            228,
+            270,
+            306,
+            336,
+            360,
+            378,
+            390,
+            396
+          ],
+          "first_failed_extension_outside_guard": {
+            "update": 1,
+            "center_uv": [
+              10,
+              -10
+            ],
+            "quadrature": 0,
+            "predicted": "-4",
+            "observed": "-5"
+          }
+        }
+      ]
+    }
+  }
+}

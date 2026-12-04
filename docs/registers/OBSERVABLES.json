@@ -1908,7 +1908,7 @@
    "category": "Gauge Forces",
    "status": "Partial",
    "what": "Quarks and gluons carry colour and never appear in isolation; they are bound into colour-neutral hadrons.",
-   "why": "The finite colour algebra and routed string energies supply partial evidence, while a physical confinement criterion and colour-neutral hadronic spectrum remain open.",
+   "why": "Finite colour contacts and fractional transfer records are resolved, but the electric work can change at fixed endpoint charges and the matched separated material sectors supply no physical string tension or colour-neutral hadronic spectrum.",
    "premises": [
     "PR-54"
    ],
@@ -1919,6 +1919,9 @@
    ],
    "model": [
     "code/yang_mills/verify_collar_gap_certificate.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/native-work.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/booking-infima.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/colour-channel.json",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/README.md",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/records.json",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/parity_sources/README.md",
@@ -5940,7 +5943,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Every free electric charge ever measured is an integer multiple of the elementary charge e.",
-   "why": "A recovery has to produce the unit charge from the dynamics and forbid splitting one unit into two half charges.",
+   "why": "Disjoint rims recover one primitive charge and exclude two sharp half charges for the isolated, balanced weak release, with the current coupling and absolute flux reference supplied.",
    "premises": [
     "PR-151"
    ],
@@ -5949,11 +5952,14 @@
     "model/candidate_laws/interval_echo/openwave/row_01_charge/released_half_walls/charge_identification/LocalCharge.lean",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/compact_boundary/QuietBoundary.lean",
     "Lean/Screen/DiscreteCoulombGreen.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/CapCharge.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/CapCharge.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/ChargeSector.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial-degree.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/enclosing-stations.json",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/README.md",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/results.json",
@@ -6239,6 +6245,10 @@
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean"
    ],
    "model": [
+    "model/candidate_laws/interval_echo/openwave/review_packets/row_04/spectroscopy_release/METHOD_NOTE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/PERSISTENCE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/persistence-source.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/recovery-meter.json",
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
     "model/candidate_laws/interval_echo/SPEC.md",
@@ -6401,7 +6411,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Fermions change sign under a full 360-degree rotation and under exchange, returning to themselves only after 720 degrees.",
-   "why": "This sign underlies the Pauli exclusion principle and atomic structure, so a model of matter has to produce it.",
+   "why": "Two charged lower singles give a positive sign on the field-closed Reciprocal Seam junction, and a prepared electric field can imitate a minus sign on displaced paths, leaving an intrinsic fermionic sign unresolved.",
    "premises": [
     "PR-47"
    ],
@@ -6503,7 +6513,12 @@
     "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/results.json",
     "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_07/whole_exchange/retained_stock/results.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-class.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing-spectrum.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/rotation.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
@@ -6983,7 +6998,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Protons and neutrons are stable bound states of three quarks held together by the strong force.",
-   "why": "A model has to bind three constituents against every fragmentation channel and show they are quarks with charge and colour.",
+   "why": "The prepared Reciprocal Seam singlets weigh less than every independent breakup floor on the commissioned material meter, while a lighter same-occupation colour control and unresolved light flavours leave physical nucleon binding open.",
    "premises": [],
    "lean": [],
    "model": [
@@ -6991,6 +7006,10 @@
     "model/evaluation/openwave_criteria.json",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/tagged-composites.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/archived-sources.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/pairing-readout.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/transfer-barrier.json",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/frames.json",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/README.md",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/PROTOCOL.md",
@@ -7366,9 +7385,9 @@
    "kind": "observable",
    "name": "Coulomb 1/r potential of an elementary charge",
    "category": "OpenWave Recovery",
-   "status": "Open",
+   "status": "Partial",
    "what": "Two static charges interact through a potential that falls as 1/r, with a strength set by alpha.",
-   "why": "The finite four-report decoder resolves a signed current with the supplied split coherent pointer, leaving an implementation in ordinary native routing open.",
+   "why": "Six catalogue preparations yield a charge-sourced voltage, while the held hop shells reject an inverse-hop profile and the physical radius and coupling remain open.",
    "premises": [
     "PR-54"
    ],
@@ -7396,6 +7415,8 @@
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_20/terminal-voltage.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_20/camera-shells.json",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_20_electric/README.md",
     "model/candidate_laws/interval_echo/openwave/row_20_electric/records.json",
@@ -7508,7 +7529,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Quarks are confined by a potential that grows linearly with separation, with a string tension of about 1 GeV/fm.",
-   "why": "Source-specific neutral propagation leaves a limb-dependent marked phase on the matched route, so these readouts fail a common material cubic action.",
+   "why": "Reciprocal Seam separates contact colour energy from path-dependent electric work, while the Mamenas–Visser matched-route phase also leaves a physical string tension undetermined.",
    "premises": [],
    "lean": [
     "Lean/Screen/EndpointGroundWork.lean",
@@ -7538,6 +7559,10 @@
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
     "model/candidate_laws/interval_echo/SPEC.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/native-work.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/booking-infima.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/relaxed-potential.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_22/colour-channel.json",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/README.md",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/records.json",
     "model/candidate_laws/interval_echo/openwave/row_22_confinement/dressing.json",
@@ -8055,13 +8080,14 @@
    "kind": "observable",
    "name": "Transverse electromagnetic waves (Maxwell)",
    "category": "OpenWave Recovery",
-   "status": "Open",
+   "status": "Partial",
    "what": "Light is a transverse electromagnetic wave obeying Maxwell's equations and travelling at the speed of light.",
-   "why": "A model has to produce a propagating mode with electric and magnetic readouts, two transverse polarizations and one limiting speed.",
+   "why": "Three Reciprocal Seam receivers identify 206 signed charge circuits and the parked control, and neutral transfers predict 3,504 held magnetic readings, while one screen polarization and faster directed tags leave the physical Maxwell pair and limiting speed open.",
    "premises": [
     "PR-53"
    ],
    "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean",
     "Lean/Screen/SeamCurrentDirichletGenerator.lean",
     "model/experiments/interval_echo_gauge/temporal_action/ActionBridge.lean",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/Response.lean"
@@ -8069,6 +8095,11 @@
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/WAVE_RECEIVERS.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-observability.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/pulse-identification.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-clock.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/screen-field.json",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/README.md",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/results.json",
@@ -9958,7 +9989,10 @@
     "model/experiments/interval_echo_angular/charged_orientation/aklt_edge/README.md",
     "model/experiments/interval_echo_angular/charged_orientation/flux_doublet/passive_faces/README.md",
     "code/a5_closure/chiral_multiplicity/README.md",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_07/rotation.json"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex"

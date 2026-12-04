@@ -1,0 +1,241 @@
+{
+  "camera_sha256": "bceccd83ecd7e06fe87eea021d729814c8659970ba8254d75c7b3b2455182a81",
+  "faces": [
+    [
+      48006001,
+      48006004,
+      48006002,
+      48006719,
+      48006720,
+      48006717
+    ],
+    [
+      48006002,
+      48006004,
+      48006003,
+      48006006,
+      48006008,
+      48006007
+    ]
+  ],
+  "controllability": [
+    {
+      "radius": 4,
+      "reachable_owners": 27,
+      "reachable_seams": 29,
+      "reachable_faces": 2,
+      "unfilled_cycle_dimension": 1,
+      "gram_row_bound": 7,
+      "prime": 1009,
+      "det_gram_and_9I_minus_gram_mod_p": [
+        35,
+        8
+      ]
+    },
+    {
+      "radius": 8,
+      "reachable_owners": 104,
+      "reachable_seams": 123,
+      "reachable_faces": 15,
+      "unfilled_cycle_dimension": 5,
+      "gram_row_bound": 10,
+      "prime": 1009,
+      "det_gram_and_9I_minus_gram_mod_p": [
+        141,
+        587
+      ]
+    },
+    {
+      "radius": 12,
+      "reachable_owners": 234,
+      "reachable_seams": 289,
+      "reachable_faces": 41,
+      "unfilled_cycle_dimension": 15,
+      "gram_row_bound": 12,
+      "prime": 1009,
+      "det_gram_and_9I_minus_gram_mod_p": [
+        20,
+        924
+      ]
+    },
+    {
+      "radius": 24,
+      "reachable_owners": 890,
+      "reachable_seams": 1148,
+      "reachable_faces": 192,
+      "unfilled_cycle_dimension": 67,
+      "gram_row_bound": 12,
+      "prime": 1009,
+      "det_gram_and_9I_minus_gram_mod_p": [
+        135,
+        657
+      ]
+    }
+  ],
+  "driven_trials": [
+    {
+      "route": [
+        48006004,
+        48006002
+      ],
+      "depth": 1,
+      "waits": 3,
+      "full_swaps": 97,
+      "immediate_budget": "1/2",
+      "reachable_infimum": "5/14",
+      "terminal_budget": "187/486",
+      "excess_over_infimum": "47/1701"
+    },
+    {
+      "route": [
+        48006004,
+        48006002
+      ],
+      "depth": 2,
+      "waits": 5,
+      "full_swaps": 577,
+      "immediate_budget": "1/2",
+      "reachable_infimum": "5/14",
+      "terminal_budget": "14491/39366",
+      "excess_over_infimum": "1511/137781"
+    },
+    {
+      "route": [
+        48006004,
+        48006002
+      ],
+      "depth": 3,
+      "waits": 7,
+      "full_swaps": 1369,
+      "immediate_budget": "1/2",
+      "reachable_infimum": "5/14",
+      "terminal_budget": "379793/1062882",
+      "excess_over_infimum": "673/3720087"
+    },
+    {
+      "route": [
+        48006004,
+        48006002,
+        48006007
+      ],
+      "depth": 1,
+      "waits": 3,
+      "full_swaps": 124,
+      "immediate_budget": "1",
+      "reachable_infimum": "22/35",
+      "terminal_budget": "43/54",
+      "excess_over_infimum": "317/1890"
+    },
+    {
+      "route": [
+        48006004,
+        48006002,
+        48006007
+      ],
+      "depth": 2,
+      "waits": 5,
+      "full_swaps": 914,
+      "immediate_budget": "1",
+      "reachable_infimum": "22/35",
+      "terminal_budget": "12550/19683",
+      "excess_over_infimum": "6224/688905"
+    },
+    {
+      "route": [
+        48006004,
+        48006002,
+        48006007
+      ],
+      "depth": 3,
+      "waits": 7,
+      "full_swaps": 2062,
+      "immediate_budget": "1",
+      "reachable_infimum": "22/35",
+      "terminal_budget": "1010989/1594323",
+      "excess_over_infimum": "309509/55801305"
+    },
+    {
+      "route": [
+        48006004,
+        48006002,
+        48006007,
+        48006008
+      ],
+      "depth": 1,
+      "waits": 3,
+      "full_swaps": 159,
+      "immediate_budget": "3/2",
+      "reachable_infimum": "51/70",
+      "terminal_budget": "383/486",
+      "excess_over_infimum": "506/8505"
+    },
+    {
+      "route": [
+        48006004,
+        48006002,
+        48006007,
+        48006008
+      ],
+      "depth": 2,
+      "waits": 5,
+      "full_swaps": 1209,
+      "immediate_budget": "3/2",
+      "reachable_infimum": "51/70",
+      "terminal_budget": "28897/39366",
+      "excess_over_infimum": "3781/688905"
+    },
+    {
+      "route": [
+        48006004,
+        48006002,
+        48006007,
+        48006008
+      ],
+      "depth": 3,
+      "waits": 7,
+      "full_swaps": 2803,
+      "immediate_budget": "3/2",
+      "reachable_infimum": "51/70",
+      "terminal_budget": "7004795/9565938",
+      "excess_over_infimum": "618203/167403915"
+    }
+  ],
+  "same_drive_on_other_apertures": [
+    {
+      "radius": 4,
+      "full_swaps": 124,
+      "charged": "43/54",
+      "neutral": "0",
+      "negative_whole": "43/6",
+      "archived_background_budget_change": "43/54",
+      "archived_background_negative_whole": "43/6"
+    },
+    {
+      "radius": 8,
+      "full_swaps": 124,
+      "charged": "587/729",
+      "neutral": "0",
+      "negative_whole": "587/81",
+      "archived_background_budget_change": "587/729",
+      "archived_background_negative_whole": "587/81"
+    },
+    {
+      "radius": 12,
+      "full_swaps": 124,
+      "charged": "587/729",
+      "neutral": "0",
+      "negative_whole": "587/81",
+      "archived_background_budget_change": "1171/1458",
+      "archived_background_negative_whole": "1175/162"
+    },
+    {
+      "radius": 24,
+      "full_swaps": 124,
+      "charged": "587/729",
+      "neutral": "0",
+      "negative_whole": "587/81",
+      "archived_background_budget_change": "1171/1458",
+      "archived_background_negative_whole": "1175/162"
+    }
+  ]
+}

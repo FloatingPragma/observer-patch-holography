@@ -1,4 +1,8 @@
-# Electric potential on one Reciprocal Seam cell
+# Electric potential in Reciprocal Seam
+
+On the Level 202 camera a booked charge can leave a permanent electric circulation after returning to its starting station. A calibrated pair of stations separates that reading from voltage. On six catalogue-selected preparations the held outward voltage agrees with a separate random-path measurement, and the immediate inverse restores the prebooking voltage. At a sharp unit charge on the 894-station source component, three measured shells rule out every offset and amplitude of the inverse-hop profile. The internal row-20 assessment is **Partial** on the finite electrostatic measurement. The physical far-field test requires an independent distance survey. A strength claim requires a coupling derived from the mechanism. [Camera experiments, derivation and controls](CAMERA_VOLTAGE.md)
+
+## Voltage on a twelve-port cell
 
 Signed seam readings after a strict repair have a time-averaged electrostatic limit. On the twelve-port cell, the average converges to a unique set of voltage differences fixed by the calibrated charges. With a uniform average over the compensating reference positions, those differences give a potential proportional to inverse port-hop distance on the three nonzero shells. This is a finite result on the cell. Row 20 asks for a far-field potential at one elementary electric charge, at physical distances. A strength claim requires an independently derived coupling. [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion) · [Electric seam specification](../../SPEC.md#electric-seams)
 

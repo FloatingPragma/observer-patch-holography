@@ -24,6 +24,7 @@ EPSILON = Fraction(1, 40)
 SOURCE = (1557806313, 1557806318)
 RECEIVER = 1557806315
 CONTROL = (1557806150, 1557806151)
+HALO_SHA256 = "ce0d31c8f67577f74d7dadfe7180983676201466ad2c3433eeae716010045f31"
 
 
 @dataclass(frozen=True)
@@ -35,10 +36,26 @@ class Aperture:
     gateways: dict
 
 
-def aperture():
+def camera_records(*, halo=False):
     raw = (HERE / "phase-aperture.json").read_bytes()
     require(sha256(raw).hexdigest() == APERTURE_SHA256, "Different electric camera")
     camera = json.loads(raw)
+    if halo:
+        outer = (HERE / "persistence-halo.json").read_bytes()
+        require(sha256(outer).hexdigest() == HALO_SHA256, "Different outer camera")
+        extra = json.loads(outer)
+        require(extra["inner_sha256"] == APERTURE_SHA256 and
+                all(camera[k] == extra[k] for k in ("run", "center", "manifest_sha256")),
+                "Camera and outer readings belong to different runs")
+        camera["radius"] = extra["radius"]
+        camera["enrolled_slots"] = extra["enrolled_slots"]
+        for key in ("sites", "gateways"):
+            camera[key] = sorted(camera[key] + extra[key])
+    return camera
+
+
+def aperture(*, halo=False):
+    camera = camera_records(halo=halo)
     sites = tuple(sorted(p for p, _ in camera["sites"]))
     neighbors = {p: set() for p in sites}
     gateways = {(a, b): (rank, first, second, outward)

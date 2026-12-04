@@ -1,0 +1,444 @@
+{
+  "source_sha256": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "owners_stationary_home_donor": [
+    48006007,
+    48006002,
+    48006004
+  ],
+  "mobile_configurations": 552,
+  "contact_site": 14,
+  "contact_multiplet": {
+    "singlet": "2",
+    "octet_lines": [
+      "1/2",
+      "3/2"
+    ],
+    "octet_weights": [
+      "1/4",
+      "3/4"
+    ],
+    "noncontact_both_matched_lines": "1",
+    "cycle_zero_phase_singlet_octet": [
+      "1",
+      "0"
+    ],
+    "bc_odd_given_singlet_octet": [
+      "1",
+      "1/4"
+    ]
+  },
+  "unrestricted_ground_intervals_millionths": {
+    "singlet": [
+      178980583,
+      178980584
+    ],
+    "octet": [
+      177822158,
+      177822159
+    ]
+  },
+  "singlet_minus_full_octet_block_spectra": {
+    "separated": [
+      "0",
+      "1"
+    ],
+    "contact": [
+      "1/2",
+      "3/2"
+    ]
+  },
+  "farthest_return_instrument": {
+    "site": 33,
+    "routes": 20,
+    "pointer_order": [
+      "no_plus",
+      "plus_odd",
+      "plus_even"
+    ],
+    "probabilities": {
+      "singlet": {
+        "bare_uniform": [
+          "0",
+          "1",
+          "0"
+        ],
+        "bare_alternating": [
+          "1",
+          "0",
+          "0"
+        ],
+        "sharp_electric_uniform": [
+          "19/20",
+          "1/20",
+          "0"
+        ],
+        "sharp_electric_alternating": [
+          "19/20",
+          "1/20",
+          "0"
+        ]
+      },
+      "octet": {
+        "bare_uniform": [
+          "0",
+          "1/4",
+          "3/4"
+        ],
+        "bare_alternating": [
+          "1",
+          "0",
+          "0"
+        ],
+        "sharp_electric_uniform": [
+          "19/20",
+          "1/80",
+          "3/80"
+        ],
+        "sharp_electric_alternating": [
+          "19/20",
+          "1/80",
+          "3/80"
+        ]
+      }
+    }
+  },
+  "destinations": [
+    {
+      "colour_site": 12,
+      "neutral_site": 34,
+      "separation_contacts": 3,
+      "first_colour_moment_order": 5,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/32",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 13,
+      "neutral_site": 34,
+      "separation_contacts": 4,
+      "first_colour_moment_order": 7,
+      "bare_contrast": "75/64",
+      "sharp_electric_contrast": "15/128",
+      "return_paths": 10,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/10",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/40"
+    },
+    {
+      "colour_site": 14,
+      "neutral_site": 34,
+      "separation_contacts": 1,
+      "first_colour_moment_order": 1,
+      "bare_contrast": "3/4",
+      "sharp_electric_contrast": "3/4",
+      "return_paths": 1,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/4"
+    },
+    {
+      "colour_site": 15,
+      "neutral_site": 34,
+      "separation_contacts": 2,
+      "first_colour_moment_order": 3,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/16",
+      "return_paths": 1,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/4"
+    },
+    {
+      "colour_site": 16,
+      "neutral_site": 34,
+      "separation_contacts": 2,
+      "first_colour_moment_order": 3,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/16",
+      "return_paths": 1,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/4"
+    },
+    {
+      "colour_site": 17,
+      "neutral_site": 34,
+      "separation_contacts": 3,
+      "first_colour_moment_order": 5,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/32",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 18,
+      "neutral_site": 34,
+      "separation_contacts": 2,
+      "first_colour_moment_order": 3,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/16",
+      "return_paths": 1,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/4"
+    },
+    {
+      "colour_site": 19,
+      "neutral_site": 34,
+      "separation_contacts": 3,
+      "first_colour_moment_order": 5,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/32",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 20,
+      "neutral_site": 34,
+      "separation_contacts": 3,
+      "first_colour_moment_order": 5,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/32",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 21,
+      "neutral_site": 34,
+      "separation_contacts": 3,
+      "first_colour_moment_order": 5,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/32",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 22,
+      "neutral_site": 34,
+      "separation_contacts": 2,
+      "first_colour_moment_order": 3,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/16",
+      "return_paths": 1,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/4"
+    },
+    {
+      "colour_site": 23,
+      "neutral_site": 34,
+      "separation_contacts": 2,
+      "first_colour_moment_order": 3,
+      "bare_contrast": "3/16",
+      "sharp_electric_contrast": "3/16",
+      "return_paths": 1,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/4"
+    },
+    {
+      "colour_site": 24,
+      "neutral_site": 20,
+      "separation_contacts": 5,
+      "first_colour_moment_order": 9,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/512",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 25,
+      "neutral_site": 20,
+      "separation_contacts": 6,
+      "first_colour_moment_order": 11,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/1024",
+      "return_paths": 4,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/4",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/16"
+    },
+    {
+      "colour_site": 26,
+      "neutral_site": 20,
+      "separation_contacts": 5,
+      "first_colour_moment_order": 9,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/512",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 27,
+      "neutral_site": 20,
+      "separation_contacts": 6,
+      "first_colour_moment_order": 11,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/1024",
+      "return_paths": 4,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/4",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/16"
+    },
+    {
+      "colour_site": 28,
+      "neutral_site": 20,
+      "separation_contacts": 6,
+      "first_colour_moment_order": 11,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/1024",
+      "return_paths": 4,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/4",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/16"
+    },
+    {
+      "colour_site": 29,
+      "neutral_site": 20,
+      "separation_contacts": 6,
+      "first_colour_moment_order": 11,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/1024",
+      "return_paths": 4,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/4",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/16"
+    },
+    {
+      "colour_site": 30,
+      "neutral_site": 20,
+      "separation_contacts": 5,
+      "first_colour_moment_order": 9,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/512",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 31,
+      "neutral_site": 20,
+      "separation_contacts": 5,
+      "first_colour_moment_order": 9,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/512",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 32,
+      "neutral_site": 20,
+      "separation_contacts": 6,
+      "first_colour_moment_order": 11,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/1024",
+      "return_paths": 4,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/4",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/16"
+    },
+    {
+      "colour_site": 33,
+      "neutral_site": 20,
+      "separation_contacts": 7,
+      "first_colour_moment_order": 13,
+      "bare_contrast": "75/1024",
+      "sharp_electric_contrast": "15/4096",
+      "return_paths": 20,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/20",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/80"
+    },
+    {
+      "colour_site": 34,
+      "neutral_site": 20,
+      "separation_contacts": 4,
+      "first_colour_moment_order": 7,
+      "bare_contrast": "3/64",
+      "sharp_electric_contrast": "3/128",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    },
+    {
+      "colour_site": 35,
+      "neutral_site": 20,
+      "separation_contacts": 5,
+      "first_colour_moment_order": 9,
+      "bare_contrast": "3/256",
+      "sharp_electric_contrast": "3/512",
+      "return_paths": 2,
+      "terminal_material_words": 1,
+      "return_plus_bare": "1",
+      "return_plus_sharp_electric": "1/2",
+      "joint_plus_odd_sector_contrast_bare": "3/4",
+      "joint_plus_odd_sector_contrast_sharp_electric": "3/8"
+    }
+  ]
+}

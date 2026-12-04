@@ -1,6 +1,5 @@
 """Acquire the sharp electric cohort of a native Reciprocal Seam settlement."""
 import argparse
-import fcntl
 from hashlib import file_digest
 import json
 import os
@@ -32,6 +31,8 @@ def compile_reader(output):
 
 def acquire(folder, seed, shot=0, *, geometry=None):
     """Write one matched sharp electric read, retaining shared opposite signs."""
+    import fcntl
+
     folder = Path(folder)
     geometry = Path(geometry) if geometry is not None else folder
     if not (0 <= seed < 2**64 and 0 <= shot < 2**64):

@@ -69,7 +69,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [tests, replays]
+        suite: [tests, replays, bound-matter]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -90,6 +90,7 @@ jobs:
         if: matrix.suite == 'replays'
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
+          python -B -O -W error -m "$rows.row_01.spatial_charge_source" --reacquire
           python -B -O -W error -m "$rows.row_01.crossing_charge.probe" --verify
           python -B -O -W error -m "$rows.row_01.crossing_charge.second_moment" --verify
           python -B -O -W error -m "$rows.row_01.crossing_charge.stored_counts"
@@ -136,6 +137,20 @@ jobs:
           python -B -O -W error -m model.experiments.interval_echo_space.shell_spectroscopy
           python -B -O -W error -m model.experiments.interval_echo_space.shell_beats
           python -B -O -W error -m model.candidate_laws.frame_transport.gateway_interference
+      - name: Reproduce bound-pair capture, work and recoil readings
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
+          for experiment in capture spectrum release primary; do
+            python -B -O -W error -m "$pkg.$experiment" --verify
+          done
+      - name: Reproduce three-tag binding, breakup, transport and source readouts
+        if: matrix.suite == 'bound-matter'
+        run: |
+          row=model.candidate_laws.reciprocal_seam.openwave.row_13
+          for reader in archived_sources tagged_composites transfer_barrier pairing_readout dressed_release; do
+            python -B -O -W error -m "$row.$reader" --verify
+          done
       - name: Tests of the model
         if: matrix.suite == 'tests'
         run: python -B -m pytest -q -W error model
@@ -179,10 +194,17 @@ jobs:
           done
           python -B -O -W error -m "$pkg.clocks" --reacquire --verify
           python -B -O -W error -m "$pkg.paired_clocks" --verify
-      - name: Reproduce bound-pair capture, work and recoil readings
+      - name: Measure spatial charge and resolve the sharp half-flux control
         run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
-          for experiment in capture spectrum release primary; do
+          row=model.candidate_laws.reciprocal_seam.openwave.row_01
+          python -B -W error -m "$row.lepton_cut"
+          for study in spatial_degree enclosing_stations release_charge_operations; do
+            python -B -O -W error -m "$row.$study" --verify
+          done
+      - name: Reproduce transverse waves and independent neutral range on the Level 202 screen
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_29
+          for experiment in spatial_carrier polarization_channels paired_wavefront wave_clock screen_field; do
             python -B -O -W error -m "$pkg.$experiment" --verify
           done
       - name: Replay complete comparisons and adversarial controls
@@ -195,10 +217,35 @@ jobs:
       - name: Reproduce released weak-pair stability and charged-route comparisons
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
-          for experiment in released_phase phase_domain local_visibility catalogue_phase phase_echo; do
+          for experiment in released_phase phase_domain local_visibility catalogue_phase phase_echo \
+            persistence_source persistence_proof persistence_apparatus recovery_aperture recovery_meter; do
             python -B -O -W error -m "$rows.row_04.$experiment" --verify
           done
           python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
+      - name: Reproduce two-core exchange, dressing and rotation comparisons
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_07
+          for study in exchange_routes exchange_class dressing_spectrum rotation; do
+            python -B -O -W error -m "$pkg.$study" --verify
+          done
+      - name: Reproduce electrostatic voltages, route memory and held distance shells
+        run: |
+          row=model.candidate_laws.reciprocal_seam.openwave.row_20
+          for experiment in camera_electrostatics route_memory terminal_voltage camera_shells; do
+            python -B -O -W error -m "$row.$experiment" --verify
+          done
+      - name: Verify colour separation work, integer winding sectors and catalogue controls
+        run: |
+          rows=model.candidate_laws.reciprocal_seam.openwave
+          for experiment in source_chart relaxed_potential colour_channel field_control native_work winding_sectors booking_infima; do
+            python -B -O -W error -m "$rows.row_22.$experiment" --verify
+          done
+      - name: Reproduce released wave arrivals, receiver reconstruction and distance controls
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_29
+          for experiment in camera_pulse wave_observability wave_ranging pulse_identification; do
+            python -B -O -W error -m "$pkg.$experiment" --verify
+          done
       - name: Replay independent source probes and the finite work reference
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave

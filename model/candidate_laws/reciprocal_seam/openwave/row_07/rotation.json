@@ -1,0 +1,728 @@
+{
+  "enrolled_aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "source_contacts": [
+    [
+      1557804358,
+      1557804364
+    ],
+    [
+      1557804865,
+      1557804876
+    ]
+  ],
+  "commanded_staging_moves": [
+    [
+      1557804364,
+      1557804353
+    ],
+    [
+      1557804865,
+      1557804867
+    ]
+  ],
+  "ring": [
+    1557804353,
+    1557804866,
+    1557804867,
+    1557804864,
+    1557804352,
+    1557804355
+  ],
+  "scope": {
+    "rim": "One block acts as a cyclic permutation on six owners of the enrolled face. The construction assigns no measured angle or spin frame to this motion.",
+    "command": "A neutral path controller commands full native swaps and a common electric clock on matched replicas of each herald. No historical owner performed this circuit.",
+    "cell": "The separate twelve-port angles come from the surveyed material frame of a carrier cell. The signed edge and face permutations are passive changes of reading coordinates.",
+    "weak": "The weak pulse comparator acts in the conjugate internal frame of the same cell type. The first half turn takes the local lower into the neutral upper sector.",
+    "physical_scope": "A calibrated rotation of an isolated charged excitation with its spatial frame and dressing would require an additional physical operation."
+  },
+  "original_addresses_move_one_port_per_block": true,
+  "omitted_cut_schedules": {
+    "fixed_cut": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rotating_cut": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "isolated_face_chart": {
+    "advance_one_site": {
+      "electric_chart_sign_reversals": 4,
+      "magnetic_orientation_sign": 1,
+      "independent_exact_free_step_columns": 7
+    },
+    "reverse_orientation": {
+      "electric_chart_sign_reversals": 4,
+      "magnetic_orientation_sign": -1,
+      "independent_exact_free_step_columns": 7
+    }
+  },
+  "full_camera_distance_shell_obstructions": [
+    {
+      "cyclic_shift": 1,
+      "site_radius_original_rotated_shell_sizes": [
+        1557804353,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "cyclic_shift": 2,
+      "site_radius_original_rotated_shell_sizes": [
+        1557804353,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "cyclic_shift": 3,
+      "site_radius_original_rotated_shell_sizes": [
+        1557804353,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "cyclic_shift": 4,
+      "site_radius_original_rotated_shell_sizes": [
+        1557804353,
+        4,
+        11,
+        12
+      ]
+    },
+    {
+      "cyclic_shift": 5,
+      "site_radius_original_rotated_shell_sizes": [
+        1557804353,
+        4,
+        11,
+        12
+      ]
+    }
+  ],
+  "local_cell_rechart": {
+    "cell_chain_dimensions": [
+      12,
+      30,
+      20
+    ],
+    "proper_spatial_half_turns": [
+      {
+        "axis": "x",
+        "turned_ports": [
+          3,
+          4,
+          7,
+          0,
+          1,
+          9,
+          10,
+          2,
+          11,
+          5,
+          6,
+          8
+        ],
+        "reversed_edges": 10,
+        "reversed_faces": 12
+      },
+      {
+        "axis": "y",
+        "turned_ports": [
+          8,
+          7,
+          4,
+          11,
+          2,
+          6,
+          5,
+          1,
+          0,
+          10,
+          9,
+          3
+        ],
+        "reversed_edges": 18,
+        "reversed_faces": 12
+      }
+    ],
+    "geometric_XY_versus_YX_on_every_signed_column": 1,
+    "weak_XY_versus_YX_on_lower": -1,
+    "weak_charge_after_first_half_turn_thirds": [
+      0,
+      0
+    ],
+    "initial_and_final_weak_charge_thirds": -3,
+    "fixed_lower_internal_sector_dimension": 1
+  },
+  "probability_of_each_moving_herald": "1/4",
+  "clock_and_current_on_issued_conditional_preparations": [
+    {
+      "moving_heralds": [
+        4,
+        4
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        4
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        4
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        4
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        5
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        5
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 6,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        5
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 442,
+        "changed_oriented_faces": 103,
+        "electric_along_rim_thirds": [
+          "-46155043997878147754921033/174449211009120179071170507",
+          "-57541224223754877640346401/174449211009120179071170507",
+          "-842825817228040438633850/2153693963075557766310747",
+          "-79967612212121233728164561/174449211009120179071170507",
+          "-39101137306528192578516899/58149737003040059690390169",
+          "-99421561299034922749205419/174449211009120179071170507"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "-24576006386946130107498410/58149737003040059690390169",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        4,
+        5
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 442,
+        "changed_oriented_faces": 103,
+        "electric_along_rim_thirds": [
+          "-59293525938471458950031033/174449211009120179071170507",
+          "-102097821559962588487014541/174449211009120179071170507",
+          "-172277592235029325186130/2153693963075557766310747",
+          "-39089958721096156015355033/174449211009120179071170507",
+          "-17165873119073453411665952/58149737003040059690390169",
+          "-56563486237561190980029175/174449211009120179071170507"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "-11902798833012746446152533/58149737003040059690390169",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        4
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        4
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 6,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        4
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 442,
+        "changed_oriented_faces": 103,
+        "electric_along_rim_thirds": [
+          "165166063077680229488345/2153693963075557766310747",
+          "183282312600158658129271/2153693963075557766310747",
+          "1572797592472365811039313/2153693963075557766310747",
+          "577589436465166996562819/717897987691852588770249",
+          "1124158919287483755868858/2153693963075557766310747",
+          "1002861267329754291070226/2153693963075557766310747"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "419414975036463877538912/717897987691852588770249",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        4
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 442,
+        "changed_oriented_faces": 103,
+        "electric_along_rim_thirds": [
+          "-61182601556972753403361/2153693963075557766310747",
+          "615723470480919446277013/2153693963075557766310747",
+          "-104364177831235267262602/2153693963075557766310747",
+          "-70961533801067407500556/717897987691852588770249",
+          "637232132766114790181008/2153693963075557766310747",
+          "260903429990738920164233/2153693963075557766310747"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "-578028274523302160199403/717897987691852588770249",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        5
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 0,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 1,
+        "neutral_path_ports": {
+          "bright": "1",
+          "dark": "0"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        5
+      ],
+      "ticks_per_stroke": 0,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 6,
+        "changed_oriented_faces": 0,
+        "electric_along_rim_thirds": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "0",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        5
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "fixed_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 442,
+        "changed_oriented_faces": 103,
+        "electric_along_rim_thirds": [
+          "-32776592888586049166365088/174449211009120179071170507",
+          "-42695356903142026331875450/174449211009120179071170507",
+          "81107975027147263600607/239299329230617529590083",
+          "60386620848914346436600456/174449211009120179071170507",
+          "-8748846485766131170057733/58149737003040059690390169",
+          "-18189798645324825172517113/174449211009120179071170507"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "9396606591007443973153462/58149737003040059690390169",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    },
+    {
+      "moving_heralds": [
+        5,
+        5
+      ],
+      "ticks_per_stroke": 1,
+      "compiler": "rotating_cut",
+      "measurements_relative_to_equal_time_idle": {
+        "changed_signed_seams": 442,
+        "changed_oriented_faces": 103,
+        "electric_along_rim_thirds": [
+          "-64249316664586251975703274/174449211009120179071170507",
+          "-52224220451008113338576488/174449211009120179071170507",
+          "-30737974451807176938748/239299329230617529590083",
+          "-56333611434755536037990141/174449211009120179071170507",
+          "39394465611645923221264/58149737003040059690390169",
+          "-35430308408311338446726302/174449211009120179071170507"
+        ],
+        "oriented_face": [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        "magnetic_on_oriented_face": "-58723089069400221422304176/58149737003040059690390169",
+        "sharp_field_overlap": 0,
+        "neutral_path_ports": {
+          "bright": "1/2",
+          "dark": "1/2"
+        }
+      }
+    }
+  ],
+  "controller_calibration_on_identical_arms": {
+    "idle": {
+      "bright": "1",
+      "dark": "0"
+    },
+    "neutral_path_Z": {
+      "bright": "0",
+      "dark": "1"
+    }
+  }
+}

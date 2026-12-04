@@ -1,0 +1,3804 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "halo_sha256": "ce0d31c8f67577f74d7dadfe7180983676201466ad2c3433eeae716010045f31",
+  "owners": 1054,
+  "receiver": 1557806886,
+  "enrolled": 1353,
+  "hexagons": 231,
+  "free_field_updates": 1,
+  "replicas_per_source": 24,
+  "seed": 42024,
+  "any_source_missed_endpoint_probability_upper": "37/8388608",
+  "both_found": 37,
+  "phase_survives_union": 6,
+  "phase_survives_resolved": 0,
+  "moved_in_quiet_exchange": 30,
+  "panels": [
+    {
+      "source": [
+        1557803337,
+        1557806214
+      ],
+      "rank": 2,
+      "detected": [
+        1557803337,
+        1557806214
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          22,
+          21
+        ]
+      },
+      "minus_unit_counts": [
+        16,
+        8
+      ],
+      "pulse_face": [
+        1557803336,
+        1557803339,
+        1557803337,
+        1557806214,
+        1557806215,
+        1557806212
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557803337
+        ],
+        [
+          1557806214
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-2",
+          "-4"
+        ],
+        [
+          5,
+          "-1",
+          "-3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 19,
+        "contacts": [
+          [
+            1557803337,
+            1557803339
+          ]
+        ],
+        "negative_support": [
+          1557803339,
+          1557806214
+        ]
+      },
+      "source_rings": [
+        22,
+        21
+      ],
+      "core_incident_faces": [
+        [
+          1557803336,
+          1557803339,
+          1557803337,
+          1557806214,
+          1557806215,
+          1557806212
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557803336,
+          1557803339,
+          1557803337,
+          1557806214,
+          1557806215,
+          1557806212
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557803361,
+        1557803363
+      ],
+      "rank": 42,
+      "detected": [
+        1557803361,
+        1557803363
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          22,
+          23
+        ]
+      },
+      "minus_unit_counts": [
+        13,
+        11
+      ],
+      "pulse_face": [
+        1557803360,
+        1557803363,
+        1557803361,
+        1557806226,
+        1557806227,
+        1557806224
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557803361
+        ],
+        [
+          1557803363
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "2/3",
+          "-4/3"
+        ],
+        [
+          5,
+          "-1/3",
+          "-7/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557803361,
+          1557803363
+        ]
+      },
+      "source_rings": [
+        22,
+        23
+      ],
+      "core_incident_faces": [
+        [
+          1557803360,
+          1557803363,
+          1557803361,
+          1557806226,
+          1557806227,
+          1557806224
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557803360,
+          1557803363,
+          1557803361,
+          1557806226,
+          1557806227,
+          1557806224
+        ],
+        [
+          1557803361,
+          1557803363,
+          1557803362,
+          1557803374,
+          1557803375,
+          1557803372
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557803364,
+        1557803367
+      ],
+      "rank": 23,
+      "detected": [
+        1557803364,
+        1557803367
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          24,
+          23
+        ]
+      },
+      "minus_unit_counts": [
+        10,
+        14
+      ],
+      "pulse_face": [
+        1557803364,
+        1557803367,
+        1557803365,
+        1557803386,
+        1557803387,
+        1557803384
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557803364
+        ],
+        [
+          1557803367
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-1/3",
+          "-7/3"
+        ],
+        [
+          5,
+          "2/3",
+          "-4/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 24,
+        "contacts": [
+          [
+            1557803364,
+            1557803384
+          ]
+        ],
+        "negative_support": [
+          1557803367,
+          1557803384
+        ]
+      },
+      "source_rings": [
+        22,
+        23
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": [
+        [
+          1557803364,
+          1557803367,
+          1557803365,
+          1557803386,
+          1557803387,
+          1557803384
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804353,
+        1557804355
+      ],
+      "rank": 39,
+      "detected": [
+        1557804353,
+        1557804355
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          14,
+          13
+        ]
+      },
+      "minus_unit_counts": [
+        10,
+        14
+      ],
+      "pulse_face": [
+        1557804352,
+        1557804355,
+        1557804353,
+        1557804866,
+        1557804867,
+        1557804864
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804353
+        ],
+        [
+          1557804355
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "2/3",
+          "-4/3"
+        ],
+        [
+          5,
+          "-1/3",
+          "-7/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557804353,
+          1557804355
+        ]
+      },
+      "source_rings": [
+        14,
+        13
+      ],
+      "core_incident_faces": [
+        [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        [
+          1557804353,
+          1557804355,
+          1557804354,
+          1557804366,
+          1557804367,
+          1557804364
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        [
+          1557804353,
+          1557804355,
+          1557804354,
+          1557804366,
+          1557804367,
+          1557804364
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804358,
+        1557804364
+      ],
+      "rank": 10,
+      "detected": [
+        1557804358,
+        1557804364
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          16,
+          15
+        ]
+      },
+      "minus_unit_counts": [
+        9,
+        15
+      ],
+      "pulse_face": [
+        1557804353,
+        1557804355,
+        1557804354,
+        1557804366,
+        1557804367,
+        1557804364
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804358
+        ],
+        [
+          1557804364
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "2/3",
+          "-4/3"
+        ],
+        [
+          5,
+          "2/3",
+          "-4/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 17,
+        "contacts": [
+          [
+            1557804364,
+            1557804367
+          ]
+        ],
+        "negative_support": [
+          1557804358,
+          1557804367
+        ]
+      },
+      "source_rings": [
+        16,
+        15
+      ],
+      "core_incident_faces": [
+        [
+          1557804357,
+          1557804359,
+          1557804358,
+          1557804364,
+          1557804367,
+          1557804365
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804357,
+          1557804359,
+          1557804358,
+          1557804364,
+          1557804367,
+          1557804365
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804376,
+        1557804900
+      ],
+      "rank": 31,
+      "detected": [
+        1557804376,
+        1557804900
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          20,
+          21
+        ]
+      },
+      "minus_unit_counts": [
+        11,
+        13
+      ],
+      "pulse_face": [
+        1557804376,
+        1557804379,
+        1557804377,
+        1557804902,
+        1557804903,
+        1557804900
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804376
+        ],
+        [
+          1557804900
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "2",
+          "0"
+        ],
+        [
+          5,
+          "1",
+          "-1"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557804376,
+          1557804900
+        ]
+      },
+      "source_rings": [
+        20,
+        21
+      ],
+      "core_incident_faces": [
+        [
+          1557804376,
+          1557804379,
+          1557804377,
+          1557804902,
+          1557804903,
+          1557804900
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804376,
+          1557804379,
+          1557804377,
+          1557804902,
+          1557804903,
+          1557804900
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804710,
+        1557804711
+      ],
+      "rank": 11,
+      "detected": [
+        1557804710,
+        1557804711
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          22,
+          21
+        ]
+      },
+      "minus_unit_counts": [
+        11,
+        13
+      ],
+      "pulse_face": [
+        1557804705,
+        1557804716,
+        1557804710,
+        1557804889,
+        1557804894,
+        1557804882
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804710
+        ],
+        [
+          1557804711
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "1",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 12,
+        "contacts": [
+          [
+            1557804708,
+            1557804711
+          ]
+        ],
+        "negative_support": [
+          1557804708,
+          1557804710
+        ]
+      },
+      "source_rings": [
+        22,
+        21
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": []
+    },
+    {
+      "source": [
+        1557804713,
+        1557804715
+      ],
+      "rank": 38,
+      "detected": [
+        1557804713,
+        1557804715
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          24,
+          23
+        ]
+      },
+      "minus_unit_counts": [
+        11,
+        13
+      ],
+      "pulse_face": [
+        1557804706,
+        1557804718,
+        1557804713,
+        1557804758,
+        1557804764,
+        1557804753
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804713
+        ],
+        [
+          1557804715
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 39,
+        "contacts": [
+          [
+            1557804712,
+            1557804715
+          ]
+        ],
+        "negative_support": [
+          1557804712,
+          1557804713
+        ]
+      },
+      "source_rings": [
+        22,
+        21
+      ],
+      "core_incident_faces": [
+        [
+          1557804712,
+          1557804715,
+          1557804713,
+          1557804758,
+          1557804759,
+          1557804756
+        ],
+        [
+          1557804713,
+          1557804715,
+          1557804714,
+          1557804717,
+          1557804719,
+          1557804718
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804712,
+          1557804715,
+          1557804713,
+          1557804758,
+          1557804759,
+          1557804756
+        ],
+        [
+          1557804713,
+          1557804715,
+          1557804714,
+          1557804717,
+          1557804719,
+          1557804718
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804722,
+        1557804723
+      ],
+      "rank": 30,
+      "detected": [
+        1557804722,
+        1557804723
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          17,
+          16
+        ]
+      },
+      "minus_unit_counts": [
+        13,
+        11
+      ],
+      "pulse_face": [
+        1557804676,
+        1557804679,
+        1557804677,
+        1557804722,
+        1557804723,
+        1557804720
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804722
+        ],
+        [
+          1557804723
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-2",
+          "-4"
+        ],
+        [
+          5,
+          "-1",
+          "-3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 41,
+        "contacts": [
+          [
+            1557804722,
+            1557804734
+          ]
+        ],
+        "negative_support": [
+          1557804723,
+          1557804734
+        ]
+      },
+      "source_rings": [
+        15,
+        14
+      ],
+      "core_incident_faces": [
+        [
+          1557804676,
+          1557804679,
+          1557804677,
+          1557804722,
+          1557804723,
+          1557804720
+        ],
+        [
+          1557804721,
+          1557804723,
+          1557804722,
+          1557804734,
+          1557804735,
+          1557804732
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804676,
+          1557804679,
+          1557804677,
+          1557804722,
+          1557804723,
+          1557804720
+        ],
+        [
+          1557804721,
+          1557804723,
+          1557804722,
+          1557804734,
+          1557804735,
+          1557804732
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804724,
+        1557804727
+      ],
+      "rank": 17,
+      "detected": [
+        1557804724,
+        1557804727
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          21,
+          20
+        ]
+      },
+      "minus_unit_counts": [
+        13,
+        11
+      ],
+      "pulse_face": [
+        1557804692,
+        1557804695,
+        1557804693,
+        1557804726,
+        1557804727,
+        1557804724
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804724
+        ],
+        [
+          1557804727
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "1/3",
+          "-5/3"
+        ],
+        [
+          5,
+          "-2/3",
+          "-8/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 18,
+        "contacts": [
+          [
+            1557804692,
+            1557804724
+          ]
+        ],
+        "negative_support": [
+          1557804692,
+          1557804727
+        ]
+      },
+      "source_rings": [
+        19,
+        18
+      ],
+      "core_incident_faces": [
+        [
+          1557804692,
+          1557804695,
+          1557804693,
+          1557804726,
+          1557804727,
+          1557804724
+        ],
+        [
+          1557804712,
+          1557804715,
+          1557804714,
+          1557804725,
+          1557804727,
+          1557804724
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804692,
+          1557804695,
+          1557804693,
+          1557804726,
+          1557804727,
+          1557804724
+        ],
+        [
+          1557804712,
+          1557804715,
+          1557804714,
+          1557804725,
+          1557804727,
+          1557804724
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804774,
+        1557804775
+      ],
+      "rank": 19,
+      "detected": [
+        1557804774,
+        1557804775
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          23,
+          24
+        ]
+      },
+      "minus_unit_counts": [
+        10,
+        14
+      ],
+      "pulse_face": [
+        1557804578,
+        1557804590,
+        1557804585,
+        1557804774,
+        1557804780,
+        1557804769
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804774
+        ],
+        [
+          1557804775
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-2/3",
+          "-8/3"
+        ],
+        [
+          5,
+          "-2/3",
+          "-8/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 20,
+        "contacts": [
+          [
+            1557804772,
+            1557804775
+          ]
+        ],
+        "negative_support": [
+          1557804772,
+          1557804774
+        ]
+      },
+      "source_rings": [
+        21,
+        22
+      ],
+      "core_incident_faces": [
+        [
+          1557804773,
+          1557804775,
+          1557804774,
+          1557804780,
+          1557804783,
+          1557804781
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804773,
+          1557804775,
+          1557804774,
+          1557804780,
+          1557804783,
+          1557804781
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804777,
+        1557804782
+      ],
+      "rank": 22,
+      "detected": [
+        1557804777,
+        1557804782
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          21,
+          20
+        ]
+      },
+      "minus_unit_counts": [
+        9,
+        15
+      ],
+      "pulse_face": [
+        1557804692,
+        1557804695,
+        1557804694,
+        1557804777,
+        1557804779,
+        1557804776
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804777
+        ],
+        [
+          1557804782
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 23,
+        "contacts": [
+          [
+            1557804777,
+            1557804779
+          ]
+        ],
+        "negative_support": [
+          1557804779,
+          1557804782
+        ]
+      },
+      "source_rings": [
+        17,
+        18
+      ],
+      "core_incident_faces": [
+        [
+          1557804777,
+          1557804779,
+          1557804778,
+          1557804781,
+          1557804783,
+          1557804782
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804777,
+          1557804779,
+          1557804778,
+          1557804781,
+          1557804783,
+          1557804782
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804865,
+        1557804876
+      ],
+      "rank": 5,
+      "detected": [
+        1557804865,
+        1557804876
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          15,
+          16
+        ]
+      },
+      "minus_unit_counts": [
+        12,
+        12
+      ],
+      "pulse_face": [
+        1557804672,
+        1557804675,
+        1557804674,
+        1557804865,
+        1557804867,
+        1557804864
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804865
+        ],
+        [
+          1557804876
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-1/3",
+          "-7/3"
+        ],
+        [
+          5,
+          "-1/3",
+          "-7/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 6,
+        "contacts": [
+          [
+            1557804876,
+            1557804879
+          ]
+        ],
+        "negative_support": [
+          1557804865,
+          1557804879
+        ]
+      },
+      "source_rings": [
+        15,
+        16
+      ],
+      "core_incident_faces": [
+        [
+          1557804674,
+          1557804686,
+          1557804681,
+          1557804870,
+          1557804876,
+          1557804865
+        ],
+        [
+          1557804865,
+          1557804867,
+          1557804866,
+          1557804878,
+          1557804879,
+          1557804876
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804674,
+          1557804686,
+          1557804681,
+          1557804870,
+          1557804876,
+          1557804865
+        ],
+        [
+          1557804865,
+          1557804867,
+          1557804866,
+          1557804878,
+          1557804879,
+          1557804876
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557804866,
+        1557804867
+      ],
+      "rank": 18,
+      "detected": [
+        1557804866,
+        1557804867
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          15,
+          14
+        ]
+      },
+      "minus_unit_counts": [
+        8,
+        16
+      ],
+      "pulse_face": [
+        1557804352,
+        1557804355,
+        1557804353,
+        1557804866,
+        1557804867,
+        1557804864
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557804866
+        ],
+        [
+          1557804867
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "1",
+          "-1"
+        ],
+        [
+          5,
+          "2",
+          "0"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 19,
+        "contacts": [
+          [
+            1557804866,
+            1557804878
+          ]
+        ],
+        "negative_support": [
+          1557804867,
+          1557804878
+        ]
+      },
+      "source_rings": [
+        15,
+        14
+      ],
+      "core_incident_faces": [
+        [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        [
+          1557804865,
+          1557804867,
+          1557804866,
+          1557804878,
+          1557804879,
+          1557804876
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557804352,
+          1557804355,
+          1557804353,
+          1557804866,
+          1557804867,
+          1557804864
+        ],
+        [
+          1557804865,
+          1557804867,
+          1557804866,
+          1557804878,
+          1557804879,
+          1557804876
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806105,
+        1557806110
+      ],
+      "rank": 33,
+      "detected": [
+        1557806105,
+        1557806110
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          23,
+          22
+        ]
+      },
+      "minus_unit_counts": [
+        13,
+        11
+      ],
+      "pulse_face": [
+        1557806105,
+        1557806107,
+        1557806106,
+        1557806109,
+        1557806111,
+        1557806110
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806105
+        ],
+        [
+          1557806110
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "2/3",
+          "-4/3"
+        ],
+        [
+          5,
+          "-1/3",
+          "-7/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 36,
+        "contacts": [
+          [
+            1557806105,
+            1557806107
+          ]
+        ],
+        "negative_support": [
+          1557806107,
+          1557806110
+        ]
+      },
+      "source_rings": [
+        21,
+        20
+      ],
+      "core_incident_faces": [
+        [
+          1557806105,
+          1557806107,
+          1557806106,
+          1557806109,
+          1557806111,
+          1557806110
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806105,
+          1557806107,
+          1557806106,
+          1557806109,
+          1557806111,
+          1557806110
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806122,
+        1557806123
+      ],
+      "rank": 27,
+      "detected": [
+        1557806122,
+        1557806123
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          21,
+          20
+        ]
+      },
+      "minus_unit_counts": [
+        9,
+        15
+      ],
+      "pulse_face": [
+        1557806117,
+        1557806125,
+        1557806122,
+        1557806133,
+        1557806141,
+        1557806138
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806122
+        ],
+        [
+          1557806123
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 28,
+        "contacts": [
+          [
+            1557806122,
+            1557806133
+          ]
+        ],
+        "negative_support": [
+          1557806123,
+          1557806133
+        ]
+      },
+      "source_rings": [
+        19,
+        18
+      ],
+      "core_incident_faces": [
+        [
+          1557806120,
+          1557806123,
+          1557806122,
+          1557806133,
+          1557806135,
+          1557806132
+        ],
+        [
+          1557806121,
+          1557806123,
+          1557806122,
+          1557806125,
+          1557806127,
+          1557806126
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806120,
+          1557806123,
+          1557806122,
+          1557806133,
+          1557806135,
+          1557806132
+        ],
+        [
+          1557806121,
+          1557806123,
+          1557806122,
+          1557806125,
+          1557806127,
+          1557806126
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806150,
+        1557806151
+      ],
+      "rank": 49,
+      "detected": [
+        1557806150,
+        1557806151
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          7,
+          6
+        ]
+      },
+      "minus_unit_counts": [
+        14,
+        10
+      ],
+      "pulse_face": [
+        1557806148,
+        1557806151,
+        1557806150,
+        1557806857,
+        1557806859,
+        1557806856
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806150
+        ],
+        [
+          1557806151
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-2/3",
+          "-8/3"
+        ],
+        [
+          5,
+          "-5/3",
+          "-11/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 50,
+        "contacts": [
+          [
+            1557806148,
+            1557806151
+          ]
+        ],
+        "negative_support": [
+          1557806148,
+          1557806150
+        ]
+      },
+      "source_rings": [
+        7,
+        6
+      ],
+      "core_incident_faces": [
+        [
+          1557806148,
+          1557806151,
+          1557806150,
+          1557806857,
+          1557806859,
+          1557806856
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806148,
+          1557806151,
+          1557806150,
+          1557806857,
+          1557806859,
+          1557806856
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806220,
+        1557806223
+      ],
+      "rank": 33,
+      "detected": [
+        1557806220,
+        1557806223
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          20,
+          19
+        ]
+      },
+      "minus_unit_counts": [
+        11,
+        13
+      ],
+      "pulse_face": [
+        1557803328,
+        1557803331,
+        1557803330,
+        1557806209,
+        1557806211,
+        1557806208
+      ],
+      "distance_to_pulse": 1,
+      "conditional_charge_supports": [
+        [
+          1557806220
+        ],
+        [
+          1557806223
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "1",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557806220,
+          1557806223
+        ]
+      },
+      "source_rings": [
+        20,
+        19
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": []
+    },
+    {
+      "source": [
+        1557806228,
+        1557806231
+      ],
+      "rank": 1,
+      "detected": [
+        1557806228,
+        1557806231
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          15,
+          16
+        ]
+      },
+      "minus_unit_counts": [
+        12,
+        12
+      ],
+      "pulse_face": [
+        1557806228,
+        1557806231,
+        1557806229,
+        1557806262,
+        1557806263,
+        1557806260
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806228
+        ],
+        [
+          1557806231
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-1/3",
+          "-7/3"
+        ],
+        [
+          5,
+          "2/3",
+          "-4/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 2,
+        "contacts": [
+          [
+            1557806228,
+            1557806260
+          ]
+        ],
+        "negative_support": [
+          1557806231,
+          1557806260
+        ]
+      },
+      "source_rings": [
+        15,
+        16
+      ],
+      "core_incident_faces": [
+        [
+          1557806228,
+          1557806231,
+          1557806229,
+          1557806262,
+          1557806263,
+          1557806260
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806228,
+          1557806231,
+          1557806229,
+          1557806262,
+          1557806263,
+          1557806260
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806249,
+        1557806294
+      ],
+      "rank": 20,
+      "detected": [
+        1557806249,
+        1557806294
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          13,
+          12
+        ]
+      },
+      "minus_unit_counts": [
+        12,
+        12
+      ],
+      "pulse_face": [
+        1557806248,
+        1557806251,
+        1557806249,
+        1557806294,
+        1557806295,
+        1557806292
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806249
+        ],
+        [
+          1557806294
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-1/3",
+          "-7/3"
+        ],
+        [
+          5,
+          "2/3",
+          "-4/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 33,
+        "contacts": [
+          [
+            1557806249,
+            1557806254
+          ]
+        ],
+        "negative_support": [
+          1557806254,
+          1557806294
+        ]
+      },
+      "source_rings": [
+        11,
+        10
+      ],
+      "core_incident_faces": [
+        [
+          1557806248,
+          1557806251,
+          1557806249,
+          1557806294,
+          1557806295,
+          1557806292
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806248,
+          1557806251,
+          1557806249,
+          1557806294,
+          1557806295,
+          1557806292
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806257,
+        1557806259
+      ],
+      "rank": 6,
+      "detected": [
+        1557806257,
+        1557806259
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          18,
+          19
+        ]
+      },
+      "minus_unit_counts": [
+        6,
+        18
+      ],
+      "pulse_face": [
+        1557806257,
+        1557806259,
+        1557806258,
+        1557806270,
+        1557806271,
+        1557806268
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806257
+        ],
+        [
+          1557806259
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "1/3",
+          "-5/3"
+        ],
+        [
+          5,
+          "4/3",
+          "-2/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 7,
+        "contacts": [
+          [
+            1557806258,
+            1557806259
+          ]
+        ],
+        "negative_support": [
+          1557806257,
+          1557806258
+        ]
+      },
+      "source_rings": [
+        18,
+        19
+      ],
+      "core_incident_faces": [
+        [
+          1557806257,
+          1557806259,
+          1557806258,
+          1557806270,
+          1557806271,
+          1557806268
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806257,
+          1557806259,
+          1557806258,
+          1557806270,
+          1557806271,
+          1557806268
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806298,
+        1557806299
+      ],
+      "rank": 6,
+      "detected": [
+        1557806298,
+        1557806299
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          10,
+          9
+        ]
+      },
+      "minus_unit_counts": [
+        14,
+        10
+      ],
+      "pulse_face": [
+        1557806164,
+        1557806167,
+        1557806166,
+        1557806297,
+        1557806299,
+        1557806296
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806298
+        ],
+        [
+          1557806299
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "1/3",
+          "-5/3"
+        ],
+        [
+          5,
+          "1/3",
+          "-5/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 7,
+        "contacts": [
+          [
+            1557806298,
+            1557806301
+          ]
+        ],
+        "negative_support": [
+          1557806299,
+          1557806301
+        ]
+      },
+      "source_rings": [
+        8,
+        7
+      ],
+      "core_incident_faces": [
+        [
+          1557806297,
+          1557806299,
+          1557806298,
+          1557806301,
+          1557806303,
+          1557806302
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806297,
+          1557806299,
+          1557806298,
+          1557806301,
+          1557806303,
+          1557806302
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806313,
+        1557806318
+      ],
+      "rank": 16,
+      "detected": [
+        1557806313,
+        1557806318
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          26,
+          25
+        ]
+      },
+      "minus_unit_counts": [
+        16,
+        8
+      ],
+      "pulse_face": [
+        1557806305,
+        1557806307,
+        1557806306,
+        1557806318,
+        1557806319,
+        1557806316
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806313
+        ],
+        [
+          1557806318
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-1/3",
+          "-7/3"
+        ],
+        [
+          5,
+          "-1/3",
+          "-7/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "1",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 17,
+        "contacts": [
+          [
+            1557806318,
+            1557806319
+          ]
+        ],
+        "negative_support": [
+          1557806313,
+          1557806319
+        ]
+      },
+      "source_rings": [
+        16,
+        17
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": []
+    },
+    {
+      "source": [
+        1557806417,
+        1557806419
+      ],
+      "rank": 45,
+      "detected": [
+        1557806417,
+        1557806419
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          21,
+          20
+        ]
+      },
+      "minus_unit_counts": [
+        10,
+        14
+      ],
+      "pulse_face": [
+        1557806416,
+        1557806419,
+        1557806417,
+        1557806546,
+        1557806547,
+        1557806544
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806417
+        ],
+        [
+          1557806419
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-4/3",
+          "-10/3"
+        ],
+        [
+          5,
+          "-7/3",
+          "-13/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557806417,
+          1557806419
+        ]
+      },
+      "source_rings": [
+        19,
+        18
+      ],
+      "core_incident_faces": [
+        [
+          1557806416,
+          1557806419,
+          1557806417,
+          1557806546,
+          1557806547,
+          1557806544
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806416,
+          1557806419,
+          1557806417,
+          1557806546,
+          1557806547,
+          1557806544
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806424,
+        1557806427
+      ],
+      "rank": 5,
+      "detected": [
+        1557806424,
+        1557806427
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          23,
+          22
+        ]
+      },
+      "minus_unit_counts": [
+        14,
+        10
+      ],
+      "pulse_face": [
+        1557806404,
+        1557806448,
+        1557806424,
+        1557806948,
+        1557806968,
+        1557806920
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806424
+        ],
+        [
+          1557806427
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 7,
+        "contacts": [
+          [
+            1557806425,
+            1557806427
+          ]
+        ],
+        "negative_support": [
+          1557806424,
+          1557806425
+        ]
+      },
+      "source_rings": [
+        23,
+        22
+      ],
+      "core_incident_faces": [
+        [
+          1557806424,
+          1557806427,
+          1557806425,
+          1557806950,
+          1557806951,
+          1557806948
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806424,
+          1557806427,
+          1557806425,
+          1557806950,
+          1557806951,
+          1557806948
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806582,
+        1557806588
+      ],
+      "rank": 44,
+      "detected": [
+        1557806582,
+        1557806588
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          21,
+          22
+        ]
+      },
+      "minus_unit_counts": [
+        13,
+        11
+      ],
+      "pulse_face": [
+        1557806585,
+        1557806587,
+        1557806586,
+        1557806589,
+        1557806591,
+        1557806590
+      ],
+      "distance_to_pulse": 1,
+      "conditional_charge_supports": [
+        [
+          1557806582
+        ],
+        [
+          1557806588
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-1/3",
+          "-7/3"
+        ],
+        [
+          5,
+          "-1/3",
+          "-7/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "1",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 53,
+        "contacts": [
+          [
+            1557806588,
+            1557806591
+          ]
+        ],
+        "negative_support": [
+          1557806582,
+          1557806591
+        ]
+      },
+      "source_rings": [
+        19,
+        20
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": []
+    },
+    {
+      "source": [
+        1557806674,
+        1557807009
+      ],
+      "rank": 28,
+      "detected": [
+        1557806674,
+        1557807009
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          23,
+          24
+        ]
+      },
+      "minus_unit_counts": [
+        12,
+        12
+      ],
+      "pulse_face": [
+        1557806672,
+        1557806675,
+        1557806673,
+        1557806802,
+        1557806803,
+        1557806800
+      ],
+      "distance_to_pulse": 1,
+      "conditional_charge_supports": [
+        [
+          1557806674
+        ],
+        [
+          1557807009
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "1",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 29,
+        "contacts": [
+          [
+            1557806674,
+            1557806675
+          ]
+        ],
+        "negative_support": [
+          1557806675,
+          1557807009
+        ]
+      },
+      "source_rings": [
+        21,
+        20
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": []
+    },
+    {
+      "source": [
+        1557806866,
+        1557806867
+      ],
+      "rank": 5,
+      "detected": [
+        1557806866,
+        1557806867
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          14,
+          15
+        ]
+      },
+      "minus_unit_counts": [
+        10,
+        14
+      ],
+      "pulse_face": [
+        1557806497,
+        1557806508,
+        1557806502,
+        1557806873,
+        1557806878,
+        1557806866
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806866
+        ],
+        [
+          1557806867
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 6,
+        "contacts": [
+          [
+            1557806864,
+            1557806867
+          ]
+        ],
+        "negative_support": [
+          1557806864,
+          1557806866
+        ]
+      },
+      "source_rings": [
+        12,
+        13
+      ],
+      "core_incident_faces": [
+        [
+          1557806865,
+          1557806867,
+          1557806866,
+          1557806878,
+          1557806879,
+          1557806876
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806865,
+          1557806867,
+          1557806866,
+          1557806878,
+          1557806879,
+          1557806876
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806872,
+        1557806875
+      ],
+      "rank": 36,
+      "detected": [
+        1557806872,
+        1557806875
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          10,
+          11
+        ]
+      },
+      "minus_unit_counts": [
+        9,
+        15
+      ],
+      "pulse_face": [
+        1557806872,
+        1557806875,
+        1557806874,
+        1557806897,
+        1557806899,
+        1557806896
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806872
+        ],
+        [
+          1557806875
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-2/3",
+          "-8/3"
+        ],
+        [
+          5,
+          "1/3",
+          "-5/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557806872,
+          1557806875
+        ]
+      },
+      "source_rings": [
+        10,
+        9
+      ],
+      "core_incident_faces": [
+        [
+          1557806872,
+          1557806875,
+          1557806874,
+          1557806897,
+          1557806899,
+          1557806896
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806872,
+          1557806875,
+          1557806874,
+          1557806897,
+          1557806899,
+          1557806896
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806949,
+        1557806970
+      ],
+      "rank": 5,
+      "detected": [
+        1557806949,
+        1557806970
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          20,
+          21
+        ]
+      },
+      "minus_unit_counts": [
+        8,
+        16
+      ],
+      "pulse_face": [
+        1557806949,
+        1557806957,
+        1557806954,
+        1557806965,
+        1557806973,
+        1557806970
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806949
+        ],
+        [
+          1557806970
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "4/3",
+          "-2/3"
+        ],
+        [
+          5,
+          "1/3",
+          "-5/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 6,
+        "contacts": [
+          [
+            1557806970,
+            1557806973
+          ]
+        ],
+        "negative_support": [
+          1557806949,
+          1557806973
+        ]
+      },
+      "source_rings": [
+        20,
+        21
+      ],
+      "core_incident_faces": [
+        [
+          1557806949,
+          1557806957,
+          1557806954,
+          1557806965,
+          1557806973,
+          1557806970
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806949,
+          1557806957,
+          1557806954,
+          1557806965,
+          1557806973,
+          1557806970
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806952,
+        1557806964
+      ],
+      "rank": 37,
+      "detected": [
+        1557806952,
+        1557806964
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          16,
+          17
+        ]
+      },
+      "minus_unit_counts": [
+        12,
+        12
+      ],
+      "pulse_face": [
+        1557806932,
+        1557806935,
+        1557806933,
+        1557806966,
+        1557806967,
+        1557806964
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806952
+        ],
+        [
+          1557806964
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 41,
+        "contacts": [
+          [
+            1557806932,
+            1557806964
+          ]
+        ],
+        "negative_support": [
+          1557806932,
+          1557806952
+        ]
+      },
+      "source_rings": [
+        16,
+        17
+      ],
+      "core_incident_faces": [
+        [
+          1557806952,
+          1557806955,
+          1557806954,
+          1557806965,
+          1557806967,
+          1557806964
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806952,
+          1557806955,
+          1557806954,
+          1557806965,
+          1557806967,
+          1557806964
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806962,
+        1557806974
+      ],
+      "rank": 13,
+      "detected": [
+        1557806962,
+        1557806974
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          23,
+          22
+        ]
+      },
+      "minus_unit_counts": [
+        12,
+        12
+      ],
+      "pulse_face": [
+        1557806917,
+        1557806925,
+        1557806922,
+        1557806969,
+        1557806974,
+        1557806962
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806962
+        ],
+        [
+          1557806974
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "7/3",
+          "1/3"
+        ],
+        [
+          5,
+          "4/3",
+          "-2/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": null,
+        "contacts": [],
+        "negative_support": [
+          1557806962,
+          1557806974
+        ]
+      },
+      "source_rings": [
+        23,
+        22
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": [
+        [
+          1557806917,
+          1557806925,
+          1557806922,
+          1557806969,
+          1557806974,
+          1557806962
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557806984,
+        1557807032
+      ],
+      "rank": 35,
+      "detected": [
+        1557806984,
+        1557807032
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          20,
+          21
+        ]
+      },
+      "minus_unit_counts": [
+        14,
+        10
+      ],
+      "pulse_face": [
+        1557806660,
+        1557806663,
+        1557806661,
+        1557806706,
+        1557806707,
+        1557806704
+      ],
+      "distance_to_pulse": 1,
+      "conditional_charge_supports": [
+        [
+          1557806984
+        ],
+        [
+          1557807032
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "1",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 36,
+        "contacts": [
+          [
+            1557806660,
+            1557806984
+          ]
+        ],
+        "negative_support": [
+          1557806660,
+          1557807032
+        ]
+      },
+      "source_rings": [
+        20,
+        19
+      ],
+      "core_incident_faces": [],
+      "complete_incident_faces": []
+    },
+    {
+      "source": [
+        1557806998,
+        1557807004
+      ],
+      "rank": 3,
+      "detected": [
+        1557806998,
+        1557807004
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          10,
+          9
+        ]
+      },
+      "minus_unit_counts": [
+        14,
+        10
+      ],
+      "pulse_face": [
+        1557806993,
+        1557806995,
+        1557806994,
+        1557807006,
+        1557807007,
+        1557807004
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557806998
+        ],
+        [
+          1557807004
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "0",
+          "-2"
+        ],
+        [
+          5,
+          "0",
+          "-2"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 25,
+        "contacts": [
+          [
+            1557806998,
+            1557806999
+          ]
+        ],
+        "negative_support": [
+          1557806999,
+          1557807004
+        ]
+      },
+      "source_rings": [
+        10,
+        9
+      ],
+      "core_incident_faces": [
+        [
+          1557806997,
+          1557806999,
+          1557806998,
+          1557807004,
+          1557807007,
+          1557807005
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806997,
+          1557806999,
+          1557806998,
+          1557807004,
+          1557807007,
+          1557807005
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557807010,
+        1557807011
+      ],
+      "rank": 3,
+      "detected": [
+        1557807010,
+        1557807011
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          18,
+          19
+        ]
+      },
+      "minus_unit_counts": [
+        9,
+        15
+      ],
+      "pulse_face": [
+        1557807008,
+        1557807011,
+        1557807010,
+        1557807057,
+        1557807059,
+        1557807056
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557807010
+        ],
+        [
+          1557807011
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "4/3",
+          "-2/3"
+        ],
+        [
+          5,
+          "1/3",
+          "-5/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 4,
+        "contacts": [
+          [
+            1557807010,
+            1557807057
+          ]
+        ],
+        "negative_support": [
+          1557807011,
+          1557807057
+        ]
+      },
+      "source_rings": [
+        18,
+        19
+      ],
+      "core_incident_faces": [
+        [
+          1557807008,
+          1557807011,
+          1557807010,
+          1557807057,
+          1557807059,
+          1557807056
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557807008,
+          1557807011,
+          1557807010,
+          1557807057,
+          1557807059,
+          1557807056
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557807058,
+        1557807059
+      ],
+      "rank": 7,
+      "detected": [
+        1557807058,
+        1557807059
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          17,
+          18
+        ]
+      },
+      "minus_unit_counts": [
+        11,
+        13
+      ],
+      "pulse_face": [
+        1557806928,
+        1557806931,
+        1557806929,
+        1557807058,
+        1557807059,
+        1557807056
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557807058
+        ],
+        [
+          1557807059
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "1",
+          "-1"
+        ],
+        [
+          5,
+          "2",
+          "0"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 8,
+        "contacts": [
+          [
+            1557807056,
+            1557807059
+          ]
+        ],
+        "negative_support": [
+          1557807056,
+          1557807058
+        ]
+      },
+      "source_rings": [
+        17,
+        18
+      ],
+      "core_incident_faces": [
+        [
+          1557806928,
+          1557806931,
+          1557806929,
+          1557807058,
+          1557807059,
+          1557807056
+        ],
+        [
+          1557807057,
+          1557807059,
+          1557807058,
+          1557807070,
+          1557807071,
+          1557807068
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557806928,
+          1557806931,
+          1557806929,
+          1557807058,
+          1557807059,
+          1557807056
+        ],
+        [
+          1557807057,
+          1557807059,
+          1557807058,
+          1557807070,
+          1557807071,
+          1557807068
+        ]
+      ]
+    },
+    {
+      "source": [
+        1557807062,
+        1557807063
+      ],
+      "rank": 7,
+      "detected": [
+        1557807062,
+        1557807063
+      ],
+      "journal": {
+        "origins": 1044,
+        "seal_version": 33,
+        "negative_versions": [
+          15,
+          14
+        ]
+      },
+      "minus_unit_counts": [
+        10,
+        14
+      ],
+      "pulse_face": [
+        1557807060,
+        1557807063,
+        1557807061,
+        1557807094,
+        1557807095,
+        1557807092
+      ],
+      "distance_to_pulse": 0,
+      "conditional_charge_supports": [
+        [
+          1557807062
+        ],
+        [
+          1557807063
+        ]
+      ],
+      "magnetic_off_on_by_sign": [
+        [
+          4,
+          "-2/3",
+          "-8/3"
+        ],
+        [
+          5,
+          "-2/3",
+          "-8/3"
+        ]
+      ],
+      "enclosed_thirds_and_probabilities": [
+        [
+          "-3",
+          "1"
+        ]
+      ],
+      "opposite_x": {
+        "union": "1/2",
+        "resolved": "1/2"
+      },
+      "visibility": {
+        "union": "0",
+        "resolved": "0"
+      },
+      "quiet_exchange": {
+        "rank": 15,
+        "contacts": [
+          [
+            1557807060,
+            1557807063
+          ]
+        ],
+        "negative_support": [
+          1557807060,
+          1557807062
+        ]
+      },
+      "source_rings": [
+        15,
+        14
+      ],
+      "core_incident_faces": [
+        [
+          1557807061,
+          1557807063,
+          1557807062,
+          1557807068,
+          1557807071,
+          1557807069
+        ]
+      ],
+      "complete_incident_faces": [
+        [
+          1557807061,
+          1557807063,
+          1557807062,
+          1557807068,
+          1557807071,
+          1557807069
+        ]
+      ]
+    }
+  ]
+}

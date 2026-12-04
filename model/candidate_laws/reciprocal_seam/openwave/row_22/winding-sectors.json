@@ -1,0 +1,484 @@
+{
+  "camera_sha256": "bceccd83ecd7e06fe87eea021d729814c8659970ba8254d75c7b3b2455182a81",
+  "radius": 4,
+  "fundamental_cycles": 3,
+  "generator_walk": [
+    48006004,
+    48006003,
+    48006006,
+    48005998,
+    48006031,
+    48006037,
+    48006026,
+    48006028,
+    48006025,
+    48005981,
+    48006689,
+    48006737,
+    48006717,
+    48006001,
+    48006004
+  ],
+  "squared_period": "62/5",
+  "control_route": [
+    48006004,
+    48006002,
+    48006007
+  ],
+  "winding_controls": [
+    {
+      "periods": -1,
+      "stationary_budget": "45/7",
+      "period_pointer": "-12",
+      "terminal_budget": "8"
+    },
+    {
+      "periods": 0,
+      "stationary_budget": "22/35",
+      "period_pointer": "2/5",
+      "terminal_budget": "1"
+    },
+    {
+      "periods": 1,
+      "stationary_budget": "253/35",
+      "period_pointer": "64/5",
+      "terminal_budget": "8"
+    }
+  ],
+  "strictly_positive_gap": 25,
+  "largest_gap": "31/20",
+  "terminals": [
+    {
+      "owner": 48005981,
+      "journal_distance": 5,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006689,
+        48005981
+      ],
+      "continuous_optimum_in_periods": "21/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "151/70",
+      "charge_only_minimum": "1255/868"
+    },
+    {
+      "owner": 48005984,
+      "journal_distance": 6,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006689,
+        48005981,
+        48005984
+      ],
+      "continuous_optimum_in_periods": "21/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "93/35",
+      "charge_only_minimum": "1689/868"
+    },
+    {
+      "owner": 48005995,
+      "journal_distance": 3,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006007,
+        48005995
+      ],
+      "continuous_optimum_in_periods": "-1/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "79/70",
+      "charge_only_minimum": "487/434"
+    },
+    {
+      "owner": 48005996,
+      "journal_distance": 4,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006007,
+        48005995,
+        48005996
+      ],
+      "continuous_optimum_in_periods": "-1/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "57/35",
+      "charge_only_minimum": "352/217"
+    },
+    {
+      "owner": 48005998,
+      "journal_distance": 3,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003,
+        48006006,
+        48005998
+      ],
+      "continuous_optimum_in_periods": "-11/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "81/70",
+      "charge_only_minimum": "835/868"
+    },
+    {
+      "owner": 48006001,
+      "journal_distance": 1,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001
+      ],
+      "continuous_optimum_in_periods": "3/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "29/70",
+      "charge_only_minimum": "347/868"
+    },
+    {
+      "owner": 48006002,
+      "journal_distance": 1,
+      "reference_walk": [
+        48006004,
+        48006002
+      ],
+      "continuous_optimum_in_periods": "0",
+      "integer_optimum": 0,
+      "attainable_infimum": "5/14",
+      "charge_only_minimum": "5/14"
+    },
+    {
+      "owner": 48006003,
+      "journal_distance": 1,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003
+      ],
+      "continuous_optimum_in_periods": "-3/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "29/70",
+      "charge_only_minimum": "347/868"
+    },
+    {
+      "owner": 48006004,
+      "journal_distance": 0,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004
+      ],
+      "continuous_optimum_in_periods": "0",
+      "integer_optimum": 0,
+      "attainable_infimum": "0",
+      "charge_only_minimum": "0"
+    },
+    {
+      "owner": 48006006,
+      "journal_distance": 2,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003,
+        48006006
+      ],
+      "continuous_optimum_in_periods": "-3/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "23/35",
+      "charge_only_minimum": "130/217"
+    },
+    {
+      "owner": 48006007,
+      "journal_distance": 2,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006007
+      ],
+      "continuous_optimum_in_periods": "-1/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "22/35",
+      "charge_only_minimum": "135/217"
+    },
+    {
+      "owner": 48006008,
+      "journal_distance": 3,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006007,
+        48006008
+      ],
+      "continuous_optimum_in_periods": "-2/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "51/70",
+      "charge_only_minimum": "305/434"
+    },
+    {
+      "owner": 48006025,
+      "journal_distance": 6,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006689,
+        48005981,
+        48006025
+      ],
+      "continuous_optimum_in_periods": "13/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "93/35",
+      "charge_only_minimum": "340/217"
+    },
+    {
+      "owner": 48006026,
+      "journal_distance": 6,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003,
+        48006006,
+        48005998,
+        48006031,
+        48006037,
+        48006026
+      ],
+      "continuous_optimum_in_periods": "-13/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "93/35",
+      "charge_only_minimum": "340/217"
+    },
+    {
+      "owner": 48006027,
+      "journal_distance": 8,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006689,
+        48005981,
+        48006025,
+        48006028,
+        48006027
+      ],
+      "continuous_optimum_in_periods": "1/2",
+      "integer_optimum": 1,
+      "attainable_infimum": "128/35",
+      "charge_only_minimum": "59/28"
+    },
+    {
+      "owner": 48006028,
+      "journal_distance": 7,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006689,
+        48005981,
+        48006025,
+        48006028
+      ],
+      "continuous_optimum_in_periods": "1/2",
+      "integer_optimum": 1,
+      "attainable_infimum": "221/70",
+      "charge_only_minimum": "45/28"
+    },
+    {
+      "owner": 48006031,
+      "journal_distance": 4,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003,
+        48006006,
+        48005998,
+        48006031
+      ],
+      "continuous_optimum_in_periods": "-8/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "58/35",
+      "charge_only_minimum": "270/217"
+    },
+    {
+      "owner": 48006037,
+      "journal_distance": 5,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003,
+        48006006,
+        48005998,
+        48006031,
+        48006037
+      ],
+      "continuous_optimum_in_periods": "-21/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "151/70",
+      "charge_only_minimum": "1255/868"
+    },
+    {
+      "owner": 48006040,
+      "journal_distance": 6,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006003,
+        48006006,
+        48005998,
+        48006031,
+        48006037,
+        48006040
+      ],
+      "continuous_optimum_in_periods": "-21/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "93/35",
+      "charge_only_minimum": "1689/868"
+    },
+    {
+      "owner": 48006689,
+      "journal_distance": 4,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006689
+      ],
+      "continuous_optimum_in_periods": "8/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "58/35",
+      "charge_only_minimum": "270/217"
+    },
+    {
+      "owner": 48006714,
+      "journal_distance": 4,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006007,
+        48005995,
+        48006714
+      ],
+      "continuous_optimum_in_periods": "-1/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "57/35",
+      "charge_only_minimum": "352/217"
+    },
+    {
+      "owner": 48006717,
+      "journal_distance": 2,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717
+      ],
+      "continuous_optimum_in_periods": "3/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "23/35",
+      "charge_only_minimum": "130/217"
+    },
+    {
+      "owner": 48006718,
+      "journal_distance": 4,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006719,
+        48006720,
+        48006718
+      ],
+      "continuous_optimum_in_periods": "2/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "43/35",
+      "charge_only_minimum": "261/217"
+    },
+    {
+      "owner": 48006719,
+      "journal_distance": 2,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006719
+      ],
+      "continuous_optimum_in_periods": "1/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "22/35",
+      "charge_only_minimum": "135/217"
+    },
+    {
+      "owner": 48006720,
+      "journal_distance": 3,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006719,
+        48006720
+      ],
+      "continuous_optimum_in_periods": "2/31",
+      "integer_optimum": 0,
+      "attainable_infimum": "51/70",
+      "charge_only_minimum": "305/434"
+    },
+    {
+      "owner": 48006737,
+      "journal_distance": 3,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737
+      ],
+      "continuous_optimum_in_periods": "11/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "81/70",
+      "charge_only_minimum": "835/868"
+    },
+    {
+      "owner": 48006740,
+      "journal_distance": 4,
+      "reference_walk": [
+        48006004,
+        48006002,
+        48006004,
+        48006001,
+        48006717,
+        48006737,
+        48006740
+      ],
+      "continuous_optimum_in_periods": "11/62",
+      "integer_optimum": 0,
+      "attainable_infimum": "58/35",
+      "charge_only_minimum": "1269/868"
+    }
+  ]
+}

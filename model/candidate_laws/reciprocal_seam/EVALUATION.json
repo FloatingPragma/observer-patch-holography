@@ -2637,8 +2637,17 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
      ],
-     "status": "open",
-     "note": "Reciprocal Seam preserves the local charge–flux budget in each strict and quiet repair. Two enclosing Level 202 cuts read −1 before a booked exit and zero afterward, when a disjoint cut reads −1. Paired bookings give cross moment zero, compared with ¼ for separately calibrated sharp halves with the same means. The face dynamics also admits stationary prepared half-fluxes. The topological class of the released charge and a dynamical exclusion of half-charge daughters remain open.",
+     "status": "demonstrated",
+     "note": "The static, isolated, balanced weak release has a primitive spatial electric degree. On two prescribed long routes, disjoint receivers give (−1,0) or (0,−1), each with probability ½. Halving the current on the same prescribed exchanges gives two sharp −½ readings. Primary repair, whole-stock exchange and free face circulation preserve the balanced release budget. A resolved colour reference contributes +⅓ and a driven terminal exchanges charge with its apparatus. The result is internal to Reciprocal Seam.",
+     "full_credit": {
+      "kind": "record",
+      "scope": "Static charge of one isolated lower weak release on a balanced electric preparation, with accessible enclosing walks and exterior or matched colour references. The adopted current-to-seam coupling and prepared flux reference are inputs. The catalogue supplies a native material booking for the electric replay.",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial-degree.json",
+      "observer": "Enrolled observers on both sides of the measured Level 202 seams compare oriented flux around the rank-49 and rank-5 releases and the catalogue rank-1 source and receiver.",
+      "instrument": "Signed spatial period in units of three native electric thirds, checked against independent winding numbers and calibrated stock readings. Disjoint enclosing receivers also resolve a sharp half-current control.",
+      "clock": "At each parked and transferred stop, after 0, 1 and 3 free face updates on matched preparations.",
+      "outcomes": "For the three short routes, the moving branch takes the −1 reading from source to destination. Both contours read zero on the held branch. On each route every accessible basis period agrees with the independent stock pairing. A visible colour changes the whole-camera group to (⅓)Z while the isolated weak neighbourhood retains a primitive degree."
+     },
      "demonstrated_measurement": {
       "label": "A neighbour resolves two equal-mean charge preparations",
       "kind": "record",
@@ -2650,6 +2659,16 @@
      },
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_01/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial-degree.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial_degree.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial_charge_periods.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial_charge_source.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/enclosing-stations.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/enclosing_stations.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/release-charge-operations.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/release_charge_operations.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/charge_sector.py",
+      "model/candidate_laws/reciprocal_seam/openwave/row_01/ChargeSector.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_01/regional-moments.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_01/crossing_charge/results.json",
@@ -2744,17 +2763,24 @@
       "https://github.com/openwave-labs/openwave/pull/754"
      ],
      "status": "partial",
-     "note": "On the active Level 202 aperture, eight of 37 unbooked birth preparations retain unit local phase visibility for every free field update. At every positive tick, the magnetic words differ on at least one face for each of the other 29 births. The local joint detector resolves coherence against a dephased control at rank 16. The six catalogue weak-Z representatives across three settlements all retain a distinguishing field record on their matched coherent releases. The phase experiment declares its coherent field extension and sharp initial reference. Identification as an independently selected physical particle and the broader design-ancestry test are open.",
+     "note": "The Level 202 central observer locates both possible charge addresses at all 37 births. Extending the camera by two rings resolves two false compact signals: six forming seams protect the joint phase against every enrolled hexagon. The exact all-time register support ranges up to 493 links and 115 faces on this chart. On coherent copies of all six catalogue deliveries a delayed joint read and a selective field return recover the phase. An unread charge-location copy reproduces sharp records and erases interference. Independent grounds for nominating this excitation as the particle and for the quiet service that preserves its addressed phase remain decisive.",
      "demonstrated_measurement": {
-      "label": "Two detector quadratures on an undriven released pair",
+      "label": "Delayed joint phase readout at the six catalogue deliveries",
       "kind": "record",
-      "source": "model/candidate_laws/reciprocal_seam/openwave/row_04/local_visibility.json",
-      "observer": "Level 202 stations 1557806313 and 1557806318 on the rank-16 birth and station 1557806315 on its booked delivery.",
-      "instrument": "Opposite-sign counts with two phase settings, comparing the two endpoint stocks and their connecting electric readings.",
-      "clock": "Zero, one, three and seven free field updates on matched simulated copies.",
-      "outcomes": "Rank 16 gives visibility at least 0.930 under both tested coherent field updates, with the unread-copy control at most 0.093 at simultaneous 99% confidence under the declared sampling model."
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_04/recovery-meter.json",
+      "observer": "The named receiver and held partner of each upper-Z and lower-Z catalogue selection from the three Level 202 settlements.",
+      "instrument": "Joint terminal signs and calibrated field translations on commissioned matched preparations, with one required register withheld in the reduced-aperture control.",
+      "clock": "Three to ten free field ticks after delivery, at the last first-distinguishing tick of each finite apparatus.",
+      "outcomes": "All six preparations give opposite-X probabilities one intact, zero phase reversed, one half with an unread which-charge record and one half with the indicated register withheld."
      },
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/PERSISTENCE.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/persistence-source.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/persistence-halo.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/persistence_proof.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/persistence-apparatus.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/recovery-aperture.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_04/recovery-meter.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_04/RELEASED_PHASE.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_04/local_visibility.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_04/phase-domain.json",
@@ -2822,8 +2848,23 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Two independently charge-identified lower singles exchange with relative phase +1 on a field-closed junction. Ring exchange also tests one-body winding. An identical coherent field preparation produces a near-negative fringe on five displaced route and clock comparisons while preserving +1 on the junction. The two measured proper cell half-turns commute on the signed field coordinates. The weak pulse control changes charge sector. These experiments exclude an intrinsic minus from the tested electric dressing; the electron spin-statistics target requires a physical spin or occupation sign on the transported excitation.",
+     "demonstrated_measurement": {
+      "label": "Two independently prepared charged singles exchange through a junction with positive phase",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+      "observer": "The Level 202 camera supplies two strict births at ranks 10 and 5, with the mobile lower singles staged at 1557804353 and 1557804867.",
+      "instrument": "A coherent path pointer compares six commanded vacancy swaps on replicas. The complete material and electric records determine interference in two independently chosen quadratures.",
+      "clock": "Six bookings per arm with the field held, or with one native face update after each booking.",
+      "outcomes": "The field-closed exchange has unit bright probability. Clock-held ring exchange writes opposite currents in its two directions. Five charged route and clock pairs leave distinguishable field records and split both sharp-input ports equally."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-class.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/dressing-spectrum.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_07/rotation.json"
+     ]
     },
     {
      "id": "OW-08",
@@ -2945,9 +2986,25 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L115"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "Three commissioned quark-like charge and colour tags give charged and neutral singlets with material means 101 and 93.5 exchange units. Their independent breakup floors are 120 and 128. Both sources have spectral weight on either side of their floor. At every material exposure one owner holds the connected occupation with probability at least 19/32 or 23/32. The delivered state's energy moments bound the probability of passing a tag test followed by an ideal filter for energy below breakup on the same copy. Equal-charge colour controls also bind, and the light flavours and physical proton/neutron identities require independent records.",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Complete three-tag transfers and breakup tests on the Level 202 chamber",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/transfer-barrier.json",
+      "observer": "Registered home 48006002, receiver 48006004, the third chamber owner and their occupied and vacant ports.",
+      "instrument": "Constituent charge and antisymmetric-pair readers, total colour, exchanged material references and a vacancy-referenced seam energy meter. The joint probability bound assumes ideal projections that preserve the accepted subspaces.",
+      "clock": "A commissioned static preparation, or a full transfer in 53 charged or 58 neutral bookings. Separate releases use material exposure.",
+      "outcomes": "The least peak material means along a fixed schedule of full bookings for complete transfer are 182 and 191 exchange units. The receiver energy moments give tag-first joint acceptance bounds of 49/51 and 2704/2723 for the charged and neutral preparations."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/archived-sources.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/tagged-composites.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/transfer-barrier.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/pairing-readout.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/dressed-release.json"
+     ]
     },
     {
      "id": "OW-14",
@@ -3070,9 +3127,23 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L124"
      ],
-     "status": "open",
-     "note": "Time-averaged signed seam readings after a strict birth converge to the unique finite Green voltage. On one cell an averaged reference profile follows inverse port-hop distance on three shells. A finite change in the measured electric field leaves the held probe's charge transfer unchanged. The physical far-field law and its coupling remain open.",
+     "status": "partial",
+     "note": "On the Level 202 camera 34 of 37 birth contrasts retain a stationary circulation. A calibrated voltage reader cancels this contribution. On six catalogue-selected preparations the held outward voltage agrees with independent path sums, and an immediate inverse restores the prebooking reading. On one cell an averaged reference gives an inverse-hop profile on three shells. On the 894-station component every offset and amplitude of that profile misses at least one of the held 9-, 13- and 17-hop means by more than 0.01578186 whole-charge potential units. A physical far-field test requires independently surveyed distances. A strength claim requires a derived coupling.",
+     "demonstrated_measurement": {
+      "label": "Charge-sourced voltage on the outward and return legs",
+      "kind": "record",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_20/terminal-voltage.json",
+      "observer": "The third receiver and the forming partner on each of six catalogue specimens from three Level 202 runs of the electric release, with signed seam records shared along each sampled path.",
+      "instrument": "Two-terminal calibration and 4,096 loop-erased random paths per specimen, measured on opposite sharp heralds with common references.",
+      "clock": "Voltage at zero, one, three and eight free field updates with the inverse parked. Independent path banks use the outward launch. Matched sharp copies execute the immediate inverse before a free tick.",
+      "outcomes": "The six charge-placement forecasts range from 3.085 to 4.749 electric thirds. All six path means agree within 0.2 thirds and all 18 bin frequencies within 0.04 at simultaneous 99% confidence under independent simulated path sampling."
+     },
      "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/CAMERA_VOLTAGE.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/terminal-voltage.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/route-memory.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/camera-electrostatics.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_20/camera-shells.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_20/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_20/electrostatic.py"
      ]
@@ -3103,11 +3174,31 @@
      "regime": "static",
      "upstream_number": 22,
      "sources": [
-      "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L126"
+      "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L126",
+      "https://github.com/openwave-labs/openwave/blob/4daf45964667ed6e8e0ebf7dd6001c7aa7581166/MODELS.md#simplest-test-per-criterion"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The Level 202 camera supplies 28 one-contact colour-third transfers between retained singles. Eight sharp field-budget infima equal one half in squared-third units and twenty lie below it under closed bookings and forward waits. With full spectator return, a commissioned sequence reduces the original one-hop contrast from one half to 284/729. Two equal journal separations also give disjoint charge-only cost bounds under exterior extension. A separate colour-sector instrument resolves a contact and identical accessible spectra at fixed noncontact separation. A physical colour-specific tension and a common proper-length and energy calibration are open.",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Seam payments and terminal fields after restoring the archived colour booking",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_22/native-work.json",
+      "observer": "The facing mouths of Level 202 rows 48006004 and 48006002, the enclosed endpoints and the enrolled face and seam stations.",
+      "instrument": "Local signed stock-exchange currents with their incident field readings, a parked field copy and a terminal sum after every spectator returns.",
+      "clock": "One opening or 197 full bookings with the same three forward face updates on commissioned copies.",
+      "outcomes": "The one-hop field-contrast budget falls from 1/2 to 284/729 on the radius-24 chart; the independently accumulated net payment on the archived primary background is 565/1458 in squared-third units."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/source-chart.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/source-observations.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/native-work.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/field-control.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/booking-infima.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/winding-sectors.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/relaxed-potential.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_22/colour-channel.json"
+     ]
     },
     {
      "id": "OW-23",
@@ -3235,14 +3326,32 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L135"
      ],
-     "status": "open",
-     "note": "After a charge returns to its launch station and the bookings stop, two electric receivers on the Level 1 and Level 202 charts detect signed differences at face steps one and two. Reverse circulation reverses the readings, and curl-off gives zero. The regular tangent chart has exactly one propagating electric channel per nonzero momentum. Two physical transverse modes and the independently calibrated limiting speed remain open.",
+     "status": "partial",
+     "note": "After a compensated charge returns, its source-free electric and magnetic pulse reaches 103 of 188 camera faces. Three fixed seams recover a general active history in 70 updates from increments, or 69 with calibrated initial readings. At threshold 1/9, 140 updates distinguish 206 signed circuits and the parked control with contrast errors up to 1/1000 and eight wrong reports. All 46 tested tripods exclude a Euclidean ruler proportional to first-arrival delay, including the 28 with missing arrivals at the coarsest threshold. Neutral two-contact records predict all 3,504 held magnetic readings on the enrolled and rebooked cameras. The regular screen has one gapless transverse channel per primitive momentum, with limiting group speed squared 1/2 in the neutral range. Two directed tag speeds squared, 3/4 and 9/16, exceed it on the one-exchange calendar. The second transverse response at the same physical momentum and an independently calibrated limiting signal speed remain open.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_29/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/finite_pulse.py",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/finite-pulse.json",
-      "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean"
-     ]
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/camera-pulse.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-observability.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/pulse-identification.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-ranging.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/WAVE_RECEIVERS.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-clock.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/screen-field.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/polarization-channels.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/paired-wavefront.json"
+     ],
+     "demonstrated_measurement": {
+      "label": "Three receiving seams identify the circuit that launched a free field pulse",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_29/pulse-identification.json",
+      "kind": "record",
+      "observer": "Three Level 202 station pairs on canonical faces 19, 30 and 86, compared with parked copies of the rank-49 preparation.",
+      "instrument": "The signed change on a rim seam incident on just one open face, divided by the native step, with positive, quiet and negative reports at a fixed absolute threshold.",
+      "clock": "One comparison per free field update after the completed booked circuit and return, at h = 1/3.",
+      "outcomes": "At threshold 1/9, 70 updates of exact contrasts distinguish 206 signed circuits and the parked control. At 140 updates the nearest nominal record identifies the source with contrast errors up to 1/1000 and any eight faulty reports. Nine substitutions can make two exact records indistinguishable."
+     }
     },
     {
      "id": "OW-30",

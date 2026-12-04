@@ -116,19 +116,19 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Reciprocal Seam** · 3 partial, 28 open of 31.
+**Reciprocal Seam** · 1 demonstrated, 7 partial, 23 open of 31.
 
 ### PARTICLE - ELECTRON
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) | **Open**. Observer records · [A neighbour resolves two equal-mean charge preparations](openwave/row_01/crossing_charge/squared-charge.json) |
+| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) | **Demonstrated**. Observer records · [A neighbour resolves two equal-mean charge preparations](openwave/row_01/crossing_charge/squared-charge.json) |
 | [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | Open. On a Level 2 formation a retained reference distinguishes an ordinary stock return from a two-link exchange control. Exact predictions for added sign meters on two disjoint Level 202 births give unit conditional fringes through their ordinary quiet services and distinguish a joint phase control. Within the additive primary-energy class, measuring two collar costs would fix the other eight. Adding a multiple of conserved load preserves all closed, load-conserving work differences while shifting the vacancy-referenced single-stock energy. On replicas of 536 four-stock fixtures, two bounded work meters give different mixed gains for site and bond energies. On the named Level 202 contact, partner and collar probabilities determine the relative weak-stock operation. On both Level 202 births an isolated nine-rung weight can reproduce the driven weak turn with reference fidelity at most 0.904509 for any nonzero component gap. The drive, rung spacing and isolation are supplied. A common energy offset per conserved load leaves closed work readings invariant and preserves the complete native held-reference and weak-sign detector menus. The held reference detects a relative weak-only phase but no phase common to one-load levels. Across both collider patches, holding any of 477,094 one-half-gap formations changes each assigned work meter by one unit. On the commissioned exchange rings, a band fitted to Level 13 clocks predicts both clock and current at all 264 Level 202 settings. Within the prepared frequency band, three Level 202 clocks exclude a common relativistic rest energy and speed for the ring identification. Both clock phases repeat under a frequency shift of 8π. On the same positive relativistic branch the observed current bounds the kinetic frequency below 4π, closing the alias ambiguity for the joint test. A single-stock rest energy requires an independent reservoir reference. Separate compact preparations on an added exchange apparatus passed the held-out 1022 keV two-copy comparison from one 511 keV anchor. Every indexed strict gateway birth has zero overlap with the selected compact sector, and all 2438364 native Level 202 bookings stay on gateway ports. That zero weight is invariant under later uniform internal and arbitrary weighted gateway exchange on the weighing apparatus. Native rest energy remains undetermined and the row is on HOLD. [README.md](openwave/row_02/README.md) · [stock_flight.py](openwave/row_02/stock_flight.py) · [pair-interaction.json](openwave/row_02/pair-interaction.json) · [balance-laws.json](openwave/row_02/balance-laws.json) · [reservoir-balance.json](openwave/row_02/reservoir-balance.json) · [reservoir_phase.json](openwave/row_02/reservoir_phase.json) · [receipt.json](openwave/row_02/finite_work_reference/receipt.json) · [result.json](openwave/row_02/collider_energy/result.json) · [result.json](openwave/row_02/collider_dispersion/result.json) · [README.md](openwave/row_02/native_mass_identifiability/README.md) · [result.json](openwave/row_02/native_mass_identifiability/result.json) · [result.json](openwave/row_02/compact_selection/result.json) · [ow02.json](openwave/row_02/defect_comparison/electron_decision/ow02.json) |
 | [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) | **Open**. Observer records · [Weak quadratures distinguish attenuation from a driven phase turn](openwave/row_03/release-clock.json) |
-| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Partial**. Observer records · [Two detector quadratures on an undriven released pair](openwave/row_04/local_visibility.json) |
+| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Partial**. Observer records · [Delayed joint phase readout at the six catalogue deliveries](openwave/row_04/recovery-meter.json) |
 | [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) | Open |
 | [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) | Open |
-| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) | Open |
+| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) | **Open**. Observer records · [Two independently prepared charged singles exchange through a junction with positive phase](openwave/row_07/exchange-routes.json) |
 
 ### PARTICLE - FULL SPECTRUM
 
@@ -139,7 +139,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | Open |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | Open |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | Partial |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | Open |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Observer records · [Complete three-tag transfers and breakup tests on the Level 202 chamber](openwave/row_13/transfer-barrier.json) |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | Open |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | Open |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) | Open |
@@ -151,9 +151,9 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | Open |
+| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Partial**. Observer records · [Charge-sourced voltage on the outward and return legs](openwave/row_20/terminal-voltage.json) |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) | Open |
-| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | Open |
+| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Partial**. Observer records · [Seam payments and terminal fields after restoring the archived colour booking](openwave/row_22/native-work.json) |
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | Open |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | Open |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) | Open |
@@ -165,7 +165,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | Open |
+| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | **Partial**. Observer records · [Three receiving seams identify the circuit that launched a free field pulse](openwave/row_29/pulse-identification.json) |
 | [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Open**. Records on supplied settings · [Three neutral translation settings have zero relative free temporal phase on settled matter](openwave/row_30/FLUX_RELEASE.md). On a prepared Level 202 face, three different spatial translation settings all give zero relative temporal phase advance under ordinary settled repair. A charged preparation gives distinguishable field histories. A remote field signal can arrive at vacant ports. Physical Klein–Gordon dispersion on a freely propagating matter excitation remains open. [flux-release.json](openwave/row_30/flux-release.json) · [flux_release.mjs](openwave/row_30/flux_release.mjs) · [SettledMatter.lean](openwave/row_30/SettledMatter.lean) · [FIELD_TAG_CONTROL.md](openwave/row_30/FIELD_TAG_CONTROL.md) · [README.md](openwave/row_30/README.md) · [orientation-transport.json](openwave/row_30/orientation-transport.json) · [material-routes.json](openwave/row_30/material-routes.json) · [material_routes.py](openwave/row_30/material_routes.py) · [MaterialRoutes.lean](openwave/row_30/MaterialRoutes.lean) · [arrival-reader.json](openwave/row_30/arrival-reader.json) · [results.json](openwave/row_30/reconstruction/results.json) |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | Open |
 

@@ -9,7 +9,7 @@
 | Level 202 fixture | Original versioned v3 material source `97abf81d868bea3e3a4753302094804e4798afdd` and the historical radius-3000 material certificate. The archive fixes the booking. The later electric replay supplies the signed enclosing measurements. [Simulation data](../../../../../../docs/research/LSS202_DATA.md) |
 | Finite result | `047a2e7ace6927210652b8a63a3d618319c0081c` plus the pinned lepton-cut receipt in this packet. [Lean and raw replay](../CHARGE_SECTOR.md) · [Lepton cuts](../LEPTON_CUT.md) |
 
-From the RER root in the project Python environment, run:
+The twenty registered source files and measurements match commit `0db5840217abe863e8afdc28a643a13f00183b2e`. Run the packet verifier from the root of a checkout of this commit. [Exact packet revision](https://github.com/FloatingPragma/observer-patch-holography/tree/0db5840217abe863e8afdc28a643a13f00183b2e/model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation)
 
 ```sh
 python -B model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/replay.py

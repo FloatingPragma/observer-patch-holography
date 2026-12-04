@@ -1,0 +1,450 @@
+{
+  "calibration": {
+    "ordered_port_pairs": 49,
+    "negative_single": 7,
+    "negative_double": 7
+  },
+  "planted_controls": {
+    "free_field_updates": 1,
+    "incoming": {
+      "field_only": {
+        "source_cut_thirds": -3,
+        "external_source_charge_thirds": -3,
+        "receiver_reference_thirds": 0,
+        "booking_seam_thirds": "-2/3"
+      },
+      "unrepaired_double": {
+        "source_cut_thirds": -3,
+        "external_source_charge_thirds": 0,
+        "receiver_reference_thirds": 0,
+        "booking_seam_thirds": "-2/3"
+      },
+      "installed_charged_single": {
+        "source_cut_thirds": -3,
+        "external_source_charge_thirds": 0,
+        "receiver_reference_thirds": 0,
+        "booking_seam_thirds": "-2/3"
+      }
+    },
+    "field_only_source_cut_thirds": -3,
+    "field_only_receiver_load_charge": [
+      0,
+      0
+    ],
+    "unrepaired_double_receiver_load_charge": [
+      2,
+      -3
+    ],
+    "installed_charged_single_receiver_load_charge": [
+      1,
+      -3
+    ]
+  },
+  "sphere": {
+    "raw_sha256": {
+      "neighbors": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a",
+      "reverse": "0e318079ddcc03b7ab86ed8984f6ed713c98a806fdf9d8253e4a66e4b835dc18",
+      "material": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+      "electric": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+    },
+    "formed_charged_endpoints": 20,
+    "formed_neutral_endpoints": 20,
+    "enrolled_seams": 411,
+    "endpoints_by_later_primary_contact_count": {
+      "0": 14,
+      "1": 13,
+      "2": 13
+    },
+    "terminal_appointments": 71,
+    "delayed_readings": [
+      {
+        "tick": 0,
+        "seams_changed_in_last_update": 0,
+        "routes": {
+          "charged_resident_displaced": 8,
+          "dark_both": 25,
+          "indistinguishable_charged_resident": 7,
+          "new_charged_single": 31,
+          "sham_dark_with_changed_route_flux": 0
+        }
+      },
+      {
+        "tick": 1,
+        "seams_changed_in_last_update": 62,
+        "routes": {
+          "charged_resident_displaced": 8,
+          "dark_both": 25,
+          "indistinguishable_charged_resident": 7,
+          "new_charged_single": 31,
+          "sham_dark_with_changed_route_flux": 20
+        }
+      },
+      {
+        "tick": 4,
+        "seams_changed_in_last_update": 206,
+        "routes": {
+          "charged_resident_displaced": 8,
+          "dark_both": 25,
+          "indistinguishable_charged_resident": 7,
+          "new_charged_single": 31,
+          "sham_dark_with_changed_route_flux": 35
+        }
+      },
+      {
+        "tick": 16,
+        "seams_changed_in_last_update": 247,
+        "routes": {
+          "charged_resident_displaced": 8,
+          "dark_both": 25,
+          "indistinguishable_charged_resident": 7,
+          "new_charged_single": 31,
+          "sham_dark_with_changed_route_flux": 35
+        }
+      }
+    ],
+    "quiet_exchange_control": {
+      "quiet_one_one_exchanges": 226,
+      "charged_routes_still_charged_at_original_source": 22,
+      "charged_routes_dark_at_original_source": 16,
+      "neutral_routes_charged_at_original_source": 5,
+      "neutral_routes_still_dark_at_original_source": 28,
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "charged_resident_displaced": 10,
+            "dark_both": 34,
+            "indistinguishable_charged_resident": 8,
+            "new_charged_single": 19,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 269,
+          "routes": {
+            "charged_resident_displaced": 10,
+            "dark_both": 34,
+            "indistinguishable_charged_resident": 8,
+            "new_charged_single": 19,
+            "sham_dark_with_changed_route_flux": 36
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 289,
+          "routes": {
+            "charged_resident_displaced": 10,
+            "dark_both": 34,
+            "indistinguishable_charged_resident": 8,
+            "new_charged_single": 19,
+            "sham_dark_with_changed_route_flux": 41
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 289,
+          "routes": {
+            "charged_resident_displaced": 10,
+            "dark_both": 34,
+            "indistinguishable_charged_resident": 8,
+            "new_charged_single": 19,
+            "sham_dark_with_changed_route_flux": 41
+          }
+        }
+      ]
+    }
+  },
+  "catalogue_inputs_sha256": "481d7a4b24fb6a8564d9a9f35ee163f742d76278d76b380609a537eba26918ba",
+  "catalogue_replays": [
+    {
+      "run": "level202-r2582",
+      "terminal_selection_tag": "lower_z",
+      "source": 1547753834,
+      "receiver": 1547753835,
+      "sharp_source_load_charge": [
+        1,
+        -3
+      ],
+      "settled_receiver_load_charge": [
+        1,
+        1
+      ],
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 28,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 104,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 107,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        }
+      ]
+    },
+    {
+      "run": "level202-r2582",
+      "terminal_selection_tag": "upper_z",
+      "source": 1570993112,
+      "receiver": 1570993115,
+      "sharp_source_load_charge": [
+        1,
+        -3
+      ],
+      "settled_receiver_load_charge": [
+        1,
+        1
+      ],
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 23,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 103,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 148,
+          "routes": {
+            "new_charged_single": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        }
+      ]
+    },
+    {
+      "run": "level202-r3000",
+      "terminal_selection_tag": "lower_z",
+      "source": 1431127786,
+      "receiver": 1431127787,
+      "sharp_source_load_charge": [
+        1,
+        0
+      ],
+      "settled_receiver_load_charge": [
+        1,
+        0
+      ],
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 41,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 114,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 127,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        }
+      ]
+    },
+    {
+      "run": "level202-r3000",
+      "terminal_selection_tag": "upper_z",
+      "source": 1549558290,
+      "receiver": 1549558291,
+      "sharp_source_load_charge": [
+        1,
+        0
+      ],
+      "settled_receiver_load_charge": [
+        1,
+        0
+      ],
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 30,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 127,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 159,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        }
+      ]
+    },
+    {
+      "run": "level202-r7904",
+      "terminal_selection_tag": "lower_z",
+      "source": 1365534112,
+      "receiver": 1365534115,
+      "sharp_source_load_charge": [
+        1,
+        0
+      ],
+      "settled_receiver_load_charge": [
+        1,
+        1
+      ],
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 23,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 136,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 177,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 1
+          }
+        }
+      ]
+    },
+    {
+      "run": "level202-r7904",
+      "terminal_selection_tag": "upper_z",
+      "source": 1363182420,
+      "receiver": 1363182423,
+      "sharp_source_load_charge": [
+        1,
+        0
+      ],
+      "settled_receiver_load_charge": [
+        0,
+        0
+      ],
+      "delayed_readings": [
+        {
+          "tick": 0,
+          "seams_changed_in_last_update": 0,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 1,
+          "seams_changed_in_last_update": 22,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 4,
+          "seams_changed_in_last_update": 109,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        },
+        {
+          "tick": 16,
+          "seams_changed_in_last_update": 130,
+          "routes": {
+            "dark_both": 1,
+            "sham_dark_with_changed_route_flux": 0
+          }
+        }
+      ]
+    }
+  ]
+}
