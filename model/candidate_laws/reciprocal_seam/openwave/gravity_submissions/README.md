@@ -1,5 +1,7 @@
 # Gravity and dark-sector OpenWave readiness
 
+For OW‑26 and OW‑27 the latest exact replay connects the same two birth reports to a signed material transfer, a squared charge-transfer reading and a change in marks counted by a neighbouring observer. Two farther observers can independently learn which preparation was used. The clocks on delivered marks retain their exposure. The rate of free fall, physical light bearing and proper-time response on Reciprocal Seam remain open. [Six-owner comparison and finite proofs](../row_26/agreed_records/README.md)
+
 Four independent Level 202 comparisons now address the fixed-volume survey, the causal-set propagator, the native repair correlation and the phase-sensitive optical detector. Earlier ten-observer source-sector successes were replayed and their physical inputs audited. Both gravity rows remain open on Reciprocal Seam. [Four-route comparison](../row_26/four_routes/README.md)
 
 A new direct comparison for rows 26 and 27 weighs a stationary electric source independently of the probe, verifies a zero connected electric interaction at two separations, and times the same optical-apparatus pulse with two local clocks. Releasing a 27-unit source into the path changes 84 of 91 raw readings and leaves the tag contrast unchanged. The all-step theorem explains this result. All 153 native material branches also give the same stock transitions when prior flux is switched. Neither official gravity row is ready. [Source, measurements and physical requirements](../row_26/neutral_field_source/README.md)

@@ -10,9 +10,10 @@ const root = resolve(process.argv[2], 'docs', 'LSS');
 const js = resolve(root, 'electric-field.js');
 const wasm = readFileSync(resolve(root, 'engine', 'lss.wasm'));
 const sha = data => createHash('sha256').update(data).digest('hex');
-const interfaceSha = sha(readFileSync(js));
+// Git serves the reader with LF. Windows can check out its text with CRLF.
+const interfaceSha = sha(readFileSync(js, 'utf8').replaceAll('\r\n', '\n'));
 const wasmSha = sha(wasm);
-assert.equal(interfaceSha, 'e8025a6f2d5818dcce9372522214713a9f72ac16b0ca44130909366c77e29761');
+assert.equal(interfaceSha, '6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6');
 assert.equal(wasmSha, 'a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0');
 const {ElectricField, rational, showFraction} = await import(pathToFileURL(js).href);
 const kernel = (await WebAssembly.instantiate(wasm)).instance.exports;
