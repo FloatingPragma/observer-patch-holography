@@ -1,0 +1,73 @@
+{
+  "flat_plus_nonlinear_clock": [
+    {
+      "launch": "0.0",
+      "receive_over_send_frequency": "0.75",
+      "return": "0.415037499278843818546261"
+    },
+    {
+      "launch": "0.415037499278843818546261",
+      "receive_over_send_frequency": "0.666666666666666666666667",
+      "return": "1.0"
+    },
+    {
+      "launch": "1.0",
+      "receive_over_send_frequency": "0.5",
+      "return": "2.0"
+    },
+    {
+      "launch": "1.41503749927884381854626",
+      "receive_over_send_frequency": "0.333333333333333333333333",
+      "return": "3.0"
+    }
+  ],
+  "flat_prompt": [
+    {
+      "launch": "0.0",
+      "receive_over_send_frequency": "1.0",
+      "return": "0.25"
+    },
+    {
+      "launch": "0.25",
+      "receive_over_send_frequency": "1.0",
+      "return": "0.5"
+    },
+    {
+      "launch": "0.5",
+      "receive_over_send_frequency": "1.0",
+      "return": "0.75"
+    },
+    {
+      "launch": "0.625",
+      "receive_over_send_frequency": "1.0",
+      "return": "0.875"
+    }
+  ],
+  "held_after_first": 3,
+  "native_level202_target_H_times_planck_time": "9.65624014421576922397512e-62",
+  "positive_control_rate_per_clock_unit": "0.693147180559945309417232",
+  "positive_prompt": [
+    {
+      "launch": "0.0",
+      "receive_over_send_frequency": "0.75",
+      "return": "0.415037499278843818546261"
+    },
+    {
+      "launch": "0.415037499278843818546261",
+      "receive_over_send_frequency": "0.666666666666666666666667",
+      "return": "1.0"
+    },
+    {
+      "launch": "1.0",
+      "receive_over_send_frequency": "0.5",
+      "return": "2.0"
+    },
+    {
+      "launch": "1.41503749927884381854626",
+      "receive_over_send_frequency": "0.333333333333333333333333",
+      "return": "3.0"
+    }
+  ],
+  "purpose": "Supplied comparison controls only. No native proper-time or expansion claim.",
+  "target_fractional_echo_frequency_loss_for_24_planck_times": "2.31749763461178461375403e-60"
+}
