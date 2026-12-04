@@ -12,7 +12,7 @@ from model.candidate_laws.reciprocal_seam.electric import CHARGE_THIRDS, Electri
 from model.experiments.joined_seam.replay import DOUBLE, VACANT, WEAK_DOWN, WEAK_UP
 from ..row_02.defect_comparison.electron_decision.identity import HERE as IDENTITY
 from ..row_02.defect_comparison.electron_decision.identity import read_preparations
-from ..row_02.defect_comparison.level202 import CERTIFICATE
+from ..row_02.defect_comparison.level202 import original_certificate
 from ..row_30.cross_level import level202_rows
 from .charge_sector import discrepancy
 from .closed_cut.native import port_record
@@ -30,7 +30,7 @@ def authenticate(material, cache):
     assert digests == receipt["inputs_sha256"]
     source, partner, receiver = named
     assert births[0]["sharp_loads"] == [2, 0] and births[0]["formation_rank"] == 1
-    reader = level202_rows(material, json.loads(CERTIFICATE.read_text()))
+    reader = level202_rows(material, original_certificate())
     nodes = {}
     pending = deque([(source, 0)])
     distances = {source: 0}

@@ -1,0 +1,62 @@
+{
+  "current_budget_in_thirds": {
+    "incoming_outgoing_parked_cases_by_drive_thirds": {
+      "-3": 7,
+      "0": 77,
+      "3": 7
+    },
+    "lower_to_upper_with_a_colour_parked": {
+      "outward_after_first_swap": 4,
+      "outward_after_return": 3,
+      "receiver_drive": 3,
+      "gauss_residual_changes_home_receiver": [
+        0,
+        -3
+      ]
+    },
+    "upper_to_lower_with_a_colour_parked": {
+      "outward_after_first_swap": 1,
+      "outward_after_return": -3,
+      "receiver_drive": -3,
+      "gauss_residual_changes_home_receiver": [
+        0,
+        3
+      ]
+    }
+  },
+  "calibration": {
+    "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "signed_charts": 120,
+    "trials_per_chart": 157,
+    "arms": [
+      "raw",
+      "corrected"
+    ],
+    "comparison_tolerance": 5e-12,
+    "native_zz_arms_with_equal_sign_ballots": [
+      18830,
+      18830
+    ],
+    "corrected_idle_charts_with_positive_roundoff_ballots": 118,
+    "maximum_equal_sign_ballots_on_corrected_idle": 11,
+    "ballots_per_setting": 9007199254740992,
+    "port_zero_positive_on_identity_chart": {
+      "chart": 0,
+      "trial": 1,
+      "exact_flip_probability": "(5+sqrt(5))*(2-sqrt(3))/40",
+      "native_equal_sign_ballots": [
+        436601144081480,
+        436601144081480
+      ]
+    }
+  },
+  "released_formed_pairs": {
+    "run": "level202-r7904",
+    "release": "20261203-electric-seams-v1",
+    "rows_sha256": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+    "counts_sha256": "17135e41b16c4c1e487a5e20d908e338a5a8750f6c06f2a6ce6bf181f7325765",
+    "enrolled_idle_zz_pairs": 784,
+    "raw_equal": 248,
+    "corrected_equal": 0
+  }
+}
