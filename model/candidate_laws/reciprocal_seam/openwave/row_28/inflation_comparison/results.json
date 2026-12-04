@@ -1,0 +1,1294 @@
+{
+  "block_fluctuations": {
+    "runs": [
+      {
+        "paired_statistics": [
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.29175791448401617,
+            "independent_preparation_RMS_reference": 0.5345224838248488,
+            "initial_RMS_about_load_one": 0.5343401624243563,
+            "initial_to_reference_RMS_ratio": 0.9996589078925402,
+            "largest_absolute_net_load_change": 1,
+            "native_boundary_transfer_bound": 3,
+            "settled_RMS_about_load_one": 0.4476569317185036,
+            "settled_to_initial_RMS_ratio": 0.8377751911580781,
+            "stations_per_subtriangle": 1,
+            "subtriangles": 655360
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.10274254363912497,
+            "independent_preparation_RMS_reference": 0.2672612419124244,
+            "initial_RMS_about_load_one": 0.26714866311311575,
+            "initial_to_reference_RMS_ratio": 0.9995787687039727,
+            "largest_absolute_net_load_change": 3,
+            "native_boundary_transfer_bound": 6,
+            "settled_RMS_about_load_one": 0.24370116698338254,
+            "settled_to_initial_RMS_ratio": 0.912230531657929,
+            "stations_per_subtriangle": 4,
+            "subtriangles": 163840
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.03646385514360205,
+            "independent_preparation_RMS_reference": 0.1336306209562122,
+            "initial_RMS_about_load_one": 0.1348080775526359,
+            "initial_to_reference_RMS_ratio": 1.008811278343229,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 12,
+            "settled_RMS_about_load_one": 0.12849870471821034,
+            "settled_to_initial_RMS_ratio": 0.9531973680734223,
+            "stations_per_subtriangle": 16,
+            "subtriangles": 40960
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.012840961385606633,
+            "independent_preparation_RMS_reference": 0.0668153104781061,
+            "initial_RMS_about_load_one": 0.06733927771638376,
+            "initial_to_reference_RMS_ratio": 1.0078420235501167,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 24,
+            "settled_RMS_about_load_one": 0.06574666688542447,
+            "settled_to_initial_RMS_ratio": 0.976349451836015,
+            "stations_per_subtriangle": 64,
+            "subtriangles": 10240
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.004492452862406824,
+            "independent_preparation_RMS_reference": 0.03340765523905305,
+            "initial_RMS_about_load_one": 0.03409203325209875,
+            "initial_to_reference_RMS_ratio": 1.020485664382865,
+            "largest_absolute_net_load_change": 5,
+            "native_boundary_transfer_bound": 48,
+            "settled_RMS_about_load_one": 0.03355330760814101,
+            "settled_to_initial_RMS_ratio": 0.9841979021909882,
+            "stations_per_subtriangle": 256,
+            "subtriangles": 2560
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0015594452561202453,
+            "independent_preparation_RMS_reference": 0.016703827619526525,
+            "initial_RMS_about_load_one": 0.016755323247384057,
+            "initial_to_reference_RMS_ratio": 1.003082863941755,
+            "largest_absolute_net_load_change": 5,
+            "native_boundary_transfer_bound": 96,
+            "settled_RMS_about_load_one": 0.016666867334429382,
+            "settled_to_initial_RMS_ratio": 0.9947207277562679,
+            "stations_per_subtriangle": 1024,
+            "subtriangles": 640
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0006176323555016366,
+            "independent_preparation_RMS_reference": 0.008351913809763262,
+            "initial_RMS_about_load_one": 0.008033163369690444,
+            "initial_to_reference_RMS_ratio": 0.9618350419636511,
+            "largest_absolute_net_load_change": 7,
+            "native_boundary_transfer_bound": 192,
+            "settled_RMS_about_load_one": 0.007980215388835468,
+            "settled_to_initial_RMS_ratio": 0.9934088255873456,
+            "stations_per_subtriangle": 4096,
+            "subtriangles": 160
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.00021579186437577745,
+            "independent_preparation_RMS_reference": 0.004175956904881631,
+            "initial_RMS_about_load_one": 0.003987422600356708,
+            "initial_to_reference_RMS_ratio": 0.9548524305160981,
+            "largest_absolute_net_load_change": 7,
+            "native_boundary_transfer_bound": 384,
+            "settled_RMS_about_load_one": 0.003946478643019568,
+            "settled_to_initial_RMS_ratio": 0.9897317236117693,
+            "stations_per_subtriangle": 16384,
+            "subtriangles": 40
+          }
+        ],
+        "panel_rows": 655360,
+        "raw_panel_control": {
+          "exact_integer_sums": [
+            {
+              "m": 1,
+              "squared_load_excess_sum_prepared": 187118,
+              "squared_load_excess_sum_settled": 131332,
+              "sum_initial_excess_times_net_transfer": -55786,
+              "sum_net_block_transfer_squared": 55786
+            },
+            {
+              "m": 4,
+              "squared_load_excess_sum_prepared": 187088,
+              "squared_load_excess_sum_settled": 155688,
+              "sum_initial_excess_times_net_transfer": -29536,
+              "sum_net_block_transfer_squared": 27672
+            },
+            {
+              "m": 16,
+              "squared_load_excess_sum_prepared": 190560,
+              "squared_load_excess_sum_settled": 173140,
+              "sum_initial_excess_times_net_transfer": -15681,
+              "sum_net_block_transfer_squared": 13942
+            },
+            {
+              "m": 64,
+              "squared_load_excess_sum_prepared": 190194,
+              "squared_load_excess_sum_settled": 181304,
+              "sum_initial_excess_times_net_transfer": -7903,
+              "sum_net_block_transfer_squared": 6916
+            },
+            {
+              "m": 256,
+              "squared_load_excess_sum_prepared": 194996,
+              "squared_load_excess_sum_settled": 188882,
+              "sum_initial_excess_times_net_transfer": -4750,
+              "sum_net_block_transfer_squared": 3386
+            },
+            {
+              "m": 1024,
+              "squared_load_excess_sum_prepared": 188402,
+              "squared_load_excess_sum_settled": 186418,
+              "sum_initial_excess_times_net_transfer": -1808,
+              "sum_net_block_transfer_squared": 1632
+            },
+            {
+              "m": 4096,
+              "squared_load_excess_sum_prepared": 173226,
+              "squared_load_excess_sum_settled": 170950,
+              "sum_initial_excess_times_net_transfer": -1650,
+              "sum_net_block_transfer_squared": 1024
+            },
+            {
+              "m": 16384,
+              "squared_load_excess_sum_prepared": 170720,
+              "squared_load_excess_sum_settled": 167232,
+              "sum_initial_excess_times_net_transfer": -1994,
+              "sum_net_block_transfer_squared": 500
+            }
+          ],
+          "sample_address_and_load_sha256": "d10353d02d9d463b67b52454dbca39e69f83a1558084cf259f8c5bace9fe6c12",
+          "verified_bulk_rows": 655360
+        },
+        "run": "level8"
+      },
+      {
+        "paired_statistics": [
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.29293489387708876,
+            "independent_preparation_RMS_reference": 0.5345224838248488,
+            "initial_RMS_about_load_one": 0.5349437876609384,
+            "initial_to_reference_RMS_ratio": 1.0007881873051905,
+            "largest_absolute_net_load_change": 1,
+            "native_boundary_transfer_bound": 3,
+            "settled_RMS_about_load_one": 0.44760920891582423,
+            "settled_to_initial_RMS_ratio": 0.8367406431113298,
+            "stations_per_subtriangle": 1,
+            "subtriangles": 655360
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.10394038736687757,
+            "independent_preparation_RMS_reference": 0.2672612419124244,
+            "initial_RMS_about_load_one": 0.2676372824660651,
+            "initial_to_reference_RMS_ratio": 1.0014070149152563,
+            "largest_absolute_net_load_change": 3,
+            "native_boundary_transfer_bound": 6,
+            "settled_RMS_about_load_one": 0.24401246636234464,
+            "settled_to_initial_RMS_ratio": 0.9117282320084984,
+            "stations_per_subtriangle": 4,
+            "subtriangles": 163840
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.03676988004289843,
+            "independent_preparation_RMS_reference": 0.1336306209562122,
+            "initial_RMS_about_load_one": 0.134079933011168,
+            "initial_to_reference_RMS_ratio": 1.003362343538784,
+            "largest_absolute_net_load_change": 3,
+            "native_boundary_transfer_bound": 12,
+            "settled_RMS_about_load_one": 0.12805486480754608,
+            "settled_to_initial_RMS_ratio": 0.955063609681845,
+            "stations_per_subtriangle": 16,
+            "subtriangles": 40960
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.013007907809804731,
+            "independent_preparation_RMS_reference": 0.0668153104781061,
+            "initial_RMS_about_load_one": 0.06639817132614831,
+            "initial_to_reference_RMS_ratio": 0.993756832843058,
+            "largest_absolute_net_load_change": 5,
+            "native_boundary_transfer_bound": 24,
+            "settled_RMS_about_load_one": 0.06480542624560094,
+            "settled_to_initial_RMS_ratio": 0.976012214662904,
+            "stations_per_subtriangle": 64,
+            "subtriangles": 10240
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.004649581127374183,
+            "independent_preparation_RMS_reference": 0.03340765523905305,
+            "initial_RMS_about_load_one": 0.03322510833033689,
+            "initial_to_reference_RMS_ratio": 0.9945357760845556,
+            "largest_absolute_net_load_change": 5,
+            "native_boundary_transfer_bound": 48,
+            "settled_RMS_about_load_one": 0.032799636499205,
+            "settled_to_initial_RMS_ratio": 0.9871942680546986,
+            "stations_per_subtriangle": 256,
+            "subtriangles": 2560
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0015892598347523848,
+            "independent_preparation_RMS_reference": 0.016703827619526525,
+            "initial_RMS_about_load_one": 0.01637867926984594,
+            "initial_to_reference_RMS_ratio": 0.9805345004099246,
+            "largest_absolute_net_load_change": 6,
+            "native_boundary_transfer_bound": 96,
+            "settled_RMS_about_load_one": 0.016334814134281225,
+            "settled_to_initial_RMS_ratio": 0.997321814851978,
+            "stations_per_subtriangle": 1024,
+            "subtriangles": 640
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0006057566296777102,
+            "independent_preparation_RMS_reference": 0.008351913809763262,
+            "initial_RMS_about_load_one": 0.008334975776145165,
+            "initial_to_reference_RMS_ratio": 0.9979719578046535,
+            "largest_absolute_net_load_change": 6,
+            "native_boundary_transfer_bound": 192,
+            "settled_RMS_about_load_one": 0.00832395124788778,
+            "settled_to_initial_RMS_ratio": 0.9986773173007967,
+            "stations_per_subtriangle": 4096,
+            "subtriangles": 160
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.00021296809475546756,
+            "independent_preparation_RMS_reference": 0.004175956904881631,
+            "initial_RMS_about_load_one": 0.004229113159953045,
+            "initial_to_reference_RMS_ratio": 1.0127291196442365,
+            "largest_absolute_net_load_change": 8,
+            "native_boundary_transfer_bound": 384,
+            "settled_RMS_about_load_one": 0.004230555335344935,
+            "settled_to_initial_RMS_ratio": 1.0003410113036337,
+            "stations_per_subtriangle": 16384,
+            "subtriangles": 40
+          }
+        ],
+        "panel_rows": 655360,
+        "raw_panel_control": {
+          "exact_integer_sums": [
+            {
+              "m": 1,
+              "squared_load_excess_sum_prepared": 187541,
+              "squared_load_excess_sum_settled": 131304,
+              "sum_initial_excess_times_net_transfer": -56237,
+              "sum_net_block_transfer_squared": 56237
+            },
+            {
+              "m": 4,
+              "squared_load_excess_sum_prepared": 187773,
+              "squared_load_excess_sum_settled": 156086,
+              "sum_initial_excess_times_net_transfer": -30004,
+              "sum_net_block_transfer_squared": 28321
+            },
+            {
+              "m": 16,
+              "squared_load_excess_sum_prepared": 188507,
+              "squared_load_excess_sum_settled": 171946,
+              "sum_initial_excess_times_net_transfer": -15369,
+              "sum_net_block_transfer_squared": 14177
+            },
+            {
+              "m": 64,
+              "squared_load_excess_sum_prepared": 184915,
+              "squared_load_excess_sum_settled": 176150,
+              "sum_initial_excess_times_net_transfer": -7931,
+              "sum_net_block_transfer_squared": 7097
+            },
+            {
+              "m": 256,
+              "squared_load_excess_sum_prepared": 185205,
+              "squared_load_excess_sum_settled": 180492,
+              "sum_initial_excess_times_net_transfer": -4170,
+              "sum_net_block_transfer_squared": 3627
+            },
+            {
+              "m": 1024,
+              "squared_load_excess_sum_prepared": 180027,
+              "squared_load_excess_sum_settled": 179064,
+              "sum_initial_excess_times_net_transfer": -1329,
+              "sum_net_block_transfer_squared": 1695
+            },
+            {
+              "m": 4096,
+              "squared_load_excess_sum_prepared": 186487,
+              "squared_load_excess_sum_settled": 185994,
+              "sum_initial_excess_times_net_transfer": -739,
+              "sum_net_block_transfer_squared": 985
+            },
+            {
+              "m": 16384,
+              "squared_load_excess_sum_prepared": 192043,
+              "squared_load_excess_sum_settled": 192174,
+              "sum_initial_excess_times_net_transfer": -178,
+              "sum_net_block_transfer_squared": 487
+            }
+          ],
+          "sample_address_and_load_sha256": "b23cf2e37e0542e62c31d06211b5692217b60cfe753ce3ca9b45bb23429df758",
+          "verified_bulk_rows": 655360
+        },
+        "run": "level10"
+      },
+      {
+        "paired_statistics": [
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.29281245831109626,
+            "independent_preparation_RMS_reference": 0.5345224838248488,
+            "initial_RMS_about_load_one": 0.5341759383437902,
+            "initial_to_reference_RMS_ratio": 0.999351672770472,
+            "largest_absolute_net_load_change": 1,
+            "native_boundary_transfer_bound": 3,
+            "settled_RMS_about_load_one": 0.446771527028392,
+            "settled_to_initial_RMS_ratio": 0.836375236993274,
+            "stations_per_subtriangle": 1,
+            "subtriangles": 655360
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.10393121175731451,
+            "independent_preparation_RMS_reference": 0.2672612419124244,
+            "initial_RMS_about_load_one": 0.2666462731510635,
+            "initial_to_reference_RMS_ratio": 0.9976989975914187,
+            "largest_absolute_net_load_change": 3,
+            "native_boundary_transfer_bound": 6,
+            "settled_RMS_about_load_one": 0.24259117693349147,
+            "settled_to_initial_RMS_ratio": 0.909786490044269,
+            "stations_per_subtriangle": 4,
+            "subtriangles": 163840
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.037311844863124145,
+            "independent_preparation_RMS_reference": 0.1336306209562122,
+            "initial_RMS_about_load_one": 0.133412520417868,
+            "initial_to_reference_RMS_ratio": 0.9983678850192901,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 12,
+            "settled_RMS_about_load_one": 0.12687986167274815,
+            "settled_to_initial_RMS_ratio": 0.9510341403890835,
+            "stations_per_subtriangle": 16,
+            "subtriangles": 40960
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.01307281291459493,
+            "independent_preparation_RMS_reference": 0.0668153104781061,
+            "initial_RMS_about_load_one": 0.06576823996150633,
+            "initial_to_reference_RMS_ratio": 0.984328883468365,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 24,
+            "settled_RMS_about_load_one": 0.06401607412898112,
+            "settled_to_initial_RMS_ratio": 0.9733584807264003,
+            "stations_per_subtriangle": 64,
+            "subtriangles": 10240
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.004491125893580828,
+            "independent_preparation_RMS_reference": 0.03340765523905305,
+            "initial_RMS_about_load_one": 0.032788276813829176,
+            "initial_to_reference_RMS_ratio": 0.9814599851204214,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 48,
+            "settled_RMS_about_load_one": 0.032266765140220297,
+            "settled_to_initial_RMS_ratio": 0.9840945690263014,
+            "stations_per_subtriangle": 256,
+            "subtriangles": 2560
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0016630260122975,
+            "independent_preparation_RMS_reference": 0.016703827619526525,
+            "initial_RMS_about_load_one": 0.01586514936286065,
+            "initial_to_reference_RMS_ratio": 0.949791252893111,
+            "largest_absolute_net_load_change": 7,
+            "native_boundary_transfer_bound": 96,
+            "settled_RMS_about_load_one": 0.015783884942681875,
+            "settled_to_initial_RMS_ratio": 0.9948778030184191,
+            "stations_per_subtriangle": 1024,
+            "subtriangles": 640
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0005758045124546267,
+            "independent_preparation_RMS_reference": 0.008351913809763262,
+            "initial_RMS_about_load_one": 0.007672558561743579,
+            "initial_to_reference_RMS_ratio": 0.9186587333761123,
+            "largest_absolute_net_load_change": 7,
+            "native_boundary_transfer_bound": 192,
+            "settled_RMS_about_load_one": 0.0076196470935705925,
+            "settled_to_initial_RMS_ratio": 0.9931038039335652,
+            "stations_per_subtriangle": 4096,
+            "subtriangles": 160
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.00020652983783799598,
+            "independent_preparation_RMS_reference": 0.004175956904881631,
+            "initial_RMS_about_load_one": 0.003672432654219697,
+            "initial_to_reference_RMS_ratio": 0.8794230251578214,
+            "largest_absolute_net_load_change": 9,
+            "native_boundary_transfer_bound": 384,
+            "settled_RMS_about_load_one": 0.0036727623171766955,
+            "settled_to_initial_RMS_ratio": 1.000089766916929,
+            "stations_per_subtriangle": 16384,
+            "subtriangles": 40
+          }
+        ],
+        "panel_rows": 655360,
+        "raw_panel_control": {
+          "exact_integer_sums": [
+            {
+              "m": 1,
+              "squared_load_excess_sum_prepared": 187003,
+              "squared_load_excess_sum_settled": 130813,
+              "sum_initial_excess_times_net_transfer": -56190,
+              "sum_net_block_transfer_squared": 56190
+            },
+            {
+              "m": 4,
+              "squared_load_excess_sum_prepared": 186385,
+              "squared_load_excess_sum_settled": 154273,
+              "sum_initial_excess_times_net_transfer": -30214,
+              "sum_net_block_transfer_squared": 28316
+            },
+            {
+              "m": 16,
+              "squared_load_excess_sum_prepared": 186635,
+              "squared_load_excess_sum_settled": 168805,
+              "sum_initial_excess_times_net_transfer": -16214,
+              "sum_net_block_transfer_squared": 14598
+            },
+            {
+              "m": 64,
+              "squared_load_excess_sum_prepared": 181423,
+              "squared_load_excess_sum_settled": 171885,
+              "sum_initial_excess_times_net_transfer": -8353,
+              "sum_net_block_transfer_squared": 7168
+            },
+            {
+              "m": 256,
+              "squared_load_excess_sum_prepared": 180367,
+              "squared_load_excess_sum_settled": 174675,
+              "sum_initial_excess_times_net_transfer": -4538,
+              "sum_net_block_transfer_squared": 3384
+            },
+            {
+              "m": 1024,
+              "squared_load_excess_sum_prepared": 168915,
+              "squared_load_excess_sum_settled": 167189,
+              "sum_initial_excess_times_net_transfer": -1791,
+              "sum_net_block_transfer_squared": 1856
+            },
+            {
+              "m": 4096,
+              "squared_load_excess_sum_prepared": 158023,
+              "squared_load_excess_sum_settled": 155851,
+              "sum_initial_excess_times_net_transfer": -1531,
+              "sum_net_block_transfer_squared": 890
+            },
+            {
+              "m": 16384,
+              "squared_load_excess_sum_prepared": 144813,
+              "squared_load_excess_sum_settled": 144839,
+              "sum_initial_excess_times_net_transfer": -216,
+              "sum_net_block_transfer_squared": 458
+            }
+          ],
+          "sample_address_and_load_sha256": "016353a655f55884f0e1860fbb20a0ebc030a32212e9121e8391b1e5408f8e72",
+          "verified_bulk_rows": 655360
+        },
+        "run": "level13"
+      },
+      {
+        "paired_statistics": [
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.29215512019783685,
+            "independent_preparation_RMS_reference": 0.5345224838248488,
+            "initial_RMS_about_load_one": 0.533672955779538,
+            "initial_to_reference_RMS_ratio": 0.9984106785569956,
+            "largest_absolute_net_load_change": 1,
+            "native_boundary_transfer_bound": 3,
+            "settled_RMS_about_load_one": 0.44660072712956506,
+            "settled_to_initial_RMS_ratio": 0.8368434680697165,
+            "stations_per_subtriangle": 1,
+            "subtriangles": 655360
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.10390918698856709,
+            "independent_preparation_RMS_reference": 0.2672612419124244,
+            "initial_RMS_about_load_one": 0.2669894013890843,
+            "initial_to_reference_RMS_ratio": 0.9989828658978199,
+            "largest_absolute_net_load_change": 3,
+            "native_boundary_transfer_bound": 6,
+            "settled_RMS_about_load_one": 0.24331344244495423,
+            "settled_to_initial_RMS_ratio": 0.9113224763943831,
+            "stations_per_subtriangle": 4,
+            "subtriangles": 163840
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.037109375,
+            "independent_preparation_RMS_reference": 0.1336306209562122,
+            "initial_RMS_about_load_one": 0.13372168410564095,
+            "initial_to_reference_RMS_ratio": 1.000681454211446,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 12,
+            "settled_RMS_about_load_one": 0.12742887121063884,
+            "settled_to_initial_RMS_ratio": 0.9529409688706078,
+            "stations_per_subtriangle": 16,
+            "subtriangles": 40960
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.013061865686228677,
+            "independent_preparation_RMS_reference": 0.0668153104781061,
+            "initial_RMS_about_load_one": 0.06676235087566795,
+            "initial_to_reference_RMS_ratio": 0.9992073732493468,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 24,
+            "settled_RMS_about_load_one": 0.06515234626766812,
+            "settled_to_initial_RMS_ratio": 0.9758845429065529,
+            "stations_per_subtriangle": 64,
+            "subtriangles": 10240
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.004775430566039512,
+            "independent_preparation_RMS_reference": 0.03340765523905305,
+            "initial_RMS_about_load_one": 0.03370493741527497,
+            "initial_to_reference_RMS_ratio": 1.0088986244049358,
+            "largest_absolute_net_load_change": 4,
+            "native_boundary_transfer_bound": 48,
+            "settled_RMS_about_load_one": 0.03316100197409088,
+            "settled_to_initial_RMS_ratio": 0.9838618468718004,
+            "stations_per_subtriangle": 256,
+            "subtriangles": 2560
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.001635013247095041,
+            "independent_preparation_RMS_reference": 0.016703827619526525,
+            "initial_RMS_about_load_one": 0.016877031910388703,
+            "initial_to_reference_RMS_ratio": 1.0103691378292066,
+            "largest_absolute_net_load_change": 5,
+            "native_boundary_transfer_bound": 96,
+            "settled_RMS_about_load_one": 0.016714943069123706,
+            "settled_to_initial_RMS_ratio": 0.9903958917583594,
+            "stations_per_subtriangle": 1024,
+            "subtriangles": 640
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.0006066784003803309,
+            "independent_preparation_RMS_reference": 0.008351913809763262,
+            "initial_RMS_about_load_one": 0.008307577604596598,
+            "initial_to_reference_RMS_ratio": 0.9946914915339721,
+            "largest_absolute_net_load_change": 7,
+            "native_boundary_transfer_bound": 192,
+            "settled_RMS_about_load_one": 0.008317884888006338,
+            "settled_to_initial_RMS_ratio": 1.001240708651826,
+            "stations_per_subtriangle": 4096,
+            "subtriangles": 160
+          },
+          {
+            "RMS_mean_load_change_in_paired_regions": 0.00024184097602733093,
+            "independent_preparation_RMS_reference": 0.004175956904881631,
+            "initial_RMS_about_load_one": 0.004415388414533675,
+            "initial_to_reference_RMS_ratio": 1.0573357233098244,
+            "largest_absolute_net_load_change": 9,
+            "native_boundary_transfer_bound": 384,
+            "settled_RMS_about_load_one": 0.004361718914941412,
+            "settled_to_initial_RMS_ratio": 0.9878448973105958,
+            "stations_per_subtriangle": 16384,
+            "subtriangles": 40
+          }
+        ],
+        "panel_rows": 655360,
+        "raw_panel_control": {
+          "exact_integer_sums": [
+            {
+              "m": 1,
+              "squared_load_excess_sum_prepared": 186651,
+              "squared_load_excess_sum_settled": 130713,
+              "sum_initial_excess_times_net_transfer": -55938,
+              "sum_net_block_transfer_squared": 55938
+            },
+            {
+              "m": 4,
+              "squared_load_excess_sum_prepared": 186865,
+              "squared_load_excess_sum_settled": 155193,
+              "sum_initial_excess_times_net_transfer": -29988,
+              "sum_net_block_transfer_squared": 28304
+            },
+            {
+              "m": 16,
+              "squared_load_excess_sum_prepared": 187501,
+              "squared_load_excess_sum_settled": 170269,
+              "sum_initial_excess_times_net_transfer": -15836,
+              "sum_net_block_transfer_squared": 14440
+            },
+            {
+              "m": 64,
+              "squared_load_excess_sum_prepared": 186949,
+              "squared_load_excess_sum_settled": 178041,
+              "sum_initial_excess_times_net_transfer": -8032,
+              "sum_net_block_transfer_squared": 7156
+            },
+            {
+              "m": 256,
+              "squared_load_excess_sum_prepared": 190593,
+              "squared_load_excess_sum_settled": 184491,
+              "sum_initial_excess_times_net_transfer": -4964,
+              "sum_net_block_transfer_squared": 3826
+            },
+            {
+              "m": 1024,
+              "squared_load_excess_sum_prepared": 191149,
+              "squared_load_excess_sum_settled": 187495,
+              "sum_initial_excess_times_net_transfer": -2724,
+              "sum_net_block_transfer_squared": 1794
+            },
+            {
+              "m": 4096,
+              "squared_load_excess_sum_prepared": 185263,
+              "squared_load_excess_sum_settled": 185723,
+              "sum_initial_excess_times_net_transfer": -264,
+              "sum_net_block_transfer_squared": 988
+            },
+            {
+              "m": 16384,
+              "squared_load_excess_sum_prepared": 209333,
+              "squared_load_excess_sum_settled": 204275,
+              "sum_initial_excess_times_net_transfer": -2843,
+              "sum_net_block_transfer_squared": 628
+            }
+          ],
+          "sample_address_and_load_sha256": "eba0bf108fee59111ce71d5693413bcf53f19f7ab1b7c19c53ece82822fb319a",
+          "verified_bulk_rows": 655360
+        },
+        "run": "level202-r7904"
+      }
+    ],
+    "scale": "The panel level and 4-way grouping are native chart coordinates. No proper length, mass or clock calibration is assigned.",
+    "scope": "Each sampled station's own initial and settled material readings on the registered preparation. Use the same subtriangle in both cuts."
+  },
+  "causal_cut": {
+    "counts": {
+      "central_midpoint_closed_subinterval_sizes": [
+        6,
+        6
+      ],
+      "closed_comparable_pairs": 81,
+      "closed_total_pairs": 171,
+      "event_count": 19,
+      "events_by_version": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "interior_chain_counts_sizes_1_to_4": [
+        17,
+        46,
+        33,
+        0
+      ],
+      "interior_midpoint_candidates_best_smaller_closed_size": 6,
+      "interior_total_unordered_sets_sizes_1_to_4": [
+        17,
+        136,
+        680,
+        2380
+      ],
+      "one_maximal_width_witness": [
+        [
+          1597150785,
+          2
+        ],
+        [
+          1597150790,
+          2
+        ],
+        [
+          1597151106,
+          2
+        ],
+        [
+          1597151107,
+          2
+        ],
+        [
+          1597151113,
+          2
+        ],
+        [
+          1597151115,
+          2
+        ],
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151118,
+          2
+        ],
+        [
+          1597151119,
+          2
+        ]
+      ],
+      "stations": 9,
+      "width": 9
+    },
+    "flat_2_plus_1_and_3_plus_1_witnesses_recorded": true,
+    "scope": "Finite consistency of receipt order, not unique physical dimension, distances, or flatness."
+  },
+  "disjoint_ancestry_countermodel": {
+    "equally_weighted_source_draws": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "results": {
+      "independent": {
+        "both_formed_probability": {
+          "decimal": 0.25,
+          "exact": "1/4"
+        },
+        "formed_covariance": {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        "left_formed_probability": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        },
+        "outcomes_00_01_10_11_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "right_formed_probability": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        }
+      },
+      "shared_source": {
+        "both_formed_probability": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        },
+        "formed_covariance": {
+          "decimal": 0.25,
+          "exact": "1/4"
+        },
+        "left_formed_probability": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        },
+        "outcomes_00_01_10_11_counts": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "right_formed_probability": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        }
+      }
+    },
+    "scope": "An exact two-seam primary-rule fixture. Both enrolled seams are isolated from other candidates, and repair changes 20 to 11 while 11 stays unchanged. The correlated preparation is a counterexample about inference, not the seeded archive or a physical radiation experiment."
+  },
+  "exact_native_bounds": {
+    "formed_covariance": {
+      "rows": [
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 0.25,
+            "exact": "1/4"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 0.10762117346938775,
+            "exact": "675/6272"
+          },
+          "minimum_graph_separation_hops": 3,
+          "truncation_radius_hops": 1
+        },
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 0.10810162513666181,
+            "exact": "151875/1404928"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 0.027025406284165453,
+            "exact": "151875/5619712"
+          },
+          "minimum_graph_separation_hops": 5,
+          "truncation_radius_hops": 2
+        },
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 0.006816810791692622,
+            "exact": "7688671875/1127898677248"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 0.0017042026979231554,
+            "exact": "7688671875/4511594708992"
+          },
+          "minimum_graph_separation_hops": 9,
+          "truncation_radius_hops": 4
+        },
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 0.0004298631894848122,
+            "exact": "389239013671875/905495104473530368"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 0.00010746579737120304,
+            "exact": "389239013671875/3621980417894121472"
+          },
+          "minimum_graph_separation_hops": 13,
+          "truncation_radius_hops": 6
+        },
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 2.7106863799013245e-05,
+            "exact": "19705225067138671875/726945957793021755916288"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 6.776715949753311e-06,
+            "exact": "19705225067138671875/2907783831172087023665152"
+          },
+          "minimum_graph_separation_hops": 17,
+          "truncation_radius_hops": 8
+        },
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 1.7093393502683624e-06,
+            "exact": "997577019023895263671875/583603846051562553997690667008"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 4.273348375670906e-07,
+            "exact": "997577019023895263671875/2334415384206250215990762668032"
+          },
+          "minimum_graph_separation_hops": 21,
+          "truncation_radius_hops": 10
+        },
+        {
+          "absolute_formed_flag_covariance_upper_bound": {
+            "decimal": 1.0778971097653241e-07,
+            "exact": "50502336588084697723388671875/468526505271731243350210030524694528"
+          },
+          "active_path_probability_upper_bound": {
+            "decimal": 2.6947427744133102e-08,
+            "exact": "50502336588084697723388671875/1874106021086924973400840122098778112"
+          },
+          "minimum_graph_separation_hops": 25,
+          "truncation_radius_hops": 12
+        }
+      ],
+      "scope": "Ideal independent load, facing offer and priority marks; graph separation and binary formed flags, not sky angles or physical mass and not measured covariance of the fixed seeded sample."
+    },
+    "loaded_triangle": {
+      "preparation": "All interior reports start at load 2 and all exterior reports start at 0; exact saturating count is not required. The trivial one-transfer-per-owner bound improves the geometric bound for very small triangles.",
+      "rows": [
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.0,
+            "exact": "1"
+          },
+          "depth": 0,
+          "geometric_boundary_gateways": 3,
+          "max_removed_load_bound": 1,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.0,
+            "exact": "0"
+          },
+          "reporters": 1
+        },
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.0,
+            "exact": "1"
+          },
+          "depth": 1,
+          "geometric_boundary_gateways": 6,
+          "max_removed_load_bound": 4,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.0,
+            "exact": "0"
+          },
+          "reporters": 4
+        },
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.25,
+            "exact": "5/4"
+          },
+          "depth": 2,
+          "geometric_boundary_gateways": 12,
+          "max_removed_load_bound": 12,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.25,
+            "exact": "1/4"
+          },
+          "reporters": 16
+        },
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.8125,
+            "exact": "29/16"
+          },
+          "depth": 4,
+          "geometric_boundary_gateways": 48,
+          "max_removed_load_bound": 48,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.8125,
+            "exact": "13/16"
+          },
+          "reporters": 256
+        },
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.9765625,
+            "exact": "253/128"
+          },
+          "depth": 7,
+          "geometric_boundary_gateways": 384,
+          "max_removed_load_bound": 384,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.9765625,
+            "exact": "125/128"
+          },
+          "reporters": 16384
+        },
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.9970703125,
+            "exact": "2045/1024"
+          },
+          "depth": 10,
+          "geometric_boundary_gateways": 3072,
+          "max_removed_load_bound": 3072,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.9970703125,
+            "exact": "1021/1024"
+          },
+          "reporters": 1048576
+        },
+        {
+          "after_mean_inside_lower_bound": {
+            "decimal": 1.999908447265625,
+            "exact": "65533/32768"
+          },
+          "depth": 15,
+          "geometric_boundary_gateways": 98304,
+          "max_removed_load_bound": 98304,
+          "remaining_excess_above_uniform_one_lower_bound": {
+            "decimal": 0.999908447265625,
+            "exact": "32765/32768"
+          },
+          "reporters": 1073741824
+        }
+      ],
+      "scope": "Primary stock repair only, not later flux propagation, radiation transport, or a fitted density field."
+    }
+  },
+  "formed_share": {
+    "complete_sphere_equal_weight_forecast": {
+      "decimal": 0.08564038475354513,
+      "exact": "43104217/503316480"
+    },
+    "forecast_minus_r7904_percentage_points": {
+      "decimal": 0.0068498777662981255,
+      "exact": "16156007505485/2358583329030144"
+    },
+    "per_run": [
+      {
+        "formed_halves": 112002,
+        "formed_share": {
+          "decimal": 0.08545074462890626,
+          "exact": "56001/655360"
+        },
+        "reporters": 1310720,
+        "run": "level8"
+      },
+      {
+        "formed_halves": 1799702,
+        "formed_share": {
+          "decimal": 0.08581647872924805,
+          "exact": "899851/10485760"
+        },
+        "reporters": 20971520,
+        "run": "level10"
+      },
+      {
+        "formed_halves": 114962760,
+        "formed_share": {
+          "decimal": 0.08565393090248108,
+          "exact": "2874069/33554432"
+        },
+        "reporters": 1342177280,
+        "run": "level13"
+      },
+      {
+        "formed_halves": 8019941,
+        "formed_share": {
+          "decimal": 0.08557188597588214,
+          "exact": "8019941/93721681"
+        },
+        "reporters": 93721681,
+        "run": "level202-r7904"
+      }
+    ],
+    "r7904_coverage": {
+      "heard_from": {
+        "formed_halves": 7817285,
+        "formed_share": {
+          "decimal": 0.08576370081945946,
+          "exact": "1563457/18229822"
+        },
+        "reporters": 91149110
+      },
+      "not_heard_from": {
+        "formed_halves": 202656,
+        "formed_share": {
+          "decimal": 0.07877566838777239,
+          "exact": "202656/2572571"
+        },
+        "reporters": 2572571
+      },
+      "reporting_core": {
+        "formed_halves": 8019941,
+        "formed_share": {
+          "decimal": 0.08557188597588214,
+          "exact": "8019941/93721681"
+        },
+        "reporters": 93721681
+      }
+    },
+    "r7904_heard_minus_not_heard_percentage_points": {
+      "decimal": 0.6988032431687067,
+      "exact": "16386066535750/23448755706181"
+    },
+    "r7904_outer_arrival_band": {
+      "arrival_versions": [
+        4097,
+        7904
+      ],
+      "formed_share": {
+        "decimal": 0.08577550556399331,
+        "exact": "5720396/66690321"
+      },
+      "reporters": 66690321,
+      "sector_load_statistic": {
+        "mean_initial_load": 1.000148852185012,
+        "means_by_sector": [
+          1.0000914859668892,
+          1.0001172302355041,
+          1.0000321253742674,
+          1.0001501680910891,
+          1.000330355634318,
+          1.0001717226189453
+        ],
+        "observed_to_shuffled_rms_ratio": 0.6323206890866044,
+        "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.00014635076134149986,
+        "weighted_rms_initial_load": 9.254061425980638e-05
+      }
+    },
+    "r7904_sectors": [
+      {
+        "all_reporting": {
+          "decimal": 0.08563441710286944,
+          "exact": "334493/3906058"
+        },
+        "gap_percentage_points": {
+          "decimal": 0.6602507683396416,
+          "exact": "1164379120/1763540727"
+        },
+        "heard": {
+          "decimal": 0.0858161384554177,
+          "exact": "434636/5064735"
+        },
+        "not_heard": {
+          "decimal": 0.07921363077202129,
+          "exact": "34064/430027"
+        },
+        "sector": "x \u2265 y \u2265 z"
+      },
+      {
+        "all_reporting": {
+          "decimal": 0.08550986281936047,
+          "exact": "166961/1952535"
+        },
+        "gap_percentage_points": {
+          "decimal": 0.7812305092147575,
+          "exact": "724394292800/927247827953"
+        },
+        "heard": {
+          "decimal": 0.08572353053495532,
+          "exact": "1302403/15193063"
+        },
+        "not_heard": {
+          "decimal": 0.07791122544280775,
+          "exact": "4755/61031"
+        },
+        "sector": "x \u2265 z \u2265 y"
+      },
+      {
+        "all_reporting": {
+          "decimal": 0.08550166834397335,
+          "exact": "33389/390507"
+        },
+        "gap_percentage_points": {
+          "decimal": 0.6065956822376058,
+          "exact": "1333772068000/2198782660437"
+        },
+        "heard": {
+          "decimal": 0.08567035212318895,
+          "exact": "1300982/15185907"
+        },
+        "not_heard": {
+          "decimal": 0.0796043953008129,
+          "exact": "11526/144791"
+        },
+        "sector": "y \u2265 x \u2265 z"
+      },
+      {
+        "all_reporting": {
+          "decimal": 0.08556146240656377,
+          "exact": "222749/2603380"
+        },
+        "gap_percentage_points": {
+          "decimal": 0.7127698984392407,
+          "exact": "9079080200/12737743583"
+        },
+        "heard": {
+          "decimal": 0.08575775763439625,
+          "exact": "144741/1687789"
+        },
+        "not_heard": {
+          "decimal": 0.07863005865000383,
+          "exact": "11275/143393"
+        },
+        "sector": "y \u2265 z \u2265 x"
+      },
+      {
+        "all_reporting": {
+          "decimal": 0.08565467456409231,
+          "exact": "133795/1562028"
+        },
+        "gap_percentage_points": {
+          "decimal": 0.7738784710192083,
+          "exact": "201432572200/260289670463"
+        },
+        "heard": {
+          "decimal": 0.08586688537906108,
+          "exact": "260897/3038389"
+        },
+        "not_heard": {
+          "decimal": 0.078128100668869,
+          "exact": "6693/85667"
+        },
+        "sector": "z \u2265 x \u2265 y"
+      },
+      {
+        "all_reporting": {
+          "decimal": 0.08556921960143256,
+          "exact": "1336277/15616328"
+        },
+        "gap_percentage_points": {
+          "decimal": 0.6590702506172368,
+          "exact": "13219519965/20057831396"
+        },
+        "heard": {
+          "decimal": 0.08574750583919008,
+          "exact": "651419/7596944"
+        },
+        "not_heard": {
+          "decimal": 0.07915680333301771,
+          "exact": "33439/422440"
+        },
+        "sector": "z \u2265 y \u2265 x"
+      }
+    ]
+  },
+  "provenance": {
+    "atlas_input_sha256": {
+      "block-fluctuations.json": "76684692bebe8ed0088ebe80d659d9b7a08a0ba7cfa9f9b23809c7aa80691bc8",
+      "causal-four-step-audit.json": "d961c56e0b4213af8222c11d8729d23c3d29c1a3a74b592af2a1c0e208abdae4",
+      "defects.json": "e154bebf192e0ab7e8724ea214adba9dec0acc1c8933e7f7c5f63ea0a52a60f0",
+      "provenance.json": "a48ed10b5543cefb4e4a56d094028e2ce67b2fdfb17b2d0dcbd067221991f192",
+      "settled.json": "a637357befad5541ae087a0775ae7e03dbc6861dd04bfae92653e63aa12bc636",
+      "sphere_census.json": "2e2eee5b96db0582962968130ff7c4e63779d9c48621cf35d1d5f1b7799e47de",
+      "sphere_material.json": "7791782ff891dd480e037c722e6f285991caff8f7615717b2ff39dc68a297e32",
+      "surface-statistics.json": "796649bd969656b0ce8d40638c71a4284b747c8a0eba45b8f25a15d3369824e6"
+    },
+    "full_run_replayed": false,
+    "run_manifests": {
+      "level1": {
+        "deposited_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+        "raw_manifest_verified": true
+      },
+      "level10": {
+        "deposited_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+        "raw_manifest_verified": true
+      },
+      "level13": {
+        "deposited_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+        "raw_manifest_verified": true
+      },
+      "level2": {
+        "deposited_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+        "raw_manifest_verified": true
+      },
+      "level202-r2582": {
+        "deposited_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+        "raw_manifest_verified": true
+      },
+      "level202-r3000": {
+        "deposited_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+        "raw_manifest_verified": true
+      },
+      "level202-r7904": {
+        "deposited_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+        "raw_manifest_verified": true
+      },
+      "level3": {
+        "deposited_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+        "raw_manifest_verified": true
+      },
+      "level4": {
+        "deposited_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+        "raw_manifest_verified": true
+      },
+      "level8": {
+        "deposited_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+        "raw_manifest_verified": true
+      }
+    }
+  },
+  "release": "20261203-electric-seams-v1",
+  "scope": "Named stations' comparable primary readouts on saved preparations. No global clock, radiation transfer, fitted cosmological correlation, or uniquely identified spacetime is inferred."
+}
