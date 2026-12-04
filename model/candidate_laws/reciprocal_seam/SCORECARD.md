@@ -116,7 +116,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Reciprocal Seam** · 2 partial, 29 open of 31.
+**Reciprocal Seam** · 3 partial, 28 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -134,7 +134,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | Open |
+| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Partial**. Observer records · [Strict removal of two conjugate charge excesses and calorimetry of the outgoing field](openwave/row_08/radiative-readout.json) |
 | [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) | **Open**. Observer records · [An occupied neutral daughter at each of 20 electric births](openwave/row_09/FLUX_DAUGHTER.md). A 320-observer sphere gave one occupied neutral daughter and one charged partner at each of 20 strict repairs. Later ordinary contacts kept the neutral component at its birth site. A booked exchange delivered it. These records admit different neutral energies even at fixed parent energy, leaving a light daughter released in a decay open. [flux-daughter.json](openwave/row_09/flux-daughter.json) · [flux_daughter.py](openwave/row_09/flux_daughter.py) · [NeutralRelease.lean](openwave/row_09/NeutralRelease.lean) |
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | Open |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | Open |

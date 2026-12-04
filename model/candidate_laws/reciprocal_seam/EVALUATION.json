@@ -2835,9 +2835,24 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The finite primary event is demonstrated for conjugate weak-stock charge excesses. At a native strict contact both readings return to their reference with probability 1/2. With a curl-free input the clearing branch launches a field pulse. Seven flux readings at one remote seam recover its energy. Equal input field energies with opposite circulation give different radiated energies on the same healed matter, so the two disappearing charges alone do not set a conversion energy. Physical particle and antiparticle rest energies and the positronium photon counts require independent measurements.",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Strict removal of two conjugate charge excesses and calorimetry of the outgoing field",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_08/radiative-readout.json",
+      "observer": "The two rank-49 source owners at Level 202 offsets 1557806150 and 1557806151 and a remote seam at 1557806886–1557806887.",
+      "instrument": "Two signed charge and load readers, the native strict collar, and seven successive signed flux readings on a calibrated three-face aperture.",
+      "clock": "One ordinary service followed by six free field steps of one third. A separate mobile-source comparison varies the incoming material exposure.",
+      "outcomes": "The clearing half gives remote wave energy 35/408 in squared-field units from the curl-free preparation. The nonclearing half is dark. Of 37 archived camera contacts, 20 clear. On matched field replays 14 of those 20 cross the nominated remote detector's finite threshold by tick 64."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/native-channel.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/contact-survey.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/radiative-readout.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/incoming-collision.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/balanced-collision.json"
+     ]
     },
     {
      "id": "OW-09",
