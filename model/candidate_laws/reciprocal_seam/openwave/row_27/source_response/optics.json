@@ -1,0 +1,378 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "camera_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "enrolled_emitter_record": [
+    1557806150,
+    1557806151,
+    49,
+    24,
+    18,
+    -3
+  ],
+  "prior_source_receipt_sha256": "f3530dc7c920694708979008bd6736ac953e801cddd214e7d9a6584a86c3c524",
+  "face_keys_left_centre_right": [
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "heads_home_middle_left_middle_right_far": [
+    [
+      1557806150,
+      1557806151
+    ],
+    [
+      1557806148,
+      1557806856
+    ],
+    [
+      1557806884,
+      1557806168
+    ],
+    [
+      1557806169,
+      1557806171
+    ]
+  ],
+  "charge_reference_owners": [
+    1557804705,
+    1557804893,
+    1557804894
+  ],
+  "conditional_source_branch_probability": "1/2",
+  "free_bookings": 24,
+  "free_step": "1/3",
+  "arms_per_background": [
+    "sham",
+    "left+",
+    "left-",
+    "right+",
+    "right-"
+  ],
+  "source_and_launch": {
+    "ordinary/left": {
+      "first_positive_right_head_raw": 1,
+      "first_positive_right_head_even": 1,
+      "appointment_1_central_raw": [
+        "4/9",
+        "1/18"
+      ],
+      "appointment_1_central_even": [
+        "2/9",
+        "1/18"
+      ],
+      "appointment_1_central_odd": [
+        "2/9",
+        "0"
+      ],
+      "right_alarm_calibration": {
+        "threshold": "1/36",
+        "raw_excess_0_to_2": [
+          "0",
+          "1/18",
+          "112/729"
+        ],
+        "even_excess_0_to_2": [
+          "0",
+          "1/18",
+          "98/729"
+        ],
+        "raw_first_above_threshold": 1,
+        "even_first_above_threshold": 1
+      }
+    },
+    "ordinary/right": {
+      "first_positive_right_head_raw": 0,
+      "first_positive_right_head_even": 0,
+      "appointment_1_central_raw": [
+        "-1/18",
+        "2/9"
+      ],
+      "appointment_1_central_even": [
+        "1/18",
+        "2/9"
+      ],
+      "appointment_1_central_odd": [
+        "-1/9",
+        "0"
+      ]
+    },
+    "neutral_star/left": {
+      "first_positive_right_head_raw": 1,
+      "first_positive_right_head_even": 1,
+      "appointment_1_central_raw": [
+        "4/9",
+        "7/18"
+      ],
+      "appointment_1_central_even": [
+        "2/9",
+        "1/18"
+      ],
+      "appointment_1_central_odd": [
+        "2/9",
+        "1/3"
+      ]
+    },
+    "neutral_star/right": {
+      "unrestored_owner_stock_before_after_by_sign": {
+        "1": [
+          [
+            1557806169,
+            4,
+            2
+          ],
+          [
+            1557806171,
+            2,
+            1
+          ],
+          [
+            1557806884,
+            1,
+            4
+          ]
+        ],
+        "-1": [
+          [
+            1557806171,
+            2,
+            4
+          ],
+          [
+            1557806884,
+            1,
+            2
+          ],
+          [
+            1557806887,
+            4,
+            1
+          ]
+        ]
+      },
+      "source_owners_on_rim": [
+        1557806168,
+        1557806171,
+        1557806884
+      ]
+    },
+    "left_plus/left": {
+      "first_positive_right_head_raw": 1,
+      "first_positive_right_head_even": 1,
+      "appointment_1_central_raw": [
+        "8/9",
+        "1/6"
+      ],
+      "appointment_1_central_even": [
+        "2/9",
+        "1/18"
+      ],
+      "appointment_1_central_odd": [
+        "2/3",
+        "1/9"
+      ]
+    },
+    "left_plus/right": {
+      "first_positive_right_head_raw": 0,
+      "first_positive_right_head_even": 0,
+      "appointment_1_central_raw": [
+        "-5/18",
+        "0"
+      ],
+      "appointment_1_central_even": [
+        "1/18",
+        "2/9"
+      ],
+      "appointment_1_central_odd": [
+        "-1/3",
+        "-2/9"
+      ]
+    },
+    "left_minus/left": {
+      "first_positive_right_head_raw": 3,
+      "first_positive_right_head_even": 1,
+      "appointment_1_central_raw": [
+        "0",
+        "-1/18"
+      ],
+      "appointment_1_central_even": [
+        "2/9",
+        "1/18"
+      ],
+      "appointment_1_central_odd": [
+        "-2/9",
+        "-1/9"
+      ]
+    },
+    "left_minus/right": {
+      "first_positive_right_head_raw": 0,
+      "first_positive_right_head_even": 0,
+      "appointment_1_central_raw": [
+        "1/6",
+        "4/9"
+      ],
+      "appointment_1_central_even": [
+        "1/18",
+        "2/9"
+      ],
+      "appointment_1_central_odd": [
+        "1/9",
+        "2/9"
+      ]
+    },
+    "right_plus/left": {
+      "first_positive_right_head_raw": 2,
+      "first_positive_right_head_even": 1,
+      "appointment_1_central_raw": [
+        "2/9",
+        "-1/6"
+      ],
+      "appointment_1_central_even": [
+        "2/9",
+        "1/18"
+      ],
+      "appointment_1_central_odd": [
+        "0",
+        "-2/9"
+      ],
+      "right_alarm_calibration": {
+        "threshold": "1/36",
+        "raw_excess_0_to_2": [
+          "0",
+          "-1/6",
+          "938/729"
+        ],
+        "even_excess_0_to_2": [
+          "0",
+          "1/18",
+          "98/729"
+        ],
+        "raw_first_above_threshold": 2,
+        "even_first_above_threshold": 1
+      }
+    },
+    "right_plus/right": {
+      "first_positive_right_head_raw": 0,
+      "first_positive_right_head_even": 0,
+      "appointment_1_central_raw": [
+        "1/18",
+        "2/3"
+      ],
+      "appointment_1_central_even": [
+        "1/18",
+        "2/9"
+      ],
+      "appointment_1_central_odd": [
+        "0",
+        "4/9"
+      ]
+    },
+    "right_minus/left": {
+      "first_positive_right_head_raw": 1,
+      "first_positive_right_head_even": 1,
+      "appointment_1_central_raw": [
+        "2/3",
+        "5/18"
+      ],
+      "appointment_1_central_even": [
+        "2/9",
+        "1/18"
+      ],
+      "appointment_1_central_odd": [
+        "4/9",
+        "2/9"
+      ]
+    },
+    "right_minus/right": {
+      "first_positive_right_head_raw": 8,
+      "first_positive_right_head_even": 0,
+      "appointment_1_central_raw": [
+        "-1/6",
+        "-2/9"
+      ],
+      "appointment_1_central_even": [
+        "1/18",
+        "2/9"
+      ],
+      "appointment_1_central_odd": [
+        "-2/9",
+        "-4/9"
+      ]
+    }
+  },
+  "right_plus_left_launch_energies_at_1": {
+    "sham": [
+      "0",
+      "2/9"
+    ],
+    "plus": [
+      "2/9",
+      "1/18"
+    ],
+    "minus": [
+      "2/9",
+      "1/2"
+    ]
+  },
+  "middle_energy_template_determinant": "5/108",
+  "timing_controls_even_right_arrival": {
+    "park_first_booking": 2,
+    "seams_first_law": 2
+  },
+  "single_seam_transfer": {
+    "calibration": "ordinary, left positive tour, far seam, appointments 0 through 11",
+    "incidence_gram": [
+      [
+        6,
+        -1,
+        0
+      ],
+      [
+        -1,
+        6,
+        -1
+      ],
+      [
+        0,
+        -1,
+        6
+      ]
+    ],
+    "hankel_determinant": "-68/94143178827",
+    "next_sample_coefficients_oldest_first": [
+      "-1",
+      "4",
+      "-673/81",
+      "2512/243",
+      "-673/81",
+      "4"
+    ],
+    "held_far_appointments_12_through_24": [
+      "55304679587/94143178827",
+      "-134216543581/282429536481",
+      "-11183251376528/7625597484987",
+      "-12135194949488/7625597484987",
+      "-343742137407376/617673396283947",
+      "2018230773514672/1853020188851841",
+      "111387095641976881/50031545098999707",
+      "290321661565765561/150094635296999121",
+      "904478284350240155/4052555153018976267",
+      "-2496028252269077885/1350851717672992089",
+      "-930533194036385527448/328256967394537077627",
+      "-1905052257512883344824/984770902183611232881",
+      "9848286545112453467624/26588814358957503287787"
+    ],
+    "recursive_sample_comparisons_including_training_window": 836
+  }
+}
