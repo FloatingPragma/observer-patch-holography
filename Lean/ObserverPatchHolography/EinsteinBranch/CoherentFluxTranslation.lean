@@ -44,6 +44,28 @@ theorem amplitude_translate (out : S) (target : F) (s : S) (f g : F)
       apply ih
     simp only [amplitude, relocate]
 
+/-- The finite list of reachable final flux labels, before identifying
+different histories at a common endpoint. -/
+def reachable (s : S) (f : F) : List (Gate S F) → List F
+  | [] => [f]
+  | gate :: rest => (gate s).flatMap fun t => reachable t.stock (f + t.increment) rest
+
+theorem zero_off_reachable (out : S) (target : F) (s : S) (f : F)
+    (gates : List (Gate S F)) (missing : target ∉ reachable s f gates) :
+    amplitude out target s f gates = 0 := by
+  induction gates generalizing s f with
+  | nil =>
+    simp only [reachable, List.mem_singleton] at missing
+    simp [amplitude, Ne.symm missing]
+  | cons k ks ih =>
+    simp only [amplitude]
+    apply List.sum_eq_zero
+    intro z hz
+    obtain ⟨t, ht, rfl⟩ := List.mem_map.mp hz
+    have hskip : target ∉ reachable t.stock (f + t.increment) ks :=
+      fun h => missing (List.mem_flatMap.mpr ⟨t, ht, h⟩)
+    rw [ih _ _ hskip, mul_zero]
+
 /-- The probability weight of one complete material word with the final
 flux unread. Each finite gate list has only finitely many path endings. -/
 noncomputable def materialWeight (out s : S) (f : F) (gates : List (Gate S F)) : ℝ :=
@@ -65,6 +87,7 @@ theorem materialWeight_translate (out s : S) (f g : F) (gates : List (Gate S F))
     _ = _ := tsum_congr fun t => congrArg Complex.normSq (amplitude_translate out t s f g gates)
 
 assert_no_sorry amplitude_translate
+assert_no_sorry zero_off_reachable
 assert_no_sorry materialWeight_translate
 
 end OPH.EinsteinBranch.CoherentFluxTranslation
