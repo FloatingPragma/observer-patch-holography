@@ -91,14 +91,16 @@ def measure(reader, placement):
                     later_origins.difference_update(ball(peer, t))
             if later_origins:
                 raise ValueError("The omitted sender supplies a new origin on this turn")
+            native = reader.rows["rows.u8"]
             first_disagreement = {
                 "tip_version": span,
                 "earlier_record": named[earlier],
                 "later_record": named[later],
                 "sender_and_receiver_slots": [back, slot],
                 "local_service_rank": int.from_bytes(
-                    reader.rows["rows.u8"][b, 8 + 2 * slot:10 + 2 * slot], "little"
+                    native[b, 8 + 2 * slot:10 + 2 * slot], "little"
                 ),
+                "sender_and_receiver_terminal_status": [int(native[a, 22]), int(native[b, 22])],
                 "later_productive_parents": [named[k] for k in parents[later]],
                 "sender_origins": len(sender_origins),
                 "sender_origins_already_known_at_receiver": len(sender_origins & receiver_origins),
