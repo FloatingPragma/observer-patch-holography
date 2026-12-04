@@ -116,7 +116,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137) · [MODELS.md L426-L438](https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438)
 
-**Reciprocal Seam** · 3 partial, 28 open of 31.
+**Reciprocal Seam** · 4 partial, 27 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -165,7 +165,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/7
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | Open |
+| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | **Partial**. Observer records · [Three receiving seams identify the circuit that launched a free field pulse](openwave/row_29/pulse-identification.json) |
 | [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Open**. Records on supplied settings · [Three neutral translation settings have zero relative free temporal phase on settled matter](openwave/row_30/FLUX_RELEASE.md). On a prepared Level 202 face, three different spatial translation settings all give zero relative temporal phase advance under ordinary settled repair. A charged preparation gives distinguishable field histories. A remote field signal can arrive at vacant ports. Physical Klein–Gordon dispersion on a freely propagating matter excitation remains open. [flux-release.json](openwave/row_30/flux-release.json) · [flux_release.mjs](openwave/row_30/flux_release.mjs) · [SettledMatter.lean](openwave/row_30/SettledMatter.lean) · [FIELD_TAG_CONTROL.md](openwave/row_30/FIELD_TAG_CONTROL.md) · [README.md](openwave/row_30/README.md) · [orientation-transport.json](openwave/row_30/orientation-transport.json) · [material-routes.json](openwave/row_30/material-routes.json) · [material_routes.py](openwave/row_30/material_routes.py) · [MaterialRoutes.lean](openwave/row_30/MaterialRoutes.lean) · [arrival-reader.json](openwave/row_30/arrival-reader.json) · [results.json](openwave/row_30/reconstruction/results.json) |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | Open |
 

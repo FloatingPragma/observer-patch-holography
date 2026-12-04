@@ -8063,13 +8063,14 @@
    "kind": "observable",
    "name": "Transverse electromagnetic waves (Maxwell)",
    "category": "OpenWave Recovery",
-   "status": "Open",
+   "status": "Partial",
    "what": "Light is a transverse electromagnetic wave obeying Maxwell's equations and travelling at the speed of light.",
-   "why": "A model has to produce a propagating mode with electric and magnetic readouts, two transverse polarizations and one limiting speed.",
+   "why": "Three fixed Reciprocal Seam receivers distinguish 206 signed charge-loop launches from a parked control, while the regular screen supplies only one propagating channel per momentum and its physical limiting speed remains open.",
    "premises": [
     "PR-53"
    ],
    "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean",
     "Lean/Screen/SeamCurrentDirichletGenerator.lean",
     "model/experiments/interval_echo_gauge/temporal_action/ActionBridge.lean",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/Response.lean"
@@ -8077,6 +8078,9 @@
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/WAVE_RECEIVERS.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-observability.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_29/pulse-identification.json",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/README.md",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/results.json",

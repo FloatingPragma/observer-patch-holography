@@ -206,6 +206,12 @@ jobs:
           for experiment in source_chart relaxed_potential colour_channel field_control native_work winding_sectors booking_infima; do
             python -B -O -W error -m "$rows.row_22.$experiment" --verify
           done
+      - name: Reproduce released wave arrivals, receiver reconstruction and distance controls
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_29
+          for experiment in camera_pulse wave_observability wave_ranging pulse_identification; do
+            python -B -O -W error -m "$pkg.$experiment" --verify
+          done
       - name: Replay independent source probes and the finite work reference
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
