@@ -1,39 +1,38 @@
 # Row 4 filing checklist
 
-**Verdict · HOLD, 3 December 2026 (Asia/Bangkok).** The archived sharp histories, simulated sign panel and exact finite release calculation are reproducible. The prospective confirmation, the review of the outcome-deciding quiet return, and the exact outgoing version still require clearance. The candidate proposal has its own PR. [Candidate and dependency](PIN.md) · [Mandatory checklist source](../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#10-mandatory-submission-checklist)
+**HOLD for full credit and filing, 4 December 2026 (Asia/Bangkok).** The retrospective evidence warrants local partial credit. It establishes an exact material singlet result, electric localization, six compact phase comparisons and delayed phase recovery on six separately commissioned catalogue deliveries. The physical identifier, the independent reason for the decisive quiet return and the prospective evidence remain open. [Claim-level review](REVIEW.md) · [Mandatory checklist source](../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#10-mandatory-submission-checklist)
 
-## Audit of this packet
+## Identify the packet
 
-| Check | Disposition | Evidence |
-| --- | --- | --- |
-| The row and the object, A1 and A7 | PASS for the defined draft scope | The nominated object is a two-stock weak singlet and the measured object is its joint read at the original addresses. A one-site load or sign law cannot distinguish the intact pair. [Method](METHOD_NOTE.md) |
-| Prior downgrades, A6, C5, C7 and D6 | OPEN for final review | The exact current calculation has no fitted continuous coupling or chosen layout of disabled seams. The 1 December registration places quiet undo in the live contrast measurement and specifies return to each enrolled home. The same-day revalidation test uses write and unwrite to reread the guard after an earlier repair, suppressing an unauthorized commit while preserving the settled material. These records support a purpose for quiet return separate from pair persistence. The dossier retains earlier knowledge of stability and the controls that change the deciding operation. [Original quiet-return rule](https://github.com/FloatingPragma/observer-patch-holography/blob/df6f9356ac17a335f8bb100c82e6e9683d2ac4f0/model/candidate_laws/reciprocal_seam/SPEC.md#L13-L15) · [Revalidation experiment](https://github.com/FloatingPragma/observer-patch-holography/blob/4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa/model/experiments/joined_seam/SAME_SOURCE_EPOCH.md#L9-L15) · [Full choice ledger](https://github.com/FloatingPragma/observer-patch-holography/blob/e1f3cfc564576d0b68e88a09113cbac6c77a2331/model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/AUDIT.md) |
-| Calibrations and quantities, C1 | PASS for the retrospective claim | The exact persistence and controls use probabilities. Archived sign samples are labelled seeded draws. Native booking depths order services. There is no numerical lifetime, physical distance or binding-energy claim. [Scope line](METHOD_NOTE.md) |
-| Timing, D3 and G1 | OPEN | The Level 202 evidence is retrospective. The proposed task freezes the source, choices, acquisition terms and controls before the prospective confirmation. [Task draft](TASK_DRAFT.md) |
-| Replay, E1 and E2 | PASS for these draft files | The bounded standard-library check verifies both receipt digests and the lower confidence bound by exact powers. The pinned-source material replay and both Lean files have been checked locally. [Offline replay](headline.py) · [Packet hashes](SHA256SUMS) |
-| Off-scope cases, C2, C3, C4 and C6 | N/A for this row | This submission concerns Row 4 alone. Addresses are archive locations. |
-| Exact outgoing version, E4 and F1–F4 | OPEN | The packet is a preparation draft, with no final outgoing diff or release authorization. [Draft text](PR_DRAFT.md) |
-
-The official mark on the pinned Interval Echo experiment remains partial under the decisions on [#745](https://github.com/openwave-labs/openwave/pull/745#pullrequestreview-6005365373), [#749](https://github.com/openwave-labs/openwave/pull/749#pullrequestreview-6060088147) and [#754](https://github.com/openwave-labs/openwave/pull/754). The full checklist follows for completion against the eventual outgoing packet.
-
-## Final checklist
-
-### Identify the submission
-
-| Field | Required entry |
+| Field | Current entry |
 | --- | --- |
-| Requested decisions | Full credit (✅) on one row's complete official criterion, plus any accompanying pin change. |
-| Rows and claims | The literal criterion, the dated upstream mark, the precise claim, the requested mark, the supplied inputs and the open clauses of each row. |
-| Law and evidence | The pin, the proposed immutable pin if any, the reason for the correction, the packet paths and the manifest hashes. |
-| Public source of a row filing | The commit of this repository that carries the sources, the row's directory under `openwave/`, the manifest of the exact publication files, and the commands that reproduce the row from a clean copy of that commit. |
-| Simulator | The public URL, the mode or view, the implementation and the observable it demonstrates for each row. |
-| Outgoing version | Destination, base and head or exact diff hash, path and hash of the pull-request text, and attachment digests. |
-| Participants | Producer, Codex auditor, integrator and owner. |
-| Review record | Date, time zone, audit path and the completed checklist. |
+| Criterion and official mark | “The particle state persists in free evolution.” OpenWave awards ⚠️ to Interval Echo at `09f062f7`. The maintainer decision retained the independence requirement for choices that decide persistence. [Criterion](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L104) · [M10 cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L438) |
+| Audited decisions | Reconcile the two Reciprocal Seam releases and assess the complete criterion for a future one-row award request. Partial scientific scope. Full-credit filing on HOLD. |
+| Candidate and instruments | Historical material pin `97abf81d`, electric re-pin proposal `161baf823`, electric measurements at `58938d213`, comparison at `e9b178549`. The tests use native sharp histories, fresh preparations, and a declared coherent detector. [Pins, manifests and differences](PIN.md) |
+| Public evidence and reproduction | `openwave/4/` carries the prepared cover, historical data and checksum lists. The candidate research directory carries the camera acquisitions, calibrated field and phase checks, individual outcomes and replays. [Packet checksums](SHA256SUMS) · [Electric inputs and outputs](ELECTRIC_SHA256SUMS) · [Replay instructions](README.md#reproduce-both-results) |
+| Simulator and lessons | The Collider row-4 instrument illustrates the joint electric birth readout. The five Python studies reconstruct the free wait and catalogue recovery. The Atlas lessons explain each release. [Collider](https://ldc.floatingpragma.ai/?experiment=row-4) · [Material panel](https://floatingpragma.ai/experiments/reciprocal-seam-row-4.html#singlet-certificate) · [Electric persistence](https://floatingpragma.ai/experiments/reciprocal-seam-row-4.html#electric-persistence) |
+| Review and outgoing version | Codex conducted the component review on 4 December 2026 (Asia/Bangkok). The cover and prospective design are drafts. There is no approved outgoing OpenWave diff, final task ID or owner authorization for filing this result. [Reviewed scope](REVIEW.md) · [Draft cover](PR_DRAFT.md) · [Prospective terms](TASK_DRAFT.md) |
 
-A result pull request covers one row and any required candidate correction. Use one entry per item and per
-affected claim. If a demonstration uses an implementation other
-than the row run, identify both sources and what each establishes.
+## Dispositions on this preparation
+
+All dispositions below belong to the Codex component review of 4 December 2026. A component pass describes the stated retrospective scope. The final outgoing packet requires its own version-bound verdict.
+
+| Items | Grade | Finding and evidence |
+| --- | --- | --- |
+| A1, A5 | PASS at preparation scope | Official terms, the two M10 selection objections, M5's finite-window precedent, the competing pins and earlier limits are recorded. [Review and official sources](REVIEW.md) |
+| A2, A3, A4, A6, A7, C5, C7, D6 | OPEN for the full row | The defined weak pair and calibrated joint readouts persist on their declared constructions. Sharp charge and load can also come from an installed single or a quiet channel with an unread arm record. Independent physical identification and independent selection of the full addressed quiet channel remain open. [Implications and changed-service controls](METHOD_NOTE.md) · [Dated choice evidence](../../model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/README.md#what-selected-local-restoration) |
+| B1–B6, C1 | PASS for the recorded detector claims | The complete sharp panel includes dark and ambiguous receiver outcomes. The intact, reversed and unread-arm controls give distinct joint readings. Withholding a distinguishing register sets all three to ½. Sharp trials, confidence bounds, exact conditional probabilities, physical perturbations and receipt mutations have distinct recorded meanings. [Calibration and falsifiers](REVIEW.md#what-was-reproduced) · [Complete apparatus outcomes](../../model/candidate_laws/reciprocal_seam/openwave/row_04/persistence-apparatus.json) |
+| C2, C3, C4, C6 | N/A | This packet claims only particle stability. The addresses specify enrolled stations. Detector extent is measured in contacts on the stated charts. |
+| D1, D2, D4, D5 | PASS for the recorded detector claims | The charged archive, the separately prepared coherent copies and the material-only archive have explicit source attribution. The manifests bind choices, cohort inputs and complete outcomes. Commanded transfer and return are external interventions. [Pins](PIN.md) · [Method](METHOD_NOTE.md) |
+| D3, G0–G1 | OPEN | The current selections and results are known. Resolve the scientific choices before freezing a new task, registering its gates upstream and acquiring independent confirmation. [Task design](TASK_DRAFT.md) |
+| E1–E3 | PASS for the bounded replays, OPEN for a final submission | The original material law regenerated its full sharp receipt from hash-matching bulk arrays. The packet carries an independently decoded bounded material camera. Electric cameras, six delivery pointers, and both releases’ controls were checked at the deposited revisions. Deliberately altered receipts were rejected. The evidence review names the native code reused by the check. [Actual checks](REVIEW.md#what-was-reproduced) |
+| E4–E6, F1–F4 | OPEN for the outgoing version | The scoped replays use the candidate's own implementation. The component audit passed the OpenWave test suite and both documentation checks. The upstream research base reported a stale generated scorecard under `model evaluate --check`. Recheck the integrated commit and audit every submitted component, dependency, attachment and authorization when a full result exists. [Scope of this review](REVIEW.md) · [Repository checks](../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#e-a-reviewer-can-inspect-and-reproduce-the-submitted-evidence) |
+| G2–G5 | Scoped component evidence | Read-only electric replays, original material counts, Lean material proofs, exact detector controls, manifest checks and two beginner explanations are available. A full-credit prospective receipt and final cell are outstanding. [Method](METHOD_NOTE.md) · [Prepared cover](PR_DRAFT.md) |
+| G6–G9 | OPEN | Review covered current evidence and falsifiers. Clearing the full criterion and the choice objections, confirming the prospective result, reviewing the exact pin and packet, owner filing, and a maintainer decision remain outstanding. [Filing gates](../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates) |
+
+## Final checklist for the exact outgoing version
+
+The mandatory checks below are retained from the current guidelines. Their boxes apply to the eventual full-credit filing.
 
 ### Apply the checklist
 
@@ -242,21 +241,8 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
 
 ### Completion record
 
-Fill one row per item and per affected claim; the first row is a template.
-
-| Item / row / claim | Status | Evidence and observed result | Reviewer and date |
-| --- | --- | --- | --- |
-| A1 / … | OPEN | Required source and comparison pending | Pending |
-
-| Decision | Required record |
+| Decision | Recorded outcome |
 | --- | --- |
-| Mandatory Codex audit | Auditor, scope, pin and evidence hashes if applicable, checks performed, verdicts on each claim or requested change, open findings |
-| Final diff review | Codex auditor, exact diff or commit, hashes of the pull-request text and attachments, review date |
-| Codex row verdict | **SUBMITTABLE** requires the scope "full criterion" and the expected credit "full" for each row, with clause-by-clause evidence in the audit. Otherwise **HOLD** with its blocker. |
-| Codex package verdict | **SUBMITTABLE** or **HOLD** for the exact row diff, cover and any accompanying pin proposal. The row verdict may cover its packet when all these materials are included in the audit. |
-| Owner release (F4) | Pending, or the owner's authorization reference, the exact version and the date |
-| Sending status | **READY TO SEND** when Codex has marked the package **SUBMITTABLE** and F4 records the owner's authorization for that version |
-| Filed row | Public source commit URL, verification of the published files, pull-request URL and filing date |
-
-The maintainers' decision and any official cell award are recorded apart from this pre-submission record, and only
-after the maintainers decide.
+| Codex row verdict | **HOLD.** Expected local credit Partial. The physical identification and independent origin of the phase-preserving quiet operation remain open. |
+| Codex package verdict | **HOLD.** Current and archived results are reproducible at the scopes above. Final pin, prospective result and full-packet G6 audit are outstanding. |
+| Owner release and filing | Pending. The historical Interval Echo mark was recorded in OpenWave #754. A Reciprocal Seam row-4 filing requires a human decision after full-criterion review. |

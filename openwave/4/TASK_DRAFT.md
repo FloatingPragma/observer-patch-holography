@@ -1,6 +1,16 @@
-# Proposed OpenWave task · Row 4
+# Row 4 · Prospective task design
 
-**For prospective registration.** The candidate pin is the one named in the separate Reciprocal Seam re-pin PR. The published Level 202 panel and its outcome are known. This task independently confirms a declared exact law and acquires new terminal readouts on matched replicas of the fixed sharp histories. [Method note](METHOD_NOTE.md) · [Proposed cell](PR_DRAFT.md#proposed-cell) · [Choice ledger and outstanding checks](CHECKLIST.md)
+**Unregistered draft.** The December 1 material panel and the December 3 electric archive are development evidence. Their outcomes and the six electric catalogue selections are already known. Recomputing either panel verifies an existing result. [Audit](REVIEW.md) · [Pins and input ancestry](PIN.md)
+
+### Before confirming the electric release
+
+Define the nominated particle by a readout independent of the persistence test and document which earlier physical or operational requirement fixes the quiet channel. Include the admissible changed service that copies the location into an unread register. If the identity or the deciding design choice remains unresolved, additional samples of the known preparations cannot clear the row.
+
+For a confirmatory task, the owner and reviewer would register the exact electric source, independent acquisition, allowed observer records, field opening, free interval and its clock, calibration and controls before new outcomes are acquired. Freeze a complete readout that includes failed formations, dark readings, and possible loss of phase; specify selection, power and rejection gates in advance. Register the terms and hashes upstream and record the proposed candidate revision. The six known deliveries supply a reproducibility panel and cannot serve as a held-out discovery set. [Filing gates G0–G9](../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
+
+## Archived material design
+
+**For prospective registration.** This historical design concerned the material revision `97abf81d868bea3e3a4753302094804e4798afdd`. The published Level 202 panel and its outcome are known. This task independently confirms a declared exact law and acquires new terminal readouts on matched replicas of the fixed sharp histories. [Method note](METHOD_NOTE.md) · [Proposed cell](PR_DRAFT.md#archived-material-cell) · [Choice ledger and outstanding checks](CHECKLIST.md)
 
 ## Freeze the source and gates
 
