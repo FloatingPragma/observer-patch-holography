@@ -4,7 +4,7 @@ import argparse
 from hashlib import sha256
 from itertools import combinations, product
 import json
-from math import asin, atan2, atanh, ceil, floor, log, pi, sqrt, tau
+from math import asin, atan2, atanh, ceil, floor, hypot, log, pi, sqrt, tau
 from pathlib import Path
 
 import numpy as np
@@ -117,8 +117,15 @@ def evolve(state, bonds, duration):
 
 def candidates(clicks, gap, radius=RADIUS):
     x, y = 2*np.array(clicks)/SHOTS-1
+    coordinate_error = 2*radius
+    # A two-mode clock has unit visibility. These are the minimum and maximum
+    # distances to the origin within the two measured coordinate intervals.
+    nearest = hypot(max(0., abs(x)-coordinate_error), max(0., abs(y)-coordinate_error))
+    farthest = hypot(abs(x)+coordinate_error, abs(y)+coordinate_error)
+    if not nearest <= 1 <= farthest:
+        raise ValueError("Clock quadratures exclude a unit-visibility hand")
     angle = atan2(y, x)
-    error = asin(2*sqrt(2)*radius)
+    error = asin(sqrt(2)*coordinate_error)
     return [(max(0., (angle+k*tau-error)/gap), min(LIMIT, (angle+k*tau+error)/gap))
             for k in range(ceil((-angle-error)/tau), floor((LIMIT*gap-angle+error)/tau)+1)]
 

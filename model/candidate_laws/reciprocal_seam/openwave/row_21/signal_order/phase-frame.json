@@ -331,7 +331,32 @@
         "max_local_projection_difference": 4e-07,
         "max_lorentz_error": 0.4612285,
         "uniform_error_ceiling": 1.9916936,
-        "max_common_slice_error": 1.0665957
+        "max_common_slice_error": 1.0665957,
+        "measured_phase_frame": {
+          "origin_column_at_read": 5.86085521,
+          "origin_elapsed_updates": 9.50266013,
+          "forecast": [
+            0.706674,
+            0.025828,
+            -0.1550847,
+            0.293922,
+            0.5689726,
+            -0.5663753,
+            -0.3371925
+          ],
+          "common_time_forecast": [
+            -0.1536653,
+            0.4134389,
+            -0.2401093,
+            -0.2268063,
+            0.5517322,
+            0.5510357,
+            -0.1259639
+          ],
+          "max_error": 0.4766862,
+          "uniform_error_ceiling": 2.3924404,
+          "max_common_time_error": 1.1376168
+        }
       }
     },
     {
@@ -604,7 +629,32 @@
         "max_local_projection_difference": 3.5e-06,
         "max_lorentz_error": 0.2741299,
         "uniform_error_ceiling": 0.4979234,
-        "max_common_slice_error": 1.0657355
+        "max_common_slice_error": 1.0657355,
+        "measured_phase_frame": {
+          "origin_column_at_read": 11.98199322,
+          "origin_elapsed_updates": 19.15184576,
+          "forecast": [
+            0.6666413,
+            -0.022391,
+            -0.1481582,
+            0.1420172,
+            0.558976,
+            -0.4383172,
+            -0.2564975
+          ],
+          "common_time_forecast": [
+            -0.1539072,
+            0.4987067,
+            -0.2430284,
+            -0.1210721,
+            0.6114475,
+            0.50801,
+            -0.1521578
+          ],
+          "max_error": 0.2348109,
+          "uniform_error_ceiling": 0.5979892,
+          "max_common_time_error": 1.0870233
+        }
       }
     },
     {
@@ -877,7 +927,32 @@
         "max_local_projection_difference": 5.5e-06,
         "max_lorentz_error": 0.0616041,
         "uniform_error_ceiling": 0.1244809,
-        "max_common_slice_error": 0.9433199
+        "max_common_slice_error": 0.9433199,
+        "measured_phase_frame": {
+          "origin_column_at_read": 24.09300786,
+          "origin_elapsed_updates": 38.37598914,
+          "forecast": [
+            0.6433693,
+            -0.0359378,
+            -0.1534766,
+            0.112079,
+            0.5572926,
+            -0.4043215,
+            -0.2373817
+          ],
+          "common_time_forecast": [
+            -0.154969,
+            0.5178638,
+            -0.2432261,
+            -0.0936882,
+            0.6237575,
+            0.4936175,
+            -0.1594222
+          ],
+          "max_error": 0.0509154,
+          "uniform_error_ceiling": 0.1494875,
+          "max_common_time_error": 0.9488544
+        }
       }
     },
     {
@@ -1150,7 +1225,32 @@
         "max_local_projection_difference": 2.23e-05,
         "max_lorentz_error": 0.0160541,
         "uniform_error_ceiling": 0.0311203,
-        "max_common_slice_error": 0.8975403
+        "max_common_slice_error": 0.8975403,
+        "measured_phase_frame": {
+          "origin_column_at_read": 48.25038092,
+          "origin_elapsed_updates": 76.78800291,
+          "forecast": [
+            0.6367428,
+            -0.0393523,
+            -0.1551496,
+            0.1053239,
+            0.5567902,
+            -0.3957579,
+            -0.2326973
+          ],
+          "common_time_forecast": [
+            -0.1553024,
+            0.5225072,
+            -0.2432543,
+            -0.0868065,
+            0.6266546,
+            0.4898004,
+            -0.1612718
+          ],
+          "max_error": 0.0133787,
+          "uniform_error_ceiling": 0.0373713,
+          "max_common_time_error": 0.8989371
+        }
       }
     }
   ]

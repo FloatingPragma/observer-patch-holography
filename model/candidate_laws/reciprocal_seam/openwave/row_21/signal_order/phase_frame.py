@@ -192,8 +192,8 @@ def held_probes(size, matrix):
     return results
 
 
-def held_waveform(size):
-    """Compare two held harmonics on seven receiving lines using one fixed boost."""
+def held_waveform(size, measured_frame):
+    """Compare held signals in the limiting boost and the calibrated finite frame."""
     a = tau/size
     r = read_train(size, 9, 0).winding[0]
     l = -read_train(size, -1, 0).winding[0]
@@ -204,6 +204,14 @@ def held_waveform(size):
     t = size//4
     moving_x = gamma*x - shear*C*t
     moving_t = gamma*t - shear*x/C
+    phase_s, phase_x = measured_frame @ [np.full(x.shape, C*t), x]
+    phase_t = phase_s/C
+    # The common-time control runs at the actual finite clock's rate along x'=0.
+    origin_x = -measured_frame[1, 0]*C*t/measured_frame[1, 1]
+    origin_t = measured_frame[0, 0]*t + measured_frame[0, 1]*origin_x/C
+    phase_forecast = np.zeros(len(x))
+    phase_common = np.zeros(len(x))
+    coordinate_error = 0.
     max_error = 0.
     for n, weight, phase in ((2, 2/3, .31), (3, 1/3, .91)):
         right, left, reference = (read_train(size, n*i, 0) for i in (r, -l, s))
@@ -213,6 +221,10 @@ def held_waveform(size):
         spatial = weight*np.cos(a*rest*moving_x)
         boosted += spatial*np.cos(rest_rate*moving_t-phase)
         shared_time += spatial*np.cos(rest_rate*t/gamma-phase)
+        phase_spatial = weight*np.cos(a*rest*phase_x)
+        phase_forecast += phase_spatial*np.cos(rest_rate*phase_t-phase)
+        phase_common += phase_spatial*np.cos(rest_rate*origin_t-phase)
+        coordinate_error += weight*max(a*rest*abs(phase_x-moving_x) + rest_rate*abs(phase_t-moving_t))
         if a*n*max(r, l, s) >= tau/2:
             raise ValueError("A held axial wave exceeds the positive frequency zone")
         # A phasor changes by at most its phase error. The two target arms
@@ -221,13 +233,24 @@ def held_waveform(size):
                                   max(abs(moving_t))*(a*rest)**3)
     if max(abs(boosted-observed)) > max_error+2e-8:
         raise ValueError("Held waveform exceeds the finite propagation error bound")
+    phase_error = max(abs(phase_forecast-observed))
+    if phase_error > max_error+coordinate_error+2e-8:
+        raise ValueError("Held waveform exceeds the calibrated chart error bound")
     return {"update": t, "receiver_columns": x.tolist(), "measured": observed.round(7).tolist(),
             "lorentz_forecast": boosted.round(7).tolist(), "common_slice_forecast": shared_time.round(7).tolist(),
             "two_sample_local_readings": local.round(7).tolist(),
             "max_local_projection_difference": round(float(max(abs(local-observed))), 7),
             "max_lorentz_error": round(float(max(abs(boosted-observed))), 7),
             "uniform_error_ceiling": ceil(max_error*1e7)/1e7,
-            "max_common_slice_error": round(float(max(abs(shared_time-observed))), 7)}
+            "max_common_slice_error": round(float(max(abs(shared_time-observed))), 7),
+            "measured_phase_frame": {
+                "origin_column_at_read": round(float(origin_x), 8),
+                "origin_elapsed_updates": round(float(origin_t), 8),
+                "forecast": phase_forecast.round(7).tolist(),
+                "common_time_forecast": phase_common.round(7).tolist(),
+                "max_error": round(float(phase_error), 7),
+                "uniform_error_ceiling": ceil((max_error+coordinate_error)*1e7)/1e7,
+                "max_common_time_error": round(float(max(abs(phase_common-observed))), 7)}}
 
 
 def sharp_front():
@@ -260,7 +283,7 @@ def result():
                        "composition_error": round(float(np.linalg.norm(three_halves @ two-three, 2)), 8),
                        "inverse_error": round(float(np.linalg.norm(reverse @ three-np.eye(2), 2)), 8),
                        "held_probes_in_three_to_one_frame": held_probes(size, three),
-                       "held_waveform": held_waveform(size)})
+                       "held_waveform": held_waveform(size, three)})
     return {"field_step": str(STEP), "source_manifest_sha256": digest, "calibration_rim": rim,
             "integer_circulation_scale": "max(2^24, 2*N^2)",
             "sharp_circuit_front": sharp_front(), "panels": panels}

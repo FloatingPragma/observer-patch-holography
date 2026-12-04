@@ -10,6 +10,10 @@ from pathlib import Path
 from struct import iter_unpack, unpack
 from urllib.request import Request, urlopen
 
+from tools.strict_json import load
+from ....experiments.causal_order.versioned_repair import distances
+from ...receipts import matches
+
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "chart.json"
@@ -136,7 +140,7 @@ def acquire(cut, register, archive=None):
 
 
 def reacquire(archive=None):
-    register = json.loads(REGISTER.read_bytes())
+    register = load(REGISTER)
     small, large = (acquire(cut, register, archive) for cut in CUTS)
     if small[0] != large[0] or small[2] != large[2]:
         raise ValueError("The intersecting observer records differ on the two cuts")
@@ -151,16 +155,18 @@ def reacquire(archive=None):
 
 def load_chart(record=None):
     if record is None:
-        record = json.loads(OUT.read_bytes())
-    registered = json.loads(REGISTER.read_bytes())
+        record = load(OUT)
+    registered = load(REGISTER)
     if (record["release"] != registered["release"] or record["manifest_sha256"] != registered["manifest_sha256"]
-            or record["centre"] != CENTRE or record["physical_radius"] != RADIUS
+            or type(record["centre"]) is not int or record["centre"] != CENTRE
+            or type(record["physical_radius"]) is not int or record["physical_radius"] != RADIUS
             or record["row_columns"] != ROW_COLUMNS):
         raise ValueError("Chart identity differs from the registered Level 202 comparison")
     rows = {}
     for address, small, large, peers, reverse, ports, electric_hex, native_hex in record["owners"]:
         raw = bytes.fromhex(native_hex)
-        if (len(raw) != 48 or raw[47] != 1 or len(peers) != 3 or len(set(peers)) != 3 or len(reverse) != 3
+        if (any(type(i) is not int for i in (address, small, large, *peers, *reverse, *ports))
+                or len(raw) != 48 or raw[47] != 1 or len(peers) != 3 or len(set(peers)) != 3 or len(reverse) != 3
                 or len(ports) != 3 or len(set(ports)) != 3 or address in rows or min(small, large) < 0):
             raise ValueError("Malformed native chart row")
         ranks = [rank or None for rank in unpack("<3H", raw[8:14])]
@@ -193,12 +199,13 @@ def load_chart(record=None):
 
 def first_receipts(record=None):
     if record is None:
-        record = json.loads(OUT.read_bytes())
-    registered = json.loads(REGISTER.read_bytes())
+        record = load(OUT)
+    registered = load(REGISTER)
     words = bytes.fromhex(record["first_receipt_bytes_hex"])
     offsets = record["version_offsets"]
     if (sha256(words).hexdigest() != registered["first_receipt_prefix_sha256"] or
-            len(offsets) != RADIUS+2 or offsets != sorted(offsets) or offsets[0] != 0
+            len(offsets) != RADIUS+2 or any(type(i) is not int for i in offsets)
+            or offsets != sorted(offsets) or offsets[0] != 0
             or len(words) != 9 * offsets[-1]):
         raise ValueError("Malformed central receipt prefix")
     result = {}
@@ -207,12 +214,26 @@ def first_receipts(record=None):
             if address in result:
                 raise ValueError("Duplicate central first receipt")
             result[address] = (version, *divmod(kind, 4))
+
+    # The prefix digest authenticates the packed words; version boundaries live
+    # in a different archive member. Reconstruct the entire first-receipt tuple.
+    rows = load_chart(record)
+    graph = {a: [(s, peer) for s, peer in enumerate(row["neighbors"])
+                 if peer in rows and row["ranks"][s] is not None] for a, row in rows.items()}
+    expected = {CENTRE: (0, 3, bytes.fromhex(rows[CENTRE]["native_hex"])[0])}
+    for slot, peer in graph[CENTRE]:
+        for origin, hops in distances(graph, peer).items():
+            if hops < RADIUS:
+                arrival = (hops + 1, slot, bytes.fromhex(rows[origin]["native_hex"])[0])
+                expected[origin] = min(arrival, expected.get(origin, arrival))
+    if result != expected:
+        raise ValueError("Central receipt versions, ingress slots or loads differ from the enrolled chart")
     return result
 
 
 def verify_archive(archive=None):
-    record = json.loads(OUT.read_bytes())
-    if reacquire(archive) != record:
+    record = reacquire(archive)
+    if not matches(OUT, record):
         raise ValueError("Archive chart differs from the deposit")
     return record
 
@@ -223,6 +244,6 @@ if __name__ == "__main__":
     inputs.add_argument("--reacquire", action="store_true", help="check the deposit against both public cuts")
     inputs.add_argument("--archive", type=Path, help="check both cuts from a local observations directory")
     args = cli.parse_args()
-    record = verify_archive(args.archive) if args.reacquire or args.archive else json.loads(OUT.read_bytes())
+    record = verify_archive(args.archive) if args.reacquire or args.archive else load(OUT)
     rows = load_chart(record)
     print(f"Verified {len(rows)} physical owners and {len(first_receipts(record))} central first receipts.")

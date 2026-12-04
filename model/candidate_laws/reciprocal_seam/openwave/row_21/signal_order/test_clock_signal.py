@@ -3,6 +3,7 @@ from math import cos, pi, sin, sqrt
 from cmath import exp
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order import clock_signal as clock
 
@@ -46,6 +47,27 @@ def test_independent_spectral_clock_and_echo_intervals():
     assert low <= (pi/3+2*pi*sqrt(24))*1e6 <= high
     assert high < j["stayed_at_home"]["elapsed_micro"][0]
     assert low > j["at_reunion"]["elapsed_micro"][1]
+
+
+def test_zero_or_incompatible_visibility_cannot_date_a_clock():
+    gap = 1.5
+    half = clock.SHOTS//2
+    for clicks in ([half, half], [3*half//2, half], [clock.SHOTS, clock.SHOTS]):
+        with pytest.raises(ValueError, match="unit-visibility"):
+            clock.candidates(clicks, gap)
+    # The confidence disk for this shortened hand reaches the unit circle.
+    # Its actual X and Y confidence intervals jointly exclude every unit phase.
+    x = 1 - 2.4*clock.RADIUS
+    with pytest.raises(ValueError, match="unit-visibility"):
+        clock.candidates([round((1+x)*half), half], gap)
+    # An off-circle sample can still be compatible with the true hand. Check
+    # the angular enclosure on both sides of each axis and on the read-domain ends.
+    for elapsed in (0., .001, 1., 2., 3., 4., 15., clock.LIMIT):
+        direction = np.array([cos(gap*elapsed), sin(gap*elapsed)])
+        for perturbation in ((.9, .9), (-.9, .9), (.9, -.9), (-.9, -.9)):
+            probabilities = np.clip((1+direction)/2 + clock.RADIUS*np.array(perturbation), 0, 1)
+            clicks = np.rint(clock.SHOTS*probabilities).astype(int)
+            assert any(a <= elapsed <= b for a, b in clock.candidates(clicks, gap))
 
 
 def test_joint_two_stock_clock_reading_is_a_common_reunion_event():

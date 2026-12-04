@@ -1,6 +1,6 @@
 # A moving clock and ruler read from two free waves
 
-Seven station lines compare two held harmonics on the regular Reciprocal Seam screen. At period 512 the largest normalized amplitude error is 0.01606 for the Lorentz time assignment and 0.89754 for common slicing. The finite-screen error bound for the Lorentz comparison is 0.03113. The two assignments grant the same moving spatial coordinate and agree on the moving origin's clock. They give different readings away from that origin. The measured clocks here are field phases. The separate [reunion experiment](CLOCK_SIGNAL.md) transports a material clock. [Released field and held records](phase-frame.json)
+Seven station lines compare two held harmonics on the regular Reciprocal Seam screen. At period 512 the measured phase clock and ruler predict the waveform to within 0.01338 on a unit-amplitude scale. A common time assignment matched to that same clock at its moving origin misses by 0.89894. The limiting Lorentz boost gives an error of 0.01606, within the finite-screen bound of 0.03113. Its own origin-matched common time gives an error of 0.89754. The measured clocks here are field phases. The separate [reunion experiment](CLOCK_SIGNAL.md) transports a material clock. [Released field and held records](phase-frame.json)
 
 ## Signal and instrument
 
@@ -39,9 +39,11 @@ There is also a planar invariant action for this signal. For the magnetic amplit
 
 ## Held signals
 
-Two rest harmonics with winding $2b,3b$ specify a waveform with weights $2/3,1/3$ and initial phases 0.31 and 0.91 radians. Read their rest frequencies. Use the measured fundamental windings to predict the released $2r,-2l$ and $3r,-3l$ waveform at seven shared station lines. For each harmonic, the stationary forecast is $\cos(k_b x')\cos(\theta_b t'-\phi)$ with its own rest winding and frequency. The alternate time $t/\gamma$ uses the same $x'$ as the boost. The held moving harmonics supply only the comparison outcomes.
+Two rest harmonics with winding $2b,3b$ specify a waveform with weights $2/3,1/3$ and initial phases 0.31 and 0.91 radians. Read their rest frequencies. Use the measured fundamental windings to predict the released $2r,-2l$ and $3r,-3l$ waveform at seven shared station lines. For each harmonic, the stationary forecast is $\cos(k_b x')\cos(\theta_b t'-\phi)$ with its own rest winding and frequency. The held moving harmonics supply only the comparison outcomes.
 
-For each harmonic put $k_R=anr$, $k_L=anl$, $k_b=anb$, with $n=2,3$. Since the change in a unit phasor is bounded by the phase error, its Lorentz waveform error is at most $c[t(k_R^3+k_L^3)/2+|t'|k_b^3]/24$. The receipt sums these bounds with the declared weights at the actual stations.
+The finite chart uses $M_N$ from the fundamental phase readings. Write $(ct'_N,x'_N)=M_N(ct,x)$ and $x_0(t)=-ct M_{10}/M_{11}$, the laboratory position where the two trains have $x'_N=0$. Its common-time control uses the same $x'_N$ at every station and assigns $t'_N(t,x_0(t))$ throughout the screen. Thus both predictions agree along the measured moving origin for every laboratory time. In the separate limiting boost $L$ the origin moves at $c\sigma/\gamma$ and its clock reads $t/\gamma$. The common-time control for $L$ uses this rate with the spatial coordinate of $L$. Finite dispersion shifts the two origins.
+
+For each harmonic put $k_R=anr$, $k_L=anl$, $k_b=anb$, with $n=2,3$. Since the change in a unit phasor is bounded by the phase error, its limiting-boost waveform error is at most $c[t(k_R^3+k_L^3)/2+|t'|k_b^3]/24$. To bound the finite-chart forecast add $k_b|x'_N-x'|+\theta_b|t'_N-t'|$ for that harmonic. This follows from the unit Lipschitz bound on cosine in each argument of the waveform. The receipt sums the bounds with the declared weights and covers every sampled station.
 
 | Period | Maximum waveform error, Lorentz | Bound | Maximum waveform error, common slicing |
 | ---: | ---: | ---: | ---: |
@@ -49,6 +51,13 @@ For each harmonic put $k_R=anr$, $k_L=anl$, $k_b=anb$, with $n=2,3$. Since the c
 | 128 | 0.27413 | 0.49793 | 1.06574 |
 | 256 | 0.06161 | 0.12449 | 0.94332 |
 | 512 | 0.01606 | 0.03113 | 0.89754 |
+
+| Period | Maximum waveform error, measured phase chart | Bound | Maximum waveform error, common time at the measured origin |
+| ---: | ---: | ---: | ---: |
+| 64 | 0.47669 | 2.39245 | 1.13762 |
+| 128 | 0.23481 | 0.59799 | 1.08702 |
+| 256 | 0.05092 | 0.14949 | 0.94885 |
+| 512 | 0.01338 | 0.03738 | 0.89894 |
 
 Four additional waves have signed winding pairs $(2,1),(-2,-1),(1,2),(3,-1)$. Each wave supplies its own temporal frequency and both spatial readings. Expressing its phase covector in the calibrated chart tests the oblique Doppler shift and the null relation. At period 512 the forward and reverse frequencies expressed in the measured chart are 0.887736 and 4.886584 in units of $ca$, against forecasts 0.886751 and 4.886751. Across all four waves the largest fractional squared null residual is 0.004606. At period 64 the oblique $(3,-1)$ reading gives 0.25544. Independent ruler preparations with rapidities $\log 2$ and $\log(3/2)$ compose to the $\log 3$ matrix within 0.000379 at period 512. The covector conversion uses the field calibration. It supplies no independent material frequency reading in the moving frame. The stations establish an optical family of boosts and quantify its finite failure. The rank-43 terminal records did not measure these optical phases.
 

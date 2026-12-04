@@ -1,6 +1,7 @@
 """Independent checks of the physical aperture, bilateral votes and the observer journal."""
 
 from collections import Counter
+from hashlib import sha256
 import json
 
 import pytest
@@ -81,3 +82,47 @@ def test_archive_rejects_lost_appointment_and_changed_journal_word():
     deposit["first_receipt_bytes_hex"] = prefix.hex()
     with pytest.raises(ValueError, match="receipt prefix"):
         chart.first_receipts(deposit)
+
+
+def test_offline_receipts_bind_version_slots_and_material_loads(tmp_path, monkeypatch):
+    deposit = json.loads(chart.OUT.read_bytes())
+    deposit["version_offsets"][3] += 1
+    with pytest.raises(ValueError, match="versions, ingress slots or loads"):
+        chart.first_receipts(deposit)
+    deposit["version_offsets"][3] -= 1
+
+    entry = next(row for row in deposit["owners"] if row[0] == chart.CENTRE)
+    native = bytes.fromhex(entry[-1])
+    entry[-1] = (bytes([(native[0]+1) % 3]) + native[1:]).hex()
+    with pytest.raises(ValueError, match="versions, ingress slots or loads"):
+        chart.first_receipts(deposit)
+    entry[-1] = native.hex()
+
+    # Give a first-neighbour receipt the wrong ingress and a matching digest.
+    # The independent graph comparison still rejects it.
+    words = bytearray.fromhex(deposit["first_receipt_bytes_hex"])
+    words[17] ^= 4
+    deposit["first_receipt_bytes_hex"] = words.hex()
+    registered = json.loads(chart.REGISTER.read_bytes())
+    registered["first_receipt_prefix_sha256"] = sha256(words).hexdigest()
+    path = tmp_path / "causal-reading.json"
+    path.write_text(json.dumps(registered))
+    monkeypatch.setattr(chart, "REGISTER", path)
+    with pytest.raises(ValueError, match="versions, ingress slots or loads"):
+        chart.first_receipts(deposit)
+
+
+def test_archive_comparison_rejects_retyped_values_and_duplicate_keys(tmp_path, monkeypatch):
+    original = json.loads(chart.OUT.read_bytes())
+    path = tmp_path / "chart.json"
+    monkeypatch.setattr(chart, "OUT", path)
+    monkeypatch.setattr(chart, "reacquire", lambda archive: original)
+
+    data = json.loads(json.dumps(original))
+    data["version_offsets"][0] = False
+    path.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="differs from the deposit"):
+        chart.verify_archive()
+    path.write_text('{"centre":0,' + json.dumps(original)[1:])
+    with pytest.raises(ValueError, match="duplicate JSON key"):
+        chart.verify_archive()

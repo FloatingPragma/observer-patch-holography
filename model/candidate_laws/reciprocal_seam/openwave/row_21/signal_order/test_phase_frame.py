@@ -45,6 +45,46 @@ def test_launch_resolution_survives_fine_refinement():
     assert frame.read_winding(cosine+1j*sine) == 1
 
 
+def test_finite_common_clock_matches_the_measured_optical_origin():
+    record = frame.result()
+    for panel in record["panels"]:
+        n = panel["period"]
+        wave = panel["held_waveform"]
+        finite = wave["measured_phase_frame"]
+        x = np.array(wave["receiver_columns"])
+        t = wave["update"]
+        a = 2*np.pi/n
+
+        def frequency(winding):
+            return 2*np.arcsin(float(STEP)*np.sqrt(2)*np.sin(a*winding/2))
+
+        # Solve the two detected train phases directly, without using the
+        # coordinate matrix or assigning the limiting origin speed to the clock.
+        wr, wl, w0 = (frequency(k) for k in (9, 1, 3))
+        origin = (wr-wl)*t/(10*a)
+        ruler = (10*a*x-(wr-wl)*t)/(6*a)
+        moving_time = ((wr+wl)*t-8*a*x)/(2*w0)
+        origin_time = ((wr+wl)*t-8*a*origin)/(2*w0)
+        assert abs(origin-finite["origin_column_at_read"]) < 1e-7
+        assert abs(origin_time-finite["origin_elapsed_updates"]) < 1e-7
+        assert abs(origin_time-0.6*t) > .005
+
+        def predict(clock):
+            return sum(weight*np.cos(a*k*ruler)*np.cos(frequency(k)*clock-phase)
+                       for k, weight, phase in ((6, 2/3, .31), (9, 1/3, .91)))
+
+        np.testing.assert_allclose(finite["forecast"], predict(moving_time), atol=6e-8, rtol=0)
+        np.testing.assert_allclose(finite["common_time_forecast"], predict(origin_time), atol=6e-8, rtol=0)
+        for expected, error_key in ((predict(moving_time), "max_error"),
+                                    (predict(origin_time), "max_common_time_error")):
+            error = max(abs(expected-wave["measured"]))
+            assert abs(error-finite[error_key]) < 2e-7
+        assert finite["max_error"] <= finite["uniform_error_ceiling"]
+        if n == 512:
+            assert finite["max_error"] < .014 < finite["uniform_error_ceiling"] < .038
+            assert finite["max_common_time_error"] > .898
+
+
 def test_held_comparisons_and_boost_composition():
     record = frame.result()
     assert matches(frame.OUT, record)

@@ -7,11 +7,13 @@ import json
 from pathlib import Path
 
 from sympy import Matrix
+from tools.strict_json import load
 
 from model.experiments.joined_seam.replay import DOUBLE, LOADS, VACANT, WEAK_DOWN, WEAK_UP
 from ... import receipts
-from ....electric import CHARGE_THIRDS, ElectricField, repair_terms
+from ....electric import CHARGE_THIRDS, ElectricField, repair_terms, swap_term
 from ....electric_archive import decode
+from ...row_29.finite_pulse import charge_reference
 from . import chart
 
 
@@ -139,6 +141,66 @@ def enrolled_faces(rows):
     return len(faces), active
 
 
+def booked_circuit(rows, faces, stations, expected_curl, expected_reads):
+    """Return one charged stock on enrolled gateways, then open the four measured faces."""
+    route = (1597150788, 1597150832, 1597150808, 1597151140, 1597151160,
+             1597151163, 1597151161, 1597151114, 1597151115, 1597151112)
+    home = route[0]
+    ports = {a: [(s, b) for s, b in enumerate(row["neighbors"])
+                 if b in rows and row["ranks"][s] is not None] for a, row in rows.items()}
+    edges = sorted({tuple(sorted((a, b))) for a, links in ports.items() for _, b in links})
+    references, initial = charge_reference(ports, home, (*route, DONOR))
+    stocks = dict.fromkeys(rows, VACANT)
+    stocks[home] = WEAK_DOWN
+    stocks.update(dict.fromkeys(references, 1))  # three colour references of one third each
+    parked = stocks.copy()
+    launched = ElectricField(edges, initial, faces=faces)
+    blank = ElectricField(edges, initial, faces=faces)
+
+    def check_gauss(field, labels):
+        charges = {owner: CHARGE_THIRDS[s] for owner, s in labels.items() if CHARGE_THIRDS[s]}
+        if {owner: q for owner, q in field.divergence().items() if q} != charges:
+            raise ValueError("Booked circuit flux disagrees with its occupied ports")
+
+    check_gauss(blank, parked)
+    ranks = []
+    for a, b in cycle_edges(route):
+        slot = rows[a]["neighbors"].index(b)
+        back = rows[a]["reverse"][slot]
+        rank = rows[a]["ranks"][slot]
+        if (rank is None or rows[b]["neighbors"][back] != a or rows[b]["ranks"][back] != rank
+                or (stocks[a], stocks[b]) != (WEAK_DOWN, VACANT)):
+            raise ValueError("The charged circuit requires a bilateral booking into a vacancy")
+        term = swap_term(stocks[a], stocks[b], launched.read(a,b))
+        launched.apply_term(a, b, term)
+        stocks[a], stocks[b] = term.left, term.right
+        ranks.append(rank)
+        check_gauss(launched, stocks)
+    if stocks != parked or stocks[RECEIVER] != VACANT:
+        raise ValueError("The circuit failed to return the carrier or to empty the source receiver")
+
+    changes = {edge: launched.read(*edge)-blank.read(*edge) for edge in edges}
+    curl = [sum(launched.read(a,b)-blank.read(a,b) for a,b in cycle_edges(f)) for f in faces]
+    if curl != expected_curl or changes[tuple(sorted((DONOR, RECEIVER)))] != 0:
+        raise ValueError("The parked circuit failed to match the four archived curls independently of rank 43")
+    readings = []
+    for _ in expected_reads:
+        before = [launched.read(*s)-blank.read(*s) for s in stations]
+        for field in (launched, blank):
+            field.step(STEP)
+            check_gauss(field, parked)
+        readings.append([str((launched.read(*s)-blank.read(*s)-old)/STEP)
+                         for s, old in zip(stations, before, strict=True)])
+    if readings != expected_reads:
+        raise ValueError("A receiving seam distinguishes the circuit from the archived field source")
+    return {"preparation_seams": len(edges), "charge_circuit_owners": list(route),
+            "bilateral_service_ranks_in_booked_order": ranks, "parked_reference_owners": references,
+            "source_receiver_load_after_return": LOADS[stocks[RECEIVER]],
+            "changed_seams_after_return": sum(value != 0 for value in changes.values()),
+            "rank_43_flux_change_after_return": int(changes[tuple(sorted((DONOR, RECEIVER)))]),
+            "face_curl_thirds_after_return": list(map(int, curl)), "magnetic_readings_after_updates": readings}
+
+
 def differential_field(rows, measured_flux):
     # All three arms are differences at a common exposure. Background absolute
     # electric fields can be added by linearity; the sharp archive measured changes.
@@ -162,6 +224,13 @@ def differential_field(rows, measured_flux):
     impulse = Matrix(primary)
     coeff = (boundary.T * boundary).inv() * boundary.T * impulse
     transverse = boundary * coeff
+    owners = sorted({owner for edge in edges for owner in edge})
+    divergence = Matrix([[int(owner == a)-int(owner == b) for a, b in edges] for owner in owners])
+    cycle_dimension = len(edges) - divergence.rank()
+    if not (divergence * boundary).is_zero_matrix or boundary.rank() != cycle_dimension:
+        raise ValueError("The enrolled faces do not span every divergence-free field on the aperture")
+    # These are supplied initial data. Integer charge kicks and h=1/3 curl steps
+    # from blank links only generate fractions whose denominators are powers of three.
     counter = Counter(tuple(sorted(e)) for f in faces for e in cycle_edges(f))
     stations = [min(e for e in cycle_edges(f) if counter[tuple(sorted(e))] == 1) for f in faces]
     signal = ElectricField(edges, faces=faces)
@@ -171,6 +240,14 @@ def differential_field(rows, measured_flux):
     if [signal.read(*e) for e in edges] != primary:
         raise ValueError("The single birth fails to reproduce the complete active-face primary record")
     pulse = ElectricField(edges, dict(zip(edges, map(Fraction, transverse), strict=True)), faces=faces)
+    witness = stations[0]
+    required_flux = pulse.read(*witness)
+    if required_flux.denominator % 2:
+        raise ValueError("The first receiving seam no longer witnesses an even flux denominator")
+    control_preparation = {
+        "cycle_dimension": cycle_dimension, "independent_face_boundaries": len(faces),
+        "receiving_seam": list(witness), "required_outward_flux_thirds": str(required_flux),
+    }
     quiet = ElectricField(edges, faces=faces)
     expected_charge = {DONOR: measured_flux, RECEIVER: -measured_flux}
     reads = []
@@ -189,6 +266,8 @@ def differential_field(rows, measured_flux):
     return {"complete_physical_faces": total, "enrolled_faces": [list(f) for f in faces],
             "strict_services_on_active_faces": strict, "archived_face_curl_thirds": list(map(int, boundary.T*impulse)),
             "seam_count": len(edges), "receiving_oriented_seams": [list(e) for e in stations],
+            "booked_circuit_control": booked_circuit(rows, faces, stations, list(boundary.T*impulse), reads),
+            "rational_initial_field_control": control_preparation,
             "vacant_circulation_preparation": list(map(str, coeff)), "field_step": str(STEP),
             "magnetic_readings_after_updates": reads,
             "first_nonzero_field_update": [next((n for n, val in enumerate(col, 1) if Fraction(val)), None)
@@ -196,10 +275,11 @@ def differential_field(rows, measured_flux):
 
 
 def result():
-    rows = chart.load_chart()
+    source = load(chart.OUT)
+    rows = chart.load_chart(source)
     schedule = incident_schedule(rows)
     birth = contact(rows, schedule)
-    return {"manifest_sha256": json.loads(chart.OUT.read_bytes())["manifest_sha256"],
+    return {"manifest_sha256": source["manifest_sha256"],
             "service_columns": ["rank", "owner", "peer", "owner_load", "peer_load", "strict", "outward_flux_thirds"],
             "incident_services": schedule, "birth": birth,
             "field": differential_field(rows, birth["archived_donor_outward_flux_thirds"])}

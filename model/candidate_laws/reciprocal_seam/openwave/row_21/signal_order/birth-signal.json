@@ -262,6 +262,94 @@
         1597151115
       ]
     ],
+    "booked_circuit_control": {
+      "preparation_seams": 70,
+      "charge_circuit_owners": [
+        1597150788,
+        1597150832,
+        1597150808,
+        1597151140,
+        1597151160,
+        1597151163,
+        1597151161,
+        1597151114,
+        1597151115,
+        1597151112
+      ],
+      "bilateral_service_ranks_in_booked_order": [
+        8,
+        6,
+        37,
+        34,
+        35,
+        40,
+        41,
+        5,
+        4,
+        42
+      ],
+      "parked_reference_owners": [
+        1597150791,
+        1597150789,
+        1597150834
+      ],
+      "source_receiver_load_after_return": 0,
+      "changed_seams_after_return": 10,
+      "rank_43_flux_change_after_return": 0,
+      "face_curl_thirds_after_return": [
+        0,
+        0,
+        0,
+        -3
+      ],
+      "magnetic_readings_after_updates": [
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1/9",
+          "0",
+          "4/3"
+        ],
+        [
+          "1/81",
+          "8/27",
+          "0",
+          "64/81"
+        ],
+        [
+          "4/81",
+          "272/729",
+          "0",
+          "-20/81"
+        ],
+        [
+          "623/6561",
+          "392/2187",
+          "0",
+          "-7072/6561"
+        ],
+        [
+          "1912/19683",
+          "-14369/59049",
+          "0",
+          "-23036/19683"
+        ]
+      ]
+    },
+    "rational_initial_field_control": {
+      "cycle_dimension": 4,
+      "independent_face_boundaries": 4,
+      "receiving_seam": [
+        1597150784,
+        1597150787
+      ],
+      "required_outward_flux_thirds": "-1/68"
+    },
     "vacant_circulation_preparation": [
       "-1/68",
       "-3/34",

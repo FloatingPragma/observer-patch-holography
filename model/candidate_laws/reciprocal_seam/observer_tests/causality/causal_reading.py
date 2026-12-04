@@ -6,6 +6,7 @@ from itertools import combinations
 import json
 from pathlib import Path
 
+from tools.strict_json import load
 from ...openwave.row_21.signal_order import chart, journal
 
 HERE = Path(__file__).resolve().parent
@@ -120,7 +121,7 @@ def compare_placement(placement, productive, consultations, ancestors):
 def run(archive=None):
     raw = PLACEMENT.read_bytes()
     placement = json.loads(raw)
-    record = (json.loads(chart.OUT.read_bytes()) if archive is None else chart.verify_archive(archive))
+    record = load(chart.OUT) if archive is None else chart.verify_archive(archive)
     return {
         "release": record["release"],
         "manifest_sha256": record["manifest_sha256"],
