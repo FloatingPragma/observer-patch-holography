@@ -7,11 +7,10 @@ from pathlib import Path
 import mpmath as mp
 
 from ...receipts import matches
-from .drift_control import C_CM_S, FIT_B, JULIAN_YEAR, MPC_KM, OM
+from .drift_control import C_CM_S, FIT_B, JULIAN_YEAR, LEVEL202_H0, MPC_KM, OM
 
 
 OUT = Path(__file__).with_name("repeat-epoch.json")
-H0 = "66.79120221169119"  # the fixed Level 202 + external matter branch in drift_control
 
 
 def received(scale_time, spectral_s, exponent, matter, effective=False):
@@ -48,7 +47,7 @@ def report():
     with mp.workdps(40):
         exponent = mp.mpf(str(FIT_B))
         matter = mp.mpf(str(OM))
-        ten_years = mp.mpf(H0)*10*JULIAN_YEAR/mp.mpf(str(MPC_KM))
+        ten_years = mp.mpf(str(LEVEL202_H0))*10*JULIAN_YEAR/mp.mpf(str(MPC_KM))
         panels = []
         for s in map(mp.mpf, ("0.295", "0.934", "1", "2.33", "4")):
             z = (1+s)**exponent - 1
@@ -67,7 +66,7 @@ def report():
                            "ten_year_velocity_difference_cm_s": float(mp.nstr(measured, 8)),
                            "second_order_forecast_cm_s": float(mp.nstr(predicted, 8))})
         clock_rate = (1/exponent - 1)*ten_years
-        return {"origin_scale_factor": 1, "proper_time_unit_H0_km_s_Mpc": H0,
+        return {"origin_scale_factor": 1, "proper_time_unit_H0_km_s_Mpc": str(LEVEL202_H0),
                 "external_matter_fraction": OM, "retrospective_power": FIT_B,
                 "ten_year_clock_quadratic_offset_ms": round(float(clock_rate*10*JULIAN_YEAR*500), 8),
                 "ten_year_clock_first_order_fractional_rate_shift": float(mp.nstr(clock_rate, 8)),
