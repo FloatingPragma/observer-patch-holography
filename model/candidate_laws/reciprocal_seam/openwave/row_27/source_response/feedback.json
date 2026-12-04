@@ -1,0 +1,97 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "pilot_seam": [
+    1557806884,
+    1557806168
+  ],
+  "return_seam": [
+    1557806150,
+    1557806151
+  ],
+  "interface_sha256": "e8025a6f2d5818dcce9372522214713a9f72ac16b0ca44130909366c77e29761",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "sources": {
+    "ordinary": {
+      "pilot_E_blank_plus_minus": [
+        "0",
+        "1/3",
+        "-1/3"
+      ],
+      "pilot_U_blank_plus_minus": [
+        "0",
+        "1/18",
+        "1/18"
+      ],
+      "odd": "0",
+      "even": "1/18",
+      "selected_faces": 3,
+      "selected_home_signed": [
+        "-3",
+        "-1",
+        "44/27",
+        "28/9",
+        "5452/2187"
+      ],
+      "forced_three_face_home_signed": [
+        "-3",
+        "-1",
+        "44/27",
+        "28/9",
+        "5452/2187"
+      ],
+      "forced_two_face_home_signed": [
+        "-3",
+        "-1",
+        "44/27",
+        "28/9",
+        "5453/2187"
+      ]
+    },
+    "right_tour": {
+      "pilot_E_blank_plus_minus": [
+        "-2/3",
+        "-1/3",
+        "-1"
+      ],
+      "pilot_U_blank_plus_minus": [
+        "2/9",
+        "1/18",
+        "1/2"
+      ],
+      "odd": "-2/9",
+      "even": "1/18",
+      "selected_faces": 2,
+      "selected_home_signed": [
+        "-3",
+        "-1",
+        "44/27",
+        "28/9",
+        "5453/2187"
+      ],
+      "forced_three_face_home_signed": [
+        "-3",
+        "-1",
+        "44/27",
+        "28/9",
+        "5452/2187"
+      ],
+      "forced_two_face_home_signed": [
+        "-3",
+        "-1",
+        "44/27",
+        "28/9",
+        "5453/2187"
+      ]
+    }
+  },
+  "selected_home_right_minus_ordinary": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "1/2187"
+  ]
+}

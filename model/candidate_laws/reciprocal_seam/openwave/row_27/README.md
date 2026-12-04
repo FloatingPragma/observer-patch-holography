@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+A sign-reversed electric probe identifies why a local energy alarm moves from the first appointment to the second. With the source on, two material exit observers instead measure a 15-degree fringe rotation at a commissioned contact. Changing the stored circulation at fixed stocks leaves both exits invariant. A charged exchange clock tests the same distinction between signed flux and electric energy on a second rim. [Receivers, controls and formal results](source_response/README.md)
+
 A released comparison source changes 84 of 91 raw readings, including the same seam at the same appointment as the probe. Subtracting the background preserves the complete tagged pulse. The all-step result holds for a moving background on the booked field schedule. [Crossing control and proof](../row_26/neutral_field_source/README.md#release-the-source-directly-into-the-signal-path)
 
 The sender and far station now timestamp the same two signed marks on local two-frequency hands. The return, two directional seam records and the ratio of received to emitted intervals give no resolved neutral-source shift on the fixed circuit. A deliberate wait and opposite launch side are resolved. Bulk null-path, proper-clock and angle attachment remain open. [Source, clocks and proof](../row_26/neutral_field_source/README.md)
