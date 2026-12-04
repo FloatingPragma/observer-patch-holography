@@ -1,5 +1,6 @@
 """Replay the published Row 8 readings in the repository's model test suite."""
 
+import json
 import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
@@ -16,4 +17,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_08 import (
     (radiative_readout, "radiative-readout.json"),
 ])
 def test_deposited_readings(experiment, filename):
-    assert matches(contact_survey.HERE / filename, experiment.report())
+    receipt = contact_survey.HERE / filename
+    result = experiment.report()
+    assert result == json.loads(receipt.read_bytes())
+    assert matches(receipt, result)

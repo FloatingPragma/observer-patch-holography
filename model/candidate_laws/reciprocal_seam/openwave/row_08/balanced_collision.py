@@ -21,6 +21,7 @@ HERE = Path(__file__).resolve().parent
 RECEIPT = HERE / "balanced-collision.json"
 SEED = 2026120408
 ISSUED = 2**28
+COUNTER_GRID = 2**32
 WORDS = tuple(w for w in range(256) if w.bit_count() == 4)
 SEED_WORD = 0b00001111
 IDENTITY = np.eye(len(WORDS), dtype=int)
@@ -244,6 +245,16 @@ def contact_comparison(twice_h, active, reads):
     return matched
 
 
+def sampling_probabilities(outcomes):
+    """Digitize cumulative probabilities for a reproducible finite counter."""
+    cumulative = np.cumsum(outcomes) / outcomes.sum()
+    boundaries = np.rint(cumulative * COUNTER_GRID).astype(np.int64)
+    boundaries[-1] = COUNTER_GRID
+    counts = np.diff(boundaries, prepend=0)
+    require(np.all(counts >= 0) and sum(counts) == COUNTER_GRID, "Invalid counter probability bins")
+    return counts / COUNTER_GRID
+
+
 def acquisitions(bonds, active, twice_h, parked):
     rng = np.random.default_rng(SEED)
     reads = []
@@ -260,7 +271,7 @@ def acquisitions(bonds, active, twice_h, parked):
             selected = int(rng.binomial(refs, 3 / 35))
             first = int(rng.binomial(selected, 1 / 2))
             accepted = int(rng.binomial(first, 1 / 2))
-            clicks = rng.multinomial(accepted, outcomes / outcomes.sum())
+            clicks = rng.multinomial(accepted, sampling_probabilities(outcomes))
             both_left = sum(outcomes[j] for j in range(16) if j & 3 == 3)
             both_right = sum(outcomes[j] for j in range(16) if j & 12 == 12)
             require(abs(both_left - both_right) < 1e-12, "Mirror stations disagree")
@@ -301,6 +312,7 @@ def report():
         "exact": exact,
         "material_spectrum_on_the_open_source": energy_support(twice_h, active),
         "simulation_seed": SEED,
+        "counter_cdf_denominator": COUNTER_GRID,
         "reads": reads,
         "collision_comparison": contact_comparison(twice_h, active, reads),
     }

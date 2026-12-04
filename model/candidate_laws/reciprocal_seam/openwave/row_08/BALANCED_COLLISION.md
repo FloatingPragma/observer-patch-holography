@@ -1,6 +1,6 @@
 # Can opposite weak-stock signals clear both ends of a guide?
 
-On a common eight-port reference, the two endpoint stations can create signed charge changes of $-e$ and $+e$. After free exchange through the enrolled gateway, both original pair readers gave an even outcome on **72,519 of 81,948** accepted launches at exposure four. A complete joint test for return to the stationary reference has probability zero at every exposure. At exposure sixteen the left station instead received two odd pairs on **7,705 of 81,978** launches. The same coincidence is forbidden with the gateway parked. These measurements distinguish loss of the original local signals, their arrival at one station and restoration of the shared reference. [Reproducible records](balanced-collision.json)
+On a common eight-port reference, the two endpoint stations can create signed charge changes of $-e$ and $+e$. After free exchange through the enrolled gateway, both original pair readers gave an even outcome on **72,031 of 81,531** accepted launches at exposure four. A complete joint test for return to the stationary reference has probability zero at every exposure. At exposure sixteen the left station instead received two odd pairs on **7,731 of 82,234** launches. The same coincidence is forbidden with the gateway parked. These measurements distinguish loss of the original local signals, their arrival at one station and restoration of the shared reference. [Reproducible records](balanced-collision.json)
 
 ## Preparing the signed ends
 
@@ -12,14 +12,14 @@ On an accepted reference, herald two uppers at the left end and two lowers at th
 
 ## What distinguishes a collision from a return?
 
-During the free flight the material generator is $H=\sum_{i=0}^6(I-S_{i,i+1})/2$, in exchange units. Every site is singly occupied. Here $S$ exchanges the two labels and writes their signed link current. An arbitrary transposition is available by routing to the second port and reversing its approach. Its controlled even and odd outputs measure the corresponding exchange parity. The routes give the correct transposition and restore all spectators for each of the 28 pairs. The two stations use four simultaneous parity readers on disjoint adjacent pairs beginning at path slots 0, 2, 4 and 6.
+During the free flight the material generator is $H=\sum_{i=0}^6(I-S_{i,i+1})/2$, in exchange units. Every site is singly occupied. Here $S$ exchanges the two labels and writes their signed link current. An arbitrary transposition is available by routing to the second port and reversing its approach. Its controlled even and odd outputs measure the corresponding exchange parity. The routes give the correct transposition and restore all spectators for each of the 28 pairs. The two stations use four simultaneous parity readers on disjoint adjacent pairs beginning at path slots 0, 2, 4 and 6. The simulated counter rounds cumulative mask probabilities to the nearest multiple of $2^{-32}$ before drawing its seeded counts. This bounds the change in each mask probability by $2^{-32}$ and keeps exact dark outputs empty across eigensolvers.
 
 | Gateway and exposure | Both original pair reads even, probability | Two odd reads at the left station, probability | Simulated left coincidences / accepted launches |
 | --- | ---: | ---: | ---: |
-| Open, 4 | 0.884674 | 0.028786 | 2,316 / 81,948 |
-| Parked, 4 | 0.975245 | 0 | 0 / 82,203 |
-| Open, 16 | 0.028067 | 0.093204 | 7,705 / 81,978 |
-| Parked, 16 | 0.208276 | 0 | 0 / 81,884 |
+| Open, 4 | 0.884674 | 0.028786 | 2,375 / 81,531 |
+| Parked, 4 | 0.975245 | 0 | 0 / 82,177 |
+| Open, 16 | 0.028067 | 0.093204 | 7,731 / 82,234 |
+| Parked, 16 | 0.208276 | 0 | 0 / 82,203 |
 
 For the complete-guide test, let $C=\sum_{a<b}(I-S_{ab})/2$. Every transposition commutes with $C$. Its eigenvalue on the accepted source is exactly seven and its value on the stationary reference is zero. At each exposure a uniformly chosen pair therefore reads odd with probability $1/4$ on the source, against zero on the reference. The ideal coherent average over all route permutations projects onto the symmetric vector in the four-lower sector. Every four-lower word has the same number of permutations into every other. The source always fails this complete return test. Its mean energy is $5/2$. The unique degree-twelve polynomial annihilating the source under $2H$ has twelve distinct positive roots. Isolating those roots with rational endpoints places the lowest populated energy in $[0.1606470,0.1606471]$ exchange units. The receipt gives all twelve intervals. Ignoring the seven seam pointers changes the reference test. The 70 pointer patterns are distinct, so tracing them out leaves a diagonal matter mixture. Projecting matter alone onto the uniform matter vector gives $1/70$ on every preparation in this joint subspace, even on the stationary reference. [Polynomial and exchange certificates](balanced-collision.json)
 

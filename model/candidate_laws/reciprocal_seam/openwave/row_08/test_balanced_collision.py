@@ -5,6 +5,7 @@ from itertools import combinations
 from math import comb
 
 import numpy as np
+from scipy.linalg import eigh
 from scipy.sparse import lil_matrix
 from scipy.sparse.linalg import expm_multiply
 
@@ -61,6 +62,16 @@ def test_held_gateway_and_reference_controls():
         assert sum(row["rejections_reference_endpoints_first_odd_second_odd"]) + sum(clicks) == row["issued"]
         if row["gateway"] == "gateway_held" or not row["exposure"]:
             assert not any(c for mask, c in enumerate(clicks) if mask & 3 == 3 or mask & 12 == 12)
+
+
+def test_seeded_counters_agree_across_eigensolvers(monkeypatch):
+    bonds = bench.swaps_and_calibration()
+    source, _ = bench.source(bonds, False)
+    generator, parked, _ = bench.exact_readings(bonds, source)
+    expected = json.loads(bench.RECEIPT.read_bytes())["reads"]
+    for driver in ("ev", "evd", "evr", "evx"):
+        monkeypatch.setattr(bench, "eigh", lambda matrix, d=driver: eigh(matrix, driver=d))
+        assert bench.acquisitions(bonds, source, generator, parked) == expected
 
 
 def test_independent_null_uses_only_the_single_orbital_clock():
