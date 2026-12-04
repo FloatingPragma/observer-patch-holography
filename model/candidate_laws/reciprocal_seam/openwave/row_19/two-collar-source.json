@@ -1,0 +1,200 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "runManifestSha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "cameraSha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "sourceGateways": [
+    {
+      "a": 1597173462,
+      "b": 1597173463,
+      "slot_a": 1,
+      "slot_b": 1,
+      "rank": 10
+    },
+    {
+      "a": 1597173417,
+      "b": 1597173422,
+      "slot_a": 0,
+      "slot_b": 2,
+      "rank": 20
+    }
+  ],
+  "ownerOffsetsInOrder": [
+    1597173462,
+    1597173417,
+    1597173422,
+    1597173410,
+    1597173457,
+    1597173468,
+    1597173463,
+    1597173460,
+    1597173461,
+    1597173416
+  ],
+  "seamOffsetsInOrder": [
+    [
+      1597173462,
+      1597173417
+    ],
+    [
+      1597173417,
+      1597173422
+    ],
+    [
+      1597173422,
+      1597173410
+    ],
+    [
+      1597173410,
+      1597173457
+    ],
+    [
+      1597173457,
+      1597173468
+    ],
+    [
+      1597173468,
+      1597173462
+    ],
+    [
+      1597173463,
+      1597173462
+    ],
+    [
+      1597173463,
+      1597173460
+    ],
+    [
+      1597173463,
+      1597173461
+    ],
+    [
+      1597173460,
+      1597173416
+    ]
+  ],
+  "twoExitHeraldProbability": "1/16 in every arm",
+  "words": [
+    [
+      -2,
+      -2
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "fairIndividualSigns": [
+    "1/2",
+    "1/2"
+  ],
+  "independent": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "correlated": [
+    6,
+    2,
+    2,
+    6
+  ],
+  "entropyChangeNats": -0.130812035941,
+  "identicalReadingsAtRelease": {
+    "stockReadings": [
+      4,
+      4,
+      5,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      1
+    ],
+    "signedSeams": [
+      "2",
+      "2",
+      "-1",
+      "0",
+      "1",
+      "2",
+      "0",
+      "-2",
+      "-1",
+      "-1"
+    ],
+    "magnetic": "0"
+  },
+  "identicalReadingsAfterOneFaceStep": {
+    "stockReadings": [
+      4,
+      4,
+      5,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      1
+    ],
+    "signedSeams": [
+      "4/3",
+      "4/3",
+      "-5/3",
+      "-2/3",
+      "1/3",
+      "4/3",
+      "0",
+      "-2",
+      "-1",
+      "-1"
+    ],
+    "magnetic": "-2"
+  },
+  "positiveControlMagneticContrastThirds": -2,
+  "modularReferenceContrast": [
+    {
+      "matchedFraction": "1/1",
+      "noFlagSlopeNats": -0.274653072167,
+      "retainedFlagSlopeNats": -0.274653072167,
+      "noFlagSlopeDividedByFractionSquared": -0.274653072167
+    },
+    {
+      "matchedFraction": "1/2",
+      "noFlagSlopeNats": -0.063853202971,
+      "retainedFlagSlopeNats": -0.137326536084,
+      "noFlagSlopeDividedByFractionSquared": -0.255412811883
+    },
+    {
+      "matchedFraction": "1/4",
+      "noFlagSlopeNats": -0.015707151768,
+      "retainedFlagSlopeNats": -0.068663268042,
+      "noFlagSlopeDividedByFractionSquared": -0.251314428281
+    },
+    {
+      "matchedFraction": "1/8",
+      "noFlagSlopeNats": -0.003911348217,
+      "retainedFlagSlopeNats": -0.034331634021,
+      "noFlagSlopeDividedByFractionSquared": -0.250326285908
+    },
+    {
+      "matchedFraction": "1/16",
+      "noFlagSlopeNats": -0.000976880578,
+      "retainedFlagSlopeNats": -0.01716581701,
+      "noFlagSlopeDividedByFractionSquared": -0.250081427925
+    }
+  ]
+}
