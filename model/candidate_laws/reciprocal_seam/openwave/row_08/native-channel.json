@@ -1,0 +1,369 @@
+{
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "rank": 49,
+  "double_then_vacancy_offsets": [
+    1557806151,
+    1557806150
+  ],
+  "archived_inward_current_into_double_thirds": 3,
+  "arms": {
+    "reference": {
+      "input": [
+        4,
+        5
+      ],
+      "reference": [
+        4,
+        5
+      ],
+      "enrolled": true,
+      "input_excess_thirds": [
+        0,
+        0
+      ],
+      "histories": [
+        {
+          "output": [
+            4,
+            5
+          ],
+          "relative_charge_thirds": [
+            0,
+            0
+          ],
+          "current_thirds_into_left": 0,
+          "collar": null,
+          "amplitude": "1",
+          "probability": "1"
+        }
+      ],
+      "restored_reference_probability": "1",
+      "both_loads_match_probability": "1",
+      "input_meter": {
+        "squared_contrast": "0",
+        "odd_probability": "1/2",
+        "mean": "1/2"
+      },
+      "output_meter_before_resolving_charges": {
+        "squared_contrast": "0",
+        "odd_probability": "1/2",
+        "mean": "1/2"
+      }
+    },
+    "negative_only": {
+      "input": [
+        6,
+        5
+      ],
+      "reference": [
+        4,
+        5
+      ],
+      "enrolled": true,
+      "input_excess_thirds": [
+        -3,
+        0
+      ],
+      "histories": [
+        {
+          "output": [
+            6,
+            5
+          ],
+          "relative_charge_thirds": [
+            -3,
+            0
+          ],
+          "current_thirds_into_left": 0,
+          "collar": null,
+          "amplitude": "1",
+          "probability": "1"
+        }
+      ],
+      "restored_reference_probability": "0",
+      "both_loads_match_probability": "0",
+      "input_meter": {
+        "squared_contrast": "1",
+        "odd_probability": "1/2",
+        "mean": "17/2"
+      },
+      "output_meter_before_resolving_charges": {
+        "squared_contrast": "1",
+        "odd_probability": "1/2",
+        "mean": "17/2"
+      }
+    },
+    "positive_only": {
+      "input": [
+        4,
+        0
+      ],
+      "reference": [
+        4,
+        5
+      ],
+      "enrolled": true,
+      "input_excess_thirds": [
+        0,
+        3
+      ],
+      "histories": [
+        {
+          "output": [
+            4,
+            0
+          ],
+          "relative_charge_thirds": [
+            0,
+            3
+          ],
+          "current_thirds_into_left": 0,
+          "collar": null,
+          "amplitude": "1",
+          "probability": "1"
+        }
+      ],
+      "restored_reference_probability": "0",
+      "both_loads_match_probability": "0",
+      "input_meter": {
+        "squared_contrast": "1",
+        "odd_probability": "1/2",
+        "mean": "17/2"
+      },
+      "output_meter_before_resolving_charges": {
+        "squared_contrast": "1",
+        "odd_probability": "1/2",
+        "mean": "17/2"
+      }
+    },
+    "pair": {
+      "input": [
+        6,
+        0
+      ],
+      "reference": [
+        4,
+        5
+      ],
+      "enrolled": true,
+      "input_excess_thirds": [
+        -3,
+        3
+      ],
+      "histories": [
+        {
+          "output": [
+            4,
+            5
+          ],
+          "relative_charge_thirds": [
+            0,
+            0
+          ],
+          "current_thirds_into_left": 3,
+          "collar": [
+            0,
+            2
+          ],
+          "amplitude": "1/2",
+          "probability": "1/4"
+        },
+        {
+          "output": [
+            4,
+            5
+          ],
+          "relative_charge_thirds": [
+            0,
+            0
+          ],
+          "current_thirds_into_left": 3,
+          "collar": [
+            1,
+            2
+          ],
+          "amplitude": "1/2",
+          "probability": "1/4"
+        },
+        {
+          "output": [
+            5,
+            4
+          ],
+          "relative_charge_thirds": [
+            -3,
+            3
+          ],
+          "current_thirds_into_left": 0,
+          "collar": [
+            0,
+            2
+          ],
+          "amplitude": "-1/2",
+          "probability": "1/4"
+        },
+        {
+          "output": [
+            5,
+            4
+          ],
+          "relative_charge_thirds": [
+            -3,
+            3
+          ],
+          "current_thirds_into_left": 0,
+          "collar": [
+            1,
+            2
+          ],
+          "amplitude": "-1/2",
+          "probability": "1/4"
+        }
+      ],
+      "restored_reference_probability": "1/2",
+      "both_loads_match_probability": "1",
+      "input_meter": {
+        "squared_contrast": "4",
+        "odd_probability": "1/2",
+        "mean": "65/2"
+      },
+      "output_meter_before_resolving_charges": {
+        "squared_contrast": "0",
+        "odd_probability": "1",
+        "mean": "1"
+      }
+    },
+    "pair_abstention": {
+      "input": [
+        6,
+        0
+      ],
+      "reference": [
+        4,
+        5
+      ],
+      "enrolled": false,
+      "input_excess_thirds": [
+        -3,
+        3
+      ],
+      "histories": [
+        {
+          "output": [
+            6,
+            0
+          ],
+          "relative_charge_thirds": [
+            -3,
+            3
+          ],
+          "current_thirds_into_left": 0,
+          "collar": null,
+          "amplitude": "1",
+          "probability": "1"
+        }
+      ],
+      "restored_reference_probability": "0",
+      "both_loads_match_probability": "0",
+      "input_meter": {
+        "squared_contrast": "4",
+        "odd_probability": "1/2",
+        "mean": "65/2"
+      },
+      "output_meter_before_resolving_charges": {
+        "squared_contrast": "4",
+        "odd_probability": "1/2",
+        "mean": "65/2"
+      }
+    }
+  },
+  "pair_input_energy_minus_two_singles_plus_reference": "16",
+  "conjugacy_on_the_weak_stock_sector": {
+    "weak_conjugate_stock": [
+      6,
+      null,
+      null,
+      null,
+      5,
+      4,
+      0
+    ],
+    "charge_reflection_sum_thirds": -3,
+    "load_reflection_sum": 2,
+    "primary_columns": 16,
+    "booked_columns": 16,
+    "strict_collar_phase": -1,
+    "blank_collar_phase": 1,
+    "strict_quiet_coherent_overlap_without_collar_phase_squared": "0",
+    "single_switches_conjugate_on_reflected_contact": true,
+    "three_tick_field_reversal_check": true,
+    "seven_stock_charge_reflection_extrema_sum": -2,
+    "missing_reflected_seven_stock_charges_thirds": [
+      -2
+    ]
+  },
+  "all_sharp_references": {
+    "sharp_input_reference_pairs": 2401,
+    "opposite_unit_sources_with_nonzero_restoration": [
+      {
+        "input": [
+          0,
+          6
+        ],
+        "reference": [
+          5,
+          4
+        ],
+        "probability": "1/2"
+      },
+      {
+        "input": [
+          6,
+          0
+        ],
+        "reference": [
+          4,
+          5
+        ],
+        "probability": "1/2"
+      }
+    ]
+  },
+  "continuation_at_parked_field_clock": {
+    "coherent_output_exchange_eigenvalue": -1,
+    "fixed_exchange_exposure_reference_probability": "1/2",
+    "feedback_probability_no_booking": "1/2",
+    "feedback_probability_one_booking": "1/2",
+    "feedback_terminal_stocks": [
+      4,
+      5
+    ],
+    "feedback_terminal_current_thirds": 3,
+    "feedback_terminal_meter": {
+      "squared_contrast": "0",
+      "odd_probability": "1/2",
+      "mean": "1/2"
+    },
+    "ideal_full_inverse_input_return_probability": {
+      "no_read": "1",
+      "charge_copy": "1/2",
+      "collar_coin_copy": "1/2",
+      "charge_and_coin_copies": "1/4"
+    }
+  },
+  "absolute_colour_singlet_and_lower_on_vacancy": {
+    "primary_terms_checked": 55,
+    "full_swap_terms_checked": 49,
+    "strict_terms_consuming_one_double": 8,
+    "joint_charge_thirds": 0,
+    "total_load": 5,
+    "colour_populations": [
+      1,
+      1,
+      1
+    ],
+    "whole_vacancy_probability_after_native_operations": "0"
+  }
+}
