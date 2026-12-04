@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+On the independently weighed 27-unit source the local intensity detector registers the same tag at exposure 0.320 or 0.872 depending on polarity. Reversing the tag and averaging the two readings isolates the source-independent signal. The earlier spherical-dust clock and ray controls pass on their declared source. A proper clock and calibrated optical metric on this Reciprocal Seam region still require evidence. [Four routes, measured outcomes and source scope](../row_26/four_routes/README.md)
+
 A released comparison source changes 84 of 91 raw readings, including the same seam at the same appointment as the probe. Subtracting the background preserves the complete tagged pulse. The all-step result holds for a moving background on the booked field schedule. [Crossing control and proof](../row_26/neutral_field_source/README.md#release-the-source-directly-into-the-signal-path)
 
 The sender and far station now timestamp the same two signed marks on local two-frequency hands. The return, two directional seam records and the ratio of received to emitted intervals give no resolved neutral-source shift on the fixed circuit. A deliberate wait and opposite launch side are resolved. Bulk null-path, proper-clock and angle attachment remain open. [Source, clocks and proof](../row_26/neutral_field_source/README.md)
