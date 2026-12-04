@@ -1,0 +1,250 @@
+{
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "reference_controls": [
+    {
+      "semiaxes": [
+        1,
+        1,
+        1
+      ],
+      "volume": 4.1887902047863905,
+      "displacements": [
+        0.0625,
+        0.125
+      ],
+      "exit_fractions": [
+        0.04685974121093761,
+        0.09362792968749999
+      ],
+      "crossing_area": 12.56637061435921,
+      "independent_area": 12.566370614359172
+    },
+    {
+      "semiaxes": [
+        0.7071067811865475,
+        0.7071067811865475,
+        2
+      ],
+      "volume": 4.1887902047863905,
+      "displacements": [
+        0.0625,
+        0.125
+      ],
+      "exit_fractions": [
+        0.054546744951241524,
+        0.10893074449715441
+      ],
+      "crossing_area": 14.630303275607112,
+      "independent_area": 14.630303275607089
+    }
+  ],
+  "equal_volume_round_balls": [
+    {
+      "curvature": 0,
+      "matched_proper_volume": 4.1887902047863905,
+      "proper_radius": 1.0,
+      "independent_area": 12.566370614359172,
+      "crossing_area": 12.566370614359174,
+      "short_displacements": [
+        {
+          "displacement": 0.0625,
+          "exit_fraction": 0.0468597412109375,
+          "estimated_area": 12.56227999892481
+        },
+        {
+          "displacement": 0.03125,
+          "exit_fraction": 0.023435592651367188,
+          "estimated_area": 12.565347960500581
+        },
+        {
+          "displacement": 0.015625,
+          "exit_fraction": 0.011718511581420904,
+          "estimated_area": 12.56611495089453
+        },
+        {
+          "displacement": 0.0078125,
+          "exit_fraction": 0.005859345197677614,
+          "estimated_area": 12.566306698493014
+        }
+      ]
+    },
+    {
+      "curvature": 0.5,
+      "matched_proper_volume": 4.1887902047863905,
+      "proper_radius": 1.036554104613094,
+      "independent_area": 11.25073140278988,
+      "crossing_area": 11.250731403221168,
+      "short_displacements": [
+        {
+          "displacement": 0.0625,
+          "exit_fraction": 0.041958980732554246,
+          "estimated_area": 11.248471519702024
+        },
+        {
+          "displacement": 0.03125,
+          "exit_fraction": 0.020982651696497066,
+          "estimated_area": 11.250166514781625
+        },
+        {
+          "displacement": 0.015625,
+          "exit_fraction": 0.010491720942167732,
+          "estimated_area": 11.250590185959537
+        },
+        {
+          "displacement": 0.0078125,
+          "exit_fraction": 0.005245909855563151,
+          "estimated_area": 11.250696098905761
+        }
+      ]
+    }
+  ],
+  "observed": {
+    "owners": [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365,
+      1597173370
+    ],
+    "central_observer": 1597151118,
+    "central_first_reports": {
+      "1597173353": [
+        50,
+        0,
+        1
+      ],
+      "1597173355": [
+        51,
+        0,
+        1
+      ],
+      "1597173358": [
+        51,
+        0,
+        1
+      ],
+      "1597173352": [
+        52,
+        0,
+        1
+      ],
+      "1597173354": [
+        52,
+        0,
+        2
+      ],
+      "1597173359": [
+        52,
+        0,
+        1
+      ],
+      "1597173356": [
+        53,
+        0,
+        1
+      ],
+      "1597173357": [
+        53,
+        0,
+        1
+      ],
+      "1597173365": [
+        53,
+        0,
+        0
+      ],
+      "1597173349": [
+        54,
+        0,
+        2
+      ],
+      "1597173373": [
+        54,
+        0,
+        0
+      ],
+      "1597173351": [
+        55,
+        0,
+        0
+      ],
+      "1597173370": [
+        55,
+        0,
+        2
+      ],
+      "1597173375": [
+        55,
+        0,
+        2
+      ],
+      "1597173348": [
+        56,
+        0,
+        1
+      ],
+      "1597173350": [
+        56,
+        0,
+        1
+      ],
+      "1597173371": [
+        56,
+        0,
+        0
+      ],
+      "1597170328": [
+        57,
+        0,
+        1
+      ],
+      "1597170329": [
+        57,
+        0,
+        1
+      ],
+      "1597173368": [
+        57,
+        0,
+        1
+      ],
+      "1597173369": [
+        57,
+        0,
+        0
+      ]
+    },
+    "aperture_word_count": 12,
+    "degrees": {
+      "1597173349": 3,
+      "1597173351": 3,
+      "1597173354": 3,
+      "1597173357": 3,
+      "1597173365": 2,
+      "1597173370": 3
+    },
+    "extra_member": 1597173359,
+    "paths": {
+      "1": {
+        "paths": 17,
+        "outside_paths": 7,
+        "endpoint_pairs": 17,
+        "equal_home_exit_fraction": "5/12",
+        "extra_member_exit_fraction": "13/36"
+      },
+      "2": {
+        "paths": 31,
+        "outside_paths": 19,
+        "endpoint_pairs": 31,
+        "equal_home_exit_fraction": "23/36",
+        "extra_member_exit_fraction": "7/12"
+      }
+    }
+  },
+  "ordinary_entropy_slope_nats": 0.26823965207235007,
+  "scope": "Uniform named starts, then uniform enrolled ports. Archived central custody is from the ordinary run. Source switches use matched local journal replays. Neither proper volume, isotropy nor proper step length is calibrated by selecting these ports."
+}

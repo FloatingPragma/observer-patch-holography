@@ -89,6 +89,51 @@ On the same five Level 202 faces as the mobile probe, the sender's seam **155780
 
 The intervals are rounded outward. In every arm, both ends' mark-spacing intervals include 2.0. The apparatus detects a deliberately held signal and reverses its direction reading when the launch is reversed. We resolve no change in the corrected ray or its return from increasing stored electric energy. A side of entry and a booked hand exposure give no absolute angle or bulk proper time. On the earlier spherical-dust construction, the source changes both the measured ray bearing and return time with the gain fixed in advance. [Acquisition](light.py) · [Signed directions, contacts and clock hits](light.json) · [Spherical-dust comparison](../four_routes/README.md#two-new-held-tests-on-the-working-ten-observer-source)
 
+## Measure the rim independently by counting exits
+
+Select the same observers' decoded ball, common rest frame and source variation as the entropy measurement. Prepare a dilute set of identifiable probes with uniform starting density per unit **proper spatial volume**. Select directions isotropically in each local material frame. Displace each probe by a known short proper distance $h$ along a spatial geodesic of that slice. The endpoint observers report which tagged starts finish outside. Repeat on matched preparations. These can be computations of ordinary observer probabilities under a proven native probe rule. The density and displacement must be calibrated from independent material standards. Counting repair addresses or contacts alone supplies neither calibration.
+
+For a smooth three-dimensional region of proper volume $V$ and boundary area $A$, let $p(h)$ be the exit probability. A boundary element with unit normal $n$ contributes the layer of starts of thickness $h(u\cdot n)_+$ for direction $u$, up to higher-order corrections. The outward cosine averaged over a three-dimensional unit sphere is $1/4$. Integrating the layers yields
+$$
+\lim_{h\to0}p(h)/h=A/(4V).
+$$
+On a smooth curved spatial slice the same leading term follows in boundary normal coordinates. Their volume Jacobian approaches one at the boundary. Bounded curvature and boundary regularity control the finite-step remainder on the calibrated patch. In two spatial dimensions the corresponding direction factor is $1/\pi$ and the boundary measure is length. This distinction matters for a surface-only detector. [Galerne’s directional covariogram theorem in Euclidean space](https://doi.org/10.5566/ias.v30.p39-51)
+
+The independent volume can come from the number of tagged starts at a separately calibrated density. Use this count to match the volume in both source arms. An ordinary rod and clock standard fixes the spatial segment traversed on the chosen slice. The angular distribution, distances, source-dependent efficiency, spatial uniformity and possible recoil must be checked on that same preparation, including directions parallel to the boundary. Register the relevant inside/outside decisions independently of the entropy weights. With these calibrations and controlled step errors, the measured crossing fraction determines the physical boundary term without consulting the opening counts.
+
+**A held prediction.** Write $x$ for agreement of the two birth signs and $\eta=1/(4G_{\rm geom})$ for the ordinary area calibration. In this preparation the interior entropy slope at $x=6/11$ is $\log(5)/6$. If the independently measured boundary term supplies the geometric entropy, at common $V$ the small-step exit slope must satisfy
+$$
+\left.\frac{d}{dx}\lim_{h\to0}\frac{p_x(h)}h\right|_{6/11}
+=-\frac{\log 5}{24\eta V}.
+$$
+Use symmetric source transfers about $6/11$, control the probability-transfer truncation and bound the finite-$h$ errors separately. A measurement supporting the fixed-volume premise needs a predeclared tolerance that resolves this nonzero change against zero. The theorem also uses the calibrated stress of the same regional source and the required frames/refinement. The six-bond energy on its own covers only those six bonds.
+
+**Use that volume calibration to weigh the source, too.** For the static, weak-field, spherical inference, the quantity to measure in ordinary units is the integral of energy density plus the three principal pressures. On matched replicas apply a small reversible, uniform length strain $\lambda=\log(L/L_0)$ to the surveyed material in its rest frame. Its measured volume changes by $3V\,d\lambda$ to first order. Keep particle content and entropy fixed for this compression on each replica, subtract control work and account for energy and momentum crossing the boundary. Virtual work gives $dE/d\lambda=-\int\sum_i p_i\,dV$. Thus a resting-energy measurement and a reversible pressure measurement give $M_{\rm active}c^2=E-dE/d\lambda$ under these local weak-field assumptions. The same expression works for anisotropic principal stresses if the applied strain is isotropic. An ideal cold test material gives $E$ and a radiation test material with $E(\lambda)=E(0)e^{-\lambda}$ gives $2E$. Subtract the ordinary and source arms at the same proper volume. If the remaining Einstein assumptions hold on that construction, its positive enclosed excess predicts extra inward acceleration $G_N\Delta M_{\rm active}/r^2$. For a full tensor conclusion the corresponding momentum/strain readings and moving frames enter the stated finite theorem. The commissioned six-bond meter has yet to undergo this physical strain comparison. [Source, pressure and spherical weak-field hypotheses](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L587)
+
+**Test on proper balls of equal volume.** In a reference spatial geometry of constant sectional curvature, we launched isotropic fixed-length segments from starts uniformly distributed in the proper volume element. Spherical trigonometry gives the angular fraction that reaches exterior receivers. We computed the boundary area separately from the metric and kept it out of the exit estimator. Both balls enclosed $4\pi/3$ volume units. Four successively shorter displacements from $1/16$ through $1/128$ recovered areas **12.56637** for the flat ball and **11.25073** for the positively curved ball, agreeing with the independent areas to better than $10^{-7}$ in this control. A separate equal-volume ellipsoid gives **14.63030**. These are instrument calibrations on supplied geometries. [Control derivations and bounded acquisition](crossings.py) · [Curvature, volumes, finite-step readings and independent areas](crossings.json)
+
+**Level 202 comparison on the six owners.** Both mounted cuts reproduce all 12 source openings. Select the starting owner uniformly, then a port uniformly at that owner. For two steps, select the second port uniformly among forward continuations. On both cuts the addressed receivers recovered their origin and its changed source load. Observer 0's ordinary archive independently contains all 21 participating origins, first heard at its journal versions 50 through 57. The central archive contains the ordinary loads. The 12 changed openings come from matched local replays.
+
+| Named comparison | One port step | Two forward port steps |
+|---|---:|---:|
+| Enumerated routes | 17 | 31 |
+| Routes ending outside | 7 | 19 |
+| Exit probability with equal starting-owner weight | 5/12 | 23/36 |
+| Same launches after including named outside neighbour 1597173359 in the region | 13/36 | 7/12 |
+
+The membership control changes the reading. All twelve source openings give the same original exit fractions. Five source owners have three available directions and one has two. At any one of these homes, a distribution on at most three directions with zero vector mean spans at most a plane, so it cannot also have a full-rank isotropic three-dimensional second moment. Wider effective bundles could have different direction coverage. A graph step in this acquisition has no calibrated proper length. This replay rules out substituting these uniformly chosen one-step ports for the isotropic proper-displacement experiment.
+
+## Send an independent material message through the changing source
+
+Use the actual five-contact birth preparation again, keeping all six opening records. Place red or green at an exterior launch station and a neutral upper single at the intervening exterior station on matched copies. Both colours carry the same electric charge. On each of two enrolled paths open only the two exchange-and-load-contrast bonds following the births. At the relevant guard read red-minus-green and compare opposite launches. Half the difference is the colour transmission reading. A fully transmitted tag has reading one. Each possible primary guard label uses its ordinary conditional weight, including the five distinguishable refinements of a single. The two-bond tree fixes both electric pointers from the endpoint charges on every exchange. The acquired probabilities are computed from the commissioned native material generator at the stated exposure, before any conversion to proper clock time.
+
+| Receiving guard at exposure 2 | Ordinary agreement 6/11 | Held agreement 25/44 |
+|---|---:|---:|
+| Shared neighbour 1597173357 | 0.153371 | 0.152756 |
+| Private neighbour 1597173370 | 0.141058 | 0.141058 |
+
+Closing either bond blocks the message. The shared neighbour really is sensitive to the source, unlike the graph endpoint. Its share of empty or full guard records rises with agreement, while the private neighbour’s share stays fixed. Could a simple rescaling of elapsed time explain this as gravity? The exact short-exposure series answers that question. Empty, single and full guard preparations all have leading transmission $t^4/64$. Their next coefficients are respectively $-263/4608$, $-7/4608$ and $-263/4608$ multiplying $t^6$. A positive constant rescaling $t\mapsto\alpha t$ that preserves the leading coefficient forces $\alpha=1$. It therefore cannot explain the change at sixth order. This comparison identifies material scattering on the same source and supplies a control for a future proper-distance probe. Using the tag's intensity as a clock or radius would import a source-dependent material response. [Native two-path instrument and exact coefficients](marked_material.py) · [Source-dependent and private-guard readings](marked-material.json)
+
 ## Reproduction
 
 Use the sibling Collider checkout and the mounted electric release. The selected sharp instrument, native material and field inputs, chart comparison and controlled integrations have separate receipts.
@@ -97,6 +142,8 @@ Use the sibling Collider checkout and the mounted electric release. The selected
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.acquire --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.mobile --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.light --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.crossings --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.marked_material --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.weak_exterior
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.theorem_search --full
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_26/rim_capacity/Survey.lean)

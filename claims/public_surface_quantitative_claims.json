@@ -6821,6 +6821,47 @@
       ]
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/rim_capacity/README.md",
+      "heading": "## Measure the rim independently by counting exits",
+      "scope": "Six equally weighted starting owners report whether a one-step or two-step port route ends outside the declared region. Including a named neighbour changes the exit probability. Inferring proper boundary area requires calibrated lengths and an isotropic displacement reader.",
+      "label_column": "Named comparison",
+      "comparison_column": "Two forward port steps",
+      "rows": [
+        {
+          "label": "Enumerated routes",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Routes ending outside",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Exit probability with equal starting-owner weight",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        },
+        {
+          "label": "Same launches after including named outside neighbour 1597173359 in the region",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-GR-D4D-ENTROPY-BRIDGE"
+          }
+        }
+      ]
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/agreed_records/README.md",
       "heading": "## Two clocks on the same pair of records",
       "scope": "Two enrolled observers compare mark delivery per opportunity and calibrated exposures on delivered marks under a fixed two-birth preparation. These are finite conditional receiver probabilities and booked exposures.",
