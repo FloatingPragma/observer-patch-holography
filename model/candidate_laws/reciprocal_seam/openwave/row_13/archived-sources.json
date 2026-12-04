@@ -1,0 +1,4846 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "uncompressed_camera_sha256": "fe407edbf44709b141e521ae054801e16de40c85615ca68747ab48364238f892",
+  "owners": 901,
+  "retained": 647,
+  "retained_colour": 398,
+  "wedge_selection": {
+    "one_or_more_outer_ports": 183,
+    "one_or_more_refused_seams": 531,
+    "three_retained_colours": 147,
+    "one_or_more_not_retained_single": 1271,
+    "one_or_more_failed_charge_heralds": 571
+  },
+  "wholly_inside_ring_24": 126,
+  "strict_write_owned_ends": 71,
+  "strict_write_allowed_words": [
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "sector_instrument": {
+    "order": [
+      "singlet",
+      "octets",
+      "decuplet"
+    ],
+    "projector_ranks": [
+      1,
+      16,
+      10
+    ],
+    "independent_given_three_charge_heralds": [
+      "1/27",
+      "16/27",
+      "10/27"
+    ],
+    "three_charge_heralds": "27/125",
+    "unconditional_singlet": "1/125",
+    "controls": {
+      "ordered_RGB": [
+        "1/6",
+        "2/3",
+        "1/6"
+      ],
+      "three_red": [
+        "0",
+        "0",
+        "1"
+      ],
+      "coherent_determinant": [
+        "1",
+        "0",
+        "0"
+      ],
+      "coherent_symmetric_RGB": [
+        "0",
+        "0",
+        "1"
+      ]
+    }
+  },
+  "basis_words_in_path_order": {
+    "111": 7,
+    "112": 4,
+    "113": 7,
+    "121": 4,
+    "122": 6,
+    "123": 5,
+    "131": 3,
+    "132": 13,
+    "133": 3,
+    "211": 8,
+    "212": 2,
+    "213": 6,
+    "221": 7,
+    "222": 4,
+    "223": 5,
+    "231": 6,
+    "232": 4,
+    "233": 7,
+    "311": 5,
+    "312": 4,
+    "313": 5,
+    "321": 2,
+    "322": 6,
+    "323": 3,
+    "331": 6,
+    "332": 7,
+    "333": 8
+  },
+  "basis_distinct_labels": {
+    "1": 19,
+    "2": 92,
+    "3": 36
+  },
+  "seeded_sector_means": [
+    "2/49",
+    "256/441",
+    "167/441"
+  ],
+  "after_booked_exchanges": {
+    "connected": {
+      "wedges": 70,
+      "seeded_sector_means": [
+        "17/420",
+        "3/5",
+        "151/420"
+      ],
+      "original_owners_retained": {
+        "3": 70
+      },
+      "individual_stocks_booked": {
+        "0": 29,
+        "2": 41
+      }
+    },
+    "pair_and_single": {
+      "wedges": 50,
+      "seeded_sector_means": [
+        "1/25",
+        "43/75",
+        "29/75"
+      ],
+      "original_owners_retained": {
+        "2": 50
+      },
+      "individual_stocks_booked": {
+        "1": 43,
+        "3": 7
+      }
+    },
+    "three_singletons": {
+      "wedges": 20,
+      "seeded_sector_means": [
+        "7/120",
+        "17/30",
+        "3/8"
+      ],
+      "original_owners_retained": {
+        "0": 1,
+        "1": 7,
+        "2": 12
+      },
+      "individual_stocks_booked": {
+        "1": 12,
+        "2": 7,
+        "3": 1
+      }
+    },
+    "unread_outside_camera": {
+      "wedges": 7,
+      "seeded_sector_means": [
+        "0",
+        "10/21",
+        "11/21"
+      ],
+      "original_owners_retained": {
+        "1": 1,
+        "2": 6
+      },
+      "individual_stocks_booked": {
+        "1": 6,
+        "2": 1
+      }
+    }
+  },
+  "matching_controls": {
+    "closed_collar_wedges": 126,
+    "closed_collars_without_outlet": 0,
+    "matchings_by_stocks_leaving_support": {
+      "0": 378,
+      "1": 969,
+      "2": 743,
+      "3": 319
+    },
+    "first_disjoint_connected_route": [
+      [
+        48005997,
+        48006000,
+        48005999
+      ],
+      [
+        48005997,
+        48006000,
+        48006005
+      ],
+      [
+        48005997,
+        48005999,
+        48005994
+      ],
+      [
+        48006000,
+        48006005,
+        48005996
+      ],
+      [
+        48005999,
+        48005994,
+        48005993
+      ],
+      [
+        48006005,
+        48005994,
+        48005996
+      ]
+    ],
+    "connected_pairs_per_stage": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      2
+    ],
+    "complete_distinct_support_counts_before_first_destination": [
+      1,
+      8,
+      84,
+      380,
+      1772
+    ]
+  },
+  "six_colour_chamber_sources": {
+    "home": 48006002,
+    "colour_ports": [
+      0,
+      1,
+      5,
+      9,
+      7,
+      10
+    ],
+    "lower_weak_ports": {
+      "uud": [
+        11
+      ],
+      "udd": [
+        11,
+        4
+      ]
+    },
+    "reachable_retained_charges": {
+      "one_third": 392,
+      "lower_weak": 117,
+      "neutral": 130
+    },
+    "leftover_after_grouping": {
+      "one_third": 44,
+      "lower_weak": 1
+    },
+    "word_columns": 729,
+    "nonzero_columns": 48,
+    "projector_norm_squared": 48,
+    "success_given_six_colour_and_weak_heralds": "1/729",
+    "success_including_all_five_level_heralds": {
+      "uud": "1/78125",
+      "udd": "1/390625"
+    },
+    "successful_basis_groups": 4,
+    "replicas_per_group_per_arm": 4096,
+    "PCG64_seed": 2026120414,
+    "first_nonzero_group": 13,
+    "first_nonzero_routes_to_home": [
+      [
+        48006081,
+        48006125,
+        48006128,
+        48006127,
+        48006133,
+        48006122,
+        48006124,
+        48006121,
+        48005993,
+        48005996,
+        48005995,
+        48006007,
+        48006002
+      ],
+      [
+        48006155,
+        48006156,
+        48006153,
+        48006129,
+        48005997,
+        48006029,
+        48006032,
+        48006031,
+        48005998,
+        48006006,
+        48006003,
+        48006004,
+        48006002
+      ],
+      [
+        48006297,
+        48006681,
+        48006684,
+        48006683,
+        48006695,
+        48006690,
+        48006692,
+        48006689,
+        48006737,
+        48006717,
+        48006001,
+        48006004,
+        48006002
+      ],
+      [
+        48006299,
+        48006682,
+        48006684,
+        48006683,
+        48006695,
+        48006690,
+        48006692,
+        48006689,
+        48006737,
+        48006717,
+        48006001,
+        48006004,
+        48006002
+      ],
+      [
+        48006305,
+        48006685,
+        48006729,
+        48006732,
+        48006731,
+        48006743,
+        48006738,
+        48006740,
+        48006737,
+        48006717,
+        48006001,
+        48006004,
+        48006002
+      ],
+      [
+        48006335,
+        48006706,
+        48006708,
+        48006707,
+        48006730,
+        48006741,
+        48006744,
+        48006742,
+        48006739,
+        48006718,
+        48006720,
+        48006719,
+        48006002
+      ],
+      [
+        48006093,
+        48006081,
+        48006125,
+        48006128,
+        48006127,
+        48006133,
+        48006122,
+        48006124,
+        48006121,
+        48005993,
+        48005996,
+        48005995,
+        48006007,
+        48006002
+      ],
+      [
+        48006165,
+        48006154,
+        48006156,
+        48006153,
+        48006129,
+        48005997,
+        48006029,
+        48006032,
+        48006031,
+        48005998,
+        48006006,
+        48006003,
+        48006004,
+        48006002
+      ]
+    ],
+    "groups": [
+      {
+        "group": 0,
+        "colour_rows": [
+          48006004,
+          48006007,
+          48006719,
+          48006006,
+          48006718,
+          48005994
+        ],
+        "lower_weak_rows": [
+          48006001,
+          48006720
+        ],
+        "route_hops": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          4,
+          2,
+          2
+        ],
+        "routing_swaps_for_udd": 52,
+        "basis": [
+          1,
+          2,
+          2,
+          1,
+          3,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 1,
+        "colour_rows": [
+          48006737,
+          48006005,
+          48006121,
+          48006713,
+          48006715,
+          48006728
+        ],
+        "lower_weak_rows": [
+          48005998,
+          48006726
+        ],
+        "route_hops": [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4
+        ],
+        "routing_swaps_for_udd": 132,
+        "basis": [
+          3,
+          1,
+          2,
+          3,
+          2,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 2,
+        "colour_rows": [
+          48005981,
+          48005999,
+          48006032,
+          48006037,
+          48006725,
+          48006727
+        ],
+        "lower_weak_rows": [
+          48006739,
+          48006740
+        ],
+        "route_hops": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          5
+        ],
+        "routing_swaps_for_udd": 164,
+        "basis": [
+          1,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 3,
+        "colour_rows": [
+          48006734,
+          48006738,
+          48005984,
+          48006000,
+          48006029,
+          48006040
+        ],
+        "lower_weak_rows": [
+          48006692,
+          48006130
+        ],
+        "route_hops": [
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7
+        ],
+        "routing_swaps_for_udd": 196,
+        "basis": [
+          1,
+          1,
+          3,
+          2,
+          3,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 4,
+        "colour_rows": [
+          48006691,
+          48006721,
+          48006722,
+          48006741,
+          48006825,
+          48006908
+        ],
+        "lower_weak_rows": [
+          48006039,
+          48006730
+        ],
+        "route_hops": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          8,
+          8
+        ],
+        "routing_swaps_for_udd": 216,
+        "basis": [
+          2,
+          3,
+          3,
+          3,
+          1,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 5,
+        "colour_rows": [
+          48005983,
+          48005997,
+          48006017,
+          48006133,
+          48006735,
+          48006828
+        ],
+        "lower_weak_rows": [
+          48006733,
+          48006907
+        ],
+        "route_hops": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "routing_swaps_for_udd": 240,
+        "basis": [
+          3,
+          1,
+          2,
+          2,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 6,
+        "colour_rows": [
+          48006909,
+          48006920,
+          48005989,
+          48006027,
+          48006087,
+          48006109
+        ],
+        "lower_weak_rows": [
+          48006127,
+          48006683
+        ],
+        "route_hops": [
+          8,
+          8,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "routing_swaps_for_udd": 264,
+        "basis": [
+          1,
+          3,
+          3,
+          1,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 7,
+        "colour_rows": [
+          48006701,
+          48006702,
+          48006732,
+          48006736,
+          48006912,
+          48006919
+        ],
+        "lower_weak_rows": [
+          48006826,
+          48006023
+        ],
+        "route_hops": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          11
+        ],
+        "routing_swaps_for_udd": 280,
+        "basis": [
+          1,
+          1,
+          2,
+          3,
+          2,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 8,
+        "colour_rows": [
+          48005982,
+          48005987,
+          48005992,
+          48006036,
+          48006074,
+          48006112
+        ],
+        "lower_weak_rows": [
+          48006131,
+          48006696
+        ],
+        "route_hops": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11
+        ],
+        "routing_swaps_for_udd": 312,
+        "basis": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 9,
+        "colour_rows": [
+          48006128,
+          48006132,
+          48006134,
+          48006694,
+          48006708,
+          48006710
+        ],
+        "lower_weak_rows": [
+          48006706,
+          48006834
+        ],
+        "route_hops": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11
+        ],
+        "routing_swaps_for_udd": 312,
+        "basis": [
+          3,
+          1,
+          2,
+          2,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 10,
+        "colour_rows": [
+          48006881,
+          48006910,
+          48005980,
+          48006016,
+          48006084,
+          48006086
+        ],
+        "lower_weak_rows": [
+          48006157,
+          48006306
+        ],
+        "route_hops": [
+          10,
+          10,
+          11,
+          11,
+          11,
+          11,
+          12,
+          12
+        ],
+        "routing_swaps_for_udd": 336,
+        "basis": [
+          3,
+          2,
+          2,
+          1,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 11,
+        "colour_rows": [
+          48006681,
+          48006682,
+          48006705,
+          48006831,
+          48006926,
+          48006931
+        ],
+        "lower_weak_rows": [
+          48006333,
+          48006693
+        ],
+        "route_hops": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          12,
+          12
+        ],
+        "routing_swaps_for_udd": 344,
+        "basis": [
+          3,
+          2,
+          2,
+          2,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 12,
+        "colour_rows": [
+          48005979,
+          48005985,
+          48005986,
+          48006013,
+          48006078,
+          48006079
+        ],
+        "lower_weak_rows": [
+          48006883,
+          48006934
+        ],
+        "route_hops": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "routing_swaps_for_udd": 368,
+        "basis": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 13,
+        "colour_rows": [
+          48006081,
+          48006155,
+          48006297,
+          48006299,
+          48006305,
+          48006335
+        ],
+        "lower_weak_rows": [
+          48006093,
+          48006165
+        ],
+        "route_hops": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        "routing_swaps_for_udd": 376,
+        "basis": [
+          1,
+          2,
+          3,
+          1,
+          3,
+          2
+        ],
+        "projector_probability": "1/48",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 78,
+            "rejected": 4018
+          },
+          "udd": {
+            "accepted": 97,
+            "rejected": 3999
+          }
+        }
+      },
+      {
+        "group": 14,
+        "colour_rows": [
+          48006709,
+          48006711,
+          48006882,
+          48006913,
+          48006928,
+          48006932
+        ],
+        "lower_weak_rows": [
+          48006167,
+          48006353
+        ],
+        "route_hops": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        "routing_swaps_for_udd": 376,
+        "basis": [
+          2,
+          3,
+          1,
+          3,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 15,
+        "colour_rows": [
+          48005991,
+          48006012,
+          48006021,
+          48006085,
+          48006094,
+          48006300
+        ],
+        "lower_weak_rows": [
+          48006927,
+          48006009
+        ],
+        "route_hops": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14
+        ],
+        "routing_swaps_for_udd": 404,
+        "basis": [
+          2,
+          3,
+          1,
+          2,
+          1,
+          3
+        ],
+        "projector_probability": "1/48",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 88,
+            "rejected": 4008
+          },
+          "udd": {
+            "accepted": 90,
+            "rejected": 4006
+          }
+        }
+      },
+      {
+        "group": 16,
+        "colour_rows": [
+          48006336,
+          48006341,
+          48006699,
+          48006829,
+          48006830,
+          48006835
+        ],
+        "lower_weak_rows": [
+          48006010,
+          48006118
+        ],
+        "route_hops": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14,
+          14
+        ],
+        "routing_swaps_for_udd": 408,
+        "basis": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 17,
+        "colour_rows": [
+          48006929,
+          48011162,
+          48011185,
+          48011186,
+          48006061,
+          48006077
+        ],
+        "lower_weak_rows": [
+          48006298,
+          48006330
+        ],
+        "route_hops": [
+          13,
+          13,
+          13,
+          13,
+          14,
+          14,
+          14,
+          14
+        ],
+        "routing_swaps_for_udd": 416,
+        "basis": [
+          3,
+          1,
+          1,
+          3,
+          2,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 18,
+        "colour_rows": [
+          48006096,
+          48006100,
+          48006102,
+          48006158,
+          48006307,
+          48006334
+        ],
+        "lower_weak_rows": [
+          48006700,
+          48006863
+        ],
+        "route_hops": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "routing_swaps_for_udd": 432,
+        "basis": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 19,
+        "colour_rows": [
+          48006356,
+          48006836,
+          48006861,
+          48006875,
+          48006888,
+          48006894
+        ],
+        "lower_weak_rows": [
+          48011168,
+          48011173
+        ],
+        "route_hops": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "routing_swaps_for_udd": 432,
+        "basis": [
+          2,
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 20,
+        "colour_rows": [
+          48006933,
+          48011191,
+          48011209,
+          48011929,
+          48006095,
+          48006115
+        ],
+        "lower_weak_rows": [
+          48011612,
+          48006105
+        ],
+        "route_hops": [
+          14,
+          14,
+          14,
+          14,
+          15,
+          15,
+          14,
+          15
+        ],
+        "routing_swaps_for_udd": 444,
+        "basis": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 21,
+        "colour_rows": [
+          48006120,
+          48006146,
+          48006147,
+          48006166,
+          48006310,
+          48006860
+        ],
+        "lower_weak_rows": [
+          48006697,
+          48006833
+        ],
+        "route_hops": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "routing_swaps_for_udd": 464,
+        "basis": [
+          3,
+          1,
+          1,
+          2,
+          3,
+          2
+        ],
+        "projector_probability": "1/48",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 87,
+            "rejected": 4009
+          },
+          "udd": {
+            "accepted": 99,
+            "rejected": 3997
+          }
+        }
+      },
+      {
+        "group": 22,
+        "colour_rows": [
+          48006902,
+          48011177,
+          48005930,
+          48006049,
+          48006051,
+          48006101
+        ],
+        "lower_weak_rows": [
+          48011179,
+          48011187
+        ],
+        "route_hops": [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        "routing_swaps_for_udd": 480,
+        "basis": [
+          2,
+          3,
+          1,
+          2,
+          1,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 23,
+        "colour_rows": [
+          48006329,
+          48006339,
+          48006358,
+          48006857,
+          48006873,
+          48006874
+        ],
+        "lower_weak_rows": [
+          48011212,
+          48011611
+        ],
+        "route_hops": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        "routing_swaps_for_udd": 488,
+        "basis": [
+          1,
+          3,
+          3,
+          1,
+          2,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 24,
+        "colour_rows": [
+          48006879,
+          48006904,
+          48011174,
+          48011175,
+          48011190,
+          48011210
+        ],
+        "lower_weak_rows": [
+          48011932,
+          48006103
+        ],
+        "route_hops": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          16
+        ],
+        "routing_swaps_for_udd": 492,
+        "basis": [
+          1,
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 25,
+        "colour_rows": [
+          48011257,
+          48011931,
+          48005941,
+          48006052,
+          48006054,
+          48006070
+        ],
+        "lower_weak_rows": [
+          48006151,
+          48006303
+        ],
+        "route_hops": [
+          16,
+          16,
+          17,
+          17,
+          17,
+          17,
+          16,
+          16
+        ],
+        "routing_swaps_for_udd": 512,
+        "basis": [
+          2,
+          2,
+          1,
+          3,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 26,
+        "colour_rows": [
+          48006152,
+          48006340,
+          48006350,
+          48006360,
+          48006377,
+          48006378
+        ],
+        "lower_weak_rows": [
+          48006899,
+          48011180
+        ],
+        "route_hops": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          16
+        ],
+        "routing_swaps_for_udd": 520,
+        "basis": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 27,
+        "colour_rows": [
+          48006383,
+          48006779,
+          48006813,
+          48006814,
+          48006900,
+          48006921
+        ],
+        "lower_weak_rows": [
+          48011623,
+          48011930
+        ],
+        "route_hops": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          16
+        ],
+        "routing_swaps_for_udd": 520,
+        "basis": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 28,
+        "colour_rows": [
+          48006923,
+          48011618,
+          48011624,
+          48005929,
+          48005935,
+          48006046
+        ],
+        "lower_weak_rows": [
+          48005932,
+          48006069
+        ],
+        "route_hops": [
+          17,
+          17,
+          17,
+          18,
+          18,
+          18,
+          17,
+          17
+        ],
+        "routing_swaps_for_udd": 540,
+        "basis": [
+          1,
+          3,
+          1,
+          3,
+          2,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 29,
+        "colour_rows": [
+          48006072,
+          48006092,
+          48006144,
+          48006249,
+          48006380,
+          48006389
+        ],
+        "lower_weak_rows": [
+          48006113,
+          48006114
+        ],
+        "route_hops": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          17,
+          17
+        ],
+        "routing_swaps_for_udd": 552,
+        "basis": [
+          2,
+          1,
+          2,
+          3,
+          2,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 30,
+        "colour_rows": [
+          48006816,
+          48006866,
+          48006877,
+          48006895,
+          48006897,
+          48006898
+        ],
+        "lower_weak_rows": [
+          48006880,
+          48006901
+        ],
+        "route_hops": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          17,
+          17
+        ],
+        "routing_swaps_for_udd": 552,
+        "basis": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 31,
+        "colour_rows": [
+          48006935,
+          48011184,
+          48011224,
+          48011266,
+          48011620,
+          48005936
+        ],
+        "lower_weak_rows": [
+          48011171,
+          48011183
+        ],
+        "route_hops": [
+          18,
+          18,
+          18,
+          18,
+          18,
+          19,
+          17,
+          17
+        ],
+        "routing_swaps_for_udd": 556,
+        "basis": [
+          1,
+          3,
+          3,
+          3,
+          2,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 32,
+        "colour_rows": [
+          48006053,
+          48006055,
+          48006060,
+          48006068,
+          48006137,
+          48006349
+        ],
+        "lower_weak_rows": [
+          48005931,
+          48005933
+        ],
+        "route_hops": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          18,
+          18
+        ],
+        "routing_swaps_for_udd": 584,
+        "basis": [
+          3,
+          1,
+          1,
+          2,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 33,
+        "colour_rows": [
+          48006351,
+          48006354,
+          48006765,
+          48006778,
+          48006815,
+          48006819
+        ],
+        "lower_weak_rows": [
+          48006140,
+          48006359
+        ],
+        "route_hops": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          18,
+          18
+        ],
+        "routing_swaps_for_udd": 584,
+        "basis": [
+          3,
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 34,
+        "colour_rows": [
+          48006850,
+          48006892,
+          48006896,
+          48011169,
+          48011216,
+          48011222
+        ],
+        "lower_weak_rows": [
+          48006822,
+          48006890
+        ],
+        "route_hops": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          18,
+          18
+        ],
+        "routing_swaps_for_udd": 584,
+        "basis": [
+          2,
+          3,
+          2,
+          1,
+          2,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 35,
+        "colour_rows": [
+          48011269,
+          48011940,
+          48011942,
+          48005934,
+          48005945,
+          48005954
+        ],
+        "lower_weak_rows": [
+          48011215,
+          48011944
+        ],
+        "route_hops": [
+          19,
+          19,
+          19,
+          20,
+          20,
+          20,
+          18,
+          18
+        ],
+        "routing_swaps_for_udd": 596,
+        "basis": [
+          2,
+          1,
+          3,
+          1,
+          1,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 36,
+        "colour_rows": [
+          48005968,
+          48006042,
+          48006043,
+          48006047,
+          48006050,
+          48006065
+        ],
+        "lower_weak_rows": [
+          48006381,
+          48006792
+        ],
+        "route_hops": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          19,
+          19
+        ],
+        "routing_swaps_for_udd": 616,
+        "basis": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 37,
+        "colour_rows": [
+          48006251,
+          48006301,
+          48006415,
+          48006773,
+          48006797,
+          48006821
+        ],
+        "lower_weak_rows": [
+          48006323,
+          48011213
+        ],
+        "route_hops": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "routing_swaps_for_udd": 624,
+        "basis": [
+          2,
+          1,
+          3,
+          2,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 38,
+        "colour_rows": [
+          48006823,
+          48006855,
+          48006891,
+          48011077,
+          48011079,
+          48011218
+        ],
+        "lower_weak_rows": [
+          48011217,
+          48011666
+        ],
+        "route_hops": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "routing_swaps_for_udd": 624,
+        "basis": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          3
+        ],
+        "projector_probability": "1/48",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 84,
+            "rejected": 4012
+          },
+          "udd": {
+            "accepted": 86,
+            "rejected": 4010
+          }
+        }
+      },
+      {
+        "group": 39,
+        "colour_rows": [
+          48011263,
+          48011267,
+          48011622,
+          48011659,
+          48011933,
+          48011939
+        ],
+        "lower_weak_rows": [
+          47957851,
+          47957881
+        ],
+        "route_hops": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          21,
+          21
+        ],
+        "routing_swaps_for_udd": 632,
+        "basis": [
+          1,
+          1,
+          3,
+          3,
+          2,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 40,
+        "colour_rows": [
+          47957801,
+          47957857,
+          47957858,
+          47957882,
+          47957887,
+          48005948
+        ],
+        "lower_weak_rows": [
+          48005942,
+          48006387
+        ],
+        "route_hops": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "routing_swaps_for_udd": 656,
+        "basis": [
+          2,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 41,
+        "colour_rows": [
+          48005956,
+          48005959,
+          48006252,
+          48006304,
+          48006326,
+          48006421
+        ],
+        "lower_weak_rows": [
+          48006818,
+          48011074
+        ],
+        "route_hops": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "routing_swaps_for_udd": 656,
+        "basis": [
+          2,
+          3,
+          1,
+          1,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 42,
+        "colour_rows": [
+          48006761,
+          48006762,
+          48006776,
+          48006783,
+          48006787,
+          48006810
+        ],
+        "lower_weak_rows": [
+          48011197,
+          48011201
+        ],
+        "route_hops": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "routing_swaps_for_udd": 656,
+        "basis": [
+          3,
+          3,
+          2,
+          3,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 43,
+        "colour_rows": [
+          48006817,
+          48006843,
+          48006847,
+          48006849,
+          48006856,
+          48006925
+        ],
+        "lower_weak_rows": [
+          48011203,
+          48011985
+        ],
+        "route_hops": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "routing_swaps_for_udd": 656,
+        "basis": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 44,
+        "colour_rows": [
+          48011071,
+          48011270,
+          48011277,
+          48011278,
+          48011613,
+          48011668
+        ],
+        "lower_weak_rows": [
+          47957852,
+          48006264
+        ],
+        "route_hops": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        "routing_swaps_for_udd": 664,
+        "basis": [
+          3,
+          2,
+          3,
+          1,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 45,
+        "colour_rows": [
+          48011977,
+          48011979,
+          48011986,
+          47957804,
+          47957860,
+          47957888
+        ],
+        "lower_weak_rows": [
+          48006321,
+          48006410
+        ],
+        "route_hops": [
+          21,
+          21,
+          21,
+          22,
+          22,
+          22,
+          22,
+          22
+        ],
+        "routing_swaps_for_udd": 676,
+        "basis": [
+          3,
+          1,
+          2,
+          2,
+          3,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 46,
+        "colour_rows": [
+          47957905,
+          47957977,
+          48005939,
+          48005946,
+          48005955,
+          48005973
+        ],
+        "lower_weak_rows": [
+          48006803,
+          48006385
+        ],
+        "route_hops": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          23
+        ],
+        "routing_swaps_for_udd": 692,
+        "basis": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 47,
+        "colour_rows": [
+          48006041,
+          48006258,
+          48006413,
+          48006424,
+          48006495,
+          48006775
+        ],
+        "lower_weak_rows": [
+          48006496,
+          48006763
+        ],
+        "route_hops": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          23,
+          23
+        ],
+        "routing_swaps_for_udd": 696,
+        "basis": [
+          1,
+          1,
+          2,
+          1,
+          3,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 48,
+        "colour_rows": [
+          48006798,
+          48006799,
+          48006844,
+          48006865,
+          48011072,
+          48011076
+        ],
+        "lower_weak_rows": [
+          48006806,
+          48011075
+        ],
+        "route_hops": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          23,
+          23
+        ],
+        "routing_swaps_for_udd": 696,
+        "basis": [
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 49,
+        "colour_rows": [
+          48011078,
+          48011200,
+          48011206,
+          48011219,
+          48011245,
+          48011286
+        ],
+        "lower_weak_rows": [
+          48011199,
+          48011633
+        ],
+        "route_hops": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          23,
+          23
+        ],
+        "routing_swaps_for_udd": 696,
+        "basis": [
+          2,
+          2,
+          3,
+          1,
+          2,
+          1
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 50,
+        "colour_rows": [
+          48011953,
+          48011965,
+          48011980,
+          47957802,
+          47957803,
+          47957859
+        ],
+        "lower_weak_rows": [
+          48011660,
+          48005917
+        ],
+        "route_hops": [
+          22,
+          22,
+          22,
+          23,
+          23,
+          23,
+          23,
+          24
+        ],
+        "routing_swaps_for_udd": 712,
+        "basis": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 51,
+        "colour_rows": [
+          47957908,
+          48005957,
+          48005961,
+          48005962,
+          48005971,
+          48005976
+        ],
+        "lower_weak_rows": [
+          48006419,
+          48011086
+        ],
+        "route_hops": [
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        "routing_swaps_for_udd": 728,
+        "basis": [
+          1,
+          2,
+          1,
+          1,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 52,
+        "colour_rows": [
+          48006256,
+          48006260,
+          48006416,
+          48006501,
+          48006519,
+          48006588
+        ],
+        "lower_weak_rows": [
+          48011648,
+          48011954
+        ],
+        "route_hops": [
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        "routing_swaps_for_udd": 728,
+        "basis": [
+          3,
+          3,
+          1,
+          1,
+          3,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 53,
+        "colour_rows": [
+          48006633,
+          48006804,
+          48006809,
+          48006811,
+          48006841,
+          48011069
+        ],
+        "lower_weak_rows": [
+          48011990,
+          48006398
+        ],
+        "route_hops": [
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          25
+        ],
+        "routing_swaps_for_udd": 732,
+        "basis": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 54,
+        "colour_rows": [
+          48011070,
+          48011073,
+          48011198,
+          48011202,
+          48011208,
+          48011248
+        ],
+        "lower_weak_rows": [
+          48011959,
+          48011983
+        ],
+        "route_hops": [
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          25,
+          25
+        ],
+        "routing_swaps_for_udd": 736,
+        "basis": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 55,
+        "colour_rows": [
+          48011288,
+          48011646,
+          48011647,
+          48011968,
+          47957815,
+          47958553
+        ],
+        "lower_weak_rows": [
+          48011242,
+          47957811
+        ],
+        "route_hops": [
+          23,
+          23,
+          23,
+          23,
+          24,
+          24,
+          26,
+          27
+        ],
+        "routing_swaps_for_udd": 756,
+        "basis": [
+          1,
+          2,
+          3,
+          2,
+          3,
+          3
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 56,
+        "colour_rows": [
+          48006328,
+          48006489,
+          48006505,
+          48006507,
+          48006513,
+          48006591
+        ],
+        "lower_weak_rows": [
+          48005926,
+          48011238
+        ],
+        "route_hops": [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          27,
+          27
+        ],
+        "routing_swaps_for_udd": 776,
+        "basis": [
+          1,
+          3,
+          3,
+          1,
+          2,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      },
+      {
+        "group": 57,
+        "colour_rows": [
+          48006772,
+          48006794,
+          48011089,
+          48011091,
+          48011246,
+          48011636
+        ],
+        "lower_weak_rows": [
+          48011948,
+          48011952
+        ],
+        "route_hops": [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          27,
+          27
+        ],
+        "routing_swaps_for_udd": 776,
+        "basis": [
+          3,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "projector_probability": "0",
+        "commissioned_clicks": {
+          "uud": {
+            "accepted": 0,
+            "rejected": 4096
+          },
+          "udd": {
+            "accepted": 0,
+            "rejected": 4096
+          }
+        }
+      }
+    ]
+  },
+  "commissioned_joint_readings": {
+    "shots_per_wedge_per_arm": 4096,
+    "PCG64_seed": 2026120413,
+    "counts_by_custody": {
+      "seeded_basis": {
+        "connected": {
+          "offered": 286720,
+          "charge_rejected": 0,
+          "singlet": 11628,
+          "octets": 172265,
+          "decuplet": 102827
+        },
+        "pair_and_single": {
+          "offered": 204800,
+          "charge_rejected": 0,
+          "singlet": 8312,
+          "octets": 117039,
+          "decuplet": 79449
+        },
+        "three_singletons": {
+          "offered": 81920,
+          "charge_rejected": 0,
+          "singlet": 4739,
+          "octets": 46467,
+          "decuplet": 30714
+        },
+        "unread_outside_camera": {
+          "offered": 28672,
+          "charge_rejected": 0,
+          "receiver_unread": 28672
+        }
+      },
+      "unread_independent_references": {
+        "connected": {
+          "offered": 286720,
+          "charge_rejected": 224643,
+          "singlet": 2253,
+          "octets": 36862,
+          "decuplet": 22962
+        },
+        "pair_and_single": {
+          "offered": 204800,
+          "charge_rejected": 160257,
+          "singlet": 1649,
+          "octets": 26365,
+          "decuplet": 16529
+        },
+        "three_singletons": {
+          "offered": 81920,
+          "charge_rejected": 64011,
+          "singlet": 687,
+          "octets": 10600,
+          "decuplet": 6622
+        },
+        "unread_outside_camera": {
+          "offered": 28672,
+          "charge_rejected": 22496,
+          "receiver_unread": 6176
+        }
+      }
+    }
+  },
+  "wedge_record_fields": [
+    "left",
+    "center",
+    "right",
+    "left_label",
+    "center_label",
+    "right_label",
+    "left_recipient",
+    "center_recipient",
+    "right_recipient",
+    "custody_shape"
+  ],
+  "wedges": [
+    [
+      47957804,
+      47957801,
+      47957977,
+      2,
+      2,
+      1,
+      47957802,
+      47957801,
+      47957977,
+      "pair_and_single"
+    ],
+    [
+      47957977,
+      47957801,
+      48005945,
+      1,
+      2,
+      1,
+      47957977,
+      47957801,
+      48005945,
+      "connected"
+    ],
+    [
+      47957804,
+      47957801,
+      48005945,
+      2,
+      2,
+      1,
+      47957802,
+      47957801,
+      48005945,
+      "pair_and_single"
+    ],
+    [
+      47957804,
+      47957803,
+      48005946,
+      2,
+      3,
+      1,
+      47957802,
+      47957803,
+      48005946,
+      "pair_and_single"
+    ],
+    [
+      47957815,
+      47957803,
+      48005946,
+      3,
+      3,
+      1,
+      47957815,
+      47957803,
+      48005946,
+      "connected"
+    ],
+    [
+      47957804,
+      47957803,
+      47957815,
+      2,
+      3,
+      3,
+      47957802,
+      47957803,
+      47957815,
+      "pair_and_single"
+    ],
+    [
+      47957802,
+      47957804,
+      47957803,
+      3,
+      2,
+      3,
+      47957804,
+      47957802,
+      47957803,
+      "connected"
+    ],
+    [
+      47957801,
+      47957804,
+      47957802,
+      2,
+      2,
+      3,
+      47957801,
+      47957802,
+      47957804,
+      "connected"
+    ],
+    [
+      47957801,
+      47957804,
+      47957803,
+      2,
+      2,
+      3,
+      47957801,
+      47957802,
+      47957803,
+      "three_singletons"
+    ],
+    [
+      47957860,
+      47957857,
+      47957905,
+      3,
+      3,
+      1,
+      47957857,
+      47957860,
+      47957908,
+      "pair_and_single"
+    ],
+    [
+      47957860,
+      47957858,
+      48006047,
+      3,
+      1,
+      1,
+      47957857,
+      47957858,
+      48006047,
+      "pair_and_single"
+    ],
+    [
+      47957858,
+      47957860,
+      47957859,
+      1,
+      3,
+      2,
+      47957858,
+      47957857,
+      47957859,
+      "three_singletons"
+    ],
+    [
+      47957857,
+      47957860,
+      47957858,
+      3,
+      3,
+      1,
+      47957860,
+      47957857,
+      47957858,
+      "connected"
+    ],
+    [
+      47957857,
+      47957860,
+      47957859,
+      3,
+      3,
+      2,
+      47957860,
+      47957857,
+      47957859,
+      "connected"
+    ],
+    [
+      47957857,
+      47957905,
+      47957908,
+      3,
+      1,
+      1,
+      47957860,
+      47957908,
+      47957905,
+      "pair_and_single"
+    ],
+    [
+      47958553,
+      47958169,
+      48006489,
+      3,
+      1,
+      3,
+      47958556,
+      47958169,
+      48006492,
+      "three_singletons"
+    ],
+    [
+      47958169,
+      47958553,
+      47958556,
+      1,
+      3,
+      2,
+      47958169,
+      47958556,
+      47958553,
+      "connected"
+    ],
+    [
+      48005936,
+      48005935,
+      48005941,
+      1,
+      2,
+      1,
+      48005935,
+      48005936,
+      48005941,
+      "connected"
+    ],
+    [
+      48005934,
+      48005936,
+      48005935,
+      1,
+      1,
+      2,
+      48005934,
+      48005935,
+      48005936,
+      "connected"
+    ],
+    [
+      48005930,
+      48005941,
+      48005935,
+      1,
+      1,
+      2,
+      48005930,
+      48005941,
+      48005936,
+      "pair_and_single"
+    ],
+    [
+      47957801,
+      48005945,
+      48006137,
+      2,
+      1,
+      1,
+      47957801,
+      48005945,
+      48006137,
+      "connected"
+    ],
+    [
+      48005948,
+      48005946,
+      48005957,
+      1,
+      1,
+      2,
+      48005947,
+      48005946,
+      48005957,
+      "pair_and_single"
+    ],
+    [
+      47957803,
+      48005946,
+      48005957,
+      3,
+      1,
+      2,
+      47957803,
+      48005946,
+      48005957,
+      "connected"
+    ],
+    [
+      47957803,
+      48005946,
+      48005948,
+      3,
+      1,
+      1,
+      47957803,
+      48005946,
+      48005947,
+      "pair_and_single"
+    ],
+    [
+      48005956,
+      48005954,
+      48005959,
+      2,
+      2,
+      3,
+      48005956,
+      48005954,
+      48005959,
+      "connected"
+    ],
+    [
+      48005954,
+      48005956,
+      48005955,
+      2,
+      2,
+      1,
+      48005954,
+      48005956,
+      48005955,
+      "connected"
+    ],
+    [
+      48005939,
+      48005962,
+      48005973,
+      2,
+      1,
+      1,
+      48005939,
+      48005962,
+      48005976,
+      "pair_and_single"
+    ],
+    [
+      48005962,
+      48005973,
+      48005976,
+      1,
+      1,
+      3,
+      48005962,
+      48005976,
+      48005973,
+      "connected"
+    ],
+    [
+      48005980,
+      48005979,
+      48011162,
+      2,
+      1,
+      1,
+      48005977,
+      48005979,
+      48011164,
+      "three_singletons"
+    ],
+    [
+      48005991,
+      48005979,
+      48011162,
+      2,
+      1,
+      1,
+      48005991,
+      48005979,
+      48011164,
+      "pair_and_single"
+    ],
+    [
+      48005980,
+      48005979,
+      48005991,
+      2,
+      1,
+      2,
+      48005977,
+      48005979,
+      48005991,
+      "pair_and_single"
+    ],
+    [
+      48005984,
+      48005983,
+      48005989,
+      3,
+      3,
+      3,
+      48005983,
+      48005984,
+      48005989,
+      "connected"
+    ],
+    [
+      48005981,
+      48005984,
+      48005983,
+      1,
+      3,
+      3,
+      48005981,
+      48005983,
+      48005984,
+      "connected"
+    ],
+    [
+      48005983,
+      48005989,
+      48005992,
+      3,
+      3,
+      2,
+      48005984,
+      48005989,
+      48005992,
+      "pair_and_single"
+    ],
+    [
+      48005979,
+      48005991,
+      48005986,
+      1,
+      2,
+      1,
+      48005979,
+      48005991,
+      48005986,
+      "connected"
+    ],
+    [
+      48006000,
+      48005997,
+      48006029,
+      2,
+      1,
+      3,
+      48005997,
+      48006000,
+      48006029,
+      "connected"
+    ],
+    [
+      48006000,
+      48005999,
+      48006005,
+      2,
+      3,
+      1,
+      48005997,
+      48005999,
+      48006005,
+      "pair_and_single"
+    ],
+    [
+      48005997,
+      48006000,
+      48005999,
+      1,
+      2,
+      3,
+      48006000,
+      48005997,
+      48005999,
+      "connected"
+    ],
+    [
+      48005994,
+      48006005,
+      48005999,
+      1,
+      1,
+      3,
+      48005994,
+      48006005,
+      48005999,
+      "connected"
+    ],
+    [
+      48006016,
+      48006013,
+      48011185,
+      1,
+      3,
+      1,
+      48006013,
+      48006016,
+      48011185,
+      "connected"
+    ],
+    [
+      48006029,
+      48006017,
+      48006109,
+      3,
+      2,
+      2,
+      48006029,
+      48006017,
+      48006109,
+      "connected"
+    ],
+    [
+      48006017,
+      48006029,
+      48006032,
+      2,
+      3,
+      3,
+      48006017,
+      48006029,
+      48006032,
+      "connected"
+    ],
+    [
+      48005997,
+      48006029,
+      48006017,
+      1,
+      3,
+      2,
+      48006000,
+      48006029,
+      48006017,
+      "pair_and_single"
+    ],
+    [
+      48005997,
+      48006029,
+      48006032,
+      1,
+      3,
+      3,
+      48006000,
+      48006029,
+      48006032,
+      "pair_and_single"
+    ],
+    [
+      47957858,
+      48006047,
+      48006053,
+      1,
+      1,
+      3,
+      47957858,
+      48006047,
+      48006056,
+      "pair_and_single"
+    ],
+    [
+      48006052,
+      48006049,
+      48006813,
+      3,
+      2,
+      2,
+      48006049,
+      48006052,
+      48006816,
+      "pair_and_single"
+    ],
+    [
+      48006055,
+      48006050,
+      48006815,
+      1,
+      1,
+      1,
+      48006055,
+      48006050,
+      48006815,
+      "connected"
+    ],
+    [
+      48006042,
+      48006053,
+      48006047,
+      2,
+      3,
+      1,
+      48006042,
+      48006056,
+      48006047,
+      "three_singletons"
+    ],
+    [
+      48006046,
+      48006054,
+      48006051,
+      2,
+      3,
+      1,
+      48006046,
+      48006054,
+      48006051,
+      "connected"
+    ],
+    [
+      48006043,
+      48006055,
+      48006050,
+      1,
+      1,
+      1,
+      48006043,
+      48006055,
+      48006050,
+      "connected"
+    ],
+    [
+      48006096,
+      48006094,
+      48006102,
+      1,
+      1,
+      1,
+      48006095,
+      48006094,
+      48006104,
+      "three_singletons"
+    ],
+    [
+      48006096,
+      48006095,
+      48006101,
+      1,
+      2,
+      2,
+      48006095,
+      48006096,
+      48006101,
+      "connected"
+    ],
+    [
+      48006094,
+      48006096,
+      48006095,
+      1,
+      1,
+      2,
+      48006094,
+      48006095,
+      48006096,
+      "connected"
+    ],
+    [
+      48006017,
+      48006109,
+      48006112,
+      2,
+      2,
+      2,
+      48006017,
+      48006109,
+      48006112,
+      "connected"
+    ],
+    [
+      48006147,
+      48006158,
+      48006166,
+      1,
+      3,
+      2,
+      48006147,
+      48006160,
+      48006166,
+      "three_singletons"
+    ],
+    [
+      48006252,
+      48006251,
+      48006778,
+      1,
+      2,
+      2,
+      48006251,
+      48006252,
+      48006778,
+      "connected"
+    ],
+    [
+      48006260,
+      48006258,
+      48006783,
+      3,
+      1,
+      3,
+      null,
+      48006258,
+      48006783,
+      "unread_outside_camera"
+    ],
+    [
+      48006300,
+      48006297,
+      48006681,
+      3,
+      3,
+      3,
+      48006299,
+      48006297,
+      48006681,
+      "pair_and_single"
+    ],
+    [
+      48006300,
+      48006299,
+      48006682,
+      3,
+      1,
+      2,
+      48006299,
+      48006300,
+      48006682,
+      "connected"
+    ],
+    [
+      48006297,
+      48006300,
+      48006299,
+      3,
+      3,
+      1,
+      48006297,
+      48006299,
+      48006300,
+      "connected"
+    ],
+    [
+      48006340,
+      48006339,
+      48006350,
+      1,
+      3,
+      1,
+      48006339,
+      48006340,
+      48006350,
+      "connected"
+    ],
+    [
+      48006329,
+      48006377,
+      48006380,
+      1,
+      2,
+      2,
+      48006329,
+      48006377,
+      48006379,
+      "pair_and_single"
+    ],
+    [
+      48006249,
+      48006377,
+      48006329,
+      3,
+      2,
+      1,
+      48006249,
+      48006377,
+      48006329,
+      "connected"
+    ],
+    [
+      48006249,
+      48006377,
+      48006380,
+      3,
+      2,
+      2,
+      48006249,
+      48006377,
+      48006379,
+      "pair_and_single"
+    ],
+    [
+      48006380,
+      48006378,
+      48006389,
+      2,
+      1,
+      3,
+      48006379,
+      48006378,
+      48006389,
+      "pair_and_single"
+    ],
+    [
+      48006377,
+      48006380,
+      48006378,
+      2,
+      2,
+      1,
+      48006377,
+      48006379,
+      48006378,
+      "three_singletons"
+    ],
+    [
+      48006378,
+      48006389,
+      48006383,
+      1,
+      3,
+      2,
+      48006378,
+      48006389,
+      48006384,
+      "pair_and_single"
+    ],
+    [
+      48006403,
+      48006406,
+      48006408,
+      1,
+      2,
+      2,
+      48006403,
+      48006408,
+      48006406,
+      "connected"
+    ],
+    [
+      48006415,
+      48006421,
+      48006424,
+      3,
+      3,
+      1,
+      48006415,
+      48006421,
+      48006422,
+      "pair_and_single"
+    ],
+    [
+      48006492,
+      48006489,
+      48006809,
+      2,
+      3,
+      2,
+      48006489,
+      48006492,
+      48006809,
+      "connected"
+    ],
+    [
+      47958169,
+      48006489,
+      48006809,
+      1,
+      3,
+      2,
+      47958169,
+      48006492,
+      48006809,
+      "three_singletons"
+    ],
+    [
+      47958169,
+      48006489,
+      48006492,
+      1,
+      3,
+      2,
+      47958169,
+      48006492,
+      48006489,
+      "connected"
+    ],
+    [
+      48006710,
+      48006702,
+      48006735,
+      3,
+      1,
+      1,
+      48006712,
+      48006702,
+      48006736,
+      "three_singletons"
+    ],
+    [
+      48006715,
+      48006727,
+      48006728,
+      2,
+      3,
+      3,
+      48006715,
+      48006727,
+      48006726,
+      "pair_and_single"
+    ],
+    [
+      48006715,
+      48006727,
+      48006722,
+      2,
+      3,
+      3,
+      48006715,
+      48006727,
+      48006722,
+      "connected"
+    ],
+    [
+      48006722,
+      48006727,
+      48006728,
+      3,
+      3,
+      3,
+      48006722,
+      48006727,
+      48006726,
+      "pair_and_single"
+    ],
+    [
+      48006725,
+      48006728,
+      48006727,
+      3,
+      3,
+      3,
+      48006725,
+      48006726,
+      48006727,
+      "three_singletons"
+    ],
+    [
+      48006702,
+      48006735,
+      48006736,
+      1,
+      1,
+      3,
+      48006702,
+      48006736,
+      48006735,
+      "connected"
+    ],
+    [
+      48006702,
+      48006735,
+      48006741,
+      1,
+      1,
+      3,
+      48006702,
+      48006736,
+      48006741,
+      "three_singletons"
+    ],
+    [
+      48006736,
+      48006735,
+      48006741,
+      3,
+      1,
+      3,
+      48006735,
+      48006736,
+      48006741,
+      "connected"
+    ],
+    [
+      48006797,
+      48006765,
+      48006897,
+      3,
+      3,
+      3,
+      48006797,
+      48006765,
+      48006900,
+      "pair_and_single"
+    ],
+    [
+      48006773,
+      48006776,
+      48006775,
+      2,
+      2,
+      1,
+      48006776,
+      48006773,
+      48006775,
+      "connected"
+    ],
+    [
+      48006041,
+      48006809,
+      48006489,
+      1,
+      2,
+      3,
+      48006044,
+      48006809,
+      48006492,
+      "three_singletons"
+    ],
+    [
+      48006816,
+      48006813,
+      48006857,
+      1,
+      2,
+      1,
+      48006813,
+      48006816,
+      48006860,
+      "pair_and_single"
+    ],
+    [
+      48006049,
+      48006813,
+      48006857,
+      2,
+      2,
+      1,
+      48006052,
+      48006816,
+      48006860,
+      "three_singletons"
+    ],
+    [
+      48006049,
+      48006813,
+      48006816,
+      2,
+      2,
+      1,
+      48006052,
+      48006816,
+      48006813,
+      "pair_and_single"
+    ],
+    [
+      48006050,
+      48006815,
+      48006816,
+      1,
+      1,
+      1,
+      48006050,
+      48006815,
+      48006813,
+      "pair_and_single"
+    ],
+    [
+      48006050,
+      48006815,
+      48006821,
+      1,
+      1,
+      3,
+      48006050,
+      48006815,
+      48006821,
+      "connected"
+    ],
+    [
+      48006816,
+      48006815,
+      48006821,
+      1,
+      1,
+      3,
+      48006813,
+      48006815,
+      48006821,
+      "pair_and_single"
+    ],
+    [
+      48006814,
+      48006816,
+      48006815,
+      1,
+      1,
+      1,
+      48006814,
+      48006813,
+      48006815,
+      "three_singletons"
+    ],
+    [
+      48006813,
+      48006816,
+      48006814,
+      2,
+      1,
+      1,
+      48006816,
+      48006813,
+      48006814,
+      "connected"
+    ],
+    [
+      48006813,
+      48006816,
+      48006815,
+      2,
+      1,
+      1,
+      48006816,
+      48006813,
+      48006815,
+      "connected"
+    ],
+    [
+      48006810,
+      48006821,
+      48006815,
+      3,
+      3,
+      1,
+      48006810,
+      48006821,
+      48006815,
+      "connected"
+    ],
+    [
+      48006861,
+      48006829,
+      48006913,
+      2,
+      3,
+      3,
+      48006861,
+      48006832,
+      48006913,
+      "three_singletons"
+    ],
+    [
+      48006844,
+      48006843,
+      48006855,
+      1,
+      3,
+      2,
+      48006841,
+      48006843,
+      48006855,
+      "pair_and_single"
+    ],
+    [
+      48006841,
+      48006844,
+      48006843,
+      2,
+      1,
+      3,
+      48006844,
+      48006841,
+      48006843,
+      "connected"
+    ],
+    [
+      48006855,
+      48006850,
+      48006895,
+      2,
+      2,
+      3,
+      48006855,
+      48006850,
+      48006896,
+      "pair_and_single"
+    ],
+    [
+      48006843,
+      48006855,
+      48006856,
+      3,
+      2,
+      2,
+      48006843,
+      48006855,
+      48006856,
+      "connected"
+    ],
+    [
+      48006843,
+      48006855,
+      48006850,
+      3,
+      2,
+      2,
+      48006843,
+      48006855,
+      48006850,
+      "connected"
+    ],
+    [
+      48006850,
+      48006855,
+      48006856,
+      2,
+      2,
+      2,
+      48006850,
+      48006855,
+      48006856,
+      "connected"
+    ],
+    [
+      48006813,
+      48006857,
+      48006860,
+      2,
+      1,
+      2,
+      48006816,
+      48006860,
+      48006857,
+      "pair_and_single"
+    ],
+    [
+      48006762,
+      48006891,
+      48006892,
+      3,
+      3,
+      3,
+      48006762,
+      48006891,
+      48006890,
+      "pair_and_single"
+    ],
+    [
+      48006850,
+      48006895,
+      48006896,
+      2,
+      3,
+      2,
+      48006850,
+      48006896,
+      48006895,
+      "connected"
+    ],
+    [
+      48006765,
+      48006897,
+      48006900,
+      3,
+      3,
+      2,
+      48006765,
+      48006900,
+      48006897,
+      "connected"
+    ],
+    [
+      48006897,
+      48006900,
+      48006898,
+      3,
+      2,
+      3,
+      48006900,
+      48006897,
+      48006898,
+      "connected"
+    ],
+    [
+      48006894,
+      48006902,
+      48006904,
+      1,
+      2,
+      3,
+      48006894,
+      48006902,
+      48006901,
+      "pair_and_single"
+    ],
+    [
+      48006721,
+      48006909,
+      48006912,
+      3,
+      1,
+      2,
+      48006721,
+      48006912,
+      48006909,
+      "connected"
+    ],
+    [
+      48006910,
+      48006931,
+      48006932,
+      2,
+      3,
+      3,
+      48006910,
+      48006932,
+      48006931,
+      "connected"
+    ],
+    [
+      48006929,
+      48006932,
+      48006931,
+      3,
+      3,
+      3,
+      48006929,
+      48006931,
+      48006932,
+      "connected"
+    ],
+    [
+      48011072,
+      48011069,
+      48011089,
+      1,
+      2,
+      2,
+      48011071,
+      48011069,
+      48011089,
+      "pair_and_single"
+    ],
+    [
+      48011072,
+      48011070,
+      48011078,
+      1,
+      3,
+      2,
+      48011071,
+      48011070,
+      48011078,
+      "pair_and_single"
+    ],
+    [
+      48011078,
+      48011070,
+      48011091,
+      2,
+      3,
+      2,
+      48011078,
+      48011070,
+      48011091,
+      "connected"
+    ],
+    [
+      48011072,
+      48011070,
+      48011091,
+      1,
+      3,
+      2,
+      48011071,
+      48011070,
+      48011091,
+      "pair_and_single"
+    ],
+    [
+      48011072,
+      48011071,
+      48011077,
+      1,
+      3,
+      2,
+      48011071,
+      48011072,
+      48011077,
+      "connected"
+    ],
+    [
+      48011070,
+      48011072,
+      48011071,
+      3,
+      1,
+      3,
+      48011070,
+      48011071,
+      48011072,
+      "connected"
+    ],
+    [
+      48011069,
+      48011072,
+      48011070,
+      2,
+      1,
+      3,
+      48011069,
+      48011071,
+      48011070,
+      "three_singletons"
+    ],
+    [
+      48011069,
+      48011072,
+      48011071,
+      2,
+      1,
+      3,
+      48011069,
+      48011071,
+      48011072,
+      "connected"
+    ],
+    [
+      48011069,
+      48011089,
+      48011092,
+      2,
+      2,
+      2,
+      48011069,
+      48011089,
+      null,
+      "unread_outside_camera"
+    ],
+    [
+      48006013,
+      48011185,
+      48011209,
+      3,
+      1,
+      2,
+      48006016,
+      48011185,
+      48011212,
+      "three_singletons"
+    ],
+    [
+      48011200,
+      48011198,
+      48011206,
+      2,
+      1,
+      3,
+      48011197,
+      48011198,
+      48011206,
+      "pair_and_single"
+    ],
+    [
+      48011206,
+      48011198,
+      48011219,
+      3,
+      1,
+      1,
+      48011206,
+      48011198,
+      48011219,
+      "connected"
+    ],
+    [
+      48011200,
+      48011198,
+      48011219,
+      2,
+      1,
+      1,
+      48011197,
+      48011198,
+      48011219,
+      "pair_and_single"
+    ],
+    [
+      48011198,
+      48011206,
+      48011208,
+      1,
+      3,
+      1,
+      48011198,
+      48011206,
+      48011208,
+      "connected"
+    ],
+    [
+      48011232,
+      48011230,
+      48011275,
+      2,
+      3,
+      3,
+      null,
+      48011230,
+      48011275,
+      "unread_outside_camera"
+    ],
+    [
+      48011248,
+      48011245,
+      48011277,
+      3,
+      2,
+      3,
+      48011245,
+      48011248,
+      48011280,
+      "pair_and_single"
+    ],
+    [
+      48011248,
+      48011246,
+      48011254,
+      3,
+      1,
+      3,
+      48011245,
+      48011246,
+      48011256,
+      "three_singletons"
+    ],
+    [
+      48011245,
+      48011248,
+      48011246,
+      2,
+      3,
+      1,
+      48011248,
+      48011245,
+      48011246,
+      "connected"
+    ],
+    [
+      48011270,
+      48011267,
+      48011278,
+      2,
+      1,
+      1,
+      48011272,
+      48011267,
+      48011278,
+      "pair_and_single"
+    ],
+    [
+      48011230,
+      48011275,
+      48011276,
+      3,
+      3,
+      2,
+      48011230,
+      48011275,
+      48011273,
+      "pair_and_single"
+    ],
+    [
+      48011274,
+      48011276,
+      48011275,
+      2,
+      2,
+      3,
+      48011274,
+      48011273,
+      48011275,
+      "three_singletons"
+    ],
+    [
+      48011273,
+      48011276,
+      48011274,
+      1,
+      2,
+      2,
+      48011276,
+      48011273,
+      48011274,
+      "connected"
+    ],
+    [
+      48011273,
+      48011276,
+      48011275,
+      1,
+      2,
+      3,
+      48011276,
+      48011273,
+      48011275,
+      "connected"
+    ],
+    [
+      48011267,
+      48011278,
+      48011286,
+      1,
+      1,
+      1,
+      48011267,
+      48011278,
+      48011288,
+      "pair_and_single"
+    ],
+    [
+      48011278,
+      48011286,
+      48011288,
+      1,
+      1,
+      1,
+      48011278,
+      48011288,
+      48011286,
+      "connected"
+    ],
+    [
+      48011647,
+      48011653,
+      48011656,
+      3,
+      3,
+      2,
+      48011648,
+      48011653,
+      null,
+      "unread_outside_camera"
+    ],
+    [
+      48011642,
+      48011653,
+      48011647,
+      3,
+      3,
+      3,
+      48011642,
+      48011653,
+      48011648,
+      "pair_and_single"
+    ],
+    [
+      48011642,
+      48011653,
+      48011656,
+      3,
+      3,
+      2,
+      48011642,
+      48011653,
+      null,
+      "unread_outside_camera"
+    ],
+    [
+      48011646,
+      48011654,
+      48011656,
+      2,
+      2,
+      2,
+      48011646,
+      48011654,
+      null,
+      "unread_outside_camera"
+    ],
+    [
+      48011653,
+      48011656,
+      48011654,
+      3,
+      2,
+      2,
+      48011653,
+      null,
+      48011654,
+      "unread_outside_camera"
+    ],
+    [
+      48011169,
+      48011933,
+      48011977,
+      1,
+      2,
+      3,
+      48011172,
+      48011933,
+      48011977,
+      "pair_and_single"
+    ],
+    [
+      48011940,
+      48011939,
+      48011986,
+      1,
+      3,
+      2,
+      48011937,
+      48011939,
+      48011986,
+      "pair_and_single"
+    ],
+    [
+      48011942,
+      48011939,
+      48011986,
+      3,
+      3,
+      2,
+      48011942,
+      48011939,
+      48011986,
+      "connected"
+    ],
+    [
+      48011940,
+      48011939,
+      48011942,
+      1,
+      3,
+      3,
+      48011937,
+      48011939,
+      48011942,
+      "pair_and_single"
+    ],
+    [
+      48011953,
+      48011977,
+      48011980,
+      1,
+      3,
+      2,
+      48011953,
+      48011977,
+      48011980,
+      "connected"
+    ],
+    [
+      48011933,
+      48011977,
+      48011953,
+      2,
+      3,
+      1,
+      48011933,
+      48011977,
+      48011953,
+      "connected"
+    ],
+    [
+      48011933,
+      48011977,
+      48011980,
+      2,
+      3,
+      2,
+      48011933,
+      48011977,
+      48011980,
+      "connected"
+    ],
+    [
+      48011977,
+      48011980,
+      48011979,
+      3,
+      2,
+      1,
+      48011977,
+      48011980,
+      48011979,
+      "connected"
+    ]
+  ]
+}

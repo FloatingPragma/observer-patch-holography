@@ -1,0 +1,733 @@
+{
+  "source_sha256": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+  "owners_stationary_home_donor": [
+    48006007,
+    48006002,
+    48006004
+  ],
+  "home_pairs_local": [
+    [
+      0,
+      1
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "released_seams": 92,
+  "exterior_contact": {
+    "home_port": 0,
+    "peer_owner": 48006719,
+    "peer_port": 3
+  },
+  "single_cell_boundary_floors_0_to_8": [
+    0,
+    5,
+    8,
+    9,
+    10,
+    11,
+    10,
+    11,
+    10
+  ],
+  "arbitrary_complete_cells_boundary_floors_0_to_8": [
+    0,
+    5,
+    8,
+    9,
+    10,
+    11,
+    10,
+    11,
+    10
+  ],
+  "singlet_pairing_reads": [
+    {
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "original_pairs": 1,
+      "joint_antisymmetric_probability": "0"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "original_pairs": 3,
+      "joint_antisymmetric_probability": "1"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "original_pairs": 1,
+      "joint_antisymmetric_probability": "0"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "original_pairs": 1,
+      "joint_antisymmetric_probability": "0"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "original_pairs": 1,
+      "joint_antisymmetric_probability": "0"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "original_pairs": 1,
+      "joint_antisymmetric_probability": "0"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "original_pairs": 1,
+      "joint_antisymmetric_probability": "0"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "original_pairs": 0,
+      "joint_antisymmetric_probability": "1/4"
+    }
+  ],
+  "uud": {
+    "weak_local_ports": [
+      11
+    ],
+    "tag_local_ports": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        7,
+        10,
+        11
+      ]
+    ],
+    "tag_sizes": [
+      2,
+      2,
+      3
+    ],
+    "tag_charge_thirds": [
+      2,
+      2,
+      -1
+    ],
+    "total_charge_thirds": 3,
+    "occupied_vacant_bonds": 11,
+    "source_mean": "101",
+    "source_variance": "17/4",
+    "all_red_mean": "95",
+    "all_red_variance": "7/2",
+    "complete_configuration_floor": 88,
+    "disconnected_or_independent_floor": 120,
+    "one_named_quark_plus_two_floor": 152,
+    "three_independent_quarks_floor": 200,
+    "all_fragment_partitions": [
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "floor": 280
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "floor": 264
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "floor": 232
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "floor": 248
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          4
+        ],
+        "floor": 200
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          2,
+          3
+        ],
+        "floor": 216
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          5
+        ],
+        "floor": 168
+      },
+      {
+        "fragment_sizes": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "floor": 232
+      },
+      {
+        "fragment_sizes": [
+          1,
+          2,
+          4
+        ],
+        "floor": 184
+      },
+      {
+        "fragment_sizes": [
+          1,
+          3,
+          3
+        ],
+        "floor": 184
+      },
+      {
+        "fragment_sizes": [
+          1,
+          6
+        ],
+        "floor": 120
+      },
+      {
+        "fragment_sizes": [
+          2,
+          2,
+          3
+        ],
+        "floor": 200
+      },
+      {
+        "fragment_sizes": [
+          2,
+          5
+        ],
+        "floor": 152
+      },
+      {
+        "fragment_sizes": [
+          3,
+          4
+        ],
+        "floor": 152
+      }
+    ],
+    "subthreshold_spectral_weight_at_least": "1444/1461",
+    "connected_at_every_exposure_at_least": "19/32",
+    "all_home_gateways_open_mean": "219/2",
+    "all_home_gateways_open_variance": "9/2",
+    "subthreshold_with_exterior_at_least": "49/51",
+    "connected_with_exterior_at_least": "21/64"
+  },
+  "udd": {
+    "weak_local_ports": [
+      11,
+      4
+    ],
+    "tag_local_ports": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        9,
+        4
+      ],
+      [
+        7,
+        10,
+        11
+      ]
+    ],
+    "tag_sizes": [
+      2,
+      3,
+      3
+    ],
+    "tag_charge_thirds": [
+      2,
+      -1,
+      -1
+    ],
+    "total_charge_thirds": 0,
+    "occupied_vacant_bonds": 10,
+    "source_mean": "187/2",
+    "source_variance": "9/2",
+    "all_red_mean": "175/2",
+    "all_red_variance": "15/4",
+    "complete_configuration_floor": 80,
+    "disconnected_or_independent_floor": 128,
+    "one_named_quark_plus_two_floor": 144,
+    "three_independent_quarks_floor": 208,
+    "all_fragment_partitions": [
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "floor": 320
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "floor": 304
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "floor": 272
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "floor": 288
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        "floor": 240
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          2,
+          3
+        ],
+        "floor": 256
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          1,
+          5
+        ],
+        "floor": 208
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "floor": 272
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          2,
+          4
+        ],
+        "floor": 224
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          3,
+          3
+        ],
+        "floor": 224
+      },
+      {
+        "fragment_sizes": [
+          1,
+          1,
+          6
+        ],
+        "floor": 160
+      },
+      {
+        "fragment_sizes": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "floor": 240
+      },
+      {
+        "fragment_sizes": [
+          1,
+          2,
+          5
+        ],
+        "floor": 192
+      },
+      {
+        "fragment_sizes": [
+          1,
+          3,
+          4
+        ],
+        "floor": 192
+      },
+      {
+        "fragment_sizes": [
+          1,
+          7
+        ],
+        "floor": 128
+      },
+      {
+        "fragment_sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "floor": 256
+      },
+      {
+        "fragment_sizes": [
+          2,
+          2,
+          4
+        ],
+        "floor": 208
+      },
+      {
+        "fragment_sizes": [
+          2,
+          3,
+          3
+        ],
+        "floor": 208
+      },
+      {
+        "fragment_sizes": [
+          2,
+          6
+        ],
+        "floor": 144
+      },
+      {
+        "fragment_sizes": [
+          3,
+          5
+        ],
+        "floor": 160
+      },
+      {
+        "fragment_sizes": [
+          4,
+          4
+        ],
+        "floor": 160
+      }
+    ],
+    "subthreshold_spectral_weight_at_least": "529/531",
+    "connected_at_every_exposure_at_least": "23/32",
+    "all_home_gateways_open_mean": "102",
+    "all_home_gateways_open_variance": "19/4",
+    "subthreshold_with_exterior_at_least": "2704/2723",
+    "connected_with_exterior_at_least": "13/24"
+  }
+}
