@@ -80,6 +80,15 @@ theorem resident_energy (e f : ℝ) :
     (e-f)*Real.log 5 =
       (10*Real.log 5/243)*((12/5+243*e/10)-(12/5+243*f/10)) := by ring
 
+/-- Every normalized transfer sees the same rim entropy contrast after adjoining
+a fixed number of equally distinguishable finishes to each outside reading. -/
+theorem constant_refinement_contrast {ι : Type*} [Fintype ι] (d v : ι → ℝ) (k : ℝ)
+    (hd : ∀ i, 0 < d i) (hk : 0 < k) (hv : ∑ i, v i = 0) :
+    ∑ i, v i * Real.log (k * d i) = ∑ i, v i * Real.log (d i) := by
+  simp_rw [Real.log_mul hk.ne' (hd _).ne', mul_add]
+  rw [Finset.sum_add_distrib, ← Finset.sum_mul, hv, zero_mul, zero_add]
+
+assert_no_sorry constant_refinement_contrast
 assert_no_sorry resident_energy
 assert_no_sorry rim_stationary
 assert_no_sorry rim_ceiling
