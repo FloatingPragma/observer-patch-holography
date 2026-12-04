@@ -35,9 +35,9 @@ def half_integrals(mu, closest):
     return tuple(quad(f, 0, end, epsabs=1e-12, epsrel=1e-12)[0] for f in (angle, time))
 
 
-def ray(mu):
+def ray(mu, separation=BEACON_ANGLE):
     closest = brentq(
-        lambda r: 2 * half_integrals(mu, r)[0] - BEACON_ANGLE, 4, 10, xtol=1e-13
+        lambda r: 2 * half_integrals(mu, r)[0] - separation, 4, 10, xtol=1e-13
     )
     phi, travel = half_integrals(mu, closest)
     impact = closest / sqrt(1 - 2 * mu / closest)
@@ -82,7 +82,7 @@ def ray(mu):
     require(
         abs(clock_native - clock) < 1e-8
         and abs(alpha_native - bending) < 1e-10
-        and abs(2 * phi_native - BEACON_ANGLE) < 1e-10,
+        and abs(2 * phi_native - separation) < 1e-10,
         "Carrier and static optical surveys differ",
     )
     return {
