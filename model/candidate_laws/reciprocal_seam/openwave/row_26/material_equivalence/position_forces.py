@@ -12,7 +12,8 @@ from pathlib import Path
 from tools.strict_json import loads
 from ....electric import CHARGE_THIRDS, repair_terms, swap_term
 from ...receipts import matches
-from ..rim_capacity.acquire import GUARD, KAPPA, MANIFESTS, SHARED, load
+from ..rim_capacity.acquire import KAPPA, SHARED, load
+from .material import verify_booking
 
 
 HERE = Path(__file__).resolve().parent
@@ -31,16 +32,13 @@ def require(condition, message):
 
 
 def geometry(archive):
+    verify_booking(archive)
     ring = archive["exterior_ring"]
     sources = archive["source_owners"]
     pairs = [tuple(edge) for edge in archive["source_bonds"]]
     circuit = [tuple(sorted((a, b))) for a, b in zip(ring, ring[1:] + ring[:1], strict=True)]
     sites = ring + sorted({a for pair in pairs for a in pair} - set(ring))
     edges = pairs + circuit
-    require(len(set(ring)) == 6 and len(set(edges)) == 18
-            and archive["manifests"] == MANIFESTS
-            and [bond for bond in pairs if set(bond) & set(ring)] == [tuple(sorted((ring[0], GUARD)))],
-            "The enrolled source-ring contact differs")
     links = [(sites.index(a), sites.index(b)) for a, b in edges]
     return sites, sources, edges, links
 

@@ -15,7 +15,7 @@ Use the six owners and exterior ring from the [same-source energy measurement](.
 The matched Level 202 cuts at radii 3000 and 7904 in release
 `20261203-electric-seams-v1` have manifest digests
 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`
-and `c13ed79a95c83f92dfc2f181ffbe23c0950cdb9551cc4770e94538aed1cac`,
+and `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`,
 respectively. The executable checks the [deposited geometry and source readings](../source_force/readings.json).
 These releases take place on fresh replicas of those bookings.
 
@@ -98,8 +98,8 @@ on the other source bonds.
 At nominal exposure $1/16$, the finite release bounds the mean all-sector
 change in $2J$ between $1.8061\times10^{-5}$ and $2.2158\times10^{-5}$.
 Allowing the four arms their separately inferred hand intervals widens it
-to $[1.4176,2.6044]\times10^{-5}$. The one-tag read gives
-$[1.4108,2.5976]\times10^{-5}$ with the same timing uncertainty. These
+to $[1.5466,2.4754]\times10^{-5}$. The one-tag read gives
+$[1.5398,2.4686]\times10^{-5}$ with the same timing uncertainty. These
 are bounds on ensemble expectations. For example, four independent banks
 of $2^{40}$ actual signed material readouts would each lie within
 $4\times10^{-6}$ of its mean except with joint probability at most
@@ -110,11 +110,15 @@ The hand is a local red/green exchange on the already enrolled mouth bond,
 booked on matched replicas. The two stocks carry equal charge and load.
 After a quarter-turn preload their probability of observing the swapped
 colours is $(1+\sin t)/2$. Each of the four seeded count banks takes
-$2^{50}$ Bernoulli samples at the release setting. Over the calibrated
-branch $0\le t\le1/8$ the derivative exceeds $1/3$. An absolute frequency
+$2^{50}$ Bernoulli samples at the release setting. An absolute frequency
 error of $2^{-24}$ on each bank has simultaneous coverage above 99.7%
-by Hoeffding's inequality. The time bound includes rounding of the simulated
-hand probability. The hand comparison uses the same local duration on its
+by Hoeffding's inequality. The receiver widens that interval by one count
+for numerical rounding, then inverts the increasing exchange probability
+on $0\le t\le1/8$ using upper and lower bounds on the sine series.
+Only the observed count enters the time estimate. Counts incompatible
+with the calibrated branch fail the read. The release calculation uses the
+largest difference between either endpoint and its booked exposure.
+The hand comparison uses the same local duration on its
 matched release and calibration replicas. This condition supplies no
 observer-independent time or proper length for the ring.
 

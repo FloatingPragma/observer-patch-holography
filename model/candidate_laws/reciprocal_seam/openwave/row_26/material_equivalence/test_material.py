@@ -6,6 +6,7 @@ from fractions import Fraction as Q
 from math import comb, factorial
 
 import numpy as np
+import pytest
 from scipy.sparse import coo_matrix
 
 from model.candidate_laws.reciprocal_seam.electric import swap_term
@@ -113,3 +114,32 @@ def test_full_generator_against_literal_native_walks():
 
 def test_complete_release_and_hand_deposit():
     assert matches(read.RECEIPT,read.report())
+
+
+@pytest.mark.parametrize("change", ("owner_order", "missing_station", "reverse_ring", "reverse_bond", "kernel"))
+def test_source_booking_rejects_substitutions(change):
+    survey = json.loads(material.SURVEY.read_bytes())
+    if change == "owner_order":
+        survey["source_owners"].reverse()
+    elif change == "missing_station":
+        survey["exterior_ring"][4] = 987654321
+    elif change == "reverse_ring":
+        ring = survey["exterior_ring"]
+        ring[1:] = reversed(ring[1:])
+    elif change == "reverse_bond":
+        survey["source_bonds"][0].reverse()
+    else:
+        survey["native_primary_kernel_sha256"] = "0"*64
+    with pytest.raises(ValueError, match="booking differs"):
+        material.prepare(survey,0,4)
+
+
+def test_hand_decodes_the_observed_count_across_its_calibrated_branch():
+    for exposure in (Q(0), Q(1, 32), Q(3, 32), Q(1, 8)):
+        lower, upper = read.hand_probability(exposure)
+        count = round(read.HAND_SHOTS*(lower+upper)/2)
+        start, end = read.decode_hand(count)
+        assert start <= exposure*read.SCALE <= end
+        assert not start <= read.TIME*read.SCALE <= end
+    with pytest.raises(ValueError, match="inconsistent"):
+        read.decode_hand(3*read.HAND_SHOTS//4)

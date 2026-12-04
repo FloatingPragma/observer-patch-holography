@@ -1,13 +1,15 @@
 """Coherent release with all twelve measured source bonds and six ring bonds."""
 
-import json
 from collections import defaultdict
 from fractions import Fraction as Q
+from functools import cache
 from math import factorial, isqrt
 from pathlib import Path
 
+from tools.strict_json import load as read_json
 from ....electric import CHARGE_THIRDS, repair_terms, swap_term
-from ..rim_capacity.acquire import GUARD, KAPPA, MANIFESTS, SHARED, load
+from ..rim_capacity.acquire import BIRTHS, GUARD, KAPPA, MANIFESTS, PRIVATE, SHARED, load
+from ..source_force.measure import ring_at
 
 
 HERE = Path(__file__).resolve().parent
@@ -21,16 +23,58 @@ def require(test, message):
         raise ValueError(message)
 
 
+@cache
+def enrolled_source():
+    """Reconstruct the oriented circuit from the independent deposited survey."""
+    wide = read_json(HERE.parent / "instrumented_survey/wide-readings.json")
+    native = read_json(HERE.parent / "agreed_records/receipt.json")
+    archive = wide["archive"]
+    cuts = {f"level202-r{r}": digest for r,digest in wide["manifests"].items()}
+    require(wide["release"] == native["release"] == "20261203-electric-seams-v1"
+            and cuts == native["manifests"] == MANIFESTS
+            and wide["replay"]["native"]["kernel_sha256"] == native["wasm_sha256"]
+            and wide["replay"]["native"]["electric_reader_sha256"] == native["collider_electric_reader_sha256"],
+            "The source and survey have different release or kernel ancestry")
+    owners = archive["owners"]
+    mouth = native["exterior_witness"]
+    require(owners == native["owners"] and archive["outside"][0] == mouth
+            and owners[3] == native["shared_guard"] == GUARD and owners[-1] == native["private_guard"] == PRIVATE
+            and tuple(map(tuple, archive["primary_pairs"])) == SHARED
+            and tuple(map(tuple, archive["birth_pairs"])) == BIRTHS,
+            "Different primary source owners, witness or repair order")
+    for shared, private in ((1,1),(0,1),(1,0)):
+        require([0,2,0,shared,2,private] in archive["primary_openings"], "Unenrolled source opening")
+    peers = defaultdict(dict)
+    for a,b in archive["edges"]:
+        peers[a][b] = b
+        peers[b][a] = a
+    ring = list(ring_at(mouth, owners, peers.__getitem__))
+    bonds = sorted({tuple(sorted((a,b))) for a in owners for b in peers[a]})
+    contact = tuple(sorted((GUARD,mouth)))
+    require(len(ring) == len(set(ring)) == 6 and len(bonds) == 12
+            and [bond for bond in bonds if set(ring).intersection(bond)] == [contact],
+            "The enrolled source does not have the measured six-site, single-contact circuit")
+    return wide, ring, bonds, contact
+
+
+def verify_booking(force):
+    wide, ring, bonds, contact = enrolled_source()
+    require(force["manifests"] == MANIFESTS
+            and force["native_primary_kernel_sha256"] == wide["replay"]["native"]["kernel_sha256"]
+            and force["source_owners"] == wide["archive"]["owners"] and force["exterior_ring"] == ring
+            and list(map(tuple, force["source_bonds"])) == bonds and tuple(force["contact"]) == contact,
+            "Material booking differs from the independently enrolled circuit or primary kernel")
+    return wide
+
+
 def prepare(survey, tag, guard, *, private=4):
     """Keep the coherences inside each orthogonal primary collar record."""
+    verify_booking(survey)
     ring = survey["exterior_ring"]
     source = survey["source_owners"]
     bonds = [tuple(e) for e in survey["source_bonds"]]
     circuit = [tuple(sorted((a, b))) for a, b in zip(ring, ring[1:] + ring[:1], strict=True)]
     edges = bonds + circuit
-    require(len(ring) == 6 and len(set(edges)) == 18 and
-            survey["contact"] == sorted((GUARD, ring[0])) and survey["manifests"] == MANIFESTS,
-            "The mounted source or its unique ring contact differs")
     sites = ring + sorted({a for e in bonds for a in e} - set(ring))
     medium = 4 - tag
     opening = dict.fromkeys(sites, 4)

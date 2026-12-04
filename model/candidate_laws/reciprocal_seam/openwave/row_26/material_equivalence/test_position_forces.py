@@ -12,6 +12,37 @@ def test_complete_deposit():
     assert matches(forces.OUTPUT, forces.experiment())
 
 
+def test_exchange_parity_prepares_the_two_flagged_launches():
+    sites, owners, edges, _ = forces.geometry(load(forces.SURVEY))
+    for tag, medium in forces.PAIRS:
+        primary = forces.source(sites, owners, edges, medium, guard=0)
+        for a in range(6):
+            b = (a + 1) % 6
+            edge = edges.index(tuple(sorted((sites[a], sites[b]))))
+            left = forces.at_station(primary, a, tag)
+            right = forces.at_station(primary, b, tag)
+            assert left.keys().isdisjoint(right)
+            swapped = {}
+            for (word, field, record), amplitude in left.items():
+                term = forces.swap_term(word[a], word[b], field[edge])
+                assert term.flux == field[edge] and term.amplitude == 1
+                updated = list(word)
+                updated[a], updated[b] = term.left, term.right
+                swapped[tuple(updated), field, record] = amplitude
+            assert swapped == right
+            # The two unnormalized projective updates (I ± S)/2 retain
+            # complete source, flux and collar records on both branches.
+            flags = []
+            for sign in (-1, 1):
+                projected = {k: v/2 for k, v in left.items()}
+                projected.update({k: sign*v/2 for k, v in swapped.items()})
+                assert sum(v*v for v in projected.values()) == Q(1, 2)
+                flags.append(projected)
+            odd, even = flags
+            assert sum(odd[k]*v for k, v in even.items()) == 0
+            assert all(even[k]+odd[k] == left.get(k, 0) for k in even)
+
+
 def test_a_failure_contrast_cannot_be_renormalized_away():
     panel = load(forces.OUTPUT)["panels"]["native"]["records"]["0,4"]
     arms = [[[Q(p) for p in row] for row in arm]

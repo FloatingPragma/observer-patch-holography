@@ -9,9 +9,10 @@ const root = resolve(process.argv[2], "docs/LSS");
 const binary = readFileSync(resolve(root, "engine/lss.wasm"));
 const modulePath = resolve(root, "electric-field.js");
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
-assert.equal(hash(binary), "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0");
+const source = JSON.parse(readFileSync(new URL("../agreed_records/receipt.json", import.meta.url), "utf8"));
+assert.equal(hash(binary), source.wasm_sha256);
 assert.equal(hash(readFileSync(modulePath, "utf8").replaceAll("\r\n", "\n")),
-  "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6");
+  source.collider_electric_reader_sha256);
 const kernel = (await WebAssembly.instantiate(binary)).instance.exports;
 const { ElectricField, materialTerms, rational, showFraction } = await import(pathToFileURL(modulePath));
 const expected = JSON.parse(readFileSync(0, "utf8"));

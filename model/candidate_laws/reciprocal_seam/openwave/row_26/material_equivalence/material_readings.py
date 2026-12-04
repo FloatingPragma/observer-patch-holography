@@ -1,6 +1,7 @@
 """Reproduce the two scheduled neutral releases and the matched local hand readings."""
 
 import argparse
+from bisect import bisect_left, bisect_right
 from fractions import Fraction as Q
 from hashlib import sha256
 import json
@@ -18,6 +19,8 @@ RECEIPT = HERE / "recoil.json"
 SCALE = 10**12
 TIME = Q(1,16)
 DEGREE = 10
+HAND_SHOTS = 2**50
+HAND_LIMIT = Q(1, 8)
 TAGS = (0,4)
 GUARDS = (4,0)
 OBSERVABLES = [*(f"one_tag_at_{j}" for j in range(6)), "outside_one_tag_sector",
@@ -33,29 +36,46 @@ def difference(rows):
     return sum((rows[tag,0] - rows[tag,4])/2 for tag in TAGS)
 
 
+def hand_probability(t):
+    """Enclose (1 + sin(t))/2 on the calibrated monotone branch."""
+    require(0 <= t <= HAND_LIMIT, "Hand exposure outside the calibrated branch")
+    lower = sum((-1)**k*t**(2*k+1)/factorial(2*k+1) for k in range(6))
+    upper = lower + t**13/factorial(13)
+    return (1 + lower)/2, (1 + upper)/2
+
+
+def decode_hand(hits):
+    """Invert the observed frequency alone, rounding the exposure out to picounits."""
+    require(0 <= hits <= HAND_SHOTS, "Invalid local hand count")
+    # Four Hoeffding intervals fail jointly with probability at most 8 exp(-8).
+    # One extra count covers rounding of the simulator's binomial probability.
+    sample = Q(hits, HAND_SHOTS)
+    tolerance = Q(1, 2**24) + Q(1, HAND_SHOTS)
+    low, high = sample - tolerance, sample + tolerance
+    require(high >= Q(1, 2) and low <= hand_probability(HAND_LIMIT)[1],
+            "Count is inconsistent with the calibrated hand branch")
+    last = int(HAND_LIMIT*SCALE)
+    grid = range(last + 1)
+    # Both alternating polynomial bounds increase throughout this branch.
+    first_possible = bisect_left(grid, low, key=lambda n: hand_probability(Q(n, SCALE))[1])
+    first_excluded = bisect_right(grid, high, key=lambda n: hand_probability(Q(n, SCALE))[0])
+    return [max(0, first_possible - 1), min(last, first_excluded)]
+
+
 def hand(t, rng):
     # A red/green quarter-turn opens the exchange hand at maximum sensitivity.
-    # The two colours both carry e/3 and have equal material load.
     for a,b in ((1,2),(2,1)):
         term = swap_term(a,b,0)
         require((term.left,term.right,term.flux,term.amplitude) == (b,a,0,1),
                 "Two-colour swap disturbed charge or the facing stock record")
-    # Alternating Taylor bounds enclose the exact probability before sampling.
-    lower = sum((-1)**k*t**(2*k+1)/factorial(2*k+1) for k in range(6))
-    upper = lower + t**13/factorial(13)
-    low, high = (1+lower)/2, (1+upper)/2
+    low, high = hand_probability(t)
     require(high-low < Q(1,2**60), "Unresolved hand probability")
-    shots = 2**50
     probability = float((low+high)/2)
-    hits = int(rng.binomial(shots, probability))
-    # Four Bernoulli banks: 8 exp(-2 N eps^2) = 8 exp(-8) < .003.
-    # The extra dyadic unit covers numerical rounding in the sampler's input.
-    eps = Q(1,2**24) + Q(1,2**50)
-    sample = Q(hits,shots)
-    # On [0,1/8] p'(t) = cos(t)/2 > 1/3, using cos(t) >= 1 - t^2/2.
-    radius = 3*(eps + max(abs(low-sample),abs(high-sample)))
-    return dict(shots=shots, exchanged_at_both_ends=hits,
-                time_interval_picounits=rounded_interval(t,radius)), radius
+    hits = int(rng.binomial(HAND_SHOTS, probability))
+    interval = decode_hand(hits)
+    deviation = max(abs(t - Q(endpoint, SCALE)) for endpoint in interval)
+    return dict(shots=HAND_SHOTS, exchanged_at_both_ends=hits,
+                time_interval_picounits=interval), deviation
 
 
 def report():

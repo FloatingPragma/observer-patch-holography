@@ -14,6 +14,7 @@ from tools.strict_json import load as read_json
 from ....electric import CHARGE_THIRDS, repair_terms, swap_term
 from ...receipts import matches
 from ..rim_capacity.acquire import KAPPA, load
+from .material import verify_booking
 
 
 HERE = Path(__file__).resolve().parent
@@ -32,23 +33,18 @@ def require(ok, message):
 
 
 def wiring():
-    survey = read_json(HERE.parent / "instrumented_survey/wide-readings.json")
     force = read_json(HERE.parent / "source_force/readings.json")
+    survey = verify_booking(force)
     archive = survey["archive"]
     ring = force["exterior_ring"]
     contact = force["contact"]
     edges = {tuple(sorted(e)) for e in archive["edges"]}
-    require(len(ring) == SIZE and len(set(ring)) == SIZE and ring[0] in contact
-            and all(tuple(sorted((a, b))) in edges for a, b in zip(ring, ring[1:] + ring[:1]))
-            and tuple(sorted(contact)) in edges, "Source or ring wiring differs")
     reserves = {}
     for i in (4, 5):
         spares = {b for edge in edges if ring[i] in edge for b in edge
                   if b not in ring and b not in archive["owners"]}
         require(len(spares) == 1, "The launcher needs a named outside reserve")
         reserves[str(ring[i])] = spares.pop()
-    require(all(force["manifests"][f"level202-r{r}"] == digest
-                for r, digest in survey["manifests"].items()), "Archive cuts differ")
     guard = next(a for a in contact if a != ring[0])
     for stock in (UPPER, HOLE):
         branches = [dict(zip(archive["owners"], (0, 6, 0, stock, 6, 4), strict=True))]

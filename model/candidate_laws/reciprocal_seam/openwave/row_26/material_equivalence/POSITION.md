@@ -27,9 +27,18 @@ is $1+2\kappa(\mathrm{load}(t)-\mathrm{load}(m))^2$. The recurrence checks all
 six launch columns for every pair. Their free winding energy differences are
 identical.
 
-For neighbours $a,b$, prepare the tag in
-$(|a\rangle\pm|b\rangle)/\sqrt{2}$ on separate replicas. For an edge away
-from the mouth, mix the chosen launch equally with a mouth-localized tag.
+For neighbours $a,b$, supply a sharp tag at $a$ and medium at $b$ on
+matched replicas. Commission a parity-preserving exchange measurement on
+their bond with projective updates $(I\pm S_{ab})/2$. The dressed swap
+$S_{ab}$ moves the tag to $b$ with the same seam reading because the two
+labels carry equal charge. The observers retain both parity flags. Each
+occurs with probability one half and prepares the corresponding real
+standing packet $(|a\rangle\pm|b\rangle)/\sqrt{2}$. The projective update
+is part of the launch apparatus. Subsequent material evolution predicts
+the position records conditional on that flag.
+
+For an edge away from the mouth, mix each flagged launch equally with
+fresh trials carrying a mouth-localized tag.
 This keeps the mouth marginal half tag, half medium on every edge and both
 phases. The localized subensemble appears with the same weight for both
 signs. Inverting the tag and medium therefore leaves the presented source
