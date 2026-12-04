@@ -33,3 +33,17 @@ An independent calculation uses the oriented edge-by-face incidence \(C\). Its G
 Two controls recover a real shift. Holding all faces on the first booking delays the entire signed trace by one appointment. A changed law applies the same two positive electric and magnetic kicks to the same oriented incidence in the opposite order. It retains the divergence and the characteristic polynomial, but the electric reading at every head shifts one appointment for these zero-initial-magnetic probes. Thus measuring the poles alone cannot certify the timing. Together, the three-arm energy, launch direction and impulse comparisons distinguish a shifted free signal from a shifted detector alarm. The Row 27 null-ray, observer-clock and astronomical calibration premises remain open here.
 
 Run `python -m model.candidate_laws.reciprocal_seam.openwave.row_27.source_response.optics --verify` to reproduce the receipt from the deposited wiring.
+
+## Can the same receiver tell which source fired and whether the probe was withheld?
+
+On the four-route preparation, the receiver at 1557806884 stops its local hand at the first *balanced* crossing of 1/36. It retains two further bits at that event, one for each probe polarity whose one-sided excess reached the threshold. Fresh replicas reproduce the deposited 13-appointment balanced histories at both heads, the six ordinary one-sided alarms, and the two withheld-source alarms. The stored quadrature counts also reproduce both original timing intervals. [Four-route acquisition](../../row_26/four_routes/README.md#4-make-an-optical-detector-that-can-appear-to-register-a-delay)
+
+| Released right source | Bits at the ordinary arrival (+ probe, − probe) | Bits after withholding the probe one booking |
+|---|---|---|
+| Negative tour | 1, 0 | 0, 1 |
+| Blank | 1, 1 | 1, 1 |
+| Positive tour | 0, 1 | 1, 0 |
+
+The right-tour field changes sign between the two arrivals, from −2/3 to +59/27 above blank. The same two bits can therefore represent opposite sources. The independently calibrated local hand distinguishes early from late. With the earlier signed source calibration fixing the polarity convention, the two bits then identify the source in **all six preparations**. Each new preparation has a separate simulated clock bank, with at least 97% simultaneous coverage over the six. The smallest margin of the two one-sided comparisons from their threshold is 5/324 in excess-energy units. This recovers the source orientation and an imposed launch delay on the declared three-source, two-launch menu. The balanced time alone carries no source label. [Decoder and counts](pulse-reader.json) · [Executable](pulse_reader.py)
+
+Run `python -m model.candidate_laws.reciprocal_seam.openwave.row_27.source_response.pulse_reader --verify` to reproduce this comparison.

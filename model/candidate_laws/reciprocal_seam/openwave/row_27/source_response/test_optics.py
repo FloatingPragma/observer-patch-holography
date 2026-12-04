@@ -5,6 +5,7 @@ import pytest
 from model.candidate_laws.reciprocal_seam.openwave.row_27.source_response.optics import (
     RECEIPT, contrasts, experiment, matches,
 )
+from model.candidate_laws.reciprocal_seam.openwave.row_27.source_response import pulse_reader
 
 
 @pytest.fixture(scope="module")
@@ -37,3 +38,14 @@ def test_rank_direction_and_rejected_material_preparation(measured):
 def test_detector_rejects_nonreciprocal_tag_contrasts():
     with pytest.raises(ValueError, match="polarization"):
         contrasts([(Q(1),)], [(Q(3),)], [(Q(0),)])
+
+
+def test_source_and_wait_from_local_clock_and_two_polarities():
+    measured = pulse_reader.experiment()
+    assert matches(pulse_reader.OUT, measured)
+    bits = {(r["source"], r["withheld"]): tuple(r["bits_plus_minus"]) for r in measured["cases"]}
+    assert bits[-1, 0] == bits[1, 1] == (True, False)
+    assert bits[1, 0] == bits[-1, 1] == (False, True)
+    assert bits[0, 0] == bits[0, 1] == (True, True)
+    with pytest.raises(ValueError, match="Clock does not separate"):
+        pulse_reader.decode((.31, .88), (True, False), [-1, 1])
