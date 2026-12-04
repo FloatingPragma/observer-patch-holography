@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+The [Newton/GEM audit](NEWTON_GEM_AUDIT.md) traces the available source, range and clock comparisons through the finite Einstein bound and identifies the inputs needed for the attractive inverse-square conclusion and the coupling.
+
 On six graphs from the pre-electric Collider exchange apparatus, an exterior observer can distinguish two preparations of a compact charge by launching a second weak tag and counting the return. The same meter also distinguishes preparations at equal charge, address and energy. In a separate experiment, 38 source observers switch their measured internal energy while near and far observers compare clock rates. Homogeneous exchange gives a source-dependent clock gain consistent with zero. Opposite imposed energy couplings produce resolved rate changes of opposite signs. [Exterior readings and remote clocks](compact_probe/README.md)
 
 The collider's two-source aperture supplies a separate test of what ranging alone determines. Across all 64 configurations the five optical readings exclude constant radial acceleration at equal acquisition intervals, with all source assignments admitted. Two time assignments reproduce the same range history with uniform outward motion or outward motion decelerating under an attractive inverse-square law. The optical record has arrival times within each acquisition and no measured duration between acquisitions. [Range reconstruction, controls and clock witnesses](collider_ranging/README.md)

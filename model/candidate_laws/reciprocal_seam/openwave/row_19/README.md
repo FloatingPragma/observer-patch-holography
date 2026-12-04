@@ -2,6 +2,8 @@
 
 **OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
 
+The Level 202 neutral three-tag chamber adds a finite bound on a below-breakup cohort. Its energy and retention refer to the commissioned chamber. [Joint charge, energy and connected-occupation test](FILTERED_NEUTRAL.md)
+
 | What observers read | What the tested records establish |
 | --- | --- |
 | Observer 13 compares the orientations of two prepared seams. | Moving the agreement probability from 1/2 to either 1/4 or 3/4 lowers joint entropy by the same 0.130812 nats. The driven work changes by −1/32 and +1/32 apparatus gap respectively. [Mirrored experiment and Lean bound](entropy_response/README.md) |

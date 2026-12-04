@@ -1,0 +1,151 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "birth_edge": [
+    1557806150,
+    1557806151
+  ],
+  "work_receiver": 1557806886,
+  "owners_with_booked_hand": 2,
+  "owners_with_incoming_copy": 2,
+  "records": [
+    {
+      "address": 1557806148,
+      "archive_row": 52747101,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff050505073300320003002ce40b774d28960b0701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806150,
+      "archive_row": 52747103,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "0001020104183407110031000000146a74cdfb50a3570701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806151,
+      "archive_row": 52747104,
+      "settled_load": 1,
+      "terminal_status": 3,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "02010201061205072d00310032006b1a0a82411b64480302ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806168,
+      "archive_row": 52747121,
+      "settled_load": 0,
+      "terminal_status": 2,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "000000ff040404071000160011006a9d2d950cb8d57a0201ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806169,
+      "archive_row": 52747122,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff010505070b000a000900e103866f13a962dd0701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806171,
+      "archive_row": 52747124,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff050901070a00080016003689e284e5cbc91a0702ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806192,
+      "archive_row": 52747145,
+      "settled_load": 1,
+      "terminal_status": 4,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff01350507110000003300257f9d09fc672e260401ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806856,
+      "archive_row": 52747809,
+      "settled_load": 1,
+      "terminal_status": 1,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff0509050703000200010041e6eb96b616bfe701011e030003000707010001ffffffffffff6100b50006ffff01",
+      "booked_hand": {
+        "peer_address": 1557806859,
+        "chart": 30,
+        "trial": 7,
+        "clock_quadratures": 1,
+        "exposures_pi_over_6": [
+          97,
+          181
+        ]
+      }
+    },
+    {
+      "address": 1557806857,
+      "archive_row": 52747810,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff050901070700100011007d7ad4476216528d0701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806859,
+      "archive_row": 52747812,
+      "settled_load": 2,
+      "terminal_status": 2,
+      "incoming_comparison_slots": [
+        2
+      ],
+      "native_row_hex": "020200ff0606060710002f0002005b3f1f5315aa886b0202ffffffffffffffffffffffffffffff0affffffffffffff01"
+    },
+    {
+      "address": 1557806884,
+      "archive_row": 52747837,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [
+        1
+      ],
+      "native_row_hex": "010101ff050501070f000c00100066484e1060e4faab0701ffffffffffffffffffffffffffff08ffffffffffffffff01"
+    },
+    {
+      "address": 1557806886,
+      "archive_row": 52747839,
+      "settled_load": 1,
+      "terminal_status": 7,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff0505050709000e001500bfec4c7af9d636460701ffffffffffffffffffffffffffffffffffffffffffffff01"
+    },
+    {
+      "address": 1557806887,
+      "archive_row": 52747840,
+      "settled_load": 1,
+      "terminal_status": 1,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff050505070d000e000c0083fac851a941d9bb01021f020102012405000004ffffffffffff6200b60001ffff01",
+      "booked_hand": {
+        "peer_address": 1557806884,
+        "chart": 31,
+        "trial": 36,
+        "clock_quadratures": 4,
+        "exposures_pi_over_6": [
+          98,
+          182
+        ]
+      }
+    },
+    {
+      "address": 1557806904,
+      "archive_row": 52747857,
+      "settled_load": 1,
+      "terminal_status": 4,
+      "incoming_comparison_slots": [],
+      "native_row_hex": "010101ff05350507010000000f007f94d77812f3a7840401ffffffffffffffffffffffffffffffffffffffffffffff01"
+    }
+  ]
+}

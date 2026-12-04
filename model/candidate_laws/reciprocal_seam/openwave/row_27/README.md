@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+On the current Level 202 three-face field chart, the two original booked hands belong to other routes. The signed work receiver and both birth owners have no booked hands in the archive. [Endpoint audit and field controls](FIELD_CLOCK_ENDPOINTS.md)
+
 **Reciprocal Seam, complete 80-observer sphere.** Every observer acquired each switched source’s changed inventory. The other observers’ already enrolled paths and matched terminal hands resolved no source-dependent change. Observers did record different material transfers and different booking outcomes nearby. [Paired experiment and source witness](../row_26/EXTERIOR_SOURCE.md) · [Full observation deposit](../row_26/exterior-source-observations.npz)
 
 ## Three records on the same preparations

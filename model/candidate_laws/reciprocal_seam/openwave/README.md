@@ -10,6 +10,8 @@ The [law design study](law_design/README.md) gives the local form of a charge-pr
 
 ## Parallel experiments on mass and gravity
 
+The current row audits test a [neutral below-breakup cohort](row_19/FILTERED_NEUTRAL.md), the [Newton/GEM source and coupling chain](row_26/NEWTON_GEM_AUDIT.md) and [the clock endpoints of a Level 202 field pulse](row_27/FIELD_CLOCK_ENDPOINTS.md). The three official criteria remain open on this candidate.
+
 | Track | Reading on Reciprocal Seam | Criterion for success |
 | --- | --- | --- |
 | Particle energy and mass · OW-02 | Identify the same excitation by its charge, establish rest relative to the observing apparatus, and measure its energy above an empty-region reference. Compare spectroscopy or recoil with the work balance. | An independently calibrated rest energy predicts a held reading on the same excitation or a second copy. A candidate frequency belongs to the excitation only if the detector distinguishes it from the clock and reservoir. [Particle mass experiment](row_02/README.md) · [Nested entropy and work tests](row_02/ENTROPY_MASS.md) · [Neutral-pair threshold](row_02/NEUTRAL_PAIR_THRESHOLD.md) |
