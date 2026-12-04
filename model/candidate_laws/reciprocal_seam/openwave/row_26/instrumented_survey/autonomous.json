@@ -1,0 +1,234 @@
+{
+  "manifests": {
+    "3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "faces": [
+    [
+      1597173349,
+      1597173357,
+      1597173354,
+      1597173365,
+      1597173373,
+      1597173370
+    ],
+    [
+      1597173353,
+      1597173355,
+      1597173354,
+      1597173357,
+      1597173359,
+      1597173358
+    ]
+  ],
+  "birth_current_pairs": 9,
+  "number_of_protocol_arms": 72,
+  "min_pair_separation_by_mode": {
+    "5": "401765/4782969",
+    "7": "287287/4782969"
+  },
+  "assumed_raw_tap_error_for_resolution": "1/1000",
+  "arms": [
+    {
+      "mode": 5,
+      "sender": 1597173373,
+      "receiver": 1597173359,
+      "trigger": 3,
+      "sent_phase": [
+        "-29/81",
+        "-701/729"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "4/9"
+      ],
+      "second_arrival_phase": [
+        "-701/729",
+        "-6764/6561"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 3,
+      "received_spacing": 3,
+      "received_marks": [
+        "1/3",
+        "-1/3"
+      ]
+    },
+    {
+      "mode": 5,
+      "sender": 1597173373,
+      "receiver": 1597173359,
+      "trigger": 4,
+      "sent_phase": [
+        "-701/729",
+        "-6764/6561"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "4/9"
+      ],
+      "second_arrival_phase": [
+        "-6764/6561",
+        "-31151/59049"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 4,
+      "received_spacing": 4,
+      "received_marks": [
+        "1/3",
+        "-1/3"
+      ]
+    },
+    {
+      "mode": 5,
+      "sender": 1597173359,
+      "receiver": 1597173373,
+      "trigger": 3,
+      "sent_phase": [
+        "-29/81",
+        "-701/729"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "4/9"
+      ],
+      "second_arrival_phase": [
+        "-701/729",
+        "-6764/6561"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 3,
+      "received_spacing": 3,
+      "received_marks": [
+        "-1/3",
+        "1/3"
+      ]
+    },
+    {
+      "mode": 5,
+      "sender": 1597173359,
+      "receiver": 1597173373,
+      "trigger": 4,
+      "sent_phase": [
+        "-701/729",
+        "-6764/6561"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "4/9"
+      ],
+      "second_arrival_phase": [
+        "-6764/6561",
+        "-31151/59049"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 4,
+      "received_spacing": 4,
+      "received_marks": [
+        "-1/3",
+        "1/3"
+      ]
+    },
+    {
+      "mode": 7,
+      "sender": 1597173373,
+      "receiver": 1597173359,
+      "trigger": 3,
+      "sent_phase": [
+        "-59/81",
+        "-811/729"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "2/9"
+      ],
+      "second_arrival_phase": [
+        "-811/729",
+        "-4142/6561"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 3,
+      "received_spacing": 3,
+      "received_marks": [
+        "1/3",
+        "-1/3"
+      ]
+    },
+    {
+      "mode": 7,
+      "sender": 1597173373,
+      "receiver": 1597173359,
+      "trigger": 4,
+      "sent_phase": [
+        "-811/729",
+        "-4142/6561"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "2/9"
+      ],
+      "second_arrival_phase": [
+        "-4142/6561",
+        "20129/59049"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 4,
+      "received_spacing": 4,
+      "received_marks": [
+        "1/3",
+        "-1/3"
+      ]
+    },
+    {
+      "mode": 7,
+      "sender": 1597173359,
+      "receiver": 1597173373,
+      "trigger": 3,
+      "sent_phase": [
+        "-59/81",
+        "-811/729"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "2/9"
+      ],
+      "second_arrival_phase": [
+        "-811/729",
+        "-4142/6561"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 3,
+      "received_spacing": 3,
+      "received_marks": [
+        "-1/3",
+        "1/3"
+      ]
+    },
+    {
+      "mode": 7,
+      "sender": 1597173359,
+      "receiver": 1597173373,
+      "trigger": 4,
+      "sent_phase": [
+        "-811/729",
+        "-4142/6561"
+      ],
+      "first_arrival_phase": [
+        "1",
+        "2/9"
+      ],
+      "second_arrival_phase": [
+        "-4142/6561",
+        "20129/59049"
+      ],
+      "frequency_ratio": "1",
+      "emitted_spacing": 4,
+      "received_spacing": 4,
+      "received_marks": [
+        "-1/3",
+        "1/3"
+      ]
+    }
+  ],
+  "scope": "Each local free-field hand is separated from its background by matched copies. The second mark is triggered by the sender's own field reading, and both arrivals are dated by the other witness's own field reading. The sensitivity bound is for this electric instrument. This does not establish an independent mechanic of proper time for matter."
+}
