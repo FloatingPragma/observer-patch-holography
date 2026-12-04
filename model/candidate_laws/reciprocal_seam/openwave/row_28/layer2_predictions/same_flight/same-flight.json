@@ -58,7 +58,9 @@
         "source": {
           "read_every": 1,
           "fit_readings": 28,
+          "held_forecasts": 65,
           "held_windows": 59,
+          "maximum_forecast_half_width_counts": 348375,
           "meter_counts": [
             -630680398118,
             -2586774334133,
@@ -187,7 +189,9 @@
         "receiver": {
           "read_every": 1,
           "fit_readings": 28,
+          "held_forecasts": 65,
           "held_windows": 59,
+          "maximum_forecast_half_width_counts": 239711,
           "meter_counts": [
             -2929204039095,
             -2000833340952,
@@ -316,7 +320,9 @@
         "receiver_every_other": {
           "read_every": 2,
           "fit_readings": 28,
+          "held_forecasts": 19,
           "held_windows": 13,
+          "maximum_forecast_half_width_counts": 823,
           "meter_counts": [
             -2929204039095,
             380244620310,
@@ -409,7 +415,9 @@
         "source": {
           "read_every": 1,
           "fit_readings": 28,
+          "held_forecasts": 65,
           "held_windows": 59,
+          "maximum_forecast_half_width_counts": 348375,
           "meter_counts": [
             -630680398118,
             -2586774334133,
@@ -538,7 +546,9 @@
         "receiver": {
           "read_every": 1,
           "fit_readings": 28,
+          "held_forecasts": 65,
           "held_windows": 59,
+          "maximum_forecast_half_width_counts": 239711,
           "meter_counts": [
             -2929204039096,
             -2000833340951,
@@ -667,7 +677,9 @@
         "receiver_every_other": {
           "read_every": 2,
           "fit_readings": 28,
+          "held_forecasts": 19,
           "held_windows": 13,
+          "maximum_forecast_half_width_counts": 823,
           "meter_counts": [
             -2929204039096,
             380244620310,
@@ -760,7 +772,9 @@
         "source": {
           "read_every": 1,
           "fit_readings": 28,
+          "held_forecasts": 65,
           "held_windows": 59,
+          "maximum_forecast_half_width_counts": 348375,
           "meter_counts": [
             -630680398118,
             -2586774334133,
@@ -889,7 +903,9 @@
         "receiver": {
           "read_every": 1,
           "fit_readings": 28,
+          "held_forecasts": 65,
           "held_windows": 59,
+          "maximum_forecast_half_width_counts": 1213361,
           "meter_counts": [
             -4056730021906,
             -3070198663304,
@@ -1018,7 +1034,9 @@
         "receiver_every_other": {
           "read_every": 2,
           "fit_readings": 28,
+          "held_forecasts": 19,
           "held_windows": 13,
+          "maximum_forecast_half_width_counts": 2299,
           "meter_counts": [
             -4056730021906,
             591684359439,
@@ -1103,7 +1121,9 @@
     "central_launch_two_visible_lines": {
       "read_every": 1,
       "fit_readings": 28,
+      "held_forecasts": 65,
       "held_windows": 61,
+      "maximum_forecast_half_width_counts": 949,
       "meter_counts": [
         1127525982811,
         1069365322353,

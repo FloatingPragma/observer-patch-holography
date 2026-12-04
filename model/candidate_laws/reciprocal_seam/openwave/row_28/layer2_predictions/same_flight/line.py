@@ -149,16 +149,23 @@ def spectrum(counts, cadence, degree=3):
     rhs_noise = 2*(2**degree + sum(2**j*abs(c) for j, c in enumerate(coeff)))
     uncertainty = inverse_norm*rhs_noise/reserve
     roots = root_brackets(coeff, uncertainty)
-    held = range(nfit+degree, len(readings)-degree)
-    for n in held:
+    # The latest reading in (advance + regress)^degree has coefficient one.
+    # Forecast each unread count from the preceding 2*degree measurements,
+    # starting at the training boundary. The coefficient fit stays frozen.
+    max_bound = 0
+    for t in range(nfit, len(readings)):
+        n = t - degree
         row = [shifted(readings, n, j) for j in range(degree)]
-        residual = shifted(readings, n, degree)+sum(v*c for v, c in zip(row, coeff, strict=True))
+        history = sum(comb(degree, k)*readings[t-2*degree+2*k] for k in range(degree))
+        forecast = -history - sum(v*c for v, c in zip(row, coeff, strict=True))
         bound = rhs_noise + uncertainty*sum(abs(v)+2*2**j for j, v in enumerate(row))
-        require(abs(residual) <= bound, "A reserved temporal reading rejects the recovered lines")
+        max_bound = max(max_bound, bound)
+        require(abs(readings[t]-forecast) <= bound, "A reserved temporal reading rejects the recovered lines")
     # These are principal cosine phases of the retained samples. Interpreting
     # them as unwrapped angles needs the chart's band bound or a denser read.
     phases = [(acos(float(hi/2)), acos(float(lo/2))) for lo, hi in reversed(roots)]
-    return {"read_every": cadence, "fit_readings": nfit, "held_windows": len(held),
+    return {"read_every": cadence, "fit_readings": nfit, "held_forecasts": len(readings)-nfit,
+            "held_windows": len(readings)-nfit-2*degree, "maximum_forecast_half_width_counts": ceil(max_bound),
             "meter_counts": readings, "maximum_coefficient_error": ceil(uncertainty*10**12)/10**12,
             "twice_cosine_in_trillionths":
                 [[floor(lo*10**12), ceil(hi*10**12)] for lo, hi in reversed(roots)],

@@ -25,6 +25,8 @@ def test_spectral_intervals_and_independent_native_controls():
             result = panel[station]
             stride = result["read_every"]
             assert result["held_windows"] > 0
+            assert result["held_forecasts"] == len(result["meter_counts"]) - result["fit_readings"]
+            assert result["maximum_forecast_half_width_counts"] < line.GRID // 100
             for theta, (lo, hi) in zip(expected, result["phase_nanoradians_per_retained_interval"], strict=True):
                 assert lo <= theta*stride*1e9 <= hi
                 assert hi-lo < 16_000
@@ -63,3 +65,12 @@ def test_reject_blank_missing_transition_and_held_residual():
     corrupted[-6] += line.GRID
     with pytest.raises(ValueError, match="reserved temporal reading"):
         line.spectrum(corrupted, 1)
+
+
+@pytest.mark.parametrize("cadence", [1, 2])
+def test_reject_phase_reversal_at_first_held_observation(cadence):
+    counts = line.packet(line.MARKS, line.TICKS)["receiver_meter"]
+    first_held_tick = 32 + 28*cadence
+    broken = [v if t < first_held_tick else -v for t, v in enumerate(counts, 1)]
+    with pytest.raises(ValueError, match="reserved temporal reading"):
+        line.spectrum(broken, cadence)
