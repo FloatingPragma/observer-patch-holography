@@ -1,0 +1,1728 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "catalogue_sha256": "ee56043a4217bc850349d01222ff3b3aa857cf2a870c18bf35d565d9aa7c2512",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "permutation_seed": 20261204,
+  "permutations_per_run": 8191,
+  "runs": {
+    "level1": {
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "receipt_sha256": "696ff9de1900d06fc81503b3ef0945a331f2ad425d12af8c7b9dfa305a44a762",
+      "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+      "electric_summary_sha256": "b300aaaec031c8658d5b978c65585b411ec8a117dd4dec7b7a67bb12c432e967",
+      "seed": 2026120113,
+      "coverage": "all native observers through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 80,
+      "all_journals": {
+        "all_receivers": 80,
+        "total_memberships": 6400,
+        "receiver0_home": {
+          "origin": 0,
+          "version": 0,
+          "native_slot": 3,
+          "initial_load": 0,
+          "next_new_origins": 3
+        },
+        "smallest_readable_component": 80,
+        "largest_readable_component": 80,
+        "owners_in_singletons": 0,
+        "seal_version_min_median_max": [
+          12,
+          12.0,
+          14
+        ]
+      },
+      "receiver_history": {
+        "origins": 80,
+        "last_productive_version": 11,
+        "first_peak_version": 7,
+        "peak_arrivals": 12,
+        "last_arrivals": 2,
+        "loads_0_1_2": [
+          12,
+          56,
+          12
+        ],
+        "arrivals_per_normalized_version_bin": [
+          1,
+          3,
+          4,
+          5,
+          8,
+          9,
+          9,
+          12,
+          12,
+          10,
+          5,
+          2
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "origin_counts": [
+            4,
+            4,
+            5,
+            17,
+            21,
+            12,
+            10,
+            7
+          ],
+          "nonunit_counts": [
+            2,
+            3,
+            2,
+            6,
+            3,
+            5,
+            1,
+            2
+          ],
+          "scan": {
+            "first_late_version": 6,
+            "signed_early_z": 1.77515,
+            "max_scan_randomization_p": 0.3492431640625
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 0,
+            "first_late_version": 6,
+            "signed_early_z": 1.77515,
+            "max_scan_randomization_p": 0.3492431640625
+          }
+        }
+      },
+      "seal_version": 12,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 32,
+          "formed_half_minus_one": 3,
+          "formed_half_neutral": 3
+        },
+        "center_native_address": "0",
+        "gateway_radius": null,
+        "station_count": 80,
+        "same_three_contact_owners": 53,
+        "before_each_contact_nonunit_counts": [
+          17,
+          17,
+          15
+        ],
+        "strict_counts_by_contact": [
+          0,
+          2,
+          3
+        ],
+        "nonzero_flux_counts_by_contact": [
+          0,
+          0,
+          0
+        ],
+        "initial_nonunit": 24,
+        "settled_nonunit": 18,
+        "strict_endpoints": 6,
+        "nonzero_flux_strict_endpoints": 0,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 210,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "b7a1ad4779a0b600253d398703626c3da3654f3cbd24b0d8df2d2f70d7b7b808",
+          "rows.u8": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+          "electric.i8": "800c8dcfd295d4d563499861cc39a1fa1d01b77475a44a7733d1ef97a9299b9a"
+        },
+        "selected_material_electric_sha256": "8c7cefcfe02b822f2a163371abc78a31696c4c9a96cb69e927ff139a54edd078"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 3,
+        "nonzero_strict_seams": 0,
+        "quiet_seams": 102,
+        "abstained_seams": 15,
+        "booked_swaps": 14,
+        "nonzero_booked_transfers": 11
+      }
+    },
+    "level2": {
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "receipt_sha256": "3433c864d4701bc93f7bd50dc86e13e7ad98dee8f21a68f1f66ea6919264cd8b",
+      "journal_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+      "electric_summary_sha256": "dc77d933bbe03201b8c909427e5dbc51b3a3cf75760130e51b985a27e45bd735",
+      "seed": 2026120113,
+      "coverage": "all native observers through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 320,
+      "all_journals": {
+        "all_receivers": 320,
+        "total_memberships": 100498,
+        "receiver0_home": {
+          "origin": 0,
+          "version": 0,
+          "native_slot": 3,
+          "initial_load": 0,
+          "next_new_origins": 3
+        },
+        "smallest_readable_component": 3,
+        "largest_readable_component": 317,
+        "owners_in_singletons": 0,
+        "seal_version_min_median_max": [
+          2,
+          24.0,
+          29
+        ]
+      },
+      "receiver_history": {
+        "origins": 317,
+        "last_productive_version": 24,
+        "first_peak_version": 13,
+        "peak_arrivals": 26,
+        "last_arrivals": 1,
+        "loads_0_1_2": [
+          48,
+          221,
+          48
+        ],
+        "arrivals_per_normalized_version_bin": [
+          4,
+          9,
+          14,
+          19,
+          28,
+          35,
+          51,
+          39,
+          36,
+          21,
+          21,
+          14,
+          10,
+          9,
+          6,
+          1
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            16,
+            19,
+            22
+          ],
+          "origin_counts": [
+            8,
+            19,
+            32,
+            50,
+            90,
+            57,
+            45,
+            16
+          ],
+          "nonunit_counts": [
+            3,
+            6,
+            7,
+            16,
+            28,
+            17,
+            14,
+            5
+          ],
+          "scan": {
+            "first_late_version": 3,
+            "signed_early_z": -1.45244,
+            "max_scan_randomization_p": 0.6842041015625
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 1,
+            "first_late_version": 9,
+            "signed_early_z": -1.03567,
+            "max_scan_randomization_p": 0.8721923828125
+          }
+        }
+      },
+      "seal_version": 25,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 125,
+          "formed_half_minus_one": 20,
+          "formed_half_neutral": 20
+        },
+        "center_native_address": "0",
+        "gateway_radius": null,
+        "station_count": 320,
+        "same_three_contact_owners": 205,
+        "before_each_contact_nonunit_counts": [
+          71,
+          58,
+          47
+        ],
+        "strict_counts_by_contact": [
+          13,
+          11,
+          7
+        ],
+        "nonzero_flux_counts_by_contact": [
+          10,
+          6,
+          3
+        ],
+        "initial_nonunit": 97,
+        "settled_nonunit": 57,
+        "strict_endpoints": 40,
+        "nonzero_flux_strict_endpoints": 24,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 822,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a",
+          "rows.u8": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+          "electric.i8": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+        },
+        "selected_material_electric_sha256": "5422cdf69920606162d8469322c4797a3e64eb4ea250c49c497abce8a84d8134"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 20,
+        "nonzero_strict_seams": 12,
+        "quiet_seams": 391,
+        "abstained_seams": 69,
+        "booked_swaps": 55,
+        "nonzero_booked_transfers": 38
+      }
+    },
+    "level3": {
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "receipt_sha256": "eef9b235e4c6fd7388aad951028483310f0596f6c9dbef2af8e75c247754309f",
+      "journal_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+      "electric_summary_sha256": "4d3ba45ce9dba77482337a704e540809625c463f2ca2ab13bd1390d9d984574b",
+      "seed": 2026120113,
+      "coverage": "all native observers through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 1280,
+      "all_journals": {
+        "all_receivers": 1280,
+        "total_memberships": 1633286,
+        "receiver0_home": {
+          "origin": 0,
+          "version": 0,
+          "native_slot": 3,
+          "initial_load": 0,
+          "next_new_origins": 3
+        },
+        "smallest_readable_component": 1,
+        "largest_readable_component": 1278,
+        "owners_in_singletons": 2,
+        "seal_version_min_median_max": [
+          1,
+          47.0,
+          51
+        ]
+      },
+      "receiver_history": {
+        "origins": 1278,
+        "last_productive_version": 48,
+        "first_peak_version": 25,
+        "peak_arrivals": 51,
+        "last_arrivals": 2,
+        "loads_0_1_2": [
+          180,
+          917,
+          181
+        ],
+        "arrivals_per_normalized_version_bin": [
+          14,
+          27,
+          47,
+          69,
+          97,
+          96,
+          113,
+          133,
+          141,
+          124,
+          118,
+          110,
+          76,
+          60,
+          42,
+          11
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            6,
+            12,
+            18,
+            24,
+            31,
+            37,
+            43
+          ],
+          "origin_counts": [
+            30,
+            101,
+            181,
+            234,
+            315,
+            228,
+            136,
+            53
+          ],
+          "nonunit_counts": [
+            12,
+            27,
+            55,
+            58,
+            87,
+            71,
+            31,
+            20
+          ],
+          "scan": {
+            "first_late_version": 43,
+            "signed_early_z": -1.57542,
+            "max_scan_randomization_p": 0.50927734375
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 3,
+            "first_late_version": 43,
+            "signed_early_z": -1.57542,
+            "max_scan_randomization_p": 0.50927734375
+          }
+        }
+      },
+      "seal_version": 49,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 535,
+          "formed_half_minus_one": 61,
+          "formed_half_neutral": 61
+        },
+        "center_native_address": "0",
+        "gateway_radius": null,
+        "station_count": 1280,
+        "same_three_contact_owners": 845,
+        "before_each_contact_nonunit_counts": [
+          252,
+          212,
+          187
+        ],
+        "strict_counts_by_contact": [
+          40,
+          25,
+          24
+        ],
+        "nonzero_flux_counts_by_contact": [
+          22,
+          15,
+          11
+        ],
+        "initial_nonunit": 361,
+        "settled_nonunit": 239,
+        "strict_endpoints": 122,
+        "nonzero_flux_strict_endpoints": 66,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 3342,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "f5dc4e3286f8537b4b0b2b5dfb6c5b8cdb7659e88c8e12ad1ecb85daf98feeb7",
+          "rows.u8": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01",
+          "electric.i8": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb"
+        },
+        "selected_material_electric_sha256": "685d2fd3a42aa5140c407ed05211d1dc558b47fe684e2d72a62f0b75a4a5b70a"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 61,
+        "nonzero_strict_seams": 33,
+        "quiet_seams": 1610,
+        "abstained_seams": 249,
+        "booked_swaps": 223,
+        "nonzero_booked_transfers": 153
+      }
+    },
+    "level4": {
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "receipt_sha256": "d0a713287585ab5211e83128f3dc2f2b99fc2f064fdb551f49f0f2f9008d16cb",
+      "journal_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+      "electric_summary_sha256": "36c27f54c47731ad3561834d27daa14c71047e7f2a88e82a296b8cb7a2008bac",
+      "seed": 2026120113,
+      "coverage": "all native observers through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 5120,
+      "all_journals": {
+        "all_receivers": 5120,
+        "total_memberships": 26142776,
+        "receiver0_home": {
+          "origin": 0,
+          "version": 0,
+          "native_slot": 3,
+          "initial_load": 0,
+          "next_new_origins": 3
+        },
+        "smallest_readable_component": 1,
+        "largest_readable_component": 5113,
+        "owners_in_singletons": 7,
+        "seal_version_min_median_max": [
+          1,
+          90.0,
+          100
+        ]
+      },
+      "receiver_history": {
+        "origins": 5113,
+        "last_productive_version": 95,
+        "first_peak_version": 51,
+        "peak_arrivals": 90,
+        "last_arrivals": 4,
+        "loads_0_1_2": [
+          702,
+          3684,
+          727
+        ],
+        "arrivals_per_normalized_version_bin": [
+          23,
+          102,
+          181,
+          240,
+          349,
+          451,
+          490,
+          506,
+          507,
+          495,
+          491,
+          423,
+          372,
+          260,
+          156,
+          67
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84
+          ],
+          "origin_counts": [
+            125,
+            421,
+            800,
+            996,
+            1002,
+            914,
+            632,
+            223
+          ],
+          "nonunit_counts": [
+            39,
+            112,
+            226,
+            258,
+            292,
+            253,
+            188,
+            61
+          ],
+          "scan": {
+            "first_late_version": 48,
+            "signed_early_z": -1.30107,
+            "max_scan_randomization_p": 0.696533203125
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 12,
+            "first_late_version": 12,
+            "signed_early_z": 2.73355,
+            "max_scan_randomization_p": 0.040771484375
+          }
+        }
+      },
+      "seal_version": 96,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 2186,
+          "formed_half_minus_one": 218,
+          "formed_half_neutral": 218
+        },
+        "center_native_address": "0",
+        "gateway_radius": null,
+        "station_count": 5120,
+        "same_three_contact_owners": 3557,
+        "before_each_contact_nonunit_counts": [
+          1007,
+          891,
+          766
+        ],
+        "strict_counts_by_contact": [
+          116,
+          125,
+          104
+        ],
+        "nonzero_flux_counts_by_contact": [
+          63,
+          64,
+          50
+        ],
+        "initial_nonunit": 1431,
+        "settled_nonunit": 995,
+        "strict_endpoints": 436,
+        "nonzero_flux_strict_endpoints": 232,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 13578,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "428d90cf411196275e3779abcb897f48e7e324dac6b000f9d0b390faee46233d",
+          "rows.u8": "8ab09f68a93efa33976d20e604bccc14947415e349408b4b4fc37ed8512d84c2",
+          "electric.i8": "2d55906f1594dd4fc08ac02e08fb1a8194c0259b51f8a9398fc57689a4868e07"
+        },
+        "selected_material_electric_sha256": "1fd9df0615b1b05e991cf7f235c4cb3df5784ae7b302c088a1d1703881647c7d"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 218,
+        "nonzero_strict_seams": 116,
+        "quiet_seams": 6571,
+        "abstained_seams": 891,
+        "booked_swaps": 905,
+        "nonzero_booked_transfers": 576
+      }
+    },
+    "level8": {
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "receipt_sha256": "38165d05ef5c870fa8a3166df22cd177a4cb482dd8ff58b70921b7dc538d415a",
+      "journal_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+      "electric_summary_sha256": "79f281f5a4b0b4629e4e081dee90470fbd04da99fe2e33eed7291c79a70402ab",
+      "seed": 2026120113,
+      "coverage": "selected native observer through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 1310720,
+      "component_census": {
+        "components": 2844,
+        "singleton_owners": 2375,
+        "nominated_journal_fraction_of_sphere": 0.9973686218261719
+      },
+      "receiver_history": {
+        "origins": 1307271,
+        "last_productive_version": 1535,
+        "first_peak_version": 561,
+        "peak_arrivals": 1372,
+        "last_arrivals": 1,
+        "loads_0_1_2": [
+          186402,
+          933737,
+          187132
+        ],
+        "arrivals_per_normalized_version_bin": [
+          10640,
+          32941,
+          55194,
+          77486,
+          100218,
+          121612,
+          126554,
+          124877,
+          123810,
+          123340,
+          121751,
+          103933,
+          80781,
+          57770,
+          34677,
+          11687
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            192,
+            384,
+            576,
+            768,
+            960,
+            1152,
+            1344
+          ],
+          "origin_counts": [
+            43581,
+            132680,
+            221830,
+            251431,
+            247150,
+            225684,
+            138551,
+            46364
+          ],
+          "nonunit_counts": [
+            12414,
+            37689,
+            63226,
+            72303,
+            70834,
+            64320,
+            39482,
+            13266
+          ],
+          "scan": {
+            "first_late_version": 576,
+            "signed_early_z": -1.73951,
+            "max_scan_randomization_p": 0.382080078125
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 3248,
+            "first_late_version": 192,
+            "signed_early_z": 34.60517,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "seal_version": 1536,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 5065,
+          "formed_half_minus_one": 488,
+          "formed_half_neutral": 487
+        },
+        "center_native_address": "0",
+        "gateway_radius": 96,
+        "station_count": 11713,
+        "same_three_contact_owners": 7971,
+        "before_each_contact_nonunit_counts": [
+          2235,
+          1942,
+          1683
+        ],
+        "strict_counts_by_contact": [
+          293,
+          259,
+          191
+        ],
+        "nonzero_flux_counts_by_contact": [
+          155,
+          122,
+          87
+        ],
+        "initial_nonunit": 3287,
+        "settled_nonunit": 2312,
+        "strict_endpoints": 975,
+        "nonzero_flux_strict_endpoints": 478,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 30890,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "7c6fdccacd61887d70e4138d8a30e23966d591088044e76e69e766b4122422e3",
+          "rows.u8": "66e3029520a3a951f829b6afdc4c2e1d593d7e5734b511e51afe0fe836d8331f",
+          "electric.i8": "941b24acb8ef2ae9554adf3f51e7900ef467cdf8c384907e672e55a4ad196453"
+        },
+        "selected_material_electric_sha256": "f41e23c3eb631b2ae33e7045e17c4e3d4d328bbbdc4a76872f75071f9fece866"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 56001,
+        "nonzero_strict_seams": 28079,
+        "quiet_seams": 1671512,
+        "abstained_seams": 238567,
+        "booked_swaps": 237464,
+        "nonzero_booked_transfers": 151181
+      }
+    },
+    "level10": {
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "receipt_sha256": "6158b4691ebcab4014f87fad7b8f58ddfcbb008eff6f45934384d7539ee2cb00",
+      "journal_sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+      "electric_summary_sha256": "cb9dde75486a03235a2d296daddae2eac8b43180199f19bde7354c163eabb59f",
+      "seed": 2026120113,
+      "coverage": "selected native observer through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 20971520,
+      "component_census": {
+        "components": 44864,
+        "singleton_owners": 37076,
+        "nominated_journal_fraction_of_sphere": 0.9973670482635498
+      },
+      "receiver_history": {
+        "origins": 20916303,
+        "last_productive_version": 6143,
+        "first_peak_version": 2269,
+        "peak_arrivals": 5419,
+        "last_arrivals": 1,
+        "loads_0_1_2": [
+          2987349,
+          14939125,
+          2989829
+        ],
+        "arrivals_per_normalized_version_bin": [
+          176991,
+          535080,
+          893355,
+          1252832,
+          1611234,
+          1954443,
+          2017152,
+          1988885,
+          1974550,
+          1967087,
+          1943113,
+          1656422,
+          1287947,
+          920299,
+          552507,
+          184406
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            768,
+            1536,
+            2304,
+            3072,
+            3840,
+            4608,
+            5376
+          ],
+          "origin_counts": [
+            712071,
+            2146187,
+            3565677,
+            4006037,
+            3941637,
+            3599535,
+            2208246,
+            736913
+          ],
+          "nonunit_counts": [
+            203330,
+            612061,
+            1018647,
+            1143985,
+            1127931,
+            1028325,
+            632281,
+            210618
+          ],
+          "scan": {
+            "first_late_version": 3072,
+            "signed_early_z": -2.43764,
+            "max_scan_randomization_p": 0.0863037109375
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 52150,
+            "first_late_version": 768,
+            "signed_early_z": 138.76095,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "seal_version": 6144,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 4999,
+          "formed_half_minus_one": 501,
+          "formed_half_neutral": 500
+        },
+        "center_native_address": "0",
+        "gateway_radius": 96,
+        "station_count": 11713,
+        "same_three_contact_owners": 7981,
+        "before_each_contact_nonunit_counts": [
+          2319,
+          2014,
+          1760
+        ],
+        "strict_counts_by_contact": [
+          305,
+          254,
+          217
+        ],
+        "nonzero_flux_counts_by_contact": [
+          156,
+          122,
+          105
+        ],
+        "initial_nonunit": 3360,
+        "settled_nonunit": 2359,
+        "strict_endpoints": 1001,
+        "nonzero_flux_strict_endpoints": 506,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 30934,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+          "rows.u8": "318df856180da4cf8d79787b25624a101ec6e708747e2c31e574ea9909fd5a11",
+          "electric.i8": "939ea71090f85a51effa001fc5986f996ad4af44799acb088c4699b3e4659ada"
+        },
+        "selected_material_electric_sha256": "ec3e2dbdec7d688cf7df4936614a75e15c12f96cb1701046dccb4f8d5cf3ad0f"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 899851,
+        "nonzero_strict_seams": 450479,
+        "quiet_seams": 26748911,
+        "abstained_seams": 3808518,
+        "booked_swaps": 3785140,
+        "nonzero_booked_transfers": 2408509
+      }
+    },
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "receipt_sha256": "209ab11963ebff215c4871887ef215e2e6b6aef5ba25fb3b32d0b6f249bcf90f",
+      "journal_sha256": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+      "electric_summary_sha256": "0f2698d11a8785b074ccfbad9b9559a92ab8beb580b89f367eea564b34c0eb6a",
+      "seed": 2026120113,
+      "coverage": "selected native observer through closure",
+      "closure_certified": true,
+      "receiver": "0",
+      "reporting_owners": 1342177280,
+      "component_census": {
+        "components": 2877176,
+        "singleton_owners": 2382595,
+        "nominated_journal_fraction_of_sphere": 0.9973623588681221
+      },
+      "receiver_history": {
+        "origins": 1338637098,
+        "last_productive_version": 49151,
+        "first_peak_version": 17732,
+        "peak_arrivals": 42911,
+        "last_arrivals": 1,
+        "loads_0_1_2": [
+          191243397,
+          956169548,
+          191224153
+        ],
+        "arrivals_per_normalized_version_bin": [
+          11452762,
+          34417883,
+          57388089,
+          80359963,
+          103329826,
+          125216892,
+          128827436,
+          127113965,
+          126257121,
+          125807398,
+          124284103,
+          105906482,
+          82366388,
+          58834918,
+          35302937,
+          11770935
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            6144,
+            12288,
+            18432,
+            24576,
+            30720,
+            36864,
+            43008
+          ],
+          "origin_counts": [
+            45870645,
+            137748052,
+            228546718,
+            255941401,
+            252064519,
+            230190585,
+            141201306,
+            47073872
+          ],
+          "nonunit_counts": [
+            13108559,
+            39346694,
+            65307776,
+            73127448,
+            72016242,
+            65778637,
+            40337805,
+            13444389
+          ],
+          "scan": {
+            "first_late_version": 36864,
+            "signed_early_z": 1.86443,
+            "max_scan_randomization_p": 0.3035888671875
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 3340534,
+            "first_late_version": 6144,
+            "signed_early_z": 1112.00801,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "seal_version": 49152,
+      "same_version_window_0_through_7904": {
+        "origins": 75956708,
+        "last_productive_version": 7904,
+        "first_peak_version": 7900,
+        "peak_arrivals": 19300,
+        "last_arrivals": 19261,
+        "loads_0_1_2": [
+          10852336,
+          54256189,
+          10848183
+        ],
+        "arrivals_per_normalized_version_bin": [
+          294818,
+          887629,
+          1481465,
+          2074654,
+          2667686,
+          3261486,
+          3857559,
+          4449558,
+          5043616,
+          5638376,
+          6232382,
+          6825870,
+          7417485,
+          8013454,
+          8608550,
+          9202120
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            988,
+            1976,
+            2964,
+            3952,
+            4941,
+            5929,
+            6917
+          ],
+          "origin_counts": [
+            1180054,
+            3553672,
+            5926772,
+            8304760,
+            10691589,
+            13058252,
+            15430939,
+            17810670
+          ],
+          "nonunit_counts": [
+            336748,
+            1014616,
+            1693221,
+            2374185,
+            3055165,
+            3733525,
+            4405051,
+            5088008
+          ],
+          "scan": {
+            "first_late_version": 5929,
+            "signed_early_z": 2.0125,
+            "max_scan_randomization_p": 0.21435546875
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 94826,
+            "first_late_version": 988,
+            "signed_early_z": 193.94906,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 5020,
+          "formed_half_minus_one": 511,
+          "formed_half_neutral": 509
+        },
+        "center_native_address": "0",
+        "gateway_radius": 96,
+        "station_count": 11713,
+        "same_three_contact_owners": 7974,
+        "before_each_contact_nonunit_counts": [
+          2267,
+          1987,
+          1724
+        ],
+        "strict_counts_by_contact": [
+          280,
+          263,
+          210
+        ],
+        "nonzero_flux_counts_by_contact": [
+          152,
+          143,
+          103
+        ],
+        "initial_nonunit": 3380,
+        "settled_nonunit": 2360,
+        "strict_endpoints": 1020,
+        "nonzero_flux_strict_endpoints": 536,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 30889,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "7212d273e0e9c09e9b4382935d6e48018825c93b40c1d9ea9e4c9a86dc119ccd",
+          "rows.u8": "1586a86685e20e63bc4d1e9a2a98aed0387a7b672bee2acf3f1fcfae9af0c343",
+          "electric.i8": "518243f0f92a553776f6cebf6d60ee5a949a792ea82eb87e76502cbff203fe29"
+        },
+        "selected_material_electric_sha256": "769d8d8f4ef870003fc7a75b5d5ad640635df1d4d66a15bbaa9b67d9e81df6bc"
+      },
+      "whole_sphere_electric_census": {
+        "strict_seams": 57481380,
+        "nonzero_strict_seams": 28743254,
+        "quiet_seams": 1712011647,
+        "abstained_seams": 243772893,
+        "booked_swaps": 242209227,
+        "nonzero_booked_transfers": 154109824
+      },
+      "formed_idle_matched_axes": {
+        "survey_sha256": "23c15538872110bb642e5678c53064eb536884f9e6f686b6db9869c63112a9d2",
+        "counts_sha256": "e84fd14770a50fcde4f33a60dc2b70a3d52c68443134f2f755593c74a8ce7693",
+        "columns": "total, raw opposite, corrected opposite",
+        "axes": {
+          "X": [
+            11501,
+            5766,
+            5843
+          ],
+          "Y": [
+            11463,
+            5845,
+            5760
+          ],
+          "Z": [
+            11552,
+            7598,
+            11552
+          ]
+        }
+      }
+    },
+    "level15-patch": {
+      "manifest_sha256": "57cf393b54b819c891e53d6f06eaceea0b7e3d39dd1227ee5f955fde180a2c75",
+      "receipt_sha256": "1b743829d3886db2927b36c322efd1681ceff37277ee52dbb937f83e0e59d57f",
+      "journal_sha256": "0714bc4ddd5125039eb2a82589481e545357605a709579c654b85921abe110a1",
+      "electric_summary_sha256": "f2413d6cf2c2b5d63b187c9a5a06b2b6eea466c41d1124ee10dfd506f2c4488b",
+      "seed": 2026120113,
+      "coverage": "selected native observer certified prefix",
+      "closure_certified": false,
+      "receiver": "8021184097",
+      "reporting_owners": 901,
+      "receiver_history": {
+        "origins": 757,
+        "last_productive_version": 24,
+        "first_peak_version": 24,
+        "peak_arrivals": 69,
+        "last_arrivals": 69,
+        "loads_0_1_2": [
+          102,
+          541,
+          114
+        ],
+        "arrivals_per_normalized_version_bin": [
+          3,
+          8,
+          20,
+          32,
+          42,
+          44,
+          57,
+          69,
+          88,
+          46,
+          50,
+          53,
+          56,
+          59,
+          61,
+          69
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            16,
+            19,
+            22
+          ],
+          "origin_counts": [
+            6,
+            25,
+            52,
+            66,
+            126,
+            134,
+            159,
+            189
+          ],
+          "nonunit_counts": [
+            1,
+            7,
+            12,
+            18,
+            34,
+            43,
+            41,
+            60
+          ],
+          "scan": {
+            "first_late_version": 22,
+            "signed_early_z": -1.16478,
+            "max_scan_randomization_p": 0.7904052734375
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 1,
+            "first_late_version": 22,
+            "signed_early_z": -1.16478,
+            "max_scan_randomization_p": 0.7904052734375
+          }
+        }
+      },
+      "seal_version": null,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 104,
+          "formed_half_minus_one": 12,
+          "formed_half_neutral": 12
+        },
+        "center_native_address": "8021184097",
+        "gateway_radius": 12,
+        "station_count": 235,
+        "same_three_contact_owners": 148,
+        "before_each_contact_nonunit_counts": [
+          38,
+          32,
+          29
+        ],
+        "strict_counts_by_contact": [
+          6,
+          3,
+          6
+        ],
+        "nonzero_flux_counts_by_contact": [
+          3,
+          2,
+          3
+        ],
+        "initial_nonunit": 62,
+        "settled_nonunit": 38,
+        "strict_endpoints": 24,
+        "nonzero_flux_strict_endpoints": 12,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 605,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "f052da9f35377cbf46069f175d55194a9d18e9d097e694bf9e6de9b108a458ea",
+          "rows.u8": "63f8f0eddf37db8d21acec034eb1cac6e4ee401b1b7a8b0bf939ee010ea61afd",
+          "electric.i8": "523483ccdd9ed1e795d5f742de85b01996f9982656d2913714042cd6dcb87c17",
+          "core-mask.u8": "a39080ce1eab54bad6b150c18d08a556c95ec79279c0726b5fd1d8d593b84c77"
+        },
+        "selected_material_electric_sha256": "a9baae6c6814c12b346d7054fc5a98eaabc347ccdeb4601a684798f580c545dc"
+      }
+    },
+    "level202-r2582": {
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "receipt_sha256": "5f5df2c472687652c04982f0aca66e545ed677e872b3cca23bec431c188ffd41",
+      "journal_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
+      "electric_summary_sha256": "6489f0256fe1642bb5485530987559dda9bbdce57179e2243aadf22229d63608",
+      "seed": 2026120202,
+      "coverage": "selected native observer certified prefix",
+      "closure_certified": false,
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "reporting_owners": 10003960,
+      "receiver_history": {
+        "origins": 9710871,
+        "last_productive_version": 2582,
+        "first_peak_version": 2573,
+        "peak_arrivals": 7538,
+        "last_arrivals": 7474,
+        "loads_0_1_2": [
+          1387249,
+          6937133,
+          1386489
+        ],
+        "arrivals_per_normalized_version_bin": [
+          37282,
+          113522,
+          190160,
+          266552,
+          342954,
+          419258,
+          496456,
+          569157,
+          644247,
+          720342,
+          796298,
+          871763,
+          947166,
+          1022956,
+          1098501,
+          1174257
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            323,
+            646,
+            969,
+            1292,
+            1614,
+            1937,
+            2260
+          ],
+          "origin_counts": [
+            149882,
+            453849,
+            757606,
+            1062679,
+            1361921,
+            1670810,
+            1974738,
+            2279386
+          ],
+          "nonunit_counts": [
+            42781,
+            129823,
+            216802,
+            303637,
+            388424,
+            477103,
+            563800,
+            651368
+          ],
+          "scan": {
+            "first_late_version": 969,
+            "signed_early_z": 1.15015,
+            "max_scan_randomization_p": 0.75927734375
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 12120,
+            "first_late_version": 323,
+            "signed_early_z": 69.66803,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "seal_version": null,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 6035,
+          "formed_half_minus_one": 601,
+          "formed_half_neutral": 599
+        },
+        "center_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "gateway_radius": 96,
+        "station_count": 13969,
+        "same_three_contact_owners": 9388,
+        "before_each_contact_nonunit_counts": [
+          2675,
+          2348,
+          2054
+        ],
+        "strict_counts_by_contact": [
+          327,
+          294,
+          287
+        ],
+        "nonzero_flux_counts_by_contact": [
+          151,
+          148,
+          156
+        ],
+        "initial_nonunit": 3929,
+        "settled_nonunit": 2729,
+        "strict_endpoints": 1200,
+        "nonzero_flux_strict_endpoints": 586,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 36727,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "4f254b7975dac5f74d17328909de099195977008e33aabb408762b985921870c",
+          "rows.u8": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96",
+          "electric.i8": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157",
+          "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05"
+        },
+        "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa"
+      }
+    },
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "receipt_sha256": "6ea91b500afc1bf5de4e500394901edd3da183e454c4e3d82beee92bded4b037",
+      "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+      "electric_summary_sha256": "70a5f22b1fec4b247bb46376f1aa0bf66735b45c874134641fa82ba7666d5cc1",
+      "seed": 2026120202,
+      "coverage": "selected native observer certified prefix",
+      "closure_certified": false,
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "reporting_owners": 13504501,
+      "receiver_history": {
+        "origins": 13113716,
+        "last_productive_version": 3000,
+        "first_peak_version": 2993,
+        "peak_arrivals": 8800,
+        "last_arrivals": 8754,
+        "loads_0_1_2": [
+          1873696,
+          9368010,
+          1872010
+        ],
+        "arrivals_per_normalized_version_bin": [
+          50343,
+          153160,
+          256346,
+          359023,
+          461965,
+          565684,
+          668368,
+          771551,
+          874826,
+          972995,
+          1074826,
+          1176308,
+          1278561,
+          1380979,
+          1483114,
+          1585667
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            375,
+            750,
+            1125,
+            1500,
+            1876,
+            2251,
+            2626
+          ],
+          "origin_counts": [
+            202424,
+            612091,
+            1022114,
+            1432147,
+            1849141,
+            2254399,
+            2664971,
+            3076429
+          ],
+          "nonunit_counts": [
+            57840,
+            175190,
+            292514,
+            408527,
+            527546,
+            643861,
+            761180,
+            879048
+          ],
+          "scan": {
+            "first_late_version": 1125,
+            "signed_early_z": 1.65471,
+            "max_scan_randomization_p": 0.4117431640625
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 16344,
+            "first_late_version": 375,
+            "signed_early_z": 81.14896,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "seal_version": null,
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 6035,
+          "formed_half_minus_one": 601,
+          "formed_half_neutral": 599
+        },
+        "center_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "gateway_radius": 96,
+        "station_count": 13969,
+        "same_three_contact_owners": 9388,
+        "before_each_contact_nonunit_counts": [
+          2675,
+          2348,
+          2054
+        ],
+        "strict_counts_by_contact": [
+          327,
+          294,
+          287
+        ],
+        "nonzero_flux_counts_by_contact": [
+          151,
+          148,
+          156
+        ],
+        "initial_nonunit": 3929,
+        "settled_nonunit": 2729,
+        "strict_endpoints": 1200,
+        "nonzero_flux_strict_endpoints": 586,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 36727,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+          "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+          "electric.i8": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+          "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+        },
+        "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa"
+      },
+      "formed_idle_matched_axes": {
+        "survey_sha256": "7c3146d2a161a46232ed1e37c3e68caa32a83ab7a130f6467454d699a5d6dacc",
+        "counts_sha256": "a69986ec5f8064c5199f7d46bb20cdf9b418180574fc591017bf7b5b896ff078",
+        "columns": "total, raw opposite, corrected opposite",
+        "axes": {
+          "X": [
+            98,
+            46,
+            56
+          ],
+          "Y": [
+            124,
+            73,
+            59
+          ],
+          "Z": [
+            119,
+            80,
+            119
+          ]
+        }
+      }
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "receipt_sha256": "8774e4f45dccb4a7ad942af396e649c7e0593d7b905d9a0d9d054588652500da",
+      "journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+      "electric_summary_sha256": "90c8cb434081abdc54818e668dcb23976aabc9f082659ccf99202acd6d6f6e45",
+      "seed": 2026120202,
+      "coverage": "selected native observer certified prefix",
+      "closure_certified": false,
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "reporting_owners": 93721681,
+      "receiver_history": {
+        "origins": 91149110,
+        "last_productive_version": 7904,
+        "first_peak_version": 7899,
+        "peak_arrivals": 23169,
+        "last_arrivals": 23099,
+        "loads_0_1_2": [
+          13014337,
+          65111335,
+          13023438
+        ],
+        "arrivals_per_normalized_version_bin": [
+          353696,
+          1064385,
+          1777150,
+          2489382,
+          3201373,
+          3914321,
+          4626872,
+          5340928,
+          6053357,
+          6766469,
+          7477709,
+          8193773,
+          8904198,
+          9615257,
+          10328419,
+          11041821
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            988,
+            1976,
+            2964,
+            3952,
+            4941,
+            5929,
+            6917
+          ],
+          "origin_counts": [
+            1415216,
+            4263667,
+            7112833,
+            9964859,
+            12831358,
+            15671482,
+            18519455,
+            21370240
+          ],
+          "nonunit_counts": [
+            404812,
+            1217195,
+            2031664,
+            2846840,
+            3667660,
+            4473800,
+            5292586,
+            6103218
+          ],
+          "scan": {
+            "first_late_version": 988,
+            "signed_early_z": 1.01024,
+            "max_scan_randomization_p": 0.8427734375
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 113783,
+            "first_late_version": 988,
+            "signed_early_z": 214.40877,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "seal_version": null,
+      "same_version_window_0_through_7904": {
+        "origins": 91149110,
+        "last_productive_version": 7904,
+        "first_peak_version": 7899,
+        "peak_arrivals": 23169,
+        "last_arrivals": 23099,
+        "loads_0_1_2": [
+          13014337,
+          65111335,
+          13023438
+        ],
+        "arrivals_per_normalized_version_bin": [
+          353696,
+          1064385,
+          1777150,
+          2489382,
+          3201373,
+          3914321,
+          4626872,
+          5340928,
+          6053357,
+          6766469,
+          7477709,
+          8193773,
+          8904198,
+          9615257,
+          10328419,
+          11041821
+        ],
+        "split_scan": {
+          "eight_bins_first_versions": [
+            0,
+            988,
+            1976,
+            2964,
+            3952,
+            4941,
+            5929,
+            6917
+          ],
+          "origin_counts": [
+            1415216,
+            4263667,
+            7112833,
+            9964859,
+            12831358,
+            15671482,
+            18519455,
+            21370240
+          ],
+          "nonunit_counts": [
+            404812,
+            1217195,
+            2031664,
+            2846840,
+            3667660,
+            4473800,
+            5292586,
+            6103218
+          ],
+          "scan": {
+            "first_late_version": 988,
+            "signed_early_z": 1.01024,
+            "max_scan_randomization_p": 0.8427734375
+          },
+          "positive_control": {
+            "early_late_pairs_swapped": 113783,
+            "first_late_version": 988,
+            "signed_early_z": 214.40877,
+            "max_scan_randomization_p": 0.0001220703125
+          }
+        }
+      },
+      "material_contacts": {
+        "defect_tracer_counts": {
+          "retained_single_plus_one_third": 6035,
+          "formed_half_minus_one": 601,
+          "formed_half_neutral": 599
+        },
+        "center_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "gateway_radius": 96,
+        "station_count": 13969,
+        "same_three_contact_owners": 9388,
+        "before_each_contact_nonunit_counts": [
+          2675,
+          2348,
+          2054
+        ],
+        "strict_counts_by_contact": [
+          327,
+          294,
+          287
+        ],
+        "nonzero_flux_counts_by_contact": [
+          151,
+          148,
+          156
+        ],
+        "initial_nonunit": 3929,
+        "settled_nonunit": 2729,
+        "strict_endpoints": 1200,
+        "nonzero_flux_strict_endpoints": 586,
+        "terminal_complementary_enrolled_endpoints": 0,
+        "neighbor_comparisons_enrolled_endpoints": 36727,
+        "bulk_manifest_sha256": {
+          "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+          "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+          "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+          "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6"
+        },
+        "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa"
+      },
+      "formed_idle_matched_axes": {
+        "survey_sha256": "ade21816781305d10a43fb2dd8923f74f88b32b55ff60aedea5e41bfb796bf6e",
+        "counts_sha256": "17135e41b16c4c1e487a5e20d908e338a5a8750f6c06f2a6ce6bf181f7325765",
+        "columns": "total, raw opposite, corrected opposite",
+        "axes": {
+          "X": [
+            765,
+            371,
+            394
+          ],
+          "Y": [
+            836,
+            431,
+            411
+          ],
+          "Z": [
+            784,
+            536,
+            784
+          ]
+        }
+      }
+    }
+  },
+  "audits_sha256": "819ccb00cf5b8a9ce39e99eafef7a1eff0ddf6f882c88b5547a84f2961abd71e",
+  "normalized_16_bin_journal_total_variation": {
+    "level8_vs_level10": 0.0026050994375574135,
+    "level10_vs_level13": 0.0007735539758636292,
+    "level8_vs_level13": 0.0033786534134210428
+  }
+}

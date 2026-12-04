@@ -1,0 +1,564 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "catalogue_sha256": "ee56043a4217bc850349d01222ff3b3aa857cf2a870c18bf35d565d9aa7c2512",
+  "supplementary_catalogue_sha256": "cb9d5de0faddd48d6358251a9e7a2feeb574049ed6e710815fddc6a86612f20c",
+  "sources_sha256": "0ced0bfae0c2805e6429ceafc6c352b1f3cf4d8598dd8aaca24ab940a092fe3a",
+  "source_kernel_sha256": {
+    "coupled_run.cpp": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+    "electric_run.cpp": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5"
+  },
+  "observer_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "seed": 2026120202,
+  "runs": [
+    {
+      "run": "level202-r2582",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "receipt_sha256": "5f5df2c472687652c04982f0aca66e545ed677e872b3cca23bec431c188ffd41",
+      "electric_sha256_verified": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157",
+      "flux_shot": 0,
+      "version_index_sha256": "13a36dac9f3f326c2140269f93fb8fbd92707b59bebb71ccc268bbebac010ff4",
+      "core_radius_native_hops": 2582,
+      "halo_rings": 96,
+      "reporting_owners": 10003960,
+      "journal_audit": {
+        "release": "20261203-electric-seams-v1",
+        "verifier_sha256": "ac3804d719c9bbe7b4c20652249bffb0eeb8a560ec6ca6223b8c00c6cbd1c787",
+        "packed_reader_sha256": "549b7213c15703aa4ffb9f80bd2ef2587280788e628c27ba48dbb8e56c7bb46f",
+        "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "archive_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
+        "raw_origin_sha256": "d8966ced3acb36db8409742cfe3be350bdacd3b3ffa821348d921c6532731e46",
+        "decoded_origins": 9710871,
+        "productive_versions": 2582,
+        "load_counts": [
+          1387249,
+          6937133,
+          1386489
+        ],
+        "ingress_counts_slots_0_1_2_self": [
+          6420030,
+          2193685,
+          1097155,
+          1
+        ],
+        "validated_supplier_route_length": 2582,
+        "first_halo_version": 2583,
+        "closure_certified": false,
+        "shared_earlier_prefix": null
+      }
+    },
+    {
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "receipt_sha256": "6ea91b500afc1bf5de4e500394901edd3da183e454c4e3d82beee92bded4b037",
+      "electric_sha256_verified": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+      "flux_shot": 0,
+      "version_index_sha256": "402b4aa581ae1e98c4ad5e7358cd030028d577fe01c0aa0d42515ed2c60c7c81",
+      "core_radius_native_hops": 3000,
+      "halo_rings": 96,
+      "reporting_owners": 13504501,
+      "journal_audit": {
+        "release": "20261203-electric-seams-v1",
+        "verifier_sha256": "ac3804d719c9bbe7b4c20652249bffb0eeb8a560ec6ca6223b8c00c6cbd1c787",
+        "packed_reader_sha256": "549b7213c15703aa4ffb9f80bd2ef2587280788e628c27ba48dbb8e56c7bb46f",
+        "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "archive_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+        "raw_origin_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+        "decoded_origins": 13113716,
+        "productive_versions": 3000,
+        "load_counts": [
+          1873696,
+          9368010,
+          1872010
+        ],
+        "ingress_counts_slots_0_1_2_self": [
+          8672660,
+          2945927,
+          1495128,
+          1
+        ],
+        "validated_supplier_route_length": 3000,
+        "first_halo_version": 3001,
+        "closure_certified": false,
+        "shared_earlier_prefix": {
+          "origins": 9710871,
+          "through_version": 2582,
+          "raw_origin_sha256": "d8966ced3acb36db8409742cfe3be350bdacd3b3ffa821348d921c6532731e46",
+          "earlier_receipt_sha256": "5f5df2c472687652c04982f0aca66e545ed677e872b3cca23bec431c188ffd41"
+        }
+      }
+    },
+    {
+      "run": "level202-r7904",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "receipt_sha256": "8774e4f45dccb4a7ad942af396e649c7e0593d7b905d9a0d9d054588652500da",
+      "electric_sha256_verified": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+      "flux_shot": 0,
+      "version_index_sha256": "3749556b3dec9827b7ffd2536923478cd47fce66071179bdcac75c3488d20058",
+      "core_radius_native_hops": 7904,
+      "halo_rings": 96,
+      "reporting_owners": 93721681,
+      "journal_audit": {
+        "release": "20261203-electric-seams-v1",
+        "verifier_sha256": "ac3804d719c9bbe7b4c20652249bffb0eeb8a560ec6ca6223b8c00c6cbd1c787",
+        "packed_reader_sha256": "549b7213c15703aa4ffb9f80bd2ef2587280788e628c27ba48dbb8e56c7bb46f",
+        "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "archive_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+        "raw_origin_sha256": "d1a29f55b7dd180340e43a8621693d46a5f5e4abc7f1888c0ae1cad2145db547",
+        "decoded_origins": 91149110,
+        "productive_versions": 7904,
+        "load_counts": [
+          13014337,
+          65111335,
+          13023438
+        ],
+        "ingress_counts_slots_0_1_2_self": [
+          60250698,
+          20161107,
+          10737304,
+          1
+        ],
+        "validated_supplier_route_length": 7904,
+        "first_halo_version": 7905,
+        "closure_certified": false,
+        "shared_earlier_prefix": {
+          "origins": 13113716,
+          "through_version": 3000,
+          "raw_origin_sha256": "8a63f637bacaf9e610a4309e5fc496f719d18a5c3d9c0b2ff134f33fd7b90534",
+          "earlier_receipt_sha256": "6ea91b500afc1bf5de4e500394901edd3da183e454c4e3d82beee92bded4b037"
+        }
+      }
+    }
+  ],
+  "record_definition": "N(k) counts distinct originating observers whose initial sharp load the centre retained by version k. Every nonlocal record identifies its supplier and the supplier’s preceding version. Counts are exact for the deposited prefix. The three cuts are nested readings of the same history.",
+  "round_screen_convention": "Set A(k)=N(k)*A_cell. Assigning this learned patch the area of a complete round sphere bounding a flat ball gives R(k)/R(0)=N(k)^(1/2) and V(k)/V(0)=N(k)^(3/2). The whole-horizon theorem applies to the complete carrier. The evolving collection of received reports still requires its own mapping to closed physical spheres.",
+  "count_volume_convention": "Giving each origin one constant volume unit gives V_count=N and a relative linear size N^(1/3). A proper three-volume, a comoving rest slice and proper time per version need independent observer calibrations.",
+  "earliest_preparation": {
+    "home_count": 1,
+    "home_sharp_load": 2,
+    "first_shared_version": 1,
+    "distinct_origins_at_first_shared_version": 4,
+    "component_lower_bound_on_initial_originating_observers_from_full_prefix": 91149110,
+    "carrier_cells_fixed_by_level": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+    "interpretation": "Each later report preserves an existing originating observer’s prepared load. Inferring an initial proper diameter or a cosmic creation time requires additional geometric and clock measurements."
+  },
+  "fixed_geometry_control": {
+    "eligible_ingress_control": {
+      "method": "For every nonlocal origin, union the eligible first gateways of all enrolled predecessors one distance level nearer the centre. A one-hop origin contributes the gateway connecting it to the centre. Every candidate path has the observed arrival length. The lowest eligible slot reproduces each archived supplier.",
+      "nonlocal_origins": 91149109,
+      "origins_with_multiple_equally_early_gateways": 50497947,
+      "eligible_set_counts": [
+        {
+          "slots": [
+            0
+          ],
+          "origins": 29913856
+        },
+        {
+          "slots": [
+            1
+          ],
+          "origins": 2
+        },
+        {
+          "slots": [
+            0,
+            1
+          ],
+          "origins": 0
+        },
+        {
+          "slots": [
+            2
+          ],
+          "origins": 10737304
+        },
+        {
+          "slots": [
+            0,
+            2
+          ],
+          "origins": 15571670
+        },
+        {
+          "slots": [
+            1,
+            2
+          ],
+          "origins": 20161105
+        },
+        {
+          "slots": [
+            0,
+            1,
+            2
+          ],
+          "origins": 14765172
+        }
+      ],
+      "only_eligible_origin_counts_by_slot": [
+        29913856,
+        2,
+        10737304
+      ],
+      "any_eligible_origin_counts_by_slot": [
+        60250698,
+        34926279,
+        61235251
+      ],
+      "archived_lowest_slot_counts": [
+        60250698,
+        20161107,
+        10737304
+      ],
+      "counterfactual_highest_slot_counts": [
+        29913856,
+        2,
+        61235251
+      ],
+      "equal_split_over_eligible_gateways": [
+        42621415.0,
+        15002278.5,
+        33525415.5
+      ],
+      "scope": "Changing the tie convention in postprocessing preserves every arrival version, prepared load and cumulative count. It changes which equally early supplier would receive credit. The three gateway labels carry no calibrated sky direction or photon temperature."
+    },
+    "method": "One root at d=0. Every other reporting owner satisfies d=min(K+1, 1+min d(peer)) over mutually enrolled gateways, where K is the certified cutoff. Unknown origins are assigned K+1. The recorded load matches its home preparation. The least central ingress is the minimum over shortest-path predecessors at d−1, with the reciprocal port at the centre as the one-hop base case.",
+    "fixed_graph_reporting_owners_checked": 93721681,
+    "distinct_arrivals_with_origin_load_distance_and_ingress_matched": 91149110,
+    "unreported_core_owners_checked": 2572571,
+    "first_reachable_halo_version": 7905,
+    "fixed_full_core_count_at_all_versions": 93721681,
+    "fixed_first_version_cohort_size_at_all_later_versions": 4
+  },
+  "snapshots": [
+    {
+      "version": 0,
+      "origins": 1,
+      "new_origins": 1,
+      "round_radius_in_units_of_first_record": 1.0,
+      "flat_ball_volume_in_units_of_first_record": 1.0
+    },
+    {
+      "version": 1,
+      "origins": 4,
+      "new_origins": 3,
+      "round_radius_in_units_of_first_record": 2.0,
+      "flat_ball_volume_in_units_of_first_record": 8.0
+    },
+    {
+      "version": 2,
+      "origins": 9,
+      "new_origins": 5,
+      "round_radius_in_units_of_first_record": 3.0,
+      "flat_ball_volume_in_units_of_first_record": 27.0
+    },
+    {
+      "version": 3,
+      "origins": 15,
+      "new_origins": 6,
+      "round_radius_in_units_of_first_record": 3.872983346,
+      "flat_ball_volume_in_units_of_first_record": 58.094750193
+    },
+    {
+      "version": 4,
+      "origins": 20,
+      "new_origins": 5,
+      "round_radius_in_units_of_first_record": 4.472135955,
+      "flat_ball_volume_in_units_of_first_record": 89.4427191
+    },
+    {
+      "version": 8,
+      "origins": 86,
+      "new_origins": 23,
+      "round_radius_in_units_of_first_record": 9.273618495,
+      "flat_ball_volume_in_units_of_first_record": 797.531190613
+    },
+    {
+      "version": 16,
+      "origins": 344,
+      "new_origins": 45,
+      "round_radius_in_units_of_first_record": 18.547236991,
+      "flat_ball_volume_in_units_of_first_record": 6380.249524901
+    },
+    {
+      "version": 24,
+      "origins": 786,
+      "new_origins": 70,
+      "round_radius_in_units_of_first_record": 28.035691538,
+      "flat_ball_volume_in_units_of_first_record": 22036.053548673
+    },
+    {
+      "version": 64,
+      "origins": 5767,
+      "new_origins": 176,
+      "round_radius_in_units_of_first_record": 75.940766391,
+      "flat_ball_volume_in_units_of_first_record": 437950.399774906
+    },
+    {
+      "version": 128,
+      "origins": 23502,
+      "new_origins": 383,
+      "round_radius_in_units_of_first_record": 153.30362031,
+      "flat_ball_volume_in_units_of_first_record": 3602941.68451392
+    },
+    {
+      "version": 256,
+      "origins": 94610,
+      "new_origins": 738,
+      "round_radius_in_units_of_first_record": 307.587385957,
+      "flat_ball_volume_in_units_of_first_record": 29100842.58541323
+    },
+    {
+      "version": 512,
+      "origins": 379959,
+      "new_origins": 1484,
+      "round_radius_in_units_of_first_record": 616.408144008,
+      "flat_ball_volume_in_units_of_first_record": 234209821.9893245
+    },
+    {
+      "version": 1024,
+      "origins": 1523685,
+      "new_origins": 3013,
+      "round_radius_in_units_of_first_record": 1234.376360759,
+      "flat_ball_volume_in_units_of_first_record": 1880800745.2426863
+    },
+    {
+      "version": 1976,
+      "origins": 5684613,
+      "new_origins": 5730,
+      "round_radius_in_units_of_first_record": 2384.242647047,
+      "flat_ball_volume_in_units_of_first_record": 13553496746.560547
+    },
+    {
+      "version": 2048,
+      "origins": 6107011,
+      "new_origins": 5993,
+      "round_radius_in_units_of_first_record": 2471.236734916,
+      "flat_ball_volume_in_units_of_first_record": 15091869923.738207
+    },
+    {
+      "version": 2582,
+      "origins": 9710871,
+      "new_origins": 7474,
+      "round_radius_in_units_of_first_record": 3116.227045643,
+      "flat_ball_volume_in_units_of_first_record": 30261278846.955116
+    },
+    {
+      "version": 3000,
+      "origins": 13113716,
+      "new_origins": 8754,
+      "round_radius_in_units_of_first_record": 3621.286511725,
+      "flat_ball_volume_in_units_of_first_record": 47488522869.389755
+    },
+    {
+      "version": 3952,
+      "origins": 22768107,
+      "new_origins": 11532,
+      "round_radius_in_units_of_first_record": 4771.593758903,
+      "flat_ball_volume_in_units_of_first_record": 108640157263.23079
+    },
+    {
+      "version": 4096,
+      "origins": 24458789,
+      "new_origins": 11975,
+      "round_radius_in_units_of_first_record": 4945.58277658,
+      "flat_ball_volume_in_units_of_first_record": 120962965614.39264
+    },
+    {
+      "version": 5928,
+      "origins": 51259415,
+      "new_origins": 17239,
+      "round_radius_in_units_of_first_record": 7159.568073564,
+      "flat_ball_volume_in_units_of_first_record": 366995271103.5786
+    },
+    {
+      "version": 7904,
+      "origins": 91149110,
+      "new_origins": 23099,
+      "round_radius_in_units_of_first_record": 9547.204302831,
+      "flat_ball_volume_in_units_of_first_record": 870219175191.2411
+    }
+  ],
+  "growth_windows": [
+    {
+      "start": 64,
+      "end": 128,
+      "origins_start": 5767,
+      "origins_end": 23502,
+      "count_ratio": 4.075255765563,
+      "count_log_log_slope": 2.026890606615,
+      "round_radius_log_log_slope": 1.013445303307,
+      "flat_ball_volume_log_log_slope": 3.040335909922,
+      "mean_new_origins_per_version": 277.109375,
+      "log_count_rate_per_version": 0.021952086082476154,
+      "log_round_radius_rate_per_version": 0.010976043041238077,
+      "log_flat_ball_volume_rate_per_version": 0.032928129123714234,
+      "log_cube_root_count_rate_per_version": 0.007317362027492051
+    },
+    {
+      "start": 128,
+      "end": 256,
+      "origins_start": 23502,
+      "origins_end": 94610,
+      "count_ratio": 4.02561484129,
+      "count_log_log_slope": 2.009209146143,
+      "round_radius_log_log_slope": 1.004604573072,
+      "flat_ball_volume_log_log_slope": 3.013813719215,
+      "mean_new_origins_per_version": 555.53125,
+      "log_count_rate_per_version": 0.010880294178160967,
+      "log_round_radius_rate_per_version": 0.005440147089080484,
+      "log_flat_ball_volume_rate_per_version": 0.01632044126724145,
+      "log_cube_root_count_rate_per_version": 0.0036267647260536558
+    },
+    {
+      "start": 256,
+      "end": 512,
+      "origins_start": 94610,
+      "origins_end": 379959,
+      "count_ratio": 4.016055385266,
+      "count_log_log_slope": 2.005779165578,
+      "round_radius_log_log_slope": 1.002889582789,
+      "flat_ball_volume_log_log_slope": 3.008668748367,
+      "mean_new_origins_per_version": 1114.64453125,
+      "log_count_rate_per_version": 0.005430860052524143,
+      "log_round_radius_rate_per_version": 0.0027154300262620715,
+      "log_flat_ball_volume_rate_per_version": 0.008146290078786214,
+      "log_cube_root_count_rate_per_version": 0.0018102866841747144
+    },
+    {
+      "start": 512,
+      "end": 1024,
+      "origins_start": 379959,
+      "origins_end": 1523685,
+      "count_ratio": 4.010130040346,
+      "count_log_log_slope": 2.003649021099,
+      "round_radius_log_log_slope": 1.00182451055,
+      "flat_ball_volume_log_log_slope": 3.005473531649,
+      "mean_new_origins_per_version": 2233.83984375,
+      "log_count_rate_per_version": 0.002712546230091305,
+      "log_round_radius_rate_per_version": 0.0013562731150456525,
+      "log_flat_ball_volume_rate_per_version": 0.004068819345136958,
+      "log_cube_root_count_rate_per_version": 0.0009041820766971017
+    },
+    {
+      "start": 1024,
+      "end": 2048,
+      "origins_start": 1523685,
+      "origins_end": 6107011,
+      "count_ratio": 4.008053501872,
+      "count_log_log_slope": 2.00290176661,
+      "round_radius_log_log_slope": 1.001450883305,
+      "flat_ball_volume_log_log_slope": 3.004352649914,
+      "mean_new_origins_per_version": 4475.904296875,
+      "log_count_rate_per_version": 0.0013557672973280811,
+      "log_round_radius_rate_per_version": 0.0006778836486640406,
+      "log_flat_ball_volume_rate_per_version": 0.0020336509459921216,
+      "log_cube_root_count_rate_per_version": 0.0004519224324426937
+    },
+    {
+      "start": 2048,
+      "end": 4096,
+      "origins_start": 6107011,
+      "origins_end": 24458789,
+      "count_ratio": 4.005034377701,
+      "count_log_log_slope": 2.001814626236,
+      "round_radius_log_log_slope": 1.000907313118,
+      "flat_ball_volume_log_log_slope": 3.002721939354,
+      "mean_new_origins_per_version": 8960.8291015625,
+      "log_count_rate_per_version": 0.0006775157051656193,
+      "log_round_radius_rate_per_version": 0.00033875785258280966,
+      "log_flat_ball_volume_rate_per_version": 0.0010162735577484289,
+      "log_cube_root_count_rate_per_version": 0.00022583856838853978
+    },
+    {
+      "start": 1976,
+      "end": 3952,
+      "origins_start": 5684613,
+      "origins_end": 22768107,
+      "count_ratio": 4.005216713961,
+      "count_log_log_slope": 2.001880305979,
+      "round_radius_log_log_slope": 1.00094015299,
+      "flat_ball_volume_log_log_slope": 3.002820458969,
+      "mean_new_origins_per_version": 8645.492914979757,
+      "log_count_rate_per_version": 0.0007022255515729095,
+      "log_round_radius_rate_per_version": 0.00035111277578645477,
+      "log_flat_ball_volume_rate_per_version": 0.0010533383273593642,
+      "log_cube_root_count_rate_per_version": 0.0002340751838576365
+    },
+    {
+      "start": 3952,
+      "end": 7904,
+      "origins_start": 22768107,
+      "origins_end": 91149110,
+      "count_ratio": 4.003367956765,
+      "count_log_log_slope": 2.001214222521,
+      "round_radius_log_log_slope": 1.000607111261,
+      "flat_ball_volume_log_log_slope": 3.001821333782,
+      "mean_new_origins_per_version": 17302.885374493926,
+      "log_count_rate_per_version": 0.0003509959504142523,
+      "log_round_radius_rate_per_version": 0.00017549797520712614,
+      "log_flat_ball_volume_rate_per_version": 0.0005264939256213783,
+      "log_cube_root_count_rate_per_version": 0.0001169986501380841
+    },
+    {
+      "start": 5928,
+      "end": 7904,
+      "origins_start": 51259415,
+      "origins_end": 91149110,
+      "count_ratio": 1.778192552529,
+      "count_log_log_slope": 2.000810907621,
+      "round_radius_log_log_slope": 1.00040545381,
+      "flat_ball_volume_log_log_slope": 3.001216361431,
+      "mean_new_origins_per_version": 20187.092611336033,
+      "log_count_rate_per_version": 0.00029129424518647073,
+      "log_round_radius_rate_per_version": 0.00014564712259323536,
+      "log_flat_ball_volume_rate_per_version": 0.0004369413677797061,
+      "log_cube_root_count_rate_per_version": 9.709808172882358e-05
+    },
+    {
+      "start": 2582,
+      "end": 3000,
+      "origins_start": 9710871,
+      "origins_end": 13113716,
+      "count_ratio": 1.35041604404,
+      "count_log_log_slope": 2.002110879606,
+      "round_radius_log_log_slope": 1.001055439803,
+      "flat_ball_volume_log_log_slope": 3.003166319409,
+      "mean_new_origins_per_version": 8140.777511961723,
+      "log_count_rate_per_version": 0.0007186907314415282,
+      "log_round_radius_rate_per_version": 0.0003593453657207641,
+      "log_flat_ball_volume_rate_per_version": 0.0010780360971622922,
+      "log_cube_root_count_rate_per_version": 0.00023956357714717606
+    },
+    {
+      "start": 3000,
+      "end": 7904,
+      "origins_start": 13113716,
+      "origins_end": 91149110,
+      "count_ratio": 6.950669817769,
+      "count_log_log_slope": 2.00136741049,
+      "round_radius_log_log_slope": 1.000683705245,
+      "flat_ball_volume_log_log_slope": 3.002051115735,
+      "mean_new_origins_per_version": 15912.600734094616,
+      "log_count_rate_per_version": 0.0003953584893128549,
+      "log_round_radius_rate_per_version": 0.00019767924465642744,
+      "log_flat_ball_volume_rate_per_version": 0.0005930377339692824,
+      "log_cube_root_count_rate_per_version": 0.00013178616310428496
+    }
+  ],
+  "late_endpoint_holdout": {
+    "fit_versions": [
+      1976,
+      3952
+    ],
+    "forecast_version": 7904,
+    "observed": 91149110,
+    "power_law_prediction": 91191202.70165251,
+    "power_law_relative_error": 0.0004618004679641796,
+    "constant_log_count_rate_prediction": 365240529.22686446,
+    "constant_log_count_rate_relative_error": 3.0070663249138088,
+    "interpretation": "Descriptive endpoint extrapolation in one deterministic history, using successive doublings of versions. It compares two laws of reception on that coordinate."
+  },
+  "per_version_series": "central-series.tsv",
+  "series_sha256": "9b23f67bb9c62ffd521872ef9efd2e11bc692f622eb69eb78dc439428fdd3c94"
+}

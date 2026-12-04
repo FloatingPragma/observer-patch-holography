@@ -1,0 +1,190 @@
+{
+  "level4_measured_record_projection": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "seed": 2026120113,
+    "electric_shot": 0,
+    "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+    "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+    "verified_files_sha256": {
+      "level4/material/rows.u8": "8ab09f68a93efa33976d20e604bccc14947415e349408b4b4fc37ed8512d84c2",
+      "level4/material/electric.i8": "2d55906f1594dd4fc08ac02e08fb1a8194c0259b51f8a9398fc57689a4868e07",
+      "level4/material/neighbors.u32": "428d90cf411196275e3779abcb897f48e7e324dac6b000f9d0b390faee46233d",
+      "level4/material/reverse.u8": "d02b168ab57ca536c18347082b3afa9e0e1f5ac411436c54ff612b355576c531",
+      "level4/material/electric-summary.json": "36c27f54c47731ad3561834d27daa14c71047e7f2a88e82a296b8cb7a2008bac",
+      "level4/level4-seed2026120113.npz": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+    },
+    "owner": 0,
+    "completed_undirected_seams_audited": 6789,
+    "early_last_journal_version": 47,
+    "early": {
+      "named_origins": 2342,
+      "first_load_minus_one_sum": 5,
+      "nonzero_strict_transfers_with_0_1_2_endpoints_in_cohort": [
+        54,
+        3,
+        59
+      ],
+      "net_sharp_charge_in_thirds": {
+        "cut_0_stock": -1095,
+        "cut_1_stock": -1098,
+        "cut_1_minus_0_stock": -3,
+        "signed_seam_reconstruction": -3
+      },
+      "first_load_weighted_sharp_charge_in_thirds": {
+        "cut_0_stock": -960,
+        "cut_1_stock": -597,
+        "cut_1_minus_0_stock": 363,
+        "signed_seam_reconstruction": 363
+      },
+      "population_covariance_first_load_and_charge_change_in_thirds": "850161/5484964"
+    },
+    "last_journal_version": 95,
+    "sealed": {
+      "named_origins": 5113,
+      "first_load_minus_one_sum": 25,
+      "nonzero_strict_transfers_with_0_1_2_endpoints_in_cohort": [
+        0,
+        0,
+        116
+      ],
+      "net_sharp_charge_in_thirds": {
+        "cut_0_stock": -2333,
+        "cut_1_stock": -2333,
+        "cut_1_minus_0_stock": 0,
+        "signed_seam_reconstruction": 0
+      },
+      "first_load_weighted_sharp_charge_in_thirds": {
+        "cut_0_stock": -2181,
+        "cut_1_stock": -1485,
+        "cut_1_minus_0_stock": 696,
+        "signed_seam_reconstruction": 696
+      },
+      "population_covariance_first_load_and_charge_change_in_thirds": "696/5113"
+    }
+  },
+  "exact_countermodels": {
+    "domain": "synthetic calibrated finite detector example, not OPH or sky measurements",
+    "source_p": [
+      2,
+      1,
+      2
+    ],
+    "source_q": [
+      1,
+      3,
+      1
+    ],
+    "rows": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "same_records": [
+      5,
+      5
+    ],
+    "hidden_direction": [
+      1,
+      -2,
+      1
+    ],
+    "cases": [
+      {
+        "temperature_response": [
+          1,
+          1,
+          1
+        ],
+        "polarization_response": [
+          0,
+          1,
+          2
+        ],
+        "target_rows": {
+          "TT": [
+            1,
+            1,
+            1
+          ],
+          "TE": [
+            0,
+            1,
+            2
+          ],
+          "EE": [
+            0,
+            1,
+            4
+          ]
+        },
+        "target_response_to_hidden_direction": [
+          0,
+          0,
+          2
+        ],
+        "target_p": {
+          "TT": 5,
+          "TE": 5,
+          "EE": 9
+        },
+        "target_q": {
+          "TT": 5,
+          "TE": 5,
+          "EE": 7
+        }
+      },
+      {
+        "temperature_response": [
+          1,
+          1,
+          1
+        ],
+        "polarization_response": [
+          1,
+          -1,
+          1
+        ],
+        "target_rows": {
+          "TT": [
+            1,
+            1,
+            1
+          ],
+          "TE": [
+            1,
+            -1,
+            1
+          ],
+          "EE": [
+            1,
+            1,
+            1
+          ]
+        },
+        "target_response_to_hidden_direction": [
+          0,
+          4,
+          0
+        ],
+        "target_p": {
+          "TT": 5,
+          "TE": 3,
+          "EE": 5
+        },
+        "target_q": {
+          "TT": 5,
+          "TE": -1,
+          "EE": 5
+        }
+      }
+    ]
+  }
+}

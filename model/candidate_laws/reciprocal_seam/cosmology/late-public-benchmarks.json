@@ -1,0 +1,91 @@
+{
+  "source_receipt_sha256": {
+    "early_universe.json": "a611e6ec2e2667270967115155c37f3176e3d0a13fe32f5c56e6ea0e9767fe59",
+    "predictions.json": "654acd9f43c719403216ad2a0feba52b203d8da9b1ca37d0a313683b7b4520c1"
+  },
+  "background_temperature": [
+    {
+      "record": "Local CMB blackbody",
+      "z": 0,
+      "measurement_kelvin": 2.72548,
+      "error": 0.00057,
+      "source": "https://arxiv.org/abs/0911.1955",
+      "calculated_blackbody_kelvin_with_measured_T0": 2.72548
+    },
+    {
+      "record": "Molecular excitation in PKS 1830\u2212211",
+      "z": 0.88582,
+      "measurement_kelvin": 5.08,
+      "error": 0.1,
+      "source": "https://arxiv.org/abs/1212.5456",
+      "calculated_blackbody_kelvin_with_measured_T0": 5.1397646936
+    },
+    {
+      "record": "Water absorption in HFLS3",
+      "z": 6.34,
+      "quoted_interval_kelvin": [
+        16.4,
+        30.2
+      ],
+      "source": "https://www.nature.com/articles/s41586-021-04294-5",
+      "calculated_blackbody_kelvin_with_measured_T0": 20.0050232
+    }
+  ],
+  "photon_entropy_density_in_kB_per_cm3_inferred_from_blackbody": 1479.2292208387212,
+  "photon_number_density_per_cm3_inferred_from_blackbody": 410.7178061233266,
+  "temperature_scope": "Measured local normalization, with standard collisionless redshift of an existing blackbody. A calibrated OPH branch satisfying the same transport assumes the same redshift relation. This neither derives a blackbody nor assigns a temperature to the archived material.",
+  "future": {
+    "flat_lcdm_planck_normalized": {
+      "asymptotic_H_km_s_Mpc": 55.740015989814836,
+      "horizon_detector_temperature_kelvin": 2.1959859329199917e-30,
+      "horizon_entropy_in_kB": 3.3123667396334135e+122,
+      "projected_Gyr_from_today_until_CMB_temperature_matches_horizon_response": 1214.3896953469746
+    },
+    "conditional_oph_screen_horizon": {
+      "asymptotic_H_km_s_Mpc": 55.26744968982199,
+      "horizon_detector_temperature_kelvin": 2.177368267877593e-30,
+      "horizon_entropy_in_kB": 3.369253932187437e+122,
+      "projected_Gyr_from_today_until_CMB_temperature_matches_horizon_response": 1224.9240108268166
+    },
+    "omega_m_both": 0.3151605723280731,
+    "scope": "Constant positive vacuum continued indefinitely and a calibrated branch, with a comoving local proper clock and adiabatic CMB free flow. Horizon detector temperature is distinct from remaining CMB photons. The crossover is not a date of heat death. The two estimates share Planck calibration inputs. No future quantity is directly measured.",
+    "public_expansion": "https://arxiv.org/abs/2503.14738",
+    "horizon_theory": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.15.2738"
+  },
+  "abundances": {
+    "light_nuclei_measurements": {
+      "deuterium_to_hydrogen_nuclei_per_100000": {
+        "value": 2.527,
+        "quoted_error": 0.03
+      },
+      "helium4_baryonic_mass_fraction": {
+        "value": 0.2458,
+        "quoted_error": 0.0013
+      }
+    },
+    "planck_anchored_standard_nuclear_model": {
+      "deuterium_to_hydrogen_nuclei_per_100000": {
+        "value": 2.585,
+        "quoted_error": 0.027
+      },
+      "helium4_baryonic_mass_fraction": {
+        "value_approximately": 0.2454
+      },
+      "scope": "Planck baseline table BBN predictions. The helium nucleon fraction is defined separately. Later nuclear rates give differing deuterium predictions."
+    },
+    "helium_bbn_reference_matched_to_aver_2026": {
+      "value": 0.2467,
+      "error": 0.0002,
+      "source": "https://arxiv.org/html/2601.22238v1#S7.SS4"
+    },
+    "standard_relic_neutrino_radiation_neff": 3.044,
+    "planck_plus_bao_effective_relativistic_density": {
+      "value": 2.99,
+      "error": 0.17
+    },
+    "cold_dark_matter_mass_density_over_baryon_density_in_planck_reference": 5.364327223960661,
+    "nu_theory": "https://arxiv.org/abs/2008.01074",
+    "nu_fit": "https://arxiv.org/abs/1807.06209",
+    "scope": "Neff measures radiation energy, not a neutrino particle count. CDM to baryon is a density ratio, not a measured dark particle number."
+  }
+}

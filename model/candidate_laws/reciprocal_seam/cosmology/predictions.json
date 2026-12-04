@@ -1,0 +1,215 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "central_series_sha256": "9b23f67bb9c62ffd521872ef9efd2e11bc692f622eb69eb78dc439428fdd3c94",
+  "aperture_counting_unit": "equal weight per origin",
+  "selected_versions": [
+    {
+      "version": 0,
+      "origins": 1,
+      "ideal_aperture": 1,
+      "reached_fraction": 1.0
+    },
+    {
+      "version": 1,
+      "origins": 4,
+      "ideal_aperture": 4,
+      "reached_fraction": 1.0
+    },
+    {
+      "version": 2,
+      "origins": 9,
+      "ideal_aperture": 10,
+      "reached_fraction": 0.9
+    },
+    {
+      "version": 16,
+      "origins": 344,
+      "ideal_aperture": 409,
+      "reached_fraction": 0.8410757946210269
+    },
+    {
+      "version": 64,
+      "origins": 5767,
+      "ideal_aperture": 6241,
+      "reached_fraction": 0.9240506329113924
+    },
+    {
+      "version": 256,
+      "origins": 94610,
+      "ideal_aperture": 98689,
+      "reached_fraction": 0.9586681393063057
+    },
+    {
+      "version": 1024,
+      "origins": 1523685,
+      "ideal_aperture": 1574401,
+      "reached_fraction": 0.9677871139563554
+    },
+    {
+      "version": 1976,
+      "origins": 5684613,
+      "ideal_aperture": 5859829,
+      "reached_fraction": 0.9700987861591183
+    },
+    {
+      "version": 2582,
+      "origins": 9710871,
+      "ideal_aperture": 10003960,
+      "reached_fraction": 0.9707027017301149
+    },
+    {
+      "version": 3000,
+      "origins": 13113716,
+      "ideal_aperture": 13504501,
+      "reached_fraction": 0.971062610902839
+    },
+    {
+      "version": 3952,
+      "origins": 22768107,
+      "ideal_aperture": 23433385,
+      "reached_fraction": 0.9716098207749329
+    },
+    {
+      "version": 7904,
+      "origins": 91149110,
+      "ideal_aperture": 93721681,
+      "reached_fraction": 0.9725509511507802
+    }
+  ],
+  "doubling_windows": [
+    {
+      "versions": [
+        1976,
+        3952
+      ],
+      "measured_count_exponent": 2.0018803059793533,
+      "ideal_count_exponent": 1.9996348994553066,
+      "measured_mean_log_radius_rate_per_version": 0.00035111277578645477,
+      "ideal_mean_log_radius_rate_per_version": 0.00035071895058368303,
+      "mean_rate_contribution_from_reach_fraction_change": 3.938252027717441e-07
+    },
+    {
+      "versions": [
+        3952,
+        7904
+      ],
+      "measured_count_exponent": 2.001214222521333,
+      "ideal_count_exponent": 1.9998174612537174,
+      "measured_mean_log_radius_rate_per_version": 0.00017549797520712614,
+      "ideal_mean_log_radius_rate_per_version": 0.00017537548518504074,
+      "mean_rate_contribution_from_reach_fraction_change": 1.2249002208540626e-07
+    }
+  ],
+  "last_certified_single_version_log_radius_rate": {
+    "versions": [
+      7903,
+      7904
+    ],
+    "measured": 0.00012672601722565818,
+    "ideal": 0.00012651821794838376
+  },
+  "held_out_constant_reach_fraction_control": {
+    "anchor_version": 3952,
+    "test_version": 7904,
+    "predicted_origins": 91060905.67913543,
+    "measured_origins": 91149110,
+    "fractional_error": -0.0009676926177839551
+  },
+  "ideal_continuation": {
+    "future_version": 15808,
+    "ideal_aperture": 374863009,
+    "assumed_constant_reach_count_from_last_certificate": 364573375.9541935,
+    "ideal_mean_log_radius_rate_per_version": 8.769174468688714e-05
+  },
+  "physical_branches": {
+    "reference": "Calibrated whole-horizon identity and positive, flat FLRW expansion.",
+    "H_lambda_km_s_Mpc": 55.26744968982199,
+    "Lambda_m_minus_2": 1.070822794922836e-52,
+    "matter_fraction_at_a1": 0.3153,
+    "dust_plus_vacuum_by_redshift": [
+      {
+        "redshift": 0,
+        "H_km_s_Mpc": 66.79120221169117
+      },
+      {
+        "redshift": 0.6315564992697738,
+        "H_km_s_Mpc": 95.72603086752846
+      },
+      {
+        "redshift": 1,
+        "H_km_s_Mpc": 119.61220914499128
+      },
+      {
+        "redshift": 2,
+        "H_km_s_Mpc": 202.56352295563843
+      }
+    ],
+    "proper_clock_history": [
+      {
+        "age_from_dust_a0_Gyr": 1,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 653.4226656692149
+      },
+      {
+        "age_from_dust_a0_Gyr": 5,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 138.08996796439916
+      },
+      {
+        "age_from_dust_a0_Gyr": 10,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 80.10477000519468
+      },
+      {
+        "age_from_dust_a0_Gyr": 13.91825247456217,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 66.79120221169119
+      },
+      {
+        "age_from_dust_a0_Gyr": 20,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 59.11798493515395
+      },
+      {
+        "age_from_dust_a0_Gyr": 30,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 55.95438464750846
+      },
+      {
+        "age_from_dust_a0_Gyr": 50,
+        "vacuum_H_km_s_Mpc": 55.26744968982199,
+        "dust_plus_vacuum_H_km_s_Mpc": 55.29043580956051
+      }
+    ]
+  },
+  "selection_geometry_control": {
+    "assumptions": "A prompt common emission slice, physical null propagation and homogeneous areal source density for the count. The two area ratios describe different proper radii on different FLRW time slices.",
+    "for_H_times_elapsed": [
+      {
+        "H_times_elapsed": 0.001,
+        "emission_slice_area_ratio_vs_flat": 0.9990005830834195,
+        "reception_slice_area_ratio_vs_flat": 1.0010005835834197
+      },
+      {
+        "H_times_elapsed": 0.01,
+        "emission_slice_area_ratio_vs_flat": 0.9900580841919507,
+        "reception_slice_area_ratio_vs_flat": 1.010058584196951
+      },
+      {
+        "H_times_elapsed": 0.1,
+        "emission_slice_area_ratio_vs_flat": 0.9055917006062713,
+        "reception_slice_area_ratio_vs_flat": 1.1060922008874583
+      },
+      {
+        "H_times_elapsed": 1.0,
+        "emission_slice_area_ratio_vs_flat": 0.39957640089372803,
+        "reception_slice_area_ratio_vs_flat": 2.9524924420125602
+      }
+    ],
+    "illustrative_one_planck_time_per_version_seconds": 5.391247e-44,
+    "illustrative_H_times_elapsed_at_last_version": 7.632293106334642e-58,
+    "illustrative_emission_area_correction_leading_order": -7.632293106334642e-58
+  }
+}

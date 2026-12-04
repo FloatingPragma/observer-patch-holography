@@ -1,0 +1,50 @@
+# How much of Level 202 can smaller spheres predict?
+
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+## Observer 0’s local origin
+
+OPH has no global clock, universal time zero or observer-independent spacetime state. Here **observer 0 denotes the central receiver of the Level 202 slice**. Its first recorded home reading labels zero on its own history. That local record is a double and gives its view of the initialized network. Other observers can later share their own preparation records. Their labels need not be synchronized. The primary batch and the ordinary acquisition are separate operations in the executable, and their scheduling does not determine physical elapsed time.
+
+The centre’s first accepted material comparison is quiet at conflict rank 6. Its other two at ranks 15 and 19 are quiet as well. Both endpoints corroborate the ranks and the absence of flux change. Rank measures dependence, not elapsed seconds. The Planck-time table is an example of how to label elapsed durations from the first home record under a specified local cadence, not a physical timestamp for any of those contacts. [Primary central contacts](first-repair-clock.json) · [Local journal-clock checks](geometry_clock_light.md) · [Native cut and clock conventions](../SPEC.md)
+
+In the homogeneous expanding model of standard ΛCDM, cosmic time is the proper time of its idealized comoving observers. OPH's local record origin does not supply that model coordinate. The classical FLRW singularity is an extrapolated boundary, and the start of inflation and reheating are model milestones, not dates fixed by that boundary. Compare named elapsed-time, redshift or sky readings, or state the reconstruction that would let observers identify a common milestone. Putting the two descriptions on one graph does not establish a shared clock. [Inflation and reheating](https://arxiv.org/abs/2108.06612) · [Past boundary of inflation](https://arxiv.org/abs/gr-qc/0110012)
+
+## Same recipe, similar readings
+
+The declared starting distribution is load 0, 1 and 2 with probabilities 1/7, 5/7 and 1/7 at any native station. Three of the five single-stock basis outcomes read +e/3, giving the prep expectation `(5/7)(3/5) = 3/7 = 42.857…%` of stations. Primary repair does not alter the prepared single stock. A newly formed pair has one −e half and one neutral half under the matched electric comparison. The formed counts therefore agree exactly when both ends belong to the same whole sphere, independently of the total number of repairs. An open aperture can include just one endpoint. Neither native sharp tag identifies a particle species or physical mass density. [Native charge reader](../coupled/ELECTRIC_READERS.md) · [Recorded populations](surface-statistics.json)
+
+| Comparison | Population | Primary formed-half share |
+| --- | ---: | ---: |
+| Whole Level 1 | 80 | 7.500% |
+| Whole Level 2 | 320 | 12.500% |
+| Whole Level 3 | 1,280 | 9.531% |
+| Whole Level 4 | 5,120 | 8.516% |
+| Whole Level 8 | 1,310,720 | 8.545% |
+| Whole Level 10 | 20,971,520 | 8.582% |
+| Whole Level 13 | 1,342,177,280 | 8.565% |
+| Largest Level 202 reporting interior | 93,721,681 | 8.557% |
+
+The arithmetic mean of Levels 8, 10 and 13 is 8.5640%. Using only those complete spheres to estimate the largest Level 202 reporting core differs from its exact value by 0.00685 percentage points. This is a retrospective transfer check on measured fractions, not a standard error or a claim of independent replications. Complete spheres share a seed and an address-keyed generator. The three Level 202 apertures use the same different seed and repeat the common windows. The Level 15 patch is open, not a complete sphere. These figures do not date individual formation events.
+
+A comparison that matches which reporters the centre knows is possible even without scanning the Level 13 journal's joined final rows. In that closed sphere, the 1,338,637,098 known origins are the centre's whole enrolled component. The record counts exactly 1,012,231 initially extreme stations outside it. Since no strict write crosses an enrolled component boundary and each uses two extremes, the formed population of the centre's component is between 113,950,530 and 114,962,760, or 8.51243–8.58805%. The exact Level 202 heard-from fraction, 8.57637%, lies within that finite interval. By contrast its still-unheard reporting core has 7.87757%. A receiver's choice of coverage matters.
+
+Across six native chart directions in the band's 66,690,321 known Level 202 origins, the formed share varies from 8.56642% to 8.59356%, with roughly 11 million origins per sector. The retained +e/3 share ranges from 42.85159% to 42.87998%. This compares initial reports by address with the separate primary electric read at that address. The band is versions 4,097–7,904 of **arrival**, not simultaneous physical observations of formation. Sector coverage is not a statement about an astronomical detector, and it does not imply uniformity point by point. [Archived decomposition](defects.json)
+
+An independently hashed full-core join finds 8.55017–8.56547% across all reporting stations in the same six sectors. The heard-from population exceeds the still-unheard population in every sector, by 0.60660–0.78123 percentage points. The pooled selection gap is therefore not an artifact of mixing sectors. This scan also confirms 575,223,944 retained +e/3 stocks in the complete Level 13 sphere, or 42.85752356%. [Whole-sphere charge and exact sector controls](sphere_census.md)
+
+## The local theorem and the limits of an extrapolation
+
+An enrolled link is a *candidate* if the measured initial endpoint loads are 0 and 2. A strict service only deletes both endpoints from candidacy by changing them to singles. It cannot create a new candidate. Thus the primary formed flag and partner are exactly the result of greedy matching on each initial candidate component, in the sealed lexicographic priority order. Once a component is closed by two-ended boundary checks, no unmeasured distant link can change that local flag. Charge signs still require the matched sharp comparison. Quiet contact precursor words, queue ranks, later bookings and many-step field dynamics are not closed by this result.
+
+We read matched local panels on all eleven archives of `20261203-electric-seams-v1` and expand each panel along candidates to certify closure. Replaying only the initial loads, facing offers and sealed ballots reproduces every measured strict partner in each closure. On each nested Level 202 cut, 13,969 panel stations give 1,200 formed endpoints. The farthest active component member from a sampled station is five candidate hops away. The largest sampled value on any run is six, at Level 13. These are observed bounded-panel maxima, not a universal cutoff. Panel and raw archive hashes are in the receipts. [Exact closure replay](homogeneous-repair.json)
+
+The native geometry comparison checks all twelve five-link corner loops on the large complete spheres. An unfolded root-face map seam away from a corner is ordinary, and the entire Level 202 window stays inside one ordinary chart. This is a property of wired comparisons, not a measured proper ruler. [Native geometry audit](native-geometry-locality.md)
+
+**A whole-sphere extrapolation is mathematically possible under stated random-preparation premises.** For an ideal independent ensemble with the declared load and offer weights and iid continuous priorities, let `p_r = (3/7)(225/896)^r`. This bounds the chance that a given station has an active simple path of length `r`. There are at most `3×2^(r−1)` such paths. Each needs an initial extreme (probability 2/7) followed by `r` specified opposite extremes with bilateral enrollment, each with probability `225/(256×7)`. Hence a typical site's component is finite and a truncated local read converges. The expected whole-sphere formed fraction differs from its ordinary infinite-honeycomb value by at most `min(1,(4r+2)/2^L) + p_r`: the first term allows every owner whose radius-`r` ball can leave its root chart. Else the sphere and plane share the same law on that ball, and the same marks give the same output unless an active path reaches length `r`.
+
+For two owners farther than `2r` apart, the truncated reads are independent. Replacing each full indicator by its truncated one changes the two terms of the covariance by at most `4p_r` in total. Including all near pairs gives a variance bound `[1+3(2^(2r)−1)]/N + 4p_r`, with `N = 20×4^L`. This proves a common typical fraction in the ideal large-carrier limit. It does **not** identify its limiting number with 8.5640%, prove concentration for the simulator's deterministic hash, establish what happens at every point, or determine the realized census on the unobserved part of the fixed Level 202 sphere. The independent-ensemble bounds based only on isolated candidates and initial eligibility place the mean formed share between approximately 6.29% and 9.47%, not within the narrow empirical spread. About 8½% is our empirical forecast for another comparably prepared large region.
+
+## Next useful comparison
+
+Preselect separated equal-size panels with matched receiver coverage on existing complete spheres. Hold out ordinary interiors, root seams away from vertices and corner neighbourhoods separately for any further scale-transfer check. Compare both the mean rate and the two-point load/charge covariances as a function of native separation, rather than tuning a rate on the held-out data. This can distinguish a shared recipe from shared spatial correlations. Probability of one sharp tag, cosmological species abundance, and temperature/polarization spectra are different observables. The CMB bridge still needs calibrated stress, sky bearings and radiation transfer. [Finite first-light bridge](cmb_record_bridge/README.md) · [Small load/charge/flux source experiment](native_source_calibration/README.md)

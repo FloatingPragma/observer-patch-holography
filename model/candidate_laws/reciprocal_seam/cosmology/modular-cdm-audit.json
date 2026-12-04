@@ -1,0 +1,153 @@
+{
+  "same_background_growth_family": {
+    "matter_era_flat_subhorizon_two_GR_dust_fluids": true,
+    "coordinates": [
+      "contrast_at_a1",
+      "d_contrast_d_lna_at_a1",
+      "contrast_at_a4"
+    ],
+    "baryon_fraction": "2237/14237",
+    "adiabatic": {
+      "baryon": [
+        "1",
+        "0",
+        "49/20"
+      ],
+      "dark": [
+        "1",
+        "0",
+        "49/20"
+      ],
+      "gravitation_total": [
+        "1",
+        "0",
+        "49/20"
+      ]
+    },
+    "compensated": {
+      "baryon": [
+        "1",
+        "0",
+        "1"
+      ],
+      "dark": [
+        "-2237/12000",
+        "0",
+        "-2237/12000"
+      ],
+      "gravitation_total": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "equal_total_with_baryon_relative_offset": {
+      "baryon": [
+        "2",
+        "0",
+        "69/20"
+      ],
+      "dark": [
+        "9763/12000",
+        "0",
+        "27163/12000"
+      ],
+      "gravitation_total": [
+        "1",
+        "0",
+        "49/20"
+      ]
+    },
+    "units": "All amplitudes divided by the same small initial contrast scale."
+  },
+  "fixed_shared_growth": {
+    "construction": "Shared flat GR dust+constant vacuum ODE and supplied sigma8, no native stress.",
+    "mass_fraction": 0.3153,
+    "redshift": 0.07,
+    "supplied_sigma8": 0.811,
+    "D_over_D_today": 0.963596375,
+    "f": 0.568807925,
+    "f_sigma8": 0.444510117,
+    "DESI_reading": [
+      0.4497,
+      0.0548
+    ]
+  },
+  "standard_transfer_controls": {
+    "separate_TT_peak_comparison": {
+      "planck_PR3_measured_effective_bins_third_to_second": 0.9799618065883926,
+      "ordinary_cold_control": 0.9796310124337886,
+      "one_layer_perfect_delivery": 0.5349720604959424,
+      "zero": 0.5269737378014532
+    },
+    "nominal_conditional_TE_EE_scores_by_model": {
+      "zero": 24066.264752999436,
+      "sharp_regular": 22975.812434794345,
+      "federation_pooled_classical": 20749.126375298103,
+      "federation_pooled_coherent": 20671.914322993973,
+      "ordered_sharp": 20115.081408261933,
+      "federation_matching": 17641.27883896535,
+      "sharp_classical": 16727.333352192323,
+      "sharp_coherent": 16340.553487623336,
+      "max_service": 11409.90522986704,
+      "double_service_control": 5008.16237243192,
+      "standard_control": 293.1594545310639
+    },
+    "independent_temperature_fit_fixed_score_replays": {
+      "zero": {
+        "literal_cold_to_baryon_input": 0,
+        "calculated_equality_z": 533.83741789,
+        "TT_and_conditioned_polarization_scores": {
+          "TT": 14065.00569,
+          "conditional_P": 24066.26475
+        }
+      },
+      "standard_control": {
+        "literal_cold_to_baryon_input": 5.364327223960661,
+        "calculated_equality_z": 3402.88033907,
+        "TT_and_conditioned_polarization_scores": {
+          "TT": 153.92488,
+          "conditional_P": 293.15945
+        }
+      }
+    },
+    "polarization_bands": 310,
+    "archived_planck_table_sha256": "ed2b8b51b033e668e661f6cf4eb7705f15bcaf358189dfc4a4481cc7020130cd",
+    "plik_lite_sha256": "ce3a78053a72a8cd544077d8ad99a9e3e10aa441086dec40843f292744251a73"
+  },
+  "native_paid_mixture_identity": {
+    "law": "Commissioned Interval Echo paid trail comparison, not Reciprocal Seam.",
+    "paid_ratios": [
+      "425/202",
+      "1037/202",
+      "2125/202"
+    ],
+    "generous_upper_inventory_ratios": [
+      "238/101",
+      "544/101",
+      "1088/101"
+    ],
+    "equal_mean_examples": [
+      {
+        "baryon_weights": [
+          "0",
+          "1",
+          "0"
+        ],
+        "same_total_ratio": "1037/202",
+        "same_inventory_cap": "544/101",
+        "unequal_ratio_variance": "0"
+      },
+      {
+        "baryon_weights": [
+          "16/25",
+          "0",
+          "9/25"
+        ],
+        "same_total_ratio": "1037/202",
+        "same_inventory_cap": "544/101",
+        "unequal_ratio_variance": "166464/10201"
+      }
+    ]
+  }
+}

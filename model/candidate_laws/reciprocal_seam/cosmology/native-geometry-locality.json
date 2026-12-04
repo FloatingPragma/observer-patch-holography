@@ -1,0 +1,481 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "root_table_sha256": "b29f0566eba3b054aa3fb2fbd21683170aff797b26d22c5c6ee527754c42efe1",
+  "scope": "Exact native wired topology and an unfolded barycentric refinement chart, without enrolment, proper length, curvature inferred from a physical meter, or a clustered material distribution.",
+  "closed_refinement": {
+    "owner_triangles": "20*4^L",
+    "wire_crossings_between_root_faces": "30*2^L",
+    "degree_five_primal_vertices_dual_pentagons": 12
+  },
+  "runs": {
+    "level8": {
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "wire_inputs_manifest_sha256": {
+        "neighbors.u32": "7c6fdccacd61887d70e4138d8a30e23966d591088044e76e69e766b4122422e3",
+        "reverse.u8": "3edfb6fc0dc14f9124e1a5b60cde4401c56d53ccc1bff00153e8fd6a1ad4f66b",
+        "rows.u8": "66e3029520a3a951f829b6afdc4c2e1d593d7e5734b511e51afe0fe836d8331f",
+        "electric.i8": "941b24acb8ef2ae9554adf3f51e7900ef467cdf8c384907e672e55a4ad196453"
+      },
+      "twelve_fine_pentagon_rings": [
+        [
+          0,
+          65536,
+          131072,
+          196608,
+          262144
+        ],
+        [
+          32768,
+          81920,
+          344064,
+          1015808,
+          393216
+        ],
+        [
+          16384,
+          294912,
+          458752,
+          1081344,
+          409600
+        ],
+        [
+          98304,
+          147456,
+          606208,
+          1277952,
+          327680
+        ],
+        [
+          163840,
+          212992,
+          540672,
+          1212416,
+          589824
+        ],
+        [
+          229376,
+          278528,
+          475136,
+          1146880,
+          524288
+        ],
+        [
+          360448,
+          999424,
+          671744,
+          950272,
+          1245184
+        ],
+        [
+          425984,
+          983040,
+          688128,
+          737280,
+          1064960
+        ],
+        [
+          491520,
+          1048576,
+          753664,
+          802816,
+          1130496
+        ],
+        [
+          557056,
+          1114112,
+          819200,
+          868352,
+          1196032
+        ],
+        [
+          622592,
+          1179648,
+          884736,
+          933888,
+          1261568
+        ],
+        [
+          655360,
+          720896,
+          786432,
+          851968,
+          917504
+        ]
+      ],
+      "root_corner": {
+        "native_origin": "0",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "first_hop_on_a_different_root_face": 1,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": false,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": false,
+        "closed_native_ball_origins_at_96": 11713,
+        "pentagonal_cycles_within_radius_8": [
+          [
+            "0",
+            "65536",
+            "131072",
+            "196608",
+            "262144"
+          ]
+        ]
+      },
+      "regular_root_edge_midpoint": {
+        "native_origin": "4096",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0,
+          4
+        ],
+        "first_hop_on_a_different_root_face": 1,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      },
+      "face_interior": {
+        "native_origin": "65535",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0
+        ],
+        "first_hop_on_a_different_root_face": null,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      }
+    },
+    "level10": {
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "wire_inputs_manifest_sha256": {
+        "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+        "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466",
+        "rows.u8": "318df856180da4cf8d79787b25624a101ec6e708747e2c31e574ea9909fd5a11",
+        "electric.i8": "939ea71090f85a51effa001fc5986f996ad4af44799acb088c4699b3e4659ada"
+      },
+      "twelve_fine_pentagon_rings": [
+        [
+          0,
+          1048576,
+          2097152,
+          3145728,
+          4194304
+        ],
+        [
+          524288,
+          1310720,
+          5505024,
+          16252928,
+          6291456
+        ],
+        [
+          262144,
+          4718592,
+          7340032,
+          17301504,
+          6553600
+        ],
+        [
+          1572864,
+          2359296,
+          9699328,
+          20447232,
+          5242880
+        ],
+        [
+          2621440,
+          3407872,
+          8650752,
+          19398656,
+          9437184
+        ],
+        [
+          3670016,
+          4456448,
+          7602176,
+          18350080,
+          8388608
+        ],
+        [
+          5767168,
+          15990784,
+          10747904,
+          15204352,
+          19922944
+        ],
+        [
+          6815744,
+          15728640,
+          11010048,
+          11796480,
+          17039360
+        ],
+        [
+          7864320,
+          16777216,
+          12058624,
+          12845056,
+          18087936
+        ],
+        [
+          8912896,
+          17825792,
+          13107200,
+          13893632,
+          19136512
+        ],
+        [
+          9961472,
+          18874368,
+          14155776,
+          14942208,
+          20185088
+        ],
+        [
+          10485760,
+          11534336,
+          12582912,
+          13631488,
+          14680064
+        ]
+      ],
+      "root_corner": {
+        "native_origin": "0",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "first_hop_on_a_different_root_face": 1,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": false,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": false,
+        "closed_native_ball_origins_at_96": 11713,
+        "pentagonal_cycles_within_radius_8": [
+          [
+            "0",
+            "1048576",
+            "2097152",
+            "3145728",
+            "4194304"
+          ]
+        ]
+      },
+      "regular_root_edge_midpoint": {
+        "native_origin": "65536",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0,
+          4
+        ],
+        "first_hop_on_a_different_root_face": 1,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      },
+      "face_interior": {
+        "native_origin": "1048575",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0
+        ],
+        "first_hop_on_a_different_root_face": null,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      }
+    },
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "wire_inputs_manifest_sha256": {
+        "neighbors.u32": "7212d273e0e9c09e9b4382935d6e48018825c93b40c1d9ea9e4c9a86dc119ccd",
+        "reverse.u8": "8594d65093ae9a89d1355fc7bafa9f6fd7feb610aad4edcaa5af29bb01667f9e",
+        "rows.u8": "1586a86685e20e63bc4d1e9a2a98aed0387a7b672bee2acf3f1fcfae9af0c343",
+        "electric.i8": "518243f0f92a553776f6cebf6d60ee5a949a792ea82eb87e76502cbff203fe29"
+      },
+      "twelve_fine_pentagon_rings": [
+        [
+          0,
+          67108864,
+          134217728,
+          201326592,
+          268435456
+        ],
+        [
+          33554432,
+          83886080,
+          352321536,
+          1040187392,
+          402653184
+        ],
+        [
+          16777216,
+          301989888,
+          469762048,
+          1107296256,
+          419430400
+        ],
+        [
+          100663296,
+          150994944,
+          620756992,
+          1308622848,
+          335544320
+        ],
+        [
+          167772160,
+          218103808,
+          553648128,
+          1241513984,
+          603979776
+        ],
+        [
+          234881024,
+          285212672,
+          486539264,
+          1174405120,
+          536870912
+        ],
+        [
+          369098752,
+          1023410176,
+          687865856,
+          973078528,
+          1275068416
+        ],
+        [
+          436207616,
+          1006632960,
+          704643072,
+          754974720,
+          1090519040
+        ],
+        [
+          503316480,
+          1073741824,
+          771751936,
+          822083584,
+          1157627904
+        ],
+        [
+          570425344,
+          1140850688,
+          838860800,
+          889192448,
+          1224736768
+        ],
+        [
+          637534208,
+          1207959552,
+          905969664,
+          956301312,
+          1291845632
+        ],
+        [
+          671088640,
+          738197504,
+          805306368,
+          872415232,
+          939524096
+        ]
+      ],
+      "root_corner": {
+        "native_origin": "0",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "first_hop_on_a_different_root_face": 1,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": false,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": false,
+        "closed_native_ball_origins_at_96": 11713,
+        "pentagonal_cycles_within_radius_8": [
+          [
+            "0",
+            "67108864",
+            "134217728",
+            "201326592",
+            "268435456"
+          ]
+        ]
+      },
+      "regular_root_edge_midpoint": {
+        "native_origin": "4194304",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0,
+          4
+        ],
+        "first_hop_on_a_different_root_face": 1,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      },
+      "face_interior": {
+        "native_origin": "67108863",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          0
+        ],
+        "first_hop_on_a_different_root_face": null,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      }
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "wire_inputs_manifest_sha256": {
+        "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+        "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+        "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+        "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+        "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+        "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea"
+      },
+      "central_topology": {
+        "native_origin": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+        "checked_wired_radius": 96,
+        "different_root_faces_touching_ball": [
+          1
+        ],
+        "first_hop_on_a_different_root_face": null,
+        "exact_rooted_honeycomb_isomorphism_at_radius_8": true,
+        "all_shell_sizes_equal_intact_honeycomb_through_radius_96": true,
+        "closed_native_ball_origins_at_96": 13969,
+        "pentagonal_cycles_within_radius_8": []
+      },
+      "centre_root_face": 1,
+      "minimum_hops_to_leave_16_child_chart_lower_bound": 10557,
+      "minimum_hops_to_leave_root_face_lower_bound": "459394346258435401888672172927215060079594959408495697155780",
+      "centroid_numerator_on_16_child_chart": [
+        21113,
+        112658,
+        62837
+      ],
+      "centroid_numerator_on_root_face": [
+        "918788692516870803777344345854430120159189918816991394311559",
+        "11863150786803567672714253128124593659060326405480428568987630",
+        "6501317051787444830011947634114927451046919601096094060317323"
+      ],
+      "all_buffered_owners_stay_in_16_child_chart_by_bound": true
+    }
+  }
+}

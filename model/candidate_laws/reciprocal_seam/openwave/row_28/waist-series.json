@@ -1,0 +1,182 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "native_and_electric_kernel_sha256": [
+    "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+    "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5"
+  ],
+  "tested_reader": "Proper waist area proportional to cumulative known origins. Proper duration proportional to journal version. Concavity also allows a constant clock origin offset.",
+  "indexed_arrivals_match_independent_replay": true,
+  "static_control_waist_area_fractions": [
+    "1/16",
+    "64/289",
+    "73984/124609"
+  ],
+  "runs": {
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "journal_sha256_cited_by_index": "eedb40edae99cf06d1c438696327cc8ebb7b75fe30c8a48b33239932c2864e95",
+      "index": "api/level13/bands.json",
+      "index_sha256": "8c5971f76043b1b8ef458092dbd5eb26723cb24b3de2bc705bcf2aea48f36f4d",
+      "receiver": "0",
+      "seed": 2026120113,
+      "last_exact_version": 49151,
+      "seal_version": 49152,
+      "first_halo_version": null,
+      "known_origins": 1338637098,
+      "distinct_origins_includes_home": true,
+      "doubled_origin_counts": {
+        "less_than_fourfold": 15645,
+        "exactly_fourfold": 1,
+        "more_than_fourfold": 8929
+      },
+      "first_and_last_less_than_fourfold_start": [
+        1,
+        24575
+      ],
+      "triple_duration_counts": {
+        "inadmissible_pair": 8942,
+        "third_below_prediction": 3337,
+        "exact_match": 0,
+        "third_above_prediction": 8
+      },
+      "held_third_waist": {
+        "versions": [
+          10000,
+          20000,
+          40000
+        ],
+        "origin_counts": [
+          121608730,
+          478257193,
+          1234216713
+        ],
+        "two_separate_pairs_allow_finite_horizons": true,
+        "predicted_third_count": 1791087693.479254,
+        "observed_fractional_difference": -0.3109121806
+      },
+      "sqrt_count_concavity_all_equal_steps": {
+        "1": {
+          "convex": 24120,
+          "linear": 1,
+          "concave": 25029
+        },
+        "16": {
+          "convex": 13338,
+          "linear": 0,
+          "concave": 35782
+        },
+        "64": {
+          "convex": 8968,
+          "linear": 0,
+          "concave": 40056
+        },
+        "256": {
+          "convex": 8561,
+          "linear": 0,
+          "concave": 40079
+        },
+        "1024": {
+          "convex": 8818,
+          "linear": 0,
+          "concave": 38286
+        }
+      },
+      "clock_origin_independent_1024_version_witness": {
+        "versions": [
+          0,
+          1024,
+          2048
+        ],
+        "origin_counts": [
+          1,
+          1270389,
+          5090142
+        ],
+        "second_to_first_sqrt_count_increment": 1.0025784351
+      }
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "journal_sha256_cited_by_index": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+      "index": "api/level202-r7904/versions.json",
+      "index_sha256": "3749556b3dec9827b7ffd2536923478cd47fce66071179bdcac75c3488d20058",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "seed": 2026120202,
+      "last_exact_version": 7904,
+      "seal_version": null,
+      "first_halo_version": 7905,
+      "known_origins": 91149110,
+      "distinct_origins_includes_home": true,
+      "doubled_origin_counts": {
+        "less_than_fourfold": 5,
+        "exactly_fourfold": 2,
+        "more_than_fourfold": 3945
+      },
+      "first_and_last_less_than_fourfold_start": [
+        1,
+        10
+      ],
+      "triple_duration_counts": {
+        "inadmissible_pair": 1975,
+        "third_below_prediction": 0,
+        "exact_match": 0,
+        "third_above_prediction": 1
+      },
+      "held_third_waist": {
+        "versions": [
+          1,
+          2,
+          4
+        ],
+        "origin_counts": [
+          4,
+          9,
+          20
+        ],
+        "two_separate_pairs_allow_finite_horizons": true,
+        "predicted_third_count": 11.755102,
+        "observed_fractional_difference": 0.7013888889
+      },
+      "sqrt_count_concavity_all_equal_steps": {
+        "1": {
+          "convex": 3973,
+          "linear": 1,
+          "concave": 3929
+        },
+        "16": {
+          "convex": 4029,
+          "linear": 0,
+          "concave": 3844
+        },
+        "64": {
+          "convex": 3939,
+          "linear": 0,
+          "concave": 3838
+        },
+        "256": {
+          "convex": 4172,
+          "linear": 0,
+          "concave": 3221
+        },
+        "1024": {
+          "convex": 4146,
+          "linear": 0,
+          "concave": 1711
+        }
+      },
+      "clock_origin_independent_1024_version_witness": {
+        "versions": [
+          0,
+          1024,
+          2048
+        ],
+        "origin_counts": [
+          1,
+          1523685,
+          6107011
+        ],
+        "second_to_first_sqrt_count_increment": 1.0028247772
+      }
+    }
+  }
+}

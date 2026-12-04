@@ -1,0 +1,144 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "runs": {
+    "level202-r2582": {
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "central_offset": 1597151118,
+      "local_initial_final_load": [
+        2,
+        2
+      ],
+      "local_initial_final_sharp_charge_thirds": [
+        -3,
+        -3
+      ],
+      "primary_readings": [
+        {
+          "rank": 6,
+          "neighbor_offset": 1597151113,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        },
+        {
+          "rank": 15,
+          "neighbor_offset": 1597151106,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        },
+        {
+          "rank": 19,
+          "neighbor_offset": 1597151119,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        }
+      ],
+      "terminal_clock_quadrature_byte": 255,
+      "terminal_status": 2
+    },
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "central_offset": 1597151118,
+      "local_initial_final_load": [
+        2,
+        2
+      ],
+      "local_initial_final_sharp_charge_thirds": [
+        -3,
+        -3
+      ],
+      "primary_readings": [
+        {
+          "rank": 6,
+          "neighbor_offset": 1597151113,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        },
+        {
+          "rank": 15,
+          "neighbor_offset": 1597151106,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        },
+        {
+          "rank": 19,
+          "neighbor_offset": 1597151119,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        }
+      ],
+      "terminal_clock_quadrature_byte": 255,
+      "terminal_status": 2
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "central_offset": 1597151118,
+      "local_initial_final_load": [
+        2,
+        2
+      ],
+      "local_initial_final_sharp_charge_thirds": [
+        -3,
+        -3
+      ],
+      "primary_readings": [
+        {
+          "rank": 6,
+          "neighbor_offset": 1597151113,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        },
+        {
+          "rank": 15,
+          "neighbor_offset": 1597151106,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        },
+        {
+          "rank": 19,
+          "neighbor_offset": 1597151119,
+          "center_then_peer_pre_contact_load": [
+            2,
+            1
+          ],
+          "status": "quiet",
+          "signed_flux_change_thirds": 0
+        }
+      ],
+      "terminal_clock_quadrature_byte": 255,
+      "terminal_status": 2
+    }
+  },
+  "scope": "Observer 0 names the central receiver, and its first home record is zero only on its own history. This separate receipt checks primary contacts. Their dependency ranks are not durations. The centre has no primary strict write and no native terminal hand in this archive. The journal carries its initial home reading and does not timestamp a repair origin or synchronize observers."
+}

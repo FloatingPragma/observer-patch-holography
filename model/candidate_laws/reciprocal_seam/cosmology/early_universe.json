@@ -1,0 +1,629 @@
+{
+  "sources": {
+    "planck_parameters": "https://arxiv.org/abs/1807.06209",
+    "planck_parameter_tables": "https://wiki.cosmos.esa.int/planck-legacy-archive/images/4/43/Baseline_params_table_2018_68pc_v2.pdf",
+    "planck_temperature_bins": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt",
+    "planck_temperature_bin_sha256": "ed2b8b51b033e668e661f6cf4eb7705f15bcaf358189dfc4a4481cc7020130cd",
+    "planck_spectra": "https://arxiv.org/abs/1907.12875",
+    "act_spectra": "https://arxiv.org/abs/2503.14452",
+    "cmb_mean_temperature": "https://arxiv.org/abs/0911.1955",
+    "deuterium_observed": "https://arxiv.org/abs/1710.11129",
+    "helium_observed": "https://arxiv.org/abs/2601.22238",
+    "light_element_rate_comparison": "https://arxiv.org/abs/2104.11148"
+  },
+  "flat_lcdm_inputs": {
+    "h": 0.6736,
+    "omega_baryons": 0.02237,
+    "omega_cdm": 0.12,
+    "omega_total_matter": 0.143,
+    "redshift_equality": 3402,
+    "redshift_last_scattering": 1089.92
+  },
+  "cold_dark_matter_to_baryon_density_ratio": 5.364327223960661,
+  "fraction_scope": "Illustrative post-annihilation Planck background. Matter scales as (1+z)^3, radiation as (1+z)^4, normalized at Planck equality. Detailed neutrino evolution is outside this interpolation.",
+  "energy_fractions": {
+    "well_before_equality": {
+      "redshift": 99999,
+      "radiation": 0.967089929692562,
+      "matter_other_than_baryons": 0.02776183063766596,
+      "baryons": 0.005148239669771927,
+      "dark_energy": 7.150344239244792e-17
+    },
+    "matter_radiation_equality": {
+      "redshift": 3402,
+      "radiation": 0.49999999998621664,
+      "matter_other_than_baryons": 0.42178321677158964,
+      "baryons": 0.07821678321462705,
+      "dark_energy": 2.7566542425603853e-11
+    },
+    "last_scattering": {
+      "redshift": 1089.92,
+      "radiation": 0.24275465487092593,
+      "matter_other_than_baryons": 0.638786754056322,
+      "baryons": 0.11845858980552039,
+      "dark_energy": 1.2672317359580137e-09
+    },
+    "today": {
+      "redshift": 0,
+      "radiation": 9.261256900619249e-05,
+      "matter_other_than_baryons": 0.2658588799995486,
+      "baryons": 0.049301692328524445,
+      "dark_energy": 0.6847468151029207
+    }
+  },
+  "observed_cmb_mean_temperature_K": {
+    "value": 2.72548,
+    "quoted_error": 0.00057
+  },
+  "observed_primordial_abundances": {
+    "deuterium_to_hydrogen_nuclei_per_100000": {
+      "value": 2.527,
+      "quoted_error": 0.03
+    },
+    "helium4_baryonic_mass_fraction": {
+      "value": 0.2458,
+      "quoted_error": 0.0013
+    }
+  },
+  "planck_bbn_reference": {
+    "deuterium_to_hydrogen_nuclei_per_100000": {
+      "value": 2.585,
+      "quoted_error": 0.027
+    },
+    "helium4_baryonic_mass_fraction": {
+      "value_approximately": 0.2454
+    },
+    "scope": "Planck baseline table BBN predictions. The helium nucleon fraction is defined separately. Later nuclear rates give differing deuterium predictions."
+  },
+  "temperature_spectrum": {
+    "bins": 83,
+    "unit": "microkelvin_squared",
+    "columns": [
+      "ell",
+      "Dl",
+      "lower_error",
+      "upper_error",
+      "released_best_fit"
+    ]
+  },
+  "conditional_oph_tilt": {
+    "tilt": 0.9660214956374175,
+    "fixed_planck_control_tilt": 0.9649,
+    "planck_background": {
+      "H0": 67.36,
+      "ombh2": 0.02237,
+      "omch2": 0.12,
+      "mnu": 0.06,
+      "omk": 0.0,
+      "tau": 0.0544
+    },
+    "supplied_primordial_amplitude": 2.1e-09,
+    "camb_version": "1.6.6",
+    "peak_input_sha256": "093d5f90921f8a19c3760e19b8d2c11d7a010366157c6201927e14c0e50f327a",
+    "peak_comparison": {
+      "TT_max": [
+        {
+          "measured": [
+            225.16494,
+            5793.43954
+          ],
+          "marginal_error_minus_plus": [
+            87.1348811,
+            87.1348811
+          ],
+          "control": [
+            225.16494,
+            5724.715471
+          ],
+          "branch": [
+            225.16494,
+            5718.800949
+          ]
+        },
+        {
+          "measured": [
+            524.78532,
+            2573.4805
+          ],
+          "marginal_error_minus_plus": [
+            25.9184118,
+            25.9184118
+          ],
+          "control": [
+            524.78532,
+            2578.802738
+          ],
+          "branch": [
+            524.78532,
+            2578.734615
+          ]
+        },
+        {
+          "measured": [
+            824.6816,
+            2521.9126
+          ],
+          "marginal_error_minus_plus": [
+            20.519762,
+            20.519762
+          ],
+          "control": [
+            824.6816,
+            2526.52759
+          ],
+          "branch": [
+            824.6816,
+            2527.439707
+          ]
+        },
+        {
+          "measured": [
+            1124.63318,
+            1231.87224
+          ],
+          "marginal_error_minus_plus": [
+            9.26050628,
+            9.26050628
+          ],
+          "control": [
+            1124.63318,
+            1239.803503
+          ],
+          "branch": [
+            1124.63318,
+            1240.695281
+          ]
+        },
+        {
+          "measured": [
+            1424.60514,
+            809.057064
+          ],
+          "marginal_error_minus_plus": [
+            6.25632882,
+            6.25632882
+          ],
+          "control": [
+            1424.60514,
+            816.895539
+          ],
+          "branch": [
+            1424.60514,
+            817.673328
+          ]
+        }
+      ],
+      "TE_max": [
+        {
+          "measured": [
+            314.9753,
+            119.378961
+          ],
+          "marginal_error_minus_plus": [
+            2.49179651,
+            2.49179651
+          ],
+          "control": [
+            314.9753,
+            119.576781
+          ],
+          "branch": [
+            314.9753,
+            119.471705
+          ]
+        },
+        {
+          "measured": [
+            584.75607,
+            25.425451
+          ],
+          "marginal_error_minus_plus": [
+            1.93763004,
+            1.93763004
+          ],
+          "control": [
+            584.75607,
+            28.148075
+          ],
+          "branch": [
+            584.75607,
+            28.135643
+          ]
+        },
+        {
+          "measured": [
+            914.66374,
+            60.638016
+          ],
+          "marginal_error_minus_plus": [
+            2.29690863,
+            2.29690863
+          ],
+          "control": [
+            914.66374,
+            58.919633
+          ],
+          "branch": [
+            914.66374,
+            58.936515
+          ]
+        },
+        {
+          "measured": [
+            1214.62331,
+            3.702869
+          ],
+          "marginal_error_minus_plus": [
+            2.49244542,
+            2.49244542
+          ],
+          "control": [
+            1214.62331,
+            6.491144
+          ],
+          "branch": [
+            1214.62331,
+            6.49484
+          ]
+        },
+        {
+          "measured": [
+            1544.59698,
+            8.707582
+          ],
+          "marginal_error_minus_plus": [
+            3.17133288,
+            3.17133288
+          ],
+          "control": [
+            1544.59698,
+            6.236397
+          ],
+          "branch": [
+            1544.59698,
+            6.243463
+          ]
+        }
+      ],
+      "TE_min": [
+        {
+          "measured": [
+            165.4056,
+            -46.684831
+          ],
+          "marginal_error_minus_plus": [
+            1.49225779,
+            1.49225779
+          ],
+          "control": [
+            165.4056,
+            -43.804685
+          ],
+          "branch": [
+            165.4056,
+            -43.736908
+          ]
+        },
+        {
+          "measured": [
+            464.82211,
+            -76.207192
+          ],
+          "marginal_error_minus_plus": [
+            1.86654843,
+            1.86654843
+          ],
+          "control": [
+            464.82211,
+            -74.373114
+          ],
+          "branch": [
+            464.82211,
+            -74.351322
+          ]
+        },
+        {
+          "measured": [
+            734.70383,
+            -127.368099
+          ],
+          "marginal_error_minus_plus": [
+            2.41179735,
+            2.41179735
+          ],
+          "control": [
+            734.70383,
+            -130.968472
+          ],
+          "branch": [
+            734.70383,
+            -130.992271
+          ]
+        },
+        {
+          "measured": [
+            1064.64068,
+            -79.243386
+          ],
+          "marginal_error_minus_plus": [
+            2.36042115,
+            2.36042115
+          ],
+          "control": [
+            1064.64068,
+            -78.132724
+          ],
+          "branch": [
+            1064.64068,
+            -78.183
+          ]
+        },
+        {
+          "measured": [
+            1364.60976,
+            -62.956769
+          ],
+          "marginal_error_minus_plus": [
+            2.74521159,
+            2.74521159
+          ],
+          "control": [
+            1364.60976,
+            -60.455074
+          ],
+          "branch": [
+            1364.60976,
+            -60.510464
+          ]
+        }
+      ],
+      "EE_max": [
+        {
+          "measured": [
+            135.60535,
+            1.092139
+          ],
+          "marginal_error_minus_plus": [
+            0.0478476674,
+            0.0478476674
+          ],
+          "control": [
+            135.60535,
+            1.119847
+          ],
+          "branch": [
+            135.60535,
+            1.117942
+          ]
+        },
+        {
+          "measured": [
+            404.86979,
+            21.159719
+          ],
+          "marginal_error_minus_plus": [
+            0.364724824,
+            0.364724824
+          ],
+          "control": [
+            404.86979,
+            21.413598
+          ],
+          "branch": [
+            404.86979,
+            21.40244
+          ]
+        },
+        {
+          "measured": [
+            704.7125,
+            37.771996
+          ],
+          "marginal_error_minus_plus": [
+            0.636278935,
+            0.636278935
+          ],
+          "control": [
+            674.72194,
+            37.257629
+          ],
+          "branch": [
+            674.72194,
+            37.259666
+          ]
+        },
+        {
+          "measured": [
+            1004.64908,
+            42.421075
+          ],
+          "marginal_error_minus_plus": [
+            1.28845629,
+            1.28845629
+          ],
+          "control": [
+            1004.64908,
+            41.792446
+          ],
+          "branch": [
+            1004.64908,
+            41.813137
+          ]
+        },
+        {
+          "measured": [
+            1304.61481,
+            31.998414
+          ],
+          "marginal_error_minus_plus": [
+            2.64990287,
+            2.64990287
+          ],
+          "control": [
+            1304.61481,
+            30.460535
+          ],
+          "branch": [
+            1304.61481,
+            30.484886
+          ]
+        }
+      ]
+    },
+    "max_peak_change_relative_to_marginal_bin_error": {
+      "TT_max": 0.12432035181935726,
+      "TE_max": 0.04216877244121224,
+      "TE_min": 0.04541909612011443,
+      "EE_max": 0.039813853078238995
+    },
+    "act_joint_lcdm_posterior_mass_at_or_below": 0.006118058488953505,
+    "act_joint_posterior_input_sha256": "1a35e8dd5469e05076f113ce3af625f110356b937fada8b6669388a9e956d7b0",
+    "scope": "Retrospective source-tilt substitution on the supplied lensed Planck transfer. The native sky, fluctuation amplitude and matter-radiation coupling need their own observer records."
+  },
+  "oph": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "defects_receipt_sha256": "e154bebf192e0ab7e8724ea214adba9dec0acc1c8933e7f7c5f63ea0a52a60f0",
+    "centre": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "last_certified_version": 7904,
+    "stations_in_centre_journal": 91149110,
+    "local_sharp_charge_counts_for_these_stations": {
+      "retained_single_plus_e_over_3": 39071044,
+      "formed_half_negative_e": 3908637,
+      "formed_half_neutral": 3908648
+    },
+    "outer_arrival_band": {
+      "first_version": 4097,
+      "last_version": 7904,
+      "composition": {
+        "origins": 66690321,
+        "first_load_0_1_2": [
+          9521147,
+          47638100,
+          9531074
+        ],
+        "retained_single_plus_e_over_3": 28589091,
+        "formed_half_negative_e": 2860191,
+        "formed_half_neutral": 2860205,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          61249,
+          61307,
+          245066
+        ]
+      },
+      "chart_sectors": [
+        {
+          "origins": 11116459,
+          "first_load_0_1_2": [
+            1587603,
+            7940236,
+            1588620
+          ],
+          "retained_single_plus_e_over_3": 4765601,
+          "formed_half_negative_e": 477311,
+          "formed_half_neutral": 477268,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            10341,
+            10100,
+            40988
+          ]
+        },
+        {
+          "origins": 11114880,
+          "first_load_0_1_2": [
+            1587290,
+            7938997,
+            1588593
+          ],
+          "retained_single_plus_e_over_3": 4762903,
+          "formed_half_negative_e": 476171,
+          "formed_half_neutral": 476203,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            10169,
+            10104,
+            40856
+          ]
+        },
+        {
+          "origins": 11112711,
+          "first_load_0_1_2": [
+            1586863,
+            7938628,
+            1587220
+          ],
+          "retained_single_plus_e_over_3": 4762927,
+          "formed_half_negative_e": 475983,
+          "formed_half_neutral": 475979,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            10437,
+            10313,
+            40953
+          ]
+        },
+        {
+          "origins": 11114212,
+          "first_load_0_1_2": [
+            1585921,
+            7940701,
+            1587590
+          ],
+          "retained_single_plus_e_over_3": 4765741,
+          "formed_half_negative_e": 476352,
+          "formed_half_neutral": 476355,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            10025,
+            10218,
+            40996
+          ]
+        },
+        {
+          "origins": 11115294,
+          "first_load_0_1_2": [
+            1586108,
+            7939406,
+            1589780
+          ],
+          "retained_single_plus_e_over_3": 4766236,
+          "formed_half_negative_e": 477590,
+          "formed_half_neutral": 477610,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            10227,
+            10329,
+            40521
+          ]
+        },
+        {
+          "origins": 11116765,
+          "first_load_0_1_2": [
+            1587362,
+            7940132,
+            1589271
+          ],
+          "retained_single_plus_e_over_3": 4765683,
+          "formed_half_negative_e": 476784,
+          "formed_half_neutral": 476790,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            10050,
+            10243,
+            40752
+          ]
+        }
+      ],
+      "chart_sector_load_statistic": {
+        "mean_initial_load": 1.000148852185012,
+        "means_by_sector": [
+          1.0000914859668892,
+          1.0001172302355041,
+          1.0000321253742674,
+          1.0001501680910891,
+          1.000330355634318,
+          1.0001717226189453
+        ],
+        "weighted_rms_initial_load": 9.254061425980638e-05,
+        "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.00014635076134149986,
+        "observed_to_shuffled_rms_ratio": 0.6323206890866044
+      }
+    }
+  }
+}

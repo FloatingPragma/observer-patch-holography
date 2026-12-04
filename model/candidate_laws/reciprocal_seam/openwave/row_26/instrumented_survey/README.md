@@ -29,12 +29,12 @@ Each sender writes opposite marks three field appointments apart. The other end 
 
 The widened survey selected four references by a graph-only rule before the clock experiment, reserving the fifth station for prediction. At face-search radii 1, 2 and 3 no permissible quartet spanned a solid in that design. At radius 4 ten did. The final aperture also includes the route to the held owner. Extra connections shorten the expected range between references B and C, so the analysis uses the **measured** matrix. Station order and exact readings are in the [wide receipt](wide-readings.json).
 
-| Half-reply distance | Reference A | Reference B | Reference C | Reference D | Held |
+| Half-reply distance | Ref. A | Ref. B | Ref. C | Ref. D | Held |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Reference A | 0 | 4 | 4 | 4 | 7 |
-| Reference B | 4 | 0 | 1 | 5 | 4 |
-| Reference C | 4 | 1 | 0 | 5 | 3 |
-| Reference D | 4 | 5 | 5 | 0 | 8 |
+| Ref. A | 0 | 4 | 4 | 4 | 7 |
+| Ref. B | 4 | 0 | 1 | 5 | 4 |
+| Ref. C | 4 | 1 | 0 | 5 | 3 |
+| Ref. D | 4 | 5 | 5 | 0 | 8 |
 | Held | 7 | 4 | 3 | 8 | 0 |
 
 One can see the conflict without reconstructing the tetrahedron. A to Held takes exactly as long as A to C plus C to Held (7 = 4 + 3). B to Held likewise equals B to C plus C to Held (4 = 1 + 3). Straight flat rulers would put A and B on the same ray from C, at distances 4 and 1. That predicts A to B is 3. The observers read 4.

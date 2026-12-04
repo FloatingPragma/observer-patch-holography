@@ -1,0 +1,2928 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "chart_sectors": [
+    "x >= y >= z",
+    "x >= z >= y",
+    "y >= x >= z",
+    "y >= z >= x",
+    "z >= x >= y",
+    "z >= y >= x"
+  ],
+  "chart_convention": "Six equal-angle orderings of relative barycentric coordinates on the equilateral native triangle. Ties use x then y then z. The central origin has no direction.",
+  "tracer": "First sharp load in central journal. Settled sharp charges are joined at the same address on the matched electric preparation. Terminal labels are local source booking records.",
+  "nested_band_control": "Every shared band has identical chart-sector and composition counts across nested cuts of this receiver and seed.",
+  "runs": [
+    {
+      "run": "level202-r2582",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "central_journal_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
+      "electric_sha256": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157",
+      "checked_material_digests": {
+        "keys.u64": "807875cfdfc503b7834d8258b582cc625dd27508cc83ab737cf6022a98977df8",
+        "core-mask.u8": "c08e3cdb7e9b3c366043bcfe19b991789c3e1c10e2b1151b9aac1d997b12bb05",
+        "rows.u8": "745875ab94ce3d96bedaad304d618d6c7877f66ce3092983515ea5c7b0f43c96",
+        "electric.i8": "ce3ffda14a75e4e7ff75d06e527fe40ab5025ac02f87363663d87312647dd157"
+      },
+      "excitation_census_sha256": "926ecf61d208aa5a712e8ddd6b269668f2158bccc6054adec3be5f6c1f035467",
+      "seed": 2026120202,
+      "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "last_certified_version": 2582,
+      "first_buffer_version": 2583,
+      "core": {
+        "origins": 10003960,
+        "first_load_0_1_2": [
+          1429216,
+          7146307,
+          1428437
+        ],
+        "retained_single_plus_e_over_3": 4286417,
+        "formed_half_negative_e": 428151,
+        "formed_half_neutral": 428166,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          9139,
+          9209,
+          36504
+        ]
+      },
+      "journal_origins": {
+        "origins": 9710871,
+        "first_load_0_1_2": [
+          1387249,
+          6937133,
+          1386489
+        ],
+        "retained_single_plus_e_over_3": 4160931,
+        "formed_half_negative_e": 416430,
+        "formed_half_neutral": 416431,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          8882,
+          8921,
+          35458
+        ]
+      },
+      "unreached_reporting": {
+        "origins": 293089,
+        "first_load_0_1_2": [
+          41967,
+          209174,
+          41948
+        ],
+        "retained_single_plus_e_over_3": 125486,
+        "formed_half_negative_e": 11721,
+        "formed_half_neutral": 11735,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          257,
+          288,
+          1046
+        ]
+      },
+      "catalogue_complete_footprints": {
+        "deliveries": 54765,
+        "footprints": 391354,
+        "seams": 427361
+      },
+      "catalogue_complete_footprint_lower_Z_upper_Z": [
+        9121,
+        9191
+      ],
+      "origin_groups_by_ingress_0_1_2_self": [
+        {
+          "origins": 6420030,
+          "first_load_0_1_2": [
+            916737,
+            4586268,
+            917025
+          ],
+          "retained_single_plus_e_over_3": 2751285,
+          "formed_half_negative_e": 275199,
+          "formed_half_neutral": 275187,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            5910,
+            5997,
+            23478
+          ]
+        },
+        {
+          "origins": 2193685,
+          "first_load_0_1_2": [
+            313513,
+            1566942,
+            313230
+          ],
+          "retained_single_plus_e_over_3": 939507,
+          "formed_half_negative_e": 94494,
+          "formed_half_neutral": 94505,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            2013,
+            1941,
+            8093
+          ]
+        },
+        {
+          "origins": 1097155,
+          "first_load_0_1_2": [
+            156999,
+            783923,
+            156233
+          ],
+          "retained_single_plus_e_over_3": 470139,
+          "formed_half_negative_e": 46737,
+          "formed_half_neutral": 46739,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            959,
+            983,
+            3887
+          ]
+        },
+        {
+          "origins": 1,
+          "first_load_0_1_2": [
+            0,
+            0,
+            1
+          ],
+          "retained_single_plus_e_over_3": 0,
+          "formed_half_negative_e": 0,
+          "formed_half_neutral": 0,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "arrival_bands": [
+        {
+          "first_version": 0,
+          "last_version": 0,
+          "composition": {
+            "origins": 1,
+            "first_load_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "retained_single_plus_e_over_3": 0,
+            "formed_half_negative_e": 0,
+            "formed_half_neutral": 0,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              0,
+              0,
+              0
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": null
+        },
+        {
+          "first_version": 1,
+          "last_version": 64,
+          "composition": {
+            "origins": 5766,
+            "first_load_0_1_2": [
+              794,
+              4169,
+              803
+            ],
+            "retained_single_plus_e_over_3": 2503,
+            "formed_half_negative_e": 235,
+            "formed_half_neutral": 235,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              7,
+              6,
+              23
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 1004,
+              "first_load_0_1_2": [
+                139,
+                726,
+                139
+              ],
+              "retained_single_plus_e_over_3": 425,
+              "formed_half_negative_e": 41,
+              "formed_half_neutral": 41,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                1,
+                9
+              ]
+            },
+            {
+              "origins": 973,
+              "first_load_0_1_2": [
+                146,
+                687,
+                140
+              ],
+              "retained_single_plus_e_over_3": 412,
+              "formed_half_negative_e": 44,
+              "formed_half_neutral": 45,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                2,
+                1,
+                4
+              ]
+            },
+            {
+              "origins": 918,
+              "first_load_0_1_2": [
+                134,
+                658,
+                126
+              ],
+              "retained_single_plus_e_over_3": 372,
+              "formed_half_negative_e": 40,
+              "formed_half_neutral": 40,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "origins": 928,
+              "first_load_0_1_2": [
+                134,
+                673,
+                121
+              ],
+              "retained_single_plus_e_over_3": 419,
+              "formed_half_negative_e": 38,
+              "formed_half_neutral": 38,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1,
+                0,
+                4
+              ]
+            },
+            {
+              "origins": 988,
+              "first_load_0_1_2": [
+                129,
+                727,
+                132
+              ],
+              "retained_single_plus_e_over_3": 438,
+              "formed_half_negative_e": 39,
+              "formed_half_neutral": 38,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "origins": 955,
+              "first_load_0_1_2": [
+                112,
+                698,
+                145
+              ],
+              "retained_single_plus_e_over_3": 437,
+              "formed_half_negative_e": 33,
+              "formed_half_neutral": 33,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                3,
+                1,
+                2
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 1.0015608740894901,
+            "means_by_sector": [
+              1.0,
+              0.9938335046248715,
+              0.9912854030501089,
+              0.9859913793103449,
+              1.0030364372469636,
+              1.0345549738219895
+            ],
+            "weighted_rms_initial_load": 0.015716241358364427,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.015498817886528408,
+            "observed_to_shuffled_rms_ratio": 1.0140283906442313
+          }
+        },
+        {
+          "first_version": 65,
+          "last_version": 512,
+          "composition": {
+            "origins": 374192,
+            "first_load_0_1_2": [
+              53563,
+              267253,
+              53376
+            ],
+            "retained_single_plus_e_over_3": 160351,
+            "formed_half_negative_e": 16202,
+            "formed_half_neutral": 16209,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              384,
+              320,
+              1460
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 62666,
+              "first_load_0_1_2": [
+                8857,
+                44894,
+                8915
+              ],
+              "retained_single_plus_e_over_3": 26925,
+              "formed_half_negative_e": 2654,
+              "formed_half_neutral": 2653,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                66,
+                65,
+                250
+              ]
+            },
+            {
+              "origins": 62633,
+              "first_load_0_1_2": [
+                8993,
+                44705,
+                8935
+              ],
+              "retained_single_plus_e_over_3": 26907,
+              "formed_half_negative_e": 2661,
+              "formed_half_neutral": 2664,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                59,
+                48,
+                246
+              ]
+            },
+            {
+              "origins": 62098,
+              "first_load_0_1_2": [
+                8939,
+                44139,
+                9020
+              ],
+              "retained_single_plus_e_over_3": 26540,
+              "formed_half_negative_e": 2797,
+              "formed_half_neutral": 2799,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                62,
+                68,
+                263
+              ]
+            },
+            {
+              "origins": 62016,
+              "first_load_0_1_2": [
+                8952,
+                44164,
+                8900
+              ],
+              "retained_single_plus_e_over_3": 26336,
+              "formed_half_negative_e": 2722,
+              "formed_half_neutral": 2720,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                66,
+                49,
+                234
+              ]
+            },
+            {
+              "origins": 62518,
+              "first_load_0_1_2": [
+                8917,
+                44685,
+                8916
+              ],
+              "retained_single_plus_e_over_3": 26793,
+              "formed_half_negative_e": 2724,
+              "formed_half_neutral": 2728,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                74,
+                47,
+                227
+              ]
+            },
+            {
+              "origins": 62261,
+              "first_load_0_1_2": [
+                8905,
+                44666,
+                8690
+              ],
+              "retained_single_plus_e_over_3": 26850,
+              "formed_half_negative_e": 2644,
+              "formed_half_neutral": 2645,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                57,
+                43,
+                240
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9995002565527857,
+            "means_by_sector": [
+              1.0009255417610825,
+              0.9990739705905832,
+              1.0013043898354215,
+              0.9991615067079463,
+              0.9999840046066732,
+              0.9965467949438653
+            ],
+            "weighted_rms_initial_load": 0.001555726629059098,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.001954154754936981,
+            "observed_to_shuffled_rms_ratio": 0.7961122961877541
+          }
+        },
+        {
+          "first_version": 513,
+          "last_version": 2048,
+          "composition": {
+            "origins": 5727052,
+            "first_load_0_1_2": [
+              817892,
+              4091770,
+              817390
+            ],
+            "retained_single_plus_e_over_3": 2453411,
+            "formed_half_negative_e": 245895,
+            "formed_half_neutral": 245883,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              5200,
+              5293,
+              20879
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 954665,
+              "first_load_0_1_2": [
+                136099,
+                682197,
+                136369
+              ],
+              "retained_single_plus_e_over_3": 409178,
+              "formed_half_negative_e": 40948,
+              "formed_half_neutral": 40950,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                849,
+                875,
+                3464
+              ]
+            },
+            {
+              "origins": 955239,
+              "first_load_0_1_2": [
+                136642,
+                682355,
+                136242
+              ],
+              "retained_single_plus_e_over_3": 409327,
+              "formed_half_negative_e": 41228,
+              "formed_half_neutral": 41221,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                868,
+                904,
+                3419
+              ]
+            },
+            {
+              "origins": 953439,
+              "first_load_0_1_2": [
+                136175,
+                681064,
+                136200
+              ],
+              "retained_single_plus_e_over_3": 408564,
+              "formed_half_negative_e": 40920,
+              "formed_half_neutral": 40911,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                837,
+                918,
+                3580
+              ]
+            },
+            {
+              "origins": 954330,
+              "first_load_0_1_2": [
+                136492,
+                681447,
+                136391
+              ],
+              "retained_single_plus_e_over_3": 408792,
+              "formed_half_negative_e": 41022,
+              "formed_half_neutral": 41032,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                892,
+                857,
+                3466
+              ]
+            },
+            {
+              "origins": 954615,
+              "first_load_0_1_2": [
+                136418,
+                682142,
+                136055
+              ],
+              "retained_single_plus_e_over_3": 408772,
+              "formed_half_negative_e": 40871,
+              "formed_half_neutral": 40869,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                912,
+                868,
+                3494
+              ]
+            },
+            {
+              "origins": 954764,
+              "first_load_0_1_2": [
+                136066,
+                682565,
+                136133
+              ],
+              "retained_single_plus_e_over_3": 408778,
+              "formed_half_negative_e": 40906,
+              "formed_half_neutral": 40900,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                842,
+                871,
+                3456
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9999123458281852,
+            "means_by_sector": [
+              1.0002828217228033,
+              0.9995812566279224,
+              1.0000262208699247,
+              0.9998941665880775,
+              0.9996197419902264,
+              1.0000701744095923
+            ],
+            "weighted_rms_initial_load": 0.0002485978298190252,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0004992869742547852,
+            "observed_to_shuffled_rms_ratio": 0.49790569880192037
+          }
+        },
+        {
+          "first_version": 2049,
+          "last_version": 2582,
+          "composition": {
+            "origins": 3603860,
+            "first_load_0_1_2": [
+              515000,
+              2573941,
+              514919
+            ],
+            "retained_single_plus_e_over_3": 1544666,
+            "formed_half_negative_e": 154098,
+            "formed_half_neutral": 154104,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              3291,
+              3302,
+              13096
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 600309,
+              "first_load_0_1_2": [
+                85764,
+                429263,
+                85282
+              ],
+              "retained_single_plus_e_over_3": 257376,
+              "formed_half_negative_e": 25494,
+              "formed_half_neutral": 25483,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                502,
+                554,
+                2172
+              ]
+            },
+            {
+              "origins": 601185,
+              "first_load_0_1_2": [
+                85692,
+                429205,
+                86288
+              ],
+              "retained_single_plus_e_over_3": 257259,
+              "formed_half_negative_e": 25743,
+              "formed_half_neutral": 25745,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                536,
+                580,
+                2243
+              ]
+            },
+            {
+              "origins": 600381,
+              "first_load_0_1_2": [
+                85604,
+                428777,
+                86000
+              ],
+              "retained_single_plus_e_over_3": 257367,
+              "formed_half_negative_e": 25719,
+              "formed_half_neutral": 25740,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                595,
+                535,
+                2215
+              ]
+            },
+            {
+              "origins": 600533,
+              "first_load_0_1_2": [
+                85838,
+                428953,
+                85742
+              ],
+              "retained_single_plus_e_over_3": 257570,
+              "formed_half_negative_e": 25825,
+              "formed_half_neutral": 25821,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                557,
+                520,
+                2164
+              ]
+            },
+            {
+              "origins": 600532,
+              "first_load_0_1_2": [
+                85571,
+                429160,
+                85801
+              ],
+              "retained_single_plus_e_over_3": 258056,
+              "formed_half_negative_e": 25394,
+              "formed_half_neutral": 25391,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                535,
+                580,
+                2097
+              ]
+            },
+            {
+              "origins": 600920,
+              "first_load_0_1_2": [
+                86531,
+                428583,
+                85806
+              ],
+              "retained_single_plus_e_over_3": 257038,
+              "formed_half_negative_e": 25923,
+              "formed_half_neutral": 25924,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                566,
+                533,
+                2205
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9999775240991603,
+            "means_by_sector": [
+              0.9991970801703789,
+              1.0009913753669835,
+              1.0006595811659595,
+              0.9998401420071836,
+              1.0003829937455455,
+              0.998793516607868
+            ],
+            "weighted_rms_initial_load": 0.000784042804102712,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0006296782401368731,
+            "observed_to_shuffled_rms_ratio": 1.2451483219942374
+          }
+        }
+      ],
+      "independent_version_index_control": {
+        "version_index_sha256": "13a36dac9f3f326c2140269f93fb8fbd92707b59bebb71ccc268bbebac010ff4",
+        "matched_arrival_band_sizes": 5,
+        "direct_chart_and_version_ordered_loads_checked_versions_1_through_64": 5766
+      }
+    },
+    {
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "central_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+      "electric_sha256": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+      "checked_material_digests": {
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+        "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+        "electric.i8": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557"
+      },
+      "excitation_census_sha256": "eb8826f65cdddb4ba9e4ab87fb5546a6d6f382f58b66cd689ca2db0407d3873c",
+      "seed": 2026120202,
+      "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "last_certified_version": 3000,
+      "first_buffer_version": 3001,
+      "core": {
+        "origins": 13504501,
+        "first_load_0_1_2": [
+          1929278,
+          9647286,
+          1927937
+        ],
+        "retained_single_plus_e_over_3": 5785970,
+        "formed_half_negative_e": 577951,
+        "formed_half_neutral": 577909,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          12327,
+          12408,
+          49406
+        ]
+      },
+      "journal_origins": {
+        "origins": 13113716,
+        "first_load_0_1_2": [
+          1873696,
+          9368010,
+          1872010
+        ],
+        "retained_single_plus_e_over_3": 5619017,
+        "formed_half_negative_e": 562520,
+        "formed_half_neutral": 562517,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          12007,
+          12073,
+          48111
+        ]
+      },
+      "unreached_reporting": {
+        "origins": 390785,
+        "first_load_0_1_2": [
+          55582,
+          279276,
+          55927
+        ],
+        "retained_single_plus_e_over_3": 166953,
+        "formed_half_negative_e": 15431,
+        "formed_half_neutral": 15392,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          320,
+          335,
+          1295
+        ]
+      },
+      "catalogue_complete_footprints": {
+        "deliveries": 74020,
+        "footprints": 528330,
+        "seams": 576998
+      },
+      "catalogue_complete_footprint_lower_Z_upper_Z": [
+        12311,
+        12389
+      ],
+      "origin_groups_by_ingress_0_1_2_self": [
+        {
+          "origins": 8672660,
+          "first_load_0_1_2": [
+            1238783,
+            6195196,
+            1238681
+          ],
+          "retained_single_plus_e_over_3": 3716346,
+          "formed_half_negative_e": 372118,
+          "formed_half_neutral": 372115,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            7970,
+            8068,
+            31875
+          ]
+        },
+        {
+          "origins": 2945927,
+          "first_load_0_1_2": [
+            421339,
+            2104325,
+            420263
+          ],
+          "retained_single_plus_e_over_3": 1261774,
+          "formed_half_negative_e": 126657,
+          "formed_half_neutral": 126653,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            2711,
+            2656,
+            10914
+          ]
+        },
+        {
+          "origins": 1495128,
+          "first_load_0_1_2": [
+            213574,
+            1068489,
+            213065
+          ],
+          "retained_single_plus_e_over_3": 640897,
+          "formed_half_negative_e": 63745,
+          "formed_half_neutral": 63749,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            1326,
+            1349,
+            5322
+          ]
+        },
+        {
+          "origins": 1,
+          "first_load_0_1_2": [
+            0,
+            0,
+            1
+          ],
+          "retained_single_plus_e_over_3": 0,
+          "formed_half_negative_e": 0,
+          "formed_half_neutral": 0,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "arrival_bands": [
+        {
+          "first_version": 0,
+          "last_version": 0,
+          "composition": {
+            "origins": 1,
+            "first_load_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "retained_single_plus_e_over_3": 0,
+            "formed_half_negative_e": 0,
+            "formed_half_neutral": 0,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              0,
+              0,
+              0
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": null
+        },
+        {
+          "first_version": 1,
+          "last_version": 64,
+          "composition": {
+            "origins": 5766,
+            "first_load_0_1_2": [
+              794,
+              4169,
+              803
+            ],
+            "retained_single_plus_e_over_3": 2503,
+            "formed_half_negative_e": 235,
+            "formed_half_neutral": 235,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              7,
+              6,
+              23
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 1004,
+              "first_load_0_1_2": [
+                139,
+                726,
+                139
+              ],
+              "retained_single_plus_e_over_3": 425,
+              "formed_half_negative_e": 41,
+              "formed_half_neutral": 41,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                1,
+                9
+              ]
+            },
+            {
+              "origins": 973,
+              "first_load_0_1_2": [
+                146,
+                687,
+                140
+              ],
+              "retained_single_plus_e_over_3": 412,
+              "formed_half_negative_e": 44,
+              "formed_half_neutral": 45,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                2,
+                1,
+                4
+              ]
+            },
+            {
+              "origins": 918,
+              "first_load_0_1_2": [
+                134,
+                658,
+                126
+              ],
+              "retained_single_plus_e_over_3": 372,
+              "formed_half_negative_e": 40,
+              "formed_half_neutral": 40,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "origins": 928,
+              "first_load_0_1_2": [
+                134,
+                673,
+                121
+              ],
+              "retained_single_plus_e_over_3": 419,
+              "formed_half_negative_e": 38,
+              "formed_half_neutral": 38,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1,
+                0,
+                4
+              ]
+            },
+            {
+              "origins": 988,
+              "first_load_0_1_2": [
+                129,
+                727,
+                132
+              ],
+              "retained_single_plus_e_over_3": 438,
+              "formed_half_negative_e": 39,
+              "formed_half_neutral": 38,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "origins": 955,
+              "first_load_0_1_2": [
+                112,
+                698,
+                145
+              ],
+              "retained_single_plus_e_over_3": 437,
+              "formed_half_negative_e": 33,
+              "formed_half_neutral": 33,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                3,
+                1,
+                2
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 1.0015608740894901,
+            "means_by_sector": [
+              1.0,
+              0.9938335046248715,
+              0.9912854030501089,
+              0.9859913793103449,
+              1.0030364372469636,
+              1.0345549738219895
+            ],
+            "weighted_rms_initial_load": 0.015716241358364427,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.015498817886528408,
+            "observed_to_shuffled_rms_ratio": 1.0140283906442313
+          }
+        },
+        {
+          "first_version": 65,
+          "last_version": 512,
+          "composition": {
+            "origins": 374192,
+            "first_load_0_1_2": [
+              53563,
+              267253,
+              53376
+            ],
+            "retained_single_plus_e_over_3": 160351,
+            "formed_half_negative_e": 16202,
+            "formed_half_neutral": 16209,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              384,
+              320,
+              1460
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 62666,
+              "first_load_0_1_2": [
+                8857,
+                44894,
+                8915
+              ],
+              "retained_single_plus_e_over_3": 26925,
+              "formed_half_negative_e": 2654,
+              "formed_half_neutral": 2653,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                66,
+                65,
+                250
+              ]
+            },
+            {
+              "origins": 62633,
+              "first_load_0_1_2": [
+                8993,
+                44705,
+                8935
+              ],
+              "retained_single_plus_e_over_3": 26907,
+              "formed_half_negative_e": 2661,
+              "formed_half_neutral": 2664,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                59,
+                48,
+                246
+              ]
+            },
+            {
+              "origins": 62098,
+              "first_load_0_1_2": [
+                8939,
+                44139,
+                9020
+              ],
+              "retained_single_plus_e_over_3": 26540,
+              "formed_half_negative_e": 2797,
+              "formed_half_neutral": 2799,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                62,
+                68,
+                263
+              ]
+            },
+            {
+              "origins": 62016,
+              "first_load_0_1_2": [
+                8952,
+                44164,
+                8900
+              ],
+              "retained_single_plus_e_over_3": 26336,
+              "formed_half_negative_e": 2722,
+              "formed_half_neutral": 2720,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                66,
+                49,
+                234
+              ]
+            },
+            {
+              "origins": 62518,
+              "first_load_0_1_2": [
+                8917,
+                44685,
+                8916
+              ],
+              "retained_single_plus_e_over_3": 26793,
+              "formed_half_negative_e": 2724,
+              "formed_half_neutral": 2728,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                74,
+                47,
+                227
+              ]
+            },
+            {
+              "origins": 62261,
+              "first_load_0_1_2": [
+                8905,
+                44666,
+                8690
+              ],
+              "retained_single_plus_e_over_3": 26850,
+              "formed_half_negative_e": 2644,
+              "formed_half_neutral": 2645,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                57,
+                43,
+                240
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9995002565527857,
+            "means_by_sector": [
+              1.0009255417610825,
+              0.9990739705905832,
+              1.0013043898354215,
+              0.9991615067079463,
+              0.9999840046066732,
+              0.9965467949438653
+            ],
+            "weighted_rms_initial_load": 0.001555726629059098,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.001954154754936981,
+            "observed_to_shuffled_rms_ratio": 0.7961122961877541
+          }
+        },
+        {
+          "first_version": 513,
+          "last_version": 2048,
+          "composition": {
+            "origins": 5727052,
+            "first_load_0_1_2": [
+              817892,
+              4091770,
+              817390
+            ],
+            "retained_single_plus_e_over_3": 2453411,
+            "formed_half_negative_e": 245895,
+            "formed_half_neutral": 245883,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              5200,
+              5293,
+              20879
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 954665,
+              "first_load_0_1_2": [
+                136099,
+                682197,
+                136369
+              ],
+              "retained_single_plus_e_over_3": 409178,
+              "formed_half_negative_e": 40948,
+              "formed_half_neutral": 40950,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                849,
+                875,
+                3464
+              ]
+            },
+            {
+              "origins": 955239,
+              "first_load_0_1_2": [
+                136642,
+                682355,
+                136242
+              ],
+              "retained_single_plus_e_over_3": 409327,
+              "formed_half_negative_e": 41228,
+              "formed_half_neutral": 41221,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                868,
+                904,
+                3419
+              ]
+            },
+            {
+              "origins": 953439,
+              "first_load_0_1_2": [
+                136175,
+                681064,
+                136200
+              ],
+              "retained_single_plus_e_over_3": 408564,
+              "formed_half_negative_e": 40920,
+              "formed_half_neutral": 40911,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                837,
+                918,
+                3580
+              ]
+            },
+            {
+              "origins": 954330,
+              "first_load_0_1_2": [
+                136492,
+                681447,
+                136391
+              ],
+              "retained_single_plus_e_over_3": 408792,
+              "formed_half_negative_e": 41022,
+              "formed_half_neutral": 41032,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                892,
+                857,
+                3466
+              ]
+            },
+            {
+              "origins": 954615,
+              "first_load_0_1_2": [
+                136418,
+                682142,
+                136055
+              ],
+              "retained_single_plus_e_over_3": 408772,
+              "formed_half_negative_e": 40871,
+              "formed_half_neutral": 40869,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                912,
+                868,
+                3494
+              ]
+            },
+            {
+              "origins": 954764,
+              "first_load_0_1_2": [
+                136066,
+                682565,
+                136133
+              ],
+              "retained_single_plus_e_over_3": 408778,
+              "formed_half_negative_e": 40906,
+              "formed_half_neutral": 40900,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                842,
+                871,
+                3456
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9999123458281852,
+            "means_by_sector": [
+              1.0002828217228033,
+              0.9995812566279224,
+              1.0000262208699247,
+              0.9998941665880775,
+              0.9996197419902264,
+              1.0000701744095923
+            ],
+            "weighted_rms_initial_load": 0.0002485978298190252,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0004992869742547852,
+            "observed_to_shuffled_rms_ratio": 0.49790569880192037
+          }
+        },
+        {
+          "first_version": 2049,
+          "last_version": 2582,
+          "composition": {
+            "origins": 3603860,
+            "first_load_0_1_2": [
+              515000,
+              2573941,
+              514919
+            ],
+            "retained_single_plus_e_over_3": 1544666,
+            "formed_half_negative_e": 154098,
+            "formed_half_neutral": 154104,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              3291,
+              3302,
+              13096
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 600309,
+              "first_load_0_1_2": [
+                85764,
+                429263,
+                85282
+              ],
+              "retained_single_plus_e_over_3": 257376,
+              "formed_half_negative_e": 25494,
+              "formed_half_neutral": 25483,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                502,
+                554,
+                2172
+              ]
+            },
+            {
+              "origins": 601185,
+              "first_load_0_1_2": [
+                85692,
+                429205,
+                86288
+              ],
+              "retained_single_plus_e_over_3": 257259,
+              "formed_half_negative_e": 25743,
+              "formed_half_neutral": 25745,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                536,
+                580,
+                2243
+              ]
+            },
+            {
+              "origins": 600381,
+              "first_load_0_1_2": [
+                85604,
+                428777,
+                86000
+              ],
+              "retained_single_plus_e_over_3": 257367,
+              "formed_half_negative_e": 25719,
+              "formed_half_neutral": 25740,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                595,
+                535,
+                2215
+              ]
+            },
+            {
+              "origins": 600533,
+              "first_load_0_1_2": [
+                85838,
+                428953,
+                85742
+              ],
+              "retained_single_plus_e_over_3": 257570,
+              "formed_half_negative_e": 25825,
+              "formed_half_neutral": 25821,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                557,
+                520,
+                2164
+              ]
+            },
+            {
+              "origins": 600532,
+              "first_load_0_1_2": [
+                85571,
+                429160,
+                85801
+              ],
+              "retained_single_plus_e_over_3": 258056,
+              "formed_half_negative_e": 25394,
+              "formed_half_neutral": 25391,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                535,
+                580,
+                2097
+              ]
+            },
+            {
+              "origins": 600920,
+              "first_load_0_1_2": [
+                86531,
+                428583,
+                85806
+              ],
+              "retained_single_plus_e_over_3": 257038,
+              "formed_half_negative_e": 25923,
+              "formed_half_neutral": 25924,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                566,
+                533,
+                2205
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9999775240991603,
+            "means_by_sector": [
+              0.9991970801703789,
+              1.0009913753669835,
+              1.0006595811659595,
+              0.9998401420071836,
+              1.0003829937455455,
+              0.998793516607868
+            ],
+            "weighted_rms_initial_load": 0.000784042804102712,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0006296782401368731,
+            "observed_to_shuffled_rms_ratio": 1.2451483219942374
+          }
+        },
+        {
+          "first_version": 2583,
+          "last_version": 3000,
+          "composition": {
+            "origins": 3402845,
+            "first_load_0_1_2": [
+              486447,
+              2430877,
+              485521
+            ],
+            "retained_single_plus_e_over_3": 1458086,
+            "formed_half_negative_e": 146090,
+            "formed_half_neutral": 146086,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              3125,
+              3152,
+              12653
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 567323,
+              "first_load_0_1_2": [
+                81493,
+                404818,
+                81012
+              ],
+              "retained_single_plus_e_over_3": 242656,
+              "formed_half_negative_e": 24628,
+              "formed_half_neutral": 24623,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                523,
+                536,
+                2180
+              ]
+            },
+            {
+              "origins": 567426,
+              "first_load_0_1_2": [
+                80709,
+                405544,
+                81173
+              ],
+              "retained_single_plus_e_over_3": 243616,
+              "formed_half_negative_e": 24253,
+              "formed_half_neutral": 24256,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                516,
+                513,
+                2122
+              ]
+            },
+            {
+              "origins": 566832,
+              "first_load_0_1_2": [
+                80945,
+                405371,
+                80516
+              ],
+              "retained_single_plus_e_over_3": 243227,
+              "formed_half_negative_e": 24080,
+              "formed_half_neutral": 24074,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                504,
+                500,
+                2057
+              ]
+            },
+            {
+              "origins": 567130,
+              "first_load_0_1_2": [
+                80767,
+                405321,
+                81042
+              ],
+              "retained_single_plus_e_over_3": 242509,
+              "formed_half_negative_e": 24132,
+              "formed_half_neutral": 24124,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                550,
+                523,
+                2060
+              ]
+            },
+            {
+              "origins": 567264,
+              "first_load_0_1_2": [
+                81313,
+                404866,
+                81085
+              ],
+              "retained_single_plus_e_over_3": 242720,
+              "formed_half_negative_e": 24693,
+              "formed_half_neutral": 24704,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                503,
+                520,
+                2077
+              ]
+            },
+            {
+              "origins": 566870,
+              "first_load_0_1_2": [
+                81220,
+                404957,
+                80693
+              ],
+              "retained_single_plus_e_over_3": 243358,
+              "formed_half_negative_e": 24304,
+              "formed_half_neutral": 24305,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                529,
+                560,
+                2157
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9997278747636169,
+            "means_by_sector": [
+              0.9991521584705715,
+              1.0008177277741943,
+              0.9992431619950884,
+              1.0004848976425158,
+              0.9995980707395499,
+              0.9990703335861838
+            ],
+            "weighted_rms_initial_load": 0.0006802977809984149,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0006478415906763867,
+            "observed_to_shuffled_rms_ratio": 1.050098960593348
+          }
+        }
+      ],
+      "independent_version_index_control": {
+        "version_index_sha256": "402b4aa581ae1e98c4ad5e7358cd030028d577fe01c0aa0d42515ed2c60c7c81",
+        "matched_arrival_band_sizes": 6,
+        "direct_chart_and_version_ordered_loads_checked_versions_1_through_64": 5766
+      }
+    },
+    {
+      "run": "level202-r7904",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "central_journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+      "electric_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+      "checked_material_digests": {
+        "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+        "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+        "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+        "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278"
+      },
+      "excitation_census_sha256": "f317b1025e33b4aaa0108a3c5a7ee094f1495b5dd83f7bbf5b4c032225f8863e",
+      "seed": 2026120202,
+      "observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "last_certified_version": 7904,
+      "first_buffer_version": 7905,
+      "core": {
+        "origins": 93721681,
+        "first_load_0_1_2": [
+          13381231,
+          66949321,
+          13391129
+        ],
+        "retained_single_plus_e_over_3": 40172245,
+        "formed_half_negative_e": 4009968,
+        "formed_half_neutral": 4009973,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          85821,
+          85805,
+          343256
+        ]
+      },
+      "journal_origins": {
+        "origins": 91149110,
+        "first_load_0_1_2": [
+          13014337,
+          65111335,
+          13023438
+        ],
+        "retained_single_plus_e_over_3": 39071044,
+        "formed_half_negative_e": 3908637,
+        "formed_half_neutral": 3908648,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          83715,
+          83686,
+          334729
+        ]
+      },
+      "unreached_reporting": {
+        "origins": 2572571,
+        "first_load_0_1_2": [
+          366894,
+          1837986,
+          367691
+        ],
+        "retained_single_plus_e_over_3": 1101201,
+        "formed_half_negative_e": 101331,
+        "formed_half_neutral": 101325,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          2106,
+          2119,
+          8527
+        ]
+      },
+      "catalogue_complete_footprints": {
+        "deliveries": 514581,
+        "footprints": 3668264,
+        "seams": 4007686
+      },
+      "catalogue_complete_footprint_lower_Z_upper_Z": [
+        85776,
+        85748
+      ],
+      "origin_groups_by_ingress_0_1_2_self": [
+        {
+          "origins": 60250698,
+          "first_load_0_1_2": [
+            8601411,
+            43039052,
+            8610235
+          ],
+          "retained_single_plus_e_over_3": 25825868,
+          "formed_half_negative_e": 2583067,
+          "formed_half_neutral": 2583061,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            55635,
+            55440,
+            221518
+          ]
+        },
+        {
+          "origins": 20161107,
+          "first_load_0_1_2": [
+            2878943,
+            14401941,
+            2880223
+          ],
+          "retained_single_plus_e_over_3": 8641587,
+          "formed_half_negative_e": 865164,
+          "formed_half_neutral": 865184,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            18307,
+            18349,
+            74244
+          ]
+        },
+        {
+          "origins": 10737304,
+          "first_load_0_1_2": [
+            1533983,
+            7670342,
+            1532979
+          ],
+          "retained_single_plus_e_over_3": 4603589,
+          "formed_half_negative_e": 460406,
+          "formed_half_neutral": 460403,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            9773,
+            9897,
+            38967
+          ]
+        },
+        {
+          "origins": 1,
+          "first_load_0_1_2": [
+            0,
+            0,
+            1
+          ],
+          "retained_single_plus_e_over_3": 0,
+          "formed_half_negative_e": 0,
+          "formed_half_neutral": 0,
+          "distinct_route_source_lower_Z_upper_Z_transverse": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "arrival_bands": [
+        {
+          "first_version": 0,
+          "last_version": 0,
+          "composition": {
+            "origins": 1,
+            "first_load_0_1_2": [
+              0,
+              0,
+              1
+            ],
+            "retained_single_plus_e_over_3": 0,
+            "formed_half_negative_e": 0,
+            "formed_half_neutral": 0,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              0,
+              0,
+              0
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "origins": 0,
+              "first_load_0_1_2": [
+                0,
+                0,
+                0
+              ],
+              "retained_single_plus_e_over_3": 0,
+              "formed_half_negative_e": 0,
+              "formed_half_neutral": 0,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": null
+        },
+        {
+          "first_version": 1,
+          "last_version": 64,
+          "composition": {
+            "origins": 5766,
+            "first_load_0_1_2": [
+              794,
+              4169,
+              803
+            ],
+            "retained_single_plus_e_over_3": 2503,
+            "formed_half_negative_e": 235,
+            "formed_half_neutral": 235,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              7,
+              6,
+              23
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 1004,
+              "first_load_0_1_2": [
+                139,
+                726,
+                139
+              ],
+              "retained_single_plus_e_over_3": 425,
+              "formed_half_negative_e": 41,
+              "formed_half_neutral": 41,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                1,
+                9
+              ]
+            },
+            {
+              "origins": 973,
+              "first_load_0_1_2": [
+                146,
+                687,
+                140
+              ],
+              "retained_single_plus_e_over_3": 412,
+              "formed_half_negative_e": 44,
+              "formed_half_neutral": 45,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                2,
+                1,
+                4
+              ]
+            },
+            {
+              "origins": 918,
+              "first_load_0_1_2": [
+                134,
+                658,
+                126
+              ],
+              "retained_single_plus_e_over_3": 372,
+              "formed_half_negative_e": 40,
+              "formed_half_neutral": 40,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "origins": 928,
+              "first_load_0_1_2": [
+                134,
+                673,
+                121
+              ],
+              "retained_single_plus_e_over_3": 419,
+              "formed_half_negative_e": 38,
+              "formed_half_neutral": 38,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1,
+                0,
+                4
+              ]
+            },
+            {
+              "origins": 988,
+              "first_load_0_1_2": [
+                129,
+                727,
+                132
+              ],
+              "retained_single_plus_e_over_3": 438,
+              "formed_half_negative_e": 39,
+              "formed_half_neutral": 38,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "origins": 955,
+              "first_load_0_1_2": [
+                112,
+                698,
+                145
+              ],
+              "retained_single_plus_e_over_3": 437,
+              "formed_half_negative_e": 33,
+              "formed_half_neutral": 33,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                3,
+                1,
+                2
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 1.0015608740894901,
+            "means_by_sector": [
+              1.0,
+              0.9938335046248715,
+              0.9912854030501089,
+              0.9859913793103449,
+              1.0030364372469636,
+              1.0345549738219895
+            ],
+            "weighted_rms_initial_load": 0.015716241358364427,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.015498817886528408,
+            "observed_to_shuffled_rms_ratio": 1.0140283906442313
+          }
+        },
+        {
+          "first_version": 65,
+          "last_version": 512,
+          "composition": {
+            "origins": 374192,
+            "first_load_0_1_2": [
+              53563,
+              267253,
+              53376
+            ],
+            "retained_single_plus_e_over_3": 160351,
+            "formed_half_negative_e": 16202,
+            "formed_half_neutral": 16209,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              384,
+              320,
+              1460
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 62666,
+              "first_load_0_1_2": [
+                8857,
+                44894,
+                8915
+              ],
+              "retained_single_plus_e_over_3": 26925,
+              "formed_half_negative_e": 2654,
+              "formed_half_neutral": 2653,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                66,
+                65,
+                250
+              ]
+            },
+            {
+              "origins": 62633,
+              "first_load_0_1_2": [
+                8993,
+                44705,
+                8935
+              ],
+              "retained_single_plus_e_over_3": 26907,
+              "formed_half_negative_e": 2661,
+              "formed_half_neutral": 2664,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                59,
+                48,
+                246
+              ]
+            },
+            {
+              "origins": 62098,
+              "first_load_0_1_2": [
+                8939,
+                44139,
+                9020
+              ],
+              "retained_single_plus_e_over_3": 26540,
+              "formed_half_negative_e": 2797,
+              "formed_half_neutral": 2799,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                62,
+                68,
+                263
+              ]
+            },
+            {
+              "origins": 62016,
+              "first_load_0_1_2": [
+                8952,
+                44164,
+                8900
+              ],
+              "retained_single_plus_e_over_3": 26336,
+              "formed_half_negative_e": 2722,
+              "formed_half_neutral": 2720,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                66,
+                49,
+                234
+              ]
+            },
+            {
+              "origins": 62518,
+              "first_load_0_1_2": [
+                8917,
+                44685,
+                8916
+              ],
+              "retained_single_plus_e_over_3": 26793,
+              "formed_half_negative_e": 2724,
+              "formed_half_neutral": 2728,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                74,
+                47,
+                227
+              ]
+            },
+            {
+              "origins": 62261,
+              "first_load_0_1_2": [
+                8905,
+                44666,
+                8690
+              ],
+              "retained_single_plus_e_over_3": 26850,
+              "formed_half_negative_e": 2644,
+              "formed_half_neutral": 2645,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                57,
+                43,
+                240
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9995002565527857,
+            "means_by_sector": [
+              1.0009255417610825,
+              0.9990739705905832,
+              1.0013043898354215,
+              0.9991615067079463,
+              0.9999840046066732,
+              0.9965467949438653
+            ],
+            "weighted_rms_initial_load": 0.001555726629059098,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.001954154754936981,
+            "observed_to_shuffled_rms_ratio": 0.7961122961877541
+          }
+        },
+        {
+          "first_version": 513,
+          "last_version": 2048,
+          "composition": {
+            "origins": 5727052,
+            "first_load_0_1_2": [
+              817892,
+              4091770,
+              817390
+            ],
+            "retained_single_plus_e_over_3": 2453411,
+            "formed_half_negative_e": 245895,
+            "formed_half_neutral": 245883,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              5200,
+              5293,
+              20879
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 954665,
+              "first_load_0_1_2": [
+                136099,
+                682197,
+                136369
+              ],
+              "retained_single_plus_e_over_3": 409178,
+              "formed_half_negative_e": 40948,
+              "formed_half_neutral": 40950,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                849,
+                875,
+                3464
+              ]
+            },
+            {
+              "origins": 955239,
+              "first_load_0_1_2": [
+                136642,
+                682355,
+                136242
+              ],
+              "retained_single_plus_e_over_3": 409327,
+              "formed_half_negative_e": 41228,
+              "formed_half_neutral": 41221,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                868,
+                904,
+                3419
+              ]
+            },
+            {
+              "origins": 953439,
+              "first_load_0_1_2": [
+                136175,
+                681064,
+                136200
+              ],
+              "retained_single_plus_e_over_3": 408564,
+              "formed_half_negative_e": 40920,
+              "formed_half_neutral": 40911,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                837,
+                918,
+                3580
+              ]
+            },
+            {
+              "origins": 954330,
+              "first_load_0_1_2": [
+                136492,
+                681447,
+                136391
+              ],
+              "retained_single_plus_e_over_3": 408792,
+              "formed_half_negative_e": 41022,
+              "formed_half_neutral": 41032,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                892,
+                857,
+                3466
+              ]
+            },
+            {
+              "origins": 954615,
+              "first_load_0_1_2": [
+                136418,
+                682142,
+                136055
+              ],
+              "retained_single_plus_e_over_3": 408772,
+              "formed_half_negative_e": 40871,
+              "formed_half_neutral": 40869,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                912,
+                868,
+                3494
+              ]
+            },
+            {
+              "origins": 954764,
+              "first_load_0_1_2": [
+                136066,
+                682565,
+                136133
+              ],
+              "retained_single_plus_e_over_3": 408778,
+              "formed_half_negative_e": 40906,
+              "formed_half_neutral": 40900,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                842,
+                871,
+                3456
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9999123458281852,
+            "means_by_sector": [
+              1.0002828217228033,
+              0.9995812566279224,
+              1.0000262208699247,
+              0.9998941665880775,
+              0.9996197419902264,
+              1.0000701744095923
+            ],
+            "weighted_rms_initial_load": 0.0002485978298190252,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0004992869742547852,
+            "observed_to_shuffled_rms_ratio": 0.49790569880192037
+          }
+        },
+        {
+          "first_version": 2049,
+          "last_version": 2582,
+          "composition": {
+            "origins": 3603860,
+            "first_load_0_1_2": [
+              515000,
+              2573941,
+              514919
+            ],
+            "retained_single_plus_e_over_3": 1544666,
+            "formed_half_negative_e": 154098,
+            "formed_half_neutral": 154104,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              3291,
+              3302,
+              13096
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 600309,
+              "first_load_0_1_2": [
+                85764,
+                429263,
+                85282
+              ],
+              "retained_single_plus_e_over_3": 257376,
+              "formed_half_negative_e": 25494,
+              "formed_half_neutral": 25483,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                502,
+                554,
+                2172
+              ]
+            },
+            {
+              "origins": 601185,
+              "first_load_0_1_2": [
+                85692,
+                429205,
+                86288
+              ],
+              "retained_single_plus_e_over_3": 257259,
+              "formed_half_negative_e": 25743,
+              "formed_half_neutral": 25745,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                536,
+                580,
+                2243
+              ]
+            },
+            {
+              "origins": 600381,
+              "first_load_0_1_2": [
+                85604,
+                428777,
+                86000
+              ],
+              "retained_single_plus_e_over_3": 257367,
+              "formed_half_negative_e": 25719,
+              "formed_half_neutral": 25740,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                595,
+                535,
+                2215
+              ]
+            },
+            {
+              "origins": 600533,
+              "first_load_0_1_2": [
+                85838,
+                428953,
+                85742
+              ],
+              "retained_single_plus_e_over_3": 257570,
+              "formed_half_negative_e": 25825,
+              "formed_half_neutral": 25821,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                557,
+                520,
+                2164
+              ]
+            },
+            {
+              "origins": 600532,
+              "first_load_0_1_2": [
+                85571,
+                429160,
+                85801
+              ],
+              "retained_single_plus_e_over_3": 258056,
+              "formed_half_negative_e": 25394,
+              "formed_half_neutral": 25391,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                535,
+                580,
+                2097
+              ]
+            },
+            {
+              "origins": 600920,
+              "first_load_0_1_2": [
+                86531,
+                428583,
+                85806
+              ],
+              "retained_single_plus_e_over_3": 257038,
+              "formed_half_negative_e": 25923,
+              "formed_half_neutral": 25924,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                566,
+                533,
+                2205
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9999775240991603,
+            "means_by_sector": [
+              0.9991970801703789,
+              1.0009913753669835,
+              1.0006595811659595,
+              0.9998401420071836,
+              1.0003829937455455,
+              0.998793516607868
+            ],
+            "weighted_rms_initial_load": 0.000784042804102712,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0006296782401368731,
+            "observed_to_shuffled_rms_ratio": 1.2451483219942374
+          }
+        },
+        {
+          "first_version": 2583,
+          "last_version": 3000,
+          "composition": {
+            "origins": 3402845,
+            "first_load_0_1_2": [
+              486447,
+              2430877,
+              485521
+            ],
+            "retained_single_plus_e_over_3": 1458086,
+            "formed_half_negative_e": 146090,
+            "formed_half_neutral": 146086,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              3125,
+              3152,
+              12653
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 567323,
+              "first_load_0_1_2": [
+                81493,
+                404818,
+                81012
+              ],
+              "retained_single_plus_e_over_3": 242656,
+              "formed_half_negative_e": 24628,
+              "formed_half_neutral": 24623,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                523,
+                536,
+                2180
+              ]
+            },
+            {
+              "origins": 567426,
+              "first_load_0_1_2": [
+                80709,
+                405544,
+                81173
+              ],
+              "retained_single_plus_e_over_3": 243616,
+              "formed_half_negative_e": 24253,
+              "formed_half_neutral": 24256,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                516,
+                513,
+                2122
+              ]
+            },
+            {
+              "origins": 566832,
+              "first_load_0_1_2": [
+                80945,
+                405371,
+                80516
+              ],
+              "retained_single_plus_e_over_3": 243227,
+              "formed_half_negative_e": 24080,
+              "formed_half_neutral": 24074,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                504,
+                500,
+                2057
+              ]
+            },
+            {
+              "origins": 567130,
+              "first_load_0_1_2": [
+                80767,
+                405321,
+                81042
+              ],
+              "retained_single_plus_e_over_3": 242509,
+              "formed_half_negative_e": 24132,
+              "formed_half_neutral": 24124,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                550,
+                523,
+                2060
+              ]
+            },
+            {
+              "origins": 567264,
+              "first_load_0_1_2": [
+                81313,
+                404866,
+                81085
+              ],
+              "retained_single_plus_e_over_3": 242720,
+              "formed_half_negative_e": 24693,
+              "formed_half_neutral": 24704,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                503,
+                520,
+                2077
+              ]
+            },
+            {
+              "origins": 566870,
+              "first_load_0_1_2": [
+                81220,
+                404957,
+                80693
+              ],
+              "retained_single_plus_e_over_3": 243358,
+              "formed_half_negative_e": 24304,
+              "formed_half_neutral": 24305,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                529,
+                560,
+                2157
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 0.9997278747636169,
+            "means_by_sector": [
+              0.9991521584705715,
+              1.0008177277741943,
+              0.9992431619950884,
+              1.0004848976425158,
+              0.9995980707395499,
+              0.9990703335861838
+            ],
+            "weighted_rms_initial_load": 0.0006802977809984149,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.0006478415906763867,
+            "observed_to_shuffled_rms_ratio": 1.050098960593348
+          }
+        },
+        {
+          "first_version": 3001,
+          "last_version": 4096,
+          "composition": {
+            "origins": 11345073,
+            "first_load_0_1_2": [
+              1619494,
+              8105225,
+              1620354
+            ],
+            "retained_single_plus_e_over_3": 4862936,
+            "formed_half_negative_e": 485926,
+            "formed_half_neutral": 485926,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              10459,
+              10306,
+              41552
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 1891779,
+              "first_load_0_1_2": [
+                270087,
+                1352109,
+                269583
+              ],
+              "retained_single_plus_e_over_3": 811738,
+              "formed_half_negative_e": 80891,
+              "formed_half_neutral": 80923,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1758,
+                1747,
+                6774
+              ]
+            },
+            {
+              "origins": 1890727,
+              "first_load_0_1_2": [
+                270032,
+                1350773,
+                269922
+              ],
+              "retained_single_plus_e_over_3": 810401,
+              "formed_half_negative_e": 81088,
+              "formed_half_neutral": 81081,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1804,
+                1735,
+                6960
+              ]
+            },
+            {
+              "origins": 1889528,
+              "first_load_0_1_2": [
+                269623,
+                1349409,
+                270496
+              ],
+              "retained_single_plus_e_over_3": 809971,
+              "formed_half_negative_e": 80949,
+              "formed_half_neutral": 80951,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1675,
+                1728,
+                7032
+              ]
+            },
+            {
+              "origins": 1890952,
+              "first_load_0_1_2": [
+                269289,
+                1351049,
+                270614
+              ],
+              "retained_single_plus_e_over_3": 809638,
+              "formed_half_negative_e": 81241,
+              "formed_half_neutral": 81247,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1779,
+                1740,
+                6939
+              ]
+            },
+            {
+              "origins": 1890734,
+              "first_load_0_1_2": [
+                269799,
+                1351031,
+                269904
+              ],
+              "retained_single_plus_e_over_3": 810933,
+              "formed_half_negative_e": 80937,
+              "formed_half_neutral": 80897,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1710,
+                1696,
+                6917
+              ]
+            },
+            {
+              "origins": 1891353,
+              "first_load_0_1_2": [
+                270664,
+                1350854,
+                269835
+              ],
+              "retained_single_plus_e_over_3": 810255,
+              "formed_half_negative_e": 80820,
+              "formed_half_neutral": 80827,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                1733,
+                1660,
+                6930
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 1.0000758038313196,
+            "means_by_sector": [
+              0.9997335841025828,
+              0.999941821320582,
+              1.0004620201447134,
+              1.0007007052532269,
+              1.0000555339883876,
+              0.9995616894360809
+            ],
+            "weighted_rms_initial_load": 0.00039570625333448003,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.00035476440596920225,
+            "observed_to_shuffled_rms_ratio": 1.1154057359656087
+          }
+        },
+        {
+          "first_version": 4097,
+          "last_version": 7904,
+          "composition": {
+            "origins": 66690321,
+            "first_load_0_1_2": [
+              9521147,
+              47638100,
+              9531074
+            ],
+            "retained_single_plus_e_over_3": 28589091,
+            "formed_half_negative_e": 2860191,
+            "formed_half_neutral": 2860205,
+            "distinct_route_source_lower_Z_upper_Z_transverse": [
+              61249,
+              61307,
+              245066
+            ]
+          },
+          "chart_sectors": [
+            {
+              "origins": 11116459,
+              "first_load_0_1_2": [
+                1587603,
+                7940236,
+                1588620
+              ],
+              "retained_single_plus_e_over_3": 4765601,
+              "formed_half_negative_e": 477311,
+              "formed_half_neutral": 477268,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                10341,
+                10100,
+                40988
+              ]
+            },
+            {
+              "origins": 11114880,
+              "first_load_0_1_2": [
+                1587290,
+                7938997,
+                1588593
+              ],
+              "retained_single_plus_e_over_3": 4762903,
+              "formed_half_negative_e": 476171,
+              "formed_half_neutral": 476203,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                10169,
+                10104,
+                40856
+              ]
+            },
+            {
+              "origins": 11112711,
+              "first_load_0_1_2": [
+                1586863,
+                7938628,
+                1587220
+              ],
+              "retained_single_plus_e_over_3": 4762927,
+              "formed_half_negative_e": 475983,
+              "formed_half_neutral": 475979,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                10437,
+                10313,
+                40953
+              ]
+            },
+            {
+              "origins": 11114212,
+              "first_load_0_1_2": [
+                1585921,
+                7940701,
+                1587590
+              ],
+              "retained_single_plus_e_over_3": 4765741,
+              "formed_half_negative_e": 476352,
+              "formed_half_neutral": 476355,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                10025,
+                10218,
+                40996
+              ]
+            },
+            {
+              "origins": 11115294,
+              "first_load_0_1_2": [
+                1586108,
+                7939406,
+                1589780
+              ],
+              "retained_single_plus_e_over_3": 4766236,
+              "formed_half_negative_e": 477590,
+              "formed_half_neutral": 477610,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                10227,
+                10329,
+                40521
+              ]
+            },
+            {
+              "origins": 11116765,
+              "first_load_0_1_2": [
+                1587362,
+                7940132,
+                1589271
+              ],
+              "retained_single_plus_e_over_3": 4765683,
+              "formed_half_negative_e": 476784,
+              "formed_half_neutral": 476790,
+              "distinct_route_source_lower_Z_upper_Z_transverse": [
+                10050,
+                10243,
+                40752
+              ]
+            }
+          ],
+          "chart_sector_load_statistic": {
+            "mean_initial_load": 1.000148852185012,
+            "means_by_sector": [
+              1.0000914859668892,
+              1.0001172302355041,
+              1.0000321253742674,
+              1.0001501680910891,
+              1.000330355634318,
+              1.0001717226189453
+            ],
+            "weighted_rms_initial_load": 9.254061425980638e-05,
+            "sqrt_expected_squared_rms_under_uniform_label_shuffle": 0.00014635076134149986,
+            "observed_to_shuffled_rms_ratio": 0.6323206890866044
+          }
+        }
+      ],
+      "independent_version_index_control": {
+        "version_index_sha256": "3749556b3dec9827b7ffd2536923478cd47fce66071179bdcac75c3488d20058",
+        "matched_arrival_band_sizes": 8,
+        "direct_chart_and_version_ordered_loads_checked_versions_1_through_64": 5766
+      }
+    }
+  ]
+}

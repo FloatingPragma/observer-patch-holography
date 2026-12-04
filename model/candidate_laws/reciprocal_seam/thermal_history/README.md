@@ -1,5 +1,7 @@
 # Thermal histories in Reciprocal Seam
 
+This study documents the December 1 preparation and its original pair thermometer. For the current December 3 electric release, use the fresh eleven-run journal and contact comparisons and the flux-traced matched-axis counts. [Current cosmology results](../cosmology/settled.md)
+
 Observers on both preparations record local relaxation. The Level 13 whole sphere runs out of directly repairable pairs and its nominated observer finishes receiving initial reports. The Level 202 interior still delivers reports at its certified cutoff. These results establish three distinct facts about observers' histories. Identifying an early plasma or a terminal thermal state requires an additional measurement that distinguishes those interpretations from the measured repair and delivery processes.
 
 | Observer record | Level 13 full sphere | Level 202 safe zone |

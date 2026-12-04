@@ -1,0 +1,678 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "audits_sha256": "819ccb00cf5b8a9ce39e99eafef7a1eff0ddf6f882c88b5547a84f2961abd71e",
+  "complete_spheres": {
+    "level1": {
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "owners": 80,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 24,
+      "terminal_nonunit": 18,
+      "retained_singles": 56,
+      "formed_halves_charge_minus_e_zero": [
+        3,
+        3
+      ],
+      "retained_plus_e_over_3": 32,
+      "electric_sha256": "800c8dcfd295d4d563499861cc39a1fa1d01b77475a44a7733d1ef97a9299b9a",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        }
+      },
+      "central_sealed_component": {
+        "origins": 80,
+        "unreached_sphere_owners": 0,
+        "unreached_initial_extremes": 0,
+        "formed_halves_bounds": [
+          6,
+          6
+        ]
+      }
+    },
+    "level2": {
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "owners": 320,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 97,
+      "terminal_nonunit": 57,
+      "retained_singles": 223,
+      "formed_halves_charge_minus_e_zero": [
+        20,
+        20
+      ],
+      "retained_plus_e_over_3": 125,
+      "electric_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        },
+        "320": {
+          "initial_charge_sha256": "1fb5c19996963da073e362384c8ca4dbb4cc7eb2839c4227a20e79b5eb178229",
+          "retained_plus_e_over_3": 125
+        }
+      },
+      "central_sealed_component": {
+        "origins": 317,
+        "unreached_sphere_owners": 3,
+        "unreached_initial_extremes": 1,
+        "formed_halves_bounds": [
+          40,
+          40
+        ]
+      }
+    },
+    "level3": {
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "owners": 1280,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 361,
+      "terminal_nonunit": 239,
+      "retained_singles": 919,
+      "formed_halves_charge_minus_e_zero": [
+        61,
+        61
+      ],
+      "retained_plus_e_over_3": 535,
+      "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        },
+        "320": {
+          "initial_charge_sha256": "1fb5c19996963da073e362384c8ca4dbb4cc7eb2839c4227a20e79b5eb178229",
+          "retained_plus_e_over_3": 125
+        },
+        "1280": {
+          "initial_charge_sha256": "f1e6f5e0edcda77474e4798331b93555796629e5901de394fd4afad247001c79",
+          "retained_plus_e_over_3": 535
+        }
+      },
+      "central_sealed_component": {
+        "origins": 1278,
+        "unreached_sphere_owners": 2,
+        "unreached_initial_extremes": 0,
+        "formed_halves_bounds": [
+          122,
+          122
+        ]
+      }
+    },
+    "level4": {
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "owners": 5120,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 1431,
+      "terminal_nonunit": 995,
+      "retained_singles": 3689,
+      "formed_halves_charge_minus_e_zero": [
+        218,
+        218
+      ],
+      "retained_plus_e_over_3": 2186,
+      "electric_sha256": "2d55906f1594dd4fc08ac02e08fb1a8194c0259b51f8a9398fc57689a4868e07",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        },
+        "320": {
+          "initial_charge_sha256": "1fb5c19996963da073e362384c8ca4dbb4cc7eb2839c4227a20e79b5eb178229",
+          "retained_plus_e_over_3": 125
+        },
+        "1280": {
+          "initial_charge_sha256": "f1e6f5e0edcda77474e4798331b93555796629e5901de394fd4afad247001c79",
+          "retained_plus_e_over_3": 535
+        },
+        "5120": {
+          "initial_charge_sha256": "e5a371f3a382593d4db692a167963b0737e3226e8305c0def01888c7ebbec7d3",
+          "retained_plus_e_over_3": 2186
+        }
+      },
+      "central_sealed_component": {
+        "origins": 5113,
+        "unreached_sphere_owners": 7,
+        "unreached_initial_extremes": 2,
+        "formed_halves_bounds": [
+          434,
+          436
+        ]
+      }
+    },
+    "level8": {
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "owners": 1310720,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 374495,
+      "terminal_nonunit": 262493,
+      "retained_singles": 936225,
+      "formed_halves_charge_minus_e_zero": [
+        56001,
+        56001
+      ],
+      "retained_plus_e_over_3": 561826,
+      "electric_sha256": "941b24acb8ef2ae9554adf3f51e7900ef467cdf8c384907e672e55a4ad196453",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        },
+        "320": {
+          "initial_charge_sha256": "1fb5c19996963da073e362384c8ca4dbb4cc7eb2839c4227a20e79b5eb178229",
+          "retained_plus_e_over_3": 125
+        },
+        "1280": {
+          "initial_charge_sha256": "f1e6f5e0edcda77474e4798331b93555796629e5901de394fd4afad247001c79",
+          "retained_plus_e_over_3": 535
+        },
+        "5120": {
+          "initial_charge_sha256": "e5a371f3a382593d4db692a167963b0737e3226e8305c0def01888c7ebbec7d3",
+          "retained_plus_e_over_3": 2186
+        },
+        "1310720": {
+          "initial_charge_sha256": "2d3b342803f90b8b9ea8a5489fd3acd474447a235d039e227a150c48e1b63907",
+          "retained_plus_e_over_3": 561826
+        }
+      },
+      "central_sealed_component": {
+        "origins": 1307271,
+        "unreached_sphere_owners": 3449,
+        "unreached_initial_extremes": 961,
+        "formed_halves_bounds": [
+          111042,
+          112002
+        ]
+      }
+    },
+    "level10": {
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "owners": 20971520,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 5992957,
+      "terminal_nonunit": 4193255,
+      "retained_singles": 14978563,
+      "formed_halves_charge_minus_e_zero": [
+        899851,
+        899851
+      ],
+      "retained_plus_e_over_3": 8987907,
+      "electric_sha256": "939ea71090f85a51effa001fc5986f996ad4af44799acb088c4699b3e4659ada",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        },
+        "320": {
+          "initial_charge_sha256": "1fb5c19996963da073e362384c8ca4dbb4cc7eb2839c4227a20e79b5eb178229",
+          "retained_plus_e_over_3": 125
+        },
+        "1280": {
+          "initial_charge_sha256": "f1e6f5e0edcda77474e4798331b93555796629e5901de394fd4afad247001c79",
+          "retained_plus_e_over_3": 535
+        },
+        "5120": {
+          "initial_charge_sha256": "e5a371f3a382593d4db692a167963b0737e3226e8305c0def01888c7ebbec7d3",
+          "retained_plus_e_over_3": 2186
+        },
+        "1310720": {
+          "initial_charge_sha256": "2d3b342803f90b8b9ea8a5489fd3acd474447a235d039e227a150c48e1b63907",
+          "retained_plus_e_over_3": 561826
+        },
+        "20971520": {
+          "initial_charge_sha256": "39b90349667d66ea00c114534ab8b308ed5cf1f02e5fa982e81ac6bf7897516d",
+          "retained_plus_e_over_3": 8987907
+        }
+      },
+      "central_sealed_component": {
+        "origins": 20916303,
+        "unreached_sphere_owners": 55217,
+        "unreached_initial_extremes": 15779,
+        "formed_halves_bounds": [
+          1783924,
+          1799702
+        ]
+      }
+    },
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "owners": 1342177280,
+      "seed": 2026120113,
+      "electric_shot": 0,
+      "initial_nonunit": 383479781,
+      "terminal_nonunit": 268517021,
+      "retained_singles": 958697499,
+      "formed_halves_charge_minus_e_zero": [
+        57481380,
+        57481380
+      ],
+      "retained_plus_e_over_3": 575223944,
+      "electric_sha256": "518243f0f92a553776f6cebf6d60ee5a949a792ea82eb87e76502cbff203fe29",
+      "initial_charge_ordinal_prefixes": {
+        "80": {
+          "initial_charge_sha256": "103a6fe31f81df51cb6dd7359555db5d339e6953325a85b4efcb983325d22267",
+          "retained_plus_e_over_3": 32
+        },
+        "320": {
+          "initial_charge_sha256": "1fb5c19996963da073e362384c8ca4dbb4cc7eb2839c4227a20e79b5eb178229",
+          "retained_plus_e_over_3": 125
+        },
+        "1280": {
+          "initial_charge_sha256": "f1e6f5e0edcda77474e4798331b93555796629e5901de394fd4afad247001c79",
+          "retained_plus_e_over_3": 535
+        },
+        "5120": {
+          "initial_charge_sha256": "e5a371f3a382593d4db692a167963b0737e3226e8305c0def01888c7ebbec7d3",
+          "retained_plus_e_over_3": 2186
+        },
+        "1310720": {
+          "initial_charge_sha256": "2d3b342803f90b8b9ea8a5489fd3acd474447a235d039e227a150c48e1b63907",
+          "retained_plus_e_over_3": 561826
+        },
+        "20971520": {
+          "initial_charge_sha256": "39b90349667d66ea00c114534ab8b308ed5cf1f02e5fa982e81ac6bf7897516d",
+          "retained_plus_e_over_3": 8987907
+        },
+        "1342177280": {
+          "initial_charge_sha256": "96ea96f41c1ff7c23431b54bae6c35430d5241a39e4473b0df260bf83e7f80ea",
+          "retained_plus_e_over_3": 575223944
+        }
+      },
+      "central_sealed_component": {
+        "origins": 1338637098,
+        "unreached_sphere_owners": 3540182,
+        "unreached_initial_extremes": 1012231,
+        "formed_halves_bounds": [
+          113950530,
+          114962760
+        ]
+      }
+    }
+  },
+  "level15_patch": {
+    "manifest_sha256": "57cf393b54b819c891e53d6f06eaceea0b7e3d39dd1227ee5f955fde180a2c75",
+    "owners": 901,
+    "seed": 2026120113,
+    "initial_loads_0_1_2": [
+      123,
+      644,
+      134
+    ],
+    "terminal_loads_0_1_2": [
+      81,
+      728,
+      92
+    ],
+    "retained_singles": 644,
+    "retained_plus_e_over_3": 387,
+    "formed_halves_charge_minus_e_zero": [
+      43,
+      41
+    ]
+  },
+  "level202_sectors": {
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "seed": 2026120202,
+    "centre": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "chart_sectors": [
+      "x \u2265 y \u2265 z",
+      "x \u2265 z \u2265 y",
+      "y \u2265 x \u2265 z",
+      "y \u2265 z \u2265 x",
+      "z \u2265 x \u2265 y",
+      "z \u2265 y \u2265 x",
+      "home"
+    ],
+    "all_reporting_by_sector": [
+      {
+        "origins": 15624232,
+        "first_load_0_1_2": [
+          2231436,
+          11161489,
+          2231307
+        ],
+        "retained_single_plus_e_over_3": 6697784,
+        "formed_half_negative_e": 668994,
+        "formed_half_neutral": 668978,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14415,
+          14263,
+          57265
+        ]
+      },
+      {
+        "origins": 15620280,
+        "first_load_0_1_2": [
+          2230095,
+          11157811,
+          2232374
+        ],
+        "retained_single_plus_e_over_3": 6693481,
+        "formed_half_negative_e": 667831,
+        "formed_half_neutral": 667857,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14299,
+          14217,
+          57273
+        ]
+      },
+      {
+        "origins": 15620280,
+        "first_load_0_1_2": [
+          2230399,
+          11157937,
+          2231944
+        ],
+        "retained_single_plus_e_over_3": 6694767,
+        "formed_half_negative_e": 667783,
+        "formed_half_neutral": 667777,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14446,
+          14414,
+          57542
+        ]
+      },
+      {
+        "origins": 15620280,
+        "first_load_0_1_2": [
+          2228511,
+          11159966,
+          2231803
+        ],
+        "retained_single_plus_e_over_3": 6695527,
+        "formed_half_negative_e": 668246,
+        "formed_half_neutral": 668248,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14207,
+          14266,
+          57266
+        ]
+      },
+      {
+        "origins": 15620280,
+        "first_load_0_1_2": [
+          2229463,
+          11158176,
+          2232641
+        ],
+        "retained_single_plus_e_over_3": 6697518,
+        "formed_half_negative_e": 668978,
+        "formed_half_neutral": 668972,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14318,
+          14363,
+          56758
+        ]
+      },
+      {
+        "origins": 15616328,
+        "first_load_0_1_2": [
+          2231327,
+          11153942,
+          2231059
+        ],
+        "retained_single_plus_e_over_3": 6693168,
+        "formed_half_negative_e": 668136,
+        "formed_half_neutral": 668141,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14136,
+          14282,
+          57152
+        ]
+      },
+      {
+        "origins": 1,
+        "first_load_0_1_2": [
+          0,
+          0,
+          1
+        ],
+        "retained_single_plus_e_over_3": 0,
+        "formed_half_negative_e": 0,
+        "formed_half_neutral": 0,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "heard_by_sector": [
+      {
+        "origins": 15194205,
+        "first_load_0_1_2": [
+          2170042,
+          10854243,
+          2169920
+        ],
+        "retained_single_plus_e_over_3": 6513899,
+        "formed_half_negative_e": 651967,
+        "formed_half_neutral": 651941,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14039,
+          13878,
+          55837
+        ]
+      },
+      {
+        "origins": 15193063,
+        "first_load_0_1_2": [
+          2169504,
+          10852266,
+          2171293
+        ],
+        "retained_single_plus_e_over_3": 6510825,
+        "formed_half_negative_e": 651188,
+        "formed_half_neutral": 651215,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          13954,
+          13885,
+          55850
+        ]
+      },
+      {
+        "origins": 15185907,
+        "first_load_0_1_2": [
+          2168283,
+          10848046,
+          2169578
+        ],
+        "retained_single_plus_e_over_3": 6508968,
+        "formed_half_negative_e": 650488,
+        "formed_half_neutral": 650494,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          14111,
+          14064,
+          56103
+        ]
+      },
+      {
+        "origins": 15190101,
+        "first_load_0_1_2": [
+          2167393,
+          10852308,
+          2170400
+        ],
+        "retained_single_plus_e_over_3": 6511005,
+        "formed_half_negative_e": 651332,
+        "formed_half_neutral": 651337,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          13870,
+          13907,
+          55863
+        ]
+      },
+      {
+        "origins": 15191945,
+        "first_load_0_1_2": [
+          2168255,
+          10852017,
+          2171673
+        ],
+        "retained_single_plus_e_over_3": 6513948,
+        "formed_half_negative_e": 652248,
+        "formed_half_neutral": 652237,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          13961,
+          14041,
+          55334
+        ]
+      },
+      {
+        "origins": 15193888,
+        "first_load_0_1_2": [
+          2170860,
+          10852455,
+          2170573
+        ],
+        "retained_single_plus_e_over_3": 6512399,
+        "formed_half_negative_e": 651414,
+        "formed_half_neutral": 651424,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          13780,
+          13911,
+          55742
+        ]
+      },
+      {
+        "origins": 1,
+        "first_load_0_1_2": [
+          0,
+          0,
+          1
+        ],
+        "retained_single_plus_e_over_3": 0,
+        "formed_half_negative_e": 0,
+        "formed_half_neutral": 0,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "not_heard_by_sector": [
+      {
+        "origins": 430027,
+        "first_load_0_1_2": [
+          61394,
+          307246,
+          61387
+        ],
+        "retained_single_plus_e_over_3": 183885,
+        "formed_half_negative_e": 17027,
+        "formed_half_neutral": 17037,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          376,
+          385,
+          1428
+        ]
+      },
+      {
+        "origins": 427217,
+        "first_load_0_1_2": [
+          60591,
+          305545,
+          61081
+        ],
+        "retained_single_plus_e_over_3": 182656,
+        "formed_half_negative_e": 16643,
+        "formed_half_neutral": 16642,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          345,
+          332,
+          1423
+        ]
+      },
+      {
+        "origins": 434373,
+        "first_load_0_1_2": [
+          62116,
+          309891,
+          62366
+        ],
+        "retained_single_plus_e_over_3": 185799,
+        "formed_half_negative_e": 17295,
+        "formed_half_neutral": 17283,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          335,
+          350,
+          1439
+        ]
+      },
+      {
+        "origins": 430179,
+        "first_load_0_1_2": [
+          61118,
+          307658,
+          61403
+        ],
+        "retained_single_plus_e_over_3": 184522,
+        "formed_half_negative_e": 16914,
+        "formed_half_neutral": 16911,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          337,
+          359,
+          1403
+        ]
+      },
+      {
+        "origins": 428335,
+        "first_load_0_1_2": [
+          61208,
+          306159,
+          60968
+        ],
+        "retained_single_plus_e_over_3": 183570,
+        "formed_half_negative_e": 16730,
+        "formed_half_neutral": 16735,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          357,
+          322,
+          1424
+        ]
+      },
+      {
+        "origins": 422440,
+        "first_load_0_1_2": [
+          60467,
+          301487,
+          60486
+        ],
+        "retained_single_plus_e_over_3": 180769,
+        "formed_half_negative_e": 16722,
+        "formed_half_neutral": 16717,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          356,
+          371,
+          1410
+        ]
+      },
+      {
+        "origins": 0,
+        "first_load_0_1_2": [
+          0,
+          0,
+          0
+        ],
+        "retained_single_plus_e_over_3": 0,
+        "formed_half_negative_e": 0,
+        "formed_half_neutral": 0,
+        "distinct_route_source_lower_Z_upper_Z_transverse": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "last_central_version": 7904
+  }
+}

@@ -101,7 +101,7 @@ lean_lib «OPHScreen» where
     `WhitneyOmittedCellCounterexample,
     `MagneticMatterStability,
     `BaryonDimensionSix, `NeutralClusterEnergy, `ReleasedWingEnergy, `EndpointGroundWork, `RoutedAttemptBudget,
-    `BipoSHTransferInvariant, `BipoSHInverseBoundary, `BipoSHFrameInvariant,
+    `BipoSHTransferInvariant, `BipoSHInverseBoundary, `BipoSHFrameInvariant, `FiniteCmbBandpower,
     `VolumeReadoutBridge, `PrimitivePortTranslationBridge,
     `PrimitivePortScaleBoundary, `PrimitivePortMetricAttachment,
     `PrimitivePortOperatorSelectionBoundary, `KineticFamilyCancellation,

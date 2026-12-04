@@ -1,0 +1,154 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "scripts_sha256": {
+    "observer-audit.cpp": "738581be61e85e30f34011675a7182bbd837f1ad29642d64784184f1405b6c99",
+    "observer_audit.py": "520229c70c0ebc40b7a779968dba0639ccda2cbdfca767d1c30da31290b0e341",
+    "electric_audit.py": "2e6699b0dcd555016070bda8a624b045675d4f431a1be857c4e0d42dbe9bb836",
+    "raw_journal_audit.cpp": "5730751d15bd8a3ff3921e50c834095bc585e571f4531c304aa6671988f8022b",
+    "forward_route_audit.py": "6131af988a7eaf682fe2728e910ab21b405da7a7e5724d2cd22b02e4778cc1d5"
+  },
+  "observer_acquisition": {
+    "run": "level202-r2582",
+    "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+    "centre_index": 8490873,
+    "verified_reporting_origins": 9710871,
+    "origins_with_multiple_earliest_gateways": 5426896,
+    "unfiltered_owners": 10003960,
+    "last_version": 2582,
+    "last_version_origins": 7474,
+    "first_reachable_buffer_version": 2583,
+    "initial_load_ingress_address_distance_checks": 9710871,
+    "raw_input_SHA256_verified": true
+  },
+  "regional_electric_charge_changes": {
+    "same_recipient": true,
+    "number_of_cuts_verified": 2583,
+    "unit": "e/3",
+    "why_exact": "Paired inward and outward signs cancel on internal seams. Independently summed primary outward changes across each cumulative address cut equal its settled-minus-preparing sharp charge.",
+    "selected_versions": [
+      {
+        "receiver_version": 0,
+        "initial_charge": -3,
+        "settled_charge": -3,
+        "signed_cut_change": 0,
+        "positive_crossings": 0,
+        "negative_crossings": 0
+      },
+      {
+        "receiver_version": 64,
+        "initial_charge": -2366,
+        "settled_charge": -2366,
+        "signed_cut_change": 0,
+        "positive_crossings": 1,
+        "negative_crossings": 1
+      },
+      {
+        "receiver_version": 128,
+        "initial_charge": -9947,
+        "settled_charge": -9941,
+        "signed_cut_change": 6,
+        "positive_crossings": 5,
+        "negative_crossings": 3
+      },
+      {
+        "receiver_version": 129,
+        "initial_charge": -10082,
+        "settled_charge": -10088,
+        "signed_cut_change": -6,
+        "positive_crossings": 3,
+        "negative_crossings": 5
+      },
+      {
+        "receiver_version": 256,
+        "initial_charge": -40394,
+        "settled_charge": -40382,
+        "signed_cut_change": 12,
+        "positive_crossings": 10,
+        "negative_crossings": 6
+      },
+      {
+        "receiver_version": 512,
+        "initial_charge": -163174,
+        "settled_charge": -163168,
+        "signed_cut_change": 6,
+        "positive_crossings": 11,
+        "negative_crossings": 9
+      },
+      {
+        "receiver_version": 1024,
+        "initial_charge": -654684,
+        "settled_charge": -654702,
+        "signed_cut_change": -18,
+        "positive_crossings": 35,
+        "negative_crossings": 41
+      },
+      {
+        "receiver_version": 1976,
+        "initial_charge": -2440977,
+        "settled_charge": -2440926,
+        "signed_cut_change": 51,
+        "positive_crossings": 73,
+        "negative_crossings": 56
+      },
+      {
+        "receiver_version": 2582,
+        "initial_charge": -4164288,
+        "settled_charge": -4164243,
+        "signed_cut_change": 45,
+        "positive_crossings": 93,
+        "negative_crossings": 78
+      }
+    ]
+  },
+  "separate_field_chart": {
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "exact_comparison": "Rescaled integer first-order electric and face recurrences match both archived receiver signs and native primary edge readings.",
+    "native_initial_edges_checked_bilateral": 193,
+    "receivers": 2,
+    "inclusive_frames": 3001,
+    "checked_facing_pairs": 6002,
+    "sign_reversals_between_nonzero_records": [
+      717,
+      869
+    ]
+  },
+  "settled_replay": {
+    "same_published_phase_settlement_receipts": true,
+    "verified_runs": 11
+  },
+  "largest_observer_acquisition": {
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "verification": "Independent C++ BFS from raw geometric edges and paired enrolment receipts reproduces all indexed received origin addresses, initial loads, journal versions and chosen ingress. Counting BFS shells before applying the enrolment mask gives exactly 3k for each k>0. An independent read verifies 7,904 recorded route hops against the mutually enrolled native chart and the final origin's initial load.",
+    "centre_index": 82550383,
+    "verified_reporting_origins": 91149110,
+    "last_version": 7904,
+    "last_version_origins": 23099,
+    "unfiltered_owners": 93721681,
+    "origins_with_multiple_earliest_gateways": 50497947,
+    "ingress_counts_0_1_2_home": [
+      60250698,
+      20161107,
+      10737304,
+      1
+    ],
+    "charge_classes": [
+      "formed_negative_e",
+      "formed_neutral",
+      "retained_positive_e_over_3"
+    ],
+    "reached_charge_classes": [
+      3908637,
+      3908648,
+      39071044
+    ],
+    "unreached_charge_classes": [
+      101331,
+      101325,
+      1101201
+    ],
+    "raw_input_SHA256_independently_rerun": false,
+    "raw_input_binding": "Read the mounted archives named by the already-pinned central and defect receipts. The standalone independent largest BFS did not repeat SHA-256 over all raw arrays."
+  }
+}

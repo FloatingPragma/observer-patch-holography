@@ -1,0 +1,2246 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "catalogue_sha256": "ee56043a4217bc850349d01222ff3b3aa857cf2a870c18bf35d565d9aa7c2512",
+  "audits_sha256": "819ccb00cf5b8a9ce39e99eafef7a1eff0ddf6f882c88b5547a84f2961abd71e",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "independent_draw_baseline": {
+    "per_owner_expectation_for_no_eligible_initial_opposite": "3847751263/20141047808",
+    "fraction": 0.191040272566
+  },
+  "clock": "Ordered local accepted contacts, not synchronized time or central arrival version",
+  "matched_radius12_note": "Gateway-hop radius, not a calibrated proper length or horizon",
+  "nested_level202_note": "One exact repeated central panel, not three independent trials",
+  "runs": {
+    "level1": {
+      "native_refinement_level": 1,
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": null,
+      "main_panel": {
+        "stations": 80,
+        "cohort_stations": 53,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              9,
+              36,
+              8
+            ],
+            "nonunit_fraction": 0.320754717,
+            "shannon_bits_per_load_read": 1.225153944
+          },
+          {
+            "counts_0_1_2": [
+              9,
+              36,
+              8
+            ],
+            "nonunit_fraction": 0.320754717,
+            "shannon_bits_per_load_read": 1.225153944
+          },
+          {
+            "counts_0_1_2": [
+              9,
+              38,
+              6
+            ],
+            "nonunit_fraction": 0.283018868,
+            "shannon_bits_per_load_read": 1.13432903
+          },
+          {
+            "counts_0_1_2": [
+              7,
+              41,
+              5
+            ],
+            "nonunit_fraction": 0.226415094,
+            "shannon_bits_per_load_read": 0.993566547
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          0,
+          2,
+          3
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          0,
+          0,
+          0
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              12,
+              56,
+              12
+            ],
+            "nonunit_fraction": 0.3,
+            "shannon_bits_per_load_read": 1.181290899
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              9,
+              62,
+              9
+            ],
+            "nonunit_fraction": 0.225,
+            "shannon_bits_per_load_read": 0.994192829
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 32,
+          "retained_single_charge_minus_one": 14,
+          "retained_single_charge_zero": 10,
+          "formed_half_charge_minus_one": 3,
+          "formed_half_charge_zero": 3
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 17,
+          "all_initial_opposites_retired_through_other_repairs": 1
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 210,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 77,
+          "internal_centers_linking_terminal_vacant_and_double": 5,
+          "internal_two_hop_vacant_to_double_paths": 5
+        },
+        "selected_material_electric_sha256": "8c7cefcfe02b822f2a163371abc78a31696c4c9a96cb69e927ff139a54edd078",
+        "bounded_evidence_by_native_order_sha256": "58ebbdbe238c7267301dd62f4aaf47dfb91cb8f969cec40a310bd716ff026c20"
+      },
+      "matched_radius12": {
+        "stations": 80,
+        "cohort_stations": 53,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              9,
+              36,
+              8
+            ],
+            "nonunit_fraction": 0.320754717,
+            "shannon_bits_per_load_read": 1.225153944
+          },
+          {
+            "counts_0_1_2": [
+              9,
+              36,
+              8
+            ],
+            "nonunit_fraction": 0.320754717,
+            "shannon_bits_per_load_read": 1.225153944
+          },
+          {
+            "counts_0_1_2": [
+              9,
+              38,
+              6
+            ],
+            "nonunit_fraction": 0.283018868,
+            "shannon_bits_per_load_read": 1.13432903
+          },
+          {
+            "counts_0_1_2": [
+              7,
+              41,
+              5
+            ],
+            "nonunit_fraction": 0.226415094,
+            "shannon_bits_per_load_read": 0.993566547
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          0,
+          2,
+          3
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          0,
+          0,
+          0
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              12,
+              56,
+              12
+            ],
+            "nonunit_fraction": 0.3,
+            "shannon_bits_per_load_read": 1.181290899
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              9,
+              62,
+              9
+            ],
+            "nonunit_fraction": 0.225,
+            "shannon_bits_per_load_read": 0.994192829
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 32,
+          "retained_single_charge_minus_one": 14,
+          "retained_single_charge_zero": 10,
+          "formed_half_charge_minus_one": 3,
+          "formed_half_charge_zero": 3
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 17,
+          "all_initial_opposites_retired_through_other_repairs": 1
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 210,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 77,
+          "internal_centers_linking_terminal_vacant_and_double": 5,
+          "internal_two_hop_vacant_to_double_paths": 5
+        },
+        "selected_material_electric_sha256": "8c7cefcfe02b822f2a163371abc78a31696c4c9a96cb69e927ff139a54edd078",
+        "bounded_evidence_by_native_order_sha256": "58ebbdbe238c7267301dd62f4aaf47dfb91cb8f969cec40a310bd716ff026c20"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 80,
+        "nonunit": 18,
+        "nonunit_fraction": 0.225
+      },
+      "whole_sphere_inventory": {
+        "stations": 80,
+        "initial_nonunit": 24,
+        "terminal_nonunit": 18,
+        "initial_nonunit_fraction": 0.3,
+        "terminal_nonunit_fraction": 0.225,
+        "strict_repairs": 3,
+        "strict_repairs_with_nonzero_flux": 0
+      }
+    },
+    "level2": {
+      "native_refinement_level": 2,
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": null,
+      "main_panel": {
+        "stations": 320,
+        "cohort_stations": 205,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              35,
+              134,
+              36
+            ],
+            "nonunit_fraction": 0.346341463,
+            "shannon_bits_per_load_read": 1.277050065
+          },
+          {
+            "counts_0_1_2": [
+              30,
+              147,
+              28
+            ],
+            "nonunit_fraction": 0.282926829,
+            "shannon_bits_per_load_read": 1.142092342
+          },
+          {
+            "counts_0_1_2": [
+              25,
+              158,
+              22
+            ],
+            "nonunit_fraction": 0.229268293,
+            "shannon_bits_per_load_read": 1.005327619
+          },
+          {
+            "counts_0_1_2": [
+              21,
+              165,
+              19
+            ],
+            "nonunit_fraction": 0.195121951,
+            "shannon_bits_per_load_read": 0.906833983
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          13,
+          11,
+          7
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          10,
+          6,
+          3
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              49,
+              223,
+              48
+            ],
+            "nonunit_fraction": 0.303125,
+            "shannon_bits_per_load_read": 1.188179157
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              29,
+              263,
+              28
+            ],
+            "nonunit_fraction": 0.178125,
+            "shannon_bits_per_load_read": 0.854043467
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 125,
+          "retained_single_charge_minus_one": 54,
+          "retained_single_charge_zero": 44,
+          "formed_half_charge_minus_one": 20,
+          "formed_half_charge_zero": 20
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 51,
+          "all_initial_opposites_retired_through_other_repairs": 6
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 822,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 297,
+          "internal_centers_linking_terminal_vacant_and_double": 10,
+          "internal_two_hop_vacant_to_double_paths": 11
+        },
+        "selected_material_electric_sha256": "5422cdf69920606162d8469322c4797a3e64eb4ea250c49c497abce8a84d8134",
+        "bounded_evidence_by_native_order_sha256": "335a1eff8a9bcfeb78c6e82cb4e8d60575f665223535e77a96a266df4b377fc1"
+      },
+      "matched_radius12": {
+        "stations": 181,
+        "cohort_stations": 115,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              25,
+              71,
+              19
+            ],
+            "nonunit_fraction": 0.382608696,
+            "shannon_bits_per_load_read": 1.337324199
+          },
+          {
+            "counts_0_1_2": [
+              23,
+              78,
+              14
+            ],
+            "nonunit_fraction": 0.32173913,
+            "shannon_bits_per_load_read": 1.214131208
+          },
+          {
+            "counts_0_1_2": [
+              19,
+              87,
+              9
+            ],
+            "nonunit_fraction": 0.243478261,
+            "shannon_bits_per_load_read": 1.021350643
+          },
+          {
+            "counts_0_1_2": [
+              15,
+              92,
+              8
+            ],
+            "nonunit_fraction": 0.2,
+            "shannon_bits_per_load_read": 0.908350408
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          7,
+          9,
+          5
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          5,
+          5,
+          2
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              29,
+              128,
+              24
+            ],
+            "nonunit_fraction": 0.29281768,
+            "shannon_bits_per_load_read": 1.163268269
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              18,
+              151,
+              12
+            ],
+            "nonunit_fraction": 0.165745856,
+            "shannon_bits_per_load_read": 0.808810994
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 71,
+          "retained_single_charge_minus_one": 29,
+          "retained_single_charge_zero": 28,
+          "formed_half_charge_minus_one": 12,
+          "formed_half_charge_zero": 11
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 27,
+          "all_initial_opposites_retired_through_other_repairs": 3
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 464,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 159,
+          "internal_centers_linking_terminal_vacant_and_double": 5,
+          "internal_two_hop_vacant_to_double_paths": 6
+        },
+        "selected_material_electric_sha256": "21aecf6e0d5a0078f45c8c0d92b37e57780198912d98c4894ffb06f891d21297",
+        "bounded_evidence_by_native_order_sha256": "42dc9cb536de0a5b0c73477483876b7e0b131241bfcbb34d0c6bd68e986ec0e7"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 320,
+        "nonunit": 57,
+        "nonunit_fraction": 0.178125
+      },
+      "whole_sphere_inventory": {
+        "stations": 320,
+        "initial_nonunit": 97,
+        "terminal_nonunit": 57,
+        "initial_nonunit_fraction": 0.303125,
+        "terminal_nonunit_fraction": 0.178125,
+        "strict_repairs": 20,
+        "strict_repairs_with_nonzero_flux": 12
+      }
+    },
+    "level3": {
+      "native_refinement_level": 3,
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": null,
+      "main_panel": {
+        "stations": 1280,
+        "cohort_stations": 845,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              119,
+              593,
+              133
+            ],
+            "nonunit_fraction": 0.298224852,
+            "shannon_bits_per_load_read": 1.176670683
+          },
+          {
+            "counts_0_1_2": [
+              99,
+              633,
+              113
+            ],
+            "nonunit_fraction": 0.250887574,
+            "shannon_bits_per_load_read": 1.062779629
+          },
+          {
+            "counts_0_1_2": [
+              88,
+              658,
+              99
+            ],
+            "nonunit_fraction": 0.221301775,
+            "shannon_bits_per_load_read": 0.983286477
+          },
+          {
+            "counts_0_1_2": [
+              79,
+              682,
+              84
+            ],
+            "nonunit_fraction": 0.192899408,
+            "shannon_bits_per_load_read": 0.900266004
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          40,
+          25,
+          24
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          22,
+          15,
+          11
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              180,
+              919,
+              181
+            ],
+            "nonunit_fraction": 0.28203125,
+            "shannon_bits_per_load_read": 1.140233478
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              119,
+              1041,
+              120
+            ],
+            "nonunit_fraction": 0.18671875,
+            "shannon_bits_per_load_read": 0.881273042
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 535,
+          "retained_single_charge_minus_one": 209,
+          "retained_single_charge_zero": 175,
+          "formed_half_charge_minus_one": 61,
+          "formed_half_charge_zero": 61
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 219,
+          "all_initial_opposites_retired_through_other_repairs": 20
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 3342,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 1219,
+          "internal_centers_linking_terminal_vacant_and_double": 43,
+          "internal_two_hop_vacant_to_double_paths": 46
+        },
+        "selected_material_electric_sha256": "685d2fd3a42aa5140c407ed05211d1dc558b47fe684e2d72a62f0b75a4a5b70a",
+        "bounded_evidence_by_native_order_sha256": "00e7b587ffe98b5480c731c8ae9d46c364c0c19f8354b1488c73fb2c07f0385d"
+      },
+      "matched_radius12": {
+        "stations": 205,
+        "cohort_stations": 147,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              24,
+              100,
+              23
+            ],
+            "nonunit_fraction": 0.319727891,
+            "shannon_bits_per_load_read": 1.22370878
+          },
+          {
+            "counts_0_1_2": [
+              19,
+              112,
+              16
+            ],
+            "nonunit_fraction": 0.238095238,
+            "shannon_bits_per_load_read": 1.028690209
+          },
+          {
+            "counts_0_1_2": [
+              16,
+              117,
+              14
+            ],
+            "nonunit_fraction": 0.204081633,
+            "shannon_bits_per_load_read": 0.933443494
+          },
+          {
+            "counts_0_1_2": [
+              13,
+              122,
+              12
+            ],
+            "nonunit_fraction": 0.170068027,
+            "shannon_bits_per_load_read": 0.827732062
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          12,
+          5,
+          5
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          7,
+          2,
+          1
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              31,
+              145,
+              29
+            ],
+            "nonunit_fraction": 0.292682927,
+            "shannon_bits_per_load_read": 1.164610087
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              18,
+              171,
+              16
+            ],
+            "nonunit_fraction": 0.165853659,
+            "shannon_bits_per_load_read": 0.813570685
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 73,
+          "retained_single_charge_minus_one": 38,
+          "retained_single_charge_zero": 34,
+          "formed_half_charge_minus_one": 14,
+          "formed_half_charge_zero": 12
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 28,
+          "all_initial_opposites_retired_through_other_repairs": 6
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 546,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 180,
+          "internal_centers_linking_terminal_vacant_and_double": 7,
+          "internal_two_hop_vacant_to_double_paths": 8
+        },
+        "selected_material_electric_sha256": "38e6a147f9695c161efe010a55beeb9d42a25a36bd52c2f2b39c1032b6637d69",
+        "bounded_evidence_by_native_order_sha256": "a2eee0e30cb9eb3653494f78959d5db4b1ab6df2379d6974ae873eb1f1169199"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 1280,
+        "nonunit": 239,
+        "nonunit_fraction": 0.18671875
+      },
+      "whole_sphere_inventory": {
+        "stations": 1280,
+        "initial_nonunit": 361,
+        "terminal_nonunit": 239,
+        "initial_nonunit_fraction": 0.28203125,
+        "terminal_nonunit_fraction": 0.18671875,
+        "strict_repairs": 61,
+        "strict_repairs_with_nonzero_flux": 33
+      }
+    },
+    "level4": {
+      "native_refinement_level": 4,
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": null,
+      "main_panel": {
+        "stations": 5120,
+        "cohort_stations": 3557,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              496,
+              2550,
+              511
+            ],
+            "nonunit_fraction": 0.283103739,
+            "shannon_bits_per_load_read": 1.142703907
+          },
+          {
+            "counts_0_1_2": [
+              433,
+              2666,
+              458
+            ],
+            "nonunit_fraction": 0.250491988,
+            "shannon_bits_per_load_read": 1.062406691
+          },
+          {
+            "counts_0_1_2": [
+              377,
+              2791,
+              389
+            ],
+            "nonunit_fraction": 0.215350014,
+            "shannon_bits_per_load_read": 0.966897296
+          },
+          {
+            "counts_0_1_2": [
+              330,
+              2895,
+              332
+            ],
+            "nonunit_fraction": 0.186111892,
+            "shannon_bits_per_load_read": 0.879377275
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          116,
+          125,
+          104
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          63,
+          64,
+          50
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              702,
+              3689,
+              729
+            ],
+            "nonunit_fraction": 0.279492188,
+            "shannon_bits_per_load_read": 1.134178367
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              484,
+              4125,
+              511
+            ],
+            "nonunit_fraction": 0.194335938,
+            "shannon_bits_per_load_read": 0.904686994
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 2186,
+          "retained_single_charge_minus_one": 779,
+          "retained_single_charge_zero": 724,
+          "formed_half_charge_minus_one": 218,
+          "formed_half_charge_zero": 218
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 946,
+          "all_initial_opposites_retired_through_other_repairs": 49
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 13578,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 4908,
+          "internal_centers_linking_terminal_vacant_and_double": 177,
+          "internal_two_hop_vacant_to_double_paths": 192
+        },
+        "selected_material_electric_sha256": "1fd9df0615b1b05e991cf7f235c4cb3df5784ae7b302c088a1d1703881647c7d",
+        "bounded_evidence_by_native_order_sha256": "cd083de50fecf0d22b4ffa7648fcb3297b062924c6a9d8b4d95e700b6bca64ec"
+      },
+      "matched_radius12": {
+        "stations": 205,
+        "cohort_stations": 141,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              22,
+              96,
+              23
+            ],
+            "nonunit_fraction": 0.319148936,
+            "shannon_bits_per_load_read": 1.222488794
+          },
+          {
+            "counts_0_1_2": [
+              21,
+              101,
+              19
+            ],
+            "nonunit_fraction": 0.283687943,
+            "shannon_bits_per_load_read": 1.143603491
+          },
+          {
+            "counts_0_1_2": [
+              19,
+              105,
+              17
+            ],
+            "nonunit_fraction": 0.255319149,
+            "shannon_bits_per_load_read": 1.074350853
+          },
+          {
+            "counts_0_1_2": [
+              18,
+              106,
+              17
+            ],
+            "nonunit_fraction": 0.24822695,
+            "shannon_bits_per_load_read": 1.056536554
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          5,
+          4,
+          1
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          2,
+          2,
+          0
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              31,
+              145,
+              29
+            ],
+            "nonunit_fraction": 0.292682927,
+            "shannon_bits_per_load_read": 1.164610087
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              23,
+              161,
+              21
+            ],
+            "nonunit_fraction": 0.214634146,
+            "shannon_bits_per_load_read": 0.964562011
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 87,
+          "retained_single_charge_minus_one": 35,
+          "retained_single_charge_zero": 23,
+          "formed_half_charge_minus_one": 9,
+          "formed_half_charge_zero": 7
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 42,
+          "all_initial_opposites_retired_through_other_repairs": 2
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 543,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 182,
+          "internal_centers_linking_terminal_vacant_and_double": 9,
+          "internal_two_hop_vacant_to_double_paths": 11
+        },
+        "selected_material_electric_sha256": "f5bb60d3695201774beb5b5bbab75cbf0948211d6558233482ddb2579a668716",
+        "bounded_evidence_by_native_order_sha256": "b43cc986aea0aa916e8b9aa75e373b2c30fe32ec6cd33c742dba967006bd85ad"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 5120,
+        "nonunit": 995,
+        "nonunit_fraction": 0.194335938
+      },
+      "whole_sphere_inventory": {
+        "stations": 5120,
+        "initial_nonunit": 1431,
+        "terminal_nonunit": 995,
+        "initial_nonunit_fraction": 0.279492187,
+        "terminal_nonunit_fraction": 0.194335938,
+        "strict_repairs": 218,
+        "strict_repairs_with_nonzero_flux": 116
+      }
+    },
+    "level8": {
+      "native_refinement_level": 8,
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": 96,
+      "main_panel": {
+        "stations": 11713,
+        "cohort_stations": 7971,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              1121,
+              5736,
+              1114
+            ],
+            "nonunit_fraction": 0.280391419,
+            "shannon_bits_per_load_read": 1.136373033
+          },
+          {
+            "counts_0_1_2": [
+              976,
+              6029,
+              966
+            ],
+            "nonunit_fraction": 0.24363317,
+            "shannon_bits_per_load_read": 1.044658601
+          },
+          {
+            "counts_0_1_2": [
+              838,
+              6288,
+              845
+            ],
+            "nonunit_fraction": 0.211140384,
+            "shannon_bits_per_load_read": 0.954794644
+          },
+          {
+            "counts_0_1_2": [
+              755,
+              6479,
+              737
+            ],
+            "nonunit_fraction": 0.187178522,
+            "shannon_bits_per_load_read": 0.882690561
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          293,
+          259,
+          191
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          155,
+          122,
+          87
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              1643,
+              8426,
+              1644
+            ],
+            "nonunit_fraction": 0.280628362,
+            "shannon_bits_per_load_read": 1.136933928
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              1160,
+              9401,
+              1152
+            ],
+            "nonunit_fraction": 0.197387518,
+            "shannon_bits_per_load_read": 0.914058073
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 5065,
+          "retained_single_charge_minus_one": 1666,
+          "retained_single_charge_zero": 1695,
+          "formed_half_charge_minus_one": 488,
+          "formed_half_charge_zero": 487
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 2208,
+          "all_initial_opposites_retired_through_other_repairs": 104
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 30890,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 11113,
+          "internal_centers_linking_terminal_vacant_and_double": 454,
+          "internal_two_hop_vacant_to_double_paths": 509
+        },
+        "selected_material_electric_sha256": "f41e23c3eb631b2ae33e7045e17c4e3d4d328bbbdc4a76872f75071f9fece866",
+        "bounded_evidence_by_native_order_sha256": "952077d1658772655d55f61bc2a845039c3a2064679ca8b3860f037f98dc4ad3"
+      },
+      "matched_radius12": {
+        "stations": 205,
+        "cohort_stations": 132,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              17,
+              93,
+              22
+            ],
+            "nonunit_fraction": 0.295454545,
+            "shannon_bits_per_load_read": 1.16760523
+          },
+          {
+            "counts_0_1_2": [
+              16,
+              98,
+              18
+            ],
+            "nonunit_fraction": 0.257575758,
+            "shannon_bits_per_load_read": 1.079998553
+          },
+          {
+            "counts_0_1_2": [
+              15,
+              100,
+              17
+            ],
+            "nonunit_fraction": 0.242424242,
+            "shannon_bits_per_load_read": 1.040789224
+          },
+          {
+            "counts_0_1_2": [
+              13,
+              103,
+              16
+            ],
+            "nonunit_fraction": 0.21969697,
+            "shannon_bits_per_load_read": 0.977611766
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          5,
+          2,
+          3
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          1,
+          0,
+          1
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              29,
+              144,
+              32
+            ],
+            "nonunit_fraction": 0.297560976,
+            "shannon_bits_per_load_read": 1.175330592
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              23,
+              156,
+              26
+            ],
+            "nonunit_fraction": 0.23902439,
+            "shannon_bits_per_load_read": 1.031791788
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 89,
+          "retained_single_charge_minus_one": 33,
+          "retained_single_charge_zero": 22,
+          "formed_half_charge_minus_one": 6,
+          "formed_half_charge_zero": 6
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 46,
+          "all_initial_opposites_retired_through_other_repairs": 3
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 533,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 180,
+          "internal_centers_linking_terminal_vacant_and_double": 8,
+          "internal_two_hop_vacant_to_double_paths": 10
+        },
+        "selected_material_electric_sha256": "5c55cbe2e52c812c0ee7be2814ae2b8e5e0add13a8cdf04635430c87a8820364",
+        "bounded_evidence_by_native_order_sha256": "96c21a0c623189b36086d5f9a3f9afc95beae5b8a61a46cd10557eb255612c1e"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 1310720,
+        "nonunit": 262493,
+        "nonunit_fraction": 0.200266266
+      },
+      "whole_sphere_inventory": {
+        "stations": 1310720,
+        "initial_nonunit": 374495,
+        "terminal_nonunit": 262493,
+        "initial_nonunit_fraction": 0.28571701,
+        "terminal_nonunit_fraction": 0.200266266,
+        "strict_repairs": 56001,
+        "strict_repairs_with_nonzero_flux": 28079
+      }
+    },
+    "level10": {
+      "native_refinement_level": 10,
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": 96,
+      "main_panel": {
+        "stations": 11713,
+        "cohort_stations": 7981,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              1171,
+              5662,
+              1148
+            ],
+            "nonunit_fraction": 0.290565092,
+            "shannon_bits_per_load_read": 1.159994569
+          },
+          {
+            "counts_0_1_2": [
+              1013,
+              5967,
+              1001
+            ],
+            "nonunit_fraction": 0.25234933,
+            "shannon_bits_per_load_read": 1.067323401
+          },
+          {
+            "counts_0_1_2": [
+              904,
+              6221,
+              856
+            ],
+            "nonunit_fraction": 0.220523744,
+            "shannon_bits_per_load_read": 0.981528101
+          },
+          {
+            "counts_0_1_2": [
+              792,
+              6438,
+              751
+            ],
+            "nonunit_fraction": 0.193334169,
+            "shannon_bits_per_load_read": 0.901630099
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          305,
+          254,
+          217
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          156,
+          122,
+          105
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              1703,
+              8353,
+              1657
+            ],
+            "nonunit_fraction": 0.286860753,
+            "shannon_bits_per_load_read": 1.151453442
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              1203,
+              9354,
+              1156
+            ],
+            "nonunit_fraction": 0.201400154,
+            "shannon_bits_per_load_read": 0.92606206
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 4999,
+          "retained_single_charge_minus_one": 1663,
+          "retained_single_charge_zero": 1691,
+          "formed_half_charge_minus_one": 501,
+          "formed_half_charge_zero": 500
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 2263,
+          "all_initial_opposites_retired_through_other_repairs": 96
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 30934,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 11142,
+          "internal_centers_linking_terminal_vacant_and_double": 442,
+          "internal_two_hop_vacant_to_double_paths": 496
+        },
+        "selected_material_electric_sha256": "ec3e2dbdec7d688cf7df4936614a75e15c12f96cb1701046dccb4f8d5cf3ad0f",
+        "bounded_evidence_by_native_order_sha256": "832bf6c4b8873633ce9eda7883e307276a90224aa0d9bee248f3882ca23084a3"
+      },
+      "matched_radius12": {
+        "stations": 205,
+        "cohort_stations": 138,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              14,
+              106,
+              18
+            ],
+            "nonunit_fraction": 0.231884058,
+            "shannon_bits_per_load_read": 1.01054484
+          },
+          {
+            "counts_0_1_2": [
+              14,
+              108,
+              16
+            ],
+            "nonunit_fraction": 0.217391304,
+            "shannon_bits_per_load_read": 0.972069246
+          },
+          {
+            "counts_0_1_2": [
+              13,
+              109,
+              16
+            ],
+            "nonunit_fraction": 0.210144928,
+            "shannon_bits_per_load_read": 0.950279473
+          },
+          {
+            "counts_0_1_2": [
+              11,
+              113,
+              14
+            ],
+            "nonunit_fraction": 0.18115942,
+            "shannon_bits_per_load_read": 0.861879968
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          2,
+          1,
+          4
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          0,
+          0,
+          0
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              22,
+              162,
+              21
+            ],
+            "nonunit_fraction": 0.209756098,
+            "shannon_bits_per_load_read": 0.950690529
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              17,
+              171,
+              17
+            ],
+            "nonunit_fraction": 0.165853659,
+            "shannon_bits_per_load_read": 0.813984896
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 97,
+          "retained_single_charge_minus_one": 35,
+          "retained_single_charge_zero": 30,
+          "formed_half_charge_minus_one": 4,
+          "formed_half_charge_zero": 5
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 33,
+          "all_initial_opposites_retired_through_other_repairs": 1
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 538,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 183,
+          "internal_centers_linking_terminal_vacant_and_double": 6,
+          "internal_two_hop_vacant_to_double_paths": 7
+        },
+        "selected_material_electric_sha256": "aa501c26d51aa26c5b2c70d617e9614918656e5c11a88dbf701db5768dc67641",
+        "bounded_evidence_by_native_order_sha256": "9effe1a9fbfc7a94f3053870daed7025f9e8056a9907be66be98f71c7edd2c15"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 20971520,
+        "nonunit": 4193255,
+        "nonunit_fraction": 0.19994998
+      },
+      "whole_sphere_inventory": {
+        "stations": 20971520,
+        "initial_nonunit": 5992957,
+        "terminal_nonunit": 4193255,
+        "initial_nonunit_fraction": 0.285766459,
+        "terminal_nonunit_fraction": 0.19994998,
+        "strict_repairs": 899851,
+        "strict_repairs_with_nonzero_flux": 450479
+      }
+    },
+    "level13": {
+      "native_refinement_level": 13,
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "seed": 2026120113,
+      "closure_certified": true,
+      "nominated_center_native_address": "0",
+      "main_panel_radius_in_hops": 96,
+      "main_panel": {
+        "stations": 11713,
+        "cohort_stations": 7974,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              1131,
+              5707,
+              1136
+            ],
+            "nonunit_fraction": 0.284298972,
+            "shannon_bits_per_load_read": 1.145540512
+          },
+          {
+            "counts_0_1_2": [
+              994,
+              5987,
+              993
+            ],
+            "nonunit_fraction": 0.249184851,
+            "shannon_bits_per_load_read": 1.059168391
+          },
+          {
+            "counts_0_1_2": [
+              863,
+              6250,
+              861
+            ],
+            "nonunit_fraction": 0.216202659,
+            "shannon_bits_per_load_read": 0.969375249
+          },
+          {
+            "counts_0_1_2": [
+              751,
+              6460,
+              763
+            ],
+            "nonunit_fraction": 0.189867068,
+            "shannon_bits_per_load_read": 0.891051757
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          280,
+          263,
+          210
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          152,
+          143,
+          103
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              1692,
+              8333,
+              1688
+            ],
+            "nonunit_fraction": 0.288568257,
+            "shannon_bits_per_load_read": 1.155432547
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              1181,
+              9353,
+              1179
+            ],
+            "nonunit_fraction": 0.201485529,
+            "shannon_bits_per_load_read": 0.926374646
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 5020,
+          "retained_single_charge_minus_one": 1737,
+          "retained_single_charge_zero": 1576,
+          "formed_half_charge_minus_one": 511,
+          "formed_half_charge_zero": 509
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 2249,
+          "all_initial_opposites_retired_through_other_repairs": 111
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 30889,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 11099,
+          "internal_centers_linking_terminal_vacant_and_double": 443,
+          "internal_two_hop_vacant_to_double_paths": 493
+        },
+        "selected_material_electric_sha256": "769d8d8f4ef870003fc7a75b5d5ad640635df1d4d66a15bbaa9b67d9e81df6bc",
+        "bounded_evidence_by_native_order_sha256": "6a7cd3b108a09723fc57dd1d74b88296d7d1e25ba8413531d521d86675fe0417"
+      },
+      "matched_radius12": {
+        "stations": 205,
+        "cohort_stations": 134,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              19,
+              95,
+              20
+            ],
+            "nonunit_fraction": 0.291044776,
+            "shannon_bits_per_load_read": 1.160973762
+          },
+          {
+            "counts_0_1_2": [
+              18,
+              97,
+              19
+            ],
+            "nonunit_fraction": 0.276119403,
+            "shannon_bits_per_load_read": 1.126083082
+          },
+          {
+            "counts_0_1_2": [
+              17,
+              99,
+              18
+            ],
+            "nonunit_fraction": 0.26119403,
+            "shannon_bits_per_load_read": 1.089583043
+          },
+          {
+            "counts_0_1_2": [
+              15,
+              104,
+              15
+            ],
+            "nonunit_fraction": 0.223880597,
+            "shannon_bits_per_load_read": 0.991070918
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          2,
+          2,
+          5
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          0,
+          2,
+          0
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              28,
+              147,
+              30
+            ],
+            "nonunit_fraction": 0.282926829,
+            "shannon_bits_per_load_read": 1.142092342
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              22,
+              158,
+              25
+            ],
+            "nonunit_fraction": 0.229268293,
+            "shannon_bits_per_load_read": 1.005327619
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 91,
+          "retained_single_charge_minus_one": 30,
+          "retained_single_charge_zero": 26,
+          "formed_half_charge_minus_one": 5,
+          "formed_half_charge_zero": 6
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 46,
+          "all_initial_opposites_retired_through_other_repairs": 1
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 534,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 177,
+          "internal_centers_linking_terminal_vacant_and_double": 11,
+          "internal_two_hop_vacant_to_double_paths": 12
+        },
+        "selected_material_electric_sha256": "0fb269011cfbba60120ec8279203196701cc4f62b922f287e6544040696573ef",
+        "bounded_evidence_by_native_order_sha256": "f47af63972ee5c8180642066bda13ffffeca6577868d473dd185179cdd612bec"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 1342177280,
+        "nonunit": 268517021,
+        "nonunit_fraction": 0.200060771
+      },
+      "whole_sphere_inventory": {
+        "stations": 1342177280,
+        "initial_nonunit": 383479781,
+        "terminal_nonunit": 268517021,
+        "initial_nonunit_fraction": 0.285714702,
+        "terminal_nonunit_fraction": 0.200060771,
+        "strict_repairs": 57481380,
+        "strict_repairs_with_nonzero_flux": 28743254
+      }
+    },
+    "level15-patch": {
+      "native_refinement_level": 15,
+      "manifest_sha256": "57cf393b54b819c891e53d6f06eaceea0b7e3d39dd1227ee5f955fde180a2c75",
+      "seed": 2026120113,
+      "closure_certified": false,
+      "nominated_center_native_address": "8021184097",
+      "main_panel_radius_in_hops": 12,
+      "main_panel": {
+        "stations": 235,
+        "cohort_stations": 148,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              19,
+              110,
+              19
+            ],
+            "nonunit_fraction": 0.256756757,
+            "shannon_bits_per_load_read": 1.078569487
+          },
+          {
+            "counts_0_1_2": [
+              14,
+              116,
+              18
+            ],
+            "nonunit_fraction": 0.216216216,
+            "shannon_bits_per_load_read": 0.966970836
+          },
+          {
+            "counts_0_1_2": [
+              13,
+              119,
+              16
+            ],
+            "nonunit_fraction": 0.195945946,
+            "shannon_bits_per_load_read": 0.908176135
+          },
+          {
+            "counts_0_1_2": [
+              11,
+              125,
+              12
+            ],
+            "nonunit_fraction": 0.155405405,
+            "shannon_bits_per_load_read": 0.778397059
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          6,
+          3,
+          6
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          3,
+          2,
+          3
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              28,
+              173,
+              34
+            ],
+            "nonunit_fraction": 0.263829787,
+            "shannon_bits_per_load_read": 1.094515424
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              16,
+              197,
+              22
+            ],
+            "nonunit_fraction": 0.161702128,
+            "shannon_bits_per_load_read": 0.797147993
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 104,
+          "retained_single_charge_minus_one": 34,
+          "retained_single_charge_zero": 35,
+          "formed_half_charge_minus_one": 12,
+          "formed_half_charge_zero": 12
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 37,
+          "all_initial_opposites_retired_through_other_repairs": 1
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 605,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 203,
+          "internal_centers_linking_terminal_vacant_and_double": 4,
+          "internal_two_hop_vacant_to_double_paths": 4
+        },
+        "selected_material_electric_sha256": "a9baae6c6814c12b346d7054fc5a98eaabc347ccdeb4601a684798f580c545dc",
+        "bounded_evidence_by_native_order_sha256": "1ed672a2ffd03a3e06b802e58beb5747b34a50bd2ba0a14e086b8049983691d8"
+      },
+      "matched_radius12": {
+        "stations": 235,
+        "cohort_stations": 148,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              19,
+              110,
+              19
+            ],
+            "nonunit_fraction": 0.256756757,
+            "shannon_bits_per_load_read": 1.078569487
+          },
+          {
+            "counts_0_1_2": [
+              14,
+              116,
+              18
+            ],
+            "nonunit_fraction": 0.216216216,
+            "shannon_bits_per_load_read": 0.966970836
+          },
+          {
+            "counts_0_1_2": [
+              13,
+              119,
+              16
+            ],
+            "nonunit_fraction": 0.195945946,
+            "shannon_bits_per_load_read": 0.908176135
+          },
+          {
+            "counts_0_1_2": [
+              11,
+              125,
+              12
+            ],
+            "nonunit_fraction": 0.155405405,
+            "shannon_bits_per_load_read": 0.778397059
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          6,
+          3,
+          6
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          3,
+          2,
+          3
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              28,
+              173,
+              34
+            ],
+            "nonunit_fraction": 0.263829787,
+            "shannon_bits_per_load_read": 1.094515424
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              16,
+              197,
+              22
+            ],
+            "nonunit_fraction": 0.161702128,
+            "shannon_bits_per_load_read": 0.797147993
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 104,
+          "retained_single_charge_minus_one": 34,
+          "retained_single_charge_zero": 35,
+          "formed_half_charge_minus_one": 12,
+          "formed_half_charge_zero": 12
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 37,
+          "all_initial_opposites_retired_through_other_repairs": 1
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 605,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 203,
+          "internal_centers_linking_terminal_vacant_and_double": 4,
+          "internal_two_hop_vacant_to_double_paths": 4
+        },
+        "selected_material_electric_sha256": "a9baae6c6814c12b346d7054fc5a98eaabc347ccdeb4601a684798f580c545dc",
+        "bounded_evidence_by_native_order_sha256": "1ed672a2ffd03a3e06b802e58beb5747b34a50bd2ba0a14e086b8049983691d8"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 901,
+        "nonunit": 173,
+        "nonunit_fraction": 0.192008879
+      }
+    },
+    "level202-r2582": {
+      "native_refinement_level": 202,
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "seed": 2026120202,
+      "closure_certified": false,
+      "nominated_center_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "main_panel_radius_in_hops": 96,
+      "main_panel": {
+        "stations": 13969,
+        "cohort_stations": 9388,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              1319,
+              6713,
+              1356
+            ],
+            "nonunit_fraction": 0.284938219,
+            "shannon_bits_per_load_read": 1.146991429
+          },
+          {
+            "counts_0_1_2": [
+              1161,
+              7040,
+              1187
+            ],
+            "nonunit_fraction": 0.250106519,
+            "shannon_bits_per_load_read": 1.061531306
+          },
+          {
+            "counts_0_1_2": [
+              1015,
+              7334,
+              1039
+            ],
+            "nonunit_fraction": 0.218789945,
+            "shannon_bits_per_load_read": 0.976720211
+          },
+          {
+            "counts_0_1_2": [
+              879,
+              7621,
+              888
+            ],
+            "nonunit_fraction": 0.188219003,
+            "shannon_bits_per_load_read": 0.88594633
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          327,
+          294,
+          287
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          151,
+          148,
+          156
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              1948,
+              10040,
+              1981
+            ],
+            "nonunit_fraction": 0.28126566,
+            "shannon_bits_per_load_read": 1.138420981
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              1347,
+              11240,
+              1382
+            ],
+            "nonunit_fraction": 0.195361157,
+            "shannon_bits_per_load_read": 0.907890799
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 6035,
+          "retained_single_charge_minus_one": 1987,
+          "retained_single_charge_zero": 2018,
+          "formed_half_charge_minus_one": 601,
+          "formed_half_charge_zero": 599
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 2588,
+          "all_initial_opposites_retired_through_other_repairs": 141
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 36727,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 13221,
+          "internal_centers_linking_terminal_vacant_and_double": 529,
+          "internal_two_hop_vacant_to_double_paths": 590
+        },
+        "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa",
+        "bounded_evidence_by_native_order_sha256": "45320e3f16834e71c38b74e1b05fecf8cead67eb058856e24ee8a12929114970"
+      },
+      "matched_radius12": {
+        "stations": 235,
+        "cohort_stations": 157,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              23,
+              105,
+              29
+            ],
+            "nonunit_fraction": 0.331210191,
+            "shannon_bits_per_load_read": 1.244180283
+          },
+          {
+            "counts_0_1_2": [
+              21,
+              110,
+              26
+            ],
+            "nonunit_fraction": 0.299363057,
+            "shannon_bits_per_load_read": 1.177425417
+          },
+          {
+            "counts_0_1_2": [
+              17,
+              118,
+              22
+            ],
+            "nonunit_fraction": 0.248407643,
+            "shannon_bits_per_load_read": 1.054198814
+          },
+          {
+            "counts_0_1_2": [
+              14,
+              125,
+              18
+            ],
+            "nonunit_fraction": 0.203821656,
+            "shannon_bits_per_load_read": 0.931024223
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          5,
+          8,
+          7
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          2,
+          4,
+          3
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              33,
+              164,
+              38
+            ],
+            "nonunit_fraction": 0.30212766,
+            "shannon_bits_per_load_read": 1.184922137
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              21,
+              190,
+              24
+            ],
+            "nonunit_fraction": 0.191489362,
+            "shannon_bits_per_load_read": 0.895451706
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 88,
+          "retained_single_charge_minus_one": 37,
+          "retained_single_charge_zero": 39,
+          "formed_half_charge_minus_one": 13,
+          "formed_half_charge_zero": 13
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 41,
+          "all_initial_opposites_retired_through_other_repairs": 4
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 619,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 204,
+          "internal_centers_linking_terminal_vacant_and_double": 5,
+          "internal_two_hop_vacant_to_double_paths": 5
+        },
+        "selected_material_electric_sha256": "19679ddeecae0534e38052d2973da62650bb755231f0a771f80b172154391c4a",
+        "bounded_evidence_by_native_order_sha256": "ef168c77ef221bbca876f7bcfd38a2164d4c13c80d729dae6ba28b649686395e"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 10003960,
+        "nonunit": 2001336,
+        "nonunit_fraction": 0.200054378
+      }
+    },
+    "level202-r3000": {
+      "native_refinement_level": 202,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "seed": 2026120202,
+      "closure_certified": false,
+      "nominated_center_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "main_panel_radius_in_hops": 96,
+      "main_panel": {
+        "stations": 13969,
+        "cohort_stations": 9388,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              1319,
+              6713,
+              1356
+            ],
+            "nonunit_fraction": 0.284938219,
+            "shannon_bits_per_load_read": 1.146991429
+          },
+          {
+            "counts_0_1_2": [
+              1161,
+              7040,
+              1187
+            ],
+            "nonunit_fraction": 0.250106519,
+            "shannon_bits_per_load_read": 1.061531306
+          },
+          {
+            "counts_0_1_2": [
+              1015,
+              7334,
+              1039
+            ],
+            "nonunit_fraction": 0.218789945,
+            "shannon_bits_per_load_read": 0.976720211
+          },
+          {
+            "counts_0_1_2": [
+              879,
+              7621,
+              888
+            ],
+            "nonunit_fraction": 0.188219003,
+            "shannon_bits_per_load_read": 0.88594633
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          327,
+          294,
+          287
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          151,
+          148,
+          156
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              1948,
+              10040,
+              1981
+            ],
+            "nonunit_fraction": 0.28126566,
+            "shannon_bits_per_load_read": 1.138420981
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              1347,
+              11240,
+              1382
+            ],
+            "nonunit_fraction": 0.195361157,
+            "shannon_bits_per_load_read": 0.907890799
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 6035,
+          "retained_single_charge_minus_one": 1987,
+          "retained_single_charge_zero": 2018,
+          "formed_half_charge_minus_one": 601,
+          "formed_half_charge_zero": 599
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 2588,
+          "all_initial_opposites_retired_through_other_repairs": 141
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 36727,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 13221,
+          "internal_centers_linking_terminal_vacant_and_double": 529,
+          "internal_two_hop_vacant_to_double_paths": 590
+        },
+        "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa",
+        "bounded_evidence_by_native_order_sha256": "f7c649fe3883da491b88052d48f863a5d7780be250be8460275a497e6ae8763c"
+      },
+      "matched_radius12": {
+        "stations": 235,
+        "cohort_stations": 157,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              23,
+              105,
+              29
+            ],
+            "nonunit_fraction": 0.331210191,
+            "shannon_bits_per_load_read": 1.244180283
+          },
+          {
+            "counts_0_1_2": [
+              21,
+              110,
+              26
+            ],
+            "nonunit_fraction": 0.299363057,
+            "shannon_bits_per_load_read": 1.177425417
+          },
+          {
+            "counts_0_1_2": [
+              17,
+              118,
+              22
+            ],
+            "nonunit_fraction": 0.248407643,
+            "shannon_bits_per_load_read": 1.054198814
+          },
+          {
+            "counts_0_1_2": [
+              14,
+              125,
+              18
+            ],
+            "nonunit_fraction": 0.203821656,
+            "shannon_bits_per_load_read": 0.931024223
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          5,
+          8,
+          7
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          2,
+          4,
+          3
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              33,
+              164,
+              38
+            ],
+            "nonunit_fraction": 0.30212766,
+            "shannon_bits_per_load_read": 1.184922137
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              21,
+              190,
+              24
+            ],
+            "nonunit_fraction": 0.191489362,
+            "shannon_bits_per_load_read": 0.895451706
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 88,
+          "retained_single_charge_minus_one": 37,
+          "retained_single_charge_zero": 39,
+          "formed_half_charge_minus_one": 13,
+          "formed_half_charge_zero": 13
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 41,
+          "all_initial_opposites_retired_through_other_repairs": 4
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 619,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 204,
+          "internal_centers_linking_terminal_vacant_and_double": 5,
+          "internal_two_hop_vacant_to_double_paths": 5
+        },
+        "selected_material_electric_sha256": "19679ddeecae0534e38052d2973da62650bb755231f0a771f80b172154391c4a",
+        "bounded_evidence_by_native_order_sha256": "be74413dbe3a4f7160f591fff1e96521369c9984555a5f91466b41ba21b2e65a"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 13504501,
+        "nonunit": 2701355,
+        "nonunit_fraction": 0.200033678
+      }
+    },
+    "level202-r7904": {
+      "native_refinement_level": 202,
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "seed": 2026120202,
+      "closure_certified": false,
+      "nominated_center_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "main_panel_radius_in_hops": 96,
+      "main_panel": {
+        "stations": 13969,
+        "cohort_stations": 9388,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              1319,
+              6713,
+              1356
+            ],
+            "nonunit_fraction": 0.284938219,
+            "shannon_bits_per_load_read": 1.146991429
+          },
+          {
+            "counts_0_1_2": [
+              1161,
+              7040,
+              1187
+            ],
+            "nonunit_fraction": 0.250106519,
+            "shannon_bits_per_load_read": 1.061531306
+          },
+          {
+            "counts_0_1_2": [
+              1015,
+              7334,
+              1039
+            ],
+            "nonunit_fraction": 0.218789945,
+            "shannon_bits_per_load_read": 0.976720211
+          },
+          {
+            "counts_0_1_2": [
+              879,
+              7621,
+              888
+            ],
+            "nonunit_fraction": 0.188219003,
+            "shannon_bits_per_load_read": 0.88594633
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          327,
+          294,
+          287
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          151,
+          148,
+          156
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              1948,
+              10040,
+              1981
+            ],
+            "nonunit_fraction": 0.28126566,
+            "shannon_bits_per_load_read": 1.138420981
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              1347,
+              11240,
+              1382
+            ],
+            "nonunit_fraction": 0.195361157,
+            "shannon_bits_per_load_read": 0.907890799
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 6035,
+          "retained_single_charge_minus_one": 1987,
+          "retained_single_charge_zero": 2018,
+          "formed_half_charge_minus_one": 601,
+          "formed_half_charge_zero": 599
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 2588,
+          "all_initial_opposites_retired_through_other_repairs": 141
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 36727,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 13221,
+          "internal_centers_linking_terminal_vacant_and_double": 529,
+          "internal_two_hop_vacant_to_double_paths": 590
+        },
+        "selected_material_electric_sha256": "16f248022ae812e33d102bb57a27537549d08b0f7c84e38a4730c71d8d3bdbaa",
+        "bounded_evidence_by_native_order_sha256": "ead9d66fd3a256487884de96b205e450703251275a3bae305fb3331d6ffb677a"
+      },
+      "matched_radius12": {
+        "stations": 235,
+        "cohort_stations": 157,
+        "before_contact_1_2_3_then_terminal": [
+          {
+            "counts_0_1_2": [
+              23,
+              105,
+              29
+            ],
+            "nonunit_fraction": 0.331210191,
+            "shannon_bits_per_load_read": 1.244180283
+          },
+          {
+            "counts_0_1_2": [
+              21,
+              110,
+              26
+            ],
+            "nonunit_fraction": 0.299363057,
+            "shannon_bits_per_load_read": 1.177425417
+          },
+          {
+            "counts_0_1_2": [
+              17,
+              118,
+              22
+            ],
+            "nonunit_fraction": 0.248407643,
+            "shannon_bits_per_load_read": 1.054198814
+          },
+          {
+            "counts_0_1_2": [
+              14,
+              125,
+              18
+            ],
+            "nonunit_fraction": 0.203821656,
+            "shannon_bits_per_load_read": 0.931024223
+          }
+        ],
+        "strict_endpoints_at_each_contact": [
+          5,
+          8,
+          7
+        ],
+        "nonzero_flux_endpoints_at_each_contact": [
+          2,
+          4,
+          3
+        ],
+        "all_stations": {
+          "initial": {
+            "counts_0_1_2": [
+              33,
+              164,
+              38
+            ],
+            "nonunit_fraction": 0.30212766,
+            "shannon_bits_per_load_read": 1.184922137
+          },
+          "terminal": {
+            "counts_0_1_2": [
+              21,
+              190,
+              24
+            ],
+            "nonunit_fraction": 0.191489362,
+            "shannon_bits_per_load_read": 0.895451706
+          }
+        },
+        "terminal_payload_counts": {
+          "retained_single_charge_one_third": 88,
+          "retained_single_charge_minus_one": 37,
+          "retained_single_charge_zero": 39,
+          "formed_half_charge_minus_one": 13,
+          "formed_half_charge_zero": 13
+        },
+        "terminal_extreme_explanation": {
+          "no_initial_opposite_on_enrolled_seam": 41,
+          "all_initial_opposites_retired_through_other_repairs": 4
+        },
+        "terminal_contrast": {
+          "enrolled_endpoints_compared": 619,
+          "direct_complementary_enrolled_endpoints": 0,
+          "internal_centers_with_at_least_two_enrolled_neighbors": 204,
+          "internal_centers_linking_terminal_vacant_and_double": 5,
+          "internal_two_hop_vacant_to_double_paths": 5
+        },
+        "selected_material_electric_sha256": "19679ddeecae0534e38052d2973da62650bb755231f0a771f80b172154391c4a",
+        "bounded_evidence_by_native_order_sha256": "f1badbbf824eae25db7acf26d43ca7f79db514b491c04b371dda3303b197ec6f"
+      },
+      "reporting_terminal_status_nonunit": {
+        "stations": 93721681,
+        "nonunit": 18752419,
+        "nonunit_fraction": 0.200086243
+      }
+    }
+  }
+}

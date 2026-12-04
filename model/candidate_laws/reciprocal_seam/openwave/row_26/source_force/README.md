@@ -22,7 +22,7 @@ $$B(g,s)=8(\mathrm{load}(g)-\mathrm{load}(s))^2 + (1-\mathbf{1}_{g=s})/2.$$
 
 The initially balanced real packet makes the measured initial slope of Y equal to the difference between the contact costs of the tag and its medium. An independent calculation applies the full native exchange to both branches with all oriented electric pointers retained. Contributions from the other eleven source bonds commute with the ring-only analyzer. Thus this **initial derivative** also holds with those bonds active. During the separate finite-time comparison the other source bonds are parked on matched replicas, and the ring and its one source contact evolve freely.
 
-| Observer measurement | Vacancy tag in singles | Single tag in vacancies |
+| Observer reading | Vacancy tag in singles | Single tag in vacancies |
 | --- | ---: | ---: |
 | Signed phase slope, ordinary guard | +17/2 | −17/2 |
 | Signed phase slope, held guard | −17/2 | +17/2 |

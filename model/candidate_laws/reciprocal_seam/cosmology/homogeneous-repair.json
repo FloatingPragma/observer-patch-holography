@@ -1,0 +1,271 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "material_receipt_sha256": "7791782ff891dd480e037c722e6f285991caff8f7615717b2ff39dc68a297e32",
+  "interpretation": "Finite formation depends on a verified active component, not on the total sphere. Initial load, facing offers and priority are separate measured or prepared inputs.",
+  "ideal_independent_model_only": {
+    "per_owner_union_bounds_active_path_reaches_n_hops": {
+      "4": 0.0017042026979231554,
+      "6": 0.00010746579737120304,
+      "8": 6.776715949753311e-06,
+      "10": 4.273348375670906e-07,
+      "12": 2.6947427744133102e-08
+    },
+    "lower_expected_formed_share_from_isolated_active_seams_triangle_free": 0.06292477737725753,
+    "upper_expected_formed_share_from_any_initial_candidate": 0.09467401314854175,
+    "level202_uniform_ensemble_control": {
+      "truncation_radius": 40,
+      "root_chart_collar_fraction_bound": 2.5203211875337624e-59,
+      "path_probability_bound": 4.236464316056316e-25,
+      "expected_formation_fraction_difference_from_infinite_honeycomb_bound": 4.236464316056316e-25,
+      "variance_of_full_sphere_formed_fraction_bound": 1.6945857264225263e-24
+    },
+    "scope": "Independent reference draws for type, offers and vertex priority. Not a statistical theorem about fixed keyed seeds."
+  },
+  "runs": {
+    "level1": {
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "nominal_native_radius": null,
+      "panel_stations": 80,
+      "candidate_closure_stations": 80,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 73,
+        "2": 2,
+        "3": 1
+      },
+      "panel_initial_empty_single_double": [
+        12,
+        56,
+        12
+      ],
+      "panel_formed": 6,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 2,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "b191b499c246e83091cb349bd84a41a1afa4898680105889a7b4e3e99f798388"
+    },
+    "level2": {
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "nominal_native_radius": null,
+      "panel_stations": 320,
+      "candidate_closure_stations": 320,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 274,
+        "2": 11,
+        "3": 5,
+        "4": 1,
+        "5": 1
+      },
+      "panel_initial_empty_single_double": [
+        49,
+        223,
+        48
+      ],
+      "panel_formed": 40,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 3,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "72daa861f81be7a6d44204a3d6bd53ec0e9d026292b8cef0a4b068a4e55d9a8e"
+    },
+    "level3": {
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "nominal_native_radius": null,
+      "panel_stations": 1280,
+      "candidate_closure_stations": 1280,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 1138,
+        "2": 42,
+        "3": 15,
+        "4": 2,
+        "5": 1
+      },
+      "panel_initial_empty_single_double": [
+        180,
+        919,
+        181
+      ],
+      "panel_formed": 122,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 4,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "58d2dd288579bc927d6706d577fc84124628360109dba06586db538d7f4b5490"
+    },
+    "level4": {
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "nominal_native_radius": null,
+      "panel_stations": 5120,
+      "candidate_closure_stations": 5120,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 4635,
+        "2": 156,
+        "3": 38,
+        "4": 11,
+        "5": 3
+      },
+      "panel_initial_empty_single_double": [
+        702,
+        3689,
+        729
+      ],
+      "panel_formed": 436,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 4,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "08efee7d479f3de038e9a0075d54defe5c91d564d3f19ad3b76d089147a99c06"
+    },
+    "level8": {
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "nominal_native_radius": 96,
+      "panel_stations": 11713,
+      "candidate_closure_stations": 11734,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 10634,
+        "2": 367,
+        "3": 78,
+        "4": 21,
+        "5": 6,
+        "6": 3
+      },
+      "panel_initial_empty_single_double": [
+        1643,
+        8426,
+        1644
+      ],
+      "panel_formed": 975,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 4,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "4484ff5f8a1676d9a58235e98b326419038f8ee35c690af9bdae41a6643e18fa"
+    },
+    "level10": {
+      "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+      "nominal_native_radius": 96,
+      "panel_stations": 11713,
+      "candidate_closure_stations": 11722,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 10616,
+        "2": 370,
+        "3": 81,
+        "4": 25,
+        "5": 3,
+        "8": 1
+      },
+      "panel_initial_empty_single_double": [
+        1703,
+        8353,
+        1657
+      ],
+      "panel_formed": 1001,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 5,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "f7b8a3dfbca043986b306c1dc37891c6104da6301c0929d630caea8dc0bf3550"
+    },
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "nominal_native_radius": 96,
+      "panel_stations": 11713,
+      "candidate_closure_stations": 11735,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 10582,
+        "2": 370,
+        "3": 83,
+        "4": 29,
+        "5": 7,
+        "6": 1,
+        "7": 1
+      },
+      "panel_initial_empty_single_double": [
+        1692,
+        8333,
+        1688
+      ],
+      "panel_formed": 1020,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 6,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "c0d73b83a2e669f6d9bae1b238a4188c2dd3bb2ad5397c5ab25d4a85972b5179"
+    },
+    "level15-patch": {
+      "manifest_sha256": "57cf393b54b819c891e53d6f06eaceea0b7e3d39dd1227ee5f955fde180a2c75",
+      "nominal_native_radius": 12,
+      "panel_stations": 235,
+      "candidate_closure_stations": 236,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 210,
+        "2": 10,
+        "3": 2
+      },
+      "panel_initial_empty_single_double": [
+        28,
+        173,
+        34
+      ],
+      "panel_formed": 24,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 2,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "4fe120f570b5673d89be9eec387d1605aaa0db0fb72d9d6805553ac62477ac23"
+    },
+    "level202-r2582": {
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "nominal_native_radius": 96,
+      "panel_stations": 13969,
+      "candidate_closure_stations": 13991,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 12628,
+        "2": 437,
+        "3": 103,
+        "4": 29,
+        "5": 8,
+        "6": 4
+      },
+      "panel_initial_empty_single_double": [
+        1948,
+        10040,
+        1981
+      ],
+      "panel_formed": 1200,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 5,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "a6da69cfc81a0f545439711d9f08a11d760dbf365f8a72d7f33267a54fdf657b"
+    },
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "nominal_native_radius": 96,
+      "panel_stations": 13969,
+      "candidate_closure_stations": 13991,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 12628,
+        "2": 437,
+        "3": 103,
+        "4": 29,
+        "5": 8,
+        "6": 4
+      },
+      "panel_initial_empty_single_double": [
+        1948,
+        10040,
+        1981
+      ],
+      "panel_formed": 1200,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 5,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "f2c019cfd339875a9751851647d461305f600b8c3d7570fe2d968b9249d997e8"
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "nominal_native_radius": 96,
+      "panel_stations": 13969,
+      "candidate_closure_stations": 13991,
+      "component_counts_by_size_including_inactive_singletons": {
+        "1": 12628,
+        "2": 437,
+        "3": 103,
+        "4": 29,
+        "5": 8,
+        "6": 4
+      },
+      "panel_initial_empty_single_double": [
+        1948,
+        10040,
+        1981
+      ],
+      "panel_formed": 1200,
+      "largest_candidate_component_graph_distance_from_a_panel_station": 5,
+      "strict_partner_replay_verified_for_entire_candidate_closure": true,
+      "sample_material_electric_and_recursion_sha256": "1a9b20da86fd4b976483823775eaae2a7fe0cde29216753a52c5f193c4d3dcae"
+    }
+  }
+}

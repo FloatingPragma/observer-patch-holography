@@ -1,5 +1,7 @@
 # The level-202 screen and the galaxy clocks
 
+The [Level 202 ΛCDM comparison](BAO_LCDM.md) uses published DESI distance ratios, their covariance and the improved high-redshift forest block. It includes a present-day structure-growth comparison and records which matter and calibration inputs are shared.
+
 Our Universe runs on the level-202 sphere of premise A1. Each of its $20\cdot4^{202}$ cells carries the calibrated area $P_\star\ell_P^2$ with $P_\star=1.6309682414$, so the screen has the area $A_{202}=20\cdot4^{202}P_\star\ell_P^2$, or $3.52057\times10^{53}$ m². Identifying that area with one round de Sitter horizon gives the radius $R=\sqrt{A_{202}/4\pi}$, the cosmological constant $\Lambda=3/R^2=12\pi/A_{202}$ with $\Lambda\ell_P^2=2.79729\times10^{-122}$, and the vacuum rate $H_\Lambda=c/R$ of 55.2674 km/s/Mpc. Levels 201 and 203 give 110.535 and 27.634 km/s/Mpc. The cell-area calibration and the horizon identification are premises of these values. [Screen values](discrete_spherical_refinement.py)
 
 ## Galaxy clocks
