@@ -1,0 +1,327 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "complete_spheres": [
+    {
+      "run": "level1",
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "archive": "level1-seed2026120113.npz",
+      "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+      "primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+      "seed": 2026120113,
+      "owners": 80,
+      "mutual_contacts": 105,
+      "extreme_stocks": 24,
+      "log2_sign_completions": 15,
+      "births": 3,
+      "components_by_birth_count": {
+        "1": 3
+      },
+      "independent_pairs": 3,
+      "forced_equal_pairs": 0,
+      "forced_opposite_pairs": 0
+    },
+    {
+      "run": "level2",
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "archive": "level2-seed2026120113.npz",
+      "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+      "primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+      "seed": 2026120113,
+      "owners": 320,
+      "mutual_contacts": 411,
+      "extreme_stocks": 97,
+      "log2_sign_completions": 59,
+      "births": 20,
+      "components_by_birth_count": {
+        "1": 16,
+        "2": 2
+      },
+      "independent_pairs": 188,
+      "forced_equal_pairs": 0,
+      "forced_opposite_pairs": 2
+    },
+    {
+      "run": "level3",
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "archive": "level3-seed2026120113.npz",
+      "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+      "primary_rows_sha256": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01",
+      "seed": 2026120113,
+      "owners": 1280,
+      "mutual_contacts": 1671,
+      "extreme_stocks": 361,
+      "log2_sign_completions": 249,
+      "births": 61,
+      "components_by_birth_count": {
+        "1": 61
+      },
+      "independent_pairs": 1830,
+      "forced_equal_pairs": 0,
+      "forced_opposite_pairs": 0
+    },
+    {
+      "run": "level4",
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "archive": "level4-seed2026120113.npz",
+      "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+      "primary_rows_sha256": "8ab09f68a93efa33976d20e604bccc14947415e349408b4b4fc37ed8512d84c2",
+      "seed": 2026120113,
+      "owners": 5120,
+      "mutual_contacts": 6789,
+      "extreme_stocks": 1431,
+      "log2_sign_completions": 1020,
+      "births": 218,
+      "components_by_birth_count": {
+        "1": 214,
+        "2": 2
+      },
+      "independent_pairs": 23651,
+      "forced_equal_pairs": 1,
+      "forced_opposite_pairs": 1
+    }
+  ],
+  "level202": {
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "camera_url": "https://ldc.floatingpragma.ai/LSS/data/player-electric/face.json",
+    "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+    "primary_rows_sha256": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+    "key_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+    "camera_owners": 10210,
+    "two_ended_births": 428,
+    "closed_birth_census": {
+      "births": 428,
+      "components_by_birth_count": {
+        "1": 404,
+        "2": 12
+      },
+      "independent_pairs": 91366,
+      "forced_equal_pairs": 8,
+      "forced_opposite_pairs": 4
+    },
+    "arms": {
+      "original": {
+        "oriented_births": [
+          [
+            1597173462,
+            1597173463
+          ],
+          [
+            1597173417,
+            1597173422
+          ]
+        ],
+        "components": [
+          [
+            1597173417,
+            1597173422
+          ],
+          [
+            1597173462,
+            1597173463
+          ]
+        ],
+        "guard_constraints": [
+          [
+            1597173417,
+            1597173422,
+            1
+          ],
+          [
+            1597173462,
+            1597173463,
+            1
+          ]
+        ],
+        "conditional_relative_weights_00_01_10_11": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "forward_replay_input_assignments": 16,
+        "forward_replay_accepted_counts_00_01_10_11": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "archived_left_endpoint_bits": [
+          0,
+          0
+        ]
+      },
+      "cofacial": {
+        "oriented_births": [
+          [
+            1597173373,
+            1597173375
+          ],
+          [
+            1597173374,
+            1597173369
+          ]
+        ],
+        "components": [
+          [
+            1597173369,
+            1597173374
+          ],
+          [
+            1597173372,
+            1597173373,
+            1597173375
+          ]
+        ],
+        "guard_constraints": [
+          [
+            1597173369,
+            1597173374,
+            1
+          ],
+          [
+            1597173372,
+            1597173375,
+            0
+          ],
+          [
+            1597173373,
+            1597173375,
+            1
+          ]
+        ],
+        "conditional_relative_weights_00_01_10_11": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "forward_replay_input_assignments": 32,
+        "forward_replay_accepted_counts_00_01_10_11": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "archived_left_endpoint_bits": [
+          0,
+          1
+        ]
+      },
+      "forced_opposite": {
+        "oriented_births": [
+          [
+            1597150737,
+            1597150914
+          ],
+          [
+            1597150742,
+            1597150748
+          ]
+        ],
+        "components": [
+          [
+            1597150737,
+            1597150742,
+            1597150748,
+            1597150914
+          ]
+        ],
+        "guard_constraints": [
+          [
+            1597150737,
+            1597150748,
+            0
+          ],
+          [
+            1597150737,
+            1597150914,
+            1
+          ],
+          [
+            1597150742,
+            1597150748,
+            1
+          ]
+        ],
+        "conditional_relative_weights_00_01_10_11": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "forward_replay_input_assignments": 16,
+        "forward_replay_accepted_counts_00_01_10_11": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "archived_left_endpoint_bits": [
+          0,
+          1
+        ]
+      },
+      "forced_equal": {
+        "oriented_births": [
+          [
+            1597158625,
+            1597158627
+          ],
+          [
+            1597158630,
+            1597158631
+          ]
+        ],
+        "components": [
+          [
+            1597158625,
+            1597158627,
+            1597158630,
+            1597158631,
+            1597158636
+          ]
+        ],
+        "guard_constraints": [
+          [
+            1597158625,
+            1597158627,
+            1
+          ],
+          [
+            1597158625,
+            1597158636,
+            0
+          ],
+          [
+            1597158630,
+            1597158631,
+            1
+          ],
+          [
+            1597158630,
+            1597158636,
+            0
+          ]
+        ],
+        "conditional_relative_weights_00_01_10_11": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "forward_replay_input_assignments": 32,
+        "forward_replay_accepted_counts_00_01_10_11": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "archived_left_endpoint_bits": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

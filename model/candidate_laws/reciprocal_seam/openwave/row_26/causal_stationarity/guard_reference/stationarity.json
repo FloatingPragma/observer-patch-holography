@@ -1,0 +1,466 @@
+{
+  "near_archived_aperture": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "camera_receipt_sha256": "ab418c4ac4fa7b761aaa24328a9a4189ba0aec827b68eac4fe50ae3a1d7fbed9",
+    "owners_in_opening_word_order": [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365,
+      1597173370
+    ],
+    "births": [
+      [
+        1597173349,
+        1597173351
+      ],
+      [
+        1597173354,
+        1597173365
+      ]
+    ],
+    "observer0_opening_loads": [
+      2,
+      0,
+      2,
+      1,
+      0,
+      2
+    ],
+    "accepted_openings": [
+      {
+        "opening": "020020",
+        "birth_word": "00",
+        "preparation_weight": 1
+      },
+      {
+        "opening": "020021",
+        "birth_word": "00",
+        "preparation_weight": 5
+      },
+      {
+        "opening": "020120",
+        "birth_word": "00",
+        "preparation_weight": 5
+      },
+      {
+        "opening": "020121",
+        "birth_word": "00",
+        "preparation_weight": 25
+      },
+      {
+        "opening": "022100",
+        "birth_word": "01",
+        "preparation_weight": 5
+      },
+      {
+        "opening": "022101",
+        "birth_word": "01",
+        "preparation_weight": 25
+      },
+      {
+        "opening": "200121",
+        "birth_word": "10",
+        "preparation_weight": 25
+      },
+      {
+        "opening": "200122",
+        "birth_word": "10",
+        "preparation_weight": 5
+      },
+      {
+        "opening": "202101",
+        "birth_word": "11",
+        "preparation_weight": 25
+      },
+      {
+        "opening": "202102",
+        "birth_word": "11",
+        "preparation_weight": 5
+      },
+      {
+        "opening": "202201",
+        "birth_word": "11",
+        "preparation_weight": 5
+      },
+      {
+        "opening": "202202",
+        "birth_word": "11",
+        "preparation_weight": 1
+      }
+    ],
+    "distinct_words_by_sign": [
+      4,
+      2,
+      2,
+      4
+    ],
+    "native_weights_by_sign": [
+      36,
+      30,
+      30,
+      36
+    ],
+    "all_distinct_openings": 729,
+    "all_equally_weighted_slots": 117649,
+    "native_agreement_share": "6/11",
+    "derivative_nats_per_unit_increase_of_agreement_as_log_prime_coefficients": {
+      "signed_birth_word": {
+        "2": "-1",
+        "3": "-1",
+        "5": "1"
+      },
+      "uniform_visible_words_within_sign": {
+        "3": "-1",
+        "5": "1"
+      },
+      "native_visible_words_within_sign": {
+        "5": "1/6"
+      },
+      "equiprobable_seven_slot_refinement": {}
+    }
+  },
+  "ordered_path_predictions": [
+    {
+      "intermediate_owners": 0,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "prior_denominator": 2401,
+      "conditional_same_sign": "1",
+      "conditional_signed_current_covariance_in_e_squared": "1/4"
+    },
+    {
+      "intermediate_owners": 1,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        6,
+        5,
+        5,
+        6
+      ],
+      "prior_denominator": 16807,
+      "conditional_same_sign": "6/11",
+      "conditional_signed_current_covariance_in_e_squared": "1/44"
+    },
+    {
+      "intermediate_owners": 2,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        36,
+        35,
+        35,
+        36
+      ],
+      "prior_denominator": 117649,
+      "conditional_same_sign": "36/71",
+      "conditional_signed_current_covariance_in_e_squared": "1/284"
+    },
+    {
+      "intermediate_owners": 3,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        241,
+        240,
+        240,
+        241
+      ],
+      "prior_denominator": 823543,
+      "conditional_same_sign": "241/481",
+      "conditional_signed_current_covariance_in_e_squared": "1/1924"
+    },
+    {
+      "intermediate_owners": 4,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        1621,
+        1620,
+        1620,
+        1621
+      ],
+      "prior_denominator": 5764801,
+      "conditional_same_sign": "1621/3241",
+      "conditional_signed_current_covariance_in_e_squared": "1/12964"
+    },
+    {
+      "intermediate_owners": 5,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        10926,
+        10925,
+        10925,
+        10926
+      ],
+      "prior_denominator": 40353607,
+      "conditional_same_sign": "10926/21851",
+      "conditional_signed_current_covariance_in_e_squared": "1/87404"
+    },
+    {
+      "intermediate_owners": 6,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        73656,
+        73655,
+        73655,
+        73656
+      ],
+      "prior_denominator": 282475249,
+      "conditional_same_sign": "73656/147311",
+      "conditional_signed_current_covariance_in_e_squared": "1/589244"
+    },
+    {
+      "intermediate_owners": 7,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        496561,
+        496560,
+        496560,
+        496561
+      ],
+      "prior_denominator": 1977326743,
+      "conditional_same_sign": "496561/993121",
+      "conditional_signed_current_covariance_in_e_squared": "1/3972484"
+    },
+    {
+      "intermediate_owners": 8,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        3347641,
+        3347640,
+        3347640,
+        3347641
+      ],
+      "prior_denominator": 13841287201,
+      "conditional_same_sign": "3347641/6695281",
+      "conditional_signed_current_covariance_in_e_squared": "1/26781124"
+    },
+    {
+      "intermediate_owners": 9,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        22568646,
+        22568645,
+        22568645,
+        22568646
+      ],
+      "prior_denominator": 96889010407,
+      "conditional_same_sign": "22568646/45137291",
+      "conditional_signed_current_covariance_in_e_squared": "1/180549164"
+    },
+    {
+      "intermediate_owners": 10,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        152150076,
+        152150075,
+        152150075,
+        152150076
+      ],
+      "prior_denominator": 678223072849,
+      "conditional_same_sign": "152150076/304300151",
+      "conditional_signed_current_covariance_in_e_squared": "1/1217200604"
+    },
+    {
+      "intermediate_owners": 11,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        1025743681,
+        1025743680,
+        1025743680,
+        1025743681
+      ],
+      "prior_denominator": 4747561509943,
+      "conditional_same_sign": "1025743681/2051487361",
+      "conditional_signed_current_covariance_in_e_squared": "1/8205949444"
+    },
+    {
+      "intermediate_owners": 12,
+      "internal_guards": "quiet",
+      "weights_00_01_10_11": [
+        6915212461,
+        6915212460,
+        6915212460,
+        6915212461
+      ],
+      "prior_denominator": 33232930569601,
+      "conditional_same_sign": "6915212461/13830424921",
+      "conditional_signed_current_covariance_in_e_squared": "1/55321699684"
+    },
+    {
+      "intermediate_owners": 0,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "prior_denominator": 2401,
+      "conditional_same_sign": "1",
+      "conditional_signed_current_covariance_in_e_squared": "1/4"
+    },
+    {
+      "intermediate_owners": 1,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        6,
+        5,
+        5,
+        6
+      ],
+      "prior_denominator": 16807,
+      "conditional_same_sign": "6/11",
+      "conditional_signed_current_covariance_in_e_squared": "1/44"
+    },
+    {
+      "intermediate_owners": 2,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        37,
+        36,
+        36,
+        37
+      ],
+      "prior_denominator": 117649,
+      "conditional_same_sign": "37/73",
+      "conditional_signed_current_covariance_in_e_squared": "1/292"
+    },
+    {
+      "intermediate_owners": 3,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        258,
+        257,
+        257,
+        258
+      ],
+      "prior_denominator": 823543,
+      "conditional_same_sign": "258/515",
+      "conditional_signed_current_covariance_in_e_squared": "1/2060"
+    },
+    {
+      "intermediate_owners": 4,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        1801,
+        1800,
+        1800,
+        1801
+      ],
+      "prior_denominator": 5764801,
+      "conditional_same_sign": "1801/3601",
+      "conditional_signed_current_covariance_in_e_squared": "1/14404"
+    },
+    {
+      "intermediate_owners": 5,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        12606,
+        12605,
+        12605,
+        12606
+      ],
+      "prior_denominator": 40353607,
+      "conditional_same_sign": "12606/25211",
+      "conditional_signed_current_covariance_in_e_squared": "1/100844"
+    },
+    {
+      "intermediate_owners": 6,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        88237,
+        88236,
+        88236,
+        88237
+      ],
+      "prior_denominator": 282475249,
+      "conditional_same_sign": "88237/176473",
+      "conditional_signed_current_covariance_in_e_squared": "1/705892"
+    },
+    {
+      "intermediate_owners": 7,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        617658,
+        617657,
+        617657,
+        617658
+      ],
+      "prior_denominator": 1977326743,
+      "conditional_same_sign": "617658/1235315",
+      "conditional_signed_current_covariance_in_e_squared": "1/4941260"
+    },
+    {
+      "intermediate_owners": 8,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        4323601,
+        4323600,
+        4323600,
+        4323601
+      ],
+      "prior_denominator": 13841287201,
+      "conditional_same_sign": "4323601/8647201",
+      "conditional_signed_current_covariance_in_e_squared": "1/34588804"
+    },
+    {
+      "intermediate_owners": 9,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        30265206,
+        30265205,
+        30265205,
+        30265206
+      ],
+      "prior_denominator": 96889010407,
+      "conditional_same_sign": "30265206/60530411",
+      "conditional_signed_current_covariance_in_e_squared": "1/242121644"
+    },
+    {
+      "intermediate_owners": 10,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        211856437,
+        211856436,
+        211856436,
+        211856437
+      ],
+      "prior_denominator": 678223072849,
+      "conditional_same_sign": "211856437/423712873",
+      "conditional_signed_current_covariance_in_e_squared": "1/1694851492"
+    },
+    {
+      "intermediate_owners": 11,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        1482995058,
+        1482995057,
+        1482995057,
+        1482995058
+      ],
+      "prior_denominator": 4747561509943,
+      "conditional_same_sign": "1482995058/2965990115",
+      "conditional_signed_current_covariance_in_e_squared": "1/11863960460"
+    },
+    {
+      "intermediate_owners": 12,
+      "internal_guards": "unread",
+      "weights_00_01_10_11": [
+        10380965401,
+        10380965400,
+        10380965400,
+        10380965401
+      ],
+      "prior_denominator": 33232930569601,
+      "conditional_same_sign": "10380965401/20761930801",
+      "conditional_signed_current_covariance_in_e_squared": "1/83047723204"
+    }
+  ]
+}

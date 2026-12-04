@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4571,
+  "surface_count": 4579,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -16281,6 +16281,41 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/CAMERA.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/CURRENT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/MASK.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/NATIVE_TEST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/SIX_FACE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference/STATIONARITY.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/collider_ranging/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -16332,6 +16367,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/held_ruler/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_field_source/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
