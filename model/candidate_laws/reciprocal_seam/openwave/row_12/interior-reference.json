@@ -1,0 +1,587 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_input_sha256": {
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+    "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "ports.u8": "875401eb7e66e01c1860f7ddba03a4fee3e9e6e16572db42f4bab590355d3afd",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+    "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270"
+  },
+  "neutral_reference_cut_sha256": "7b4ca23d0f8b8244ce49d021c0a852a86fe9aa9bb59cd341fc93be45186815bd",
+  "source_gateways": [
+    {
+      "owner": 48006004,
+      "peer": 48006002,
+      "mouth": 10,
+      "arrival_mouth": 8,
+      "slot": 0,
+      "back": 1,
+      "primary_word": 5,
+      "facing_primary_word": 5,
+      "enrolled": true,
+      "signed_booked_chart_if_measured": 31
+    },
+    {
+      "owner": 48006002,
+      "peer": 48006007,
+      "mouth": 2,
+      "arrival_mouth": 1,
+      "slot": 0,
+      "back": 2,
+      "primary_word": 5,
+      "facing_primary_word": 5,
+      "enrolled": true,
+      "signed_booked_chart_if_measured": null
+    },
+    {
+      "owner": 48006007,
+      "peer": 48005995,
+      "mouth": 10,
+      "arrival_mouth": 8,
+      "slot": 0,
+      "back": 2,
+      "primary_word": 1,
+      "facing_primary_word": 4,
+      "enrolled": true,
+      "signed_booked_chart_if_measured": null
+    },
+    {
+      "owner": 48005995,
+      "peer": 48005996,
+      "mouth": 2,
+      "arrival_mouth": 1,
+      "slot": 1,
+      "back": 1,
+      "primary_word": 4,
+      "facing_primary_word": 1,
+      "enrolled": true,
+      "signed_booked_chart_if_measured": null
+    }
+  ],
+  "physical_ports": [
+    [
+      48006004,
+      10
+    ],
+    [
+      48006002,
+      8
+    ],
+    [
+      48006002,
+      3
+    ],
+    [
+      48006002,
+      2
+    ],
+    [
+      48006007,
+      1
+    ],
+    [
+      48006007,
+      0
+    ],
+    [
+      48006007,
+      10
+    ],
+    [
+      48005995,
+      8
+    ],
+    [
+      48005995,
+      3
+    ],
+    [
+      48005995,
+      2
+    ],
+    [
+      48005996,
+      1
+    ]
+  ],
+  "interior_pulse_address": [
+    48006007,
+    1
+  ],
+  "endpoint_cuts": [
+    {
+      "owners": [
+        48006004
+      ],
+      "absorbed_missing_pointer_neighbours": [],
+      "crossings": [
+        {
+          "inner": 48006004,
+          "outer": 48006002,
+          "inner_slot": 0,
+          "outer_slot": 1,
+          "archived_primary_thirds": [
+            0,
+            0
+          ],
+          "replica_before_and_parked_thirds": [
+            0,
+            0
+          ],
+          "replica_after_thirds": [
+            -1,
+            1
+          ],
+          "replica_inverse_thirds": [
+            0,
+            0
+          ],
+          "change_thirds": [
+            -1,
+            1
+          ]
+        },
+        {
+          "inner": 48006004,
+          "outer": 48006003,
+          "inner_slot": 1,
+          "outer_slot": 1,
+          "archived_primary_thirds": [
+            0,
+            0
+          ],
+          "replica_before_and_parked_thirds": [
+            0,
+            0
+          ],
+          "replica_after_thirds": [
+            0,
+            0
+          ],
+          "replica_inverse_thirds": [
+            0,
+            0
+          ],
+          "change_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "inner": 48006004,
+          "outer": 48006001,
+          "inner_slot": 2,
+          "outer_slot": 1,
+          "archived_primary_thirds": [
+            0,
+            0
+          ],
+          "replica_before_and_parked_thirds": [
+            0,
+            0
+          ],
+          "replica_after_thirds": [
+            0,
+            0
+          ],
+          "replica_inverse_thirds": [
+            0,
+            0
+          ],
+          "change_thirds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "change_thirds": -1,
+      "parked_change_thirds": 0,
+      "inverse_change_thirds": 0
+    },
+    {
+      "owners": [
+        48005996
+      ],
+      "absorbed_missing_pointer_neighbours": [],
+      "crossings": [
+        {
+          "inner": 48005996,
+          "outer": 48005994,
+          "inner_slot": 0,
+          "outer_slot": 1,
+          "archived_primary_thirds": [
+            0,
+            0
+          ],
+          "replica_before_and_parked_thirds": [
+            0,
+            0
+          ],
+          "replica_after_thirds": [
+            0,
+            0
+          ],
+          "replica_inverse_thirds": [
+            0,
+            0
+          ],
+          "change_thirds": [
+            0,
+            0
+          ]
+        },
+        {
+          "inner": 48005996,
+          "outer": 48005995,
+          "inner_slot": 1,
+          "outer_slot": 1,
+          "archived_primary_thirds": [
+            0,
+            0
+          ],
+          "replica_before_and_parked_thirds": [
+            0,
+            0
+          ],
+          "replica_after_thirds": [
+            1,
+            -1
+          ],
+          "replica_inverse_thirds": [
+            0,
+            0
+          ],
+          "change_thirds": [
+            1,
+            -1
+          ]
+        },
+        {
+          "inner": 48005996,
+          "outer": 48005993,
+          "inner_slot": 2,
+          "outer_slot": 1,
+          "archived_primary_thirds": [
+            -3,
+            3
+          ],
+          "replica_before_and_parked_thirds": [
+            -3,
+            3
+          ],
+          "replica_after_thirds": [
+            -3,
+            3
+          ],
+          "replica_inverse_thirds": [
+            -3,
+            3
+          ],
+          "change_thirds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "change_thirds": 1,
+      "parked_change_thirds": 0,
+      "inverse_change_thirds": 0
+    }
+  ],
+  "comparison_chart_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "colour_and_winding": {
+    "shots_each_basis": 32768,
+    "seed": 2026120412,
+    "simultaneous_99_equal_probability_radius": 0.011249762394478422,
+    "settings": {
+      "idle": {
+        "equal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nine_colour_counts_each_basis": [
+          [
+            10932,
+            0,
+            0,
+            0,
+            10982,
+            0,
+            0,
+            0,
+            10854
+          ],
+          [
+            10851,
+            0,
+            0,
+            0,
+            10911,
+            0,
+            0,
+            0,
+            11006
+          ],
+          [
+            11029,
+            0,
+            0,
+            0,
+            10726,
+            0,
+            0,
+            0,
+            11013
+          ],
+          [
+            10740,
+            0,
+            0,
+            0,
+            11033,
+            0,
+            0,
+            0,
+            10995
+          ]
+        ],
+        "inferred_reference_return": 1.0
+      },
+      "interior_pulse": {
+        "equal_probabilities": [
+          0.2,
+          0.576539375778,
+          0.334326248661,
+          0.222467708895
+        ],
+        "nine_colour_counts_each_basis": [
+          [
+            796,
+            2141,
+            7923,
+            2211,
+            5677,
+            2994,
+            7988,
+            3038,
+            0
+          ],
+          [
+            4287,
+            88,
+            6605,
+            85,
+            10344,
+            371,
+            6544,
+            364,
+            4080
+          ],
+          [
+            1042,
+            7474,
+            2595,
+            7289,
+            2546,
+            1032,
+            2599,
+            993,
+            7198
+          ],
+          [
+            4903,
+            2025,
+            3974,
+            2044,
+            2177,
+            6922,
+            3911,
+            6672,
+            140
+          ]
+        ],
+        "inferred_reference_return": 0.111111111111
+      },
+      "matched_inverse_at_receiver": {
+        "equal_probabilities": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nine_colour_counts_each_basis": [
+          [
+            10744,
+            0,
+            0,
+            0,
+            11055,
+            0,
+            0,
+            0,
+            10969
+          ],
+          [
+            10742,
+            0,
+            0,
+            0,
+            10981,
+            0,
+            0,
+            0,
+            11045
+          ],
+          [
+            11049,
+            0,
+            0,
+            0,
+            10836,
+            0,
+            0,
+            0,
+            10883
+          ],
+          [
+            10931,
+            0,
+            0,
+            0,
+            10930,
+            0,
+            0,
+            0,
+            10907
+          ]
+        ],
+        "inferred_reference_return": 1.0
+      },
+      "unread_colour_copy_then_matched_inverse": {
+        "equal_probabilities": [
+          1.0,
+          0.333333333333,
+          0.333333333333,
+          0.333333333333
+        ],
+        "nine_colour_counts_each_basis": [
+          [
+            10946,
+            0,
+            0,
+            0,
+            10881,
+            0,
+            0,
+            0,
+            10941
+          ],
+          [
+            3558,
+            3625,
+            3638,
+            3563,
+            3691,
+            3722,
+            3673,
+            3560,
+            3738
+          ],
+          [
+            3549,
+            3735,
+            3648,
+            3680,
+            3587,
+            3707,
+            3595,
+            3657,
+            3610
+          ],
+          [
+            3549,
+            3622,
+            3658,
+            3655,
+            3608,
+            3637,
+            3731,
+            3643,
+            3665
+          ]
+        ],
+        "inferred_reference_return": 0.333333333333
+      },
+      "uncorrelated_replacement_then_matched_inverse": {
+        "equal_probabilities": [
+          0.333333333333,
+          0.333333333333,
+          0.333333333333,
+          0.333333333333
+        ],
+        "nine_colour_counts_each_basis": [
+          [
+            3702,
+            3657,
+            3677,
+            3679,
+            3668,
+            3543,
+            3545,
+            3639,
+            3658
+          ],
+          [
+            3623,
+            3653,
+            3713,
+            3565,
+            3703,
+            3626,
+            3639,
+            3622,
+            3624
+          ],
+          [
+            3658,
+            3856,
+            3623,
+            3538,
+            3618,
+            3715,
+            3572,
+            3620,
+            3568
+          ],
+          [
+            3753,
+            3647,
+            3678,
+            3526,
+            3580,
+            3675,
+            3620,
+            3631,
+            3658
+          ]
+        ],
+        "inferred_reference_return": 0.111111111111
+      }
+    }
+  },
+  "coherent_three_colour_chamber": {
+    "material_columns": 7140,
+    "directed_vacancy_hops": 103224,
+    "electric_seams": 92,
+    "witness_order": 12,
+    "witness_coefficient": -924,
+    "even_labelled_paths": 570,
+    "odd_labelled_paths": 1494
+  }
+}
