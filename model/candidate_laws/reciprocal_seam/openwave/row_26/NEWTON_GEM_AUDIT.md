@@ -1,5 +1,7 @@
 # From a weighed source to an exterior release
 
+Two birth pairs and their shared neighbour now supply a direct finite implication. At sign agreement x the next witness gains one unit with probability x/12 when prepared vacant, or loses one with the same probability when prepared double. The mean squared charge increment divided by two is 3x/16 across balanced challenges. It calibrates the change in the six-owner opening score on this family. OW‑26 still needs an implication for the measured inward acceleration of released masses at different radii and a value of G from the law. [Observer records and direct proofs](agreed_records/README.md)
+
 The six-owner native repair reference now gives a held area prediction of η dA/dx = −ln(5)/6 at fixed proper volume. The independent five-owner journal survey fails a common flat embedding with Gram determinant −400. The literal massless causal-link and ordered guard-chain alternatives have finite range obstructions on the specified instruments. [Four distinct tests and earlier positive controls](four_routes/README.md)
 
 The exhaustive native material test checks all 147 operation and stock menus. Every branch outcome is independent of incoming electric flux on this instrument, with 612 verified receipts. For a fixed booking and branch history the stock trajectories therefore agree by induction. A bulk free-fall claim needs a demonstrated source dependence in the proper geometry, the choice of physical motion, or both. [Source and branch tests](neutral_field_source/README.md)
