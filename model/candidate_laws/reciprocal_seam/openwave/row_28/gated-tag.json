@@ -1,0 +1,638 @@
+[
+  {
+    "release": "20261203-electric-seams-v1",
+    "level": 8,
+    "receiver": 0,
+    "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+    "sealed_journal_sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+    "native_closed_origin_count": 1307271,
+    "last_exact_local_version_of_original_receiver_history": 1535,
+    "owners_not_in_original_receiver_history": 3449,
+    "unchanged_candidate_gate_geometry": [
+      262915,
+      262913
+    ],
+    "original_port_receipts": [
+      false,
+      0,
+      1,
+      54,
+      57
+    ],
+    "isolated_tag_original_load": 1,
+    "original_route_arrivals": {
+      "0": 0,
+      "196608": 2,
+      "196610": 4,
+      "196611": 3,
+      "196616": 8,
+      "196617": 6,
+      "196619": 7,
+      "196622": 5,
+      "196640": 16,
+      "196641": 14,
+      "196643": 15,
+      "196644": 10,
+      "196646": 12,
+      "196647": 11,
+      "196652": 13,
+      "196664": 9,
+      "196740": 26,
+      "196752": 18,
+      "196754": 20,
+      "196755": 19,
+      "196760": 24,
+      "196761": 22,
+      "196763": 23,
+      "196766": 21,
+      "196784": 25,
+      "196832": 17,
+      "262144": 1,
+      "262208": 33,
+      "262210": 31,
+      "262211": 32,
+      "262216": 27,
+      "262217": 29,
+      "262219": 28,
+      "262222": 30,
+      "262912": 34,
+      "262915": 35
+    },
+    "tag_first_arrival_predicted_and_read_after_one_booked_gate": 36,
+    "tag_to_receiver_route": [
+      262913,
+      262915,
+      262912,
+      262208,
+      262211,
+      262210,
+      262222,
+      262217,
+      262219,
+      262216,
+      196740,
+      196784,
+      196760,
+      196763,
+      196761,
+      196766,
+      196754,
+      196755,
+      196752,
+      196832,
+      196640,
+      196643,
+      196641,
+      196652,
+      196646,
+      196647,
+      196644,
+      196664,
+      196616,
+      196619,
+      196617,
+      196622,
+      196610,
+      196611,
+      196608,
+      262144,
+      0
+    ],
+    "commissioned_open_receipts": [
+      {
+        "appointment": 1,
+        "new_receipts_on_certified_route": {
+          "262915": 262913
+        }
+      },
+      {
+        "appointment": 2,
+        "new_receipts_on_certified_route": {
+          "262912": 262915
+        }
+      },
+      {
+        "appointment": 3,
+        "new_receipts_on_certified_route": {
+          "262208": 262912
+        }
+      },
+      {
+        "appointment": 4,
+        "new_receipts_on_certified_route": {
+          "262211": 262208
+        }
+      },
+      {
+        "appointment": 5,
+        "new_receipts_on_certified_route": {
+          "262210": 262211
+        }
+      },
+      {
+        "appointment": 6,
+        "new_receipts_on_certified_route": {
+          "262222": 262210
+        }
+      },
+      {
+        "appointment": 7,
+        "new_receipts_on_certified_route": {
+          "262217": 262222
+        }
+      },
+      {
+        "appointment": 8,
+        "new_receipts_on_certified_route": {
+          "262219": 262217
+        }
+      },
+      {
+        "appointment": 9,
+        "new_receipts_on_certified_route": {
+          "262216": 262219
+        }
+      },
+      {
+        "appointment": 10,
+        "new_receipts_on_certified_route": {
+          "196740": 262216
+        }
+      },
+      {
+        "appointment": 11,
+        "new_receipts_on_certified_route": {
+          "196784": 196740
+        }
+      },
+      {
+        "appointment": 12,
+        "new_receipts_on_certified_route": {
+          "196760": 196784
+        }
+      },
+      {
+        "appointment": 13,
+        "new_receipts_on_certified_route": {
+          "196763": 196760
+        }
+      },
+      {
+        "appointment": 14,
+        "new_receipts_on_certified_route": {
+          "196761": 196763
+        }
+      },
+      {
+        "appointment": 15,
+        "new_receipts_on_certified_route": {
+          "196766": 196761
+        }
+      },
+      {
+        "appointment": 16,
+        "new_receipts_on_certified_route": {
+          "196754": 196766
+        }
+      },
+      {
+        "appointment": 17,
+        "new_receipts_on_certified_route": {
+          "196755": 196754
+        }
+      },
+      {
+        "appointment": 18,
+        "new_receipts_on_certified_route": {
+          "196752": 196755
+        }
+      },
+      {
+        "appointment": 19,
+        "new_receipts_on_certified_route": {
+          "196832": 196752
+        }
+      },
+      {
+        "appointment": 20,
+        "new_receipts_on_certified_route": {
+          "196640": 196832
+        }
+      },
+      {
+        "appointment": 21,
+        "new_receipts_on_certified_route": {
+          "196643": 196640
+        }
+      },
+      {
+        "appointment": 22,
+        "new_receipts_on_certified_route": {
+          "196641": 196643
+        }
+      },
+      {
+        "appointment": 23,
+        "new_receipts_on_certified_route": {
+          "196652": 196641
+        }
+      },
+      {
+        "appointment": 24,
+        "new_receipts_on_certified_route": {
+          "196646": 196652
+        }
+      },
+      {
+        "appointment": 25,
+        "new_receipts_on_certified_route": {
+          "196647": 196646
+        }
+      },
+      {
+        "appointment": 26,
+        "new_receipts_on_certified_route": {
+          "196644": 196647
+        }
+      },
+      {
+        "appointment": 27,
+        "new_receipts_on_certified_route": {
+          "196664": 196644
+        }
+      },
+      {
+        "appointment": 28,
+        "new_receipts_on_certified_route": {
+          "196616": 196664
+        }
+      },
+      {
+        "appointment": 29,
+        "new_receipts_on_certified_route": {
+          "196619": 196616
+        }
+      },
+      {
+        "appointment": 30,
+        "new_receipts_on_certified_route": {
+          "196617": 196619
+        }
+      },
+      {
+        "appointment": 31,
+        "new_receipts_on_certified_route": {
+          "196622": 196617
+        }
+      },
+      {
+        "appointment": 32,
+        "new_receipts_on_certified_route": {
+          "196610": 196622
+        }
+      },
+      {
+        "appointment": 33,
+        "new_receipts_on_certified_route": {
+          "196611": 196610
+        }
+      },
+      {
+        "appointment": 34,
+        "new_receipts_on_certified_route": {
+          "196608": 196611
+        }
+      },
+      {
+        "appointment": 35,
+        "new_receipts_on_certified_route": {
+          "262144": 196608
+        }
+      },
+      {
+        "appointment": 36,
+        "new_receipts_on_certified_route": {
+          "0": 262144
+        }
+      },
+      {
+        "appointment": 37,
+        "new_receipts_on_certified_route": {}
+      }
+    ],
+    "closed_control_receipts": [
+      {
+        "appointment": 1,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 2,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 3,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 4,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 5,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 6,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 7,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 8,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 9,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 10,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 11,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 12,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 13,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 14,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 15,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 16,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 17,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 18,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 19,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 20,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 21,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 22,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 23,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 24,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 25,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 26,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 27,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 28,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 29,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 30,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 31,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 32,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 33,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 34,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 35,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 36,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 37,
+        "new_receipts_on_certified_route": {}
+      }
+    ],
+    "tested_material_sha256": "c832dd36dd540d7204322654c317633a258699fcfc9880506dcb47cdab3a3bdb",
+    "readout_unit": "local replay appointment, not a proper time"
+  },
+  {
+    "release": "20261203-electric-seams-v1",
+    "level": 10,
+    "receiver": 0,
+    "manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+    "sealed_journal_sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+    "native_closed_origin_count": 20916303,
+    "last_exact_local_version_of_original_receiver_history": 6143,
+    "owners_not_in_original_receiver_history": 55217,
+    "unchanged_candidate_gate_geometry": [
+      4194308,
+      4194352
+    ],
+    "original_port_receipts": [
+      false,
+      0,
+      2,
+      53,
+      53
+    ],
+    "isolated_tag_original_load": 1,
+    "original_route_arrivals": {
+      "0": 0,
+      "3145728": 2,
+      "3145730": 4,
+      "3145731": 3,
+      "3145736": 8,
+      "3145737": 6,
+      "3145739": 7,
+      "3145742": 5,
+      "4194304": 1,
+      "4194308": 9
+    },
+    "tag_first_arrival_predicted_and_read_after_one_booked_gate": 10,
+    "tag_to_receiver_route": [
+      4194352,
+      4194308,
+      3145736,
+      3145739,
+      3145737,
+      3145742,
+      3145730,
+      3145731,
+      3145728,
+      4194304,
+      0
+    ],
+    "commissioned_open_receipts": [
+      {
+        "appointment": 1,
+        "new_receipts_on_certified_route": {
+          "4194308": 4194352
+        }
+      },
+      {
+        "appointment": 2,
+        "new_receipts_on_certified_route": {
+          "3145736": 4194308
+        }
+      },
+      {
+        "appointment": 3,
+        "new_receipts_on_certified_route": {
+          "3145739": 3145736
+        }
+      },
+      {
+        "appointment": 4,
+        "new_receipts_on_certified_route": {
+          "3145737": 3145739
+        }
+      },
+      {
+        "appointment": 5,
+        "new_receipts_on_certified_route": {
+          "3145742": 3145737
+        }
+      },
+      {
+        "appointment": 6,
+        "new_receipts_on_certified_route": {
+          "3145730": 3145742
+        }
+      },
+      {
+        "appointment": 7,
+        "new_receipts_on_certified_route": {
+          "3145731": 3145730
+        }
+      },
+      {
+        "appointment": 8,
+        "new_receipts_on_certified_route": {
+          "3145728": 3145731
+        }
+      },
+      {
+        "appointment": 9,
+        "new_receipts_on_certified_route": {
+          "4194304": 3145728
+        }
+      },
+      {
+        "appointment": 10,
+        "new_receipts_on_certified_route": {
+          "0": 4194304
+        }
+      },
+      {
+        "appointment": 11,
+        "new_receipts_on_certified_route": {}
+      }
+    ],
+    "closed_control_receipts": [
+      {
+        "appointment": 1,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 2,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 3,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 4,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 5,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 6,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 7,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 8,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 9,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 10,
+        "new_receipts_on_certified_route": {}
+      },
+      {
+        "appointment": 11,
+        "new_receipts_on_certified_route": {}
+      }
+    ],
+    "tested_material_sha256": "d8c7fcc3fda136f2158f12d727c600d7241368e4cf999b3ae91a2b88ff9d6f04",
+    "readout_unit": "local replay appointment, not a proper time"
+  }
+]

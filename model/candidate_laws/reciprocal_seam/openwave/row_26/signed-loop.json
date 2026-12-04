@@ -1,0 +1,154 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "mounted_reciprocal_extract_sha256": "74803992d91157d0689910946adffb46c44e13ee797b5581d237b78f37a0eda3",
+  "face_owners": [
+    [
+      1557806148,
+      1557806151,
+      1557806150,
+      1557806857,
+      1557806859,
+      1557806856
+    ],
+    [
+      1557806148,
+      1557806856,
+      1557806904,
+      1557806884,
+      1557806168,
+      1557806192
+    ],
+    [
+      1557806168,
+      1557806884,
+      1557806887,
+      1557806886,
+      1557806169,
+      1557806171
+    ]
+  ],
+  "source_centre_curl_minus_zero_plus": [
+    -18,
+    0,
+    18
+  ],
+  "probe_applied_current_thirds_on_each_launcher_rim": 3,
+  "window": "Eight field updates, not proper duration",
+  "arms": [
+    {
+      "source_loop_direction": -1,
+      "launcher": 0,
+      "receiver": 2,
+      "first_return": 2,
+      "park_subtracted_remote_magnetic": [
+        "0",
+        "1/9",
+        "2/9",
+        "56/729",
+        "-854/2187",
+        "-48785/59049",
+        "-118352/177147",
+        "1410416/4782969"
+      ]
+    },
+    {
+      "source_loop_direction": -1,
+      "launcher": 2,
+      "receiver": 0,
+      "first_return": 2,
+      "park_subtracted_remote_magnetic": [
+        "0",
+        "1/9",
+        "2/9",
+        "56/729",
+        "-854/2187",
+        "-48785/59049",
+        "-118352/177147",
+        "1410416/4782969"
+      ]
+    },
+    {
+      "source_loop_direction": 0,
+      "launcher": 0,
+      "receiver": 2,
+      "first_return": 2,
+      "park_subtracted_remote_magnetic": [
+        "0",
+        "1/9",
+        "2/9",
+        "56/729",
+        "-854/2187",
+        "-48785/59049",
+        "-118352/177147",
+        "1410416/4782969"
+      ]
+    },
+    {
+      "source_loop_direction": 0,
+      "launcher": 2,
+      "receiver": 0,
+      "first_return": 2,
+      "park_subtracted_remote_magnetic": [
+        "0",
+        "1/9",
+        "2/9",
+        "56/729",
+        "-854/2187",
+        "-48785/59049",
+        "-118352/177147",
+        "1410416/4782969"
+      ]
+    },
+    {
+      "source_loop_direction": 1,
+      "launcher": 0,
+      "receiver": 2,
+      "first_return": 2,
+      "park_subtracted_remote_magnetic": [
+        "0",
+        "1/9",
+        "2/9",
+        "56/729",
+        "-854/2187",
+        "-48785/59049",
+        "-118352/177147",
+        "1410416/4782969"
+      ]
+    },
+    {
+      "source_loop_direction": 1,
+      "launcher": 2,
+      "receiver": 0,
+      "first_return": 2,
+      "park_subtracted_remote_magnetic": [
+        "0",
+        "1/9",
+        "2/9",
+        "56/729",
+        "-854/2187",
+        "-48785/59049",
+        "-118352/177147",
+        "1410416/4782969"
+      ]
+    }
+  ],
+  "first_ordinary_reciprocal_read": 2,
+  "independent_recurrence": [
+    "0",
+    "1/9",
+    "2/9",
+    "56/729",
+    "-854/2187",
+    "-48785/59049",
+    "-118352/177147",
+    "1410416/4782969"
+  ],
+  "source_and_orientation_odd_difference_appointments": 0,
+  "instrument_controls": {
+    "fixed_head_delay": 0,
+    "known_direction_reversing_delay": 2
+  }
+}

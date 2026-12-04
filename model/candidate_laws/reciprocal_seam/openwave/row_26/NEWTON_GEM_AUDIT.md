@@ -14,6 +14,8 @@ The separate Collider two-head survey excludes equal-index quadratic radial traj
 
 On the current Level 202 release, the signed field pulse supplies a calibrated electrical comparison. Removing a neutral single at the birthplace leaves all remote signed fields unchanged on the quiet preparation. The two archived hands near that chart did not timestamp the release or the work receiver. The result does not identify active mass, a free acceleration or proper range. [Current-release endpoint audit](../row_27/FIELD_CLOCK_ENDPOINTS.md)
 
+For the **current** limb, the three-face reversal keeps the final stocks and probe matched. It reads exactly zero source-odd and direction-odd delay in the passive electric circuit. A supplied odd delay registers, and fixed instrument latency cancels. The electrical curl is not a normalized mechanical stress current. [Signed-loop records and controls](SIGNED_LOOP.md)
+
 ## Finite implication and what would close it
 
 On Level 202 the same joint word has four native matched completions for every orientation choice. The active electric rim probe responds to both native launch controls and agrees across all sixteen source completions. A separately authenticated 19-event causal interval permits a volume-scale control with the same 171 relations and nine marked clock lines. For the selected smooth causal conversion, the missing G4 geometry input is an independent volume-scale calibration and a responsive rim on the same overlap. [Measured completions, causal control and stationarity test](causal_stationarity/README.md)
