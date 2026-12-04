@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+On the independently weighed 27-unit source the local intensity detector registers the same tag at exposure 0.320 or 0.872 depending on polarity. Reversing the tag and averaging the two readings isolates the source-independent signal. The earlier spherical-dust clock and ray controls pass on their declared source. A proper clock and calibrated optical metric on this Reciprocal Seam region still require evidence. [Four routes, measured outcomes and source scope](../row_26/four_routes/README.md)
+
 A sign-reversed electric probe identifies why a local energy alarm moves from the first appointment to the second. With the source on, two material exit observers instead measure a 15-degree fringe rotation at a commissioned contact. Changing the stored circulation at fixed stocks leaves both exits invariant. A charged exchange clock tests the same distinction between signed flux and electric energy on a second rim. [Receivers, controls and formal results](source_response/README.md)
 
 A released comparison source changes 84 of 91 raw readings, including the same seam at the same appointment as the probe. Subtracting the background preserves the complete tagged pulse. The all-step result holds for a moving background on the booked field schedule. [Crossing control and proof](../row_26/neutral_field_source/README.md#release-the-source-directly-into-the-signal-path)
