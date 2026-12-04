@@ -200,6 +200,12 @@ jobs:
             python -B -O -W error -m "$rows.row_04.$experiment" --verify
           done
           python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
+      - name: Verify colour separation work, integer winding sectors and catalogue controls
+        run: |
+          rows=model.candidate_laws.reciprocal_seam.openwave
+          for experiment in source_chart relaxed_potential colour_channel field_control native_work winding_sectors booking_infima; do
+            python -B -O -W error -m "$rows.row_22.$experiment" --verify
+          done
       - name: Replay independent source probes and the finite work reference
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
