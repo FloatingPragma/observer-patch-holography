@@ -23,6 +23,14 @@ class ScreenFieldTest(unittest.TestCase):
             self.assertGreater(positive[1], 0)
             self.assertLess(positive[3], positive[0]**2 / 24)
 
+    def test_long_wave_limit_resolves_the_frequency_below_cosine_precision(self):
+        for scale in (1e-10, 1e-160):
+            radius, loss, longitudinal, gradient_error = study.reconstructed(
+                scale * np.array([1., -2.]), self.record, self.q)
+            self.assertGreater(radius, 0)
+            for residual in (loss, longitudinal, gradient_error):
+                self.assertLess(abs(residual), 1e-14)
+
     def test_outside_the_band_and_reversed_seam(self):
         for k in (np.zeros(2), np.ones(2)):
             with self.assertRaisesRegex(ValueError, "finite error bound"):

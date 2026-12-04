@@ -4,7 +4,7 @@ import argparse
 from copy import deepcopy
 from fractions import Fraction
 import json
-from math import acos, pi, sqrt
+from math import asin, hypot, pi, sqrt
 from pathlib import Path
 
 import numpy as np
@@ -54,19 +54,29 @@ def local_transfer(chart):
 def reconstructed(k, record, q):
     """Combine measured impulse records at one Fourier phase of the regular comparison."""
     a = np.array(AXES)
-    inputs = np.exp(1j*(np.asarray(record["source_offsets"]) @ k))
-    *electric, magnetic = np.asarray(record["signed_transfer_rows"]) @ inputs
-    # A seam on the oriented rim lies halfway between the two adjacent face centers.
+    r = hypot(*(np.linalg.cholesky(q).T @ k))
+    require(0 < r <= 1, "The finite error bound uses 0 < R <= 1")
+    direction = k / r
+    offsets = np.asarray(record["source_offsets"])
+    phases = offsets @ k
+    transfer = np.asarray(record["signed_transfer_rows"])
+    require(np.all(transfer.sum(axis=1) == 0), "Unpaired face phases at zero momentum")
+    # Divide the chord 2 sin(phi/2) by R before taking a difference or a square.
+    # This keeps the linear electric signal and the quadratic magnetic signal
+    # measurable in floating point even when cos(phi) rounds to one.
+    chords = (offsets @ direction) * np.sinc(phases / (2*pi))
+    *electric, magnetic = transfer @ (1j * np.exp(0.5j*phases) * chords)
     mid = 1j*np.exp(-0.5j*(a @ k))*electric/3
     require(np.max(np.abs(mid.imag)) < 1e-12 and abs(magnetic.imag) < 1e-12, "Unpaired face phases")
     gradient = np.linalg.solve(q, a.T @ mid.real)
     tangent_vector = np.array([-gradient[1], gradient[0]])
-    r = sqrt(k @ q @ k)
-    require(0 < r <= 1, "The finite error bound uses 0 < R <= 1")
-    longitudinal = abs(k @ tangent_vector)/(r*sqrt(tangent_vector @ np.linalg.solve(q, tangent_vector)))
-    omega = acos(1 + float(STEP)**2*magnetic.real/2)
-    frequency_loss = 1 - omega/(float(STEP)*r)
-    relative_gradient_error = sqrt((gradient-k) @ q @ (gradient-k))/r
+    longitudinal = abs(direction @ tangent_vector)/sqrt(tangent_vector @ np.linalg.solve(q, tangent_vector))
+    # -Re(B) / R² from the measured magnetic row, using 1 - cos(phi) = 2 sin²(phi/2).
+    symbol_ratio = sqrt(transfer[-1] @ (chords**2) / 2)
+    argument = float(STEP) * r * symbol_ratio / 2
+    frequency_loss = 1 - symbol_ratio * (asin(argument) / argument if argument else 1)
+    difference = gradient - direction
+    relative_gradient_error = sqrt(difference @ q @ difference)
     return r, frequency_loss, longitudinal, relative_gradient_error
 
 
