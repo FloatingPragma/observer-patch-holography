@@ -69,7 +69,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [tests, replays]
+        suite: [tests, replays, bound-matter]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -136,6 +136,20 @@ jobs:
           python -B -O -W error -m model.experiments.interval_echo_space.shell_spectroscopy
           python -B -O -W error -m model.experiments.interval_echo_space.shell_beats
           python -B -O -W error -m model.candidate_laws.frame_transport.gateway_interference
+      - name: Reproduce bound-pair capture, work and recoil readings
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
+          for experiment in capture spectrum release primary; do
+            python -B -O -W error -m "$pkg.$experiment" --verify
+          done
+      - name: Reproduce three-tag binding, breakup, transport and source readouts
+        if: matrix.suite == 'bound-matter'
+        run: |
+          row=model.candidate_laws.reciprocal_seam.openwave.row_13
+          for reader in archived_sources tagged_composites transfer_barrier pairing_readout dressed_release; do
+            python -B -O -W error -m "$row.$reader" --verify
+          done
       - name: Tests of the model
         if: matrix.suite == 'tests'
         run: python -B -m pytest -q -W error model
@@ -179,12 +193,6 @@ jobs:
           done
           python -B -O -W error -m "$pkg.clocks" --reacquire --verify
           python -B -O -W error -m "$pkg.paired_clocks" --verify
-      - name: Reproduce bound-pair capture, work and recoil readings
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
-          for experiment in capture spectrum release primary; do
-            python -B -O -W error -m "$pkg.$experiment" --verify
-          done
       - name: Replay complete comparisons and adversarial controls
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
@@ -199,12 +207,6 @@ jobs:
             python -B -O -W error -m "$rows.row_04.$experiment" --verify
           done
           python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
-      - name: Reproduce three-tag binding, breakup, transport and source readouts
-        run: |
-          row=model.candidate_laws.reciprocal_seam.openwave.row_13
-          for reader in archived_sources tagged_composites transfer_barrier pairing_readout dressed_release; do
-            python -B -O -W error -m "$row.$reader" --verify
-          done
       - name: Replay independent source probes and the finite work reference
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
