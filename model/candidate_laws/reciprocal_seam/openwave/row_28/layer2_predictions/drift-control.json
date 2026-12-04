@@ -1,0 +1,262 @@
+{
+  "scope": "One receiver epoch and first proper-time derivatives only. Ordinary flat comparator can use arbitrary positive H_eff; not a fit of flat LambdaCDM. No native or observed redshift drift. The nonlinear remap is a synthetic control; the power exponent was fit retrospectively under borrowed transfer.",
+  "inputs": {
+    "external_matter_fraction": 0.3153,
+    "retrospective_exponent": 0.98579
+  },
+  "remap_controls": {
+    "ordinary": [
+      {
+        "spectral_s": 0.295,
+        "metric_z_assigned": 0.29499999999999993,
+        "transverse_distance_in_c_over_H0": 0.2736956800158684,
+        "radial_distance_in_c_over_H0": 0.8545285969573754,
+        "reported_drift_per_H0": 0.12476414884114062,
+        "ordinary_inferred_drift_per_H0": 0.12476414884114062,
+        "difference_per_H0": 0.0,
+        "two_flight_numeric_residuals_per_H0": [
+          -3.364326595090006e-10,
+          -3.364326595090006e-10
+        ],
+        "Q_independent_duration_over_spectral": 1.0,
+        "received_days_for_10_source_days": 12.95
+      },
+      {
+        "spectral_s": 0.934,
+        "metric_z_assigned": 0.9340000000000002,
+        "transverse_distance_in_c_over_H0": 0.7269629017020881,
+        "radial_distance_in_c_over_H0": 0.5806957679009985,
+        "reported_drift_per_H0": 0.21192786640303596,
+        "ordinary_inferred_drift_per_H0": 0.21192786640303596,
+        "difference_per_H0": 0.0,
+        "two_flight_numeric_residuals_per_H0": [
+          -2.185393421783033e-09,
+          -2.185393421783033e-09
+        ],
+        "Q_independent_duration_over_spectral": 1.0,
+        "received_days_for_10_source_days": 19.340000000000003
+      },
+      {
+        "spectral_s": 1.0,
+        "metric_z_assigned": 1.0,
+        "transverse_distance_in_c_over_H0": 0.7645468163150031,
+        "radial_distance_in_c_over_H0": 0.5583978649765456,
+        "reported_drift_per_H0": 0.20916220723372048,
+        "ordinary_inferred_drift_per_H0": 0.20916220723372048,
+        "difference_per_H0": 0.0,
+        "two_flight_numeric_residuals_per_H0": [
+          -2.474192850598911e-09,
+          -2.474192850598911e-09
+        ],
+        "Q_independent_duration_over_spectral": 1.0,
+        "received_days_for_10_source_days": 20.0
+      },
+      {
+        "spectral_s": 2.33,
+        "metric_z_assigned": 2.33,
+        "transverse_distance_in_c_over_H0": 1.2950910125797377,
+        "radial_distance_in_c_over_H0": 0.2848149987422204,
+        "reported_drift_per_H0": -0.18105104863201893,
+        "ordinary_inferred_drift_per_H0": -0.18105104863201893,
+        "difference_per_H0": 0.0,
+        "two_flight_numeric_residuals_per_H0": [
+          -1.3197399173492386e-08,
+          -1.3190737835344635e-08
+        ],
+        "Q_independent_duration_over_spectral": 1.0,
+        "received_days_for_10_source_days": 33.3
+      },
+      {
+        "spectral_s": 4.0,
+        "metric_z_assigned": 4.0,
+        "transverse_distance_in_c_over_H0": 1.6480110569887743,
+        "radial_distance_in_c_over_H0": 0.15792212405058043,
+        "reported_drift_per_H0": -1.3322349924809327,
+        "ordinary_inferred_drift_per_H0": -1.3322349924809327,
+        "difference_per_H0": 0.0,
+        "two_flight_numeric_residuals_per_H0": [
+          -4.215137927587875e-08,
+          -4.215137927587875e-08
+        ],
+        "Q_independent_duration_over_spectral": 1.0,
+        "received_days_for_10_source_days": 50.0
+      }
+    ],
+    "retrospective_power": [
+      {
+        "spectral_s": 0.295,
+        "metric_z_assigned": 0.2902516258794974,
+        "transverse_distance_in_c_over_H0": 0.2696324773655135,
+        "radial_distance_in_c_over_H0": 0.8416061877663027,
+        "reported_drift_per_H0": 0.12546301944602642,
+        "ordinary_inferred_drift_per_H0": 0.12546301944602667,
+        "difference_per_H0": -2.498001805406602e-16,
+        "two_flight_numeric_residuals_per_H0": [
+          -3.3215694084098857e-10,
+          -3.532514281090471e-10
+        ],
+        "Q_independent_duration_over_spectral": 0.9963333018374497,
+        "received_days_for_10_source_days": 12.902516258794973
+      },
+      {
+        "spectral_s": 0.934,
+        "metric_z_assigned": 0.9159577295605199,
+        "transverse_distance_in_c_over_H0": 0.7164291947921297,
+        "radial_distance_in_c_over_H0": 0.5732489572344089,
+        "reported_drift_per_H0": 0.21743551851527584,
+        "ordinary_inferred_drift_per_H0": 0.21743551851527565,
+        "difference_per_H0": 1.942890293094024e-16,
+        "two_flight_numeric_residuals_per_H0": [
+          -2.147727967694024e-09,
+          -2.2232229390795055e-09
+        ],
+        "Q_independent_duration_over_spectral": 0.9906710080457702,
+        "received_days_for_10_source_days": 19.1595772956052
+      },
+      {
+        "spectral_s": 1.0,
+        "metric_z_assigned": 0.9803974544332177,
+        "transverse_distance_in_c_over_H0": 0.7535371925488266,
+        "radial_distance_in_c_over_H0": 0.5514181871788114,
+        "reported_drift_per_H0": 0.21532401590831504,
+        "ordinary_inferred_drift_per_H0": 0.21532401590831518,
+        "difference_per_H0": -1.3877787807814457e-16,
+        "two_flight_numeric_residuals_per_H0": [
+          -2.437740315164305e-09,
+          -2.5176765117151945e-09
+        ],
+        "Q_independent_duration_over_spectral": 0.9901987272166088,
+        "received_days_for_10_source_days": 19.803974544332178
+      },
+      {
+        "spectral_s": 2.33,
+        "metric_z_assigned": 2.273559966661852,
+        "transverse_distance_in_c_over_H0": 1.2788205694974168,
+        "radial_distance_in_c_over_H0": 0.28276490433327434,
+        "reported_drift_per_H0": -0.15850537543694865,
+        "ordinary_inferred_drift_per_H0": -0.15850537543694854,
+        "difference_per_H0": -1.1102230246251565e-16,
+        "two_flight_numeric_residuals_per_H0": [
+          -1.2948739303020318e-08,
+          -1.3195208925509405e-08
+        ],
+        "Q_independent_duration_over_spectral": 0.9830510410395952,
+        "received_days_for_10_source_days": 32.73559966661852
+      },
+      {
+        "spectral_s": 4.0,
+        "metric_z_assigned": 3.886947129838587,
+        "transverse_distance_in_c_over_H0": 1.629854379137527,
+        "radial_distance_in_c_over_H0": 0.15737305952969316,
+        "reported_drift_per_H0": -1.2822535806136666,
+        "ordinary_inferred_drift_per_H0": -1.2822535806136672,
+        "difference_per_H0": 6.661338147750939e-16,
+        "two_flight_numeric_residuals_per_H0": [
+          -4.121454444394601e-08,
+          -4.181850510320828e-08
+        ],
+        "Q_independent_duration_over_spectral": 0.9773894259677174,
+        "received_days_for_10_source_days": 48.869471298385875
+      }
+    ],
+    "curved_remap_control": [
+      {
+        "spectral_s": 0.295,
+        "metric_z_assigned": 0.29428905,
+        "transverse_distance_in_c_over_H0": 0.27308802782563923,
+        "radial_distance_in_c_over_H0": 0.8629078118253882,
+        "reported_drift_per_H0": 0.12337638869913092,
+        "ordinary_inferred_drift_per_H0": 0.15479486538429255,
+        "difference_per_H0": -0.03141847668516162,
+        "two_flight_numeric_residuals_per_H0": [
+          -3.4649472180348084e-10,
+          -1.329083509915563e-10
+        ],
+        "Q_independent_duration_over_spectral": 0.9994510038610038,
+        "received_days_for_10_source_days": 12.942890499999999
+      },
+      {
+        "spectral_s": 0.934,
+        "metric_z_assigned": 0.9556221,
+        "transverse_distance_in_c_over_H0": 0.7394382305728823,
+        "radial_distance_in_c_over_H0": 0.6079552968895344,
+        "reported_drift_per_H0": 0.19918150295517023,
+        "ordinary_inferred_drift_per_H0": 0.31702051047680313,
+        "difference_per_H0": -0.1178390075216329,
+        "two_flight_numeric_residuals_per_H0": [
+          -2.2216672945774008e-09,
+          -1.2383727376885645e-09
+        ],
+        "Q_independent_duration_over_spectral": 1.0111799896587383,
+        "received_days_for_10_source_days": 19.556221
+      },
+      {
+        "spectral_s": 1.0,
+        "metric_z_assigned": 1.02579,
+        "transverse_distance_in_c_over_H0": 0.7788390778741152,
+        "radial_distance_in_c_over_H0": 0.5861705267047579,
+        "reported_drift_per_H0": 0.19475209890954706,
+        "ordinary_inferred_drift_per_H0": 0.3228414725839175,
+        "difference_per_H0": -0.12808937367437043,
+        "two_flight_numeric_residuals_per_H0": [
+          -2.515467417696371e-09,
+          -1.4252317104279655e-09
+        ],
+        "Q_independent_duration_over_spectral": 1.0128949999999999,
+        "received_days_for_10_source_days": 20.2579
+      },
+      {
+        "spectral_s": 2.33,
+        "metric_z_assigned": 2.5140467,
+        "transverse_distance_in_c_over_H0": 1.3455398237577951,
+        "radial_distance_in_c_over_H0": 0.3092579999599763,
+        "reported_drift_per_H0": -0.23569873845631237,
+        "ordinary_inferred_drift_per_H0": 0.1444552988072343,
+        "difference_per_H0": -0.3801540372635467,
+        "two_flight_numeric_residuals_per_H0": [
+          -1.2939972565684243e-08,
+          -8.357748715326352e-09
+        ],
+        "Q_independent_duration_over_spectral": 1.0552692792792793,
+        "received_days_for_10_source_days": 35.140467
+      },
+      {
+        "spectral_s": 4.0,
+        "metric_z_assigned": 4.58316,
+        "transverse_distance_in_c_over_H0": 1.7328666281949459,
+        "radial_distance_in_c_over_H0": 0.17518563797377562,
+        "reported_drift_per_H0": -1.4325353164377854,
+        "ordinary_inferred_drift_per_H0": -0.6361563154620775,
+        "difference_per_H0": -0.7963790009757079,
+        "two_flight_numeric_residuals_per_H0": [
+          -4.025795563578072e-08,
+          -2.7061819452001146e-08
+        ],
+        "Q_independent_duration_over_spectral": 1.116632,
+        "received_days_for_10_source_days": 55.8316
+      }
+    ]
+  },
+  "standard_clock_forecast": [
+    {
+      "spectral_s": 0.5,
+      "oph_fixed_flat_vacuum_cm_per_s_after_10_years": 2.4241336485764235,
+      "planck_fixed_flat_cm_per_s_after_10_years": 2.446229480885907
+    },
+    {
+      "spectral_s": 1.0,
+      "oph_fixed_flat_vacuum_cm_per_s_after_10_years": 2.1416406719055114,
+      "planck_fixed_flat_cm_per_s_after_10_years": 2.1611615977345733
+    },
+    {
+      "spectral_s": 2.33,
+      "oph_fixed_flat_vacuum_cm_per_s_after_10_years": -1.1133973837777476,
+      "planck_fixed_flat_cm_per_s_after_10_years": -1.1235459339206895
+    },
+    {
+      "spectral_s": 4.0,
+      "oph_fixed_flat_vacuum_cm_per_s_after_10_years": -5.456375092168984,
+      "planck_fixed_flat_cm_per_s_after_10_years": -5.506109622740353
+    }
+  ]
+}

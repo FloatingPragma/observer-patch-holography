@@ -1,0 +1,56 @@
+{
+  "scope": "Retrospective measured bandpower template diagnostics. Both branches use standard transfer, not native physical OPH. Equal-prior classification error, where shown, assumes only the two exactly fixed templates and known common Gaussian noise.",
+  "planck_pr3": {
+    "input_sha256": {
+      "planck_late_sky_receipt": "2b57d1f2bb52a4763df342353b5ec2a647cf0db9d05363eb5c3c2dcc271b54d7",
+      "planck_covariance": "ce3a78053a72a8cd544077d8ad99a9e3e10aa441086dec40843f292744251a73"
+    },
+    "bins_per_channel": 155,
+    "fixed_gain_all_channels": {
+      "distance_squared": 0.09141461069402951,
+      "distance": 0.30234849213123177,
+      "minimum_equal_prior_classification_error_for_fixed_templates": 0.43991913272621413
+    },
+    "fixed_gain_temperature": {
+      "distance_squared": 0.07912635825095726,
+      "distance": 0.28129407788106253,
+      "minimum_equal_prior_classification_error_for_fixed_templates": 0.4440743929291825
+    },
+    "fixed_gain_conditional_polarization": {
+      "distance_squared": 0.012288252443072006,
+      "distance": 0.11085239033540055,
+      "minimum_equal_prior_classification_error_for_fixed_templates": 0.4778994635918374
+    },
+    "floated_gain_joint_shape_distance_in_covariance_units": {
+      "control_unit_gain_to_nearest_branch_gain": 0.29884056166903156,
+      "branch_unit_gain_to_nearest_control_gain": 0.29886472108433804
+    },
+    "relative_fixed_gain_joint_chi2_branch_minus_control": 0.13540649720715692,
+    "tt_only_gain_held_polarization": {
+      "lcdm_control": {
+        "tt_gain": 0.9996334387272938,
+        "held_polarization_chi2": 292.79293713860415,
+        "held_polarization_logdet_penalty": 0.17331017154242243,
+        "held_polarization_minus2log_predictive_density_without_common_constants": 292.96624731014657
+      },
+      "conditional_oph_tilt": {
+        "tt_gain": 0.9995233799195403,
+        "held_polarization_chi2": 292.5756790083334,
+        "held_polarization_logdet_penalty": 0.17325283103442354,
+        "held_polarization_minus2log_predictive_density_without_common_constants": 292.7489318393678
+      }
+    },
+    "relative_held_polarization_minus2log_density_branch_minus_control": -0.21731547077877167
+  },
+  "act_dr6": {
+    "input_sha256": "c8d8481e3807f407217e52aad7aa21f5d1993877e5deeb826d4956443fe6680d",
+    "bands": 135,
+    "retrospective_fitted_template_distance": {
+      "distance_squared": 4.109230229437589,
+      "distance": 2.027123634472646
+    },
+    "control_chi2": 167.8609739543668,
+    "branch_chi2": 171.92974433221303,
+    "relative_chi2": 4.068770377846221
+  }
+}

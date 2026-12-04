@@ -1,0 +1,227 @@
+{
+  "input_sha256": "526a9ce71762d0d258c2ba382b8da217693678aaee59290b33fed788bbfae49c",
+  "fixed_H0": [
+    66.79120221169119,
+    67.4
+  ],
+  "fixed_rd": 147.05,
+  "scope": "Public data known before this retrospective diagnostic. No physical OPH source/observer transfer. The two releases overlap and are evaluated separately.",
+  "datasets": {
+    "DESI_DR2_BAO": [
+      {
+        "redshift_held": 0.934,
+        "which_quantity_held": [
+          "DM_over_rs",
+          "DH_over_rs"
+        ],
+        "train_entries": 11,
+        "measured_held": [
+          21.57563956,
+          17.64149464
+        ],
+        "max_train_held_covariances": 0.0,
+        "held_models": {
+          "OPH_conditional": {
+            "fixed_predict": [
+              22.189558537028475,
+              17.724952269055926
+            ],
+            "fixed_chi2": 17.814238054024624,
+            "free_ruler_predict": [
+              21.758664457908278,
+              17.38075538146669
+            ],
+            "free_ruler_sigma": [
+              0.1769554020843608,
+              0.2090408061795077
+            ],
+            "free_ruler_chi2": 2.20754103373243,
+            "free_ruler_relative_logdet": -6.632657972875106,
+            "fit_rd_if_h0_fixed_Mpc": 149.96208012592868,
+            "fit_h0_rd_km_per_s": 10016.147617776738
+          },
+          "Planck_flat_LCDM": {
+            "fixed_predict": [
+              21.98912895007162,
+              17.56484972099538
+            ],
+            "fixed_chi2": 6.823782463417593,
+            "free_ruler_predict": [
+              21.758664457908278,
+              17.38075538146669
+            ],
+            "free_ruler_sigma": [
+              0.1769554020843608,
+              0.20904080617950768
+            ],
+            "free_ruler_chi2": 2.20754103373243,
+            "free_ruler_relative_logdet": -6.632657972875107,
+            "fit_rd_if_h0_fixed_Mpc": 148.60753142101984,
+            "fit_h0_rd_km_per_s": 10016.147617776738
+          }
+        }
+      },
+      {
+        "redshift_held": 2.33,
+        "which_quantity_held": [
+          "DH_over_rs",
+          "DM_over_rs"
+        ],
+        "train_entries": 11,
+        "measured_held": [
+          8.631545674846294,
+          38.988973961958784
+        ],
+        "max_train_held_covariances": 0.0,
+        "held_models": {
+          "OPH_conditional": {
+            "fixed_predict": [
+              8.693592303014265,
+              39.530900087380665
+            ],
+            "fixed_chi2": 2.3998450041735726,
+            "free_ruler_predict": [
+              8.507321028660671,
+              38.68390026510146
+            ],
+            "free_ruler_sigma": [
+              0.10432071791356323,
+              0.5445385889535029
+            ],
+            "free_ruler_chi2": 2.51918029922808,
+            "free_ruler_relative_logdet": -5.869911804678754,
+            "fit_rd_if_h0_fixed_Mpc": 150.26971990964216,
+            "fit_h0_rd_km_per_s": 10036.695248779106
+          },
+          "Planck_flat_LCDM": {
+            "fixed_predict": [
+              8.61506649045442,
+              39.17383295766176
+            ],
+            "fixed_chi2": 0.12110454747692304,
+            "free_ruler_predict": [
+              8.507321028660673,
+              38.68390026510145
+            ],
+            "free_ruler_sigma": [
+              0.10432071791356323,
+              0.5445385889535029
+            ],
+            "free_ruler_chi2": 2.5191802992280556,
+            "free_ruler_relative_logdet": -5.869911804678754,
+            "fit_rd_if_h0_fixed_Mpc": 148.91239241512025,
+            "fit_h0_rd_km_per_s": 10036.695248779106
+          }
+        }
+      }
+    ],
+    "DESI_DR2_galaxies_plus_Lyman_alpha_full_shape": [
+      {
+        "redshift_held": 0.934,
+        "which_quantity_held": [
+          "DM_over_rs",
+          "DH_over_rs"
+        ],
+        "train_entries": 11,
+        "measured_held": [
+          21.57563956,
+          17.64149464
+        ],
+        "max_train_held_covariances": 0.0,
+        "held_models": {
+          "OPH_conditional": {
+            "fixed_predict": [
+              22.189558537028475,
+              17.724952269055926
+            ],
+            "fixed_chi2": 17.814238054024624,
+            "free_ruler_predict": [
+              21.7754246260088,
+              17.394143353070877
+            ],
+            "free_ruler_sigma": [
+              0.17647425772526285,
+              0.20878111332744995
+            ],
+            "free_ruler_chi2": 2.2405549066846997,
+            "free_ruler_relative_logdet": -6.642412790267081,
+            "fit_rd_if_h0_fixed_Mpc": 149.84665690388906,
+            "fit_h0_rd_km_per_s": 10008.438362013565
+          },
+          "Planck_flat_LCDM": {
+            "fixed_predict": [
+              21.98912895007162,
+              17.56484972099538
+            ],
+            "fixed_chi2": 6.823782463417593,
+            "free_ruler_predict": [
+              21.775424626008803,
+              17.394143353070874
+            ],
+            "free_ruler_sigma": [
+              0.17647425772526285,
+              0.20878111332744995
+            ],
+            "free_ruler_chi2": 2.240554906684771,
+            "free_ruler_relative_logdet": -6.642412790267081,
+            "fit_rd_if_h0_fixed_Mpc": 148.4931507717146,
+            "fit_h0_rd_km_per_s": 10008.438362013565
+          }
+        }
+      },
+      {
+        "redshift_held": 2.33,
+        "which_quantity_held": [
+          "DH_over_rs",
+          "DM_over_rs"
+        ],
+        "train_entries": 11,
+        "measured_held": [
+          8.6,
+          39.32
+        ],
+        "max_train_held_covariances": 0.0,
+        "held_models": {
+          "OPH_conditional": {
+            "fixed_predict": [
+              8.693592303014265,
+              39.530900087380665
+            ],
+            "fixed_chi2": 2.118787206133509,
+            "free_ruler_predict": [
+              8.507321028660671,
+              38.68390026510146
+            ],
+            "free_ruler_sigma": [
+              0.07088859418835468,
+              0.35033768832295514
+            ],
+            "free_ruler_chi2": 3.8848714400279167,
+            "free_ruler_relative_logdet": -7.4989293658266,
+            "fit_rd_if_h0_fixed_Mpc": 150.26971990964216,
+            "fit_h0_rd_km_per_s": 10036.695248779106
+          },
+          "Planck_flat_LCDM": {
+            "fixed_predict": [
+              8.61506649045442,
+              39.17383295766176
+            ],
+            "fixed_chi2": 0.3094664392641819,
+            "free_ruler_predict": [
+              8.507321028660673,
+              38.68390026510145
+            ],
+            "free_ruler_sigma": [
+              0.07088859418835469,
+              0.35033768832295514
+            ],
+            "free_ruler_chi2": 3.88487144002794,
+            "free_ruler_relative_logdet": -7.4989293658266,
+            "fit_rd_if_h0_fixed_Mpc": 148.91239241512025,
+            "fit_h0_rd_km_per_s": 10036.695248779106
+          }
+        }
+      }
+    ]
+  }
+}
