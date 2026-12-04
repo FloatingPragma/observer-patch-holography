@@ -7482,7 +7482,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Physics has no preferred inertial frame: moving clocks slow, moving bodies contract and no signal outruns the speed of light.",
-   "why": "OPH starts from a discrete network, so it has to produce frame-free boost behaviour and one limiting speed for all excitations.",
+   "why": "Reciprocal Seam optical phases recover a bounded planar boost and predict a held waveform. Sharp finite field signals and the transported material clock distinguish the physical tests still needed for a common spacetime.",
    "premises": [],
    "lean": [],
    "model": [
@@ -7516,7 +7516,12 @@
     "model/candidate_laws/interval_echo/openwave/row_21_boost/moving_clock/refinement/LIMIT.md",
     "model/candidate_laws/interval_echo/openwave/row_21_boost/moving_clock/refinement/counts.json",
     "model/candidate_laws/interval_echo/openwave/row_21_boost/moving_clock/refinement/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_21_boost/moving_clock/refinement/test_refinement.py"
+    "model/candidate_laws/interval_echo/openwave/row_21_boost/moving_clock/refinement/test_refinement.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/phase-frame.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/birth-signal.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/journal.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/clock-signal.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/signal-cone.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
