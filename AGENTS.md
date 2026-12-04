@@ -2,6 +2,14 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+## Emergent universe and observer clocks
+
+**For a specified set of observers, the emergent universe is the causal history they agree on.** Each observer can describe that history effectively from their own perspective. Their descriptions must agree wherever they can compare records, using the stated correspondence between them. Name the exact observer set and the domain of agreement. Smooth 3+1D spacetime is an effective description to establish from those records.
+
+**OPH has no global clock, universal time zero or observer-independent spacetime state.** Name the observer, the events on their clock, and the records another observer can compare. Any shared time or geometry is reconstructed from those comparisons and must have a stated domain. A scheduler step, dependency rank or journal version is not elapsed time unless linked to the named observer's calibrated clock.
+
+In the Level 202 slice, call the central receiver **observer 0**. Its first home record is time zero **for that observer**. It records the centre's view of the initialized network. It is not a timestamp of the first repair, a simultaneous slice for other observers, or the beginning of the universe. Keep this axis separate from the cosmic time of ΛCDM's idealized comoving clocks. Compare specified observer readings or give the measured or proved correspondence.
+
 ## Reciprocal Seam data and Collider
 
 Use `20261203-electric-seams-v1` for current Reciprocal Seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. Full arrays and journals belong on My Passport. [Local archive and Collider instructions](model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)

@@ -1,8 +1,12 @@
 # Which Level 202 reading supplies the causal order?
 
-The physical target is the shared reading whose events, signal order, proper time and volume agree with an effective smooth (3+1)-dimensional spacetime. In OPH that public record describes the observers’ universe. The order-and-count theorem specifies the attachment. An exact fit of an early order is one measurement of its premises. The same observers must identify which dependencies carry physical influence, and calibrate the event population and clocks. [Flagship causal precursor and continuum certificate](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1517) · [Source-net order and count proofs](../../../../../paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex)
+In OPH the emergent universe of a specified set of observers is the causal history those observers agree on. Each observer can describe it from their own perspective. Their descriptions agree on shared events, causal relations and readings wherever the observers can compare them. [Flagship discussion of agreement](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L524)
+
+Smooth 3+1D spacetime is an effective description of that history when the observers’ records meet the order-and-count theorem’s hypotheses. The exact early fit establishes compatibility of the finite order with the supplied chart. The physical attachment also requires identification of the signal dependencies and calibration of the event counts and local clocks on the same observer set. [Causal precursor and continuum certificate](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1517) · [Source-net order and count proofs](../../../../../paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex)
 
 ## One discriminator, two observer records
+
+For each comparison, the observer set consists of exactly the owners of the events in the reconstructed closed interval. The central receiver is observer 0, native offset 1597151118. The [version-four chart receipt](order-geometry.json) lists the owner and local journal version for every event in that interval.
 
 Observer 1597151118’s closed preparation-to-version-four interval contains 19 events. On both registered Level 202 cuts, the saved nonplanar (3+1) chart exactly reproduces all 171 pair relations, with 81 timelike and 90 spacelike pairs. The earlier (2+1) fit also reproduces them. At this tip, the productive order and the all-consultations order agree on every event and relation.
 

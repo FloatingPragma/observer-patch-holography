@@ -1,5 +1,7 @@
 # What the spacetime fits measured
 
+The emergent universe of a specified set of observers is the causal history they agree on. Each observer can describe that history from their own perspective, with compatible descriptions on the records they can compare. The tests below ask which effective spacetime descriptions those specific records support. [Causal-reading comparison](../observer_tests/causality/CAUSAL_READING.md)
+
 The earlier 3+1D description used exchanges recorded by several observers. A short history at each endpoint suffices to constrain which event can precede another. Those comparisons leave freedom in positions, elapsed times and unseen radial directions.
 
 Three Level 202 comparisons separate [held-out position](THREE_VIEW_RANGE.md), [two local detections on one release](SAME_FRAME_MOTION.md) and [clock comparisons across moving frames](MOVING_FRAME_COMPARE.md). The first gives a discriminating bearing on a tested loop. The second finds a reversal of the guide's directional detector contrast when side links are opened. The third gives two time assignments with the same native event order and different predictions for an off-origin clock survey. Their instrument controls do not supply native physical position, velocity or a boost law.

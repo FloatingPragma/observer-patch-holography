@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+Name the exact observer set when describing an emergent universe. Its causal history is what those observers agree on. Each observer’s effective description must agree with the others on comparable records. [Emergent universe and observer clocks](../../../../AGENTS.md#emergent-universe-and-observer-clocks)
+
 Apply [premise closure on observer records](../../../../AGENTS.md#closing-a-physical-premise) to every row. For an archived run, identify the records the two observers could compare, the instrument that produced them and the precise theorem premise those records establish.
 
 This directory owns Interval Echo evidence. Mamenas-Visser is a competing law
