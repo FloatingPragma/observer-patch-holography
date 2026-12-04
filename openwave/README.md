@@ -7,6 +7,12 @@ and link each formal step to its Lean proof. After exact-version review, the hum
 Record the filing date, PR and maintainer decision with that package. Existing dated packages document earlier
 preparations and filings. [Package contents and audit](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#11-the-packet)
 
+## Next Reciprocal Seam filing
+
+The owner will open the [Reciprocal Seam repin](PR_Repin_Reciprocal_Seam/PR.md) first and file **at least ten solved rows that same day**, one PR per row. Before opening the repin, identify the frozen candidate revision and have at least ten numbered row packages whose exact-version audits support full acceptance on that revision. Count each distinct official criterion once. The Atlas grades describe the evidence on the tested preparations. The filing count comes from the audited full-credit packages. [Filing gates](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
+
+## Packages and research drafts
+
 Run `shasum -a 256 -c SHA256SUMS` from a filed package directory to verify the archived files.
 
 The [Row 1 preparation packet](1/README.md) contains the charge-quantization draft, evidence and filing HOLD.
