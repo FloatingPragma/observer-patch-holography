@@ -38,7 +38,25 @@ G_{\hat0\hat0}=3K,\qquad G_{\hat i\hat j}=(-K+4\epsilon)\delta_{ij}.
 $$
 The first description has $\epsilon=0$. The central spacetime Ricci scalar changes by $-12\epsilon$, so the difference is invariant under a change of coordinates. A moving observer with four-velocity $(5/3,4/3,0,0)$ gets an Einstein contraction differing by **$64\epsilon/9$** between the descriptions. This discrepancy is present even with a spherical source region, a uniformly curved rest slice and static descriptions. For one given physical stress tensor the two descriptions cannot both obey the same sourced Einstein equation. This comparison tests the inference from the specified observer readings. It makes no claim that either comparison metric is the complete Reciprocal Seam dynamics.
 
-OPH’s theorem already reconstructs the full tensor from independently normalized matter and area contractions in enough frames, with errors bounded under refinement. We found ten actual ordered endpoint pairs whose chart directions span all ten symmetric components. The measured home-worldline directions in the original chart span one. Passing a record to another station supplies no independently measured boosted regional entropy, proper ball or matter contraction. The ten chart directions also have different midpoints. A physical identification of the same regional generator, geometry and frame transport would supply the bridge. The earlier ten-observer results apply on their named parallel-sheet and spherical-dust constructions. [OPH tensor theorem](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L322) · [Earlier ten-observer controls](../four_routes/README.md) · [Checked boost contrast](ShellMass.lean)
+OPH’s theorem already reconstructs the full tensor from independently normalized matter and area contractions in enough frames, with errors bounded under refinement. We found ten actual ordered endpoint pairs whose chart directions span all ten symmetric components. The measured home-worldline directions in the original chart span one. Passing a record to another station supplies no independently measured boosted regional entropy, proper ball or matter contraction. The ten chart directions also have different midpoints. A physical identification of the same regional generator, geometry and frame transport would supply the bridge. The earlier ten-observer results apply on their named parallel-sheet and spherical-dust constructions. [OPH tensor theorem](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L328) · [Earlier ten-observer controls](../four_routes/README.md) · [Checked boost contrast](ShellMass.lean)
+
+### A prediction that a moving observer can test
+
+Both Level 202 descriptions predict $3K$ at rest. At four fifths of the signal speed, along the first axis through the centre, their predictions for $G_{ab}u^au^b$ are $59K/9$ and $(59K+64\epsilon)/9$. In inverse square chart-length units these are **$3.76600\times10^{-10}$** and **$7.11111\times10^{-4}$**. A matched-volume area survey in that observer’s rest frame can estimate this contraction in the small-ball limit. Its proper length, volume and frame calibration must come from records available to that observer.
+
+There is a simpler way to distinguish these two specified metrics. Choose the smooth clock-rate profile to remain quadratic out to proper distance $s=1/2$. Hold one clock there and one at the centre. Per 40,000 ticks accumulated at the centre, the outer clock accumulates **40,000** or **40,001** on the same calibrated tick scale. Repeated frequency comparisons can measure the ratio. The closest of the 98 charted events lies 43.14 coordinate length units from the centre. The recorded events and exterior colour receivers supply neither of those clock locations. The two numbers are forecasts on these specified metrics.
+
+### A moving observer whose curvature reading is independently predicted
+
+The spherical-dust construction has a moving observer at the same speed and an independent material count. On the held preparation the observer counts $M=1/3+8/33=19/33$ and reads their boost from six opposing optical phases. With the dust action’s $G_N=1/4$ and initial unit body radius, the predicted contraction is $6G_N M (5/3)^2=475/198$. A separate receiver survey uses five clock stamps at each ray endpoint, matches the proper volume to a blank and reads $-15\Delta A/(4\pi\ell^4)$ from the area change.
+
+| Survey radius in body-radius units | Curvature from the clocks | Source forecast |
+| --- | ---: | ---: |
+| 1/512 | 2.39900844 | 2.39898990 |
+| 1/2,048 | 2.39899106 | 2.39898990 |
+| 1/8,192 | **2.39898997** | **2.39898990** |
+
+These are inverse square body-radius units. At the finest scale the difference is $7.25\times10^{-8}$ or less. Halving the response of the shells to the shared stock while leaving the counted mass intact gives **1.89393944**. The clock survey detects that change. The positive result is on the calibrated spherical-dust material with its specified shell dynamics and optical rule. On the six-owner Reciprocal Seam source, no equivalent moving-ball reading is archived. [Source and survey replay](moving_observer.py) · [Dust construction and finite-survey error analysis](../../../../interval_echo_published_records/spherical_dust/PROOF.md)
 
 ## Infer mass without a microscopic pull
 
@@ -72,5 +90,6 @@ From the research checkout run
 
 ```sh
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.shell_mass.replay --verify
+PYTHONPATH=code python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.shell_mass.moving_observer
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/ShellMass.lean)
 ```
