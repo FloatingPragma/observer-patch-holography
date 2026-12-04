@@ -2,6 +2,8 @@
 
 **OpenWave row 19 remains open.** The finite experiments distinguish a shared correlation, the work required to act on it, and the measurements that would establish a gravitational source. They also test a separate candidate for the official stable neutral massive excitation. [Gravity proof chain, error bounds and independent submission audit](GRAVITY_CHAIN.md)
 
+On the current Level 202 release, two native births give the first joint modular-score input on a matched electric chart. Keeping or dropping the observer's branch label gives distinguishable exact responses, while the measured late material and electric field agree across all four preparations. [Two-collar source and late-reader controls](TWO_COLLAR_SOURCE.md)
+
 The Level 202 neutral three-tag chamber adds a finite bound on a below-breakup cohort. Its energy and retention refer to the commissioned chamber. [Joint charge, energy and connected-occupation test](FILTERED_NEUTRAL.md)
 
 | What observers read | What the tested records establish |
