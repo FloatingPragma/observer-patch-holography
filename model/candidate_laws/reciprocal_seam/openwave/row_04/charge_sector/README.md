@@ -4,7 +4,7 @@ A strict double–vacancy contact creates two singly occupied homes. In the shar
 
 ## What the spectrum implies
 
-The joint (load, charge/e) spectrum is (0, 0) on vacancy, (1, +⅓) on each of three colour labels, (1, 0) and (1, −1) on the two weak labels, and (2, −1) on the double. Take the input at the born home to be (1, −1). Enumerate all ordered output pairs with the same total load and charge. Their span contains every output permitted by those conservation laws, including coherent superpositions and states correlated with an unobserved field. If only one home reading occurs in that span, its calibrated home detector reports that reading with probability one. This conclusion needs the conserved *sharp sector* for an individual preparation. Equality of two ensemble means alone would be insufficient. [Signed-port calibration](../../row_01/regional_moments.py) · [Native repair and electric balance](../../../SPEC.md#electric-seams) · [Enumerated spectra](counts.json)
+The joint (load, charge/e) spectrum is (0, 0) on vacancy, (1, +⅓) on each of three colour labels, (1, 0) and (1, −1) on the two weak labels, and (2, −1) on the double. Take the input at the born home to be (1, −1). Enumerate all ordered output pairs with the same total load and charge. Their span contains every output permitted by those conservation laws, including coherent superpositions and states correlated with an unobserved field. If only one home reading occurs in that span, its calibrated home detector reports that reading with probability one. This conclusion needs the conserved *sharp sector* for an individual preparation. Equality of two ensemble means alone would be insufficient. [Signed-port calibration](../../row_01/regional_moments.py) · [Native repair and electric balance](../../../SPEC.md#electric-seams) · [Enumerated spectra](counts.json) · [Formal charge-history implication](ChargeHistory.lean)
 
 | Peer's incoming load and charge | Later contacts | Does conservation force the home to read (1, −e)? | If both addressed loads also stay fixed |
 | --- | ---: | --- | --- |
@@ -40,6 +40,12 @@ Release `20261203-electric-seams-v1`, run `level202-r3000`, manifest SHA-256 `4c
 
 ```sh
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.charge_sector.census "$RUN_DIRECTORY" --verify
+```
+
+The Lean proof gives four specific implications. `lower_iff_readings` identifies the native stock line from the calibrated load and charge. `lower_at_each_receipt` carries this reading through every verified zero-current prefix with one surviving load. `both_lower_iff_totals` and `lower_pair_after_contact` certify the saturated two-stock case. The archive supplies the measured signed currents and mutually endorsed loads. The proof does not assume that the quiet service preserves a hidden phase.
+
+```sh
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_04/charge_sector/ChargeHistory.lean)
 ```
 
 This was a retrospective analysis of the complete reporting core on a single sharp electric preparation. The table counts contacts, including repeated contacts of the same born home. Its entries carry no statistical extrapolation to another seed or to unobserved service.
