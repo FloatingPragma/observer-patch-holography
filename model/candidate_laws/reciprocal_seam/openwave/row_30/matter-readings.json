@@ -1,0 +1,705 @@
+{
+  "cells_per_direction": 48,
+  "shots_per_material_bank": 262144,
+  "source": {
+    "launch_owner": 0,
+    "neutral_uppers": 1,
+    "partial_exchanges": 2303,
+    "relay_swaps": 2303,
+    "occupied_site_phase_settings": 2304
+  },
+  "calibration": {
+    "hand_owner": 0,
+    "hand_calibration_clicks": [
+      [
+        322393,
+        210206,
+        296487,
+        264314
+      ],
+      [
+        156853,
+        325151,
+        130632,
+        30027
+      ],
+      [
+        154900,
+        24686,
+        301889,
+        93264
+      ]
+    ],
+    "hand_event_clicks": [
+      [
+        322376,
+        211384,
+        297065,
+        264460
+      ],
+      [
+        261117,
+        299052,
+        51335,
+        261810
+      ],
+      [
+        321240,
+        136744,
+        23954,
+        163209
+      ]
+    ],
+    "hand_pulses_per_exchange_exposure": 2,
+    "elapsed_exposures": [
+      0.5,
+      4.0
+    ],
+    "single_seam_B_clicks": [
+      15976,
+      216642
+    ],
+    "hand_alias_check_clicks": [
+      154812,
+      24594,
+      301968,
+      93223
+    ],
+    "alias_check_exposure": 3.0,
+    "single_seam_gain_micro": [
+      499167,
+      501098
+    ]
+  },
+  "translation_standards": [
+    {
+      "prepared_axis": 0,
+      "route_sense": 1,
+      "translation_plus_clicks": [
+        [
+          131404,
+          196399
+        ],
+        [
+          130599,
+          130923
+        ]
+      ]
+    },
+    {
+      "prepared_axis": 0,
+      "route_sense": -1,
+      "translation_plus_clicks": [
+        [
+          131206,
+          65463
+        ],
+        [
+          131322,
+          131040
+        ]
+      ]
+    },
+    {
+      "prepared_axis": 1,
+      "route_sense": 1,
+      "translation_plus_clicks": [
+        [
+          130992,
+          131555
+        ],
+        [
+          130983,
+          196226
+        ]
+      ]
+    },
+    {
+      "prepared_axis": 1,
+      "route_sense": -1,
+      "translation_plus_clicks": [
+        [
+          131033,
+          130866
+        ],
+        [
+          130948,
+          65462
+        ]
+      ]
+    }
+  ],
+  "held_records": [
+    {
+      "bank": "release-00",
+      "translation_plus_clicks": [
+        [
+          51094,
+          27178
+        ],
+        [
+          97157,
+          257791
+        ]
+      ],
+      "B_clicks": [
+        763,
+        46736
+      ],
+      "alias_check_B_clicks": 26866,
+      "read_winding_indices": [
+        31,
+        14
+      ],
+      "lattice_forecast_micro": [
+        108580,
+        109001
+      ],
+      "lattice_point_forecast_micro": 108790,
+      "two_booking_bands_micro": [
+        [
+          108013,
+          109944
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        108580,
+        109001
+      ],
+      "temporal_half_beat_micro": [
+        108013,
+        109913
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-01",
+      "translation_plus_clicks": [
+        [
+          65527,
+          17491
+        ],
+        [
+          97312,
+          257522
+        ]
+      ],
+      "B_clicks": [
+        1100,
+        65197
+      ],
+      "alias_check_B_clicks": 38202,
+      "read_winding_indices": [
+        32,
+        14
+      ],
+      "lattice_forecast_micro": [
+        130308,
+        130813
+      ],
+      "lattice_point_forecast_micro": 130561,
+      "two_booking_bands_micro": [
+        [
+          129561,
+          131492
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        130337,
+        130842
+      ],
+      "temporal_half_beat_micro": [
+        129561,
+        131492
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-02",
+      "translation_plus_clicks": [
+        [
+          97007,
+          4516
+        ],
+        [
+          97111,
+          257745
+        ]
+      ],
+      "B_clicks": [
+        3690,
+        177015
+      ],
+      "alias_check_B_clicks": 114902,
+      "read_winding_indices": [
+        34,
+        14
+      ],
+      "lattice_forecast_micro": [
+        240779,
+        241711
+      ],
+      "lattice_point_forecast_micro": 241245,
+      "two_booking_bands_micro": [
+        [
+          240149,
+          242080
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        242018,
+        242955
+      ],
+      "temporal_half_beat_micro": [
+        240149,
+        242080
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-03",
+      "translation_plus_clicks": [
+        [
+          234709,
+          51179
+        ],
+        [
+          97478,
+          257771
+        ]
+      ],
+      "B_clicks": [
+        38482,
+        27
+      ],
+      "alias_check_B_clicks": 129487,
+      "read_winding_indices": [
+        43,
+        14
+      ],
+      "lattice_forecast_micro": [
+        786464,
+        789506
+      ],
+      "lattice_point_forecast_micro": 787985,
+      "two_booking_bands_micro": [
+        [
+          781812,
+          783770
+        ],
+        [
+          787026,
+          788984
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        871963,
+        875336
+      ],
+      "temporal_half_beat_micro": [
+        787026,
+        788701
+      ],
+      "long_wave_forecast_overlaps": false
+    },
+    {
+      "bank": "release-04",
+      "translation_plus_clicks": [
+        [
+          65963,
+          17815
+        ],
+        [
+          65572,
+          244712
+        ]
+      ],
+      "B_clicks": [
+        0,
+        0
+      ],
+      "alias_check_B_clicks": 0,
+      "read_winding_indices": [
+        32,
+        16
+      ],
+      "lattice_forecast_micro": [
+        0,
+        1
+      ],
+      "lattice_point_forecast_micro": 0,
+      "two_booking_bands_micro": [
+        [
+          0,
+          1556
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        0,
+        1
+      ],
+      "temporal_half_beat_micro": [
+        0,
+        1556
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-05",
+      "translation_plus_clicks": [
+        [
+          81292,
+          10002
+        ],
+        [
+          65596,
+          244466
+        ]
+      ],
+      "B_clicks": [
+        274,
+        17664
+      ],
+      "alias_check_B_clicks": 9879,
+      "read_winding_indices": [
+        33,
+        16
+      ],
+      "lattice_forecast_micro": [
+        65294,
+        65547
+      ],
+      "lattice_point_forecast_micro": 65420,
+      "two_booking_bands_micro": [
+        [
+          64684,
+          66616
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        65340,
+        65594
+      ],
+      "temporal_half_beat_micro": [
+        64684,
+        66415
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-06",
+      "translation_plus_clicks": [
+        [
+          114117,
+          1124
+        ],
+        [
+          65308,
+          244727
+        ]
+      ],
+      "B_clicks": [
+        2498,
+        129713
+      ],
+      "alias_check_B_clicks": 79840,
+      "read_winding_indices": [
+        35,
+        16
+      ],
+      "lattice_forecast_micro": [
+        194765,
+        195519
+      ],
+      "lattice_point_forecast_micro": 195142,
+      "two_booking_bands_micro": [
+        [
+          194088,
+          196019
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        196022,
+        196781
+      ],
+      "temporal_half_beat_micro": [
+        194088,
+        196019
+      ],
+      "long_wave_forecast_overlaps": false
+    },
+    {
+      "bank": "release-07",
+      "translation_plus_clicks": [
+        [
+          244500,
+          65743
+        ],
+        [
+          65589,
+          244545
+        ]
+      ],
+      "B_clicks": [
+        31497,
+        25003
+      ],
+      "alias_check_B_clicks": 190433,
+      "read_winding_indices": [
+        44,
+        16
+      ],
+      "lattice_forecast_micro": [
+        705929,
+        708660
+      ],
+      "lattice_point_forecast_micro": 707294,
+      "two_booking_bands_micro": [
+        [
+          705939,
+          707870
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        784090,
+        787123
+      ],
+      "temporal_half_beat_micro": [
+        705939,
+        707870
+      ],
+      "long_wave_forecast_overlaps": false
+    },
+    {
+      "bank": "release-08",
+      "translation_plus_clicks": [
+        [
+          80965,
+          9949
+        ],
+        [
+          38343,
+          223792
+        ]
+      ],
+      "B_clicks": [
+        917,
+        54115
+      ],
+      "alias_check_B_clicks": 31232,
+      "read_winding_indices": [
+        33,
+        18
+      ],
+      "lattice_forecast_micro": [
+        117121,
+        117575
+      ],
+      "lattice_point_forecast_micro": 117348,
+      "two_booking_bands_micro": [
+        [
+          116946,
+          118877
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        117121,
+        117575
+      ],
+      "temporal_half_beat_micro": [
+        116946,
+        118762
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-09",
+      "translation_plus_clicks": [
+        [
+          97237,
+          4390
+        ],
+        [
+          38432,
+          224054
+        ]
+      ],
+      "B_clicks": [
+        1158,
+        65336
+      ],
+      "alias_check_B_clicks": 38198,
+      "read_winding_indices": [
+        34,
+        18
+      ],
+      "lattice_forecast_micro": [
+        130308,
+        130813
+      ],
+      "lattice_point_forecast_micro": 130561,
+      "two_booking_bands_micro": [
+        [
+          129715,
+          131646
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        130326,
+        130831
+      ],
+      "temporal_half_beat_micro": [
+        129715,
+        131646
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-10",
+      "translation_plus_clicks": [
+        [
+          130881,
+          0
+        ],
+        [
+          38456,
+          223559
+        ]
+      ],
+      "B_clicks": [
+        2718,
+        142241
+      ],
+      "alias_check_B_clicks": 88831,
+      "read_winding_indices": [
+        36,
+        18
+      ],
+      "lattice_forecast_micro": [
+        206762,
+        207562
+      ],
+      "lattice_point_forecast_micro": 207162,
+      "two_booking_bands_micro": [
+        [
+          206049,
+          207979
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        207669,
+        208473
+      ],
+      "temporal_half_beat_micro": [
+        206049,
+        207979
+      ],
+      "long_wave_forecast_overlaps": true
+    },
+    {
+      "bank": "release-11",
+      "translation_plus_clicks": [
+        [
+          252054,
+          81176
+        ],
+        [
+          38437,
+          224144
+        ]
+      ],
+      "B_clicks": [
+        25068,
+        88876
+      ],
+      "alias_check_B_clicks": 236291,
+      "read_winding_indices": [
+        45,
+        18
+      ],
+      "lattice_forecast_micro": [
+        628591,
+        631023
+      ],
+      "lattice_point_forecast_micro": 629807,
+      "two_booking_bands_micro": [
+        [
+          629054,
+          630984
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        695890,
+        698582
+      ],
+      "temporal_half_beat_micro": [
+        629054,
+        630984
+      ],
+      "long_wave_forecast_overlaps": false
+    },
+    {
+      "bank": "release-12",
+      "translation_plus_clicks": [
+        [
+          97663,
+          257737
+        ],
+        [
+          97388,
+          4424
+        ]
+      ],
+      "B_clicks": [
+        3864,
+        177140
+      ],
+      "alias_check_B_clicks": 114686,
+      "read_winding_indices": [
+        14,
+        34
+      ],
+      "lattice_forecast_micro": [
+        240779,
+        241711
+      ],
+      "lattice_point_forecast_micro": 241245,
+      "two_booking_bands_micro": [
+        [
+          240276,
+          242207
+        ]
+      ],
+      "long_wave_forecast_micro": [
+        242018,
+        242955
+      ],
+      "temporal_half_beat_micro": [
+        240276,
+        242196
+      ],
+      "long_wave_forecast_overlaps": true
+    }
+  ],
+  "site_copy_control": {
+    "translation_plus_clicks": [
+      [
+        130776,
+        130769
+      ],
+      [
+        131151,
+        131362
+      ]
+    ],
+    "B_clicks": [
+      44373,
+      147682
+    ],
+    "alias_check_B_clicks": 151927
+  },
+  "ordinary_quiet_control_B_clicks": [
+    0,
+    0
+  ]
+}

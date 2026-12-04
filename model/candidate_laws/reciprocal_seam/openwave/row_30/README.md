@@ -1,4 +1,21 @@
-# Row 30 · Matter-wave dispersion on the Level 202 slice
+# Row 30 · Which matter waves obey a Klein–Gordon relation?
+
+A neutral stock propagating freely on a periodic array of twelve-port cells has seven pairs of conical material bands. On the lowest pair, two independently timed frequencies depart with opposite signs from the same stationary material reference. A fixed transverse phase offset gives a massive longitudinal Klein–Gordon limit with a bounded error. All 30 internal bonds and three distinct external mouths are active in each cell throughout flight. The repeated array uses the physical geometry of Level 202 owner 1431127786. Its choice of periodic wiring and continuous material exposure specifies a comparison on the Reciprocal Seam bonds. [Full-port spectral proof](CELL_SPECTRUM.md) · [Held frequencies and packet arrivals](CELL_READINGS.md)
+
+On the repeated physical cell array, two packets reached mean strip displacements of −8.978 and +8.984 after 1,024 clock alternations. The ordinary-service control gave +0.001. At zero longitudinal offset a nonzero transverse winding produced a positive valley-referenced frequency between 0.000079967 and 0.000080131 in exchange units. The opposite branch gave a negative reading. [Measured frequencies and terminal strip counts](cell-readings.json)
+
+**Partial on Reciprocal Seam.** The mass-frequency term here is set by transverse phase, and the dispersed energy is measured relative to a valley reference. The complete Level 1 sphere has 960 physical ports and 105 enrolled gateways. An energy-dependent reduction to 80 owner readings predicts 0.681742 arrival probability at one held receiver. Direct evolution on the physical ports gave 358,054 arrivals in 524,288 simulated launches. At another receiver, rebooking the missing gateways changed zero arrivals to 357,687. The ordinary one-stock primary sweep gives quiet services throughout. Applying the periodic mass shell to the unmodified release would require its own freely propagating source, clock and spatial readings. [Sphere and resolved gateway comparisons](PORT_GRAPH.md) · [Different input mouths at identical cell load](PORT_TRANSFER.md)
+
+| Observer comparison | What it distinguishes |
+| --- | --- |
+| [Regular screen with one shared register per owner](MATTER_BAND.md) | The exact envelope dispersion has gapped, gapless and flat transverse sectors. Three clock bookings resolve an alias in the [independent phase measurements](MATTER_READINGS.md). |
+| [Localized neutral packet and two energy references](MATTER_TRANSPORT.md) | Identical initial loads travel in opposite directions. A positive energy read against a parked stock can fall with momentum while the magnitude relative to an active valley increases. |
+| [Open Level 202 camera](CAMERA_MATTER.md) | The regular Dirac preparation gives over 4.67 million B detections on the enrolled aperture, against zero on the torus. An exactly dark central receiver can coexist with other receivers detecting the stock. |
+| [Routing through physical ports](ROUTED_MATTER.md) | A sequence of actual exchanges realizes the shared-register experiment to a uniform error. The passive twelve-port spectrum above uses a fixed Hamiltonian without those operations. |
+
+Run `python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_30` from the repository root. The tests exercise the deposited records and retain the sharp-primary, driven-guide and field-only controls below.
+
+## Sharp repairs, clocked circuits and field controls
 
 The radius-7,904 three-face comparison resolves three field frequencies in a charged receiver's records. Removing the neutral daughter preserves the complete observed response. An empty field circulation reproduces its time variation. Separately, a signed sharp load difference traverses four ordinary contacts, but the finite material-only transition weights have no nontrivial phase. [Three-face receiver](COLLECTIVE_RESPONSE.md) · [Unbooked load disturbance](SHARP_MATERIAL_DISTURBANCE.md) · [Ordinary spectrum proof](ORDINARY_SPECTRUM.md) · [OpenWave criterion as observer records](../OBSERVER_CRITERIA_09_30.md)
 
