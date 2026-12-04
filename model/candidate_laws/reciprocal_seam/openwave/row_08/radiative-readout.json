@@ -1,0 +1,340 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "shard": "level202-r7904",
+  "source": [
+    1557806150,
+    1557806151
+  ],
+  "service_rank": 49,
+  "archive_source_outward_thirds": -3,
+  "far_seam": [
+    1557806886,
+    1557806887
+  ],
+  "field_step": "1/3",
+  "energy_unit": "native squared-field unit with signed flux measured in e",
+  "effective_resistance": "169/204",
+  "initial_relative_electrostatic_energy": "169/408",
+  "stationary_reference_field_energy": "1399/1224",
+  "clear_minus_held_far_flux_e": [
+    "0",
+    "0",
+    "0",
+    "1/729",
+    "5/729",
+    "1028/59049",
+    "4996/177147"
+  ],
+  "first_far_contrast_tick": 3,
+  "far_six_difference_determinant": "-68/3486784401",
+  "far_flux_bin_e": "1/16777216",
+  "held_strict_input": {
+    "post_material_on_source": [
+      0,
+      6
+    ],
+    "far_flux_e": [
+      "13/51",
+      "13/51",
+      "13/51",
+      "13/51",
+      "13/51",
+      "13/51",
+      "13/51"
+    ],
+    "far_energy": "0",
+    "far_energy_from_24_bit_reads_interval": [
+      "0",
+      "52132806244613/711617154820532600832"
+    ],
+    "total_field_energy_after": "301/306"
+  },
+  "ordinary_restored_reference": {
+    "post_material_on_source": [
+      5,
+      4
+    ],
+    "far_flux_e": [
+      "53/204",
+      "53/204",
+      "53/204",
+      "53/204",
+      "53/204",
+      "53/204",
+      "53/204"
+    ],
+    "far_energy": "0",
+    "far_energy_from_24_bit_reads_interval": [
+      "0",
+      "52132806244613/711617154820532600832"
+    ],
+    "total_field_energy_after": "1399/1224"
+  },
+  "trials": [
+    {
+      "incoming_cycle_multiple": -1,
+      "initial_total_field_energy": "77/72",
+      "outcomes": {
+        "retained": {
+          "measurement": {
+            "post_material_on_source": [
+              4,
+              5
+            ],
+            "far_flux_e": [
+              "53/204",
+              "53/204",
+              "53/204",
+              "12811/49572",
+              "12539/49572",
+              "973295/4015332",
+              "2789869/12045996"
+            ],
+            "far_energy": "35/408",
+            "far_energy_from_24_bit_reads_interval": [
+              "2540699908215323981/29650714784188858368",
+              "1274559768805670597/14825357392094429184"
+            ],
+            "total_field_energy_after": "77/72"
+          },
+          "branches": [
+            {
+              "collar": [
+                0,
+                -2
+              ],
+              "amplitude": "1/2"
+            },
+            {
+              "collar": [
+                1,
+                -2
+              ],
+              "amplitude": "1/2"
+            }
+          ],
+          "probability_per_strict_input": "1/2",
+          "change_in_total_field_energy": "0"
+        },
+        "cleared": {
+          "measurement": {
+            "post_material_on_source": [
+              5,
+              4
+            ],
+            "far_flux_e": [
+              "53/204",
+              "53/204",
+              "53/204",
+              "53/204",
+              "53/204",
+              "53/204",
+              "53/204"
+            ],
+            "far_energy": "0",
+            "far_energy_from_24_bit_reads_interval": [
+              "0",
+              "52132806244613/711617154820532600832"
+            ],
+            "total_field_energy_after": "1399/1224"
+          },
+          "branches": [
+            {
+              "collar": [
+                0,
+                -2
+              ],
+              "amplitude": "-1/2"
+            },
+            {
+              "collar": [
+                1,
+                -2
+              ],
+              "amplitude": "-1/2"
+            }
+          ],
+          "probability_per_strict_input": "1/2",
+          "change_in_total_field_energy": "5/68"
+        }
+      }
+    },
+    {
+      "incoming_cycle_multiple": 0,
+      "initial_total_field_energy": "301/306",
+      "outcomes": {
+        "retained": {
+          "measurement": {
+            "post_material_on_source": [
+              4,
+              5
+            ],
+            "far_flux_e": [
+              "13/51",
+              "13/51",
+              "13/51",
+              "13/51",
+              "13/51",
+              "13/51",
+              "13/51"
+            ],
+            "far_energy": "0",
+            "far_energy_from_24_bit_reads_interval": [
+              "0",
+              "52132806244613/711617154820532600832"
+            ],
+            "total_field_energy_after": "301/306"
+          },
+          "branches": [
+            {
+              "collar": [
+                0,
+                -2
+              ],
+              "amplitude": "1/2"
+            },
+            {
+              "collar": [
+                1,
+                -2
+              ],
+              "amplitude": "1/2"
+            }
+          ],
+          "probability_per_strict_input": "1/2",
+          "change_in_total_field_energy": "0"
+        },
+        "cleared": {
+          "measurement": {
+            "post_material_on_source": [
+              5,
+              4
+            ],
+            "far_flux_e": [
+              "13/51",
+              "13/51",
+              "13/51",
+              "3176/12393",
+              "3244/12393",
+              "273355/1003833",
+              "852569/3011499"
+            ],
+            "far_energy": "35/408",
+            "far_energy_from_24_bit_reads_interval": [
+              "365659422778927412947/4269702928923195604992",
+              "366871470006280618223/4269702928923195604992"
+            ],
+            "total_field_energy_after": "188/153"
+          },
+          "branches": [
+            {
+              "collar": [
+                0,
+                -2
+              ],
+              "amplitude": "-1/2"
+            },
+            {
+              "collar": [
+                1,
+                -2
+              ],
+              "amplitude": "-1/2"
+            }
+          ],
+          "probability_per_strict_input": "1/2",
+          "change_in_total_field_energy": "25/102"
+        }
+      }
+    },
+    {
+      "incoming_cycle_multiple": 1,
+      "initial_total_field_energy": "77/72",
+      "outcomes": {
+        "retained": {
+          "measurement": {
+            "post_material_on_source": [
+              4,
+              5
+            ],
+            "far_flux_e": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "733/2916",
+              "749/2916",
+              "63161/236196",
+              "197131/708588"
+            ],
+            "far_energy": "35/408",
+            "far_energy_from_24_bit_reads_interval": [
+              "365659422778927412947/4269702928923195604992",
+              "366871470006280618223/4269702928923195604992"
+            ],
+            "total_field_energy_after": "77/72"
+          },
+          "branches": [
+            {
+              "collar": [
+                0,
+                -2
+              ],
+              "amplitude": "1/2"
+            },
+            {
+              "collar": [
+                1,
+                -2
+              ],
+              "amplitude": "1/2"
+            }
+          ],
+          "probability_per_strict_input": "1/2",
+          "change_in_total_field_energy": "0"
+        },
+        "cleared": {
+          "measurement": {
+            "post_material_on_source": [
+              5,
+              4
+            ],
+            "far_flux_e": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "737/2916",
+              "769/2916",
+              "67273/236196",
+              "217115/708588"
+            ],
+            "far_energy": "35/102",
+            "far_energy_from_24_bit_reads_interval": [
+              "54218476009870973843/158137145515673911296",
+              "54308235892017533107/158137145515673911296"
+            ],
+            "total_field_energy_after": "107/72"
+          },
+          "branches": [
+            {
+              "collar": [
+                0,
+                -2
+              ],
+              "amplitude": "-1/2"
+            },
+            {
+              "collar": [
+                1,
+                -2
+              ],
+              "amplitude": "-1/2"
+            }
+          ],
+          "probability_per_strict_input": "1/2",
+          "change_in_total_field_energy": "5/12"
+        }
+      }
+    }
+  ]
+}

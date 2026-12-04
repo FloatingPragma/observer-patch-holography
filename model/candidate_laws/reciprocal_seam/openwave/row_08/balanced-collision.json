@@ -1,0 +1,411 @@
+{
+  "guide": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r7904",
+    "native_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "custody_receipt_lf_sha256": "b42ef7bd8901e8071e492b14ded1b9f00659f05d93d841deabbb00cf3525ca02",
+    "shot_for_enrollment": 0,
+    "path": [
+      [
+        48006002,
+        3
+      ],
+      [
+        48006002,
+        4
+      ],
+      [
+        48006002,
+        5
+      ],
+      [
+        48006002,
+        0
+      ],
+      [
+        48006719,
+        3
+      ],
+      [
+        48006719,
+        2
+      ],
+      [
+        48006719,
+        4
+      ],
+      [
+        48006719,
+        5
+      ]
+    ],
+    "historical_design_path": [
+      [
+        1431127786,
+        3
+      ],
+      [
+        1431127786,
+        4
+      ],
+      [
+        1431127786,
+        5
+      ],
+      [
+        1431127786,
+        0
+      ],
+      [
+        1431127797,
+        3
+      ],
+      [
+        1431127797,
+        2
+      ],
+      [
+        1431127797,
+        4
+      ],
+      [
+        1431127797,
+        5
+      ]
+    ],
+    "native_key_offsets": [
+      1553065049,
+      1553065766
+    ]
+  },
+  "reference_placements": 70,
+  "field_and_matter_columns_checked": 490,
+  "reference_herald_from_sharp_seed": "1/70",
+  "endpoint_herald_given_reference": "3/35",
+  "joint_odd_herald_given_endpoint_herald": "1/4",
+  "complete_source_probability_per_issued": "3/9800",
+  "charge_changes_from_matched_preselection": [
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      -1
+    ]
+  ],
+  "exact": {
+    "source_energy_mean_exchange_units": "5/2",
+    "random_pair_odd_at_any_exposure": "1/4",
+    "joint_reference_return_at_any_exposure": 0,
+    "bare_reference_probability_after_discarding_pointers": "1/70",
+    "single_station_double_odd_with_gateway_held": 0,
+    "single_station_amplitude_moments_in_twice_H": [
+      "0",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "leading_single_station_probability_coefficient_at_exposure_power_6": "1/9216"
+  },
+  "material_spectrum_on_the_open_source": {
+    "minimal_polynomial_in_twice_energy_ascending": [
+      147784,
+      -1052464,
+      2880120,
+      -4269296,
+      3928432,
+      -2402184,
+      1011468,
+      -297704,
+      61134,
+      -8580,
+      784,
+      -42,
+      1
+    ],
+    "line_intervals_in_units_of_one_over_ten_million": [
+      [
+        1606470,
+        1606471
+      ],
+      [
+        5636806,
+        5636807
+      ],
+      [
+        7106739,
+        7106740
+      ],
+      [
+        9354909,
+        9354910
+      ],
+      [
+        13946841,
+        13946842
+      ],
+      [
+        14957696,
+        14957697
+      ],
+      [
+        20509332,
+        20509333
+      ],
+      [
+        21417028,
+        21417029
+      ],
+      [
+        22010668,
+        22010669
+      ],
+      [
+        27881041,
+        27881042
+      ],
+      [
+        29756329,
+        29756330
+      ],
+      [
+        35816134,
+        35816135
+      ]
+    ]
+  },
+  "simulation_seed": 2026120408,
+  "reads": [
+    {
+      "gateway": "open",
+      "exposure": 0,
+      "issued": 268435456,
+      "rejections_reference_endpoints_first_odd_second_odd": [
+        264599760,
+        3505791,
+        164875,
+        82069
+      ],
+      "accepted": 82961,
+      "counts_by_odd_pair_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        82961,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probability_both_original_pairs_even": 0.0,
+      "probability_both_pairs_odd_at_left": 0.0,
+      "probability_two_odd_pairs_at_either_station": 0.0
+    },
+    {
+      "gateway": "open",
+      "exposure": 4,
+      "issued": 268435456,
+      "rejections_reference_endpoints_first_odd_second_odd": [
+        264602160,
+        3504919,
+        164134,
+        82295
+      ],
+      "accepted": 81948,
+      "counts_by_odd_pair_mask": [
+        22720,
+        778,
+        7059,
+        2316,
+        7064,
+        1609,
+        35676,
+        0,
+        772,
+        28,
+        1586,
+        0,
+        2340,
+        0,
+        0,
+        0
+      ],
+      "probability_both_original_pairs_even": 0.8846739004,
+      "probability_both_pairs_odd_at_left": 0.028785797,
+      "probability_two_odd_pairs_at_either_station": 0.057571594
+    },
+    {
+      "gateway": "open",
+      "exposure": 16,
+      "issued": 268435456,
+      "rejections_reference_endpoints_first_odd_second_odd": [
+        264598403,
+        3508599,
+        164410,
+        82066
+      ],
+      "accepted": 81978,
+      "counts_by_odd_pair_mask": [
+        1458,
+        1984,
+        413,
+        7705,
+        392,
+        13708,
+        99,
+        0,
+        1991,
+        32448,
+        14047,
+        0,
+        7733,
+        0,
+        0,
+        0
+      ],
+      "probability_both_original_pairs_even": 0.0280666156,
+      "probability_both_pairs_odd_at_left": 0.0932043745,
+      "probability_two_odd_pairs_at_either_station": 0.1864087491
+    },
+    {
+      "gateway": "gateway_held",
+      "exposure": 0,
+      "issued": 268435456,
+      "rejections_reference_endpoints_first_odd_second_odd": [
+        264600382,
+        3505903,
+        164381,
+        82229
+      ],
+      "accepted": 82561,
+      "counts_by_odd_pair_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        82561,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probability_both_original_pairs_even": 0.0,
+      "probability_both_pairs_odd_at_left": 0.0,
+      "probability_two_odd_pairs_at_either_station": 0.0
+    },
+    {
+      "gateway": "gateway_held",
+      "exposure": 4,
+      "issued": 268435456,
+      "rejections_reference_endpoints_first_odd_second_odd": [
+        264602979,
+        3503973,
+        163746,
+        82555
+      ],
+      "accepted": 82203,
+      "counts_by_odd_pair_mask": [
+        49,
+        30,
+        1955,
+        0,
+        1881,
+        929,
+        76347,
+        0,
+        27,
+        8,
+        977,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probability_both_original_pairs_even": 0.9752453025,
+      "probability_both_pairs_odd_at_left": 0.0,
+      "probability_two_odd_pairs_at_either_station": 0.0
+    },
+    {
+      "gateway": "gateway_held",
+      "exposure": 16,
+      "issued": 268435456,
+      "rejections_reference_endpoints_first_odd_second_odd": [
+        264600026,
+        3506383,
+        164307,
+        82856
+      ],
+      "accepted": 81884,
+      "counts_by_odd_pair_mask": [
+        4239,
+        10072,
+        4285,
+        0,
+        4290,
+        10144,
+        4305,
+        0,
+        9962,
+        24246,
+        10341,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probability_both_original_pairs_even": 0.2082758084,
+      "probability_both_pairs_odd_at_left": 0.0,
+      "probability_two_odd_pairs_at_either_station": 0.0
+    }
+  ],
+  "collision_comparison": [
+    {
+      "model": "native",
+      "amplitude_moments_in_twice_H": [
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "10",
+        "259/2"
+      ],
+      "single_station_double_odd_probabilities": {
+        "4": 0.028785797,
+        "16": 0.0932043745
+      }
+    },
+    {
+      "model": "independent",
+      "amplitude_moments_in_twice_H": [
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "10",
+        "130"
+      ],
+      "single_station_double_odd_probabilities": {
+        "4": 0.0120803974,
+        "16": 0.1048419709
+      }
+    }
+  ]
+}
