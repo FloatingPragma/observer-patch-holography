@@ -6,12 +6,12 @@ On the repeated physical cell array, two packets reached mean strip displacement
 
 **Partial on Reciprocal Seam.** The mass-frequency term here is set by transverse phase, and the dispersed energy is measured relative to a valley reference. The complete Level 1 sphere has 960 physical ports and 105 enrolled gateways. An energy-dependent reduction to 80 owner readings predicts 0.681742 arrival probability at one held receiver. Direct evolution on the physical ports gave 358,054 arrivals in 524,288 simulated launches. At another receiver, rebooking the missing gateways changed zero arrivals to 357,687. The ordinary one-stock primary sweep gives quiet services throughout. Applying the periodic mass shell to the unmodified release would require its own freely propagating source, clock and spatial readings. [Sphere and resolved gateway comparisons](PORT_GRAPH.md) · [Different input mouths at identical cell load](PORT_TRANSFER.md)
 
-| Observer comparison | What it distinguishes |
-| --- | --- |
-| [Regular screen with one shared register per owner](MATTER_BAND.md) | The exact envelope dispersion has gapped, gapless and flat transverse sectors. Three clock bookings resolve an alias in the [independent phase measurements](MATTER_READINGS.md). |
-| [Localized neutral packet and two energy references](MATTER_TRANSPORT.md) | Identical initial loads travel in opposite directions. A positive energy read against a parked stock can fall with momentum while the magnitude relative to an active valley increases. |
-| [Open Level 202 camera](CAMERA_MATTER.md) | The regular Dirac preparation gives over 4.67 million B detections on the enrolled aperture, against zero on the torus. An exactly dark central receiver can coexist with other receivers detecting the stock. |
-| [Routing through physical ports](ROUTED_MATTER.md) | A sequence of actual exchanges realizes the shared-register experiment to a uniform error. The passive twelve-port spectrum above uses a fixed Hamiltonian without those operations. |
+Four internal controls test which features of the apparatus produce these records.
+
+- On a regular screen with one shared register per owner, the transverse sectors include gapped, gapless and flat bands. Three clock bookings resolve the frequency ambiguity of a single booking. [Screen spectrum](MATTER_BAND.md) · [Independent phase measurements](MATTER_READINGS.md)
+- Localized neutral packets with identical initial loads travel in opposite directions. As momentum increases, the positive energy measured against a parked stock can fall while the magnitude measured relative to the valley increases. [Two energy references](MATTER_TRANSPORT.md)
+- The regular Dirac preparation yields over 4.67 million B detections on the enrolled Level 202 aperture and zero on the torus. A dark central receiver can coexist with detections elsewhere. [Open-camera counts](CAMERA_MATTER.md)
+- A sequence of exchanges through the physical ports reproduces the shared-register experiment to a bounded error. The passive spectrum above uses a fixed Hamiltonian throughout the flight. [Routed material](ROUTED_MATTER.md)
 
 Run `python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_30` from the repository root. The tests exercise the deposited records and retain the sharp-primary, driven-guide and field-only controls below.
 
