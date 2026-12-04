@@ -44,6 +44,8 @@ Row 26 requires an attractive inverse-square acceleration and a coupling determi
 
 The exterior detector's ordinary and held agreement intervals can replace the nominated source settings in the boundary-clock forecast. Including an independent unknown tick phase for each arm gives held-minus-ordinary counts of **[−101, −49]**, **[0, 0]** or **[49, 101]** under the three proposed metrics. The same 99% simultaneous source confidence region covers both arms. The result is conditional on the metric and the added clock calibration. [Propagation of the measured source intervals](boundary.json)
 
+Five exterior receivers can also read all exposed stocks. For each opening the two birth outcomes multiply the guard multiplicity by four. The extra \(\log 4\) cancels from the capacity difference. If that difference measures \(\eta\,\Delta A\) at matched proper volume, the registered change from 6/11 to 25/44 predicts \(\eta\,\Delta A=-\log(5)/264\). Imposing this additional identification selects contraction. The three clock forecasts above test what the surveyed timing records alone establish about that identification. [Complete cut and area prediction](../rim_capacity/README.md#read-every-exposed-stock-on-the-six-owner-cut)
+
 From the OPH root, run the three acquisitions and the focused regressions. The run manifests for the radius-3,000 and radius-7,904 cuts and the Collider kernel digest are bound in the material receipt. The final command checks the finite statements in Lean.
 
 ```sh

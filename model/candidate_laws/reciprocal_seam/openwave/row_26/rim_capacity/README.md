@@ -38,6 +38,20 @@ A held, small increase in birth-sign agreement from 6/11 to 25/44 raises the int
 
 The measured interior derivative at the ordinary preparation is ln(5)/6. On a proper-ball attachment the independent coupling predicts dA/dx = −(2/3)ℓ★² ln 5 at fixed proper volume. At fixed proper radius r the small-ball identity instead gives dV/dx = −(2/9)rℓ★² ln 5 to leading order, with the same frame and scale. This follows by eliminating the curvature variation from the proper area and volume expansions. It is a geometric forecast, distinct from the directly observed loss of exterior choices.
 
+## Read every exposed stock on the six-owner cut
+
+The two exterior guards recover the **entire change in boundary stock capacity** across these preparations. Read the six named owners immediately after their five registered contacts. Five owners touch the exterior on seven reciprocal seams. On both Level 202 cuts, five disjoint source–receiver pairs suffice to read all five exposed stocks together. We calibrated all seven crossing exchanges on matched copies, transported each sharp stock to a neutral receiver, and reversed the exchange. The five-receiver circuit reproduced the individually calibrated readings in both operation orders for all 528 opening-labelled outcomes. Reversing the operations restored the stocks and seam pointers. Repeated ports at the same owner can read its same stock. The opening label is retained in the joint record. [Addresses, manifests and exact branch weights](full-cut.json) · [Native replay](full_cut.py)
+
+| Completions at the two guard readers | Include one birth outcome | Read every exposed stock |
+| ---: | ---: | ---: |
+| 1 | 2 | 4 |
+| 5 | 10 | 20 |
+| 25 | 50 | 100 |
+
+For **each** guard reading within **each** of the twelve openings, reading the two birth outcomes adds four equiprobable records. Reading either birth on its own adds two. Counting the opening and all exposed stocks gives 528 joint records. The complete rim therefore adds exactly $\log 4$ to the mean log multiplicity for every opening distribution. Subtract any two preparations and the offset cancels. The same proof works in all eleven normalized transfer directions. It covers stocks on this cut, with the stated pilots and readout, before later repairs. [Machine-checked cancellation](Survey.lean)
+
+**Area under the holographic reading.** Use the model identification that the change in boundary capacity at matched proper volume is $\eta\,\Delta A$, with the ordinary conversion $\eta>0$. Writing $x$ for birth-sign agreement, the decoded boundary then has $\eta[A(x)-A(6/11)]=-(x-6/11)\log(5)/6$ on the registered mixtures. At the held preparation $25/44$ this is exactly $-\log(5)/264$. For a small round region a smaller boundary at the same volume is a curvature prediction. The full-cut experiment establishes which observer records supply the changing information. Proper volume and area in a clock-and-ruler reconstruction enter through the model identification. The seven stock readings themselves carry no units of length. [Fixed-volume theorem and small-ball geometry](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L224)
+
 ## Weigh the material already at the two guards
 
 Measure all three enrolled bonds of each guard on fresh matched copies immediately after both births. Hold the exterior neighbours at neutral load one. Read the stored load-contrast term κ(Δload)² and the odd-exchange projector (I−S)/2 using the existing material generator. This meter interrogates the six bonds of the resting guards before sending either stock out. The ordinary guard singles are maximally mixed over five sharp refinements. Each neighbouring load is one. For an extreme guard the bond reads κ+1/2. For a single, its mean reading is 2/5. The latter follows because the exchanged branch overlaps the original exactly when both fine labels agree, with probability 1/5. The sharp exchange writes its charge difference to the electric pointer, which leaves this overlap criterion unchanged. A diagonal guard marginal suffices even at a neighbour whose weak stock is entangled with its birth partner. We enumerated the primary branches at their Born weights and read each bond on its own copy. [Six measured bonds and twelve source energies](receipt.json) · [Material contrast and exchange calibration](../../row_30/MATTER_BAND.md)
@@ -140,6 +154,7 @@ Use the sibling Collider checkout and the mounted electric release. The selected
 
 ~~~sh
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.acquire --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.full_cut --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.mobile --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.light --verify
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.rim_capacity.crossings --verify

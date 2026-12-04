@@ -1,6 +1,6 @@
 # Fixed-volume gravity test at observer 13
 
-On the shared and private guards of the six-owner source, three colour readers distinguish ordinary and held birth-sign agreement. The held colour counts predict 11.7342 to 11.7650 exchange units on twelve bonds. An independent energy meter reads 11.7513. Changing the within-sign preparation exposes a sharp limit on agreement inference. The five-clock shutter readings also distinguish an arrival tree from a proper spatial ruler. [Guard measurements, energy forecast and ranging test](guard_reconstruction/README.md)
+Five exterior observers recovered every exposed stock on the six-owner cut. On each of twelve openings, reading the two birth outcomes multiplies the guard count by four. Thus the two guards already measure the entire change in this rim capacity. Under the fixed-volume holographic area assignment, raising birth agreement from 6/11 to 25/44 reduces the decoded area by ln(5)/(264η), where η is the ordinary entropy per area. [Both slices, theorem and exact prediction](rim_capacity/README.md#read-every-exposed-stock-on-the-six-owner-cut)
 
 Two exterior matter probes calibrated to the same free dispersion read opposite signed impulses from a neutral source switch of 16.5 material-energy units. Ordinary exchange predicts both, and a reversible outward stroke costs half a unit. A fixed-volume experiment admits different active stress assignments. [Same-source stress and metric test](../row_26/source_force/README.md)
 
@@ -39,6 +39,8 @@ On the complete 80-observer v3 sphere, observer 13's clocked agreements support 
 Separate endpoint challenges test whether the ranges inferred by observer 13 predict the return times read by observers A and B. [Gravity from shared range and area measurements](SHARED_GEOMETRY.md)
 
 Stations 1 and 3 also weighed a repair and surveyed its surroundings in 31 matched insertions. The site-work collector recovered one gap per repair. Eleven sets of timing triangles closed, and every one failed an exact proper-sphere consistency check. [Energy, regional entropy and the boundary on the same insertions](WEIGHED_SOURCE.md)
+
+On the shared and private guards of the six-owner source, three colour readers distinguish ordinary and held birth-sign agreement. The held colour counts predict 11.7342 to 11.7650 exchange units on twelve bonds. An independent energy meter reads 11.7513. Changing the within-sign preparation exposes a sharp limit on agreement inference. The five-clock shutter readings also distinguish an arrival tree from a proper spatial ruler. [Guard measurements, energy forecast and ranging test](guard_reconstruction/README.md)
 
 ## What the observer measured
 

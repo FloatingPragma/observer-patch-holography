@@ -1,0 +1,333 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "owners": [
+    1597173349,
+    1597173351,
+    1597173354,
+    1597173357,
+    1597173365,
+    1597173370
+  ],
+  "enrolled_crossings": [
+    [
+      1597173351,
+      1597173348
+    ],
+    [
+      1597173351,
+      1597173350
+    ],
+    [
+      1597173354,
+      1597173355
+    ],
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173365,
+      1597173373
+    ],
+    [
+      1597173370,
+      1597173371
+    ],
+    [
+      1597173370,
+      1597173373
+    ]
+  ],
+  "joint_placement": [
+    [
+      1597173351,
+      1597173350
+    ],
+    [
+      1597173354,
+      1597173355
+    ],
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173365,
+      1597173373
+    ],
+    [
+      1597173370,
+      1597173371
+    ]
+  ],
+  "joint_records_read_in_both_orders": 528,
+  "guard_placement": [
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173370,
+      1597173373
+    ]
+  ],
+  "openings": [
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "birth_signs": [
+        0,
+        0
+      ],
+      "guard_words": 1,
+      "guards_and_one_birth": [
+        2,
+        2
+      ],
+      "exposed_words": 4,
+      "probability_per_exposed_word": "1/4"
+    },
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "birth_signs": [
+        0,
+        0
+      ],
+      "guard_words": 5,
+      "guards_and_one_birth": [
+        10,
+        10
+      ],
+      "exposed_words": 20,
+      "probability_per_exposed_word": "1/20"
+    },
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "birth_signs": [
+        0,
+        0
+      ],
+      "guard_words": 5,
+      "guards_and_one_birth": [
+        10,
+        10
+      ],
+      "exposed_words": 20,
+      "probability_per_exposed_word": "1/20"
+    },
+    {
+      "opening": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "birth_signs": [
+        0,
+        0
+      ],
+      "guard_words": 25,
+      "guards_and_one_birth": [
+        50,
+        50
+      ],
+      "exposed_words": 100,
+      "probability_per_exposed_word": "1/100"
+    },
+    {
+      "opening": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "birth_signs": [
+        0,
+        1
+      ],
+      "guard_words": 5,
+      "guards_and_one_birth": [
+        10,
+        10
+      ],
+      "exposed_words": 20,
+      "probability_per_exposed_word": "1/20"
+    },
+    {
+      "opening": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "birth_signs": [
+        0,
+        1
+      ],
+      "guard_words": 25,
+      "guards_and_one_birth": [
+        50,
+        50
+      ],
+      "exposed_words": 100,
+      "probability_per_exposed_word": "1/100"
+    },
+    {
+      "opening": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "birth_signs": [
+        1,
+        0
+      ],
+      "guard_words": 25,
+      "guards_and_one_birth": [
+        50,
+        50
+      ],
+      "exposed_words": 100,
+      "probability_per_exposed_word": "1/100"
+    },
+    {
+      "opening": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "birth_signs": [
+        1,
+        0
+      ],
+      "guard_words": 5,
+      "guards_and_one_birth": [
+        10,
+        10
+      ],
+      "exposed_words": 20,
+      "probability_per_exposed_word": "1/20"
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "birth_signs": [
+        1,
+        1
+      ],
+      "guard_words": 25,
+      "guards_and_one_birth": [
+        50,
+        50
+      ],
+      "exposed_words": 100,
+      "probability_per_exposed_word": "1/100"
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "birth_signs": [
+        1,
+        1
+      ],
+      "guard_words": 5,
+      "guards_and_one_birth": [
+        10,
+        10
+      ],
+      "exposed_words": 20,
+      "probability_per_exposed_word": "1/20"
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "birth_signs": [
+        1,
+        1
+      ],
+      "guard_words": 5,
+      "guards_and_one_birth": [
+        10,
+        10
+      ],
+      "exposed_words": 20,
+      "probability_per_exposed_word": "1/20"
+    },
+    {
+      "opening": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "birth_signs": [
+        1,
+        1
+      ],
+      "guard_words": 1,
+      "guards_and_one_birth": [
+        2,
+        2
+      ],
+      "exposed_words": 4,
+      "probability_per_exposed_word": "1/4"
+    }
+  ]
+}
