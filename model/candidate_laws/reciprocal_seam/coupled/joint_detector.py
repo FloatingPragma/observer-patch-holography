@@ -19,6 +19,7 @@ from .native import HERE, KERNEL_HASH
 
 RUN = HERE.parent / "runs/level202-r3000"
 RESULT = HERE / "joint-detector.json"
+BASES = HERE / "joint-detector-bases.json"
 SOURCE = "3b1c0ee61e84a850c5e3ff64c6fb6b67ade9c8ed"
 RH = "26359d2c32e95e5a602e051c6d450006950a0317"
 SCHEMA = "oph.reciprocal-seam.coupled.row.electric.v1"
@@ -31,6 +32,7 @@ HASHES = {
     "manifest.json": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
     "tables.bin": TABLE_HASH,
     "coupled_run.cpp": KERNEL_HASH,
+    "joint-detector-bases.json": "91374ca745dfaf7621e7db82dcad2ba1aa8cdcf6075b5872e44200ea2016d998",
     "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
 }
 RATE_SCALE = 10**12
@@ -217,13 +219,30 @@ def frame_allowance(intervals, radius):
             "anisotropy_upper": float(eta) if eta is not None else None}
 
 
-def directions(calibration, weights):
-    weight = np.repeat(np.sqrt(weights), 24)
-    left, singular, right = np.linalg.svd(calibration * weight, full_matrices=False)
-    first = np.argmax(abs(left) > .01, axis=0)
-    signs = np.sign(left[first, np.arange(left.shape[1])])
-    return (np.rint(left * signs * DIRECTION_SCALE).astype("int64").astype(object),
-            np.rint(right.T * signs * weight[:, None] * DIRECTION_SCALE).astype("int64").astype(object), singular)
+def load_bases(panel_order):
+    archive = json.loads(checked(BASES.name, BASES.read_bytes()))
+    if (archive["schema"] != "oph.reciprocal-seam.coupled.joint-detector-bases.v1"
+            or archive["release"] != RELEASE or archive["calibration_sha256"] != TABLE_HASH
+            or archive["denominator"] != DIRECTION_SCALE or archive["panel_order"] != panel_order):
+        raise ValueError("Detector basis provenance or coordinates differ")
+    return archive["designs"]
+
+
+def directions(calibration, weights, basis):
+    if basis["weights"] != weights.tolist():
+        raise ValueError("Detector basis weights differ from the enrolled design")
+    left = np.asarray(basis["input_numerators"], dtype=object)
+    right = np.asarray(basis["output_numerators"], dtype=object)
+    ports, blades = calibration.shape
+    for matrix, shape in ((left, (ports, ports)), (right, (blades, ports))):
+        if matrix.shape != shape or any(type(x) is not int or abs(x) > DIRECTION_SCALE for x in matrix.flat):
+            raise ValueError("Malformed detector basis numerators")
+    if np.any(right[np.repeat(weights == 0, 24)]):
+        raise ValueError("Detector basis includes a zero-weight panel")
+    # Singular values guide dimension selection and budget assumptions. The
+    # rational directions come from the bound protocol, including in tied spaces.
+    singular = np.linalg.svd(calibration * np.repeat(np.sqrt(weights), 24), compute_uv=False)
+    return left, right, singular
 
 
 def projection_variance_and_length(left, right, counts, arm):
@@ -272,8 +291,8 @@ def resolved_rank(intervals, bound):
     return sum(lo > bound for lo, _ in intervals)
 
 
-def projection(calibration, rates, counts, weights, alpha):
-    left, right, singular = directions(calibration, weights)
+def projection(calibration, rates, counts, weights, alpha, basis):
+    left, right, singular = directions(calibration, weights, basis)
     # Choose the largest predicted resolvable compression using only the table and denominators.
     excluded = []
     for k in range(12, 0, -1):
@@ -304,13 +323,17 @@ def projection(calibration, rates, counts, weights, alpha):
             "basis_denominator": DIRECTION_SCALE, "larger_dimensions_excluded_by_design": excluded}
 
 
-def acquisition(calibration, counts, enrollment_weights):
+def acquisition(calibration, counts, enrollment_weights, bases):
     # Fresh runs, one fixed full compression per proposal at 95%. Qualify the
     # attained per-setting quotas before applying the bound.
     proposals = {}
-    for design, weights in (("unit_weights", np.ones(4)), ("enrollment_weights", enrollment_weights),
-                            ("chart_30_only", np.array([1., 1., 0., 0.]))):
-        u, v, singular = directions(calibration, weights)
+    designs = (
+        ("unit_weights", np.ones(4), "unit_weights"),
+        ("enrollment_weights", enrollment_weights, "enrollment_weighted"),
+        ("chart_30_only", np.array([1., 1., 0., 0.]), "chart_30_only"),
+    )
+    for design, weights, basis_name in designs:
+        u, v, singular = directions(calibration, weights, bases[basis_name])
         if basis_condition_upper(u) > Fraction(1001, 1000):
             raise ValueError("Acquisition accuracy requires a near-isometric input basis")
         # Gain floors are projected design assumptions in the quantized coordinates.
@@ -357,6 +380,8 @@ def report(manifest=None):
     charts = select_charts(held)
     if charts != [30, 31]:
         raise ValueError("Enrolled menu differs from the structural certificate")
+    panel_order = [[c, a] for c in charts for a in ("raw", "corrected")]
+    bases = load_bases(panel_order)
     structure, model, _ = exact_structure(charts, entries, table)
     calibrated = table_probabilities(table)[charts, 1:25].copy()
     # Production sets these probabilities to 1/2 by the flux-sector argument.
@@ -378,7 +403,7 @@ def report(manifest=None):
         "corrected_single_chart": comparator_weights,
     }
     candidate_projections = {name: {"weights": design.tolist(),
-                                   **projection(calibrated, rates, counts, design, PROJECTION_ALPHA)}
+                                   **projection(calibrated, rates, counts, design, PROJECTION_ALPHA, bases[name])}
                              for name, design in designs.items()}
     for name in ("unit_weights", "rounded_enrollment_weighted"):
         for key in ("input_basis_integer_numerators", "output_basis_integer_numerators"):
@@ -393,7 +418,7 @@ def report(manifest=None):
             "seed": center["base_seed"], "selection": "All positive-enrollment charts, requiring every signed setting",
             "charts": charts, "trial_counts": [int(n) for n in enrollment],
             "minimum_signed_setting_counts": [int(n.min()) for n in counts],
-            "panel_order": [[c, a] for c in charts for a in ("raw", "corrected")],
+            "panel_order": panel_order,
             "coverage": "95% conditional on booked settings and independent owner outcomes within each marginal arm in the Born-draw model",
             "alpha": {"block_and_frame": float(BASELINE_ALPHA),
                       "each_of_four_projection_designs": float(PROJECTION_ALPHA)},
@@ -406,7 +431,7 @@ def report(manifest=None):
                            "calibrated_effective_rank_diagnostic": float(response_energy.sum()**2 / (response_energy**2).sum())},
             "candidate_projections": candidate_projections,
             "joint_population_rank_lower_95": max(direct_rank, *(p["rank_lower"] for p in candidate_projections.values())),
-            "acquisition_projections": acquisition(calibrated, counts, weights)}
+            "acquisition_projections": acquisition(calibrated, counts, weights, bases)}
     return data
 
 

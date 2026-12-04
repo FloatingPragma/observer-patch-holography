@@ -198,12 +198,27 @@ $w_j\lVert E_j\rVert^2$. Weyl's singular-value inequality certifies one
 direction for each sample singular value strictly above the error
 allowance. [Classical rectangular matrix Bernstein inequality, Tropp, Theorem 1.6](https://arxiv.org/abs/1004.4389)
 
-For the stronger check, let $L_k,V_k$ be leading left and right directions
-from an SVD of the weighted archived calibration. Write $M_0$ for the
-unweighted population concatenation. Absorb the square roots of the
-weights into the rows of $V_k$, giving $T_k$, and test the square
-compression $D_k=L_k^* M_0 T_k$. Use fixed rational rounded coefficients
-for both matrices. A setting contributes $A=u v^*$ with $u$ the
+For the projection check, let $L_k,V_k$ be the leading left and right
+directions chosen from an SVD of the weighted archived calibration. Write
+$M_0$ for the unweighted population concatenation. Absorb the square roots
+of the weights into the rows of $V_k$, giving $T_k$, and test the square
+compression $D_k=L_k^* M_0 T_k$. The rational coefficients of $L_k$ and
+$T_k$ are protocol inputs. [Detector bases](joint-detector-bases.json)
+
+The basis input records the full twelve-column matrices from the
+original certificate implementation at
+`aa882d7edf7c8fafcc66571ec1809b992b9750ae`, evaluated with Python 3.14.4,
+NumPy 2.4.4 and OpenBLAS 0.3.31.188.0. Its five weight designs cover all
+four count projections and all acquisition projections. The selected
+columns of both basis matrices agree exactly with the corresponding
+original receipt entries for the enrollment-weighted and corrected-only
+designs. The basis input is bound by SHA-256, calibration hash, panel
+order, denominator and design weights. A repeated singular value admits
+a rotation of the SVD vectors inside its eigenspace. The verifier
+uses the deposited rational coefficients and recomputes the projected
+count bounds and acquisition quotas in those coordinates.
+
+A setting contributes $A=u v^*$ with $u$ the
 transposed row of $L_k$ and $v$ the transposed row of $T_k$ for that
 setting's blade and arm. Its Bernoulli variance contribution is bounded by
 $v_{cpb}\operatorname{diag}(AA^*,A^*A)$, and its summand norm by
@@ -237,9 +252,9 @@ step $10^{-9}$ and defines the tested map itself. Exact rational
 Gram-matrix inertia verifies singular-value endpoints proposed by SVD.
 Upward bounds on the dilation variances are also checked by exact inertia
 or bounded by a maximum absolute row sum. The Bernstein logarithm and
-square root are rounded upward. Floating-point calibration and direction
-selection thus specify the test without deciding whether its measured
-singular value crosses the threshold.
+square root are rounded upward. The replay uses the calibrated singular
+values for dimension selection and budget assumptions. The crossing test
+uses the rational bases and verified bounds on the measured singular value.
 
 ### Frame moments and inversion
 

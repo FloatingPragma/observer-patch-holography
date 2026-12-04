@@ -2,6 +2,7 @@
 from fractions import Fraction
 import json
 from math import exp
+import sys
 
 import numpy as np
 import pytest
@@ -67,6 +68,39 @@ def test_arm_removal_and_cross_arm_controls():
     assert result["maximum_probability_difference"] < 5e-12
 
 
+def test_complete_receipt_replay_with_rotated_svd(monkeypatch, capsys):
+    # Construct another valid SVD of the released corrected chart-30 panel.
+    _, _, _, table, _ = detector.load_release()
+    p = detector.table_probabilities(table)[30, 1:25, :, 1].copy()
+    p[:, 22:] = .5
+    corrected = p[::2] - p[1::2]
+    weighted = np.zeros((12, 96))
+    weighted[:, 24:48] = corrected
+
+    original_svd = np.linalg.svd
+    u, singular, vh = original_svd(weighted, full_matrices=False)
+    np.testing.assert_allclose(singular[1:3], singular[1], atol=1e-14, rtol=0)
+    rotation = np.array([[.6, -.8], [.8, .6]])
+    u[:, 1:3] = u[:, 1:3] @ rotation
+    vh[1:3] = rotation.T @ vh[1:3]
+    np.testing.assert_allclose((u * singular) @ vh, weighted, atol=1e-14, rtol=0)
+
+    receipt = json.loads(detector.RESULT.read_bytes())
+    archived = receipt["candidate_projections"]["corrected_single_chart"]["input_basis_integer_numerators"]
+    # A sign convention cannot make these columns agree with the receipt.
+    assert np.max(np.abs(np.abs(u[:, 1:3]) - np.abs(np.asarray(archived)[:, 1:3]) / detector.DIRECTION_SCALE)) > .01
+
+    def alternate_svd(matrix, *args, **kwargs):
+        if kwargs.get("compute_uv", True) and np.array_equal(matrix, weighted):
+            return u, singular, vh
+        return original_svd(matrix, *args, **kwargs)
+
+    monkeypatch.setattr(np.linalg, "svd", alternate_svd)
+    monkeypatch.setattr(sys, "argv", ["joint_detector", "--verify"])
+    detector.main()
+    assert "rank lower bound 5" in capsys.readouterr().out
+
+
 def test_finite_sample_full_rank_from_a_rank_one_population():
     # Feasible counts from a population whose only nonzero contrast is .25.
     population = np.array([[.25, 0], [0, 0]])
@@ -128,7 +162,7 @@ def test_malformed_counts(damage):
 
 
 @pytest.mark.parametrize("path", [
-    detector.HERE / "row_schema.json", detector.RUN / "signed-detector-counts.npz",
+    detector.BASES, detector.HERE / "row_schema.json", detector.RUN / "signed-detector-counts.npz",
     detector.RUN / "signed-detector-summary.json",
 ])
 def test_release_hash_drift(path):
