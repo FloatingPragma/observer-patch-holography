@@ -74,7 +74,8 @@ def report():
         "both_inward_only": ([contact, *inward], KAPPA),
         "changed_load_cost": (range(len(bonds)), 4),
     }
-    controls = {name:{} for name in settings}
+    one_tag_controls = {name:{} for name in settings}
+    all_sector_controls = {name:{} for name in settings}
     for tag in TAGS:
         for guard in GUARDS:
             wave, links = prepare(survey, tag, guard)
@@ -101,26 +102,31 @@ def report():
             for name,(indices, kappa) in settings.items():
                 active = [links[i] for i in indices] + links[len(bonds):]
                 _, altered = powers(wave, active, kappa, 5)
-                controls[name][tag,guard] = phase_jet(altered,tag,5)
+                one_tag_controls[name][tag,guard] = phase_jet(altered,tag,5)
+                all_sector_controls[name][tag,guard] = stock_jets(altered,tag,mouth,5)[6]
 
     terms = {}
     for i, name in enumerate([*(f"local_tag_at_{j}" for j in range(6)), "one_tag_signed_exchange",
                               "all_sector_signed_exchange"]):
         terms[name] = [str(difference({arm:x[i][n] for arm,x in jets.items()}))
                        for n in range(len(jets[0,4][i]))]
-    control_series = {
-        name: [str(difference({arm:x[n] for arm,x in row.items()})) for n in range(6)]
-        for name,row in controls.items()
-    }
-    support = terms["one_tag_signed_exchange"]
-    require(support[:5] == ["0"]*5 and Q(support[5]) == Q(14641,640),
-            "The complete source differs in the first common transfer coefficient")
-    require(control_series["ring_and_guard"] == ["0"]*6
-            and all(Q(control_series[k][5]) == Q(support[5])/2
-                    for k in ("first_inward_only","second_inward_only"))
-            and control_series["both_inward_only"] == support
-            and control_series["changed_load_cost"] != support,
-            "Source or changed-law intervention failed to distinguish the transfer")
+    control_series = {}
+    for reader, controls, full, changed in (
+        ("one_tag_signed_exchange", one_tag_controls, Q(14641,640), Q(7123,1920)),
+        ("all_sector_signed_exchange", all_sector_controls, Q(1837,80), Q(901,240)),
+    ):
+        series = {
+            name: [str(difference({arm:x[n] for arm,x in row.items()})) for n in range(6)]
+            for name,row in controls.items()
+        }
+        require(terms[reader][:6] == ["0"]*5 + [str(full)],
+                f"The complete source differs in the first common {reader} coefficient")
+        for name, coefficient in (("ring_and_guard", 0), ("first_inward_only", full/2),
+                                  ("second_inward_only", full/2), ("both_inward_only", full),
+                                  ("changed_load_cost", changed)):
+            require(series[name] == ["0"]*5 + [str(coefficient)],
+                    f"{reader} differs on {name}")
+        control_series[reader] = series
     require(Q(terms["local_tag_at_1"][6]) * 12 == Q(terms["all_sector_signed_exchange"][5]),
             "Neighbour count differs from the incoming current at leading common order")
     avg = [difference({arm:x[i] for arm,x in values.items()}) for i in range(len(OBSERVABLES))]
@@ -133,7 +139,8 @@ def report():
                 inward_bonds=[bonds[i] for i in inward], hand_pair=survey["exterior_ring"][:2],
                 exposure=str(TIME), polynomial_degree=DEGREE-1, observable_order=OBSERVABLES,
                 scale=SCALE, arms=arms, mean_source_switch_coefficients=terms,
-                mean_one_tag_switch_controls=control_series,
+                mean_one_tag_switch_controls=control_series["one_tag_signed_exchange"],
+                mean_all_sector_switch_controls=control_series["all_sector_signed_exchange"],
                 mean_switch_picounits=[rounded_interval(x,bound) for x in avg],
                 mean_switch_with_hand_uncertainty_picounits=[rounded_interval(x,timed) for x in avg],
                 simultaneous_hand_coverage_at_least="997/1000")

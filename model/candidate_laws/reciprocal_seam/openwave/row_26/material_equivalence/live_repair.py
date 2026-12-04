@@ -44,14 +44,17 @@ def service(wave, tag, launch):
         left, right = (tag if j == at else 0 if j == vacancy else 4 for j in (EDGE, RIGHT))
         before = flight.pointer(lift, EDGE, tag) - flight.pointer(launch, EDGE, tag)
         writes = repair_terms(left, right, before)
-        if writes[0].collar is None:
-            flight.require(len(writes) == 1 and
+        if {left, right} != {0, 6}:
+            flight.require(len(writes) == 1 and writes[0].collar is None and
                            (writes[0].left, writes[0].right, writes[0].flux, writes[0].amplitude)
                            == (left, right, before, 1), "Quiet branch moved its tag")
             quiet[lift, vacancy] = tuple(2*v for v in pair)
             continue
 
-        flight.require(tag == 6 and {left, right} == {0, 6}, "Another strict repair appeared")
+        contrast = flight.load(left)-flight.load(right)
+        expected = {(coin,contrast) for coin in (0,1)}
+        flight.require(tag == 6 and len(writes) == 4 and {w.collar for w in writes} == expected,
+                       "Strict service lost a coin or its oriented contrast")
         for w in writes:
             flight.require({w.left, w.right} == {4, 5} and CHARGE_THIRDS[w.left]+CHARGE_THIRDS[w.right]
                            == CHARGE_THIRDS[left]+CHARGE_THIRDS[right], "Wrong charged product")

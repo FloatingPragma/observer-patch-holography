@@ -77,16 +77,23 @@ parameter $t$ is local material-exchange exposure.
 | Neighbour reports the tag, regardless of other stocks | $(1837/960)t^6$ |
 
 The leading neighbour population derivative is half the signed exchange,
-as required by the bond continuity equation at this order. The exact
-one-tag coefficient is zero on the previously measured ring-plus-guard
-release at every order by its complement symmetry. Keeping just the inward
-guard bond to 1597173349 active in addition gives $14641/1280$ at fifth
-order. Keeping just the bond to 1597173354 gives the same coefficient.
-Together the two give the full eighteen-bond value at that order. On the
-same wiring and stock alphabet, replacing the load-square coefficient 8 by
-4 gives $7123/1920$. These interventions locate a source-contact contribution
-in the orientation and release being tested. Agreement at fifth order does
-not identify the entire later waveform of a reduced circuit.
+as required by the bond continuity equation at this order. In each control
+below the coefficients through fourth order vanish for both readers. The
+ring-plus-guard one-tag response also vanishes at every order by the
+complement symmetry of that circuit.
+
+| Released bonds and load-square coefficient | One-tag coefficient of $t^5$ | All-sector coefficient of $t^5$ |
+| --- | ---: | ---: |
+| Ring and guard contact, 8 | 0 | 0 |
+| Add only the inward guard bond to 1597173349, 8 | $14641/1280$ | $1837/160$ |
+| Add only the inward guard bond to 1597173354, 8 | $14641/1280$ | $1837/160$ |
+| Add both inward guard bonds, 8 | $14641/640$ | $1837/80$ |
+| All eighteen bonds, cost changed to 4 | $7123/1920$ | $901/240$ |
+
+For each reader, either inward bond on its own produces half the full
+eighteen-bond coefficient. Together they reproduce the full response
+through fifth order on this preparation. The later waveform can depend
+on the other source bonds.
 
 At nominal exposure $1/16$, the finite release bounds the mean all-sector
 change in $2J$ between $1.8061\times10^{-5}$ and $2.2158\times10^{-5}$.
