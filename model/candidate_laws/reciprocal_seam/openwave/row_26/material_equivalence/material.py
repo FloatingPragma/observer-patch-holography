@@ -7,7 +7,7 @@ from math import factorial, isqrt
 from pathlib import Path
 
 from tools.strict_json import load as read_json
-from ....electric import CHARGE_THIRDS, repair_terms, swap_term
+from ....electric import repair_terms, swap_term
 from ..rim_capacity.acquire import BIRTHS, GUARD, KAPPA, MANIFESTS, PRIVATE, SHARED, load
 from ..source_force.measure import ring_at
 
@@ -42,8 +42,8 @@ def enrolled_source():
             and tuple(map(tuple, archive["primary_pairs"])) == SHARED
             and tuple(map(tuple, archive["birth_pairs"])) == BIRTHS,
             "Different primary source owners, witness or repair order")
-    for shared, private in ((1,1),(0,1),(1,0)):
-        require([0,2,0,shared,2,private] in archive["primary_openings"], "Unenrolled source opening")
+    for shared in (0,1):
+        require([0,2,0,shared,2,1] in archive["primary_openings"], "Unenrolled source opening")
     peers = defaultdict(dict)
     for a,b in archive["edges"]:
         peers[a][b] = b
@@ -69,7 +69,11 @@ def verify_booking(force):
 
 def prepare(survey, tag, guard, *, private=4):
     """Keep the coherences inside each orthogonal primary collar record."""
-    verify_booking(survey)
+    wide = verify_booking(survey)
+    require(tag in (0,4) and guard in (0,4) and private in (0,4),
+            "The neutral recoil preparation requires a vacancy or an upper single")
+    require([0,2,0,load(guard),2,load(private)] in wide["archive"]["primary_openings"],
+            "Unenrolled source opening")
     ring = survey["exterior_ring"]
     source = survey["source_owners"]
     bonds = [tuple(e) for e in survey["source_bonds"]]

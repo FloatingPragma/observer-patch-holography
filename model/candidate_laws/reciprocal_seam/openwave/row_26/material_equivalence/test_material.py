@@ -134,6 +134,11 @@ def test_source_booking_rejects_substitutions(change):
         material.prepare(survey,0,4)
 
 
+def test_neutral_guard_cannot_be_replaced_by_a_charged_single_of_equal_load():
+    with pytest.raises(ValueError, match="neutral recoil preparation"):
+        material.prepare(json.loads(material.SURVEY.read_bytes()),0,5)
+
+
 def test_hand_decodes_the_observed_count_across_its_calibrated_branch():
     for exposure in (Q(0), Q(1, 32), Q(3, 32), Q(1, 8)):
         lower, upper = read.hand_probability(exposure)
