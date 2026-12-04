@@ -1,0 +1,133 @@
+{
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "paths": [
+    [
+      1597173358,
+      1597173359,
+      1597173357
+    ],
+    [
+      1597173375,
+      1597173373,
+      1597173370
+    ]
+  ],
+  "exposures": [
+    0,
+    1,
+    2
+  ],
+  "launch": [
+    "red",
+    "green"
+  ],
+  "response_coefficients_t0_t2_t4_t6_by_guard_load": [
+    [
+      "0",
+      "0",
+      "1/64",
+      "-263/4608"
+    ],
+    [
+      "0",
+      "0",
+      "1/64",
+      "-7/4608"
+    ],
+    [
+      "0",
+      "0",
+      "1/64",
+      "-263/4608"
+    ]
+  ],
+  "contrast_gain_by_guard_load": [
+    [
+      0.0,
+      0.0009022955359062086,
+      0.005615314832610999
+    ],
+    [
+      0.0,
+      0.014170673021597278,
+      0.1681467600684276
+    ],
+    [
+      0.0,
+      0.00090229553590621,
+      0.0056153148326110024
+    ]
+  ],
+  "conditional_guard_profiles": {
+    "1597173357": {
+      "agree": [
+        0.0,
+        0.0119592767739821,
+        0.1410581858624582
+      ],
+      "disagree": [
+        0.0,
+        0.014170673021597278,
+        0.1681467600684276
+      ],
+      "per_unit_agreement": [
+        0.0,
+        -0.0022113962476151775,
+        -0.027088574205969412
+      ],
+      "ordinary": [
+        0.0,
+        0.012964456886534454,
+        0.15337117413789883
+      ],
+      "held": [
+        0.0,
+        0.012914197880906836,
+        0.1527555247241268
+      ],
+      "held_minus_ordinary": [
+        0.0,
+        -5.025900562761858e-05,
+        -0.0006156494137720403
+      ]
+    },
+    "1597173370": {
+      "agree": [
+        0.0,
+        0.0119592767739821,
+        0.1410581858624582
+      ],
+      "disagree": [
+        0.0,
+        0.0119592767739821,
+        0.1410581858624582
+      ],
+      "per_unit_agreement": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordinary": [
+        0.0,
+        0.0119592767739821,
+        0.1410581858624582
+      ],
+      "held": [
+        0.0,
+        0.0119592767739821,
+        0.1410581858624582
+      ],
+      "held_minus_ordinary": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "closed_bond_gain_abs_bound": 1e-13,
+  "scope": "Commissioned two-bond native material generator after the opened births on matched copies. Only the named two bonds are exposed. This colour transfer is a material comparison in booked exposures, not a proper-distance measurement."
+}
