@@ -101,12 +101,22 @@ def run(archive):
             contrast = subtract(dark, blank)
             require(any(contrast.values()) and project(contrast, spacing)[center] == 0,
                     "Blind control not distinguished as specified")
+            repetitions = {}
+            for m in (-9, -3, -2, 2, 3, 9):
+                # prepare_wave repeats the actual circuit |m| times. It
+                # checks that stock and divergence are restored, not energy.
+                signal = acquire(chart, state, {source_face: m}, seam, set(indices))
+                datum = project(subtract(signal, blank), spacing)[center]
+                require(datum == m*ref, "Repeated winding changed the line rule")
+                repetitions[str(m)] = datum
             output[window].append({"seam": seam, "sample_ids": indices,
                  "reference": ref, "parked_increments": {
                      str(t): blank[t]["increment"] for t in indices}, "words": words,
-                 "off_menu_middle_face_nonzero_raw_and_zero_selected": True})
+                 "off_menu_middle_face_nonzero_raw_and_zero_selected": True,
+                 "held_repeat_windings": repetitions})
     return {"release": RELEASE, "manifest_sha256": MANIFEST, "wiring_sha256": wiring,
-            "no_raw_origin_word_used": True, "source_face": chart.faces[source_face],
+            "no_raw_origin_word_used": True,
+            "arbitrary_exact_circuit_repetition_without_a_resource_bound": "Additional model control, not a physical admissibility assertion. Each winding adds the same loop flux, so signed repeats up to K give 2K+1 distinguishable words after every registered window.", "source_face": chart.faces[source_face],
             "single_use_zero_error_capacity_under_declared_menu_messages": 3,
             "individual_recovery_every_authorized_read_window": True,
             "checked_individual_decodes": sum(len(v)*len(SYMBOLS) for v in output.values()),
@@ -127,7 +137,7 @@ if __name__ == "__main__":
     target = HERE / "finite-field-code.json"
     if a.verify:
         require(result == target.read_text(), "Code replay changed")
-        print("Verified 18 single-write and 54 joined-write decodes, including exactly five odd-only classes.")
+        print("Verified 18 single-write and 54 joined-write decodes, five odd-only classes and 36 repeated-winding controls.")
     elif a.write:
         target.write_text(result)
     else:

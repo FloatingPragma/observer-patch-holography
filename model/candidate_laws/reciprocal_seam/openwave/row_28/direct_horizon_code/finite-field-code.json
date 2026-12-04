@@ -3,6 +3,7 @@
   "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
   "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
   "no_raw_origin_word_used": true,
+  "arbitrary_exact_circuit_repetition_without_a_resource_bound": "Additional model control, not a physical admissibility assertion. Each winding adds the same loop flux, so signed repeats up to K give 2K+1 distinguishable words after every registered window.",
   "source_face": [
     1557806148,
     1557806151,
@@ -73,7 +74,15 @@
             "projected": "-7/9"
           }
         ],
-        "off_menu_middle_face_nonzero_raw_and_zero_selected": true
+        "off_menu_middle_face_nonzero_raw_and_zero_selected": true,
+        "held_repeat_windings": {
+          "-9": "7",
+          "-3": "7/3",
+          "-2": "14/9",
+          "2": "-14/9",
+          "3": "-7/3",
+          "9": "-7"
+        }
       },
       {
         "seam": [
@@ -130,7 +139,15 @@
             "projected": "7/9"
           }
         ],
-        "off_menu_middle_face_nonzero_raw_and_zero_selected": true
+        "off_menu_middle_face_nonzero_raw_and_zero_selected": true,
+        "held_repeat_windings": {
+          "-9": "-7",
+          "-3": "-7/3",
+          "-2": "-14/9",
+          "2": "14/9",
+          "3": "7/3",
+          "9": "7"
+        }
       }
     ],
     "late_five": [
@@ -189,7 +206,15 @@
             "projected": "1521572/1594323"
           }
         ],
-        "off_menu_middle_face_nonzero_raw_and_zero_selected": true
+        "off_menu_middle_face_nonzero_raw_and_zero_selected": true,
+        "held_repeat_windings": {
+          "-9": "-1521572/177147",
+          "-3": "-1521572/531441",
+          "-2": "-3043144/1594323",
+          "2": "3043144/1594323",
+          "3": "1521572/531441",
+          "9": "1521572/177147"
+        }
       },
       {
         "seam": [
@@ -246,7 +271,15 @@
             "projected": "-1521572/1594323"
           }
         ],
-        "off_menu_middle_face_nonzero_raw_and_zero_selected": true
+        "off_menu_middle_face_nonzero_raw_and_zero_selected": true,
+        "held_repeat_windings": {
+          "-9": "1521572/177147",
+          "-3": "1521572/531441",
+          "-2": "3043144/1594323",
+          "2": "-3043144/1594323",
+          "3": "-1521572/531441",
+          "9": "-1521572/177147"
+        }
       }
     ],
     "sparse_five": [
@@ -305,7 +338,15 @@
             "projected": "1521572/1594323"
           }
         ],
-        "off_menu_middle_face_nonzero_raw_and_zero_selected": true
+        "off_menu_middle_face_nonzero_raw_and_zero_selected": true,
+        "held_repeat_windings": {
+          "-9": "-1521572/177147",
+          "-3": "-1521572/531441",
+          "-2": "-3043144/1594323",
+          "2": "3043144/1594323",
+          "3": "1521572/531441",
+          "9": "1521572/177147"
+        }
       },
       {
         "seam": [
@@ -362,7 +403,15 @@
             "projected": "-1521572/1594323"
           }
         ],
-        "off_menu_middle_face_nonzero_raw_and_zero_selected": true
+        "off_menu_middle_face_nonzero_raw_and_zero_selected": true,
+        "held_repeat_windings": {
+          "-9": "1521572/177147",
+          "-3": "1521572/531441",
+          "-2": "3043144/1594323",
+          "2": "-3043144/1594323",
+          "3": "-1521572/531441",
+          "9": "-1521572/177147"
+        }
       }
     ]
   },
