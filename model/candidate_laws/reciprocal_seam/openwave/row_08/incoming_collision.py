@@ -91,7 +91,7 @@ def apparatus():
         field = ElectricField(edges, word.pointer, faces=chart.faces)
         require(field.divergence() == {p: CHARGE_THIRDS[s] for p, s in word.stocks.items()},
                 "Unbalanced separated source")
-        field.step()
+        field.step(Fraction(radiation.H))
         require(all(field.read(*edge) == word.pointer[edge] for edge in edges),
                 "The moving input already excites a propagating field")
         require(word.stocks[LEAD[i]] == DOUBLE and word.stocks[chart.source[0]] == VACANT,
@@ -135,6 +135,7 @@ def outcomes(chart, words):
                 zero_energy = Fraction(kernel[0]**2 / kernel.dot(kernel))
                 require(zero_energy == Fraction(1, 3), "Different zero-mode response on the retained charges")
             else:
+                require(output_word == word, "A quiet service changed the high-energy double sector")
                 zero_energy = Fraction(0)
             reads = []
             for tick in range(far.samples):
@@ -143,7 +144,7 @@ def outcomes(chart, words):
                 require(reads[-1] == -sp.Rational(field.read(*reversed(radiation.PROBE)), 3),
                         "The receiving observers disagree on the flight record")
                 if tick + 1 < far.samples:
-                    field.step()
+                    field.step(Fraction(radiation.H))
             energy = far.energy(reads)
             require(energy == (sp.Rational(35, 408) if clear else 0), "Wrong joint far energy")
             row = branches.setdefault(branch, {
@@ -222,8 +223,7 @@ def report():
             "expected_free_wave_energy_per_preparation": rounded(far_energy),
             "expected_lead_field_energy_change_during_flight": rounded((np.arange(3) @ populations - start) / 2),
         })
-    # A rational sine bound at the chosen appointment. The additive timing-error rate
-    # follows from the sharp endpoint's energy uncertainty 1/2 and a projector read.
+    # Enclose the sine argument at the specified exposure using pi/2 < 11/7.
     d = 10**12
     lower = sp.Rational(isqrt(297 * d**2), d)
     upper = lower + sp.Rational(1, d)

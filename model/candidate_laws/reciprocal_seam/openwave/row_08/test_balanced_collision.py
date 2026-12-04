@@ -1,6 +1,8 @@
 """Independent exclusion-walk replay of the current-resolved balanced guide."""
 
 import json
+from collections import Counter
+from fractions import Fraction
 from itertools import combinations
 from math import comb
 
@@ -62,6 +64,30 @@ def test_held_gateway_and_reference_controls():
         assert sum(row["rejections_reference_endpoints_first_odd_second_odd"]) + sum(clicks) == row["issued"]
         if row["gateway"] == "gateway_held" or not row["exposure"]:
             assert not any(c for mask, c in enumerate(clicks) if mask & 3 == 3 or mask & 12 == 12)
+
+
+def test_joint_endpoint_and_station_charges_for_both_source_orientations():
+    # Each set bit denotes one lower of charge -e. Resolve both end pairs and
+    # both four-port stations jointly, before averaging any of the four reads.
+    masks = (0b00000011, 0b11000000, 0b00001111, 0b11110000)
+    charges = [tuple(-(word & mask).bit_count() for mask in masks) for word in bench.WORDS]
+    bonds = bench.swaps_and_calibration()
+    for reverse, control_ends in ((False, (0, -2)), (True, (-2, 0))):
+        source, reported = bench.source(bonds, reverse)
+        control = [row[:2] == control_ends for row in charges]
+        for weights, (left, right) in ((control, control_ends), (source**2, (-1, -1))):
+            mass = Counter()
+            for row, weight in zip(charges, weights, strict=True):
+                if weight:
+                    mass[row] += int(weight)
+            probabilities = {row: Fraction(n, mass.total()) for row, n in mass.items()}
+            # Two of the four middle ports are lower. Exactly k of those
+            # lowers lie in the left station in C(2,k)^2 of the six placements.
+            assert probabilities == {
+                (left, right, left - k, right - (2 - k)): Fraction(comb(2, k)**2, 6)
+                for k in range(3)
+            }
+        assert reported == [-1 - charge for charge in control_ends]
 
 
 def test_seeded_counters_agree_across_eigensolvers(monkeypatch):

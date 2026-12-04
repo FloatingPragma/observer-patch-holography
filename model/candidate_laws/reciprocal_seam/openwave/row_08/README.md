@@ -8,7 +8,7 @@ At the former double site the reference is an upper weak single. Adding a lower 
 
 ## Approach, contact and remote reception
 
-The moving double starts at offset 1557806194 on an enrolled three-position lead. The other defect stays at 1557806150. The independent single-defect flight clock sets an appointment at the mouth, followed by one ordinary comparison on the rank-49 source seam. The choice of active lead, its exposure and the timing of the comparison are part of the apparatus. On a curl-free preparation, the approach writes only along tree edges and supplies no incident wave on the measured faces. The experiment retains all three outcomes at the appointment. [Incoming columns, clock and position-read control](INCOMING_COLLISION.md)
+The moving double starts at offset 1557806194 on an enrolled three-position lead. The other defect stays at 1557806150. The lead spectrum predicts a high mouth occupancy after 74 beat periods. At that chosen exposure the apparatus stops the lead and services the rank-49 source seam once. On a curl-free preparation, the approach writes only along tree edges and supplies no incident wave on the measured faces. The experiment retains all three outcomes at the appointment. [Lead spectrum, exposure and position-read control](INCOMING_COLLISION.md)
 
 | Outcome per outer launch at exposure 53.95893373 | Probability | Receiver on the three active faces |
 | --- | ---: | --- |

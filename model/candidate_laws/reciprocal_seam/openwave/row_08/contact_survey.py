@@ -27,7 +27,7 @@ def require(condition, message):
 
 
 def contact_outcome(pair):
-    """Use one pointer to predict the independently stored readings of both owners."""
+    """Recover both owners' stored readings from their common pointer."""
     left, right = pair
     require(left[0] < right[0] and left[3] == right[3], "Mismatched contact address or rank")
     donor, vacancy = sorted(pair, key=lambda end: -end[4])

@@ -1,5 +1,6 @@
 """Independent current, field and graph controls for the five contact panels."""
 
+from collections import Counter
 from fractions import Fraction
 import json
 import unittest
@@ -13,7 +14,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_08 import contact_survey 
 
 class ContactSurvey(unittest.TestCase):
     def test_settled_receivers_and_retained_zero_current(self):
-        # The pointer alone forecasts the two independent settled stock charges.
+        # Check both owners' stored charges against their common current record.
         donorside = [10, 0, 18, 5, 2, 1, -3, 0, 3]
         vacancy = [11, 2, 24, 5, 0, 1, 0, -3, -3]
         self.assertTrue(survey.contact_outcome([donorside, vacancy]))
@@ -39,34 +40,87 @@ class ContactSurvey(unittest.TestCase):
         self.assertEqual(radiative, [Fraction(1, 12), 0, 0])
         self.assertEqual(electrostatic, [Fraction(5, 12), Fraction(3, 8), Fraction(1, 2)])
 
-    def test_farthest_face_at_the_last_first_arrival(self):
+    def test_native_field_arrivals_and_receiver_traces_for_all_camera_contacts(self):
         chart, _ = survey.aperture_contacts()
-        edges = [(a, b) for a, b, rank, *_ in chart["gateways"] if rank is not None]
+        gates = {(a, b): left for a, b, rank, left, *_ in chart["gateways"] if rank is not None}
         neighbors = {a: set() for a, _ in chart["sites"]}
-        for a, b in edges:
+        for a, b in gates:
             neighbors[a].add(b)
             neighbors[b].add(a)
         faces = enrolled_hexagons(neighbors)
-        # Compare the direct native kick with the first-hit polynomial, even at
-        # the small signal on the most delayed geometrically nominated receiver.
         receipts = json.loads((survey.HERE / "contact-survey.json").read_bytes())["camera"]["contacts"]
-        eligible = [r for r in receipts if r["geometric_receiver"] and r["geometric_receiver"]["first_tick"]]
-        source = max(eligible, key=lambda r: r["geometric_receiver"]["first_tick"])
-        a, b = source["edge"]
-        gate, = (g for g in chart["gateways"] if (g[0], g[1]) == (a, b))
-        incoming = (6, 0) if gate[3] & 3 == 2 else (0, 6)
-        strict = next(t for t in repair_terms(*incoming) if t.flux)
-        meter = ElectricField(edges, faces=faces)
-        # The matched stationary gradient cancels exactly in the field difference.
-        meter.apply_term(a, b, strict)
-        probe = source["geometric_receiver"]
-        face = tuple(probe["face"])
-        for tick in range(1, survey.FIELD_TICKS + 1):
-            meter.step()
-            reading = meter._magnetic[face] / 3  # native pointers are in thirds of e
-            if tick <= probe["first_tick"]:
-                self.assertEqual(reading, Fraction(probe["first_magnetic_e"]) if tick == probe["first_tick"] else 0)
-            self.assertEqual(round(reading / survey.MAGNETIC_BIN), probe["signed_magnetic_bins"][tick])
+        for source in receipts:
+            a, b = source["edge"]
+            with self.subTest(edge=(a, b)):
+                incoming = (6, 0) if gates[a, b] & 3 == 2 else (0, 6)
+                strict = next(t for t in repair_terms(*incoming) if t.flux)
+                meter = ElectricField(gates, faces=faces)
+                # The stationary gradient has zero curl throughout both free evolutions.
+                meter.apply_term(a, b, strict)
+                probe = source["geometric_receiver"]
+                receiver = tuple(probe["face"]) if probe else None
+                first = {}
+                bins = []
+                for tick in range(survey.FIELD_TICKS + 1):
+                    if tick:
+                        meter.step()
+                    for face, value in meter._magnetic.items():
+                        if value and face not in first:
+                            first[face] = (tick, Fraction(value, 3))
+                    if probe:
+                        bins.append(round(meter._magnetic[receiver] / (3 * survey.MAGNETIC_BIN)))
+                if probe:
+                    self.assertEqual(bins, probe["signed_magnetic_bins"])
+                    self.assertEqual(first.get(receiver, (None, 0)),
+                                     (probe["first_tick"], Fraction(probe["first_magnetic_e"])))
+                counts = Counter(str(tick) for tick, _ in first.values())
+                self.assertEqual(counts, source["visible_faces_by_first_tick"])
+                self.assertEqual(len(faces) - len(first), source["faces_dark_at_every_tick"])
+                self.assertEqual(sum(a not in f and b not in f for f in first), source["remote_faces_with_signal"])
+
+    def test_receiver_subtracts_the_common_field_before_rounding(self):
+        face = tuple(range(6))
+        seams = list(zip(face, face[1:] + face[:1], strict=True))
+        # A divergence-free circulation gives the reference a quarter-bin signal.
+        background = dict.fromkeys(seams, 3 * survey.MAGNETIC_BIN / 8)
+        reference = ElectricField(seams, initial=background, faces=[face])
+        clearing = ElectricField(seams, initial=background, faces=[face])
+        term = next(t for t in repair_terms(6, 0, clearing.read(0, 1)) if (t.left, t.right) == (4, 5))
+        clearing.apply_term(0, 1, term)
+        reference.step()
+        clearing.step()
+        bin_thirds = 3 * survey.MAGNETIC_BIN
+        reference_bins = reference._magnetic[face] / bin_thirds
+        clearing_bins = clearing._magnetic[face] / bin_thirds
+        predicted = survey.binned_series([{0: 6}], {0: 1}, 0)[1]
+        self.assertEqual(reference_bins, Fraction(-1, 4))
+        self.assertEqual(round(clearing_bins - reference_bins), predicted)
+        self.assertNotEqual(round(clearing_bins) - round(reference_bins), predicted)
+
+    def test_reflection_cancels_the_signal_at_a_reachable_remote_face(self):
+        # Two faces share the source seam (0,1). A third meets both and a fourth
+        # meets only the third. The opposite circulations cancel at that junction.
+        loops = [(0, 1, 2, 3, 4, 5), (1, 0, 6, 7, 8, 9),
+                 (6, 0, 5, 10, 11, 12), (11, 10, 13, 14, 15, 16)]
+        edges = sorted({tuple(sorted(edge)) for face in loops
+                        for edge in zip(face, face[1:] + face[:1], strict=True)})
+        faces, curl = survey.active_faces(edges)
+        gram = curl * curl.T
+        source = (0, 1)
+        impulse = curl[:, edges.index(source)]
+        self.assertEqual(gram * impulse, 7 * impulse)
+        couplings = [{} for _ in faces]
+        for i, j, entry in gram.row_list():
+            couplings[i][j] = int(entry)
+        incident = {i: int(v) for i, v in enumerate(impulse) if v}
+        result = survey.reading_series(couplings, incident, faces, source)
+        self.assertEqual(result["reachable_by_adjacency_but_dark"], 2)
+        self.assertEqual(result["remote_faces_with_signal"], 0)
+        receiver = result["geometric_receiver"]
+        self.assertEqual(set(receiver["face"]), set(loops[3]))
+        self.assertEqual(receiver["face_distance"], 2)
+        self.assertIsNone(receiver["first_tick"])
+        self.assertEqual(receiver["signed_magnetic_bins"], [0] * (survey.FIELD_TICKS + 1))
 
     def test_booked_single_pair_can_copy_the_entire_field_signal(self):
         # Both mechanisms change (-e,0) to (0,-e). Their source loads and

@@ -4,6 +4,7 @@ from math import cos, pi, sin, sqrt
 import unittest
 
 import numpy as np
+import sympy as sp
 
 from model.candidate_laws.reciprocal_seam.openwave.row_08 import incoming_collision as collision
 
@@ -75,3 +76,27 @@ class IncomingCollision(unittest.TestCase):
             self.assertEqual(sum(Fraction(word.pointer[e])**2 for e in outer_edges) / 18, Fraction(i, 2))
             for pair in self.chart.edges:
                 self.assertEqual(word.pointer[pair], self.words[0].pointer[pair])
+
+    def test_complete_output_records_give_diagonal_contact_effects(self):
+        # Sum amplitudes into identical output words before tracing the native collar.
+        # Off-diagonal effects would invalidate the population-weighted joint yield.
+        a, b = self.chart.source
+        records_by_outcome = {label: {} for label in ("cleared", "strict_other", "no_contact")}
+        for i, word in enumerate(self.words):
+            for term in collision.repair_terms(word.stocks[a], word.stocks[b], word.pointer[a, b]):
+                stocks = word.stocks | {a: term.left, b: term.right}
+                flux = word.pointer | {(a, b): term.flux}
+                record = tuple(sorted(stocks.items())), tuple(sorted(flux.items())), term.collar
+                if term.collar is None:
+                    label = "no_contact"
+                elif (stocks[a], stocks[b]) == (collision.WEAK_DOWN, collision.WEAK_UP):
+                    label = "cleared"
+                else:
+                    label = "strict_other"
+                amplitudes = records_by_outcome[label].setdefault(record, sp.zeros(1, 3))
+                amplitudes[0, i] += term.amplitude
+        half_hit = sp.diag(sp.Rational(1, 2), 0, 0)
+        expected = {"cleared": half_hit, "strict_other": half_hit, "no_contact": sp.diag(0, 1, 1)}
+        for label, records in records_by_outcome.items():
+            transfer = sp.Matrix.vstack(*records.values())
+            self.assertEqual(transfer.H * transfer, expected[label])
