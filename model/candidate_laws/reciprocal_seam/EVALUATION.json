@@ -3220,14 +3220,28 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L135"
      ],
-     "status": "open",
-     "note": "After a charge returns to its launch station and the bookings stop, two electric receivers on the Level 1 and Level 202 charts detect signed differences at face steps one and two. Reverse circulation reverses the readings, and curl-off gives zero. The regular tangent chart has exactly one propagating electric channel per nonzero momentum. Two physical transverse modes and the independently calibrated limiting speed remain open.",
+     "status": "partial",
+     "note": "After a compensated charge returns, its source-free electric and magnetic pulse reaches 103 of 188 camera faces. Three fixed seams recover a general active history in 70 updates from increments, or 69 with calibrated initial readings. At threshold 1/9, 140 updates distinguish 206 signed circuits and the parked control with contrast errors up to 1/1000 and eight wrong reports. All 46 tested tripods exclude a Euclidean ruler proportional to first-arrival delay, including the 28 with missing arrivals at the coarsest threshold. Two transverse modes at a common physical momentum and the limiting speed on independently calibrated clocks and rulers require separate evidence.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_29/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/finite_pulse.py",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/finite-pulse.json",
-      "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean"
-     ]
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/TangentMode.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/camera-pulse.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-observability.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/pulse-identification.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/wave-ranging.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_29/WAVE_RECEIVERS.md"
+     ],
+     "demonstrated_measurement": {
+      "label": "Three receiving seams identify the circuit that launched a free field pulse",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_29/pulse-identification.json",
+      "kind": "record",
+      "observer": "Three Level 202 station pairs on canonical faces 19, 30 and 86, compared with parked copies of the rank-49 preparation.",
+      "instrument": "The signed change on a rim seam incident on just one open face, divided by the native step, with positive, quiet and negative reports at a fixed absolute threshold.",
+      "clock": "One comparison per free field update after the completed booked circuit and return, at h = 1/3.",
+      "outcomes": "At threshold 1/9, 70 updates of exact contrasts distinguish 206 signed circuits and the parked control. At 140 updates the nearest nominal record identifies the source with contrast errors up to 1/1000 and any eight faulty reports. Nine substitutions can make two exact records indistinguishable."
+     }
     },
     {
      "id": "OW-30",
