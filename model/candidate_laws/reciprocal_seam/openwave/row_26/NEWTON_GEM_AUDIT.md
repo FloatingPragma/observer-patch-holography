@@ -4,6 +4,8 @@
 
 ## What the apparatus establishes
 
+The radius-3,000 overlap now has an ordinary phase calibration of a commissioned material-tag return. The held two-gateway trial reads 4.00250 per four booked exposures, and increasing joint entropy leaves both full return traces unchanged. The altered turnaround time at fixed endpoints shows why this meter does not by itself give a proper radius or area. [Ordinary and held measurements](held_ruler/README.md)
+
 On the current Level 202 release, observers can now reconstruct the far region's changing electrical storage from one boundary crossing and an initial reading. All 760 seam and face balances agree on the tested operation. This supplies the free-field energy part of G3 and a separate electrical payment for the source write. It does not identify the matter/actuator work, mechanical traction or their physical normalization. [Local receipts, held boundary control and proof](field_budget/README.md)
 
 On the complete pre-electric 80-observer sphere, 80 source switches gave 12 changed exterior transfers. Across the matched clocks 0 of 1,093 changed their exposure or quadrature bits. The fixed-total relocation repeated this with 23 changed transfers and 0 of 1,076 matched hands changed. Changing the native trial produced changed exposures in all 14 positive controls. These are checks of booked material sensitivity and shared-record continuity on the declared preparations. [Receipt and archive replay](EXTERIOR_SOURCE.md)

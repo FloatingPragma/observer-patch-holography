@@ -26,6 +26,8 @@ Use the 3+1D conversion as the reference for all cuts and rule out alternative c
 
 The experiment closes the **record-count part for this aperture** and excludes the proposed active electrical signals as its area response. Physical G4 remains open on Reciprocal Seam. None of OW-19, OW-26 or OW-27 changes categorical grade. [Existing small-ball bound](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean) · [Stationarity controlled on an earlier prepared region](../../../../../../code/matched_einstein_limit/finite_entropy_region/README.md)
 
+The follow-up books the same lower weak tag around two return routes on this aperture. Its ordinary timing calibration predicts the held return, distinguishes a reflector hold and gives the same timing records across all sixteen overlap completions. Neither nearby native hand timestamps that tag. [Frozen calibration and held comparison](../held_ruler/README.md)
+
 ## Replay
 
 From the research root, with the sibling Collider checkout and NumPy for the independent check:

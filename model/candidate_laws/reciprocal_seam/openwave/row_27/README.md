@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+On the separate radius-3,000 two-birth chart, the ordinary port-zero calibration measures an identified material tag’s booked return, including an added hold at the reflector. None of the ten owners had a native hand, and both neighbouring archive hands timed different events. The tagged signal is material and the exposure is commissioned. [Calibrated and held return records](../row_26/held_ruler/README.md)
+
 On the current Level 202 three-face field chart, the two original booked hands belong to other routes. The signed work receiver and both birth owners have no booked hands in the archive. [Endpoint audit and field controls](FIELD_CLOCK_ENDPOINTS.md)
 
 In the follow-up, the birth observer compares the launch and a signed returning effect on the same seam. The far face responds at field update 3 and the source seam reads the first effect of a parked-versus-responding reflector at update 5. Reversing the circulating signal reverses the reply. The result identifies the electrical round-trip control on one read head. A local proper hand on the same events and an independently identified null channel remain open. [One-seam reply and balance](../row_26/field_budget/README.md#what-the-observers-read)

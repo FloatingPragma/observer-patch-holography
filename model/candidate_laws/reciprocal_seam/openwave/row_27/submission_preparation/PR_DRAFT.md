@@ -1,0 +1,21 @@
+# OW-27 draft · Compare light and clocks on one measured geometry
+
+**HOLD · Research draft only.** OpenWave asks for light bending and the gravitational clock or propagation-delay phenomena on the model's metric. The official cell is 🚧. [Official test](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L131) · [Current cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L463) · [Pin and common audit](../../gravity_submissions/README.md)
+
+## Draft result and exact scope
+
+In the Level 202 electric control, observer 1557806150 reads its own seam at launch and on return. The far face first responds at field update 3. At update 5 the source seam resolves the active versus parked electrical reflector, with a signed contrast that reverses for the opposite circulation. Removing the neutral birth stock preserves the contrast. Neither birth endpoint nor the remote work receiver has a native hand on that pulse. On the separate radius-3,000 chart the material tag survives a controlled return and the added hand resolves a held reflector pause. Fixed co-booked exposure is not proper travel time. Neither result measures a gravity-dependent delay or light direction. [Electrical return](../../row_26/field_budget/README.md) · [Native clock endpoint audit](../FIELD_CLOCK_ENDPOINTS.md) · [Held material return](../../row_26/held_ruler/README.md) · [Illustrated criterion](https://floatingpragma.ai/experiments/reciprocal-seam-row-27.html)
+
+## What would clear the scientific hold
+
+Show the same named optical signal travels on the calibrated null channel and time its launch and return on one proper hand, with an independent reflector delay. Compare the same identified source and geometry with an ordinary reference. Record direction or angle with an independent bearing meter, and proper-time separation or frequency with identified emit/receive pairs. Keep bending, time dilation and excess travel time as separate clauses in the audit rather than treating one electrical reply as evidence for all three. Alternatively derive the metric from the measured same-source theorem premises, attach the clock and ray readouts to that metric independently, and use the formal prediction with the finite uncertainties. The smallest controls should change turnaround without changing the path, and change the source with the same turnaround and independently surveyed geometry. A calibrated response inconsistent with the predicted sign, time or direction beyond the frozen errors fails the claimed metric comparison. [Informal optical/clock branch](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) · [Formal rest-frame input](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean#L121)
+
+Component replay from the repository root. This is not an in-platform row run.
+
+```sh
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
+base=model/candidate_laws/reciprocal_seam/openwave
+python -B "$base/row_27/field_clock_endpoints.py" "$archive/level202-r7904" --verify
+node "$base/row_26/field_budget/replay.mjs" --archive "$archive" --verify
+python -B model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/check_evidence.py 27
+```

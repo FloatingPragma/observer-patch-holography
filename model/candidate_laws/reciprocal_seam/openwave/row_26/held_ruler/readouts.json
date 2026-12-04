@@ -1,0 +1,945 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "route_receipt_sha256": "25000260fb3d0decd6b45eb69053e12d179c022f9487216e18b008abe121a98c",
+  "causal_volume_control_sha256": "4a643a612ed4a659d0482c76bf962c47319fdd0c5ba861c5b5c2101d7987cdb3",
+  "archive_row_records": [
+    {
+      "owner": 1597173410,
+      "archive_row": 11106419,
+      "in_rim_aperture": true,
+      "terminal_status": 7,
+      "row_sha256": "ea493fa819deafc55a1e3a771fff527716fca4b65cd1699559c64f46e4eae730"
+    },
+    {
+      "owner": 1597173411,
+      "archive_row": 11106420,
+      "in_rim_aperture": false,
+      "terminal_status": 2,
+      "row_sha256": "17adbb8e5922e8b3279aee727275361fb15483bd191b466ba51f9d15c6d99013"
+    },
+    {
+      "owner": 1597173416,
+      "archive_row": 11106425,
+      "in_rim_aperture": true,
+      "terminal_status": 2,
+      "row_sha256": "94d19ee2c4cc18e1adb6f498c0a5172d53b500fef1cdab4ac7489e5458369275"
+    },
+    {
+      "owner": 1597173417,
+      "archive_row": 11106426,
+      "in_rim_aperture": true,
+      "terminal_status": 7,
+      "row_sha256": "3eaa1d80496b8d6323d673ecb00ed24cdd8b9bdf2bf50f16bb945123a290a7ec"
+    },
+    {
+      "owner": 1597173419,
+      "archive_row": 11106428,
+      "in_rim_aperture": false,
+      "terminal_status": 7,
+      "row_sha256": "8e0b26b63120ac64a6371cb44f3ba044390dcbf38ea7c8cf1388954e16f73510"
+    },
+    {
+      "owner": 1597173422,
+      "archive_row": 11106431,
+      "in_rim_aperture": true,
+      "terminal_status": 3,
+      "row_sha256": "74d5209293c3faf5e110aad0d8eeb88684bef357d7eefb32c5937aa7e3ec85c9"
+    },
+    {
+      "owner": 1597173423,
+      "archive_row": 11106432,
+      "in_rim_aperture": false,
+      "terminal_status": 4,
+      "row_sha256": "224ff4a21663104a58414d092cb1f985349c5005cbe2eb0685e6f44adf7d9bd2"
+    },
+    {
+      "owner": 1597173428,
+      "archive_row": 11106437,
+      "in_rim_aperture": false,
+      "terminal_status": 7,
+      "row_sha256": "8c7fc7cba8dbda690ce94bdc91b512c34163dd38f0e1ffa1c6b78b0fccdb843d"
+    },
+    {
+      "owner": 1597173457,
+      "archive_row": 11106466,
+      "in_rim_aperture": true,
+      "terminal_status": 2,
+      "row_sha256": "967a52a8cdd6330bc98ae54149ce1a120d8355b41a06c3885cc21099dab95545"
+    },
+    {
+      "owner": 1597173459,
+      "archive_row": 11106468,
+      "in_rim_aperture": false,
+      "terminal_status": 7,
+      "row_sha256": "766c8aeda6d25a491f08d95576eafa05ab70f6082537f7ffff646032f50d22b4"
+    },
+    {
+      "owner": 1597173460,
+      "archive_row": 11106469,
+      "in_rim_aperture": true,
+      "terminal_status": 7,
+      "row_sha256": "31f19ebb75cbb1faa6c718f52e85e7ae448cc3c946c961a31528cbfb2a7321d0"
+    },
+    {
+      "owner": 1597173461,
+      "archive_row": 11106470,
+      "in_rim_aperture": true,
+      "terminal_status": 2,
+      "row_sha256": "239923716eb02ec7b244d39d8e819b4c57d15a883a86eb29d946dcca6a685a54"
+    },
+    {
+      "owner": 1597173462,
+      "archive_row": 11106471,
+      "in_rim_aperture": true,
+      "terminal_status": 7,
+      "row_sha256": "0a698b2cefc405adeb0001344cd22f92c69c42f671d9938efde78b7cdd9f216e"
+    },
+    {
+      "owner": 1597173463,
+      "archive_row": 11106472,
+      "in_rim_aperture": true,
+      "terminal_status": 3,
+      "row_sha256": "534d726d598a6cfe8221650db4668f1afeb94b45e2584d5c43b0e85bf8ea8e9c"
+    },
+    {
+      "owner": 1597173468,
+      "archive_row": 11106477,
+      "in_rim_aperture": true,
+      "terminal_status": 7,
+      "row_sha256": "92785874bca29e5e2e402249657bbb3e1b257ce63e2b174cf0b4eb3f223ea52b"
+    },
+    {
+      "owner": 1597173469,
+      "archive_row": 11106478,
+      "in_rim_aperture": false,
+      "terminal_status": 1,
+      "row_sha256": "9ffef09f395158dab791411f786aeded94ac94dafab14146b51c16cc8554afc6",
+      "hand": {
+        "slot": 1,
+        "peer": 1597173471,
+        "peer_slot": 0,
+        "chart": 30,
+        "trial": 94,
+        "quadratures": 4,
+        "outbound_and_corrected_exposures_pi_over_six": [
+          98,
+          182
+        ]
+      }
+    },
+    {
+      "owner": 1597173471,
+      "archive_row": 11106480,
+      "in_rim_aperture": false,
+      "terminal_status": 7,
+      "row_sha256": "cd51859779496c4ac640afc4fc80f918d4df66b94423e2685887aaba9dacb612"
+    },
+    {
+      "owner": 1597173492,
+      "archive_row": 11106501,
+      "in_rim_aperture": false,
+      "terminal_status": 1,
+      "row_sha256": "428455660ff1a4db00d1e6b3e00bf7b2d52d76a097be2078d7af9c60793061a3",
+      "hand": {
+        "slot": 1,
+        "peer": 1597173495,
+        "peer_slot": 2,
+        "chart": 30,
+        "trial": 66,
+        "quadratures": 0,
+        "outbound_and_corrected_exposures_pi_over_six": [
+          98,
+          182
+        ]
+      }
+    },
+    {
+      "owner": 1597173494,
+      "archive_row": 11106503,
+      "in_rim_aperture": false,
+      "terminal_status": 7,
+      "row_sha256": "688426d6f6412d08e78f990621d380060122110461fc8e818ea26bbcaa61b694"
+    }
+  ],
+  "seed": 202612040126,
+  "independent_shots_per_setting_per_quadrature": 2097152,
+  "ordinary_calibration_bank": {
+    "launch_clicks": [
+      652455,
+      349676
+    ],
+    "return_clicks": [
+      386919,
+      649964
+    ]
+  },
+  "hold_out_ordinary_two_gateway_bank": {
+    "launch_clicks": [
+      652447,
+      350160
+    ],
+    "return_clicks": [
+      55875,
+      422866
+    ]
+  },
+  "measured_rad_per_booked_exposure": 0.7232360934404812,
+  "measured_exposures_held_two_gateway": 4.002495701634591,
+  "holds_and_overlap_portfolios": {
+    "outAndBackForward": {
+      "each_word_expected_exposures": 6,
+      "reconstructed_exposures_at_47_and_49_64": [
+        6.003023968349235,
+        6.003047370666776
+      ],
+      "first_minus_second_exposures": -2.340231754072164e-05
+    },
+    "outAndBackReverse": {
+      "each_word_expected_exposures": 6,
+      "reconstructed_exposures_at_47_and_49_64": [
+        6.002116121717844,
+        6.002084165900876
+      ],
+      "first_minus_second_exposures": 3.195581696768812e-05
+    },
+    "addedReflectorHold": {
+      "each_word_expected_exposures": 7,
+      "reconstructed_exposures_at_47_and_49_64": [
+        7.00196035932313,
+        7.001858127632882
+      ],
+      "first_minus_second_exposures": 0.00010223169024747847
+    }
+  },
+  "held_joint_entropy_gain_nats": 0.034349742103522374,
+  "simultaneous_99_single_exposure_read_error_bound": 0.19862826909550796,
+  "simultaneous_99_paired_portfolio_contrast_error_bound_exposures": 0.08827923070911466,
+  "clock_banks_all_completions": [
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completion_coins": [
+        0,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            651969,
+            349370
+          ],
+          "return_clicks": [
+            240292,
+            67327
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652956,
+            349993
+          ],
+          "return_clicks": [
+            240435,
+            67552
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651511,
+            349665
+          ],
+          "return_clicks": [
+            453454,
+            65247
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completion_coins": [
+        0,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            651578,
+            349447
+          ],
+          "return_clicks": [
+            239777,
+            67626
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            651018,
+            350043
+          ],
+          "return_clicks": [
+            239856,
+            67128
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651917,
+            349427
+          ],
+          "return_clicks": [
+            453296,
+            65436
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completion_coins": [
+        1,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652926,
+            349722
+          ],
+          "return_clicks": [
+            239098,
+            67443
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652360,
+            350113
+          ],
+          "return_clicks": [
+            239857,
+            67553
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651978,
+            349618
+          ],
+          "return_clicks": [
+            453847,
+            65280
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completion_coins": [
+        1,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652226,
+            349992
+          ],
+          "return_clicks": [
+            240568,
+            67140
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652606,
+            349506
+          ],
+          "return_clicks": [
+            239751,
+            67537
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651669,
+            349595
+          ],
+          "return_clicks": [
+            454427,
+            65366
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completion_coins": [
+        0,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            650774,
+            349935
+          ],
+          "return_clicks": [
+            239322,
+            68003
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            650814,
+            349973
+          ],
+          "return_clicks": [
+            239599,
+            67380
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            652270,
+            350329
+          ],
+          "return_clicks": [
+            453578,
+            65770
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completion_coins": [
+        0,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            651980,
+            348805
+          ],
+          "return_clicks": [
+            240235,
+            67533
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652271,
+            349564
+          ],
+          "return_clicks": [
+            239608,
+            67536
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            652261,
+            348992
+          ],
+          "return_clicks": [
+            454366,
+            65557
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completion_coins": [
+        1,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            653304,
+            349830
+          ],
+          "return_clicks": [
+            239640,
+            67247
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652342,
+            349794
+          ],
+          "return_clicks": [
+            240813,
+            67559
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            652370,
+            349010
+          ],
+          "return_clicks": [
+            454967,
+            65766
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completion_coins": [
+        1,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652200,
+            349844
+          ],
+          "return_clicks": [
+            240358,
+            66698
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652553,
+            350159
+          ],
+          "return_clicks": [
+            239925,
+            67376
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            652159,
+            350353
+          ],
+          "return_clicks": [
+            454225,
+            66015
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completion_coins": [
+        0,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652160,
+            349660
+          ],
+          "return_clicks": [
+            239397,
+            67176
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652959,
+            349766
+          ],
+          "return_clicks": [
+            239215,
+            67011
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651417,
+            349581
+          ],
+          "return_clicks": [
+            455090,
+            65688
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completion_coins": [
+        0,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652830,
+            349797
+          ],
+          "return_clicks": [
+            239090,
+            67335
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            651758,
+            349789
+          ],
+          "return_clicks": [
+            239947,
+            67593
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651961,
+            349107
+          ],
+          "return_clicks": [
+            453606,
+            65647
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completion_coins": [
+        1,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652615,
+            349507
+          ],
+          "return_clicks": [
+            240702,
+            67768
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            651692,
+            348919
+          ],
+          "return_clicks": [
+            240460,
+            67239
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            653648,
+            349298
+          ],
+          "return_clicks": [
+            454338,
+            65454
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completion_coins": [
+        1,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652919,
+            349208
+          ],
+          "return_clicks": [
+            239347,
+            67334
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652749,
+            348872
+          ],
+          "return_clicks": [
+            239521,
+            67375
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651785,
+            349951
+          ],
+          "return_clicks": [
+            454200,
+            65493
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completion_coins": [
+        0,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652213,
+            349365
+          ],
+          "return_clicks": [
+            239455,
+            67106
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            650194,
+            349525
+          ],
+          "return_clicks": [
+            239366,
+            67459
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            652258,
+            349257
+          ],
+          "return_clicks": [
+            453430,
+            65142
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completion_coins": [
+        0,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652380,
+            348823
+          ],
+          "return_clicks": [
+            240328,
+            67670
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652769,
+            350183
+          ],
+          "return_clicks": [
+            239893,
+            67415
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            652829,
+            350036
+          ],
+          "return_clicks": [
+            453784,
+            65734
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completion_coins": [
+        1,
+        0
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            653231,
+            349876
+          ],
+          "return_clicks": [
+            240194,
+            66987
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            651009,
+            349909
+          ],
+          "return_clicks": [
+            239752,
+            67194
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            654550,
+            349949
+          ],
+          "return_clicks": [
+            453505,
+            65015
+          ]
+        }
+      }
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completion_coins": [
+        1,
+        1
+      ],
+      "banks": {
+        "outAndBackForward": {
+          "launch_clicks": [
+            652702,
+            349959
+          ],
+          "return_clicks": [
+            239565,
+            67314
+          ]
+        },
+        "outAndBackReverse": {
+          "launch_clicks": [
+            652585,
+            349022
+          ],
+          "return_clicks": [
+            239686,
+            66878
+          ]
+        },
+        "addedReflectorHold": {
+          "launch_clicks": [
+            651762,
+            349804
+          ],
+          "return_clicks": [
+            454140,
+            65888
+          ]
+        }
+      }
+    }
+  ],
+  "supplied_interior_proper_clock_control": {
+    "place_chart_units": [
+      -180,
+      0,
+      0
+    ],
+    "centre_local_emission_labels": [
+      10,
+      12
+    ],
+    "remote_local_reception_labels": [
+      190,
+      192
+    ],
+    "predicted_rate_ratio_in_rescaled_chart": 1.0587307103889414,
+    "measured_receiver_to_centre_ratios": {
+      "flat": 0.9991859184675991,
+      "rescaled": 1.0587698138984343
+    },
+    "emitter_bank": {
+      "launch_clicks": [
+        651213,
+        350204
+      ],
+      "return_clicks": [
+        386311,
+        650771
+      ]
+    },
+    "receiver_banks": {
+      "flat": {
+        "launch_clicks": [
+          651860,
+          349994
+        ],
+        "return_clicks": [
+          386775,
+          649883
+        ]
+      },
+      "rescaled": {
+        "launch_clicks": [
+          652159,
+          349864
+        ],
+        "return_clicks": [
+          360866,
+          651007
+        ]
+      }
+    },
+    "scope": "Clock generator driven by exact proper intervals of two supplied static charts. This is not a new native archive booking."
+  }
+}

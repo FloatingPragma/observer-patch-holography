@@ -10,6 +10,8 @@ The [law design study](law_design/README.md) gives the local form of a charge-pr
 
 ## Parallel experiments on mass and gravity
 
+The [submission-readiness review](gravity_submissions/README.md) keeps separate drafts for OW-19, OW-26, OW-27 and the related OW-28 cosmology criterion. It binds their research receipts and names the missing observer comparison in each row. None is ready for the numbered submission archive.
+
 The causal conversion now guides the stationarity test. Two births give four boundary completions per overlap word. A separate probe responds to a launch but stays unchanged under the overlap intervention. The original 19-event order requires its own independently calibrated volume scale even after its marked local clocks agree. [Level 202 causal and boundary comparisons](row_26/causal_stationarity/README.md)
 
 A shared Level 202 replay tracks the field energy through a local boundary and the return of one signed pulse to its sender. It also isolates the field work of the two collar births. The electrical conservation and return controls narrow the missing measurements for all three gravity tracks. [Small common test and remaining premises](row_26/field_budget/README.md)

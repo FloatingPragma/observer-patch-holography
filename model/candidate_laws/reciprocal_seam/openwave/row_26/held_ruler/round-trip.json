@@ -1,0 +1,472 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "runManifestSha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "sourceReceiptSha256": "f5cd3788c7af990062f0a3d561dca975961912c5ba991a2efcff78ef6584f3b6",
+  "completionReceiptSha256": "a68e87932dabf243492b7bc8ec3204263558155d0874699294aaae9f3a848174",
+  "wasmSha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "ordinary": [
+    {
+      "id": "ordinaryOneHop",
+      "launchOwner": 1597173422,
+      "reflection": {
+        "receiver": 1597173410,
+        "foundTag": 5,
+        "addedLocalHoldExposures": 0
+      },
+      "returnOwner": 1597173422,
+      "coBookedExposures": 2,
+      "receipts": [
+        {
+          "sender": 1597173422,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-1",
+          "senderSeamAfter": "3",
+          "receiverSeamAfter": "-3"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173422,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-3",
+          "senderSeamAfter": "1",
+          "receiverSeamAfter": "-1"
+        }
+      ]
+    },
+    {
+      "id": "heldOrdinaryTwoHop",
+      "launchOwner": 1597173422,
+      "reflection": {
+        "receiver": 1597173457,
+        "foundTag": 5,
+        "addedLocalHoldExposures": 0
+      },
+      "returnOwner": 1597173422,
+      "coBookedExposures": 4,
+      "receipts": [
+        {
+          "sender": 1597173422,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-1",
+          "senderSeamAfter": "3",
+          "receiverSeamAfter": "-3"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173457,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "0",
+          "senderSeamAfter": "4",
+          "receiverSeamAfter": "-4"
+        },
+        {
+          "sender": 1597173457,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-4",
+          "senderSeamAfter": "0",
+          "receiverSeamAfter": "0"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173422,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-3",
+          "senderSeamAfter": "1",
+          "receiverSeamAfter": "-1"
+        }
+      ]
+    }
+  ],
+  "lookedUpReturnReadings": [
+    {
+      "id": "outAndBackForward",
+      "launchOwner": 1597173422,
+      "reflection": {
+        "receiver": 1597173468,
+        "foundTag": 5,
+        "addedLocalHoldExposures": 0
+      },
+      "returnOwner": 1597173422,
+      "coBookedExposures": 6,
+      "receipts": [
+        {
+          "sender": 1597173422,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-1",
+          "senderSeamAfter": "3",
+          "receiverSeamAfter": "-3"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173457,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "0",
+          "senderSeamAfter": "4",
+          "receiverSeamAfter": "-4"
+        },
+        {
+          "sender": 1597173457,
+          "receiver": 1597173468,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "1",
+          "senderSeamAfter": "5",
+          "receiverSeamAfter": "-5"
+        },
+        {
+          "sender": 1597173468,
+          "receiver": 1597173457,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-5",
+          "senderSeamAfter": "-1",
+          "receiverSeamAfter": "1"
+        },
+        {
+          "sender": 1597173457,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-4",
+          "senderSeamAfter": "0",
+          "receiverSeamAfter": "0"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173422,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-3",
+          "senderSeamAfter": "1",
+          "receiverSeamAfter": "-1"
+        }
+      ]
+    },
+    {
+      "id": "outAndBackReverse",
+      "launchOwner": 1597173422,
+      "reflection": {
+        "receiver": 1597173468,
+        "foundTag": 5,
+        "addedLocalHoldExposures": 0
+      },
+      "returnOwner": 1597173422,
+      "coBookedExposures": 6,
+      "receipts": [
+        {
+          "sender": 1597173422,
+          "receiver": 1597173417,
+          "senderStock": 4,
+          "receiverStock": 5,
+          "senderSeamBefore": "-2",
+          "senderSeamAfter": "1",
+          "receiverSeamAfter": "-1"
+        },
+        {
+          "sender": 1597173417,
+          "receiver": 1597173462,
+          "senderStock": 4,
+          "receiverStock": 5,
+          "senderSeamBefore": "-2",
+          "senderSeamAfter": "1",
+          "receiverSeamAfter": "-1"
+        },
+        {
+          "sender": 1597173462,
+          "receiver": 1597173468,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-2",
+          "senderSeamAfter": "2",
+          "receiverSeamAfter": "-2"
+        },
+        {
+          "sender": 1597173468,
+          "receiver": 1597173462,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-2",
+          "senderSeamAfter": "2",
+          "receiverSeamAfter": "-2"
+        },
+        {
+          "sender": 1597173462,
+          "receiver": 1597173417,
+          "senderStock": 4,
+          "receiverStock": 5,
+          "senderSeamBefore": "-1",
+          "senderSeamAfter": "2",
+          "receiverSeamAfter": "-2"
+        },
+        {
+          "sender": 1597173417,
+          "receiver": 1597173422,
+          "senderStock": 4,
+          "receiverStock": 5,
+          "senderSeamBefore": "-1",
+          "senderSeamAfter": "2",
+          "receiverSeamAfter": "-2"
+        }
+      ]
+    },
+    {
+      "id": "addedReflectorHold",
+      "launchOwner": 1597173422,
+      "reflection": {
+        "receiver": 1597173468,
+        "foundTag": 5,
+        "addedLocalHoldExposures": 1
+      },
+      "returnOwner": 1597173422,
+      "coBookedExposures": 7,
+      "receipts": [
+        {
+          "sender": 1597173422,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-1",
+          "senderSeamAfter": "3",
+          "receiverSeamAfter": "-3"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173457,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "0",
+          "senderSeamAfter": "4",
+          "receiverSeamAfter": "-4"
+        },
+        {
+          "sender": 1597173457,
+          "receiver": 1597173468,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "1",
+          "senderSeamAfter": "5",
+          "receiverSeamAfter": "-5"
+        },
+        {
+          "sender": 1597173468,
+          "receiver": 1597173457,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-5",
+          "senderSeamAfter": "-1",
+          "receiverSeamAfter": "1"
+        },
+        {
+          "sender": 1597173457,
+          "receiver": 1597173410,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-4",
+          "senderSeamAfter": "0",
+          "receiverSeamAfter": "0"
+        },
+        {
+          "sender": 1597173410,
+          "receiver": 1597173422,
+          "senderStock": 1,
+          "receiverStock": 5,
+          "senderSeamBefore": "-3",
+          "senderSeamAfter": "1",
+          "receiverSeamAfter": "-1"
+        }
+      ]
+    }
+  ],
+  "all": [
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        -2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        -2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        0,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        0
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "completionCoins": [
+        1,
+        1
+      ],
+      "returnReceiptSha256": "a84858950fd3bda5dbf126d0388005d81a1a610353b5c32f93a3d3d3d240c22b"
+    }
+  ],
+  "interpretation": "The hand exposure is a commissioned operation, not time inferred from the field scheduler or calibrated proper time."
+}

@@ -1,0 +1,24 @@
+# OW-26 draft · Derive the inward pull and its strength from observer records
+
+**HOLD · Research draft only.** OpenWave asks for attraction with an inverse-square radial dependence between masses on the GEM route. The strength is credited only if it follows without fitting. The official cell is 🚧. [Official test](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L130) · [Current cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L462) · [Pin and common audit](../../gravity_submissions/README.md)
+
+## Draft result and exact scope
+
+Observers on the commissioned Level 202 three-face electric chart verify 760 exact local seam/face energy balances. A single boundary crossing accounts for the far region's changing electrical storage. Omit that crossing and the budget fails. On the separate two-birth chart observer 1597173422 follows the same native material tag out and back. The ordinary clock calibration predicts the held two-gateway read and distinguishes an added hold, while all sixteen overlap completions return the same signed records. These controls identify an electric energy flux and the scope of a booked timing instrument. Neither gives the complete material stress, the proper radius or the gravitational normalization. [Boundary evidence](../field_budget/README.md) · [Held ruler](../held_ruler/README.md) · [Illustrated criterion](https://floatingpragma.ai/experiments/reciprocal-seam-row-26.html)
+
+On the spherical static weak-field branch the source is independently measured as the enclosed integral of density plus the three principal pressures. The finite static mass and virial identities convert the properly normalized Einstein response to exterior flux and hence to an inward term proportional to that measured active mass divided by the squared proper radius. The published error budget carries residual, boundary, weak-field and refinement errors. The current-odd response tests the separate GEM part. Neither route derives a strength from the present flux or timing results. [Full informal derivation and scope](../NEWTON_GEM_AUDIT.md) · [Formal static flux and virial lemmas](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean#L20)
+
+## What would clear the scientific hold
+
+Fix the ordinary clock, proper geometry and area/coupling calibration on the same source without observing the target acceleration. Measure rest stress and current with support and boundary work retained. Then either apply the finite theorem chain on the validated branch, including its error intervals, or compare timed release probes at independently surveyed radii. Compare a source-current reversal at the same ordinary stress to hold out the mixed component. The read can fail if the static contrast or its ratio has the wrong sign or magnitude beyond the frozen bounds, if the same calibration fails on the held source, or if the mixed response does not track current under the stated GEM hypothesis. A merely electrical force or imposed mass-lapse law would repeat the existing issue.
+
+Component replay from the repository root with the sibling Collider checkout and mounted release. This is not a row run in OpenWave.
+
+```sh
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
+base=model/candidate_laws/reciprocal_seam/openwave/row_26
+node "$base/field_budget/replay.mjs" --archive "$archive" --verify
+node "$base/held_ruler/round_trip.mjs" --verify
+python -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.held_ruler.readout --archive "$archive" --verify
+python -B model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/check_evidence.py 26
+```
