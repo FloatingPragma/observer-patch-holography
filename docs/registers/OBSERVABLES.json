@@ -5940,7 +5940,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Every free electric charge ever measured is an integer multiple of the elementary charge e.",
-   "why": "A recovery has to produce the unit charge from the dynamics and forbid splitting one unit into two half charges.",
+   "why": "Disjoint rims recover one primitive charge and exclude two sharp half charges for the isolated, balanced weak release, with the current coupling and absolute flux reference supplied.",
    "premises": [
     "PR-151"
    ],
@@ -5949,11 +5949,14 @@
     "model/candidate_laws/interval_echo/openwave/row_01_charge/released_half_walls/charge_identification/LocalCharge.lean",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/compact_boundary/QuietBoundary.lean",
     "Lean/Screen/DiscreteCoulombGreen.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/CapCharge.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_01/separated_caps/CapCharge.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/ChargeSector.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/spatial-degree.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/enclosing-stations.json",
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/README.md",
     "model/candidate_laws/interval_echo/openwave/row_01_charge/results.json",
