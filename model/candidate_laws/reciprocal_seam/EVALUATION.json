@@ -2930,9 +2930,25 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L115"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "Three commissioned quark-like charge and colour tags give charged and neutral singlets with material means 101 and 93.5 exchange units. Their independent breakup floors are 120 and 128. At every material exposure one owner holds the connected occupation with probability at least 19/32 or 23/32. The receiver can recover all three tags and subthreshold energy on the same delivered copy. Equal-charge colour controls also bind, and the light flavours and physical proton/neutron identities require independent records.",
+     "demonstrated_measurement": {
+      "kind": "record",
+      "label": "Complete three-tag transfers and breakup tests on the Level 202 chamber",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/transfer-barrier.json",
+      "observer": "Registered home 48006002, receiver 48006004, the third chamber owner and their occupied and vacant ports.",
+      "instrument": "Constituent charge and antisymmetric-pair readers, total colour, exchanged material references and the vacancy-referenced seam energy.",
+      "clock": "A commissioned static preparation, or a full transfer in 53 charged or 58 neutral bookings. Separate releases use material exposure.",
+      "outcomes": "The least peak material means along a fixed schedule of full bookings for complete transfer are 182 and 191 exchange units. The receiver's joint tag-first, below-breakup probabilities are at least 49/51 and 2704/2723."
+     },
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/archived-sources.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/tagged-composites.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/transfer-barrier.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/pairing-readout.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/dressed-release.json"
+     ]
     },
     {
      "id": "OW-14",
