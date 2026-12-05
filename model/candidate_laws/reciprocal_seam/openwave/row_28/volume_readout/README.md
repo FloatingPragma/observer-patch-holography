@@ -7,6 +7,8 @@ one back by the second. A clock and area survey of that region is sufficient
 on the stated effective geometry. This is an exact implication and a
 reference-instrument test, not an acquired Reciprocal Seam volume.
 
+The [matched small-sphere diamonds](small_sphere_diamonds/README.md) establish exact shared intervals on Levels 1–3 and reject raw event count as a constant-gain four-volume meter at the frozen vacuum rates. They also give an exact shell formula for the consultation counts and a scale-matched held volume prediction.
+
 **The first Level 13 qualification is done.** The independently
 sampled added hands date two paired marks and distinguish a deliberate
 beacon wait. Reversing a transverse tour uncovers scheduling delays
