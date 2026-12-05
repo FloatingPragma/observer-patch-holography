@@ -1,5 +1,7 @@
 # What five exterior observers can identify from one signed seam each
 
+A receiver on a fresh replica can resolve both currents passively by opening one previously closed seam. The same receiver distinguishes that wiring change and measures an identical independently launched pilot across all nine current pairs on either fixed circuit. [One-seam experiment and exact receiver records](FACE_PROBE.md)
+
 The six source owners and five exterior stations use the enrolled seams and oriented
 windings of the [two-birth survey](../../row_26/instrumented_survey/README.md).
 The measurement is the difference of the marked and blank readings at each station's

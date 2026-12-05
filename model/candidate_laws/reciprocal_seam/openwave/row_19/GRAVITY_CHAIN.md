@@ -1,5 +1,7 @@
 # When would a shared seam correlation gravitate?
 
+An outside observer now predicts the six-owner energy increment of **81/880 exchange units** from two passive current readings on a commissioned replica. The particle-free explanation uses the ordinary gravitational coupling and an additional positive contribution to the active source. The spherical bound shows when a smaller matched-volume rim forces extra attraction. Applying it here requires the three positive bond readings to enter the complete decoded mass profile with that coupling. [Remote source measurement](../row_27/optical_transfer/FACE_PROBE.md) · [Gravity implication and redistribution control](../row_26/shell_mass/POSITIVE_SOURCE.md)
+
 **Research audit, 2 December 2026.** On Reciprocal Seam, observer 13's source record and the work meter at seam 1–3 distinguish two preparations. Using these records as a gravitational source requires an independent measurement of how much energy and stress the undriven material carries. The equations below identify the measurement that would close the source premise and propagate its uncertainty to a gravitational prediction. The static OpenWave particle test has a separate outcome. [Dark-sector derivation](../../../../../cosmology/oph_dark_matter_paper.tex#L73) · [Complete gravity premises G1–G6](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L173)
 
 ## What orbits and light measure

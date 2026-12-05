@@ -1,0 +1,177 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "native_sha256_lf": "8bcdb5d20f8312227e3666099fbbaf08625540688c7a9eabaf14a0df66d269f0",
+  "collider_electric_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "source_owners": [
+    1597173349,
+    1597173351,
+    1597173354,
+    1597173357,
+    1597173365,
+    1597173370
+  ],
+  "birth_pairs": [
+    [
+      1597173349,
+      1597173351
+    ],
+    [
+      1597173354,
+      1597173365
+    ]
+  ],
+  "pilot_sender": 1597173373,
+  "decoder_receiver": 1597173373,
+  "facing_head": [
+    1597173365,
+    1597173373
+  ],
+  "all_pilot_receivers": [
+    1597173373,
+    1597170305,
+    1597170308,
+    1597173337,
+    1597170331
+  ],
+  "appointments_per_receiver": 13,
+  "commissioned_controls": {
+    "forward": {
+      "faces": [
+        [
+          1597173349,
+          1597173351,
+          1597173350,
+          1597173356,
+          1597173359,
+          1597173357
+        ]
+      ],
+      "edges": [
+        [
+          1597173350,
+          1597173356
+        ]
+      ],
+      "references": [
+        0
+      ],
+      "commissioned_seam": [
+        1597173350,
+        1597173356
+      ]
+    },
+    "reverse": {
+      "faces": [
+        [
+          1597173351,
+          1597173349,
+          1597173370,
+          1597173371,
+          1597173368,
+          1597173348
+        ]
+      ],
+      "edges": [
+        [
+          1597173348,
+          1597173368
+        ],
+        [
+          1597173368,
+          1597173371
+        ]
+      ],
+      "references": [
+        0,
+        0
+      ],
+      "commissioned_seam": [
+        1597173368,
+        1597173371
+      ]
+    }
+  },
+  "readings": {
+    "archived": {
+      "distinct_sham_histories_at_receiver": 3,
+      "distinct_signed_pilots_across_nine_sources": 1
+    },
+    "forward": {
+      "distinct_sham_histories_at_receiver": 9,
+      "distinct_signed_pilots_across_nine_sources": 1,
+      "first_resolved_wiring_control": {
+        "appointment": 2,
+        "station": 1597173373,
+        "archived_pilot": "43/27",
+        "commissioned_pilot": "14/9"
+      },
+      "appointments": [
+        6,
+        10
+      ],
+      "reference_tap": [
+        "15832/59049",
+        "-22321393/387420489"
+      ],
+      "current_templates": [
+        [
+          "-66251/177147",
+          "-71264/177147"
+        ],
+        [
+          "5548138/43046721",
+          "-754006922/1162261467"
+        ]
+      ],
+      "sufficient_raw_tap_error_strictly_below": "30314520131543/432794930791644",
+      "covariance_in_elementary_charge_squared": {
+        "ordinary": "1/44",
+        "held": "3/88",
+        "all_equal": "1/4"
+      }
+    },
+    "reverse": {
+      "distinct_sham_histories_at_receiver": 9,
+      "distinct_signed_pilots_across_nine_sources": 1,
+      "first_resolved_wiring_control": {
+        "appointment": 2,
+        "station": 1597173373,
+        "archived_pilot": "43/27",
+        "commissioned_pilot": "14/9"
+      },
+      "appointments": [
+        6,
+        10
+      ],
+      "reference_tap": [
+        "1777/177147",
+        "23454286/1162261467"
+      ],
+      "current_templates": [
+        [
+          "20897/59049",
+          "-23683/59049"
+        ],
+        [
+          "-69780160/387420489",
+          "-711727837/1162261467"
+        ]
+      ],
+      "sufficient_raw_tap_error_strictly_below": "19830787197629/278210621479896",
+      "covariance_in_elementary_charge_squared": {
+        "ordinary": "1/44",
+        "held": "3/88",
+        "all_equal": "1/4"
+      }
+    }
+  },
+  "independent_material_gain": "81/10",
+  "forecast_bond_energy_changes": {
+    "forward": "81/880",
+    "reverse": "81/880"
+  }
+}
