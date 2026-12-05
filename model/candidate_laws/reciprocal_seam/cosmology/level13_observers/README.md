@@ -44,6 +44,8 @@ Qualify a proper waist-area readout and local clock on a smaller complete sphere
 
 A proper four-volume instrument is an alternative to surveying the waist. At the same baseline it predicts **11.4673** and **76.1148**, versus flat **16** and **256**. A common volume unit cancels. On the stated geometry $f(2x)/f(x)$ is strictly decreasing and identifies $HT$ from the first ratio. In fact the elasticity of $p=f'=2\tanh^3 x$ is $6x/\sinh(2x)$ and decreases, so $p(ux)/p(x)$ increases in $x$ for $0<u<1$. Since $xf'(x)/f(x)=1/\int_0^1 p(ux)/p(x)\,du$, the elasticity of $f$ strictly decreases as well. The second ratio supplies the held check. Turning causal events into this instrument still requires an independently established interval order, proper clock and event density measure. [de Sitter volume formula](https://arxiv.org/abs/0706.0603)
 
+There is also a four-volume readout that does not use event density. Sum calibrated shell areas multiplied by the squared local clock-rate ratio and the interval allowed by the central observer's prompt echoes. A finite test on analytic profiles passes the held larger diamond. The native optical and clock attachments remain separate, as does a uniform transfer theorem. [Echo and clock volume reader](../../openwave/row_28/volume_readout/README.md)
+
 ## Replay
 
 Run from the RER checkout with the electric release mounted. The stream builds no whole-sphere event graph.

@@ -1,0 +1,107 @@
+{
+  "scope": "synthetic optical controls only",
+  "tip_optical_length": "9/20",
+  "annuli_per_base_tip": 96,
+  "durations_multiples": [
+    1,
+    2,
+    4
+  ],
+  "entries": [
+    {
+      "H_in_inverse_length_units": "0",
+      "volume_ratio_bounds": {
+        "2": [
+          "7753869/500000",
+          "1031743/62500"
+        ],
+        "4": [
+          "49883897/200000",
+          "262754131/1000000"
+        ]
+      },
+      "analytic_reference_ratios": {
+        "2": 16.0,
+        "4": 256.0
+      }
+    },
+    {
+      "H_in_inverse_length_units": "1/2",
+      "volume_ratio_bounds": {
+        "2": [
+          "14076397/1000000",
+          "15009167/1000000"
+        ],
+        "4": [
+          "4054519/25000",
+          "85652223/500000"
+        ]
+      },
+      "analytic_reference_ratios": {
+        "2": 14.535296289,
+        "4": 166.679953916
+      }
+    },
+    {
+      "H_in_inverse_length_units": "1",
+      "volume_ratio_bounds": {
+        "2": [
+          "276977/25000",
+          "11869129/1000000"
+        ],
+        "4": [
+          "73815301/1000000",
+          "78487389/1000000"
+        ]
+      },
+      "analytic_reference_ratios": {
+        "2": 11.467255335,
+        "4": 76.114754182
+      }
+    },
+    {
+      "H_in_inverse_length_units": "2",
+      "volume_ratio_bounds": {
+        "2": [
+          "3180733/500000",
+          "216437/31250"
+        ],
+        "4": [
+          "5601403/250000",
+          "1214061/50000"
+        ]
+      },
+      "analytic_reference_ratios": {
+        "2": 6.637573853,
+        "4": 23.323756576
+      }
+    }
+  ],
+  "target_inverse_using_first_ratio_only": {
+    "H_times_T_interval": [
+      "4/5",
+      "1"
+    ],
+    "held_ratio_prediction_bounds": [
+      "31996399/500000",
+      "91111859/1000000"
+    ]
+  },
+  "independent_non_de_sitter_control": {
+    "profile": "q=1-u^2/16, A/(4*pi)=u^2",
+    "analytic_reference_ratios": {
+      "2": 15.517367778,
+      "4": 218.987214652
+    },
+    "volume_ratio_bounds": {
+      "2": [
+        "1503031/100000",
+        "16020207/1000000"
+      ],
+      "4": [
+        "213119597/1000000",
+        "28127029/125000"
+      ]
+    }
+  }
+}
