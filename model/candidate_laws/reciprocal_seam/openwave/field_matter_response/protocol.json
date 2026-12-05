@@ -1,0 +1,54 @@
+{
+  "schema": "reciprocal-seam.field-matter-response.v1",
+  "sources": {
+    "oph_main": "bb217bfc0ce970914f7bc08fa52ba3b6e760e320",
+    "openwave_main": "e1b8e71aad787f7918c3dfb083d44cc372adcc97",
+    "collider_main": "504fc97c3c476ae7d372957262050b692b3228f8",
+    "electric_pin": "161baf823dbdb809627b254cf5c2020964460dc2",
+    "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+    "field_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "frame_sha256": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+    "oph_electric_sha256": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d"
+  },
+  "geometry": {
+    "scope": "Fresh isolated echosahedron on the registered material ports. All three external gateway slots are unenrolled, with no external links or boundary current. Port numbers are local, without Level 202 observer addresses or archived inputs.",
+    "ports": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "oriented_faces": [[0, 11, 5], [0, 5, 1], [0, 1, 7], [0, 7, 10], [0, 10, 11], [1, 5, 9], [5, 11, 4], [11, 10, 2], [10, 7, 6], [7, 1, 8], [3, 9, 4], [3, 4, 2], [3, 2, 6], [3, 6, 8], [3, 8, 9], [4, 9, 5], [2, 4, 11], [6, 2, 10], [8, 6, 7], [9, 8, 1]],
+    "route": [0, 11, 5, 0],
+    "repair": [0, 1],
+    "choice": "Use the first oriented Collider face and OPH's registered isolated-cell emitter seam. Fix three compensators off the route. Orient stored edges by increasing port and include every cell face."
+  },
+  "preparation": {
+    "stocks": [6, 0, 0, 0, 0, 0, 0, 1, 3, 0, 2, 0],
+    "base_electric_thirds": [[0, 7, -2], [0, 10, -1], [7, 8, -1]],
+    "base_magnetic": "zero on all faces",
+    "backgrounds": {"blank": 0, "forward": 1, "reversed": -1},
+    "translation": "Multiply the oriented boundary of face 0 in E and the magnetic vector (+1,-1,0,...) by the named sign. On separate copies read E(0,11) and B(face 0) as preparation checks.",
+    "observers": "One cell prepares the ports and holds the birth coin and collar. Ports 0 and 1 receive the weak stocks, and ports 11 and 5 relay the tour. The same cell compares final stocks at all twelve ports with its retained path reference. No second cell or shared clock enters the test."
+  },
+  "evolution": {
+    "h": "1/3",
+    "word": "Repair 0->1; execute the first route edge; apply one common forward face step; apply the common inverse when requested; execute the remaining two route edges; execute the reversed route when requested. Execute Exchange on the route arm and Withhold on the bypass arm. Keep every stock and birth record. Both reference histories receive the same list of field steps. Schedule steps order bookings.",
+    "lift": "Assume the phase-trivial coherent lift of the sharp rational field map and of the booked exchanges and withholds with their reported +1 coefficients. Supply coherent control of bookings and omit intermediary path/stock copies except in the copied control. The sharp replay retains the material transcript. The four signed repair terms use reported amplitudes and preserve coin and collar."
+  },
+  "panels": {
+    "split":         {"inverse_step": false, "reverse_route": true,  "phase": "one", "copy": false},
+    "bare_loop":     {"inverse_step": true,  "reverse_route": false, "phase": "one", "copy": false},
+    "matched":       {"inverse_step": true,  "reverse_route": true,  "phase": "one", "copy": false},
+    "quarter_turn":  {"inverse_step": true,  "reverse_route": true,  "phase": "i", "copy": false},
+    "copied":        {"inverse_step": true,  "reverse_route": true,  "phase": "i", "copy": true},
+    "changed_phase": {"inverse_step": true,  "reverse_route": true,  "phase": "i^B0", "copy": false}
+  },
+  "reader": {
+    "outcomes": "Joint record of birth coin, collar, all final stocks, and reference sign plus/minus for a separately prepared X or Y setting. Include the complementary outside-birth sector with either sign. Every operation is an admitted fixed booking without a capacity refusal or failed booking. A kernel refusal on the declared domain invalidates the run.",
+    "ideal": "Supply equal amplitudes for bypass |0> and route |1>. Measure the reference with Pauli projectors, with plus eigenvectors (|0>+|1>)/sqrt(2) for X and (|0>+i|1>)/sqrt(2) for Y. Trace all 50 field registers and the separate copy when present. The reader receives no field value or arm setting.",
+    "calibration": "For matched field words without a copy, a phase z on the route yields conditional X+ and Y+ probabilities (1+Re z)/2 and (1+Im z)/2 directly from the projectors. For unequal field words or a copied label, orthogonality gives 1/2 for each sign. Strict repair gives each coin/stock order weight 1/4. The neutral route arises naturally when stock 4 stays at port 0. The supplied changed-phase gate uses the opening magnetic register itself on the route arm."
+  },
+  "rejection": {
+    "invariance": "Any unequal exact retained outcome probability or retained reference matrix for translated preparations, with identical schedule and no changed-phase gate.",
+    "applicability": "Any coefficient, chart, field word, admissibility budget or booked operation disagrees between native source and independent reconstruction, or the claimed common translation fails.",
+    "sensitivity": "Matched X and Y must give the derived quadratures for 1 and i. Keeping a copy must give both signs equally. The changed-phase gate must distinguish blank, forward and reversed via the same read settings.",
+    "completeness": "Every setting sums to one including complements. Read-only replay must reject altered evidence, including a changed outcome probability without any change to source hashes."
+  },
+  "ancestry": "Prior sharp nulls, the conditional transport comparison, the covariance conjecture and the planted phase targets were known at design time. Local design freeze before confirmatory replay. This is a new bounded calculation with prior knowledge."
+}
