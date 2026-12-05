@@ -242,6 +242,9 @@ def acquire(at, incident, hub, stop, collider):
     integer = [int(z * denominator) for z in source.values()]
     step = gcd(*integer)
     primitive = [v // step for v in integer]
+    projection = sum(
+        value * v for value, v in zip(source.values(), primitive, strict=True)
+    )
     return dict(
         centre=hub,
         search=ranks,
@@ -251,6 +254,7 @@ def acquire(at, incident, hub, stop, collider):
         field_energy_decimal=round(float(storage), 10),
         tested_loads=[-1, 0, 1, 2],
         collider_reader_sha256=dual["reader_sha256"],
+        projected_charge_score=str(projection),
         primitive_integer_max=max(map(abs, primitive)),
         primitive_integer_energy=str(Q(sum(v * v for v in primitive), 2)),
         full_readings_checked=9 * (LAST + 1) * (len(edges) + len(active)),
@@ -399,6 +403,10 @@ def experiment(archive, collider):
         incident = registry(row, at)
         cuts.append(acquire(at, incident, GUARD, 11, collider))
     require(cuts[0] == cuts[1], "The two cuts reproduce different source contrasts")
+    require(
+        Q(cuts[0]["projected_charge_score"]).denominator > 1,
+        "The chosen Level 202 amplitude does not test the integer preparation invariant",
+    )
     return dict(
         release="20261203-electric-seams-v1",
         manifests={"level2": SMALL["level2"], **MANIFESTS},

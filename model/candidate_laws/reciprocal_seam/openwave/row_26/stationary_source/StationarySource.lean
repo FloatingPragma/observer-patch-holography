@@ -22,6 +22,17 @@ theorem shift_persists (curl : E →ₗ[ℚ] B) (boundary : B →ₗ[ℚ] E) (h 
 theorem switch_work (reference shift : ℚ) :
     ((reference+shift)^2+(reference-shift)^2)/4-reference^2/2 = shift^2/2 := by ring
 
+/-- Curl-generated changes have zero score on a stationary direction.
+The remaining contribution from each sharp charge transfer is an integer. -/
+theorem admitted_score {X Y : Type*}
+    [AddCommGroup X] [Module ℚ X] [AddCommGroup Y] [Module ℚ Y]
+    (score : X →ₗ[ℚ] ℚ) (writeFace : Y →ₗ[ℚ] X)
+    (closed : ∀ y, score (writeFace y) = 0)
+    (field charge : X) (y : Y) (a b : ℤ)
+    (before : score field = a) (transfer : score charge = b) :
+    score (field + charge + writeFace y) = ((a + b : ℤ) : ℚ) := by
+  simp [map_add, closed, before, transfer]
+
 /-- A static weak-field mass normalization with positive coupling puts
 a nonzero difference between the two exterior proper-clock averages. -/
 theorem measurable_shell_difference {near far G work : ℝ} (nearPos : 0 < near)
@@ -57,6 +68,7 @@ theorem adaptive_exterior {S R Cmd : Type*} (read : S → R) (step : S → Cmd �
 
 assert_no_sorry shift_persists
 assert_no_sorry switch_work
+assert_no_sorry admitted_score
 assert_no_sorry measurable_shell_difference
 assert_no_sorry adaptive_exterior
 end OPH.ReciprocalSeam.StationarySource
