@@ -37,9 +37,7 @@ HEADS = ((SOURCE, 1597173370), (NEAR, 1597173355), (HELD, 1597173359))
 FACE = (1597173349, 1597173357, 1597173354, 1597173365, 1597173373, 1597173370)
 MARKS = [(1, 1), (5, -1)]
 WINDOW = 9
-CLOCK_STEP = (
-    0.3  # fixed hand exposure per field update, independently specified instrument
-)
+CLOCK_STEP = pi / 6  # commissioned exposure at each field update
 SHIFT = Q(1, 40000)
 CLOCK_ARMS = {
     "reference": (1, 1, 1),
@@ -355,6 +353,7 @@ def experiment(archive):
         geometry_audit=compare_geometry(),
         level1=small_sphere,
         level202=first,
+        nominal_material_exposure_per_programmed_update="pi/6",
         simulated_shots_per_quadrature=SHOTS,
         simulated_joint_coverage_lower=0.99,
         qualified_clock_gain_readers={

@@ -1,5 +1,7 @@
 # OW-19 draft · Test extra gravity without assuming a dark particle
 
+**Interior survey and held clock.** The ordinary-source chart still supplies no independently placed interior clock. A supplied static geometry passes the range and clock control, independent of any birth-sign comparison. No active overlap mass follows. [Placement audit and controlled comparison](../../row_26/interior_clock_locator/README.md)
+
 **Three named hands and an interior test.** On the same 98-event chart, three observers can identify the signed pilot under the closed ordinary source switch. The identified marks and programmed phase controls do not establish a positive active overlap mass. The ordinary coupling and an independent interior clock or volume measurement determine whether an overlap comparison can predict an extra gravitational effect. [Clock replays and geometry proof](../../row_26/paired_clock_chart/README.md)
 
 **Stationary-source challenge.** A separately prepared stationary circulation demonstrates positive electrical work with exterior clocks and pulses blind on the registered detectors. This is an ordinary-source control, with no changed birth-agreement distribution. It supplies no evidence of positive overlap active mass or of a stable neutral massive excitation. [Named observer comparison and finite proof](../../row_26/stationary_source/README.md)
