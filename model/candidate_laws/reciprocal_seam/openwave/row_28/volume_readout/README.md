@@ -7,6 +7,14 @@ one back by the second. A clock and area survey of that region is sufficient
 on the stated effective geometry. This is an exact implication and a
 reference-instrument test, not an acquired Reciprocal Seam volume.
 
+**The first Level 13 qualification is done.** The independently
+sampled added hands date two paired marks and distinguish a deliberate
+beacon wait. Reversing a transverse tour uncovers scheduling delays
+that rule out the tested tags as stationary prompt light. We did not
+extract a native volume. A quiet tag also does not establish the
+reference stress needed for cosmology.
+[Level 13 trial](LEVEL13_TRIAL.md) · [Observer-relative vacuum audit](VACUUM.md)
+
 ## What the observers would record
 
 - **Central time and range.** Observer 0 dates a prompt radial return from

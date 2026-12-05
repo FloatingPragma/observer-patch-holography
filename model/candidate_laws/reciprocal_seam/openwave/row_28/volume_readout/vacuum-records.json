@@ -1,0 +1,174 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+  "number_of_record_spans": {
+    "electric.i8": 10,
+    "neighbors.u32": 10,
+    "reverse.u8": 10
+  },
+  "sample_sha256": "0fbb024510853f65bbf250455fc0e56950efa2c20ce1a27b0b700878cfeb6ba8",
+  "units": "thirds of e",
+  "primary_flux_reference": "change from the prepared seam flux",
+  "aperture": {
+    "0": {
+      "matched_initial_charge": 0,
+      "matched_primary_charge": 0,
+      "enrolled_gateway_reads": [
+        {
+          "peer": 268435456,
+          "slots": [
+            0,
+            2
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 3,
+          "slots": [
+            1,
+            2
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 67108864,
+          "slots": [
+            2,
+            0
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        }
+      ],
+      "separate_booked_swap": null
+    },
+    "67108864": {
+      "matched_initial_charge": 1,
+      "matched_primary_charge": 1,
+      "enrolled_gateway_reads": [
+        {
+          "peer": 0,
+          "slots": [
+            0,
+            2
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 67108867,
+          "slots": [
+            1,
+            2
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 134217728,
+          "slots": [
+            2,
+            0
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        }
+      ],
+      "separate_booked_swap": {
+        "peer": 67108867,
+        "slot": 1,
+        "after_swap": 0,
+        "after_return": 0
+      }
+    },
+    "3": {
+      "matched_initial_charge": 0,
+      "matched_primary_charge": 0,
+      "enrolled_gateway_reads": [
+        {
+          "peer": 1,
+          "slots": [
+            0,
+            1
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 0,
+          "slots": [
+            2,
+            1
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        }
+      ],
+      "separate_booked_swap": null
+    },
+    "268435456": {
+      "matched_initial_charge": 1,
+      "matched_primary_charge": 1,
+      "enrolled_gateway_reads": [
+        {
+          "peer": 201326592,
+          "slots": [
+            0,
+            2
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 268435459,
+          "slots": [
+            1,
+            2
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        },
+        {
+          "peer": 0,
+          "slots": [
+            2,
+            0
+          ],
+          "primary_outward_changes_by_end": [
+            0,
+            0
+          ]
+        }
+      ],
+      "separate_booked_swap": {
+        "peer": 268435459,
+        "slot": 1,
+        "after_swap": -4,
+        "after_return": 0
+      }
+    }
+  },
+  "scope": "Electric records are a separate archived matched preparation and swaps. They do not measure stress or the added echo tags."
+}

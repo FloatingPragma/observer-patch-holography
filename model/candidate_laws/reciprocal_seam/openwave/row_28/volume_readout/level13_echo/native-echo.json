@@ -1,0 +1,344 @@
+{
+  "archived_central_words_matched": 80,
+  "archived_terminal_hands": {
+    "0": null,
+    "67108864": {
+      "booked_peer_copy": 10,
+      "corrected_exposure_word": 182,
+      "local_slot": 1,
+      "peer": 67108867,
+      "peer_slot": 2,
+      "raw_exposure_word": 98
+    }
+  },
+  "beacon": 67108864,
+  "blank_trial_generates_tag": false,
+  "bounded_native_rows": 102,
+  "bounded_native_rows_sha256": "c57dad03d680d87f7746d5de190d8fde2cbffec601f9c9b591a6062d6f367ea2",
+  "center": 0,
+  "checked_snapshots": 267,
+  "echoes": [
+    {
+      "beacon_held_on_own_snapshots": [
+        [
+          67108864,
+          2
+        ]
+      ],
+      "beacon_receipt_version": 2,
+      "beacon_release_version": 2,
+      "center_emit_version": 1,
+      "center_reply_version": 3,
+      "challenge": {
+        "emission_version": 1,
+        "receiver": 67108864,
+        "reception_version": 2,
+        "source": 0,
+        "supplier_snapshot_version": 1,
+        "support": {
+          "credited_origins_and_sharp_values": [
+            [
+              3,
+              0
+            ],
+            [
+              268435456,
+              1
+            ]
+          ],
+          "recipient_ingress_slot": 0,
+          "recipient_snapshot": [
+            67108864,
+            2
+          ],
+          "sender_snapshot": [
+            0,
+            1
+          ]
+        },
+        "tag": "L13:O0:challenge:1"
+      },
+      "challenge_tag": "L13:O0:challenge:1",
+      "echo": {
+        "emission_version": 2,
+        "receiver": 0,
+        "reception_version": 3,
+        "source": 67108864,
+        "supplier_snapshot_version": 2,
+        "support": {
+          "credited_origins_and_sharp_values": [
+            [
+              67108865,
+              1
+            ],
+            [
+              67108866,
+              2
+            ],
+            [
+              134217731,
+              1
+            ]
+          ],
+          "recipient_ingress_slot": 2,
+          "recipient_snapshot": [
+            0,
+            3
+          ],
+          "sender_snapshot": [
+            67108864,
+            2
+          ]
+        },
+        "tag": "L13:O0:challenge:1:ack:67108864"
+      },
+      "echo_tag": "L13:O0:challenge:1:ack:67108864",
+      "wait_beacon_versions": 0
+    },
+    {
+      "beacon_held_on_own_snapshots": [
+        [
+          67108864,
+          2
+        ],
+        [
+          67108864,
+          3
+        ],
+        [
+          67108864,
+          4
+        ]
+      ],
+      "beacon_receipt_version": 2,
+      "beacon_release_version": 4,
+      "center_emit_version": 1,
+      "center_reply_version": 5,
+      "challenge": {
+        "emission_version": 1,
+        "receiver": 67108864,
+        "reception_version": 2,
+        "source": 0,
+        "supplier_snapshot_version": 1,
+        "support": {
+          "credited_origins_and_sharp_values": [
+            [
+              3,
+              0
+            ],
+            [
+              268435456,
+              1
+            ]
+          ],
+          "recipient_ingress_slot": 0,
+          "recipient_snapshot": [
+            67108864,
+            2
+          ],
+          "sender_snapshot": [
+            0,
+            1
+          ]
+        },
+        "tag": "L13:O0:challenge:1"
+      },
+      "challenge_tag": "L13:O0:challenge:1",
+      "echo": {
+        "emission_version": 4,
+        "receiver": 0,
+        "reception_version": 5,
+        "source": 67108864,
+        "supplier_snapshot_version": 4,
+        "support": {
+          "credited_origins_and_sharp_values": [
+            [
+              14,
+              1
+            ],
+            [
+              67108870,
+              0
+            ],
+            [
+              67108879,
+              1
+            ],
+            [
+              134217740,
+              1
+            ],
+            [
+              134217742,
+              0
+            ]
+          ],
+          "recipient_ingress_slot": 2,
+          "recipient_snapshot": [
+            0,
+            5
+          ],
+          "sender_snapshot": [
+            67108864,
+            4
+          ]
+        },
+        "tag": "L13:O0:challenge:1:ack:67108864"
+      },
+      "echo_tag": "L13:O0:challenge:1:ack:67108864",
+      "wait_beacon_versions": 2
+    }
+  ],
+  "forward_marks": [
+    {
+      "emission_version": 1,
+      "receiver": 67108864,
+      "reception_version": 2,
+      "source": 0,
+      "supplier_snapshot_version": 1,
+      "support": {
+        "credited_origins_and_sharp_values": [
+          [
+            3,
+            0
+          ],
+          [
+            268435456,
+            1
+          ]
+        ],
+        "recipient_ingress_slot": 0,
+        "recipient_snapshot": [
+          67108864,
+          2
+        ],
+        "sender_snapshot": [
+          0,
+          1
+        ]
+      },
+      "tag": "L13:0:mark:1"
+    },
+    {
+      "emission_version": 5,
+      "receiver": 67108864,
+      "reception_version": 6,
+      "source": 0,
+      "supplier_snapshot_version": 5,
+      "support": {
+        "credited_origins_and_sharp_values": [
+          [
+            268435465,
+            2
+          ],
+          [
+            268435471,
+            1
+          ]
+        ],
+        "recipient_ingress_slot": 0,
+        "recipient_snapshot": [
+          67108864,
+          6
+        ],
+        "sender_snapshot": [
+          0,
+          5
+        ]
+      },
+      "tag": "L13:0:mark:2"
+    }
+  ],
+  "held_echo_at_prompt_event": {
+    "echo_tag_visible": false,
+    "recipient": [
+      0,
+      3
+    ]
+  },
+  "last_checked_center_version": 8,
+  "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+  "passive_book_first_sightings_match_support_forecasts": true,
+  "release": "20261203-electric-seams-v1",
+  "reverse_marks": [
+    {
+      "emission_version": 1,
+      "receiver": 0,
+      "reception_version": 2,
+      "source": 67108864,
+      "supplier_snapshot_version": 1,
+      "support": {
+        "credited_origins_and_sharp_values": [
+          [
+            67108867,
+            1
+          ],
+          [
+            134217728,
+            1
+          ]
+        ],
+        "recipient_ingress_slot": 2,
+        "recipient_snapshot": [
+          0,
+          2
+        ],
+        "sender_snapshot": [
+          67108864,
+          1
+        ]
+      },
+      "tag": "L13:67108864:mark:1"
+    },
+    {
+      "emission_version": 5,
+      "receiver": 0,
+      "reception_version": 6,
+      "source": 67108864,
+      "supplier_snapshot_version": 5,
+      "support": {
+        "credited_origins_and_sharp_values": [
+          [
+            9,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            67108871,
+            0
+          ],
+          [
+            67108877,
+            1
+          ],
+          [
+            134217734,
+            1
+          ],
+          [
+            134217737,
+            1
+          ],
+          [
+            134217743,
+            2
+          ]
+        ],
+        "recipient_ingress_slot": 2,
+        "recipient_snapshot": [
+          0,
+          6
+        ],
+        "sender_snapshot": [
+          67108864,
+          5
+        ]
+      },
+      "tag": "L13:67108864:mark:2"
+    }
+  ],
+  "scope": "Level 13 native book replay with commissioned passive tag channel. Version identities are not elapsed proper time. The named challenge and echo are not in the archive."
+}

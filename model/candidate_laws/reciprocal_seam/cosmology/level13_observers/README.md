@@ -46,6 +46,8 @@ A proper four-volume instrument is an alternative to surveying the waist. At the
 
 There is also a four-volume readout that does not use event density. Sum calibrated shell areas multiplied by the squared local clock-rate ratio and the interval allowed by the central observer's prompt echoes. A finite test on analytic profiles passes the held larger diamond. The native optical and clock attachments remain separate, as does a uniform transfer theorem. [Echo and clock volume reader](../../openwave/row_28/volume_readout/README.md)
 
+Observer 0 and Level 13 neighbour 67108864 can distinguish a booked wait on separate added hands. The first reversed transverse tours return to different central events, so the material-book tag is not yet a prompt optical ruler. Zero recorded primary **change** in the separate electric comparison is also not a bound on the stress seen by the geometric probes. [Level 13 trial](../../openwave/row_28/volume_readout/LEVEL13_TRIAL.md) · [Vacuum reference and controls](../../openwave/row_28/volume_readout/VACUUM.md)
+
 ## Replay
 
 Run from the RER checkout with the electric release mounted. The stream builds no whole-sphere event graph.
