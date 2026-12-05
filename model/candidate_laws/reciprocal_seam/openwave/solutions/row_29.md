@@ -175,9 +175,10 @@ three directions explain the law's records only once those records supply the do
 ## Answer to OpenWave
 
 Row 29 asks for Maxwell dynamics and transverse disturbances at the limiting speed. In an OPH universe a released pulse
-is a history of signed seam readings that receivers at surveyed stations compare. Proved: charge continuity with Gauss's
-law at every owner, the Maxwell form of every gauge-invariant local action on a cell, and the continuum Maxwell limit
-with two polarizations on a supplied domain with three directions. Measured on Reciprocal Seam with a declared field
+is a history of signed seam readings that receivers at surveyed stations compare. Proved: the seam update preserves
+the Gauss difference at each owner, so an opening that satisfies Gauss's law retains it. The Maxwell form follows for
+the stated face-local, rotation-covariant quadratic action, and the continuum limit has two polarizations on a
+supplied three-direction domain under its stated hypotheses. Measured on Reciprocal Seam with a declared field
 update: released pulses obey the Maxwell recurrence, three receivers identify all 207 preparations, 3,504 held magnetic
 readings are predicted, and the screen wave is transverse with one channel per momentum. Not yet shown: a second
 transverse response at one momentum, and one limiting speed on an observer's clock. No record on file identifies a

@@ -1,6 +1,6 @@
 # Row 1 · Quantized electric charge
 
-**Static OW-01 is demonstrated internally for the isolated, balanced weak unit in Reciprocal Seam.** Observers surrounding a released Level 202 excitation measure a primitive spatial degree of −1. A disjoint observer measures zero. Moving the unit exchanges those readings. Native release excludes two sharp half-charged daughters, although the same electric instruments can resolve them. This is a result on simulated preparations. The public OpenWave pin and the historical filing packet have their own scope. [Spatial periods](spatial-degree.json) · [One-unit proof](CHARGE_SECTOR.md) · [Filing packet](submission_preparation/README.md)
+**OW-01 is Partial on the full criterion.** The balanced weak release establishes a whole-unit readout. The physical attachment of its absolute charge to a native topological invariant remains open. [Choice ledger and audit](../AUDIT_20261206.md) Observers surrounding a released Level 202 excitation measure a primitive spatial degree of −1. A disjoint observer measures zero. Moving the unit exchanges those readings. Native release excludes two sharp half-charged daughters, although the same electric instruments can resolve them. This is a result on simulated preparations. The public OpenWave pin and the historical filing packet have their own scope. [Spatial periods](spatial-degree.json) · [One-unit proof](CHARGE_SECTOR.md) · [Filing packet](submission_preparation/README.md)
 
 ## Measuring the spatial degree
 

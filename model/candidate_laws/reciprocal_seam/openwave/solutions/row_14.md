@@ -22,8 +22,9 @@ closed cuts about a centre fixed by the composite's own records, with radii from
 1. **open (first open link)** Identified proton and neutron: [row 13](row_13.md), link 5.
 2. **proved** Offset invariance:
    [`work_difference_invariant`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L38); a
-   comparison is unchanged by a common energy per unit of load exactly when the colour and weak counts agree
-   ([exact test of the free-body premise](../premises/free_body/README.md)). The tagged preparations differ in
+   comparison is unchanged by every independently varied colour and weak energy offset exactly when both counts agree
+   ([exact test of the free-body premise](../premises/free_body/README.md)). One common offset cancels at equal total
+   inventory. The tagged preparations differ even in total
    inventory: tag sizes [2, 2, 3] (charged) and [2, 3, 3] (neutral) in
    [tagged-composites.json](../row_13/tagged-composites.json).
 3. **open** Rest energy above vacancy, needed for unequal inventories: a recoil or a vacuum-referenced dispersion

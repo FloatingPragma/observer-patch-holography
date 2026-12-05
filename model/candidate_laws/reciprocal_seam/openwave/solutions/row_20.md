@@ -182,9 +182,10 @@ fitted range or a fitted coupling would be no explanation.
 Row 20 asks for a potential that falls as the inverse of distance from one elementary charge, and for its strength from
 the mechanism. In an OPH universe two stations read a potential difference, and a ranging observer measures their range
 from its own records. Proved: closed cuts read whole enclosed charges, and time-averaged seam readings define a
-potential that two terminals read. Measured on Reciprocal Seam: that potential on six Level 202 preparations; the rulers
-read from the agreed records follow the surface that stores the records, and on them the potential grows as a logarithm,
-as Gauss's law on a surface requires. Not yet shown, first: a record in which that potential changes the phase of a
+potential that two terminals read. Measured on Reciprocal Seam: that potential on six Level 202 preparations. Separately,
+the registered ranges are derived from journal records. A logarithmic profile follows on a regular tangent-lattice
+reference, not from fitting the measured voltages against those ranges. Not yet shown, first: a native record in which
+that potential changes the phase of a
 second charge; it turns on the phase of the coherent field step, and with the electric term as that phase opposite
 charges attract on one cell. Not yet shown, second: a range reading with a radial profile, on whose shells the flux
 crosses an area growing as range squared; with it the shell theorem returns Coulomb's potential.
