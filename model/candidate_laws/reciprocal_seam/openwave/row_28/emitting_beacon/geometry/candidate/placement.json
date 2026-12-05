@@ -1,0 +1,646 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 1,
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "archived_events_reproduced": 978,
+  "scope": "Flat stationary candidate charts for a restricted witnessed order. Only observer 0's clock unit is given; placing all clocks at rest with equal rates and chart time 100*local_version is a model choice, not a synchronized reading.",
+  "chart_units_per_Planck_time_or_Planck_time_times_c": 100,
+  "named_station_subset": [
+    0,
+    1,
+    3,
+    4,
+    7,
+    8,
+    16
+  ],
+  "calibration_events": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      0,
+      5
+    ]
+  ],
+  "central_last_tip_full_interval_events": 120,
+  "central_last_tip_restricted_interval_events": 54,
+  "shared_event_count_central_last_and_neighbor_3_last": 44,
+  "shared_event_count_central_last_and_neighbor_16_tick_5": 9,
+  "frozen_planar": {
+    "station_positions": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        170,
+        -85,
+        0
+      ],
+      "3": [
+        86,
+        -45,
+        0
+      ],
+      "4": [
+        0,
+        96,
+        0
+      ],
+      "7": [
+        54,
+        176,
+        0
+      ],
+      "8": [
+        -54,
+        176,
+        0
+      ],
+      "16": [
+        -86,
+        -45,
+        0
+      ]
+    },
+    "calibration_central_tick_5": {
+      "events": 21,
+      "checked_pairs": 210,
+      "matched_pairs": 210,
+      "witnessed_comparable_pairs": 121,
+      "minimum_absolute_squared_interval_chart_units": 579,
+      "first_disagreement": null
+    },
+    "central_pairs_excluding_calibration_by_later_tip": {
+      "6": {
+        "events": 27,
+        "checked_pairs": 141,
+        "matched_pairs": 141,
+        "witnessed_comparable_pairs": 96,
+        "minimum_absolute_squared_interval_chart_units": 579,
+        "first_disagreement": null
+      },
+      "7": {
+        "events": 33,
+        "checked_pairs": 318,
+        "matched_pairs": 316,
+        "witnessed_comparable_pairs": 224,
+        "minimum_absolute_squared_interval_chart_units": 579,
+        "first_disagreement": {
+          "possible_earlier_event": [
+            1,
+            2
+          ],
+          "possible_later_event": [
+            7,
+            5
+          ],
+          "witnessed_ancestorship": false,
+          "chart_strict_future": true,
+          "minkowski_squared_interval_chart_units": 8423
+        }
+      },
+      "8": {
+        "events": 39,
+        "checked_pairs": 531,
+        "matched_pairs": 527,
+        "witnessed_comparable_pairs": 388,
+        "minimum_absolute_squared_interval_chart_units": 579,
+        "first_disagreement": {
+          "possible_earlier_event": [
+            1,
+            2
+          ],
+          "possible_later_event": [
+            7,
+            5
+          ],
+          "witnessed_ancestorship": false,
+          "chart_strict_future": true,
+          "minkowski_squared_interval_chart_units": 8423
+        }
+      },
+      "9": {
+        "events": 45,
+        "checked_pairs": 780,
+        "matched_pairs": 774,
+        "witnessed_comparable_pairs": 588,
+        "minimum_absolute_squared_interval_chart_units": 579,
+        "first_disagreement": {
+          "possible_earlier_event": [
+            1,
+            2
+          ],
+          "possible_later_event": [
+            7,
+            5
+          ],
+          "witnessed_ancestorship": false,
+          "chart_strict_future": true,
+          "minkowski_squared_interval_chart_units": 8423
+        }
+      },
+      "10": {
+        "events": 51,
+        "checked_pairs": 1065,
+        "matched_pairs": 1057,
+        "witnessed_comparable_pairs": 824,
+        "minimum_absolute_squared_interval_chart_units": 579,
+        "first_disagreement": {
+          "possible_earlier_event": [
+            1,
+            2
+          ],
+          "possible_later_event": [
+            7,
+            5
+          ],
+          "witnessed_ancestorship": false,
+          "chart_strict_future": true,
+          "minkowski_squared_interval_chart_units": 8423
+        }
+      },
+      "11": {
+        "events": 54,
+        "checked_pairs": 1221,
+        "matched_pairs": 1212,
+        "witnessed_comparable_pairs": 963,
+        "minimum_absolute_squared_interval_chart_units": 579,
+        "first_disagreement": {
+          "possible_earlier_event": [
+            1,
+            2
+          ],
+          "possible_later_event": [
+            7,
+            5
+          ],
+          "witnessed_ancestorship": false,
+          "chart_strict_future": true,
+          "minkowski_squared_interval_chart_units": 8423
+        }
+      }
+    },
+    "neighbor_3_tick_11_excluding_calibration": {
+      "events": 48,
+      "checked_pairs": 1008,
+      "matched_pairs": 999,
+      "witnessed_comparable_pairs": 780,
+      "minimum_absolute_squared_interval_chart_units": 579,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          1,
+          1
+        ],
+        "possible_later_event": [
+          7,
+          4
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 8423
+      }
+    },
+    "neighbor_4_tick_11_excluding_calibration": {
+      "events": 54,
+      "checked_pairs": 1295,
+      "matched_pairs": 1280,
+      "witnessed_comparable_pairs": 1015,
+      "minimum_absolute_squared_interval_chart_units": 579,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          7,
+          1
+        ],
+        "possible_later_event": [
+          1,
+          4
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 8423
+      }
+    },
+    "neighbor_16_tick_5_excluding_calibration": {
+      "events": 14,
+      "checked_pairs": 55,
+      "matched_pairs": 52,
+      "witnessed_comparable_pairs": 39,
+      "minimum_absolute_squared_interval_chart_units": 579,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          16,
+          2
+        ],
+        "possible_later_event": [
+          0,
+          3
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 579
+      }
+    },
+    "squared_range_0_to_4_in_ctP_squared": "576/625",
+    "squared_range_7_to_8_in_ctP_squared": "729/625",
+    "oriented_determinant_of_rays_from_0_to_3_4_7_chart_units": 0,
+    "station_tetrahedron_0_3_4_7_volume_in_ctP_cubed": "0"
+  },
+  "frozen_rank_three": {
+    "station_positions": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        180,
+        0,
+        0
+      ],
+      "3": [
+        90,
+        0,
+        0
+      ],
+      "4": [
+        -45,
+        78,
+        0
+      ],
+      "7": [
+        -84,
+        145,
+        60
+      ],
+      "8": [
+        -84,
+        145,
+        -60
+      ],
+      "16": [
+        -45,
+        -78,
+        0
+      ]
+    },
+    "calibration_central_tick_5": {
+      "events": 21,
+      "checked_pairs": 210,
+      "matched_pairs": 210,
+      "witnessed_comparable_pairs": 121,
+      "minimum_absolute_squared_interval_chart_units": 390,
+      "first_disagreement": null
+    },
+    "central_pairs_excluding_calibration_by_later_tip": {
+      "6": {
+        "events": 27,
+        "checked_pairs": 141,
+        "matched_pairs": 141,
+        "witnessed_comparable_pairs": 96,
+        "minimum_absolute_squared_interval_chart_units": 390,
+        "first_disagreement": null
+      },
+      "7": {
+        "events": 33,
+        "checked_pairs": 318,
+        "matched_pairs": 318,
+        "witnessed_comparable_pairs": 224,
+        "minimum_absolute_squared_interval_chart_units": 390,
+        "first_disagreement": null
+      },
+      "8": {
+        "events": 39,
+        "checked_pairs": 531,
+        "matched_pairs": 531,
+        "witnessed_comparable_pairs": 388,
+        "minimum_absolute_squared_interval_chart_units": 390,
+        "first_disagreement": null
+      },
+      "9": {
+        "events": 45,
+        "checked_pairs": 780,
+        "matched_pairs": 780,
+        "witnessed_comparable_pairs": 588,
+        "minimum_absolute_squared_interval_chart_units": 390,
+        "first_disagreement": null
+      },
+      "10": {
+        "events": 51,
+        "checked_pairs": 1065,
+        "matched_pairs": 1065,
+        "witnessed_comparable_pairs": 824,
+        "minimum_absolute_squared_interval_chart_units": 390,
+        "first_disagreement": null
+      },
+      "11": {
+        "events": 54,
+        "checked_pairs": 1221,
+        "matched_pairs": 1221,
+        "witnessed_comparable_pairs": 963,
+        "minimum_absolute_squared_interval_chart_units": 390,
+        "first_disagreement": null
+      }
+    },
+    "neighbor_3_tick_11_excluding_calibration": {
+      "events": 48,
+      "checked_pairs": 1008,
+      "matched_pairs": 1008,
+      "witnessed_comparable_pairs": 780,
+      "minimum_absolute_squared_interval_chart_units": 390,
+      "first_disagreement": null
+    },
+    "neighbor_4_tick_11_excluding_calibration": {
+      "events": 54,
+      "checked_pairs": 1295,
+      "matched_pairs": 1290,
+      "witnessed_comparable_pairs": 1015,
+      "minimum_absolute_squared_interval_chart_units": 390,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          1,
+          6
+        ],
+        "possible_later_event": [
+          7,
+          10
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 65679
+      }
+    },
+    "neighbor_16_tick_5_excluding_calibration": {
+      "events": 14,
+      "checked_pairs": 55,
+      "matched_pairs": 52,
+      "witnessed_comparable_pairs": 39,
+      "minimum_absolute_squared_interval_chart_units": 1891,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          16,
+          2
+        ],
+        "possible_later_event": [
+          0,
+          3
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 1891
+      }
+    },
+    "squared_range_0_to_4_in_ctP_squared": "8109/10000",
+    "squared_range_7_to_8_in_ctP_squared": "36/25",
+    "oriented_determinant_of_rays_from_0_to_3_4_7_chart_units": 421200,
+    "station_tetrahedron_0_3_4_7_volume_in_ctP_cubed": "351/5000"
+  },
+  "post_holdout_planar_refit": {
+    "station_positions": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        171,
+        -96,
+        0
+      ],
+      "3": [
+        87,
+        -46,
+        0
+      ],
+      "4": [
+        3,
+        98,
+        0
+      ],
+      "7": [
+        46,
+        185,
+        0
+      ],
+      "8": [
+        -55,
+        176,
+        0
+      ],
+      "16": [
+        -86,
+        -45,
+        0
+      ]
+    },
+    "calibration_central_tick_5": {
+      "events": 21,
+      "checked_pairs": 210,
+      "matched_pairs": 210,
+      "witnessed_comparable_pairs": 121,
+      "minimum_absolute_squared_interval_chart_units": 282,
+      "first_disagreement": null
+    },
+    "central_pairs_excluding_calibration_by_later_tip": {
+      "6": {
+        "events": 27,
+        "checked_pairs": 141,
+        "matched_pairs": 141,
+        "witnessed_comparable_pairs": 96,
+        "minimum_absolute_squared_interval_chart_units": 282,
+        "first_disagreement": null
+      },
+      "7": {
+        "events": 33,
+        "checked_pairs": 318,
+        "matched_pairs": 318,
+        "witnessed_comparable_pairs": 224,
+        "minimum_absolute_squared_interval_chart_units": 282,
+        "first_disagreement": null
+      },
+      "8": {
+        "events": 39,
+        "checked_pairs": 531,
+        "matched_pairs": 531,
+        "witnessed_comparable_pairs": 388,
+        "minimum_absolute_squared_interval_chart_units": 282,
+        "first_disagreement": null
+      },
+      "9": {
+        "events": 45,
+        "checked_pairs": 780,
+        "matched_pairs": 780,
+        "witnessed_comparable_pairs": 588,
+        "minimum_absolute_squared_interval_chart_units": 282,
+        "first_disagreement": null
+      },
+      "10": {
+        "events": 51,
+        "checked_pairs": 1065,
+        "matched_pairs": 1065,
+        "witnessed_comparable_pairs": 824,
+        "minimum_absolute_squared_interval_chart_units": 282,
+        "first_disagreement": null
+      },
+      "11": {
+        "events": 54,
+        "checked_pairs": 1221,
+        "matched_pairs": 1221,
+        "witnessed_comparable_pairs": 963,
+        "minimum_absolute_squared_interval_chart_units": 282,
+        "first_disagreement": null
+      }
+    },
+    "neighbor_3_tick_11_excluding_calibration": {
+      "events": 48,
+      "checked_pairs": 1008,
+      "matched_pairs": 1008,
+      "witnessed_comparable_pairs": 780,
+      "minimum_absolute_squared_interval_chart_units": 282,
+      "first_disagreement": null
+    },
+    "neighbor_4_tick_11_excluding_calibration": {
+      "events": 54,
+      "checked_pairs": 1295,
+      "matched_pairs": 1290,
+      "witnessed_comparable_pairs": 1015,
+      "minimum_absolute_squared_interval_chart_units": 282,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          1,
+          6
+        ],
+        "possible_later_event": [
+          7,
+          10
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 65414
+      }
+    },
+    "neighbor_16_tick_5_excluding_calibration": {
+      "events": 14,
+      "checked_pairs": 55,
+      "matched_pairs": 52,
+      "witnessed_comparable_pairs": 39,
+      "minimum_absolute_squared_interval_chart_units": 579,
+      "first_disagreement": {
+        "possible_earlier_event": [
+          16,
+          2
+        ],
+        "possible_later_event": [
+          0,
+          3
+        ],
+        "witnessed_ancestorship": false,
+        "chart_strict_future": true,
+        "minkowski_squared_interval_chart_units": 579
+      }
+    },
+    "squared_range_0_to_4_in_ctP_squared": "9613/10000",
+    "squared_range_7_to_8_in_ctP_squared": "5141/5000",
+    "oriented_determinant_of_rays_from_0_to_3_4_7_chart_units": 0,
+    "station_tetrahedron_0_3_4_7_volume_in_ctP_cubed": "0"
+  },
+  "frozen_rank_three_all_consultations_on_same_events": {
+    "scope": "Compare all possible enrolled consultations on the same credited event selection; this is not a measurement that all communications causally affected a later record.",
+    "neighbor_4_tick_11": {
+      "events": 54,
+      "checked_pairs": 1295,
+      "matched_pairs": 1295,
+      "witnessed_comparable_pairs": 1020,
+      "minimum_absolute_squared_interval_chart_units": 390,
+      "first_disagreement": null
+    },
+    "neighbor_16_tick_5": {
+      "events": 14,
+      "checked_pairs": 55,
+      "matched_pairs": 55,
+      "witnessed_comparable_pairs": 42,
+      "minimum_absolute_squared_interval_chart_units": 1891,
+      "first_disagreement": null
+    }
+  }
+}

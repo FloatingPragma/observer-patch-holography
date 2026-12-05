@@ -1,0 +1,1019 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 1,
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "observers": [
+    0,
+    16,
+    3,
+    4
+  ],
+  "native_events_replayed_for_archive_validation": 978,
+  "overlap_domain": "Predecessor-witness closure in each observer's own registered tip; compare after matching (writer,local version)",
+  "overlaps_by_tip": [
+    {
+      "local_tip_version_for_each_observer_not_common_time": 3,
+      "sizes_of_local_pasts": [
+        24,
+        15,
+        24,
+        30
+      ],
+      "intersection_of_all_four": 13,
+      "four_way_shared_unordered_pairs": 78,
+      "four_way_owned_by_named_observers": 9,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 13,
+          "pair_labels_verified": 78,
+          "credited_comparable": 26,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 17,
+          "pair_labels_verified": 136,
+          "credited_comparable": 40,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 19,
+          "pair_labels_verified": 171,
+          "credited_comparable": 46,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 13,
+          "pair_labels_verified": 78,
+          "credited_comparable": 26,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 13,
+          "pair_labels_verified": 78,
+          "credited_comparable": 26,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 13,
+          "pair_labels_verified": 78,
+          "credited_comparable": 26,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 4,
+      "sizes_of_local_pasts": [
+        43,
+        27,
+        41,
+        53
+      ],
+      "intersection_of_all_four": 24,
+      "four_way_shared_unordered_pairs": 276,
+      "four_way_owned_by_named_observers": 12,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 24,
+          "pair_labels_verified": 276,
+          "credited_comparable": 83,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 31,
+          "pair_labels_verified": 465,
+          "credited_comparable": 125,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 35,
+          "pair_labels_verified": 595,
+          "credited_comparable": 148,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 24,
+          "pair_labels_verified": 276,
+          "credited_comparable": 83,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 24,
+          "pair_labels_verified": 276,
+          "credited_comparable": 83,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 25,
+          "pair_labels_verified": 300,
+          "credited_comparable": 83,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 5,
+      "sizes_of_local_pasts": [
+        71,
+        47,
+        68,
+        84
+      ],
+      "intersection_of_all_four": 43,
+      "four_way_shared_unordered_pairs": 903,
+      "four_way_owned_by_named_observers": 15,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 43,
+          "pair_labels_verified": 903,
+          "credited_comparable": 232,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 54,
+          "pair_labels_verified": 1431,
+          "credited_comparable": 331,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 61,
+          "pair_labels_verified": 1830,
+          "credited_comparable": 399,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 43,
+          "pair_labels_verified": 903,
+          "credited_comparable": 232,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 43,
+          "pair_labels_verified": 903,
+          "credited_comparable": 232,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 46,
+          "pair_labels_verified": 1035,
+          "credited_comparable": 236,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 6,
+      "sizes_of_local_pasts": [
+        108,
+        76,
+        106,
+        123
+      ],
+      "intersection_of_all_four": 71,
+      "four_way_shared_unordered_pairs": 2485,
+      "four_way_owned_by_named_observers": 18,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 71,
+          "pair_labels_verified": 2485,
+          "credited_comparable": 568,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 86,
+          "pair_labels_verified": 3655,
+          "credited_comparable": 784,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 94,
+          "pair_labels_verified": 4371,
+          "credited_comparable": 932,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 71,
+          "pair_labels_verified": 2485,
+          "credited_comparable": 568,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 71,
+          "pair_labels_verified": 2485,
+          "credited_comparable": 568,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 74,
+          "pair_labels_verified": 2701,
+          "credited_comparable": 586,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 7,
+      "sizes_of_local_pasts": [
+        157,
+        114,
+        155,
+        174
+      ],
+      "intersection_of_all_four": 108,
+      "four_way_shared_unordered_pairs": 5778,
+      "four_way_owned_by_named_observers": 21,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 108,
+          "pair_labels_verified": 5778,
+          "credited_comparable": 1248,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 130,
+          "pair_labels_verified": 8385,
+          "credited_comparable": 1668,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 138,
+          "pair_labels_verified": 9453,
+          "credited_comparable": 1936,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 108,
+          "pair_labels_verified": 5778,
+          "credited_comparable": 1248,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 108,
+          "pair_labels_verified": 5778,
+          "credited_comparable": 1248,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 114,
+          "pair_labels_verified": 6441,
+          "credited_comparable": 1291,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 8,
+      "sizes_of_local_pasts": [
+        217,
+        164,
+        213,
+        237
+      ],
+      "intersection_of_all_four": 157,
+      "four_way_shared_unordered_pairs": 12246,
+      "four_way_owned_by_named_observers": 24,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 157,
+          "pair_labels_verified": 12246,
+          "credited_comparable": 2491,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 184,
+          "pair_labels_verified": 16836,
+          "credited_comparable": 3240,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 195,
+          "pair_labels_verified": 18915,
+          "credited_comparable": 3696,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 157,
+          "pair_labels_verified": 12246,
+          "credited_comparable": 2491,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 157,
+          "pair_labels_verified": 12246,
+          "credited_comparable": 2491,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 166,
+          "pair_labels_verified": 13695,
+          "credited_comparable": 2585,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 9,
+      "sizes_of_local_pasts": [
+        286,
+        225,
+        282,
+        306
+      ],
+      "intersection_of_all_four": 217,
+      "four_way_shared_unordered_pairs": 23436,
+      "four_way_owned_by_named_observers": 27,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 217,
+          "pair_labels_verified": 23436,
+          "credited_comparable": 4611,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 249,
+          "pair_labels_verified": 30876,
+          "credited_comparable": 5846,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 261,
+          "pair_labels_verified": 33930,
+          "credited_comparable": 6590,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 217,
+          "pair_labels_verified": 23436,
+          "credited_comparable": 4611,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 217,
+          "pair_labels_verified": 23436,
+          "credited_comparable": 4611,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 230,
+          "pair_labels_verified": 26335,
+          "credited_comparable": 4795,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 10,
+      "sizes_of_local_pasts": [
+        360,
+        295,
+        357,
+        361
+      ],
+      "intersection_of_all_four": 286,
+      "four_way_shared_unordered_pairs": 40755,
+      "four_way_owned_by_named_observers": 30,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 286,
+          "pair_labels_verified": 40755,
+          "credited_comparable": 8007,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 322,
+          "pair_labels_verified": 51681,
+          "credited_comparable": 9949,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 333,
+          "pair_labels_verified": 55278,
+          "credited_comparable": 11048,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 286,
+          "pair_labels_verified": 40755,
+          "credited_comparable": 8007,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 286,
+          "pair_labels_verified": 40755,
+          "credited_comparable": 8007,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 299,
+          "pair_labels_verified": 44551,
+          "credited_comparable": 8282,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    },
+    {
+      "local_tip_version_for_each_observer_not_common_time": 11,
+      "sizes_of_local_pasts": [
+        396,
+        370,
+        387,
+        419
+      ],
+      "intersection_of_all_four": 326,
+      "four_way_shared_unordered_pairs": 52975,
+      "four_way_owned_by_named_observers": 31,
+      "pair_overlaps": [
+        {
+          "observers": [
+            0,
+            16
+          ],
+          "shared_event_ids": 360,
+          "pair_labels_verified": 64620,
+          "credited_comparable": 13177,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            3
+          ],
+          "shared_event_ids": 361,
+          "pair_labels_verified": 64980,
+          "credited_comparable": 12809,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            0,
+            4
+          ],
+          "shared_event_ids": 366,
+          "pair_labels_verified": 66795,
+          "credited_comparable": 13294,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            3
+          ],
+          "shared_event_ids": 326,
+          "pair_labels_verified": 52975,
+          "credited_comparable": 10052,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            16,
+            4
+          ],
+          "shared_event_ids": 360,
+          "pair_labels_verified": 64620,
+          "credited_comparable": 13177,
+          "wider_policy_changes_on_same_shared_ids": 0
+        },
+        {
+          "observers": [
+            3,
+            4
+          ],
+          "shared_event_ids": 337,
+          "pair_labels_verified": 56616,
+          "credited_comparable": 10432,
+          "wider_policy_changes_on_same_shared_ids": 0
+        }
+      ]
+    }
+  ],
+  "fit_domain": "Only events in the four-way predecessor intersection whose writers are among the four named observers.",
+  "named_clock_fit_event_ids": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      16,
+      0
+    ],
+    [
+      16,
+      1
+    ]
+  ],
+  "named_clock_test_event_ids": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      16,
+      0
+    ],
+    [
+      16,
+      1
+    ]
+  ],
+  "training_pair_labels": 36,
+  "training_comparable": 18,
+  "held_pair_labels": 429,
+  "held_comparable": 390,
+  "bilateral_checks": [
+    {
+      "observers": [
+        0,
+        16
+      ],
+      "elapsed_index_difference": 0,
+      "order_labels_forward_and_reverse": [
+        0,
+        0
+      ],
+      "conditional_distance_bound": "[0, 1]",
+      "causal_labels_at_lag_one": [
+        1,
+        1
+      ]
+    },
+    {
+      "observers": [
+        0,
+        3
+      ],
+      "elapsed_index_difference": 0,
+      "order_labels_forward_and_reverse": [
+        0,
+        0
+      ],
+      "conditional_distance_bound": "[0, 1]",
+      "causal_labels_at_lag_one": [
+        1,
+        1
+      ]
+    },
+    {
+      "observers": [
+        0,
+        4
+      ],
+      "elapsed_index_difference": 0,
+      "order_labels_forward_and_reverse": [
+        0,
+        0
+      ],
+      "conditional_distance_bound": "[0, 1]",
+      "causal_labels_at_lag_one": [
+        1,
+        1
+      ]
+    },
+    {
+      "observers": [
+        16,
+        3
+      ],
+      "elapsed_index_difference": 1,
+      "order_labels_forward_and_reverse": [
+        0,
+        0
+      ],
+      "conditional_distance_bound": "> 1"
+    },
+    {
+      "observers": [
+        16,
+        4
+      ],
+      "elapsed_index_difference": 1,
+      "order_labels_forward_and_reverse": [
+        0,
+        0
+      ],
+      "conditional_distance_bound": "> 1"
+    },
+    {
+      "observers": [
+        3,
+        4
+      ],
+      "elapsed_index_difference": 1,
+      "order_labels_forward_and_reverse": [
+        0,
+        0
+      ],
+      "conditional_distance_bound": "> 1"
+    }
+  ],
+  "conditional_1_plus_1_obstruction": "Three resting marks at pairwise distances >1 do not fit within distance 1 of the center on a line, even with unknown clock zero offsets.",
+  "witness_charts": {
+    "planar": {
+      "chart_only_positions": {
+        "0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "16": [
+          "3/4",
+          "0",
+          "0"
+        ],
+        "3": [
+          "-3/8",
+          "5/8",
+          "0"
+        ],
+        "4": [
+          "-3/8",
+          "-5/8",
+          "0"
+        ]
+      },
+      "squared_16_to_3_separation": "53/32",
+      "chart_only_spatial_tetrahedron_volume": "0"
+    },
+    "nonplanar_a": {
+      "chart_only_positions": {
+        "0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "16": [
+          "3/4",
+          "0",
+          "0"
+        ],
+        "3": [
+          "0",
+          "3/4",
+          "0"
+        ],
+        "4": [
+          "0",
+          "0",
+          "3/4"
+        ]
+      },
+      "squared_16_to_3_separation": "9/8",
+      "chart_only_spatial_tetrahedron_volume": "9/128"
+    },
+    "nonplanar_b": {
+      "chart_only_positions": {
+        "0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "16": [
+          "7/8",
+          "0",
+          "0"
+        ],
+        "3": [
+          "0",
+          "7/8",
+          "0"
+        ],
+        "4": [
+          "0",
+          "0",
+          "7/8"
+        ]
+      },
+      "squared_16_to_3_separation": "49/32",
+      "chart_only_spatial_tetrahedron_volume": "343/3072"
+    }
+  },
+  "scope": "Conditional stationary flat charts with equally paced clock lines. No native prompt light, inertial clocks, dimensional necessity outside this class, full metric or proper volume inferred."
+}

@@ -1,0 +1,58 @@
+{
+  "scope": "Exact predictions from two fitted stationary charts. No proper arm has been measured.",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "chart_receipt_sha256": "dc0e7b56c8877a8bcdaad2e7451a905ae523f9dd9f3a9ffc652e5701ea4f7b0c",
+  "agreeing_observers_with_local_tip": [
+    [
+      0,
+      11
+    ],
+    [
+      4,
+      11
+    ]
+  ],
+  "joint_interval_events_across_given_charts": 47,
+  "eligible_known_ordered_held_cross_owner_pairs": 495,
+  "policy": "Maximize predicted proper duration contrast, then earliest receive version. No held clock values used.",
+  "named_start_and_stop_events": [
+    [
+      8,
+      2
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "conditional_charts": [
+    "frozen_rank_three",
+    "post_holdout_planar_refit"
+  ],
+  "predicted_squared_proper_times_in_Planck_units": [
+    "65679/10000",
+    "1747/500"
+  ],
+  "predicted_proper_times_in_Planck_time_units": [
+    [
+      "2562791/1000000",
+      "320349/125000"
+    ],
+    [
+      "233653/125000",
+      "74769/40000"
+    ]
+  ],
+  "predicted_spatial_distances_squared_in_light_Planck_units": [
+    "94321/10000",
+    "6253/500"
+  ],
+  "matched_start_clock_experiment": {
+    "check_second_proper_tick_precedes_stop_event": [
+      true,
+      false
+    ],
+    "total_elapsed_time_error_allowed_in_Planck_times": "1/8"
+  }
+}

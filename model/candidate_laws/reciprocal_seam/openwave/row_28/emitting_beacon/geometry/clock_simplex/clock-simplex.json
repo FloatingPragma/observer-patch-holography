@@ -1,0 +1,177 @@
+{
+  "native_targets": {
+    "scope": "Native ordered targets only. No diagonal free-carried clock read is supplied.",
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "anchor_observer_and_version": [
+      0,
+      0
+    ],
+    "upper_tip_on_same_observer": [
+      0,
+      6
+    ],
+    "observer_local_Planck_commit_calibration_tick_span": 6,
+    "earliest_six_event_chain_with_four_local_owners": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "edge_verified_custody_path": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "clock_control_if_all_cross_reads_were_naively_version_gaps": {
+      "gram_rank": 1,
+      "four_volume": 0
+    }
+  },
+  "reference_fixture": {
+    "scope": "Exact Minkowski clock controls, not measurements of native proper flight.",
+    "squared_clock_intervals_on_first_five_events": [
+      [
+        0,
+        16,
+        63,
+        143,
+        255
+      ],
+      [
+        16,
+        0,
+        15,
+        63,
+        143
+      ],
+      [
+        63,
+        15,
+        0,
+        14,
+        62
+      ],
+      [
+        143,
+        63,
+        14,
+        0,
+        14
+      ],
+      [
+        255,
+        143,
+        62,
+        14,
+        0
+      ]
+    ],
+    "lorentzian_gram": [
+      [
+        "-16",
+        "-32",
+        "-48",
+        "-64"
+      ],
+      [
+        "-32",
+        "-63",
+        "-96",
+        "-128"
+      ],
+      [
+        "-48",
+        "-96",
+        "-143",
+        "-192"
+      ],
+      [
+        "-64",
+        "-128",
+        "-192",
+        "-255"
+      ]
+    ],
+    "signed_cayley_menger_determinant": 256,
+    "proper_cell_four_volume": "1/6",
+    "omitting_one_read_permits": {
+      "unsurveyed_pair": [
+        3,
+        4
+      ],
+      "new_squared_interval": "76/5",
+      "same_other_squared_intervals": 9,
+      "other_proper_cell_volume": "2/15"
+    },
+    "timing_error_box": {
+      "independent_absolute_squared_time_error": "1/1000",
+      "gram_operator_norm_upper_bound": "77/1000",
+      "volume_interval": [
+        "36859/250000",
+        "186731/1000000"
+      ],
+      "rank_three_spatial_signature_survives": true
+    },
+    "five_event_calibration_predicts_held_clock": {
+      "sixth_event_first_four_squared_reads": [
+        "397",
+        "253",
+        "142",
+        "62"
+      ],
+      "two_possible_final_squared_reads": [
+        "10",
+        "14"
+      ],
+      "actual_held": 14,
+      "rejected_counterfactual": 12
+    }
+  }
+}

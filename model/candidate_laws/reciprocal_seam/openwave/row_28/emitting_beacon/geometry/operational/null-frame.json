@@ -1,0 +1,202 @@
+{
+  "scope": "Supplied affine Lorentz control; rays and clock coordinates are not native readings.",
+  "fit_rays": [
+    [
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "-1"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "3/5",
+      "4/5",
+      "0"
+    ],
+    [
+      "1",
+      "3/5",
+      "0",
+      "4/5"
+    ],
+    [
+      "1",
+      "0",
+      "3/5",
+      "4/5"
+    ]
+  ],
+  "proper_clock_tangent": [
+    "1",
+    "0",
+    "0",
+    "0"
+  ],
+  "rank_with_six_axial_and_clock": 7,
+  "unresolved_alternative_g12": "3/5",
+  "alternative_to_flat_density_ratio_in_same_chart": "4/5",
+  "first_added_diagonal_quadratic_under_alternative": "72/125",
+  "held_tenth_ray": [
+    "1",
+    "1/3",
+    "2/3",
+    "2/3"
+  ],
+  "held_tenth_quadratic_both_charts": "0",
+  "overlap_first_frame_column_matrix": [
+    [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "overlap_second_frame_column_matrix": [
+    [
+      "1/2",
+      "1/3",
+      "1/2",
+      "1/2"
+    ],
+    [
+      "0",
+      "1/3",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "-1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "solved_first_metric": [
+    [
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "solved_second_metric": [
+    [
+      "-4",
+      "-2",
+      "0",
+      "0"
+    ],
+    [
+      "-2",
+      "8",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "2"
+    ]
+  ],
+  "overlap_jacobian_determinant_abs": "6",
+  "second_coordinate_density": "6",
+  "second_coordinate_volume_of_same_cell": "1/6",
+  "two_chart_invariant_4_measure_of_same_cell": "1",
+  "example_precision": {
+    "max_entry_error_in_design": "1/2000",
+    "design_inverse_norm_infty": "5/2",
+    "upper_bound_metric_coefficient_error": "1/79",
+    "upper_bound_eigenvalue_error": "4/79",
+    "local_four_density_enclosure_in_chart": [
+      "5625/6241",
+      "6889/6241"
+    ],
+    "bound_on_mismatch_quadratic_error": "121/1264",
+    "mismatch_direction": [
+      "1",
+      "1/3",
+      "2/3",
+      "3/4"
+    ],
+    "nominal_mismatch_abs_quadratic": "17/144"
+  }
+}

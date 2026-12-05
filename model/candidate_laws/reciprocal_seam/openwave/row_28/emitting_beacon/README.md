@@ -43,6 +43,13 @@ metric. Neither event count supplies on its own a faithful 3+1D
 embedding, a dimension estimate, or events per unit proper four-volume.
 [Growth of the finite causal orders](access/CAUSAL_GROWTH.md)
 
+A follow-up verifies 326 shared event IDs on four Level 1 histories.
+Different geometries reproduce the agreed order. Two such charts
+give opposite predictions for whether a freely travelling hand
+reaches its second tick between one named pair of shared events.
+This is a held geometry discriminator before any native volume claim.
+[Shared history, fitted charts and held timing](geometry/README.md)
+
 ## What a stable emitter adds
 
 Use the same emitter and identify the same first and second mark in
