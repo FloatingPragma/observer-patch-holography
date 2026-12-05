@@ -1,5 +1,7 @@
 # Can a small settled sphere do part of the gravity experiment for Level 202?
 
+**Follow-up, 5 December.** The 25-unit reading belongs to the three bonds at the guard. Three closed preparations give net work +16½, +8 and −½ at both sphere levels. Outside receivers also tested a pulse on the same source. [Closed preparation, release and exterior clocks](JOINT_EXTERIOR.md)
+
 Yes for the six-owner source measurement. Four placements on the complete 320-observer sphere give exactly the Level 202 increase of **81/880 exchange units** when birth-sign agreement changes from 6/11 to 25/44. A fifth placement has only two enrolled seams at the shared guard and gives **54/880**. The individual owner records tell us which transfer applies before the energy comparison. The active gravitational mass, released ranges and optical bearings have their own transfer conditions. [All addresses, native ranks, bond increments and release digests](sphere-transfer.json) · [Executable comparison](sphere_transfer.py)
 
 ## Smallest archive in this test
