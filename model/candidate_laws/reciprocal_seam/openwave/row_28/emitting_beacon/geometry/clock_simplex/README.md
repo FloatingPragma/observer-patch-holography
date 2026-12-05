@@ -62,6 +62,14 @@ events, not a relay delay. A match rules out the other **specific
 chart**, not every metric with its dimension.
 [Frozen arm and exact forecast](held-arm.json) · [Tolerances checked in Lean](HeldArm.lean)
 
+The follow-up separates the recorded relay from the required free
+trajectory. On the authenticated relay, a parked or enabled
+commissioned hand gives opposite second exposure bits on matched
+routes. No proper second-tick reading was acquired. The broken
+path instead gives a held first-tick prediction if a proper clock
+and the intermediate milestones are qualified.
+[Executed two-tick qualification](two_tick/README.md)
+
 ## Compare clocks instead of counting the journey
 
 For five landmarks $P_0,\dots,P_4$, let $S_{ij}=(c\tau_{ij})^2$

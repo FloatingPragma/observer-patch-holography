@@ -1,0 +1,251 @@
+{
+  "scope": "Commissioned neutral orbital hand on authentic gates of a fixed Level 1 relay. The free trajectory and proper elapsed time between the held archive records are unmeasured.",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "custody_receipt_sha256": "0221f3d4783699b0ad05ee8bc694659680003ce66e7ea7cd85360361935a821e",
+  "route_owner_and_local_record_labels": [
+    [
+      8,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "gateway_mouths_by_named_direction": [
+    [
+      8,
+      4,
+      0,
+      2
+    ],
+    [
+      4,
+      0,
+      8,
+      10
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      3,
+      1,
+      8,
+      10
+    ]
+  ],
+  "exact_same_stock_label_storage_by_hop": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      1,
+      5
+    ]
+  ],
+  "instrument_note": "Elapsed unit is booked exchange exposure, not Planck time. The ordinary free-in-flight hand is not part of this apparatus.",
+  "subroutine_and_controls": {
+    "stationary_low": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            195104,
+            932197
+          ]
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1046568,
+            570517
+          ]
+        }
+      ],
+      "decoded_exposure_in_millionths": [
+        1495574,
+        1504150
+      ],
+      "second_booked_exposure_tick_before_read": false
+    },
+    "stationary_high": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            93746,
+            225166
+          ]
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1042989,
+            600733
+          ]
+        }
+      ],
+      "decoded_exposure_in_millionths": [
+        2494906,
+        2503482
+      ],
+      "second_booked_exposure_tick_before_read": true
+    },
+    "no_wait": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1048576,
+            523233
+          ]
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1048576,
+            523766
+          ]
+        }
+      ],
+      "decoded_exposure_in_millionths": [
+        0,
+        2947
+      ],
+      "second_booked_exposure_tick_before_read": false
+    },
+    "parked_wait": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1048576,
+            523993
+          ]
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1048576,
+            524280
+          ]
+        }
+      ],
+      "decoded_exposure_in_millionths": [
+        0,
+        3913
+      ],
+      "second_booked_exposure_tick_before_read": false
+    },
+    "active_wait": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            93698,
+            225206
+          ]
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 1048576,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": [
+            1043079,
+            601064
+          ]
+        }
+      ],
+      "decoded_exposure_in_millionths": [
+        2494829,
+        2503406
+      ],
+      "second_booked_exposure_tick_before_read": true
+    },
+    "blank": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 0,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": null
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 0,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": null
+        }
+      ],
+      "decoded_exposure_in_millionths": null,
+      "second_booked_exposure_tick_before_read": null
+    },
+    "shutter": {
+      "banks": [
+        {
+          "shape": "triangle",
+          "arrival_stock_count": 0,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": null
+        },
+        {
+          "shape": "path",
+          "arrival_stock_count": 0,
+          "presence_and_analyzer_shots": 1048576,
+          "analyzer_xy_counts": null
+        }
+      ],
+      "decoded_exposure_in_millionths": null,
+      "second_booked_exposure_tick_before_read": null
+    }
+  }
+}

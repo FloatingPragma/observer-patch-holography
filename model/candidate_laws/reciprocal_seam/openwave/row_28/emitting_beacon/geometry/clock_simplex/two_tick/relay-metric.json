@@ -1,0 +1,68 @@
+{
+  "scope": "Predictions under two stated stationary affine charts, not a measurement of proper time on any recorded transfer.",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "named_relay_records": [
+    [
+      8,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "unit": "Planck times in supplied effective charts",
+  "conditional_relay_control": {
+    "arrivals_and_departures_share_each_mark": true,
+    "each_hop_is_a_timelike_geodesic_in_same_chart": true,
+    "no_extra_dwell_or_phase_error_by_construction": true,
+    "first_tick_comparison_error_guard": "1/8",
+    "rank_three_first_tick_survives_total_leg_duration_deficit_up_to": "3/8",
+    "planar_first_tick_excluded_even_for_non_geodesic_legs_visiting_the_same_marks": true,
+    "chart_predictions": {
+      "frozen_rank_three": {
+        "endpoint_geodesic_squared": "65679/10000",
+        "route_geodesic_piece_squares": [
+          "39/1000",
+          "1891/10000",
+          "19/100",
+          "19/100"
+        ],
+        "sum_of_route_leg_proper_times": [
+          "752059/500000",
+          "752061/500000"
+        ],
+        "second_tick_at_stop_on_route_even_if_ideal_proper_clock": false,
+        "first_tick_at_stop_on_route_if_all_four_pieces_qualified": true
+      },
+      "post_holdout_planar_refit": {
+        "endpoint_geodesic_squared": "1747/500",
+        "route_geodesic_piece_squares": [
+          "69/1250",
+          "387/10000",
+          "63/2000",
+          "111/2500"
+        ],
+        "sum_of_route_leg_proper_times": [
+          "102483/125000",
+          "204967/250000"
+        ],
+        "second_tick_at_stop_on_route_even_if_ideal_proper_clock": false,
+        "first_tick_at_stop_on_route_if_all_four_pieces_qualified": false
+      }
+    }
+  }
+}

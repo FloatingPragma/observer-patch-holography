@@ -1,0 +1,516 @@
+{
+  "scope": "Actual credited Level 1 deliveries and commissioned copies on the resulting fixed graph, not elapsed time on a carried clock or evidence of free transit.",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "frozen_arm_sha256": "a028a0a6a68239510a6dcab7d2840d73d0ca9cf06a6b85cbdb0da8f2fdeac24e",
+  "literal_kernel_events_verified": 978,
+  "minimum_enrolled_hops": 4,
+  "comparison_readers": {
+    "0": {
+      "local_tip": [
+        0,
+        11
+      ],
+      "path_records_in_closed_interval": [
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    "4": {
+      "local_tip": [
+        4,
+        11
+      ],
+      "path_records_in_closed_interval": [
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "unique_book_custody_path": [
+    [
+      8,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "witnessed_deliveries": [
+    {
+      "sender_record": [
+        8,
+        2
+      ],
+      "recipient_record": [
+        4,
+        3
+      ],
+      "sender_slot": 0,
+      "recipient_slot": 2,
+      "copied_origins_and_loads": [
+        [
+          10,
+          2
+        ]
+      ],
+      "primary_electric_by_end": [
+        0,
+        0
+      ]
+    },
+    {
+      "sender_record": [
+        4,
+        3
+      ],
+      "recipient_record": [
+        0,
+        4
+      ],
+      "sender_slot": 0,
+      "recipient_slot": 2,
+      "copied_origins_and_loads": [
+        [
+          2,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "primary_electric_by_end": [
+        0,
+        0
+      ]
+    },
+    {
+      "sender_record": [
+        0,
+        4
+      ],
+      "recipient_record": [
+        3,
+        5
+      ],
+      "sender_slot": 1,
+      "recipient_slot": 2,
+      "copied_origins_and_loads": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "primary_electric_by_end": [
+        0,
+        0
+      ]
+    },
+    {
+      "sender_record": [
+        3,
+        5
+      ],
+      "recipient_record": [
+        1,
+        6
+      ],
+      "sender_slot": 0,
+      "recipient_slot": 1,
+      "copied_origins_and_loads": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          20,
+          2
+        ]
+      ],
+      "primary_electric_by_end": [
+        0,
+        0
+      ]
+    }
+  ],
+  "named_route_terminal_hand_archive": {
+    "8": {
+      "terminal_status_byte": 2,
+      "terminal_hand_spectral_and_timing_fields_present": false
+    },
+    "4": {
+      "terminal_status_byte": 7,
+      "terminal_hand_spectral_and_timing_fields_present": false
+    },
+    "0": {
+      "terminal_status_byte": 2,
+      "terminal_hand_spectral_and_timing_fields_present": false
+    },
+    "3": {
+      "terminal_status_byte": 3,
+      "terminal_hand_spectral_and_timing_fields_present": false
+    },
+    "1": {
+      "terminal_status_byte": 7,
+      "terminal_hand_spectral_and_timing_fields_present": false
+    }
+  },
+  "report_only_delay_and_reverse_controls": {
+    "credited": {
+      "unguarded_route": [
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "hold_until_observer_4_version_4": [
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "reverse_source_2_to_receiver_6": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "one_edge_gate_controls": [
+        {
+          "remove_exact_tag_delivery": [
+            [
+              8,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        },
+        {
+          "remove_exact_tag_delivery": [
+            [
+              4,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        },
+        {
+          "remove_exact_tag_delivery": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        },
+        {
+          "remove_exact_tag_delivery": [
+            [
+              3,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    "all_consultations": {
+      "unguarded_route": [
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "hold_until_observer_4_version_4": [
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "reverse_source_2_to_receiver_6": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "one_edge_gate_controls": [
+        {
+          "remove_exact_tag_delivery": [
+            [
+              8,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        },
+        {
+          "remove_exact_tag_delivery": [
+            [
+              4,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        },
+        {
+          "remove_exact_tag_delivery": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        },
+        {
+          "remove_exact_tag_delivery": [
+            [
+              3,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "first_possible_tag_receipt": [
+            1,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  "held_proper_tick_reading": null
+}

@@ -50,6 +50,16 @@ relay work or on the surrounding book versions. The archive does
 not contain that carried reading. No size is fitted to get it.
 [Held arm and clock-only geometry protocol](clock_simplex/README.md)
 
+The Level 1 follow-up transports a working orbital hand on the
+actual four-relay wiring. Turning it on during an otherwise
+matched service hold flips the exposure bit. Passive electric
+transmission also fails on the archived wiring. Neither times
+the free path. Under the two stated charts, even perfect clocks
+following the actual broken path would both fall short of a
+second proper tick. A qualified **first** tick along those
+milestones is a separate held alternative.
+[Actual transport, exact field control and revised threshold](clock_simplex/two_tick/README.md)
+
 There are two controlled ways for the observers to extend a
 qualified result:
 
