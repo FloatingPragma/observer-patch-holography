@@ -1,0 +1,662 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "small_spheres": {
+    "level1": {
+      "owners": 80,
+      "enrolled_bonds": 105,
+      "sources": []
+    },
+    "level2": {
+      "owners": 320,
+      "enrolled_bonds": 411,
+      "sources": [
+        {
+          "roles": [
+            28,
+            31,
+            17,
+            2,
+            14,
+            22
+          ],
+          "primary_service_ranks": [
+            1,
+            2,
+            3,
+            16,
+            17
+          ],
+          "total_incident_bonds": 11,
+          "ordinary_to_held_bond_increments": [
+            [
+              [
+                28,
+                22
+              ],
+              "0"
+            ],
+            [
+              [
+                28,
+                17
+              ],
+              "27/880"
+            ],
+            [
+              [
+                28,
+                31
+              ],
+              "0"
+            ],
+            [
+              [
+                2,
+                17
+              ],
+              "27/880"
+            ],
+            [
+              [
+                2,
+                14
+              ],
+              "0"
+            ],
+            [
+              [
+                9,
+                14
+              ],
+              "0"
+            ],
+            [
+              [
+                9,
+                22
+              ],
+              "0"
+            ],
+            [
+              [
+                14,
+                15
+              ],
+              "0"
+            ],
+            [
+              [
+                17,
+                19
+              ],
+              "27/880"
+            ],
+            [
+              [
+                29,
+                31
+              ],
+              "0"
+            ],
+            [
+              [
+                30,
+                31
+              ],
+              "0"
+            ]
+          ],
+          "material_energy_change": "81/880",
+          "shared_guard_seams": 3,
+          "energy_slope_per_unit_agreement": "81/20",
+          "agreement_only_current_covariance": [
+            "-1/4",
+            "1/4"
+          ],
+          "agreement_only_energy_change": "0",
+          "single_owner_input_marginals_match": true,
+          "all_four_energy_detector_outcome_probabilities_match_per_bond": true,
+          "other_bonds_with_zero_material_contrast": 400
+        },
+        {
+          "roles": [
+            153,
+            155,
+            290,
+            291,
+            288,
+            158
+          ],
+          "primary_service_ranks": [
+            1,
+            4,
+            12,
+            23,
+            24
+          ],
+          "total_incident_bonds": 9,
+          "ordinary_to_held_bond_increments": [
+            [
+              [
+                153,
+                158
+              ],
+              "0"
+            ],
+            [
+              [
+                153,
+                290
+              ],
+              "27/880"
+            ],
+            [
+              [
+                153,
+                155
+              ],
+              "0"
+            ],
+            [
+              [
+                291,
+                290
+              ],
+              "27/880"
+            ],
+            [
+              [
+                291,
+                288
+              ],
+              "0"
+            ],
+            [
+              [
+                146,
+                158
+              ],
+              "0"
+            ],
+            [
+              [
+                152,
+                288
+              ],
+              "0"
+            ],
+            [
+              [
+                154,
+                155
+              ],
+              "0"
+            ],
+            [
+              [
+                158,
+                159
+              ],
+              "0"
+            ]
+          ],
+          "material_energy_change": "27/440",
+          "shared_guard_seams": 2,
+          "energy_slope_per_unit_agreement": "27/10",
+          "agreement_only_current_covariance": [
+            "-1/4",
+            "1/4"
+          ],
+          "agreement_only_energy_change": "0",
+          "single_owner_input_marginals_match": true,
+          "all_four_energy_detector_outcome_probabilities_match_per_bond": true,
+          "other_bonds_with_zero_material_contrast": 402
+        },
+        {
+          "roles": [
+            232,
+            235,
+            304,
+            307,
+            305,
+            164
+          ],
+          "primary_service_ranks": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "total_incident_bonds": 12,
+          "ordinary_to_held_bond_increments": [
+            [
+              [
+                232,
+                164
+              ],
+              "0"
+            ],
+            [
+              [
+                232,
+                304
+              ],
+              "27/880"
+            ],
+            [
+              [
+                232,
+                235
+              ],
+              "0"
+            ],
+            [
+              [
+                307,
+                304
+              ],
+              "27/880"
+            ],
+            [
+              [
+                307,
+                305
+              ],
+              "0"
+            ],
+            [
+              [
+                88,
+                304
+              ],
+              "27/880"
+            ],
+            [
+              [
+                164,
+                167
+              ],
+              "0"
+            ],
+            [
+              [
+                164,
+                244
+              ],
+              "0"
+            ],
+            [
+              [
+                234,
+                235
+              ],
+              "0"
+            ],
+            [
+              [
+                234,
+                305
+              ],
+              "0"
+            ],
+            [
+              [
+                305,
+                316
+              ],
+              "0"
+            ],
+            [
+              [
+                306,
+                307
+              ],
+              "0"
+            ]
+          ],
+          "material_energy_change": "81/880",
+          "shared_guard_seams": 3,
+          "energy_slope_per_unit_agreement": "81/20",
+          "agreement_only_current_covariance": [
+            "-1/4",
+            "1/4"
+          ],
+          "agreement_only_energy_change": "0",
+          "single_owner_input_marginals_match": true,
+          "all_four_energy_detector_outcome_probabilities_match_per_bond": true,
+          "other_bonds_with_zero_material_contrast": 399
+        },
+        {
+          "roles": [
+            278,
+            279,
+            284,
+            273,
+            275,
+            197
+          ],
+          "primary_service_ranks": [
+            10,
+            13,
+            17,
+            14,
+            21
+          ],
+          "total_incident_bonds": 10,
+          "ordinary_to_held_bond_increments": [
+            [
+              [
+                278,
+                197
+              ],
+              "0"
+            ],
+            [
+              [
+                278,
+                284
+              ],
+              "27/880"
+            ],
+            [
+              [
+                278,
+                279
+              ],
+              "0"
+            ],
+            [
+              [
+                273,
+                284
+              ],
+              "27/880"
+            ],
+            [
+              [
+                273,
+                275
+              ],
+              "0"
+            ],
+            [
+              [
+                197,
+                199
+              ],
+              "0"
+            ],
+            [
+              [
+                197,
+                205
+              ],
+              "0"
+            ],
+            [
+              [
+                202,
+                273
+              ],
+              "0"
+            ],
+            [
+              [
+                276,
+                279
+              ],
+              "0"
+            ],
+            [
+              [
+                284,
+                287
+              ],
+              "27/880"
+            ]
+          ],
+          "material_energy_change": "81/880",
+          "shared_guard_seams": 3,
+          "energy_slope_per_unit_agreement": "81/20",
+          "agreement_only_current_covariance": [
+            "-1/4",
+            "1/4"
+          ],
+          "agreement_only_energy_change": "0",
+          "single_owner_input_marginals_match": true,
+          "all_four_energy_detector_outcome_probabilities_match_per_bond": true,
+          "other_bonds_with_zero_material_contrast": 401
+        },
+        {
+          "roles": [
+            312,
+            80,
+            148,
+            36,
+            39,
+            315
+          ],
+          "primary_service_ranks": [
+            1,
+            4,
+            5,
+            8,
+            9
+          ],
+          "total_incident_bonds": 11,
+          "ordinary_to_held_bond_increments": [
+            [
+              [
+                312,
+                315
+              ],
+              "0"
+            ],
+            [
+              [
+                312,
+                148
+              ],
+              "27/880"
+            ],
+            [
+              [
+                312,
+                80
+              ],
+              "0"
+            ],
+            [
+              [
+                36,
+                148
+              ],
+              "27/880"
+            ],
+            [
+              [
+                36,
+                39
+              ],
+              "0"
+            ],
+            [
+              [
+                24,
+                36
+              ],
+              "0"
+            ],
+            [
+              [
+                37,
+                39
+              ],
+              "0"
+            ],
+            [
+              [
+                38,
+                39
+              ],
+              "0"
+            ],
+            [
+              [
+                148,
+                151
+              ],
+              "27/880"
+            ],
+            [
+              [
+                313,
+                315
+              ],
+              "0"
+            ],
+            [
+              [
+                314,
+                315
+              ],
+              "0"
+            ]
+          ],
+          "material_energy_change": "81/880",
+          "shared_guard_seams": 3,
+          "energy_slope_per_unit_agreement": "81/20",
+          "agreement_only_current_covariance": [
+            "-1/4",
+            "1/4"
+          ],
+          "agreement_only_energy_change": "0",
+          "single_owner_input_marginals_match": true,
+          "all_four_energy_detector_outcome_probabilities_match_per_bond": true,
+          "other_bonds_with_zero_material_contrast": 400
+        }
+      ]
+    }
+  },
+  "level202": {
+    "roles": [
+      1597173349,
+      1597173351,
+      1597173357,
+      1597173354,
+      1597173365,
+      1597173370
+    ],
+    "primary_service_ranks": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_incident_bonds": 12,
+    "ordinary_to_held_bond_increments": [
+      [
+        [
+          1597173349,
+          1597173370
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173349,
+          1597173357
+        ],
+        "27/880"
+      ],
+      [
+        [
+          1597173349,
+          1597173351
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173354,
+          1597173357
+        ],
+        "27/880"
+      ],
+      [
+        [
+          1597173354,
+          1597173365
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173348,
+          1597173351
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173350,
+          1597173351
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173354,
+          1597173355
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173357,
+          1597173359
+        ],
+        "27/880"
+      ],
+      [
+        [
+          1597173365,
+          1597173373
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173370,
+          1597173371
+        ],
+        "0"
+      ],
+      [
+        [
+          1597173370,
+          1597173373
+        ],
+        "0"
+      ]
+    ],
+    "material_energy_change": "81/880",
+    "shared_guard_seams": 3,
+    "energy_slope_per_unit_agreement": "81/20",
+    "agreement_only_current_covariance": [
+      "-1/4",
+      "1/4"
+    ],
+    "agreement_only_energy_change": "0",
+    "single_owner_input_marginals_match": true,
+    "all_four_energy_detector_outcome_probabilities_match_per_bond": true
+  }
+}

@@ -1,5 +1,7 @@
 # Measuring the birth source from the two guard paths
 
+Four sources on the fully settled 320-observer sphere reproduce the Level 202 bond-energy contrast of 81/880. A two-seam shared guard gives 54/880. At fixed single-owner stock distributions an agreement-only change gives zero in this energy meter. The local transfer supplies a shared source comparison for gravity and light. [Exact transfer, controls and joint gravity experiment](SPHERE_TRANSFER.md)
+
 On the Level 202 electric release, an exterior sender launches a red or green stock toward the shared guard **1597173357** or the private guard **1597173370**. Each receiver counts red, green and every other outcome. On matched copies a third receiver uses the same apparatus with a guard known to hold one of five equally weighted single stocks. From these three records an observer can estimate how often the two birth signs agree in Bernhard's sign-reweighted preparation. On the held preparation the colour counts predict **11.7342 to 11.7650 exchange units** for the material energy on the twelve bonds touching the source. A separately sampled bond meter reads **11.7513**. Both acquisitions simulate measurements. [Source and ordinary energy standard](../instrumented_survey/README.md) · [Experimental choices and falsifiers](DESIGN.md)
 
 ## What survives a change of exposure or electronics?
