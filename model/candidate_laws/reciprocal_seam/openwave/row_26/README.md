@@ -42,6 +42,8 @@ Separate endpoint challenges test whether the ranges inferred by observer 13 pre
 
 Stations 1 and 3 also weighed a repair and surveyed its surroundings in 31 matched insertions. The site-work collector recovered one gap per repair. Eleven sets of timing triangles closed, and every one failed an exact proper-sphere consistency check. [Energy, regional entropy and the boundary on the same insertions](WEIGHED_SOURCE.md)
 
+On the shared and private guards of the six-owner source, three colour readers distinguish ordinary and held birth-sign agreement. The held colour counts predict 11.7342 to 11.7650 exchange units on twelve bonds. An independent energy meter reads 11.7513. Changing the within-sign preparation exposes a sharp limit on agreement inference. The five-clock shutter readings also distinguish an arrival tree from a proper spatial ruler. [Guard measurements, energy forecast and ranging test](guard_reconstruction/README.md)
+
 ## What the observer measured
 
 The 80- and 320-observer surveys also tested where a clock could independently measure the interior of a fitted surface. Station 5 on the larger sphere retained its booking in all four source preparations and resolved 24 local appointments. Ranges to stations 2, 4 and 9 give a specific test of its proposed interior location. A finite control gives different proper boundary areas at exactly the same proper volume while preserving the measured optical paths and station clocks. [Interior ruler experiment and measured target distances](INTERIOR_RULER.md) · [Joint work and proper-area experiment](../row_19/GRAVITY_CHAIN.md#one-experiment-joining-strain-work-and-area)

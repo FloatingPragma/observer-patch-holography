@@ -18,19 +18,19 @@ def git(*args):
 
 def compile_row(row, commit, output):
     draft = OW / f"row_{row}/submission_preparation"
-    manifest = draft / "EVIDENCE.sha256"
+    manifest = (draft / "EVIDENCE.sha256").as_posix()
 
     def at_pin(path):
         return git("show", f"{commit}:{path}")
 
-    files = {str(manifest): at_pin(manifest)}
-    for line in files[str(manifest)].decode().splitlines():
+    files = {manifest: at_pin(manifest)}
+    for line in files[manifest].decode().splitlines():
         digest, name = line.split("  ", 1)
         contents = at_pin(name)
         if sha256(contents).hexdigest() != digest:
             raise ValueError(f"OW-{row} checksum mismatch for {name} at {commit}")
         files[name] = contents
-    name = str(draft / "PR_DRAFT.md")
+    name = (draft / "PR_DRAFT.md").as_posix()
     files[name] = at_pin(name)
     files["README.txt"] = (
         f"OW-{row} | Reciprocal Seam research packet | 20261203-electric-seams-v1\n\n"

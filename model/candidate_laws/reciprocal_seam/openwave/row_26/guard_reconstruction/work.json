@@ -1,0 +1,512 @@
+{
+  "survey_sha256": "beb6c37592b5415bc0687dc60079a8c80e4dd9734bb059f1d7fe7e261754c628",
+  "stress_sha256": "b6a4c674ea53ec30b7393fc8242d8e1ff1f4dec9b0a4151fef96cac0239c4107",
+  "material_receipt_sha256": "9fa7d164ca1e44de136868d49d75ad35899d53703a23aebfbb7f1fd011b246a5",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "guard_bonds": [
+    [
+      1597173357,
+      1597173354
+    ],
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173357,
+      1597173349
+    ],
+    [
+      1597173370,
+      1597173349
+    ],
+    [
+      1597173370,
+      1597173371
+    ],
+    [
+      1597173370,
+      1597173373
+    ]
+  ],
+  "all_incident_bonds": [
+    [
+      1597173348,
+      1597173351
+    ],
+    [
+      1597173349,
+      1597173351
+    ],
+    [
+      1597173349,
+      1597173357
+    ],
+    [
+      1597173349,
+      1597173370
+    ],
+    [
+      1597173350,
+      1597173351
+    ],
+    [
+      1597173354,
+      1597173355
+    ],
+    [
+      1597173354,
+      1597173357
+    ],
+    [
+      1597173354,
+      1597173365
+    ],
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173365,
+      1597173373
+    ],
+    [
+      1597173370,
+      1597173371
+    ],
+    [
+      1597173370,
+      1597173373
+    ]
+  ],
+  "bond_outcomes": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "openings": [
+    {
+      "opening": "020020",
+      "bond_record_law": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "summed_load_contrast": "6",
+      "summed_odd_probability": "6",
+      "energy": "54"
+    },
+    {
+      "opening": "020021",
+      "bond_record_law": [
+        "2/5",
+        "7/20",
+        "1/8",
+        "1/8"
+      ],
+      "summed_load_contrast": "3",
+      "summed_odd_probability": "57/10",
+      "energy": "297/10"
+    },
+    {
+      "opening": "020120",
+      "bond_record_law": [
+        "2/5",
+        "7/20",
+        "1/8",
+        "1/8"
+      ],
+      "summed_load_contrast": "3",
+      "summed_odd_probability": "57/10",
+      "energy": "297/10"
+    },
+    {
+      "opening": "020121",
+      "bond_record_law": [
+        "11/20",
+        "9/20",
+        "0",
+        "0"
+      ],
+      "summed_load_contrast": "0",
+      "summed_odd_probability": "27/5",
+      "energy": "27/5"
+    },
+    {
+      "opening": "022100",
+      "bond_record_law": [
+        "2/5",
+        "7/20",
+        "1/8",
+        "1/8"
+      ],
+      "summed_load_contrast": "3",
+      "summed_odd_probability": "57/10",
+      "energy": "297/10"
+    },
+    {
+      "opening": "022101",
+      "bond_record_law": [
+        "11/20",
+        "9/20",
+        "0",
+        "0"
+      ],
+      "summed_load_contrast": "0",
+      "summed_odd_probability": "27/5",
+      "energy": "27/5"
+    },
+    {
+      "opening": "200121",
+      "bond_record_law": [
+        "11/20",
+        "9/20",
+        "0",
+        "0"
+      ],
+      "summed_load_contrast": "0",
+      "summed_odd_probability": "27/5",
+      "energy": "27/5"
+    },
+    {
+      "opening": "200122",
+      "bond_record_law": [
+        "2/5",
+        "7/20",
+        "1/8",
+        "1/8"
+      ],
+      "summed_load_contrast": "3",
+      "summed_odd_probability": "57/10",
+      "energy": "297/10"
+    },
+    {
+      "opening": "202101",
+      "bond_record_law": [
+        "11/20",
+        "9/20",
+        "0",
+        "0"
+      ],
+      "summed_load_contrast": "0",
+      "summed_odd_probability": "27/5",
+      "energy": "27/5"
+    },
+    {
+      "opening": "202102",
+      "bond_record_law": [
+        "2/5",
+        "7/20",
+        "1/8",
+        "1/8"
+      ],
+      "summed_load_contrast": "3",
+      "summed_odd_probability": "57/10",
+      "energy": "297/10"
+    },
+    {
+      "opening": "202201",
+      "bond_record_law": [
+        "2/5",
+        "7/20",
+        "1/8",
+        "1/8"
+      ],
+      "summed_load_contrast": "3",
+      "summed_odd_probability": "57/10",
+      "energy": "297/10"
+    },
+    {
+      "opening": "202202",
+      "bond_record_law": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "summed_load_contrast": "6",
+      "summed_odd_probability": "6",
+      "energy": "54"
+    }
+  ],
+  "sharp_agreement_bounds_at_ordinary_joint_guard_law": [
+    {
+      "agreement": "1/11",
+      "word_probabilities": {
+        "020020": "1/132",
+        "020021": "5/132",
+        "022100": "5/66",
+        "022101": "25/33",
+        "200122": "5/66",
+        "202201": "5/132",
+        "202202": "1/132"
+      }
+    },
+    {
+      "agreement": "1",
+      "word_probabilities": {
+        "020020": "1/132",
+        "020021": "5/132",
+        "020120": "5/66",
+        "020121": "25/33",
+        "202102": "5/66",
+        "202201": "5/132",
+        "202202": "1/132"
+      }
+    }
+  ],
+  "minimal_additional_owner_sets": [
+    [
+      1597173349,
+      1597173354
+    ],
+    [
+      1597173349,
+      1597173365
+    ],
+    [
+      1597173351,
+      1597173354
+    ],
+    [
+      1597173351,
+      1597173365
+    ]
+  ],
+  "energy_banks": [
+    {
+      "input_agreement": "6/11",
+      "spectral_law": [
+        "45/88",
+        "14/33",
+        "17/528",
+        "17/528"
+      ],
+      "seed": 260604,
+      "counts": [
+        68627140,
+        56945167,
+        4321794,
+        4323627
+      ],
+      "counted_energy": "195648243/16777216",
+      "energy": "513/44",
+      "coupling_dials": {
+        "fixed": {
+          "work_at_minus_and_plus": [
+            "0",
+            "0"
+          ],
+          "energy_minus_dial_derivative": "513/44"
+        },
+        "load": {
+          "work_at_minus_and_plus": [
+            "-17/44",
+            "17/44"
+          ],
+          "energy_minus_dial_derivative": "241/44"
+        },
+        "exchange": {
+          "work_at_minus_and_plus": [
+            "-241/704",
+            "241/704"
+          ],
+          "energy_minus_dial_derivative": "68/11"
+        },
+        "together": {
+          "work_at_minus_and_plus": [
+            "-513/704",
+            "513/704"
+          ],
+          "energy_minus_dial_derivative": "0"
+        },
+        "double": {
+          "work_at_minus_and_plus": [
+            "-513/352",
+            "513/352"
+          ],
+          "energy_minus_dial_derivative": "-513/44"
+        }
+      }
+    },
+    {
+      "input_agreement": "25/44",
+      "spectral_law": [
+        "899/1760",
+        "373/880",
+        "23/704",
+        "23/704"
+      ],
+      "seed": 260605,
+      "counts": [
+        68562407,
+        56884482,
+        4385560,
+        4385279
+      ],
+      "counted_energy": "394309419/33554432",
+      "energy": "10341/880",
+      "coupling_dials": {
+        "fixed": {
+          "work_at_minus_and_plus": [
+            "0",
+            "0"
+          ],
+          "energy_minus_dial_derivative": "10341/880"
+        },
+        "load": {
+          "work_at_minus_and_plus": [
+            "-69/176",
+            "69/176"
+          ],
+          "energy_minus_dial_derivative": "4821/880"
+        },
+        "exchange": {
+          "work_at_minus_and_plus": [
+            "-4821/14080",
+            "4821/14080"
+          ],
+          "energy_minus_dial_derivative": "69/11"
+        },
+        "together": {
+          "work_at_minus_and_plus": [
+            "-10341/14080",
+            "10341/14080"
+          ],
+          "energy_minus_dial_derivative": "0"
+        },
+        "double": {
+          "work_at_minus_and_plus": [
+            "-10341/7040",
+            "10341/7040"
+          ],
+          "energy_minus_dial_derivative": "-10341/880"
+        }
+      }
+    },
+    {
+      "input_agreement": "7/8",
+      "spectral_law": [
+        "161/320",
+        "67/160",
+        "5/128",
+        "5/128"
+      ],
+      "seed": 260606,
+      "counts": [
+        67522354,
+        56215074,
+        5243755,
+        5236545
+      ],
+      "counted_energy": "435882057/33554432",
+      "energy": "2079/160",
+      "coupling_dials": {
+        "fixed": {
+          "work_at_minus_and_plus": [
+            "0",
+            "0"
+          ],
+          "energy_minus_dial_derivative": "2079/160"
+        },
+        "load": {
+          "work_at_minus_and_plus": [
+            "-15/32",
+            "15/32"
+          ],
+          "energy_minus_dial_derivative": "879/160"
+        },
+        "exchange": {
+          "work_at_minus_and_plus": [
+            "-879/2560",
+            "879/2560"
+          ],
+          "energy_minus_dial_derivative": "15/2"
+        },
+        "together": {
+          "work_at_minus_and_plus": [
+            "-2079/2560",
+            "2079/2560"
+          ],
+          "energy_minus_dial_derivative": "0"
+        },
+        "double": {
+          "work_at_minus_and_plus": [
+            "-2079/1280",
+            "2079/1280"
+          ],
+          "energy_minus_dial_derivative": "-2079/160"
+        }
+      }
+    }
+  ],
+  "trials_per_energy_bank": 134217728,
+  "colour_predictions": [
+    {
+      "panel": "ordinary",
+      "source_interval": [
+        0.5415051692,
+        0.5490739501
+      ],
+      "energy_forecast": [
+        "582154796763/50000000000",
+        "2334749899581/200000000000"
+      ],
+      "count_compatible": true
+    },
+    {
+      "panel": "held",
+      "source_interval": [
+        0.5640189252,
+        0.5715916515
+      ],
+      "energy_forecast": [
+        "586713832353/50000000000",
+        "470597847543/40000000000"
+      ],
+      "count_compatible": true
+    },
+    {
+      "panel": "high_agreement",
+      "source_interval": [
+        0.8702079593,
+        0.8794231387
+      ],
+      "energy_forecast": [
+        "2594868447033/200000000000",
+        "2602332742347/200000000000"
+      ],
+      "count_compatible": true
+    }
+  ],
+  "ordinary_colour_forecast_on_held_energy": {
+    "panel": "ordinary",
+    "source_interval": [
+      0.5415051692,
+      0.5490739501
+    ],
+    "energy_forecast": [
+      "582154796763/50000000000",
+      "2334749899581/200000000000"
+    ],
+    "count_compatible": false
+  },
+  "simultaneous_99_percent_energy_half_width": 0.016672073018
+}

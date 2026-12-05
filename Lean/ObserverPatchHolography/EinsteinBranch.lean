@@ -63,6 +63,7 @@ import ObserverPatchHolography.EinsteinBranch.OrdinaryPassage
 import ObserverPatchHolography.EinsteinBranch.ReceiverGravity
 import ObserverPatchHolography.EinsteinBranch.ContactCensus
 import ObserverPatchHolography.EinsteinBranch.ReferenceArrival
+import ObserverPatchHolography.EinsteinBranch.GuardIdentification
 
 /-!
 # Einstein-branch formalisation (GitHub #578)
