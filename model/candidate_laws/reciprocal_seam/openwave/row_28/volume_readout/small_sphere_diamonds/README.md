@@ -25,6 +25,8 @@ The table counts only interior events. Including the two tip records adds two to
 
 Both shifts, to \([T,2T]\) and \([2T,3T]\), give the same listed count. A single constant multiplier, even a separate one for every level, cannot turn those exact credited counts into the de Sitter four-volumes. The duration-ratio test also rejects that multiplier when every consultation counts as a link. These are limits on a deterministic count-to-volume rule. They do not rule out a proved nonuniform measure, reject de Sitter as an effective geometry, or tell us the dimension of the full causal history.
 
+For the 15-event Level 1 interval through record 4, the Collider also found two exact flat witnesses. A planar witness and a genuinely nonplanar witness both preserve all 105 pair labels. The replay checks all 60 timelike pairs and 45 spacelike pairs against native archive dependencies in exact integer arithmetic. These placements use version as a coordinate of the proposed chart, not as a measured shared time, and do not preserve independently measured durations. They show compatibility with a 3+1D embedding on that interval, not that the full history has a unique 3+1D description. [Both placements](flat-witnesses.json)
+
 ## An exact native explanation for the consultation counts
 
 Let the central endpoints be its local versions \(a,b\), let \(D=b-a\), and let \(d\) be an owner's shortest enrolled gateway distance from observer 0. Under the **all-consultations** rule, if each owner at \(d\le D/2\) has a productive record through its own version \(b-d\), the diamond has **exactly \(D+1-2d\) records from that owner**. Owners farther away contribute none. This is a statement about record IDs and links, not synchronized clocks.

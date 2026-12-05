@@ -3,6 +3,7 @@
 import argparse
 from fractions import Fraction
 from hashlib import sha256
+from itertools import combinations
 import json
 import math
 from pathlib import Path
@@ -93,6 +94,38 @@ def forecast():
             "absolute_four_volume_ratio_at_next_level_for_double_duration": 16}
 
 
+def verify_flat_witnesses(primary, manifest):
+    witnesses = json.loads((HERE/"flat-witnesses.json").read_bytes())
+    labels = list(map(tuple, witnesses["events_owner_offset_and_version"]))
+    require(len(labels) == 15 and set(labels) == diamond(primary, (0, 0), (0, 4))
+            and witnesses["source"]["release"] == RELEASE
+            and witnesses["source"]["native_kernel_sha256"] == manifest["native_kernel_sha256"]
+            and int(witnesses["source"]["seed"]) == manifest["seed"],
+            "Flat witness is not the Level 1 shared short interval")
+    ancestor = {y: past(primary, y) for y in labels}
+    for dim, points in witnesses["charts"].items():
+        require(len(points) == len(labels) and all(len(x) == 4 and x[0] == 1000*v
+                and all(type(c) is int for c in x) for (_, v), x in zip(labels, points)),
+                "Changed exact witness coordinates")
+        ordered = 0
+        for (x, u), (y, v) in combinations(zip(labels, points), 2):
+            dt = v[0]-u[0]
+            m = dt*dt - sum((a-b)**2 for a, b in zip(u[1:], v[1:]))
+            expected = x in ancestor[y]
+            require(y not in ancestor[x] and (dt > 0 and m > 0 if expected else m < 0),
+                    "Flat witness does not reproduce the archived comparison")
+            ordered += expected
+        require(ordered == 60, "Changed ordered-pair count")
+        if dim == "2":
+            require(all(x[-1] == 0 for x in points), "Planar witness is not planar")
+        else:
+            p, *others = [x[1:] for x in points if x[0] == 1000]
+            a, b, c = [[x-y for x, y in zip(q, p)] for q in others]
+            signed = sum(a[i]*(b[(i+1)%3]*c[(i+2)%3]-b[(i+2)%3]*c[(i+1)%3]) for i in range(3))
+            require(dim == "3" and signed != 0, "Nonplanar witness does not realize rank three")
+    require(set(witnesses["charts"]) == {"2", "3"}, "Both comparison charts required")
+
+
 def collect(collider, archive, level):
     ports, loads, words, m_sha, j_sha = read_registered(archive, level)
     manifest = json.loads((archive/f"level{level}"/"manifest.json").read_bytes())
@@ -107,6 +140,8 @@ def collect(collider, archive, level):
     primary = read_ldc(collider, manifest, level, 0, apex[1], "credited", credited)
     peer = read_ldc(collider, manifest, level, *witness, "credited", credited)
     consult = read_ldc(collider, manifest, level, 0, apex[1], "consultations", later)
+    if level == 1:
+        verify_flat_witnesses(primary, manifest)
     windows = [(0, ticks), (0, 2*ticks), (0, 4*ticks), (ticks, 2*ticks), (2*ticks, 3*ticks)]
     rows = []
     for a, b in windows:
