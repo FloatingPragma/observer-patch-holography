@@ -1,0 +1,308 @@
+{
+  "positive_controls": [
+    {
+      "arm": "ordinary",
+      "reduced_mass": [
+        0.083330814,
+        0.0833356786
+      ],
+      "radii": [
+        [
+          1.9999300917,
+          2.0000666505
+        ],
+        [
+          3.9998329626,
+          4.0001638612
+        ],
+        [
+          6.9996423265,
+          7.000354591
+        ]
+      ],
+      "inferred_reference_lapse_squared": [
+        0.916666273,
+        0.9166670985
+      ],
+      "calibration": [
+        {
+          "emitted": 100000000,
+          "received": [
+            257585409,
+            359832881
+          ],
+          "round_trip": 406510751
+        },
+        {
+          "emitted": 100000000,
+          "received": [
+            619690066,
+            722885757
+          ],
+          "round_trip": 999415929
+        }
+      ],
+      "held_expected": {
+        "received_elapsed": [
+          1.0371868889,
+          1.0371877823
+        ],
+        "round_trip": [
+          19.7435114704,
+          19.743842318
+        ]
+      },
+      "held_radar_and_clock": {
+        "emitted": 100000000,
+        "received": [
+          1196016502,
+          1299735235
+        ],
+        "round_trip": 1974367393
+      }
+    },
+    {
+      "arm": "held",
+      "reduced_mass": [
+        0.1439373135,
+        0.1439417994
+      ],
+      "radii": [
+        [
+          1.9999654103,
+          2.0000380251
+        ],
+        [
+          3.9999129748,
+          4.0000903222
+        ],
+        [
+          6.9998092424,
+          7.0001939123
+        ]
+      ],
+      "inferred_reference_lapse_squared": [
+        0.856060197,
+        0.8560609373
+      ],
+      "calibration": [
+        {
+          "emitted": 100000000,
+          "received": [
+            281582953,
+            385701673
+          ],
+          "round_trip": 411319124
+        },
+        {
+          "emitted": 100000000,
+          "received": [
+            668452656,
+            774287487
+          ],
+          "round_trip": 998013490
+        }
+      ],
+      "held_expected": {
+        "received_elapsed": [
+          1.0677626537,
+          1.0677635244
+        ],
+        "round_trip": [
+          19.528951382,
+          19.5291519132
+        ]
+      },
+      "held_radar_and_clock": {
+        "emitted": 100000000,
+        "received": [
+          1273770257,
+          1380546565
+        ],
+        "round_trip": 1952905456
+      }
+    }
+  ],
+  "flat_control": [
+    {
+      "emitted": 100000000,
+      "received": [
+        200000000,
+        300000000
+      ],
+      "round_trip": 400000000
+    },
+    {
+      "emitted": 100000000,
+      "received": [
+        500000000,
+        600000000
+      ],
+      "round_trip": 1000000000
+    }
+  ],
+  "mismatched_echo_rejected": true,
+  "same_ordinary_count": "1/3",
+  "extra_count": "8/33",
+  "native_audit": {
+    "release": "20261203-electric-seams-v1",
+    "manifests": {
+      "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+    },
+    "sites": {
+      "level2": {
+        "reference": 88,
+        "receivers": [
+          {
+            "head": [
+              89,
+              91
+            ],
+            "two_mark_gap": 4,
+            "native_rate_per_emitted_update": "1",
+            "first_response": 1,
+            "first_shutter_sensitive_sender_read": 1
+          },
+          {
+            "head": [
+              234,
+              235
+            ],
+            "two_mark_gap": 4,
+            "native_rate_per_emitted_update": "1",
+            "first_response": 1,
+            "first_shutter_sensitive_sender_read": 2
+          },
+          {
+            "head": [
+              82,
+              94
+            ],
+            "two_mark_gap": 4,
+            "native_rate_per_emitted_update": "1",
+            "first_response": 2,
+            "first_shutter_sensitive_sender_read": 3
+          }
+        ],
+        "native_custody": {
+          "88": {
+            "native_clock_booked": false,
+            "local_ports": [
+              304,
+              91,
+              244
+            ]
+          },
+          "89": {
+            "native_clock_booked": false,
+            "local_ports": [
+              94,
+              91,
+              306
+            ]
+          },
+          "234": {
+            "native_clock_booked": false,
+            "local_ports": [
+              305,
+              235,
+              237
+            ]
+          },
+          "82": {
+            "native_clock_booked": false,
+            "local_ports": [
+              313,
+              83,
+              94
+            ]
+          }
+        },
+        "matched_source_pairs": 64,
+        "new_optical_contacts": [
+          [
+            306,
+            318
+          ]
+        ],
+        "qualified_prompt_radial_roundtrips": 0,
+        "proper_clock_transfer_established": false
+      },
+      "level202": {
+        "reference": 1597173358,
+        "receivers": [
+          {
+            "head": [
+              1597173346,
+              1597173441
+            ],
+            "two_mark_gap": 4,
+            "native_rate_per_emitted_update": "1",
+            "first_response": 1,
+            "first_shutter_sensitive_sender_read": 1
+          },
+          {
+            "head": [
+              1597173345,
+              1597173347
+            ],
+            "two_mark_gap": 4,
+            "native_rate_per_emitted_update": "1",
+            "first_response": 1,
+            "first_shutter_sensitive_sender_read": 1
+          },
+          {
+            "head": [
+              1597173445,
+              1597173447
+            ],
+            "two_mark_gap": 4,
+            "native_rate_per_emitted_update": "1",
+            "first_response": 2,
+            "first_shutter_sensitive_sender_read": 3
+          }
+        ],
+        "native_custody": {
+          "1597173345": {
+            "native_clock_booked": false,
+            "local_ports": [
+              1597173356,
+              1597173347,
+              1597170322
+            ]
+          },
+          "1597173346": {
+            "native_clock_booked": true,
+            "local_ports": [
+              1597173441,
+              1597173347,
+              1597173358
+            ]
+          },
+          "1597173445": {
+            "native_clock_booked": false,
+            "local_ports": [
+              1597173453,
+              1597173447,
+              1597173490
+            ]
+          },
+          "1597173358": {
+            "native_clock_booked": false,
+            "local_ports": [
+              1597173346,
+              1597173359,
+              1597173353
+            ]
+          }
+        },
+        "matched_source_pairs": 64,
+        "new_optical_contacts": [],
+        "qualified_prompt_radial_roundtrips": 0,
+        "proper_clock_transfer_established": false
+      }
+    }
+  }
+}

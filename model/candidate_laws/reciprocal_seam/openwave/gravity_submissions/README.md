@@ -1,5 +1,13 @@
 # Gravity and dark-sector OpenWave readiness
 
+**Exterior clock-ruler audit.** The [three-clock replay](../row_26/radial_clock_ruler/README.md) gives a bounded reviewer check for the mathematical inference and a comparison against the same two source counts in the dust control. On Reciprocal Seam it verifies receipt identities and distinguishes circuit timings from proper times. The M10 criterion and standing were read against [OpenWave `e1b8e71`](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#L454). The table below records the affected claim-level scientific findings. The research drafts have no outgoing award request.
+
+| Draft | Scientific gate supported on the dust fixture | Scientific release blocker on Reciprocal Seam |
+| --- | --- | --- |
+| OW-26 | Radius and exterior mass inferred without using source count or receiver radii in the inverse. The two source masses are distinguished. | An independently selected exterior on the same source, proper clock and radar calibrations, and mass and coupling normalized independently of the inferred pull. |
+| OW-27 | A fourth station's proper two-mark spacing and echo agree with the prediction. An off-axis check is separately reproduced on the dust branch. | Proper propagation and clock attachment on the native source, with a held bearing and a rate or travel-time comparison. |
+| OW-19 | The synthetic source returns more inferred mass at fixed ordinary count. | A native overlap assignment to positive active mass at the same coupling, and a distinct spatial profile test for the particle-free explanation. The official criterion names a neutral massive state. |
+
 The downloadable research packets collect the boundary proof, measured inputs and row-specific controls at one Git commit. **OW-26** tests the attractive inverse-square law with unfitted strength. **OW-27** tests bearings, elapsed clock readings and signal returns. **OW-19** presents the observer-based alternative to the neutral-particle criterion. The six-owner counts and compatible curved maps supply a shared premise. The held curvature, bending and return readings belong to the explicitly calibrated spherical-dust comparison. [OW-26 evidence](../row_26/shell_mass/README.md) · [OW-27 light and clocks](../row_27/LIGHT_AND_CLOCKS.md) · [OW-19 alternate target](../row_19/submission_preparation/PR_DRAFT.md)
 
 To rebuild the three research ZIPs, run `python3 model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/compile_packets.py --output /tmp/oph-gravity-packets` in the research repository. Each bundle identifies its exact Git commit and contains its row draft, bounded evidence and verification hashes.
