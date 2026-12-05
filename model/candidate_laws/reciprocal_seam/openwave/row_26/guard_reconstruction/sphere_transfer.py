@@ -17,6 +17,7 @@ from ....electric import repair_terms
 from ..causal_stationarity.shared_birth_diamond import mounted_rows, MANIFESTS
 from ..four_routes.guards import SHARED, census, coarse_rule
 from ..signed_loop import DEFAULT, require
+from .charge_reference import compensated_reference, mean_charge
 from .work import KAPPA, REFINEMENTS, resident_spectrum, meters
 
 HERE = Path(__file__).resolve().parent
@@ -223,6 +224,12 @@ def source_readings(roles, at):
             [e, str(d)] for e, d in zip(bonds, delta, strict=True)
         ],
         material_energy_change=str(sum(delta)),
+        ordinary_to_held_source_charge_change_thirds=str(
+            mean_charge(words, Q(25, 44)) - mean_charge(words, Q(6, 11))
+        ),
+        charge_matched_reference=compensated_reference(
+            roles, at, schedule, owners, bonds
+        ),
         shared_guard_seams=len(at(shared)),
         energy_slope_per_unit_agreement=str(sum(delta) / contrast),
         agreement_only_current_covariance=list(map(str, (opposite[2], equal[2]))),

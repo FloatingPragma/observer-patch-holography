@@ -34,14 +34,14 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def resident_spectrum(word, owners, bonds, schedule=SHARED):
+def resident_spectrum(word, owners, bonds, schedule=SHARED, *, refinements=REFINEMENTS):
     """Resolve the joint contrast and swap parity on every incident bond."""
     sites = sorted({site for bond in bonds for site in bond})
     slots = [(sites.index(a), sites.index(b)) for a, b in bonds]
     # Each booked bond uses the outward reading of its first named endpoint.
     primary = [bonds.index(bond) for bond in schedule]
     spectra = [Counter() for bond in bonds]
-    for fine in product(*(REFINEMENTS[level] for level in word)):
+    for fine in product(*(refinements[level] for level in word)):
         stocks = dict(zip(owners, fine, strict=True))
         wave = {(tuple(stocks.get(site, 4) for site in sites), (0,) * len(bonds), ()): Q(1)}
         for edge in primary:
