@@ -4,6 +4,8 @@
 
 The [research rule](../AGENTS.md#closing-a-physical-premise) applies to every candidate. Establish a finite theorem's premises from the specified observers' records on the same construction, then use the theorem to infer the physical readouts within its error bound. The [published simulations](https://floatingpragma.ai/experiments/lss202-data.html) identify the law and the records available to the observers in each run.
 
+The [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main simulator. Run and replay experiments there, in its player or with its headless readers. Earlier simulators are deprecated, and the archived simulation data remain available for download. [Collider source and run guide](https://github.com/muellerberndt/large-defect-collider)
+
 The theory says the Universe is a very large network of very simple observers. Each one holds a few records and
 compares them with its neighbours, and whenever two neighbours disagree they repair the difference between the two
 of them. No observer sees the whole, and nothing stands outside. What the network settles on is its history, and

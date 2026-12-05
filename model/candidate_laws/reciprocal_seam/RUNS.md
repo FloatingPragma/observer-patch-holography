@@ -44,4 +44,6 @@ python3 -B -m model.candidate_laws.reciprocal_seam.runs.read_selected \
   --journal "$archive/level202-r7904/level202-central-journal.npz" --version 7904 --limit 3
 ```
 
+The Large Defect Collider is the main simulator of this project, and earlier simulators are deprecated. Its player replays the recorded experiments, including the causal set of an observer's records, and its readers run headless on any sphere of level 1 to 13 and on slices of the Level 202 chart. [Collider source and run guide](https://github.com/muellerberndt/large-defect-collider)
+
 In the Collider, choose radius 2,582, 3,000 or 7,904 in the run selector. Open a footprint from the catalogue to inspect its formation, both ends of a seam and any recorded receiver. To run locally, use `python3 -m http.server 8080 --directory large-defect-collider/docs` from the workspace root, then open `http://localhost:8080/`. The settled-archive controls read the selected release over HTTPS. The Standard Model table shows the measured records and the comparisons still needed to identify each candidate. [Collider catalogue](https://ldc.floatingpragma.ai/catalogue.html) · [Standard Model comparisons](https://ldc.floatingpragma.ai/standard-model.html)

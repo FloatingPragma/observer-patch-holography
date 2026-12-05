@@ -14,7 +14,7 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Reciprocal Seam data and Collider
 
-Use `20261203-electric-seams-v1` for current Reciprocal Seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. Full arrays and journals belong on My Passport. [Local archive and Collider instructions](model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
+Use `20261203-electric-seams-v1` for current Reciprocal Seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. Full arrays and journals belong on My Passport. The Large Defect Collider is the main simulator. Run new experiments there and save their replays. Earlier simulators are deprecated. [Local archive and Collider instructions](model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider) · [Collider](https://github.com/muellerberndt/large-defect-collider)
 
 Double-check an exclusion with an independent derivation, implementation or detector control. State precisely which preparation, symmetry sector, observable and calibration it excludes. Keep hypotheses tied when the observer records cannot distinguish them.
 

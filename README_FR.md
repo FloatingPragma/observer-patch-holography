@@ -125,8 +125,8 @@ propagation libre et la pesée sur les mêmes candidats particules, un signal
 lumineux chronométré à deux distances, et un relevé d’aires et de volumes autour
 d’une source fait par les observateurs eux-mêmes. Chaque exécution est publique,
 avec ses sommes de contrôle, dans l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
-la région de niveau 202 s’explore dans le
-[Large Defect Collider](https://ldc.floatingpragma.ai/), son simulateur public,
+le [Large Defect Collider](https://ldc.floatingpragma.ai/) est le simulateur
+principal, où la région de niveau 202 et les expériences enregistrées se rejouent,
 et la loi est testée face aux 31 critères d’[OpenWave](https://github.com/openwave-labs/openwave),
 une plateforme ouverte qui fait tourner des modèles candidats côte à côte.
 
@@ -139,6 +139,14 @@ python3 -m model                          # la loi face à ses résultats conser
 python3 -m model --full                   # recalcule les sphères complètes conservées
 python3 -m model evaluate                 # chaque candidat face aux exigences
 ```
+
+Les nouvelles expériences se font dans le
+[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider),
+le simulateur principal du projet. Son lecteur rejoue les expériences
+enregistrées, y compris l’ensemble causal des enregistrements d’un observateur,
+et ses outils tournent sans interface. Les simulateurs antérieurs sont obsolètes.
+Les données de simulation archivées restent
+[disponibles au téléchargement](https://floatingpragma.ai/experiments/lss202-data.html).
 
 Le [guide du modèle](model/README.md) (en anglais) décrit l’organisation, et le
 [guide de reproduction](REPRODUCE.md) lance la suite de vérification depuis un

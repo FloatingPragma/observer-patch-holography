@@ -112,8 +112,8 @@ on the same particle candidates, a light signal timed at two distances, and a
 survey of areas and volumes around a source made by the observers themselves.
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
-the level-202 region can be explored in the
-[Large Defect Collider](https://ldc.floatingpragma.ai/), its public simulator,
+the [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main
+simulator, where the level-202 region and the recorded experiments can be replayed,
 and the law is tested against the 31 criteria of
 [OpenWave](https://github.com/openwave-labs/openwave), an open platform that
 runs candidate models side by side.
@@ -127,6 +127,13 @@ python3 -m model                          # the law against its stored results
 python3 -m model --full                   # recompute the stored complete spheres
 python3 -m model evaluate                 # every candidate against the requirements
 ```
+
+New experiments run in the
+[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider),
+the main simulator of this project. Its player replays recorded experiments,
+including the causal set of an observer's records, and its readers run
+headless. Earlier simulators are deprecated. The archived simulation data
+remain [available for download](https://floatingpragma.ai/experiments/lss202-data.html).
 
 The [model guide](model/README.md) explains the layout, and the
 [reproduction guide](REPRODUCE.md) runs the full verification suite from a
