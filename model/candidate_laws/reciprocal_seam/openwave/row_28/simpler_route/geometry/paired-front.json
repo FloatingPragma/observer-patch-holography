@@ -1,0 +1,74 @@
+{
+  "scope": "Exact analytic controls only. No native or measured proper metric.",
+  "common_reference_sector_gain": "3/7",
+  "absolute_error_each_arc_read": "1/1024",
+  "controls": {
+    "matched_screen": {
+      "outgoing_arc": "9/14",
+      "ingoing_arc": "3/7",
+      "launch_arc": "3/7",
+      "ratio": "1",
+      "feasible_ratio_range": [
+        "754/775",
+        "782/761"
+      ]
+    },
+    "half_horizon_radius": {
+      "outgoing_arc": "3/8",
+      "ingoing_arc": "9/56",
+      "launch_arc": "3/14",
+      "ratio": "1/2",
+      "feasible_ratio_range": [
+        "74/155",
+        "398/761"
+      ]
+    },
+    "double_horizon_radius": {
+      "outgoing_arc": "33/28",
+      "ingoing_arc": "27/28",
+      "launch_arc": "6/7",
+      "ratio": "2",
+      "feasible_ratio_range": [
+        "1522/775",
+        "1550/761"
+      ]
+    },
+    "flat": {
+      "outgoing_arc": "15/28",
+      "ingoing_arc": "9/28",
+      "launch_arc": "3/7",
+      "ratio": "0",
+      "feasible_ratio_range": [
+        "-14/761",
+        "14/761"
+      ]
+    }
+  },
+  "interior_vacuum_read": {
+    "launch_radius": "1/2",
+    "outgoing_end_radius": "7/8",
+    "ingoing_end_radius": "3/8",
+    "horizon_radius": "1",
+    "known_elapsed": "log(5/4)",
+    "growth_ratio": "5/4",
+    "feasible_growth_range": [
+      "1913/1543",
+      "1927/1529"
+    ]
+  },
+  "changed_inward_sector_spoof": {
+    "true_ratio": "1/2",
+    "factor_applied_at_last_inward_pickoff_only": "4/3",
+    "false_ratio": "1"
+  },
+  "nonconstant_expansion_foil": {
+    "scale_factor": "(1+t)^2",
+    "time_window": [
+      0,
+      1
+    ],
+    "areal_radius_at_launch": "2/3",
+    "actual_event_horizon_radius_at_launch": "1",
+    "falsely_compatible_ratio": "1"
+  }
+}

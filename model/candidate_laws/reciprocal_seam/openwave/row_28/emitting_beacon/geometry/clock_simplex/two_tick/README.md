@@ -91,6 +91,11 @@ same programmed exposure but different independently surveyed
 proper durations. Checking a booked hold alone does not suffice.
 No higher sphere level is needed for this qualification.
 
+The [executed first-tick follow-up](../first_tick/README.md) carries a
+running hand on the same four gates. It still reads the booked exposure.
+The separate equal-exposure timing control has opposite first-proper-tick
+outcomes. The hand does not yet qualify for the held chart comparison.
+
 ```sh
 p=model.candidate_laws.reciprocal_seam.openwave.row_28.emitting_beacon.geometry.clock_simplex.two_tick
 python3 -B -O -W error -m "$p.custody" --verify
