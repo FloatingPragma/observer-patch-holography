@@ -1,0 +1,69 @@
+{
+  "scope": "Analytic input controls, not native clocks, sources or rates",
+  "nonuniform_time_intervals": [
+    [
+      0,
+      0
+    ],
+    [
+      19,
+      21
+    ],
+    [
+      49,
+      51
+    ],
+    [
+      79,
+      81
+    ]
+  ],
+  "inverse_frequency_halfwidth": "1/10000",
+  "true_gain_per_quantum": "101/100",
+  "independently_calibrated_inverse_carrier": [
+    "9999/10000",
+    "10001/10000"
+  ],
+  "calibrated_fit": {
+    "status": "bounded",
+    "gain_per_clock_quantum": [
+      "1009787/1000000",
+      "505111/500000"
+    ],
+    "held_inverse_frequency": [
+      "769981/500000",
+      "1569401/1000000"
+    ],
+    "first_three_constant_reception_possible": false,
+    "flat_comoving_same_carrier_possible": false
+  },
+  "fit_without_absolute_source_scale": {
+    "status": "bounded",
+    "gain_per_clock_quantum": [
+      "502531/500000",
+      "1015253/1000000"
+    ],
+    "held_inverse_frequency": [
+      "75943/50000",
+      "1603027/1000000"
+    ],
+    "first_three_constant_reception_possible": false
+  },
+  "H_clock_quantum_exact_bounds": [
+    "9739417/1000000000",
+    "10170109/1000000000"
+  ],
+  "held_positive": "compatible_not_proved",
+  "held_wrong_1p75_to_1p76": "excluded_by_held_read",
+  "steady_source_on_flat_fixed_path": {
+    "status": "unresolved_first_three_increments",
+    "first_three_constant_reception_possible": true,
+    "flat_comoving_same_carrier_possible": true
+  },
+  "flat_chirp_control": {
+    "delay_in_clock_quanta": 7,
+    "receiver_inverse_frequencies_equal_reference": true,
+    "stable_source_check_passes": false,
+    "first_vs_last_inverse_carrier_strictly_disjoint": true
+  }
+}

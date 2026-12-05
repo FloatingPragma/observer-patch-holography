@@ -1,0 +1,127 @@
+{
+  "scope": "Exact analytic radial exterior descriptions, not native archive or carrier measurements.",
+  "common_clock_and_frequency_marks": [
+    {
+      "tag": "M0",
+      "receiver_proper_time": 0,
+      "emitter_proper_time_decimal": "0.000000000000000",
+      "fixed_carrier_period_on_emitter_clock": "2/3",
+      "inverse_received_frequency": "11/15",
+      "redshift_plus_one": "11/10",
+      "flat_inertial_chart_emission_t_decimal": "-2.000000000000000",
+      "flat_inertial_chart_emission_x_decimal": "2.000000000000000",
+      "flat_source_proper_acceleration_over_c_decimal": "0.009531017980432"
+    },
+    {
+      "tag": "M1",
+      "receiver_proper_time": 1,
+      "emitter_proper_time_decimal": "0.905048594614998",
+      "fixed_carrier_period_on_emitter_clock": "2/3",
+      "inverse_received_frequency": "37/50",
+      "redshift_plus_one": "111/100",
+      "flat_inertial_chart_emission_t_decimal": "-1.090440725981842",
+      "flat_inertial_chart_emission_x_decimal": "2.090440725981842",
+      "flat_source_proper_acceleration_over_c_decimal": "0.010484119778476"
+    },
+    {
+      "tag": "M2",
+      "receiver_proper_time": 2,
+      "emitter_proper_time_decimal": "1.801585052881834",
+      "fixed_carrier_period_on_emitter_clock": "2/3",
+      "inverse_received_frequency": "1121/1500",
+      "redshift_plus_one": "1121/1000",
+      "flat_inertial_chart_emission_t_decimal": "-0.188548659364127",
+      "flat_inertial_chart_emission_x_decimal": "2.188548659364127",
+      "flat_source_proper_acceleration_over_c_decimal": "0.011532531756323"
+    },
+    {
+      "tag": "M3",
+      "receiver_proper_time": 3,
+      "emitter_proper_time_decimal": "2.688941310771573",
+      "fixed_carrier_period_on_emitter_clock": "2/3",
+      "inverse_received_frequency": "3777/5000",
+      "redshift_plus_one": "11331/10000",
+      "flat_inertial_chart_emission_t_decimal": "0.705155685773777",
+      "flat_inertial_chart_emission_x_decimal": "2.294844314226223",
+      "flat_source_proper_acceleration_over_c_decimal": "0.012685784931956"
+    }
+  ],
+  "fit_to_three_receptions": {
+    "growth_factor": "11/10",
+    "held_inverse_frequency": "3777/5000"
+  },
+  "conditional_last_emission_stamp": {
+    "scope": "Constant-H expanding branch continued, not a finite-data event horizon.",
+    "exp_minus_H_times_source_time_from_first_mark_at_boundary": "1/11",
+    "preboundary_source_stamp_in_same_units": "1/5",
+    "predicted_exp_minus_H_times_receiver_time_from_first_mark": "3/25",
+    "postboundary_source_stamp_in_same_units": "1/12",
+    "postboundary_mark_cannot_be_received_on_stated_continuation": true
+  },
+  "two_clock_inertial_flat_test": {
+    "each_proper_stamp_error_from_first_mark": "1/20000000",
+    "unknown_conic_parameter_gamma_enclosure": [
+      "49009719/50000000",
+      "99593197/100000000"
+    ],
+    "determinant_enclosure": [
+      "5429/100000000",
+      "5461/100000000"
+    ],
+    "all_flat_two_inertial_worldline_paths_excluded": true,
+    "scope": "Proper clock stamps, an inertial central reference and direct signals. Allows transverse emitter motion."
+  },
+  "two_clock_flat_transverse_positive_control": {
+    "receiver_then_source_clock_pairs": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "3/2",
+        "1"
+      ],
+      [
+        "26/9",
+        "16/9"
+      ],
+      [
+        "17/4",
+        "5/2"
+      ]
+    ],
+    "exact_recovered_inertial_factor": "5/4"
+  },
+  "higher_contrast_two_clock_planning_control": {
+    "inverse_frequency_difference_growth": "2",
+    "first_redshift": "1/4",
+    "result": {
+      "each_proper_stamp_error_from_first_mark": "1/10000",
+      "unknown_conic_parameter_gamma_enclosure": [
+        "57411343/100000000",
+        "84408621/100000000"
+      ],
+      "determinant_enclosure": [
+        "115157/12500000",
+        "1018151/100000000"
+      ],
+      "all_flat_two_inertial_worldline_paths_excluded": true,
+      "scope": "Proper clock stamps, an inertial central reference and direct signals. Allows transverse emitter motion."
+    }
+  },
+  "separately_calibrated_source_acceleration_control": {
+    "held_marks": [
+      "M2",
+      "M3"
+    ],
+    "additive_error_on_each_g": "1/10000",
+    "source_proper_elapsed_enclosure": [
+      "22/25",
+      "9/10"
+    ],
+    "rapidity_change_lower": "119/11330",
+    "mean_abs_acceleration_over_c_lower": "119/10197",
+    "independent_sensor_mean_abs_acceleration_over_c_upper": "1/100",
+    "entered_upper_excludes_radial_flat_foil": true
+  }
+}

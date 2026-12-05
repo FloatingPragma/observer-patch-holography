@@ -1,0 +1,656 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "anchor": "Observer 0's own home record, no simultaneous start assumed.",
+  "ticks": "One productive observer 0 interval is stipulated as one t_P for reporting. No time assignment to remote version labels.",
+  "interval": "Inclusive past of each named observer-0 tip intersected with inclusive future of its home event.",
+  "scope": "Native versioned causal order. A 3+1D embedding and event density are not established by these counts.",
+  "runs": [
+    {
+      "level": 1,
+      "owner_count": 80,
+      "observer_offset": 0,
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+      "actual_native_events_reproduced": 978,
+      "last_productive_observer_tick": 11,
+      "credited_parents": {
+        "mean_new_events_per_local_tick": "119/11",
+        "peak_new_events_per_local_tick": 28,
+        "receiver_versions_reaching_peak": [
+          10
+        ],
+        "growth": [
+          {
+            "receiver_version": 0,
+            "closed_interval_events": 1,
+            "growth_since_prior_tick": null,
+            "inclusive_causal_past_events": 1,
+            "strict_ordered_pairs_inside_closed_interval": 0,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 1,
+            "closed_interval_events": 2,
+            "growth_since_prior_tick": 1,
+            "inclusive_causal_past_events": 5,
+            "strict_ordered_pairs_inside_closed_interval": 1,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 2,
+            "closed_interval_events": 6,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 13,
+            "strict_ordered_pairs_inside_closed_interval": 9,
+            "strict_interior_fraction": "0"
+          },
+          {
+            "receiver_version": 3,
+            "closed_interval_events": 9,
+            "growth_since_prior_tick": 3,
+            "inclusive_causal_past_events": 24,
+            "strict_ordered_pairs_inside_closed_interval": 23,
+            "strict_interior_fraction": "8/21"
+          },
+          {
+            "receiver_version": 4,
+            "closed_interval_events": 15,
+            "growth_since_prior_tick": 6,
+            "inclusive_causal_past_events": 43,
+            "strict_ordered_pairs_inside_closed_interval": 60,
+            "strict_interior_fraction": "11/26"
+          },
+          {
+            "receiver_version": 5,
+            "closed_interval_events": 21,
+            "growth_since_prior_tick": 6,
+            "inclusive_causal_past_events": 71,
+            "strict_ordered_pairs_inside_closed_interval": 121,
+            "strict_interior_fraction": "82/171"
+          },
+          {
+            "receiver_version": 6,
+            "closed_interval_events": 32,
+            "growth_since_prior_tick": 11,
+            "inclusive_causal_past_events": 108,
+            "strict_ordered_pairs_inside_closed_interval": 247,
+            "strict_interior_fraction": "62/145"
+          },
+          {
+            "receiver_version": 7,
+            "closed_interval_events": 43,
+            "growth_since_prior_tick": 11,
+            "inclusive_causal_past_events": 157,
+            "strict_ordered_pairs_inside_closed_interval": 440,
+            "strict_interior_fraction": "357/820"
+          },
+          {
+            "receiver_version": 8,
+            "closed_interval_events": 62,
+            "growth_since_prior_tick": 19,
+            "inclusive_causal_past_events": 217,
+            "strict_ordered_pairs_inside_closed_interval": 799,
+            "strict_interior_fraction": "113/295"
+          },
+          {
+            "receiver_version": 9,
+            "closed_interval_events": 81,
+            "growth_since_prior_tick": 19,
+            "inclusive_causal_past_events": 286,
+            "strict_ordered_pairs_inside_closed_interval": 1333,
+            "strict_interior_fraction": "1174/3081"
+          },
+          {
+            "receiver_version": 10,
+            "closed_interval_events": 109,
+            "growth_since_prior_tick": 28,
+            "inclusive_causal_past_events": 360,
+            "strict_ordered_pairs_inside_closed_interval": 2232,
+            "strict_interior_fraction": "2017/5671"
+          },
+          {
+            "receiver_version": 11,
+            "closed_interval_events": 120,
+            "growth_since_prior_tick": 11,
+            "inclusive_causal_past_events": 396,
+            "strict_ordered_pairs_inside_closed_interval": 2785,
+            "strict_interior_fraction": "196/531"
+          }
+        ]
+      },
+      "all_consultations_control": {
+        "mean_new_events_per_local_tick": "153/11",
+        "peak_new_events_per_local_tick": 30,
+        "receiver_versions_reaching_peak": [
+          10,
+          11
+        ],
+        "growth": [
+          {
+            "receiver_version": 0,
+            "closed_interval_events": 1,
+            "growth_since_prior_tick": null,
+            "inclusive_causal_past_events": 1,
+            "strict_ordered_pairs_inside_closed_interval": 0,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 1,
+            "closed_interval_events": 2,
+            "growth_since_prior_tick": 1,
+            "inclusive_causal_past_events": 5,
+            "strict_ordered_pairs_inside_closed_interval": 1,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 2,
+            "closed_interval_events": 6,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 13,
+            "strict_ordered_pairs_inside_closed_interval": 9,
+            "strict_interior_fraction": "0"
+          },
+          {
+            "receiver_version": 3,
+            "closed_interval_events": 10,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 26,
+            "strict_ordered_pairs_inside_closed_interval": 27,
+            "strict_interior_fraction": "5/14"
+          },
+          {
+            "receiver_version": 4,
+            "closed_interval_events": 18,
+            "growth_since_prior_tick": 8,
+            "inclusive_causal_past_events": 47,
+            "strict_ordered_pairs_inside_closed_interval": 77,
+            "strict_interior_fraction": "11/30"
+          },
+          {
+            "receiver_version": 5,
+            "closed_interval_events": 26,
+            "growth_since_prior_tick": 8,
+            "inclusive_causal_past_events": 77,
+            "strict_ordered_pairs_inside_closed_interval": 163,
+            "strict_interior_fraction": "19/46"
+          },
+          {
+            "receiver_version": 6,
+            "closed_interval_events": 39,
+            "growth_since_prior_tick": 13,
+            "inclusive_causal_past_events": 116,
+            "strict_ordered_pairs_inside_closed_interval": 333,
+            "strict_interior_fraction": "43/111"
+          },
+          {
+            "receiver_version": 7,
+            "closed_interval_events": 52,
+            "growth_since_prior_tick": 13,
+            "inclusive_causal_past_events": 167,
+            "strict_ordered_pairs_inside_closed_interval": 592,
+            "strict_interior_fraction": "491/1225"
+          },
+          {
+            "receiver_version": 8,
+            "closed_interval_events": 73,
+            "growth_since_prior_tick": 21,
+            "inclusive_causal_past_events": 230,
+            "strict_ordered_pairs_inside_closed_interval": 1050,
+            "strict_interior_fraction": "907/2485"
+          },
+          {
+            "receiver_version": 9,
+            "closed_interval_events": 94,
+            "growth_since_prior_tick": 21,
+            "inclusive_causal_past_events": 303,
+            "strict_ordered_pairs_inside_closed_interval": 1721,
+            "strict_interior_fraction": "768/2093"
+          },
+          {
+            "receiver_version": 10,
+            "closed_interval_events": 124,
+            "growth_since_prior_tick": 30,
+            "inclusive_causal_past_events": 381,
+            "strict_ordered_pairs_inside_closed_interval": 2813,
+            "strict_interior_fraction": "2568/7381"
+          },
+          {
+            "receiver_version": 11,
+            "closed_interval_events": 154,
+            "growth_since_prior_tick": 30,
+            "inclusive_causal_past_events": 461,
+            "strict_ordered_pairs_inside_closed_interval": 4375,
+            "strict_interior_fraction": "2035/5738"
+          }
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "owner_count": 320,
+      "observer_offset": 0,
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "journal_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+      "actual_native_events_reproduced": 7860,
+      "last_productive_observer_tick": 24,
+      "credited_parents": {
+        "mean_new_events_per_local_tick": "291/8",
+        "peak_new_events_per_local_tick": 92,
+        "receiver_versions_reaching_peak": [
+          23
+        ],
+        "growth": [
+          {
+            "receiver_version": 0,
+            "closed_interval_events": 1,
+            "growth_since_prior_tick": null,
+            "inclusive_causal_past_events": 1,
+            "strict_ordered_pairs_inside_closed_interval": 0,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 1,
+            "closed_interval_events": 2,
+            "growth_since_prior_tick": 1,
+            "inclusive_causal_past_events": 5,
+            "strict_ordered_pairs_inside_closed_interval": 1,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 2,
+            "closed_interval_events": 6,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 13,
+            "strict_ordered_pairs_inside_closed_interval": 9,
+            "strict_interior_fraction": "0"
+          },
+          {
+            "receiver_version": 3,
+            "closed_interval_events": 10,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 26,
+            "strict_ordered_pairs_inside_closed_interval": 27,
+            "strict_interior_fraction": "5/14"
+          },
+          {
+            "receiver_version": 4,
+            "closed_interval_events": 16,
+            "growth_since_prior_tick": 6,
+            "inclusive_causal_past_events": 42,
+            "strict_ordered_pairs_inside_closed_interval": 62,
+            "strict_interior_fraction": "33/91"
+          },
+          {
+            "receiver_version": 5,
+            "closed_interval_events": 22,
+            "growth_since_prior_tick": 6,
+            "inclusive_causal_past_events": 66,
+            "strict_ordered_pairs_inside_closed_interval": 127,
+            "strict_interior_fraction": "43/95"
+          },
+          {
+            "receiver_version": 6,
+            "closed_interval_events": 33,
+            "growth_since_prior_tick": 11,
+            "inclusive_causal_past_events": 99,
+            "strict_ordered_pairs_inside_closed_interval": 256,
+            "strict_interior_fraction": "193/465"
+          },
+          {
+            "receiver_version": 7,
+            "closed_interval_events": 44,
+            "growth_since_prior_tick": 11,
+            "inclusive_causal_past_events": 142,
+            "strict_ordered_pairs_inside_closed_interval": 468,
+            "strict_interior_fraction": "383/861"
+          },
+          {
+            "receiver_version": 8,
+            "closed_interval_events": 60,
+            "growth_since_prior_tick": 16,
+            "inclusive_causal_past_events": 197,
+            "strict_ordered_pairs_inside_closed_interval": 809,
+            "strict_interior_fraction": "692/1653"
+          },
+          {
+            "receiver_version": 9,
+            "closed_interval_events": 76,
+            "growth_since_prior_tick": 16,
+            "inclusive_causal_past_events": 267,
+            "strict_ordered_pairs_inside_closed_interval": 1319,
+            "strict_interior_fraction": "1170/2701"
+          },
+          {
+            "receiver_version": 10,
+            "closed_interval_events": 99,
+            "growth_since_prior_tick": 23,
+            "inclusive_causal_past_events": 351,
+            "strict_ordered_pairs_inside_closed_interval": 2101,
+            "strict_interior_fraction": "953/2328"
+          },
+          {
+            "receiver_version": 11,
+            "closed_interval_events": 122,
+            "growth_since_prior_tick": 23,
+            "inclusive_causal_past_events": 455,
+            "strict_ordered_pairs_inside_closed_interval": 3213,
+            "strict_interior_fraction": "743/1785"
+          },
+          {
+            "receiver_version": 12,
+            "closed_interval_events": 153,
+            "growth_since_prior_tick": 31,
+            "inclusive_causal_past_events": 581,
+            "strict_ordered_pairs_inside_closed_interval": 4817,
+            "strict_interior_fraction": "4514/11325"
+          },
+          {
+            "receiver_version": 13,
+            "closed_interval_events": 184,
+            "growth_since_prior_tick": 31,
+            "inclusive_causal_past_events": 723,
+            "strict_ordered_pairs_inside_closed_interval": 6999,
+            "strict_interior_fraction": "6634/16471"
+          },
+          {
+            "receiver_version": 14,
+            "closed_interval_events": 224,
+            "growth_since_prior_tick": 40,
+            "inclusive_causal_past_events": 887,
+            "strict_ordered_pairs_inside_closed_interval": 9978,
+            "strict_interior_fraction": "9533/24531"
+          },
+          {
+            "receiver_version": 15,
+            "closed_interval_events": 264,
+            "growth_since_prior_tick": 40,
+            "inclusive_causal_past_events": 1064,
+            "strict_ordered_pairs_inside_closed_interval": 13867,
+            "strict_interior_fraction": "13342/34191"
+          },
+          {
+            "receiver_version": 16,
+            "closed_interval_events": 318,
+            "growth_since_prior_tick": 54,
+            "inclusive_causal_past_events": 1257,
+            "strict_ordered_pairs_inside_closed_interval": 19042,
+            "strict_interior_fraction": "18409/49770"
+          },
+          {
+            "receiver_version": 17,
+            "closed_interval_events": 372,
+            "growth_since_prior_tick": 54,
+            "inclusive_causal_past_events": 1472,
+            "strict_ordered_pairs_inside_closed_interval": 25705,
+            "strict_interior_fraction": "24964/68265"
+          },
+          {
+            "receiver_version": 18,
+            "closed_interval_events": 439,
+            "growth_since_prior_tick": 67,
+            "inclusive_causal_past_events": 1707,
+            "strict_ordered_pairs_inside_closed_interval": 34367,
+            "strict_interior_fraction": "16746/47633"
+          },
+          {
+            "receiver_version": 19,
+            "closed_interval_events": 506,
+            "growth_since_prior_tick": 67,
+            "inclusive_causal_past_events": 1960,
+            "strict_ordered_pairs_inside_closed_interval": 45300,
+            "strict_interior_fraction": "44291/126756"
+          },
+          {
+            "receiver_version": 20,
+            "closed_interval_events": 578,
+            "growth_since_prior_tick": 72,
+            "inclusive_causal_past_events": 2209,
+            "strict_ordered_pairs_inside_closed_interval": 58087,
+            "strict_interior_fraction": "3163/9200"
+          },
+          {
+            "receiver_version": 21,
+            "closed_interval_events": 653,
+            "growth_since_prior_tick": 75,
+            "inclusive_causal_past_events": 2468,
+            "strict_ordered_pairs_inside_closed_interval": 74078,
+            "strict_interior_fraction": "2911/8463"
+          },
+          {
+            "receiver_version": 22,
+            "closed_interval_events": 744,
+            "growth_since_prior_tick": 91,
+            "inclusive_causal_past_events": 2737,
+            "strict_ordered_pairs_inside_closed_interval": 94089,
+            "strict_interior_fraction": "30868/91637"
+          },
+          {
+            "receiver_version": 23,
+            "closed_interval_events": 836,
+            "growth_since_prior_tick": 92,
+            "inclusive_causal_past_events": 3014,
+            "strict_ordered_pairs_inside_closed_interval": 118269,
+            "strict_interior_fraction": "116600/347361"
+          },
+          {
+            "receiver_version": 24,
+            "closed_interval_events": 874,
+            "growth_since_prior_tick": 38,
+            "inclusive_causal_past_events": 3109,
+            "strict_ordered_pairs_inside_closed_interval": 127490,
+            "strict_interior_fraction": "125745/379756"
+          }
+        ]
+      },
+      "all_consultations_control": {
+        "mean_new_events_per_local_tick": "1103/24",
+        "peak_new_events_per_local_tick": 134,
+        "receiver_versions_reaching_peak": [
+          24
+        ],
+        "growth": [
+          {
+            "receiver_version": 0,
+            "closed_interval_events": 1,
+            "growth_since_prior_tick": null,
+            "inclusive_causal_past_events": 1,
+            "strict_ordered_pairs_inside_closed_interval": 0,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 1,
+            "closed_interval_events": 2,
+            "growth_since_prior_tick": 1,
+            "inclusive_causal_past_events": 5,
+            "strict_ordered_pairs_inside_closed_interval": 1,
+            "strict_interior_fraction": null
+          },
+          {
+            "receiver_version": 2,
+            "closed_interval_events": 6,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 13,
+            "strict_ordered_pairs_inside_closed_interval": 9,
+            "strict_interior_fraction": "0"
+          },
+          {
+            "receiver_version": 3,
+            "closed_interval_events": 10,
+            "growth_since_prior_tick": 4,
+            "inclusive_causal_past_events": 26,
+            "strict_ordered_pairs_inside_closed_interval": 27,
+            "strict_interior_fraction": "5/14"
+          },
+          {
+            "receiver_version": 4,
+            "closed_interval_events": 18,
+            "growth_since_prior_tick": 8,
+            "inclusive_causal_past_events": 45,
+            "strict_ordered_pairs_inside_closed_interval": 77,
+            "strict_interior_fraction": "11/30"
+          },
+          {
+            "receiver_version": 5,
+            "closed_interval_events": 26,
+            "growth_since_prior_tick": 8,
+            "inclusive_causal_past_events": 72,
+            "strict_ordered_pairs_inside_closed_interval": 169,
+            "strict_interior_fraction": "10/23"
+          },
+          {
+            "receiver_version": 6,
+            "closed_interval_events": 39,
+            "growth_since_prior_tick": 13,
+            "inclusive_causal_past_events": 108,
+            "strict_ordered_pairs_inside_closed_interval": 353,
+            "strict_interior_fraction": "139/333"
+          },
+          {
+            "receiver_version": 7,
+            "closed_interval_events": 52,
+            "growth_since_prior_tick": 13,
+            "inclusive_causal_past_events": 154,
+            "strict_ordered_pairs_inside_closed_interval": 644,
+            "strict_interior_fraction": "543/1225"
+          },
+          {
+            "receiver_version": 8,
+            "closed_interval_events": 71,
+            "growth_since_prior_tick": 19,
+            "inclusive_causal_past_events": 213,
+            "strict_ordered_pairs_inside_closed_interval": 1132,
+            "strict_interior_fraction": "331/782"
+          },
+          {
+            "receiver_version": 9,
+            "closed_interval_events": 90,
+            "growth_since_prior_tick": 19,
+            "inclusive_causal_past_events": 287,
+            "strict_ordered_pairs_inside_closed_interval": 1853,
+            "strict_interior_fraction": "419/957"
+          },
+          {
+            "receiver_version": 10,
+            "closed_interval_events": 117,
+            "growth_since_prior_tick": 27,
+            "inclusive_causal_past_events": 376,
+            "strict_ordered_pairs_inside_closed_interval": 2959,
+            "strict_interior_fraction": "2728/6555"
+          },
+          {
+            "receiver_version": 11,
+            "closed_interval_events": 144,
+            "growth_since_prior_tick": 27,
+            "inclusive_causal_past_events": 485,
+            "strict_ordered_pairs_inside_closed_interval": 4508,
+            "strict_interior_fraction": "4223/10011"
+          },
+          {
+            "receiver_version": 12,
+            "closed_interval_events": 180,
+            "growth_since_prior_tick": 36,
+            "inclusive_causal_past_events": 619,
+            "strict_ordered_pairs_inside_closed_interval": 6734,
+            "strict_interior_fraction": "6377/15753"
+          },
+          {
+            "receiver_version": 13,
+            "closed_interval_events": 216,
+            "growth_since_prior_tick": 36,
+            "inclusive_causal_past_events": 779,
+            "strict_ordered_pairs_inside_closed_interval": 9738,
+            "strict_interior_fraction": "29/71"
+          },
+          {
+            "receiver_version": 14,
+            "closed_interval_events": 262,
+            "growth_since_prior_tick": 46,
+            "inclusive_causal_past_events": 961,
+            "strict_ordered_pairs_inside_closed_interval": 13832,
+            "strict_interior_fraction": "13311/33670"
+          },
+          {
+            "receiver_version": 15,
+            "closed_interval_events": 308,
+            "growth_since_prior_tick": 46,
+            "inclusive_causal_past_events": 1160,
+            "strict_ordered_pairs_inside_closed_interval": 19152,
+            "strict_interior_fraction": "18539/46665"
+          },
+          {
+            "receiver_version": 16,
+            "closed_interval_events": 367,
+            "growth_since_prior_tick": 59,
+            "inclusive_causal_past_events": 1376,
+            "strict_ordered_pairs_inside_closed_interval": 26172,
+            "strict_interior_fraction": "1957/5110"
+          },
+          {
+            "receiver_version": 17,
+            "closed_interval_events": 426,
+            "growth_since_prior_tick": 59,
+            "inclusive_causal_past_events": 1611,
+            "strict_ordered_pairs_inside_closed_interval": 35097,
+            "strict_interior_fraction": "2854/7473"
+          },
+          {
+            "receiver_version": 18,
+            "closed_interval_events": 500,
+            "growth_since_prior_tick": 74,
+            "inclusive_causal_past_events": 1867,
+            "strict_ordered_pairs_inside_closed_interval": 46589,
+            "strict_interior_fraction": "45592/123753"
+          },
+          {
+            "receiver_version": 19,
+            "closed_interval_events": 574,
+            "growth_since_prior_tick": 74,
+            "inclusive_causal_past_events": 2144,
+            "strict_ordered_pairs_inside_closed_interval": 60933,
+            "strict_interior_fraction": "29894/81653"
+          },
+          {
+            "receiver_version": 20,
+            "closed_interval_events": 663,
+            "growth_since_prior_tick": 89,
+            "inclusive_causal_past_events": 2435,
+            "strict_ordered_pairs_inside_closed_interval": 78959,
+            "strict_interior_fraction": "38818/109065"
+          },
+          {
+            "receiver_version": 21,
+            "closed_interval_events": 752,
+            "growth_since_prior_tick": 89,
+            "inclusive_causal_past_events": 2736,
+            "strict_ordered_pairs_inside_closed_interval": 101008,
+            "strict_interior_fraction": "33169/93625"
+          },
+          {
+            "receiver_version": 22,
+            "closed_interval_events": 861,
+            "growth_since_prior_tick": 109,
+            "inclusive_causal_past_events": 3046,
+            "strict_ordered_pairs_inside_closed_interval": 128188,
+            "strict_interior_fraction": "126469/368511"
+          },
+          {
+            "receiver_version": 23,
+            "closed_interval_events": 970,
+            "growth_since_prior_tick": 109,
+            "inclusive_causal_past_events": 3362,
+            "strict_ordered_pairs_inside_closed_interval": 160939,
+            "strict_interior_fraction": "79501/234014"
+          },
+          {
+            "receiver_version": 24,
+            "closed_interval_events": 1104,
+            "growth_since_prior_tick": 134,
+            "inclusive_causal_past_events": 3679,
+            "strict_ordered_pairs_inside_closed_interval": 201029,
+            "strict_interior_fraction": "6856/20919"
+          }
+        ]
+      }
+    }
+  ]
+}

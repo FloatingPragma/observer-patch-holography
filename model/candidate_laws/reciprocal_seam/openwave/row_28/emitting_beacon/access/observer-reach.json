@@ -1,0 +1,1400 @@
+{
+  "scope": "Observer 0's actual archived first records and reciprocal enrolled-hop reach.",
+  "clock_for_presentation": {
+    "source": "Agreed calibration for this observer's book, not inferred from receipt counts.",
+    "Planck_times_per_committed_book_update": 1,
+    "local_origin": "Observer 0's first home record",
+    "not_each_incoming_report_or_field_update": true
+  },
+  "release": "20261203-electric-seams-v1",
+  "runs": [
+    {
+      "level": 1,
+      "sphere_owners": 80,
+      "observer": 0,
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "journal_file_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+      "reached_owners": 80,
+      "not_reached_owners": [],
+      "last_productive_version": 11,
+      "elapsed_Planck_times_at_last_productive_version_under_agreed_clock": 11,
+      "last_origins": [
+        52,
+        56
+      ],
+      "mean_new_per_productive_version_excluding_home": "79/11",
+      "mean_new_per_Planck_time_under_agreed_clock_excluding_home": "79/11",
+      "maximum_new_in_one_local_version": 12,
+      "versions_with_peak_new": [
+        7,
+        8
+      ],
+      "hop_increment_each_productive_local_version": 1,
+      "local_history": [
+        {
+          "local_version": 0,
+          "new_origin_records": 1,
+          "total_origin_records": 1,
+          "maximum_enrolled_hops": 0,
+          "new_over_previous_fraction": null
+        },
+        {
+          "local_version": 1,
+          "new_origin_records": 3,
+          "total_origin_records": 4,
+          "maximum_enrolled_hops": 1,
+          "new_over_previous_fraction": "3"
+        },
+        {
+          "local_version": 2,
+          "new_origin_records": 4,
+          "total_origin_records": 8,
+          "maximum_enrolled_hops": 2,
+          "new_over_previous_fraction": "1"
+        },
+        {
+          "local_version": 3,
+          "new_origin_records": 5,
+          "total_origin_records": 13,
+          "maximum_enrolled_hops": 3,
+          "new_over_previous_fraction": "5/8"
+        },
+        {
+          "local_version": 4,
+          "new_origin_records": 8,
+          "total_origin_records": 21,
+          "maximum_enrolled_hops": 4,
+          "new_over_previous_fraction": "8/13"
+        },
+        {
+          "local_version": 5,
+          "new_origin_records": 9,
+          "total_origin_records": 30,
+          "maximum_enrolled_hops": 5,
+          "new_over_previous_fraction": "3/7"
+        },
+        {
+          "local_version": 6,
+          "new_origin_records": 9,
+          "total_origin_records": 39,
+          "maximum_enrolled_hops": 6,
+          "new_over_previous_fraction": "3/10"
+        },
+        {
+          "local_version": 7,
+          "new_origin_records": 12,
+          "total_origin_records": 51,
+          "maximum_enrolled_hops": 7,
+          "new_over_previous_fraction": "4/13"
+        },
+        {
+          "local_version": 8,
+          "new_origin_records": 12,
+          "total_origin_records": 63,
+          "maximum_enrolled_hops": 8,
+          "new_over_previous_fraction": "4/17"
+        },
+        {
+          "local_version": 9,
+          "new_origin_records": 10,
+          "total_origin_records": 73,
+          "maximum_enrolled_hops": 9,
+          "new_over_previous_fraction": "10/63"
+        },
+        {
+          "local_version": 10,
+          "new_origin_records": 5,
+          "total_origin_records": 78,
+          "maximum_enrolled_hops": 10,
+          "new_over_previous_fraction": "5/73"
+        },
+        {
+          "local_version": 11,
+          "new_origin_records": 2,
+          "total_origin_records": 80,
+          "maximum_enrolled_hops": 11,
+          "new_over_previous_fraction": "1/39"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "sphere_owners": 320,
+      "observer": 0,
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "journal_file_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+      "reached_owners": 317,
+      "not_reached_owners": [
+        112,
+        113,
+        115
+      ],
+      "last_productive_version": 24,
+      "elapsed_Planck_times_at_last_productive_version_under_agreed_clock": 24,
+      "last_origins": [
+        161
+      ],
+      "mean_new_per_productive_version_excluding_home": "79/6",
+      "mean_new_per_Planck_time_under_agreed_clock_excluding_home": "79/6",
+      "maximum_new_in_one_local_version": 26,
+      "versions_with_peak_new": [
+        13
+      ],
+      "hop_increment_each_productive_local_version": 1,
+      "local_history": [
+        {
+          "local_version": 0,
+          "new_origin_records": 1,
+          "total_origin_records": 1,
+          "maximum_enrolled_hops": 0,
+          "new_over_previous_fraction": null
+        },
+        {
+          "local_version": 1,
+          "new_origin_records": 3,
+          "total_origin_records": 4,
+          "maximum_enrolled_hops": 1,
+          "new_over_previous_fraction": "3"
+        },
+        {
+          "local_version": 2,
+          "new_origin_records": 4,
+          "total_origin_records": 8,
+          "maximum_enrolled_hops": 2,
+          "new_over_previous_fraction": "1"
+        },
+        {
+          "local_version": 3,
+          "new_origin_records": 5,
+          "total_origin_records": 13,
+          "maximum_enrolled_hops": 3,
+          "new_over_previous_fraction": "5/8"
+        },
+        {
+          "local_version": 4,
+          "new_origin_records": 6,
+          "total_origin_records": 19,
+          "maximum_enrolled_hops": 4,
+          "new_over_previous_fraction": "6/13"
+        },
+        {
+          "local_version": 5,
+          "new_origin_records": 8,
+          "total_origin_records": 27,
+          "maximum_enrolled_hops": 5,
+          "new_over_previous_fraction": "8/19"
+        },
+        {
+          "local_version": 6,
+          "new_origin_records": 9,
+          "total_origin_records": 36,
+          "maximum_enrolled_hops": 6,
+          "new_over_previous_fraction": "1/3"
+        },
+        {
+          "local_version": 7,
+          "new_origin_records": 10,
+          "total_origin_records": 46,
+          "maximum_enrolled_hops": 7,
+          "new_over_previous_fraction": "5/18"
+        },
+        {
+          "local_version": 8,
+          "new_origin_records": 13,
+          "total_origin_records": 59,
+          "maximum_enrolled_hops": 8,
+          "new_over_previous_fraction": "13/46"
+        },
+        {
+          "local_version": 9,
+          "new_origin_records": 15,
+          "total_origin_records": 74,
+          "maximum_enrolled_hops": 9,
+          "new_over_previous_fraction": "15/59"
+        },
+        {
+          "local_version": 10,
+          "new_origin_records": 15,
+          "total_origin_records": 89,
+          "maximum_enrolled_hops": 10,
+          "new_over_previous_fraction": "15/74"
+        },
+        {
+          "local_version": 11,
+          "new_origin_records": 20,
+          "total_origin_records": 109,
+          "maximum_enrolled_hops": 11,
+          "new_over_previous_fraction": "20/89"
+        },
+        {
+          "local_version": 12,
+          "new_origin_records": 25,
+          "total_origin_records": 134,
+          "maximum_enrolled_hops": 12,
+          "new_over_previous_fraction": "25/109"
+        },
+        {
+          "local_version": 13,
+          "new_origin_records": 26,
+          "total_origin_records": 160,
+          "maximum_enrolled_hops": 13,
+          "new_over_previous_fraction": "13/67"
+        },
+        {
+          "local_version": 14,
+          "new_origin_records": 22,
+          "total_origin_records": 182,
+          "maximum_enrolled_hops": 14,
+          "new_over_previous_fraction": "11/80"
+        },
+        {
+          "local_version": 15,
+          "new_origin_records": 17,
+          "total_origin_records": 199,
+          "maximum_enrolled_hops": 15,
+          "new_over_previous_fraction": "17/182"
+        },
+        {
+          "local_version": 16,
+          "new_origin_records": 17,
+          "total_origin_records": 216,
+          "maximum_enrolled_hops": 16,
+          "new_over_previous_fraction": "17/199"
+        },
+        {
+          "local_version": 17,
+          "new_origin_records": 19,
+          "total_origin_records": 235,
+          "maximum_enrolled_hops": 17,
+          "new_over_previous_fraction": "19/216"
+        },
+        {
+          "local_version": 18,
+          "new_origin_records": 21,
+          "total_origin_records": 256,
+          "maximum_enrolled_hops": 18,
+          "new_over_previous_fraction": "21/235"
+        },
+        {
+          "local_version": 19,
+          "new_origin_records": 21,
+          "total_origin_records": 277,
+          "maximum_enrolled_hops": 19,
+          "new_over_previous_fraction": "21/256"
+        },
+        {
+          "local_version": 20,
+          "new_origin_records": 14,
+          "total_origin_records": 291,
+          "maximum_enrolled_hops": 20,
+          "new_over_previous_fraction": "14/277"
+        },
+        {
+          "local_version": 21,
+          "new_origin_records": 10,
+          "total_origin_records": 301,
+          "maximum_enrolled_hops": 21,
+          "new_over_previous_fraction": "10/291"
+        },
+        {
+          "local_version": 22,
+          "new_origin_records": 9,
+          "total_origin_records": 310,
+          "maximum_enrolled_hops": 22,
+          "new_over_previous_fraction": "9/301"
+        },
+        {
+          "local_version": 23,
+          "new_origin_records": 6,
+          "total_origin_records": 316,
+          "maximum_enrolled_hops": 23,
+          "new_over_previous_fraction": "3/155"
+        },
+        {
+          "local_version": 24,
+          "new_origin_records": 1,
+          "total_origin_records": 317,
+          "maximum_enrolled_hops": 24,
+          "new_over_previous_fraction": "1/316"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "sphere_owners": 1280,
+      "observer": 0,
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "journal_file_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+      "reached_owners": 1278,
+      "not_reached_owners": [
+        161,
+        619
+      ],
+      "last_productive_version": 48,
+      "elapsed_Planck_times_at_last_productive_version_under_agreed_clock": 48,
+      "last_origins": [
+        768,
+        899
+      ],
+      "mean_new_per_productive_version_excluding_home": "1277/48",
+      "mean_new_per_Planck_time_under_agreed_clock_excluding_home": "1277/48",
+      "maximum_new_in_one_local_version": 51,
+      "versions_with_peak_new": [
+        25
+      ],
+      "hop_increment_each_productive_local_version": 1,
+      "local_history": [
+        {
+          "local_version": 0,
+          "new_origin_records": 1,
+          "total_origin_records": 1,
+          "maximum_enrolled_hops": 0,
+          "new_over_previous_fraction": null
+        },
+        {
+          "local_version": 1,
+          "new_origin_records": 3,
+          "total_origin_records": 4,
+          "maximum_enrolled_hops": 1,
+          "new_over_previous_fraction": "3"
+        },
+        {
+          "local_version": 2,
+          "new_origin_records": 4,
+          "total_origin_records": 8,
+          "maximum_enrolled_hops": 2,
+          "new_over_previous_fraction": "1"
+        },
+        {
+          "local_version": 3,
+          "new_origin_records": 6,
+          "total_origin_records": 14,
+          "maximum_enrolled_hops": 3,
+          "new_over_previous_fraction": "3/4"
+        },
+        {
+          "local_version": 4,
+          "new_origin_records": 7,
+          "total_origin_records": 21,
+          "maximum_enrolled_hops": 4,
+          "new_over_previous_fraction": "1/2"
+        },
+        {
+          "local_version": 5,
+          "new_origin_records": 9,
+          "total_origin_records": 30,
+          "maximum_enrolled_hops": 5,
+          "new_over_previous_fraction": "3/7"
+        },
+        {
+          "local_version": 6,
+          "new_origin_records": 11,
+          "total_origin_records": 41,
+          "maximum_enrolled_hops": 6,
+          "new_over_previous_fraction": "11/30"
+        },
+        {
+          "local_version": 7,
+          "new_origin_records": 12,
+          "total_origin_records": 53,
+          "maximum_enrolled_hops": 7,
+          "new_over_previous_fraction": "12/41"
+        },
+        {
+          "local_version": 8,
+          "new_origin_records": 16,
+          "total_origin_records": 69,
+          "maximum_enrolled_hops": 8,
+          "new_over_previous_fraction": "16/53"
+        },
+        {
+          "local_version": 9,
+          "new_origin_records": 19,
+          "total_origin_records": 88,
+          "maximum_enrolled_hops": 9,
+          "new_over_previous_fraction": "19/69"
+        },
+        {
+          "local_version": 10,
+          "new_origin_records": 21,
+          "total_origin_records": 109,
+          "maximum_enrolled_hops": 10,
+          "new_over_previous_fraction": "21/88"
+        },
+        {
+          "local_version": 11,
+          "new_origin_records": 22,
+          "total_origin_records": 131,
+          "maximum_enrolled_hops": 11,
+          "new_over_previous_fraction": "22/109"
+        },
+        {
+          "local_version": 12,
+          "new_origin_records": 26,
+          "total_origin_records": 157,
+          "maximum_enrolled_hops": 12,
+          "new_over_previous_fraction": "26/131"
+        },
+        {
+          "local_version": 13,
+          "new_origin_records": 33,
+          "total_origin_records": 190,
+          "maximum_enrolled_hops": 13,
+          "new_over_previous_fraction": "33/157"
+        },
+        {
+          "local_version": 14,
+          "new_origin_records": 35,
+          "total_origin_records": 225,
+          "maximum_enrolled_hops": 14,
+          "new_over_previous_fraction": "7/38"
+        },
+        {
+          "local_version": 15,
+          "new_origin_records": 29,
+          "total_origin_records": 254,
+          "maximum_enrolled_hops": 15,
+          "new_over_previous_fraction": "29/225"
+        },
+        {
+          "local_version": 16,
+          "new_origin_records": 26,
+          "total_origin_records": 280,
+          "maximum_enrolled_hops": 16,
+          "new_over_previous_fraction": "13/127"
+        },
+        {
+          "local_version": 17,
+          "new_origin_records": 32,
+          "total_origin_records": 312,
+          "maximum_enrolled_hops": 17,
+          "new_over_previous_fraction": "4/35"
+        },
+        {
+          "local_version": 18,
+          "new_origin_records": 38,
+          "total_origin_records": 350,
+          "maximum_enrolled_hops": 18,
+          "new_over_previous_fraction": "19/156"
+        },
+        {
+          "local_version": 19,
+          "new_origin_records": 38,
+          "total_origin_records": 388,
+          "maximum_enrolled_hops": 19,
+          "new_over_previous_fraction": "19/175"
+        },
+        {
+          "local_version": 20,
+          "new_origin_records": 39,
+          "total_origin_records": 427,
+          "maximum_enrolled_hops": 20,
+          "new_over_previous_fraction": "39/388"
+        },
+        {
+          "local_version": 21,
+          "new_origin_records": 36,
+          "total_origin_records": 463,
+          "maximum_enrolled_hops": 21,
+          "new_over_previous_fraction": "36/427"
+        },
+        {
+          "local_version": 22,
+          "new_origin_records": 38,
+          "total_origin_records": 501,
+          "maximum_enrolled_hops": 22,
+          "new_over_previous_fraction": "38/463"
+        },
+        {
+          "local_version": 23,
+          "new_origin_records": 45,
+          "total_origin_records": 546,
+          "maximum_enrolled_hops": 23,
+          "new_over_previous_fraction": "15/167"
+        },
+        {
+          "local_version": 24,
+          "new_origin_records": 50,
+          "total_origin_records": 596,
+          "maximum_enrolled_hops": 24,
+          "new_over_previous_fraction": "25/273"
+        },
+        {
+          "local_version": 25,
+          "new_origin_records": 51,
+          "total_origin_records": 647,
+          "maximum_enrolled_hops": 25,
+          "new_over_previous_fraction": "51/596"
+        },
+        {
+          "local_version": 26,
+          "new_origin_records": 44,
+          "total_origin_records": 691,
+          "maximum_enrolled_hops": 26,
+          "new_over_previous_fraction": "44/647"
+        },
+        {
+          "local_version": 27,
+          "new_origin_records": 46,
+          "total_origin_records": 737,
+          "maximum_enrolled_hops": 27,
+          "new_over_previous_fraction": "46/691"
+        },
+        {
+          "local_version": 28,
+          "new_origin_records": 42,
+          "total_origin_records": 779,
+          "maximum_enrolled_hops": 28,
+          "new_over_previous_fraction": "42/737"
+        },
+        {
+          "local_version": 29,
+          "new_origin_records": 43,
+          "total_origin_records": 822,
+          "maximum_enrolled_hops": 29,
+          "new_over_previous_fraction": "43/779"
+        },
+        {
+          "local_version": 30,
+          "new_origin_records": 39,
+          "total_origin_records": 861,
+          "maximum_enrolled_hops": 30,
+          "new_over_previous_fraction": "13/274"
+        },
+        {
+          "local_version": 31,
+          "new_origin_records": 37,
+          "total_origin_records": 898,
+          "maximum_enrolled_hops": 31,
+          "new_over_previous_fraction": "37/861"
+        },
+        {
+          "local_version": 32,
+          "new_origin_records": 39,
+          "total_origin_records": 937,
+          "maximum_enrolled_hops": 32,
+          "new_over_previous_fraction": "39/898"
+        },
+        {
+          "local_version": 33,
+          "new_origin_records": 42,
+          "total_origin_records": 979,
+          "maximum_enrolled_hops": 33,
+          "new_over_previous_fraction": "42/937"
+        },
+        {
+          "local_version": 34,
+          "new_origin_records": 38,
+          "total_origin_records": 1017,
+          "maximum_enrolled_hops": 34,
+          "new_over_previous_fraction": "38/979"
+        },
+        {
+          "local_version": 35,
+          "new_origin_records": 39,
+          "total_origin_records": 1056,
+          "maximum_enrolled_hops": 35,
+          "new_over_previous_fraction": "13/339"
+        },
+        {
+          "local_version": 36,
+          "new_origin_records": 33,
+          "total_origin_records": 1089,
+          "maximum_enrolled_hops": 36,
+          "new_over_previous_fraction": "1/32"
+        },
+        {
+          "local_version": 37,
+          "new_origin_records": 28,
+          "total_origin_records": 1117,
+          "maximum_enrolled_hops": 37,
+          "new_over_previous_fraction": "28/1089"
+        },
+        {
+          "local_version": 38,
+          "new_origin_records": 26,
+          "total_origin_records": 1143,
+          "maximum_enrolled_hops": 38,
+          "new_over_previous_fraction": "26/1117"
+        },
+        {
+          "local_version": 39,
+          "new_origin_records": 22,
+          "total_origin_records": 1165,
+          "maximum_enrolled_hops": 39,
+          "new_over_previous_fraction": "22/1143"
+        },
+        {
+          "local_version": 40,
+          "new_origin_records": 21,
+          "total_origin_records": 1186,
+          "maximum_enrolled_hops": 40,
+          "new_over_previous_fraction": "21/1165"
+        },
+        {
+          "local_version": 41,
+          "new_origin_records": 20,
+          "total_origin_records": 1206,
+          "maximum_enrolled_hops": 41,
+          "new_over_previous_fraction": "10/593"
+        },
+        {
+          "local_version": 42,
+          "new_origin_records": 19,
+          "total_origin_records": 1225,
+          "maximum_enrolled_hops": 42,
+          "new_over_previous_fraction": "19/1206"
+        },
+        {
+          "local_version": 43,
+          "new_origin_records": 18,
+          "total_origin_records": 1243,
+          "maximum_enrolled_hops": 43,
+          "new_over_previous_fraction": "18/1225"
+        },
+        {
+          "local_version": 44,
+          "new_origin_records": 15,
+          "total_origin_records": 1258,
+          "maximum_enrolled_hops": 44,
+          "new_over_previous_fraction": "15/1243"
+        },
+        {
+          "local_version": 45,
+          "new_origin_records": 9,
+          "total_origin_records": 1267,
+          "maximum_enrolled_hops": 45,
+          "new_over_previous_fraction": "9/1258"
+        },
+        {
+          "local_version": 46,
+          "new_origin_records": 5,
+          "total_origin_records": 1272,
+          "maximum_enrolled_hops": 46,
+          "new_over_previous_fraction": "5/1267"
+        },
+        {
+          "local_version": 47,
+          "new_origin_records": 4,
+          "total_origin_records": 1276,
+          "maximum_enrolled_hops": 47,
+          "new_over_previous_fraction": "1/318"
+        },
+        {
+          "local_version": 48,
+          "new_origin_records": 2,
+          "total_origin_records": 1278,
+          "maximum_enrolled_hops": 48,
+          "new_over_previous_fraction": "1/638"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "sphere_owners": 5120,
+      "observer": 0,
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "journal_file_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+      "reached_owners": 5113,
+      "not_reached_owners": [
+        619,
+        1737,
+        2212,
+        2793,
+        3356,
+        3414,
+        4497
+      ],
+      "last_productive_version": 95,
+      "elapsed_Planck_times_at_last_productive_version_under_agreed_clock": 95,
+      "last_origins": [
+        2560,
+        3072,
+        3328,
+        3584
+      ],
+      "mean_new_per_productive_version_excluding_home": "5112/95",
+      "mean_new_per_Planck_time_under_agreed_clock_excluding_home": "5112/95",
+      "maximum_new_in_one_local_version": 90,
+      "versions_with_peak_new": [
+        51,
+        61
+      ],
+      "hop_increment_each_productive_local_version": 1,
+      "local_history": [
+        {
+          "local_version": 0,
+          "new_origin_records": 1,
+          "total_origin_records": 1,
+          "maximum_enrolled_hops": 0,
+          "new_over_previous_fraction": null
+        },
+        {
+          "local_version": 1,
+          "new_origin_records": 3,
+          "total_origin_records": 4,
+          "maximum_enrolled_hops": 1,
+          "new_over_previous_fraction": "3"
+        },
+        {
+          "local_version": 2,
+          "new_origin_records": 4,
+          "total_origin_records": 8,
+          "maximum_enrolled_hops": 2,
+          "new_over_previous_fraction": "1"
+        },
+        {
+          "local_version": 3,
+          "new_origin_records": 5,
+          "total_origin_records": 13,
+          "maximum_enrolled_hops": 3,
+          "new_over_previous_fraction": "5/8"
+        },
+        {
+          "local_version": 4,
+          "new_origin_records": 4,
+          "total_origin_records": 17,
+          "maximum_enrolled_hops": 4,
+          "new_over_previous_fraction": "4/13"
+        },
+        {
+          "local_version": 5,
+          "new_origin_records": 6,
+          "total_origin_records": 23,
+          "maximum_enrolled_hops": 5,
+          "new_over_previous_fraction": "6/17"
+        },
+        {
+          "local_version": 6,
+          "new_origin_records": 8,
+          "total_origin_records": 31,
+          "maximum_enrolled_hops": 6,
+          "new_over_previous_fraction": "8/23"
+        },
+        {
+          "local_version": 7,
+          "new_origin_records": 12,
+          "total_origin_records": 43,
+          "maximum_enrolled_hops": 7,
+          "new_over_previous_fraction": "12/31"
+        },
+        {
+          "local_version": 8,
+          "new_origin_records": 18,
+          "total_origin_records": 61,
+          "maximum_enrolled_hops": 8,
+          "new_over_previous_fraction": "18/43"
+        },
+        {
+          "local_version": 9,
+          "new_origin_records": 19,
+          "total_origin_records": 80,
+          "maximum_enrolled_hops": 9,
+          "new_over_previous_fraction": "19/61"
+        },
+        {
+          "local_version": 10,
+          "new_origin_records": 23,
+          "total_origin_records": 103,
+          "maximum_enrolled_hops": 10,
+          "new_over_previous_fraction": "23/80"
+        },
+        {
+          "local_version": 11,
+          "new_origin_records": 22,
+          "total_origin_records": 125,
+          "maximum_enrolled_hops": 11,
+          "new_over_previous_fraction": "22/103"
+        },
+        {
+          "local_version": 12,
+          "new_origin_records": 23,
+          "total_origin_records": 148,
+          "maximum_enrolled_hops": 12,
+          "new_over_previous_fraction": "23/125"
+        },
+        {
+          "local_version": 13,
+          "new_origin_records": 29,
+          "total_origin_records": 177,
+          "maximum_enrolled_hops": 13,
+          "new_over_previous_fraction": "29/148"
+        },
+        {
+          "local_version": 14,
+          "new_origin_records": 30,
+          "total_origin_records": 207,
+          "maximum_enrolled_hops": 14,
+          "new_over_previous_fraction": "10/59"
+        },
+        {
+          "local_version": 15,
+          "new_origin_records": 32,
+          "total_origin_records": 239,
+          "maximum_enrolled_hops": 15,
+          "new_over_previous_fraction": "32/207"
+        },
+        {
+          "local_version": 16,
+          "new_origin_records": 33,
+          "total_origin_records": 272,
+          "maximum_enrolled_hops": 16,
+          "new_over_previous_fraction": "33/239"
+        },
+        {
+          "local_version": 17,
+          "new_origin_records": 34,
+          "total_origin_records": 306,
+          "maximum_enrolled_hops": 17,
+          "new_over_previous_fraction": "1/8"
+        },
+        {
+          "local_version": 18,
+          "new_origin_records": 33,
+          "total_origin_records": 339,
+          "maximum_enrolled_hops": 18,
+          "new_over_previous_fraction": "11/102"
+        },
+        {
+          "local_version": 19,
+          "new_origin_records": 34,
+          "total_origin_records": 373,
+          "maximum_enrolled_hops": 19,
+          "new_over_previous_fraction": "34/339"
+        },
+        {
+          "local_version": 20,
+          "new_origin_records": 38,
+          "total_origin_records": 411,
+          "maximum_enrolled_hops": 20,
+          "new_over_previous_fraction": "38/373"
+        },
+        {
+          "local_version": 21,
+          "new_origin_records": 40,
+          "total_origin_records": 451,
+          "maximum_enrolled_hops": 21,
+          "new_over_previous_fraction": "40/411"
+        },
+        {
+          "local_version": 22,
+          "new_origin_records": 45,
+          "total_origin_records": 496,
+          "maximum_enrolled_hops": 22,
+          "new_over_previous_fraction": "45/451"
+        },
+        {
+          "local_version": 23,
+          "new_origin_records": 50,
+          "total_origin_records": 546,
+          "maximum_enrolled_hops": 23,
+          "new_over_previous_fraction": "25/248"
+        },
+        {
+          "local_version": 24,
+          "new_origin_records": 51,
+          "total_origin_records": 597,
+          "maximum_enrolled_hops": 24,
+          "new_over_previous_fraction": "17/182"
+        },
+        {
+          "local_version": 25,
+          "new_origin_records": 56,
+          "total_origin_records": 653,
+          "maximum_enrolled_hops": 25,
+          "new_over_previous_fraction": "56/597"
+        },
+        {
+          "local_version": 26,
+          "new_origin_records": 56,
+          "total_origin_records": 709,
+          "maximum_enrolled_hops": 26,
+          "new_over_previous_fraction": "56/653"
+        },
+        {
+          "local_version": 27,
+          "new_origin_records": 56,
+          "total_origin_records": 765,
+          "maximum_enrolled_hops": 27,
+          "new_over_previous_fraction": "56/709"
+        },
+        {
+          "local_version": 28,
+          "new_origin_records": 61,
+          "total_origin_records": 826,
+          "maximum_enrolled_hops": 28,
+          "new_over_previous_fraction": "61/765"
+        },
+        {
+          "local_version": 29,
+          "new_origin_records": 69,
+          "total_origin_records": 895,
+          "maximum_enrolled_hops": 29,
+          "new_over_previous_fraction": "69/826"
+        },
+        {
+          "local_version": 30,
+          "new_origin_records": 79,
+          "total_origin_records": 974,
+          "maximum_enrolled_hops": 30,
+          "new_over_previous_fraction": "79/895"
+        },
+        {
+          "local_version": 31,
+          "new_origin_records": 77,
+          "total_origin_records": 1051,
+          "maximum_enrolled_hops": 31,
+          "new_over_previous_fraction": "77/974"
+        },
+        {
+          "local_version": 32,
+          "new_origin_records": 70,
+          "total_origin_records": 1121,
+          "maximum_enrolled_hops": 32,
+          "new_over_previous_fraction": "70/1051"
+        },
+        {
+          "local_version": 33,
+          "new_origin_records": 69,
+          "total_origin_records": 1190,
+          "maximum_enrolled_hops": 33,
+          "new_over_previous_fraction": "69/1121"
+        },
+        {
+          "local_version": 34,
+          "new_origin_records": 79,
+          "total_origin_records": 1269,
+          "maximum_enrolled_hops": 34,
+          "new_over_previous_fraction": "79/1190"
+        },
+        {
+          "local_version": 35,
+          "new_origin_records": 77,
+          "total_origin_records": 1346,
+          "maximum_enrolled_hops": 35,
+          "new_over_previous_fraction": "77/1269"
+        },
+        {
+          "local_version": 36,
+          "new_origin_records": 82,
+          "total_origin_records": 1428,
+          "maximum_enrolled_hops": 36,
+          "new_over_previous_fraction": "41/673"
+        },
+        {
+          "local_version": 37,
+          "new_origin_records": 88,
+          "total_origin_records": 1516,
+          "maximum_enrolled_hops": 37,
+          "new_over_previous_fraction": "22/357"
+        },
+        {
+          "local_version": 38,
+          "new_origin_records": 81,
+          "total_origin_records": 1597,
+          "maximum_enrolled_hops": 38,
+          "new_over_previous_fraction": "81/1516"
+        },
+        {
+          "local_version": 39,
+          "new_origin_records": 78,
+          "total_origin_records": 1675,
+          "maximum_enrolled_hops": 39,
+          "new_over_previous_fraction": "78/1597"
+        },
+        {
+          "local_version": 40,
+          "new_origin_records": 79,
+          "total_origin_records": 1754,
+          "maximum_enrolled_hops": 40,
+          "new_over_previous_fraction": "79/1675"
+        },
+        {
+          "local_version": 41,
+          "new_origin_records": 82,
+          "total_origin_records": 1836,
+          "maximum_enrolled_hops": 41,
+          "new_over_previous_fraction": "41/877"
+        },
+        {
+          "local_version": 42,
+          "new_origin_records": 79,
+          "total_origin_records": 1915,
+          "maximum_enrolled_hops": 42,
+          "new_over_previous_fraction": "79/1836"
+        },
+        {
+          "local_version": 43,
+          "new_origin_records": 84,
+          "total_origin_records": 1999,
+          "maximum_enrolled_hops": 43,
+          "new_over_previous_fraction": "84/1915"
+        },
+        {
+          "local_version": 44,
+          "new_origin_records": 86,
+          "total_origin_records": 2085,
+          "maximum_enrolled_hops": 44,
+          "new_over_previous_fraction": "86/1999"
+        },
+        {
+          "local_version": 45,
+          "new_origin_records": 86,
+          "total_origin_records": 2171,
+          "maximum_enrolled_hops": 45,
+          "new_over_previous_fraction": "86/2085"
+        },
+        {
+          "local_version": 46,
+          "new_origin_records": 87,
+          "total_origin_records": 2258,
+          "maximum_enrolled_hops": 46,
+          "new_over_previous_fraction": "87/2171"
+        },
+        {
+          "local_version": 47,
+          "new_origin_records": 84,
+          "total_origin_records": 2342,
+          "maximum_enrolled_hops": 47,
+          "new_over_previous_fraction": "42/1129"
+        },
+        {
+          "local_version": 48,
+          "new_origin_records": 79,
+          "total_origin_records": 2421,
+          "maximum_enrolled_hops": 48,
+          "new_over_previous_fraction": "79/2342"
+        },
+        {
+          "local_version": 49,
+          "new_origin_records": 78,
+          "total_origin_records": 2499,
+          "maximum_enrolled_hops": 49,
+          "new_over_previous_fraction": "26/807"
+        },
+        {
+          "local_version": 50,
+          "new_origin_records": 87,
+          "total_origin_records": 2586,
+          "maximum_enrolled_hops": 50,
+          "new_over_previous_fraction": "29/833"
+        },
+        {
+          "local_version": 51,
+          "new_origin_records": 90,
+          "total_origin_records": 2676,
+          "maximum_enrolled_hops": 51,
+          "new_over_previous_fraction": "15/431"
+        },
+        {
+          "local_version": 52,
+          "new_origin_records": 89,
+          "total_origin_records": 2765,
+          "maximum_enrolled_hops": 52,
+          "new_over_previous_fraction": "89/2676"
+        },
+        {
+          "local_version": 53,
+          "new_origin_records": 84,
+          "total_origin_records": 2849,
+          "maximum_enrolled_hops": 53,
+          "new_over_previous_fraction": "12/395"
+        },
+        {
+          "local_version": 54,
+          "new_origin_records": 82,
+          "total_origin_records": 2931,
+          "maximum_enrolled_hops": 54,
+          "new_over_previous_fraction": "82/2849"
+        },
+        {
+          "local_version": 55,
+          "new_origin_records": 81,
+          "total_origin_records": 3012,
+          "maximum_enrolled_hops": 55,
+          "new_over_previous_fraction": "27/977"
+        },
+        {
+          "local_version": 56,
+          "new_origin_records": 83,
+          "total_origin_records": 3095,
+          "maximum_enrolled_hops": 56,
+          "new_over_previous_fraction": "83/3012"
+        },
+        {
+          "local_version": 57,
+          "new_origin_records": 82,
+          "total_origin_records": 3177,
+          "maximum_enrolled_hops": 57,
+          "new_over_previous_fraction": "82/3095"
+        },
+        {
+          "local_version": 58,
+          "new_origin_records": 86,
+          "total_origin_records": 3263,
+          "maximum_enrolled_hops": 58,
+          "new_over_previous_fraction": "86/3177"
+        },
+        {
+          "local_version": 59,
+          "new_origin_records": 81,
+          "total_origin_records": 3344,
+          "maximum_enrolled_hops": 59,
+          "new_over_previous_fraction": "81/3263"
+        },
+        {
+          "local_version": 60,
+          "new_origin_records": 87,
+          "total_origin_records": 3431,
+          "maximum_enrolled_hops": 60,
+          "new_over_previous_fraction": "87/3344"
+        },
+        {
+          "local_version": 61,
+          "new_origin_records": 90,
+          "total_origin_records": 3521,
+          "maximum_enrolled_hops": 61,
+          "new_over_previous_fraction": "90/3431"
+        },
+        {
+          "local_version": 62,
+          "new_origin_records": 83,
+          "total_origin_records": 3604,
+          "maximum_enrolled_hops": 62,
+          "new_over_previous_fraction": "83/3521"
+        },
+        {
+          "local_version": 63,
+          "new_origin_records": 81,
+          "total_origin_records": 3685,
+          "maximum_enrolled_hops": 63,
+          "new_over_previous_fraction": "81/3604"
+        },
+        {
+          "local_version": 64,
+          "new_origin_records": 78,
+          "total_origin_records": 3763,
+          "maximum_enrolled_hops": 64,
+          "new_over_previous_fraction": "78/3685"
+        },
+        {
+          "local_version": 65,
+          "new_origin_records": 72,
+          "total_origin_records": 3835,
+          "maximum_enrolled_hops": 65,
+          "new_over_previous_fraction": "72/3763"
+        },
+        {
+          "local_version": 66,
+          "new_origin_records": 74,
+          "total_origin_records": 3909,
+          "maximum_enrolled_hops": 66,
+          "new_over_previous_fraction": "74/3835"
+        },
+        {
+          "local_version": 67,
+          "new_origin_records": 78,
+          "total_origin_records": 3987,
+          "maximum_enrolled_hops": 67,
+          "new_over_previous_fraction": "26/1303"
+        },
+        {
+          "local_version": 68,
+          "new_origin_records": 71,
+          "total_origin_records": 4058,
+          "maximum_enrolled_hops": 68,
+          "new_over_previous_fraction": "71/3987"
+        },
+        {
+          "local_version": 69,
+          "new_origin_records": 63,
+          "total_origin_records": 4121,
+          "maximum_enrolled_hops": 69,
+          "new_over_previous_fraction": "63/4058"
+        },
+        {
+          "local_version": 70,
+          "new_origin_records": 71,
+          "total_origin_records": 4192,
+          "maximum_enrolled_hops": 70,
+          "new_over_previous_fraction": "71/4121"
+        },
+        {
+          "local_version": 71,
+          "new_origin_records": 66,
+          "total_origin_records": 4258,
+          "maximum_enrolled_hops": 71,
+          "new_over_previous_fraction": "33/2096"
+        },
+        {
+          "local_version": 72,
+          "new_origin_records": 68,
+          "total_origin_records": 4326,
+          "maximum_enrolled_hops": 72,
+          "new_over_previous_fraction": "34/2129"
+        },
+        {
+          "local_version": 73,
+          "new_origin_records": 71,
+          "total_origin_records": 4397,
+          "maximum_enrolled_hops": 73,
+          "new_over_previous_fraction": "71/4326"
+        },
+        {
+          "local_version": 74,
+          "new_origin_records": 65,
+          "total_origin_records": 4462,
+          "maximum_enrolled_hops": 74,
+          "new_over_previous_fraction": "65/4397"
+        },
+        {
+          "local_version": 75,
+          "new_origin_records": 65,
+          "total_origin_records": 4527,
+          "maximum_enrolled_hops": 75,
+          "new_over_previous_fraction": "65/4462"
+        },
+        {
+          "local_version": 76,
+          "new_origin_records": 54,
+          "total_origin_records": 4581,
+          "maximum_enrolled_hops": 76,
+          "new_over_previous_fraction": "6/503"
+        },
+        {
+          "local_version": 77,
+          "new_origin_records": 49,
+          "total_origin_records": 4630,
+          "maximum_enrolled_hops": 77,
+          "new_over_previous_fraction": "49/4581"
+        },
+        {
+          "local_version": 78,
+          "new_origin_records": 42,
+          "total_origin_records": 4672,
+          "maximum_enrolled_hops": 78,
+          "new_over_previous_fraction": "21/2315"
+        },
+        {
+          "local_version": 79,
+          "new_origin_records": 44,
+          "total_origin_records": 4716,
+          "maximum_enrolled_hops": 79,
+          "new_over_previous_fraction": "11/1168"
+        },
+        {
+          "local_version": 80,
+          "new_origin_records": 46,
+          "total_origin_records": 4762,
+          "maximum_enrolled_hops": 80,
+          "new_over_previous_fraction": "23/2358"
+        },
+        {
+          "local_version": 81,
+          "new_origin_records": 46,
+          "total_origin_records": 4808,
+          "maximum_enrolled_hops": 81,
+          "new_over_previous_fraction": "23/2381"
+        },
+        {
+          "local_version": 82,
+          "new_origin_records": 41,
+          "total_origin_records": 4849,
+          "maximum_enrolled_hops": 82,
+          "new_over_previous_fraction": "41/4808"
+        },
+        {
+          "local_version": 83,
+          "new_origin_records": 41,
+          "total_origin_records": 4890,
+          "maximum_enrolled_hops": 83,
+          "new_over_previous_fraction": "41/4849"
+        },
+        {
+          "local_version": 84,
+          "new_origin_records": 35,
+          "total_origin_records": 4925,
+          "maximum_enrolled_hops": 84,
+          "new_over_previous_fraction": "7/978"
+        },
+        {
+          "local_version": 85,
+          "new_origin_records": 28,
+          "total_origin_records": 4953,
+          "maximum_enrolled_hops": 85,
+          "new_over_previous_fraction": "28/4925"
+        },
+        {
+          "local_version": 86,
+          "new_origin_records": 27,
+          "total_origin_records": 4980,
+          "maximum_enrolled_hops": 86,
+          "new_over_previous_fraction": "9/1651"
+        },
+        {
+          "local_version": 87,
+          "new_origin_records": 27,
+          "total_origin_records": 5007,
+          "maximum_enrolled_hops": 87,
+          "new_over_previous_fraction": "9/1660"
+        },
+        {
+          "local_version": 88,
+          "new_origin_records": 19,
+          "total_origin_records": 5026,
+          "maximum_enrolled_hops": 88,
+          "new_over_previous_fraction": "19/5007"
+        },
+        {
+          "local_version": 89,
+          "new_origin_records": 20,
+          "total_origin_records": 5046,
+          "maximum_enrolled_hops": 89,
+          "new_over_previous_fraction": "10/2513"
+        },
+        {
+          "local_version": 90,
+          "new_origin_records": 17,
+          "total_origin_records": 5063,
+          "maximum_enrolled_hops": 90,
+          "new_over_previous_fraction": "17/5046"
+        },
+        {
+          "local_version": 91,
+          "new_origin_records": 17,
+          "total_origin_records": 5080,
+          "maximum_enrolled_hops": 91,
+          "new_over_previous_fraction": "17/5063"
+        },
+        {
+          "local_version": 92,
+          "new_origin_records": 13,
+          "total_origin_records": 5093,
+          "maximum_enrolled_hops": 92,
+          "new_over_previous_fraction": "13/5080"
+        },
+        {
+          "local_version": 93,
+          "new_origin_records": 11,
+          "total_origin_records": 5104,
+          "maximum_enrolled_hops": 93,
+          "new_over_previous_fraction": "1/463"
+        },
+        {
+          "local_version": 94,
+          "new_origin_records": 5,
+          "total_origin_records": 5109,
+          "maximum_enrolled_hops": 94,
+          "new_over_previous_fraction": "5/5104"
+        },
+        {
+          "local_version": 95,
+          "new_origin_records": 4,
+          "total_origin_records": 5113,
+          "maximum_enrolled_hops": 95,
+          "new_over_previous_fraction": "4/5109"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "scope": "Booked Level 1 mark periods, not proper time or optical frequencies. The naive receiver-only fit treats finite periods as instantaneous at window starts; the finite-null-distance bands use the exact finite mark relation.",
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "clocked_train_sha256": "789d88e5692d298facfafa81ed2185e067d258c8c8c0c2d3646b4ad42ebc52da",
+  "clock_quantum_in_exposure_units": "1/100",
+  "arms": {
+    "stationary": {
+      "near_only_gaps_outward_clock_quanta": [
+        [
+          0,
+          0
+        ],
+        [
+          319,
+          322
+        ],
+        [
+          638,
+          642
+        ],
+        [
+          957,
+          963
+        ]
+      ],
+      "near_only_fit": {
+        "status": "unresolved_first_three_increments",
+        "first_three_constant_reception_possible": true
+      },
+      "near_only_held": "unresolved_first_three_increments",
+      "all_four_source_can_share_constant_period": true,
+      "all_four_held_remote_can_share_constant_period": true,
+      "held_remote_fit": {
+        "status": "unresolved_first_three_increments",
+        "first_three_constant_reception_possible": true
+      },
+      "independent_source_fit": {
+        "status": "unresolved_first_three_increments",
+        "first_three_constant_reception_possible": true,
+        "flat_comoving_same_carrier_possible": true
+      }
+    },
+    "source_chirp": {
+      "near_only_gaps_outward_clock_quanta": [
+        [
+          0,
+          0
+        ],
+        [
+          318,
+          321
+        ],
+        [
+          638,
+          642
+        ],
+        [
+          957,
+          963
+        ]
+      ],
+      "near_only_fit": {
+        "status": "bounded",
+        "gain_per_clock_quantum": [
+          "1001673/1000000",
+          "200539/200000"
+        ],
+        "held_inverse_frequency": [
+          "2021097/1000000",
+          "1214927/500000"
+        ],
+        "first_three_constant_reception_possible": false
+      },
+      "near_only_held": "compatible_not_proved",
+      "all_four_source_can_share_constant_period": false,
+      "all_four_held_remote_can_share_constant_period": false,
+      "held_remote_fit": {
+        "status": "bounded",
+        "gain_per_clock_quantum": [
+          "1001699/1000000",
+          "1002719/1000000"
+        ],
+        "held_inverse_frequency": [
+          "253933/125000",
+          "2444773/1000000"
+        ],
+        "first_three_constant_reception_possible": false
+      },
+      "unconstrained_source_period_inferred_from_near_only": [
+        "479909/1000000",
+        "42443/62500"
+      ],
+      "exact_finite_period_null_distance_over_naive_gain_band": [
+        [
+          "-23097/1000000",
+          "11963/250000"
+        ],
+        [
+          "-10701/1000000",
+          "10899/1000000"
+        ],
+        [
+          "-4337/1000000",
+          "4393/1000000"
+        ],
+        [
+          "-757/500000",
+          "61/40000"
+        ]
+      ],
+      "exact_finite_period_positive_common_distance_first_three_possible": true
+    },
+    "receiver_duty": {
+      "near_only_gaps_outward_clock_quanta": [
+        [
+          0,
+          0
+        ],
+        [
+          319,
+          321
+        ],
+        [
+          638,
+          642
+        ],
+        [
+          957,
+          963
+        ]
+      ],
+      "near_only_fit": {
+        "status": "bounded",
+        "gain_per_clock_quantum": [
+          "200337/200000",
+          "1002683/1000000"
+        ],
+        "held_inverse_frequency": [
+          "506713/250000",
+          "1214243/500000"
+        ],
+        "first_three_constant_reception_possible": false
+      },
+      "near_only_held": "compatible_not_proved",
+      "all_four_source_can_share_constant_period": true,
+      "all_four_held_remote_can_share_constant_period": true,
+      "held_remote_fit": {
+        "status": "unresolved_first_three_increments",
+        "first_three_constant_reception_possible": true
+      },
+      "independent_source_fit": {
+        "status": "excluded_calibrated_source_or_clock",
+        "first_three_constant_reception_possible": false,
+        "flat_comoving_same_carrier_possible": false
+      },
+      "unconstrained_source_period_inferred_from_near_only": [
+        "96247/200000",
+        "676257/1000000"
+      ],
+      "exact_finite_period_null_distance_over_naive_gain_band": [
+        [
+          "-34657/1000000",
+          "23631/1000000"
+        ],
+        [
+          "41097/500000",
+          "74697/500000"
+        ],
+        [
+          "106313/1000000",
+          "48993/200000"
+        ],
+        [
+          "24151/250000",
+          "19143/62500"
+        ]
+      ],
+      "exact_finite_period_positive_common_distance_first_three_possible": false,
+      "exact_finite_period_all_positive_gain_cut": {
+        "cut_in_gain_per_clock_quantum": "2507/2500",
+        "first_ratio_lower_for_all_gains_at_most_cut": "131889/125000",
+        "held_ratio_upper_for_all_gains_at_least_cut": "891991/1000000",
+        "excludes_all_expanding_gains": true
+      }
+    }
+  }
+}
