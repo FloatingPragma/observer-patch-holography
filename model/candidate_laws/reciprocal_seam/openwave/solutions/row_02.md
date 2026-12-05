@@ -1,0 +1,143 @@
+# Row 02 · Electron rest energy
+
+**Well-posed on observer records.** Official requirement ([OW-02](../../../../evaluation/openwave_criteria.json)):
+"Select a localized state dynamically. With its energy anchored at 511 keV, predict and independently measure another
+physical quantity fixed by that anchor." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
+[row 02](../row_02/README.md).
+
+## The observation
+
+Physicists read the electron's rest energy through inertia and through radiation that leaves. A Penning trap
+compares the cyclotron frequency eB/m of one electron with that of an ion in the same field and gives the mass in
+atomic units. A germanium detector beside a positron source records a photopeak at 511 keV from annihilation. A
+photon scattered by an electron changes wavelength by h/(mc)(1 − cos θ). Once one of these is anchored, the others
+follow: the Compton shift, the cyclotron frequency in a known field, the 1,022 keV pair threshold. That one number
+fixes several readings makes them assume a localized thing that owns an energy.
+
+The same observation in an OPH universe, radius-3,000 core of the release (manifest SHA-256
+`4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`):
+
+- **Preparer.** The native strict repair at Level 202 source 1597149965 with partner 1597149967: a double and a
+  vacancy become a weak upper and a weak lower stock. The partner's upper reading heralds the charged lower stock at
+  the source without spending the source's own detector.
+- **Readers.** The source owner and its enrolled neighbours read load, signed seam flux and their own clock hand at
+  every later contact. For the energy: a weighing observer with a work meter and a vacant reference. For the second
+  quantity: an observer A with an impulse source, ranging observers B and C, and D and E timing a front for c.
+- **Compared records.** (i) The −1 charge reading and zero current at the same address through later contacts;
+  (ii) an energy reading of the same tagged excitation against a named reference, to which the anchor is applied;
+  (iii) a second reading predicted from the anchor before it is taken: a kinetic increment at a second momentum, or
+  the tremble frequency of [row 03](row_03.md).
+
+## The chain
+
+1. **proved.** Consensus normal form, `thm:confluence`
+   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)): one completed
+   public history per observer, so the contact records of the source are shared records.
+2. **proved.** Quiet-history persistence, [`WeakRelease.lean`](../row_04/WeakRelease.lean#L17), `quiet_with_reference`
+   and `quiet_history` (`sec:particle-stability`, [flagship line 1763](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1763);
+   join "Quiet-history persistence", [line 2970](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2970)).
+   Consumes a load-one stock and ordinary contacts. Gives: the stock never fires the strict guard and every later
+   contact restores it with its reference. The Lean module of
+   [the exact test of the free-body premise](../premises/free_body/README.md) proves `services_keep_single`: any finite
+   list of guarded services, in any order, keeps a load-one label at its site.
+3. **measured.** Selection. Two independent readers agree on 577,724 strict births in the core, 288,965 with the
+   charged single at the formerly vacant end and 546,053 later ordinary contacts with agreed zero current
+   ([electric localization, line 30](../row_02/electric_localization/README.md)). On the complete Level 1 and Level 2
+   spheres no native instance moves a settled single (0 of 186 and 0 of 789), and the release records 149 and 599
+   services with a settled single present, all quiet ([the exact test of this premise](../premises/free_body/README.md)).
+4. **proved.** What a weighing reads (`sec:mass`,
+   [flagship lines 1898 to 1916](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1898)).
+   [`MassShellKinematics.lean`](../../../../../Lean/Geometry/MassShellKinematics.lean#L99)
+   `fourMomentum_time_eq_mass_iff_spatial_zero` (rest condition);
+   [`RecordMass.lean`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L34)
+   `mass_shell_increment` (on one shell, e0 = (c²p² − de²)/(2de)). Gives two readings of rest energy: excess energy
+   above a measured empty reference, or the invariant from energy and momentum.
+5. **proved.** Native mass identifiability,
+   [`NativeMassIdentifiability.lean`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L11):
+   `outcome_phase_invisible`, `history_phase_invisible`, `work_difference_invariant`,
+   `two_copy_anchor_preserves_additivity` (join "Native mass identifiability",
+   [flagship line 2976](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2976)). Consumes writes
+   that conserve total load. Gives: a common energy per unit of load changes no native record. Measured: all 904,320
+   held-reference probabilities and 339,120 weak-sign correlations agree within 10⁻¹². Every operation in the census
+   of [the exact test of the free-body premise](../premises/free_body/README.md) keeps the colour and weak totals on
+   Levels 1 and 2.
+6. **measured, on supplied apparatus.** On an added exchange apparatus two independently formed Level 202 charges read
+   1.9993 times one (99% interval 1.952 to 2.046), so the weighed quantity adds. The apparatus weighs a compact mode of
+   the cell; a native gateway launch has zero projection on it, and an inward swap and projector select it with
+   probability 1/6 per converted end ([flagship lines 1918 to 1933](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1918)).
+   This object is not the one selected in link 3.
+7. **open (first open link).** A reading on the selected excitation that a common energy per unit of load would
+   change: a recoil at two momenta on one shell (`mass_shell_increment`, with `shell_selects_offset` in the Lean module
+   of [the exact test](../premises/free_body/README.md): the shell holds for one offset only), or a preparation cost
+   from a vacuum reference whose supplier is calibrated independently. Its precondition is a translation branch of the
+   same excitation. [`RecoilReadout.lean`](../row_02/RecoilReadout.lean#L14) `impulse_alone`: a momentum reading alone
+   leaves every rest energy open.
+8. **open.** The second quantity: the kinetic increment at a held momentum p2 predicted from the rest energy at p1 and
+   the anchor, or the inertia of two separated copies on a joint meter that can resolve an interaction.
+9. **declared.** The 511 keV anchor, the row's one permitted calibration. Register PR-15 (Open) attaches native energy
+   to laboratory units.
+10. **standard.** On one shell, E(p) = (m²c⁴ + p²c²)^½ fixes the kinetic energy at every momentum, the Compton shift
+    h/(mc) and the cyclotron frequency eB/m from one value of mc² (any text on special relativity; Jackson, Classical
+    Electrodynamics, chapter 12).
+
+## The premises
+
+- **Selection by quiet persistence** (links 2, 3). Proved, and measured on the release and on Levels 1 and 2.
+- **PR-156** (Open, [register](../../../../../docs/registers/OBSERVABLES.json)): "A free body is one positive mass
+  parameter times a future timelike frame, and that parameter is both its rest energy and its inertia." This decides
+  the row. [The exact test of this premise](../premises/free_body/README.md) stops one mechanism: native free
+  translation of a settled single on the complete Level 1 and Level 2 spheres of seed 2026120113 (0 of 186, 0 of 789;
+  a transporting changed law moves 62 of 62 and 263 of 263 singles). Every translation of a single between owners on
+  this law is booked or declared. An untested native candidate exists: before settlement a one-load difference
+  travels through ordinary contacts (136 and 543 signed launches on Levels 1 and 2,
+  [row 30, lines 92 to 109](../row_30/README.md)).
+- **PR-157** (Partial): the plane-wave phase p·x − Et along the translation.
+- **c and ranges** for the recoil: rows 21 and 29 (PR-164 Open; PR-175 and PR-176 Partial).
+- **Writes conserve total load** (link 5). Confirmed on every operation in the census; on the further booked and
+  declared operations of the record (the Level 13 circuit, joined-seam dwells, weighing instruments) not yet shown.
+- **Commissioned weighings** assign an energy to one charged stock ([weighings](../../particles/WEIGHING.md)); their
+  values come from the declared generator and depend on the support.
+- The register row `ow-02-electron-rest-energy` (Partial) lists no premises.
+
+## The experiment
+
+**Step 1, one body or a relay (precondition of link 7).** Preparation: the complete Level 1 sphere (manifest SHA-256
+`af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`), one extra load at each of the 136 launch stations
+of the row 30 record, carried by a code stock maximally entangled with a conjugate reference in a private register of
+the launch owner. Native replay to completion. Observers: the launch owner keeps the reference; the owner where the
+difference ends reads its load; at reunion the two compare the arriving stock and the reference against the matched
+entangled projector. Prediction: acceptance 1 if the same stock arrived, 1/25 for an independent replacement
+([joined seam, line 29](../../../../experiments/joined_seam/README.md)). Controls that can fail: a planted relay gives
+1/25; a full swap gives 1. Premise discharged: the translation branch that `mass_shell_increment` consumes, on a native
+process. Size: 136 launches, one stock each, exact, seconds, in the
+[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider). Serves rows 02, 03, 21 and 30.
+
+**Step 2, recoil on the branch (links 7 and 8).** On a branch that reads 1: observer A delivers impulses p1 and p2
+by absorbed field signals whose momenta B and C fix from measured wavelengths; A reads the kinetic increments K(p1),
+K(p2) as beats against the resting alternative of the same stock; D and E time a front for c. Infer the rest energy
+at p1, apply the anchor, predict K(p3) and hold it out. Controls: reversed impulse (drift), parked excitation (zero
+increment), a changed exchange rate (must move the dispersion). If Step 1 reads 1/25 the native route closes on that
+construction, and the routes left are the freely moving object that observers track across records (row 21) and a
+vacuum reference with an independently calibrated supplier.
+
+## The challenge
+
+A reading of the row takes "localized state" as a lump at a place. Read it as: the same owners keep reading the charge
+at the same address through later contacts. A reading of the row takes "its energy" as a property the lump owns. Read
+it as: a work or recoil reading against a named reference. No laboratory weighs a lone electron against empty
+space: Penning traps read inertia, and annihilation reads energy that leaves into a final state with no electrons. On
+this law a common energy per unit of load is invisible to every native record, like the chemical potential of a
+conserved number, so the anchor has to sit on a reading that such a shift would change: recoil on a mass shell.
+
+## Answer to OpenWave
+
+The row asks for a state that the dynamics selects, anchored at 511 keV, and a second quantity fixed by that anchor.
+In the Reciprocal Seam universe a native strict repair forms a charged weak stock, and every later ordinary contact
+keeps its charge reading at the same address: 577,724 births in the Level 202 core, with 546,053 later contacts
+reading zero current. Proved: later contacts restore the stock, and because every write conserves total load, a common
+energy per unit of load changes no native record. Measured: weighing on added apparatus adds, two charges reading
+1.9993 times one, on a compact mode that native births do not reach. Not yet shown: a recoil at two momenta on a
+translation branch of the selected excitation, which fixes the rest energy on a mass shell and lets the anchor predict
+a held kinetic reading.

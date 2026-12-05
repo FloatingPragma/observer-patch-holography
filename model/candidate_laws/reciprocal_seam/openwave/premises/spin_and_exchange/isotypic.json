@@ -1,0 +1,205 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "release_data_read": false,
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+ },
+ "weak levels x port address": {
+  "2'": {
+   "dimension": 4,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "4'": {
+   "dimension": 8,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "6": {
+   "dimension": 12,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  }
+ },
+ "weak levels x signed seams": {
+  "2": {
+   "dimension": 4,
+   "charge_minus_e_probability_min": 0.5,
+   "charge_minus_e_probability_max": 0.5,
+   "mean": 0.5
+  },
+  "2'": {
+   "dimension": 4,
+   "charge_minus_e_probability_min": 0.333333333333,
+   "charge_minus_e_probability_max": 0.666666666667,
+   "mean": 0.5
+  },
+  "4'": {
+   "dimension": 16,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "6": {
+   "dimension": 36,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  }
+ },
+ "weak levels x oriented faces": {
+  "2": {
+   "dimension": 4,
+   "charge_minus_e_probability_min": 0.5,
+   "charge_minus_e_probability_max": 0.5,
+   "mean": 0.5
+  },
+  "2'": {
+   "dimension": 4,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "4'": {
+   "dimension": 8,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "6": {
+   "dimension": 24,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  }
+ },
+ "weak levels x directed collars": {
+  "2": {
+   "dimension": 8,
+   "charge_minus_e_probability_min": 0.5,
+   "charge_minus_e_probability_max": 0.5,
+   "mean": 0.5
+  },
+  "2'": {
+   "dimension": 8,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "4'": {
+   "dimension": 32,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  },
+  "6": {
+   "dimension": 72,
+   "charge_minus_e_probability_min": 0.0,
+   "charge_minus_e_probability_max": 1.0,
+   "mean": 0.5
+  }
+ },
+ "radial band, registered weak lift and conjugate frame w_p (Q_p of H_p)": {
+  "lower along the port frame": {
+   "components": {
+    "2'": {
+     "dimension": 2,
+     "charge_minus_e_probability_min": 0.333333333333,
+     "charge_minus_e_probability_max": 0.666666666667
+    },
+    "4'": {
+     "dimension": 4,
+     "charge_minus_e_probability_min": 0.4,
+     "charge_minus_e_probability_max": 0.6
+    },
+    "6": {
+     "dimension": 6,
+     "charge_minus_e_probability_min": 0.215659551267,
+     "charge_minus_e_probability_max": 0.784340448733
+    }
+   },
+   "registered_charge_minus_e_probability_on_single_rays_min_max": [
+    0.074674595824,
+    0.925325404176
+   ]
+  },
+  "upper along the port frame": {
+   "components": {
+    "2'": {
+     "dimension": 2,
+     "charge_minus_e_probability_min": 0.333333333333,
+     "charge_minus_e_probability_max": 0.666666666667
+    },
+    "4'": {
+     "dimension": 4,
+     "charge_minus_e_probability_min": 0.4,
+     "charge_minus_e_probability_max": 0.6
+    },
+    "6": {
+     "dimension": 6,
+     "charge_minus_e_probability_min": 0.215659551267,
+     "charge_minus_e_probability_max": 0.784340448733
+    }
+   },
+   "registered_charge_minus_e_probability_on_single_rays_min_max": [
+    0.074674595824,
+    0.925325404176
+   ]
+  }
+ },
+ "radial band, planted type-2 lift and geometric frame v_p": {
+  "lower along the port frame": {
+   "components": {
+    "2": {
+     "dimension": 2,
+     "charge_minus_e_probability_min": 0.333333333333,
+     "charge_minus_e_probability_max": 0.666666666667
+    },
+    "4'": {
+     "dimension": 4,
+     "charge_minus_e_probability_min": 0.4,
+     "charge_minus_e_probability_max": 0.6
+    },
+    "6": {
+     "dimension": 6,
+     "charge_minus_e_probability_min": 0.215659551267,
+     "charge_minus_e_probability_max": 0.784340448733
+    }
+   },
+   "registered_charge_minus_e_probability_on_single_rays_min_max": [
+    0.074674595824,
+    0.925325404176
+   ]
+  },
+  "upper along the port frame": {
+   "components": {
+    "2": {
+     "dimension": 2,
+     "charge_minus_e_probability_min": 0.333333333333,
+     "charge_minus_e_probability_max": 0.666666666667
+    },
+    "4'": {
+     "dimension": 4,
+     "charge_minus_e_probability_min": 0.4,
+     "charge_minus_e_probability_max": 0.6
+    },
+    "6": {
+     "dimension": 6,
+     "charge_minus_e_probability_min": 0.215659551267,
+     "charge_minus_e_probability_max": 0.784340448733
+    }
+   },
+   "registered_charge_minus_e_probability_on_single_rays_min_max": [
+    0.074674595824,
+    0.925325404176
+   ]
+  }
+ }
+}

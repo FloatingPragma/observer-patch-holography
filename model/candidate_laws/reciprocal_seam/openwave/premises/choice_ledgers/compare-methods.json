@@ -1,0 +1,184 @@
+{
+ "schema": "reciprocal-seam.choice-ledgers.compare-methods.v1",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "input_sha256": {
+  "gain-sweep-ldc.json": "420ff28cddec02daa600a3e42236bf2816f68db18d8eb685c0ddeb10d6b1fdc3",
+  "gain-sweep-rer.json": "7791d64c61a60c0f43f37792424bd4f64d8aae6e1f02e1017416859a79955425"
+ },
+ "preparation": "neutral spectators (vacancy for home load 0, weak upper otherwise); three colour stocks on the farthest owners outside every cut; field calibrated DE = rho on a spanning tree rooted at the double end",
+ "identical_branch_readings": 48,
+ "registered_gain_one_copies_checked": 12,
+ "per_gain": {
+  "1": [
+   {
+    "birth": [
+     1,
+     3
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    }
+   },
+   {
+    "birth": [
+     10,
+     11
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    }
+   },
+   {
+    "birth": [
+     25,
+     66
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    }
+   }
+  ],
+  "1/2": [
+   {
+    "birth": [
+     1,
+     3
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(-1/2, -1/2)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(-1/2, -1/2)": "1/2"
+    }
+   },
+   {
+    "birth": [
+     10,
+     11
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(-1/2, -1/2)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(-1/2, -1/2)": "1/2"
+    }
+   },
+   {
+    "birth": [
+     25,
+     66
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(-1/2, -1/2)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(-1/2, -1/2)": "1/2"
+    }
+   }
+  ],
+  "0": [
+   {
+    "birth": [
+     1,
+     3
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1"
+    }
+   },
+   {
+    "birth": [
+     10,
+     11
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1"
+    }
+   },
+   {
+    "birth": [
+     25,
+     66
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1"
+    }
+   }
+  ],
+  "2": [
+   {
+    "birth": [
+     1,
+     3
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(1, -2)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(1, -2)": "1/2"
+    }
+   },
+   {
+    "birth": [
+     10,
+     11
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(1, -2)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(1, -2)": "1/2"
+    }
+   },
+   {
+    "birth": [
+     25,
+     66
+    ],
+    "endpoint_cuts_double_vacancy": {
+     "(-1, 0)": "1/2",
+     "(1, -2)": "1/2"
+    },
+    "receivers_near_far": {
+     "(-1, 0)": "1/2",
+     "(1, -2)": "1/2"
+    }
+   }
+  ]
+ }
+}

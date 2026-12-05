@@ -1,0 +1,185 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/candidate_laws/reciprocal_seam/engine.py": "0a5260a233d5cb3c51f1222e86a90c7b8315df61617082bad0d536b1cf6c147f",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py": "ebc0ff321c6a17bc261bc90d8bb50cc25894a71b71db691969a4a4950c170fa3",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/free_meter.py": "89400f97eabdad4ac2fce10636826f31da07c21488400b9026b19b44b7ea603e"
+ },
+ "i_registered_joint_meter": {
+  "result": "same outcome law at every incoming flux",
+  "panels": {
+   "6,0": {
+    "incoming_fluxes_thirds": [0, 3, -3, 17, -1, 6000],
+    "opposite_X_joint": "1",
+    "opposite_X_material_only": "1/2"
+   },
+   "0,6": {
+    "incoming_fluxes_thirds": [0, 3, -3, 17, -1, 6000],
+    "opposite_X_joint": "1",
+    "opposite_X_material_only": "1/2"
+   }
+  },
+  "x_analyzer_of_E2_equals_registered_effects": true
+ },
+ "ii_running_sum_potential": {
+  "definition": "A_n(seam) = -h * sum of that seam's signed readings taken just before each face step",
+  "face_values_compared": 580,
+  "terms": 4,
+  "result": "circulation of A equals the registered face value on every face, every term, after every step"
+ },
+ "iii_E1_one_single_carried_twice_around_one_face": {
+  "no face step between the two transports": {
+   "P_both_readers_equal": "3/4",
+   "P_each_reader_bright": ["1/2", "1/2"]
+  },
+  "one face step between": {
+   "P_both_readers_equal": "1/2",
+   "P_each_reader_bright": ["1/2", "1/2"]
+  },
+  "one face step and its inverse between": {
+   "P_both_readers_equal": "3/4",
+   "P_each_reader_bright": ["1/2", "1/2"]
+  },
+  "three face steps between": {
+   "P_both_readers_equal": "1/2",
+   "P_each_reader_bright": ["1/2", "1/2"]
+  }
+ },
+ "iv_E3_seam_phase_prepared_by_S": {
+  "theta": "pi/3",
+  "readings_matter_only": {
+   "forward, no face step": {
+    "bright": "5/8",
+    "quadrature": "sqrt(3)/8 + 1/2",
+    "quadrature_float": 0.7165063509461097
+   },
+   "forward, one face step before the transport": {
+    "bright": "1/2",
+    "quadrature": "1/2",
+    "quadrature_float": 0.5
+   },
+   "blank, no face step": {
+    "bright": "1/2",
+    "quadrature": "1/2",
+    "quadrature_float": 0.5
+   },
+   "blank, one face step before the transport": {
+    "bright": "1/2",
+    "quadrature": "1/2",
+    "quadrature_float": 0.5
+   },
+   "reverse, no face step": {
+    "bright": "5/8",
+    "quadrature": "1/2 - sqrt(3)/8",
+    "quadrature_float": 0.28349364905389035
+   },
+   "reverse, one face step before the transport": {
+    "bright": "1/2",
+    "quadrature": "1/2",
+    "quadrature_float": 0.5
+   }
+  }
+ },
+ "v_E2_two_pairs_on_one_seam": {
+  "cell seam (0, 1), spare double at 10, spare vacancy at 8": {
+   "seam value 0, 0 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 0, 1 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "1/2"
+   },
+   "seam value 0, 2 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "1/2"
+   },
+   "seam value 3, 0 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 3, 1 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "1/2"
+   },
+   "seam value 3, 2 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "1/2"
+   },
+   "seam value -3, 0 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value -3, 1 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "1/2"
+   },
+   "seam value -3, 2 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "1/2"
+   }
+  },
+  "Level 1 registered strict seam (1, 3), face-free, spare double at 18, vacancy of owner 0": {
+   "seam value 0, 0 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 0, 1 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 0, 2 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 3, 0 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 3, 1 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value 3, 2 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value -3, 0 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value -3, 1 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   },
+   "seam value -3, 2 face steps between": {
+    "P_pair_1_opposite": "1/2",
+    "P_pair_2_opposite": "1/2",
+    "P_the_two_bits_agree": "3/4"
+   }
+  }
+ }
+}

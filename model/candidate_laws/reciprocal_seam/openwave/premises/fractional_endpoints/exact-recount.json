@@ -1,0 +1,452 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "sharp_read_colour_probability": "3/5",
+ "levels": {
+  "2": {
+   "inputs": {
+    "run_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "rows_u8_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+    "neighbors_u32_sha256": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a",
+    "reverse_u8_sha256": "0e318079ddcc03b7ab86ed8984f6ed713c98a806fdf9d8253e4a66e4b835dc18",
+    "electric_i8_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+   },
+   "rebuilt_shot0_equals_archive": true,
+   "rebuilt_shot1_sha256": "66b631676cd2db8e7d21ec9f47c0338ff036607773665436ae5cd8ea5591ccb0",
+   "owners": 320,
+   "enrolled_seams": 411,
+   "strict_births": 20,
+   "component_owners_and_totals": [
+    [
+     317,
+     -182
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "load_one_homes": 223,
+   "colour_read_outcomes": 125,
+   "owners_whose_charge_changed_mod3": 0,
+   "opening_rules": {
+    "R1_declared_smallest_owner": {
+     "cuts": 469,
+     "cuts_with_nonzero_class": 285,
+     "class_all": {
+      "0": 184,
+      "1": 129,
+      "2": 156
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 109,
+      "1": 68,
+      "2": 86
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 75,
+      "1": 61,
+      "2": 70
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 20
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 195,
+      "1": 124,
+      "2": 1
+     },
+     "exact_field_reading_minus_gauss_mismatches": 0
+    },
+    "R1_largest_owner": {
+     "cuts": 469,
+     "cuts_with_nonzero_class": 297,
+     "class_all": {
+      "0": 172,
+      "1": 143,
+      "2": 154
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 105,
+      "1": 76,
+      "2": 80
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 67,
+      "1": 67,
+      "2": 74
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 20
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 193,
+      "1": 125,
+      "2": 2
+     }
+    },
+    "R1_random_owner": {
+     "cuts": 469,
+     "cuts_with_nonzero_class": 291,
+     "class_all": {
+      "0": 178,
+      "1": 139,
+      "2": 152
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 110,
+      "1": 75,
+      "2": 83
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 68,
+      "1": 64,
+      "2": 69
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 20
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 195,
+      "1": 124,
+      "2": 1
+     }
+    },
+    "R1_farthest_from_births": {
+     "cuts": 469,
+     "cuts_with_nonzero_class": 276,
+     "class_all": {
+      "0": 193,
+      "1": 121,
+      "2": 155
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 143,
+      "1": 93,
+      "2": 119
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 50,
+      "1": 28,
+      "2": 36
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 20
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 197,
+      "1": 123
+     }
+    },
+    "R0_registered_archive_reference": {
+     "cuts": 469,
+     "cuts_with_nonzero_class": 0,
+     "class_all": {
+      "0": 469
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 469
+     },
+     "class_enclosing_compensating_charge": {},
+     "class_changed": 0,
+     "centre_class": {
+      "0": 20
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 320
+     }
+    },
+    "R1_held_reference_conjugate": {
+     "cuts": 469,
+     "cuts_with_nonzero_class": 0,
+     "class_all": {
+      "0": 469
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 263
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 206
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 20
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 320
+     }
+    }
+   },
+   "shots_0_63": {
+    "cuts": 30016,
+    "class_changed": 0,
+    "giant_component_class_counts": {
+     "0": 25,
+     "1": 20,
+     "2": 19
+    },
+    "whole_sphere_class_counts": {
+     "0": 20,
+     "1": 24,
+     "2": 20
+    },
+    "colour_read_outcomes_min_max": [
+     117,
+     148
+    ]
+   },
+   "control_booked_colour_exchange": {
+    "seam": [
+     64,
+     67
+    ],
+    "charges_before_thirds": [
+     1,
+     0
+    ],
+    "cuts": 469,
+    "cuts_whose_class_changed": 19
+   }
+  },
+  "3": {
+   "inputs": {
+    "run_manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "rows_u8_sha256": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01",
+    "neighbors_u32_sha256": "f5dc4e3286f8537b4b0b2b5dfb6c5b8cdb7659e88c8e12ad1ecb85daf98feeb7",
+    "reverse_u8_sha256": "9ffc0ec6bcde24ac6a88f9bc56522c39e5272c38782182ef1ae0f59313110f44",
+    "electric_i8_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb"
+   },
+   "rebuilt_shot0_equals_archive": true,
+   "owners": 1280,
+   "enrolled_seams": 1671,
+   "strict_births": 61,
+   "component_owners_and_totals": [
+    [
+     1278,
+     -637
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "load_one_homes": 919,
+   "colour_read_outcomes": 535,
+   "owners_whose_charge_changed_mod3": 0,
+   "opening_rules": {
+    "R1_declared_smallest_owner": {
+     "cuts": 2760,
+     "cuts_with_nonzero_class": 1783,
+     "class_all": {
+      "0": 977,
+      "1": 876,
+      "2": 907
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 516,
+      "1": 492,
+      "2": 438
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 461,
+      "1": 384,
+      "2": 469
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 60,
+      "1": 1
+     },
+     "centre_holding_compensating_charge": 1,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 744,
+      "1": 534
+     },
+     "exact_field_reading_minus_gauss_mismatches": 0
+    },
+    "R1_largest_owner": {
+     "cuts": 2760,
+     "cuts_with_nonzero_class": 1784,
+     "class_all": {
+      "0": 976,
+      "1": 887,
+      "2": 897
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 527,
+      "1": 514,
+      "2": 450
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 449,
+      "1": 373,
+      "2": 447
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 61
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 745,
+      "1": 532,
+      "2": 1
+     }
+    },
+    "R1_random_owner": {
+     "cuts": 2760,
+     "cuts_with_nonzero_class": 1795,
+     "class_all": {
+      "0": 965,
+      "1": 904,
+      "2": 891
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 519,
+      "1": 523,
+      "2": 453
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 446,
+      "1": 381,
+      "2": 438
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 61
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 745,
+      "1": 532,
+      "2": 1
+     }
+    },
+    "R1_farthest_from_births": {
+     "cuts": 2760,
+     "cuts_with_nonzero_class": 1802,
+     "class_all": {
+      "0": 958,
+      "1": 893,
+      "2": 909
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 548,
+      "1": 541,
+      "2": 489
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 410,
+      "1": 352,
+      "2": 420
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 61
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 744,
+      "1": 534
+     }
+    },
+    "R0_registered_archive_reference": {
+     "cuts": 2760,
+     "cuts_with_nonzero_class": 0,
+     "class_all": {
+      "0": 2760
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 2760
+     },
+     "class_enclosing_compensating_charge": {},
+     "class_changed": 0,
+     "centre_class": {
+      "0": 61
+     },
+     "centre_holding_compensating_charge": 0,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 1278
+     }
+    },
+    "R1_held_reference_conjugate": {
+     "cuts": 2760,
+     "cuts_with_nonzero_class": 0,
+     "class_all": {
+      "0": 2760
+     },
+     "class_not_enclosing_compensating_charge": {
+      "0": 1446
+     },
+     "class_enclosing_compensating_charge": {
+      "0": 1314
+     },
+     "class_changed": 0,
+     "centre_class": {
+      "0": 61
+     },
+     "centre_holding_compensating_charge": 1,
+     "native_fractional_endpoints": 0,
+     "one_owner_class": {
+      "0": 1278
+     }
+    }
+   },
+   "shots_0_63": {
+    "cuts": 176640,
+    "class_changed": 0,
+    "giant_component_class_counts": {
+     "0": 22,
+     "1": 21,
+     "2": 21
+    },
+    "whole_sphere_class_counts": {
+     "0": 19,
+     "1": 22,
+     "2": 23
+    },
+    "colour_read_outcomes_min_max": [
+     523,
+     576
+    ]
+   },
+   "control_booked_colour_exchange": {
+    "seam": [
+     0,
+     64
+    ],
+    "charges_before_thirds": [
+     0,
+     1
+    ],
+    "cuts": 2760,
+    "cuts_whose_class_changed": 37
+   }
+  }
+ }
+}

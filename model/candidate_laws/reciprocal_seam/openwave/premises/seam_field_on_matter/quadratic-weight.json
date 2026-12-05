@@ -1,0 +1,198 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+ },
+ "A_two_opposite_unit_charges_on_the_cell": {
+  "half_sum_of_squared_seam_values_by_graph_distance": {
+   "1": "11/60",
+   "2": "7/30",
+   "3": "1/4"
+  },
+  "effective_resistance_by_graph_distance": {
+   "1": "11/30",
+   "2": "7/15",
+   "3": "1/2"
+  },
+  "the_coulomb_word_is_stationary_under_the_registered_face_step": true
+ },
+ "B_mobile_single_and_reference_charge": {
+  "hop": [1, 7],
+  "mobile_charge_thirds": -3,
+  "identity": "r_n(s) - r_n(t) = n h ([U(x1) - U(x0)] at s - the same at t), all four forms, all pairs of reference positions, n = 1..6",
+  "exact_comparisons": 1944,
+  "opposite reference charge +e": {
+   "reference at port 0": {
+    "graph distance to x0 and to x1": [1, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   },
+   "reference at port 2": {
+    "graph distance to x0 and to x1": [3, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "-3/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "-1/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["-1/20", "-1/10", "-3/20", "-1/5", "-1/4", "-3/10"]
+   },
+   "reference at port 3": {
+    "graph distance to x0 and to x1": [2, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   },
+   "reference at port 4": {
+    "graph distance to x0 and to x1": [2, 3],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "3/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "1/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["1/20", "1/10", "3/20", "1/5", "1/4", "3/10"]
+   },
+   "reference at port 5": {
+    "graph distance to x0 and to x1": [1, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10"]
+   },
+   "reference at port 6": {
+    "graph distance to x0 and to x1": [2, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "-9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "-3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["-3/20", "-3/10", "-9/20", "-3/5", "-3/4", "-9/10"]
+   },
+   "reference at port 8": {
+    "graph distance to x0 and to x1": [1, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   },
+   "reference at port 9": {
+    "graph distance to x0 and to x1": [1, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10"]
+   },
+   "reference at port 10": {
+    "graph distance to x0 and to x1": [2, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "-9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "-3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["-3/20", "-3/10", "-9/20", "-3/5", "-3/4", "-9/10"]
+   },
+   "reference at port 11": {
+    "graph distance to x0 and to x1": [2, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   }
+  },
+  "like reference charge -e": {
+   "reference at port 0": {
+    "graph distance to x0 and to x1": [1, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   },
+   "reference at port 2": {
+    "graph distance to x0 and to x1": [3, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "3/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "1/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["1/20", "1/10", "3/20", "1/5", "1/4", "3/10"]
+   },
+   "reference at port 3": {
+    "graph distance to x0 and to x1": [2, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   },
+   "reference at port 4": {
+    "graph distance to x0 and to x1": [2, 3],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "-3/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "-1/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["-1/20", "-1/10", "-3/20", "-1/5", "-1/4", "-3/10"]
+   },
+   "reference at port 5": {
+    "graph distance to x0 and to x1": [1, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "-9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "-3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["-3/20", "-3/10", "-9/20", "-3/5", "-3/4", "-9/10"]
+   },
+   "reference at port 6": {
+    "graph distance to x0 and to x1": [2, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10"]
+   },
+   "reference at port 8": {
+    "graph distance to x0 and to x1": [1, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "0",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "0",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["0", "0", "0", "0", "0", "0"]
+   },
+   "reference at port 9": {
+    "graph distance to x0 and to x1": [1, 2],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "-9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "-3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["-3/20", "-3/10", "-9/20", "-3/5", "-3/4", "-9/10"]
+   },
+   "reference at port 10": {
+    "graph distance to x0 and to x1": [2, 1],
+    "U(x1) - U(x0) = -(q Q / 2) (R(x1, s) - R(x0, s))": "9/20",
+    "exponent per step and unit g, h (U(x1) - U(x0))": "3/20",
+    "r_n(s) - r_n(first row), action form, n = 1..6": ["3/20", "3/10", "9/20", "3/5", "3/4", "9/10"]
+   }
+  }
+ },
+ "C_face_free_line_opposite_charges": {
+  "mobile single at separation 1, hop to 2": {
+   "half sum of squared seam values at the two separations": ["9/2", "9"],
+   "delayed minus prompt exponent per unit g, electric form": "-3/2",
+   "equals minus h times the energy step": true
+  },
+  "mobile single at separation 2, hop to 3": {
+   "half sum of squared seam values at the two separations": ["9", "27/2"],
+   "delayed minus prompt exponent per unit g, electric form": "-3/2",
+   "equals minus h times the energy step": true
+  },
+  "mobile single at separation 3, hop to 4": {
+   "half sum of squared seam values at the two separations": ["27/2", "18"],
+   "delayed minus prompt exponent per unit g, electric form": "-3/2",
+   "equals minus h times the energy step": true
+  },
+  "mobile single at separation 4, hop to 5": {
+   "half sum of squared seam values at the two separations": ["18", "45/2"],
+   "delayed minus prompt exponent per unit g, electric form": "-3/2",
+   "equals minus h times the energy step": true
+  }
+ },
+ "D_design_D2_cell_under_four_word_phases": {
+  "face value at the start of P": {
+   "1": "-4",
+   "0": "-1",
+   "-1": "2"
+  },
+  "action": {
+   "relative exponent forward, blank, reverse": ["-1951472/177147", "-181474/177147", "529508/59049"],
+   "change per unit setting": "-1769998/177147",
+   "as float": -9.99169051691533,
+   "to two decimals": "-9.99"
+  },
+  "pr66": {
+   "relative exponent forward, blank, reverse": ["-16639783/1594323", "-3853921/1594323", "8931941/1594323"],
+   "change per unit setting": "-4261954/531441",
+   "as float": -8.019618358387856,
+   "to two decimals": "-8.02"
+  },
+  "electric": {
+   "relative exponent forward, blank, reverse": ["-1055882/177147", "130736/177147", "439118/59049"],
+   "change per unit setting": "-1186618/177147",
+   "as float": -6.698493341687977,
+   "to two decimals": "-6.70"
+  },
+  "budget": {
+   "relative exponent forward, blank, reverse": ["1459/2187", "7304/2187", "487/81"],
+   "change per unit setting": "-5845/2187",
+   "as float": -2.6726108824874255,
+   "to two decimals": "-2.67"
+  }
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/candidate_laws/reciprocal_seam/engine.py": "0a5260a233d5cb3c51f1222e86a90c7b8315df61617082bad0d536b1cf6c147f"
+ },
+ "settings": {
+  "forward": 1,
+  "blank": 0,
+  "reverse": -1
+ },
+ "step": "1/3",
+ "cases": {
+  "one cell, face (0, 1, 7)": {
+   "face_value_thirds_at_start": {
+    "forward": "-3",
+    "blank": "0",
+    "reverse": "3"
+   },
+   "D1": {
+    "at_birth_no_transport": {
+     "matter": ["1/2", "1/2"],
+     "birth": ["1", "1/2"],
+     "joint": ["1", "1/2"]
+    },
+    "registers_that_distinguish_the_alternatives": {
+     "seams": 30,
+     "faces": 20
+    },
+    "readings_opposite_X_and_quadrature": {
+     "forward": {
+      "matter": ["1/2", "1/2"],
+      "birth": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "blank": {
+      "matter": ["1/2", "1/2"],
+      "birth": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "reverse": {
+      "matter": ["1/2", "1/2"],
+      "birth": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     }
+    },
+    "added_seam_and_face_readings_equal_for_all_settings": true,
+    "matter_terms_equal_for_all_settings": true,
+    "collar_reversed": {
+     "signed_collar_contrast_on_the_birth_seam": {
+      "as_registered": [2],
+      "reversed": [-2]
+     },
+     "readings_opposite_X_and_quadrature": {
+      "forward": {
+       "matter": ["1/2", "1/2"],
+       "joint": ["1", "1/2"]
+      },
+      "blank": {
+       "matter": ["1/2", "1/2"],
+       "joint": ["1", "1/2"]
+      },
+      "reverse": {
+       "matter": ["1/2", "1/2"],
+       "joint": ["1", "1/2"]
+      }
+     }
+    },
+    "C1_planted_link_phase": {
+     "1/6 turn": {
+      "loop_phase_rad": "1.04719755120",
+      "joint": ["0.750000000000000", "0.933012701892219"],
+      "joint_minus_null": ["-0.250000", "0.433013"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/60 turn": {
+      "loop_phase_rad": "0.104719755120",
+      "joint": ["0.997260947684137", "0.552264231633827"],
+      "joint_minus_null": ["-0.00273905", "0.0522642"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/360 turn": {
+      "loop_phase_rad": "0.0174532925199",
+      "joint": ["0.999923847578196", "0.508726203218642"],
+      "joint_minus_null": ["-7.61524e-5", "0.00872620"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/3600 turn": {
+      "loop_phase_rad": "0.00174532925199",
+      "joint": ["0.999999238456644", "0.500872664182949"],
+      "joint_minus_null": ["-7.61543e-7", "0.000872664"],
+      "matter": ["1/2", "1/2"]
+     },
+     "2^-20 turn": {
+      "loop_phase_rad": "5.99211245268e-6",
+      "joint": ["0.999999999991024", "0.500002996056226"],
+      "joint_minus_null": ["-8.97635e-12", "2.99606e-6"],
+      "matter": ["1/2", "1/2"]
+     }
+    },
+    "C2_planted_gradient_phase": {
+     "matter": ["1/2", "1/2"],
+     "birth": ["1/2", "1/2"],
+     "joint": ["1", "1/2"]
+    },
+    "C4_unread_copy_joint": "1/2"
+   },
+   "D2": {
+    "face_value_thirds_at_start": {
+     "forward": "-4",
+     "blank": "-1",
+     "reverse": "2"
+    },
+    "registers_that_distinguish_the_alternatives": {
+     "seams": 19,
+     "faces": 11
+    },
+    "readings_bright_and_quadrature": {
+     "forward": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "blank": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "reverse": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     }
+    },
+    "C1_planted_link_phase": {
+     "1/6 turn": {
+      "joint": ["0.750000000000000", "0.0669872981077807"],
+      "joint_minus_null": ["-0.250000", "-0.433013"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/360 turn": {
+      "joint": ["0.999923847578196", "0.491273796781358"],
+      "joint_minus_null": ["-7.61524e-5", "-0.00872620"],
+      "matter": ["1/2", "1/2"]
+     },
+     "2^-20 turn": {
+      "joint": ["0.999999999991024", "0.499997003943774"],
+      "joint_minus_null": ["-8.97635e-12", "-2.99606e-6"],
+      "matter": ["1/2", "1/2"]
+     }
+    },
+    "C2_planted_gradient_phase": {
+     "matter": ["1/2", "1/2"],
+     "joint": ["1", "1/2"]
+    },
+    "C4_unread_copy_joint": "1/2"
+   },
+   "D3": {
+    "crossed_seam": [1, 7],
+    "crossed_seam_in_a_face": true,
+    "seam_value_thirds_at_start": {
+     "forward": "5/3",
+     "blank": "0",
+     "reverse": "-5/3"
+    },
+    "registers_that_distinguish_the_alternatives": {
+     "seams": 13,
+     "faces": 6
+    },
+    "readings_bright_and_quadrature": {
+     "forward": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "blank": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "reverse": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     }
+    }
+   }
+  },
+  "Level 1 sphere, route (1, 18, 28, 66, 25)": {
+   "face_value_thirds_at_start": {
+    "forward": "-5",
+    "blank": "0",
+    "reverse": "5"
+   },
+   "D1": {
+    "at_birth_no_transport": {
+     "matter": ["1/2", "1/2"],
+     "birth": ["1", "1/2"],
+     "joint": ["1", "1/2"]
+    },
+    "registers_that_distinguish_the_alternatives": {
+     "seams": 5,
+     "faces": 1
+    },
+    "readings_opposite_X_and_quadrature": {
+     "forward": {
+      "matter": ["1/2", "1/2"],
+      "birth": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "blank": {
+      "matter": ["1/2", "1/2"],
+      "birth": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "reverse": {
+      "matter": ["1/2", "1/2"],
+      "birth": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     }
+    },
+    "added_seam_and_face_readings_equal_for_all_settings": true,
+    "matter_terms_equal_for_all_settings": true,
+    "collar_reversed": {
+     "signed_collar_contrast_on_the_birth_seam": {
+      "as_registered": [2],
+      "reversed": [-2]
+     },
+     "readings_opposite_X_and_quadrature": {
+      "forward": {
+       "matter": ["1/2", "1/2"],
+       "joint": ["1", "1/2"]
+      },
+      "blank": {
+       "matter": ["1/2", "1/2"],
+       "joint": ["1", "1/2"]
+      },
+      "reverse": {
+       "matter": ["1/2", "1/2"],
+       "joint": ["1", "1/2"]
+      }
+     }
+    },
+    "C1_planted_link_phase": {
+     "1/6 turn": {
+      "loop_phase_rad": "1.04719755120",
+      "joint": ["0.750000000000000", "0.0669872981077807"],
+      "joint_minus_null": ["-0.250000", "-0.433013"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/60 turn": {
+      "loop_phase_rad": "0.104719755120",
+      "joint": ["0.997260947684137", "0.447735768366173"],
+      "joint_minus_null": ["-0.00273905", "-0.0522642"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/360 turn": {
+      "loop_phase_rad": "0.0174532925199",
+      "joint": ["0.999923847578196", "0.491273796781358"],
+      "joint_minus_null": ["-7.61524e-5", "-0.00872620"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/3600 turn": {
+      "loop_phase_rad": "0.00174532925199",
+      "joint": ["0.999999238456644", "0.499127335817051"],
+      "joint_minus_null": ["-7.61543e-7", "-0.000872664"],
+      "matter": ["1/2", "1/2"]
+     },
+     "2^-20 turn": {
+      "loop_phase_rad": "5.99211245268e-6",
+      "joint": ["0.999999999991024", "0.499997003943774"],
+      "joint_minus_null": ["-8.97635e-12", "-2.99606e-6"],
+      "matter": ["1/2", "1/2"]
+     }
+    },
+    "C2_planted_gradient_phase": {
+     "matter": ["1/2", "1/2"],
+     "birth": ["1/2", "1/2"],
+     "joint": ["1", "1/2"]
+    },
+    "C4_unread_copy_joint": "1/2"
+   },
+   "D2": {
+    "face_value_thirds_at_start": {
+     "forward": "-4",
+     "blank": "1",
+     "reverse": "6"
+    },
+    "registers_that_distinguish_the_alternatives": {
+     "seams": 5,
+     "faces": 1
+    },
+    "readings_bright_and_quadrature": {
+     "forward": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "blank": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "reverse": {
+      "matter": ["1/2", "1/2"],
+      "joint": ["1", "1/2"]
+     }
+    },
+    "C1_planted_link_phase": {
+     "1/6 turn": {
+      "joint": ["0.750000000000000", "0.933012701892219"],
+      "joint_minus_null": ["-0.250000", "0.433013"],
+      "matter": ["1/2", "1/2"]
+     },
+     "1/360 turn": {
+      "joint": ["0.999923847578196", "0.508726203218642"],
+      "joint_minus_null": ["-7.61524e-5", "0.00872620"],
+      "matter": ["1/2", "1/2"]
+     },
+     "2^-20 turn": {
+      "joint": ["0.999999999991024", "0.500002996056226"],
+      "joint_minus_null": ["-8.97635e-12", "2.99606e-6"],
+      "matter": ["1/2", "1/2"]
+     }
+    },
+    "C2_planted_gradient_phase": {
+     "matter": ["1/2", "1/2"],
+     "joint": ["1", "1/2"]
+    },
+    "C4_unread_copy_joint": "1/2"
+   },
+   "D3": {
+    "crossed_seam": [0, 3],
+    "crossed_seam_in_a_face": false,
+    "seam_value_thirds_at_start": {
+     "forward": "3",
+     "blank": "0",
+     "reverse": "-3"
+    },
+    "registers_that_distinguish_the_alternatives": {
+     "seams": 0,
+     "faces": 0
+    },
+    "readings_bright_and_quadrature": {
+     "forward": {
+      "matter": ["1", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "blank": {
+      "matter": ["1", "1/2"],
+      "joint": ["1", "1/2"]
+     },
+     "reverse": {
+      "matter": ["1", "1/2"],
+      "joint": ["1", "1/2"]
+     }
+    },
+    "changed_weight_electric_word_phase": {
+     "factor_per_face_step": "exp(-i (h/2) * sum of squared seam values of the word of the term)",
+     "sharp_records_unchanged": true,
+     "matter": {
+      "forward": ["cos(9/2)/2 + 1/2", "1/2 - sin(9/2)/2"],
+      "blank": ["cos(3/2)/2 + 1/2", "1/2 - sin(3/2)/2"],
+      "reverse": ["cos(3/2)/2 + 1/2", "sin(3/2)/2 + 1/2"]
+     },
+     "matter_to_twelve_decimals": {
+      "forward": ["0.394602100285", "0.988765058833"],
+      "blank": ["0.535368600834", "0.001252506698"],
+      "reverse": ["0.535368600834", "0.998747493302"]
+     }
+    }
+   }
+  }
+ },
+ "declared_preparation_level1": {
+  "route": [1, 18, 28, 66, 25],
+  "neutral_upper_singles_installed_at": [28, 18, 1],
+  "home_loads_on_route": {
+   "1": 2,
+   "18": 1,
+   "28": 0,
+   "66": 0,
+   "25": 2
+  },
+  "face_free_seam_for_D3": [0, 3],
+  "D3_lower_single_installed_at": 0,
+  "D3_upper_single_installed_at": 3,
+  "home_loads_on_that_seam": {
+   "0": 0,
+   "3": 0
+  }
+ },
+ "scope_control_face_step_on_one_alternative_only": {
+  "chart": "one triangular face, three neutral upper singles, unit weight",
+  "forward": {
+   "matter": ["1/2", "1/2"]
+  },
+  "blank": {
+   "matter": ["1", "1/2"]
+  },
+  "reverse": {
+   "matter": ["1/2", "1/2"]
+  }
+ }
+}

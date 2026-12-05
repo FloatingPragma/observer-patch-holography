@@ -1,0 +1,76 @@
+# Row 14 · Baryons: mass ordering and charge profile
+
+**Well-posed on observer records.** Official requirement ([OW-14](../../../../evaluation/openwave_criteria.json)):
+"Distinguish neutron and proton, obtain a heavier neutron and resolve the positive-core and negative-shell charge
+distribution." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The official criteria hold no Reciprocal Seam result for OW-14.
+The row waits for [row 13](row_13.md) (identified constituents).
+
+## The observation
+
+Ordering: the free neutron beta-decays to a proton, an electron and an antineutrino, and the electron spectrum ends at a
+positive endpoint; Penning-trap mass ratios and the deuteron capture line give the same sign. Profile: thermal neutrons
+scattered on the electrons of lead and bismuth, and elastic electron scattering on deuterium and helium-3, give the
+neutron a negative mean-square charge radius (about −0.12 fm²), read as a positive inner and negative outer charge. In
+an OPH universe: a weighing observer reads both identified composites on one reference and clock, or the receivers of
+the three daughters read the equal-inventory release Q of n → p + e + ν̄; charge receivers read signed charge on nested
+closed cuts about a centre fixed by the composite's own records, with radii from their own ruler.
+
+## The chain
+
+1. **open (first open link)** Identified proton and neutron: [row 13](row_13.md), link 5.
+2. **proved** Offset invariance:
+   [`work_difference_invariant`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L38); a
+   comparison is unchanged by a common energy per unit of load exactly when the colour and weak counts agree
+   ([exact test of the free-body premise](../premises/free_body/README.md)). The tagged preparations differ in
+   inventory: tag sizes [2, 2, 3] (charged) and [2, 3, 3] (neutral) in
+   [tagged-composites.json](../row_13/tagged-composites.json).
+3. **open** Rest energy above vacancy, needed for unequal inventories: a recoil or a vacuum-referenced dispersion
+   ([flagship `sec:mass`, L1897-1935](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1897);
+   row 02).
+4. **standard** Kinematics: an equal-inventory release Q = m_n − m_p − m_e > 0 with m_e > 0 gives m_n > m_p.
+5. **proved** Gauss on nested cuts: [`preserves_budget`](../row_01/seam_field/SeamField.lean#L8),
+   [`enclosing_turn`](../row_12/StringEndpoint.lean#L28); needs the balanced opening record of [row 12](row_12.md),
+   link 9, **open**.
+6. **open** Shell radii from an independent ruler (PR-160 Partial; rows 20, 29) and a centre fixed beforehand. On
+   another law the choice of centre reversed both shell signs (OW-14 entry of the
+   [official criteria](../../../../evaluation/openwave_criteria.json)).
+
+## The premises
+
+- Row 13's identification; `pc-proton`, `pc-neutron` (Partial) in the
+  [register](../../../../../docs/registers/OBSERVABLES.json).
+- PR-156 (Open): one mass parameter for rest energy and inertia. The
+  [exact test of this premise](../premises/free_body/README.md) sets row 14 to not yet shown: equal inventories make the
+  ordering offset-free, unequal ones wait on row 02's route.
+- PR-15 (Open) for any energy unit; the balanced opening record of row 12; a ruler (PR-160).
+
+## The experiment
+
+After row 13: on one current-release ring (the 12-port cycle rebuilt on `level202-r7904`, an 18-port ring as size
+control), the lowest zero-momentum line of each identified singlet sector. Two offset-free comparisons: the
+neutral-to-charged inertia ratio (inverse curvature of E(K) at K = 0) and the equal-inventory release Q against a
+separately weighed lower weak stock. Profile: signed charge on nested arcs about two centres fixed beforehand (load
+centroid from occupation reads, energy centroid from meter reads), shells summed against the total. Controls that can
+fail: the weak-doublet pair must give equal curvature; a planted offset must shift the absolute difference by exactly its
+value and leave both ratios unchanged. Falsifiers: inertia ratio at or below 1 at simultaneous 99%, or shell signs that
+reverse between the two centres. Sparse exact, minutes; beside
+[quark_spectroscopy.py](../../particles/standard_model/quark_spectroscopy.py).
+
+## The challenge
+
+A reading of the row takes "heavier" as a mass owned by a lump; the measured ordering comes from comparisons (a decay
+endpoint, a trap frequency ratio), and OPH keeps them as such. A reading of the row takes "positive core and negative
+shell" as a static charge density about a centre. In ordinary physics the measured quantity is the slope of the
+neutron's electric form factor at zero momentum transfer; much of its negative value is the relativistic Foldy term of
+the magnetic moment, so the shell picture is frame-dependent. The OPH reading is nested closed-cut charges about a
+centre the composite's own records fix.
+
+## Answer to OpenWave
+
+The row asks for a heavier neutron and a positive-core, negative-shell neutron charge. In an OPH universe the
+requirement reads: observers read a positive equal-inventory decay release and signed charges on nested cuts about a
+centre fixed by the composite's own records. Proved: closed work differences are blind to a common energy per unit of
+load, so the ordering is offset-free when the inventories agree; Gauss on nested cuts. Not yet shown on Reciprocal Seam:
+identified nucleons, a rest-energy reference for unequal inventories, and a ruler for the shell radii.

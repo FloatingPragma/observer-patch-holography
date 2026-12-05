@@ -1,0 +1,315 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+ },
+ "check_seed": 77,
+ "D2_cell": {
+  "registers_that_differ": [19, 11],
+  "face_value_at_start": {
+   "1": "-4",
+   "0": "-1",
+   "-1": "2"
+  },
+  "matter": {
+   "1": ["1/2", "1/2"],
+   "0": ["1/2", "1/2"],
+   "-1": ["1/2", "1/2"]
+  },
+  "joint": {
+   "1": ["1", "1/2"],
+   "0": ["1", "1/2"],
+   "-1": ["1", "1/2"]
+  },
+  "C1_planted_link_phase": {
+   "1/6 turn": {
+    "joint": [0.7500000000000001, 0.06698729810778073],
+    "matter": [0.5, 0.5],
+    "closed_form": [0.75, 0.0669872981077807]
+   },
+   "1/360 turn": {
+    "joint": [0.9999238475781953, 0.4912737967813582],
+    "matter": [0.5, 0.5],
+    "closed_form": [0.9999238475781956, 0.49127379678135824]
+   },
+   "2^-20 turn": {
+    "joint": [0.9999999999910235, 0.49999700394377367],
+    "matter": [0.5, 0.5],
+    "closed_form": [0.9999999999910236, 0.49999700394377367]
+   }
+  },
+  "C2_gradient": [1.0, 0.4999999999999998],
+  "C4_unread_copy": "1/2",
+  "action_form_E2_minus_B2": {
+   "relative_exponent": {
+    "1": "-1951472/177147",
+    "0": "-181474/177147",
+    "-1": "529508/59049"
+   },
+   "affine_in_setting": true,
+   "slope_per_unit_setting": "-1769998/177147",
+   "slope_float": -9.99169051691533,
+   "joint_then_matter_readings_with_phase_applied": {
+    "g=0.01, k=1": [[0.9969691962819738, 0.5549692454637012], [0.5, 0.5]],
+    "g=0.01, k=0": [[0.9999737640115755, 0.5051220406184993], [0.5, 0.5]],
+    "g=0.01, k=-1": [[0.9979910509311491, 0.4552237429825875], [0.5, 0.5]],
+    "g=1.0, k=1": [[0.510270413137937, 0.00010549251469456916], [0.5, 0.5]],
+    "g=1.0, k=0": [[0.7597946858251398, 0.9272080537829513], [0.5, 0.5]],
+    "g=1.0, k=-1": [[0.05142319512146858, 0.2791406553370043], [0.5, 0.5]]
+   }
+  },
+  "electric_form_E2": {
+   "relative_exponent": {
+    "1": "-1055882/177147",
+    "0": "130736/177147",
+    "-1": "439118/59049"
+   },
+   "affine_in_setting": true,
+   "slope_per_unit_setting": "-1186618/177147",
+   "slope_float": -6.698493341687977,
+   "joint_then_matter_readings_with_phase_applied": {
+    "g=0.01, k=1": [[0.9991120784512624, 0.5297847804098169], [0.5, 0.5]],
+    "g=0.01, k=0": [[0.9999863836464318, 0.49630999076380694], [0.5, 0.5]],
+    "g=0.01, k=-1": [[0.998618098012246, 0.462851751930267], [0.5, 0.5]],
+    "g=1.0, k=1": [[0.9741912335244858, 0.3414355839145286], [0.5, 0.5]],
+    "g=1.0, k=0": [[0.8699049532363367, 0.16359202510757348], [0.5, 0.5]],
+    "g=1.0, k=-1": [[0.7027289720985417, 0.04294315028448734], [0.5, 0.5]]
+   }
+  },
+  "budget_form_E2_plus_BB'": {
+   "relative_exponent": {
+    "1": "1459/2187",
+    "0": "7304/2187",
+    "-1": "487/81"
+   },
+   "affine_in_setting": true,
+   "slope_per_unit_setting": "-5845/2187",
+   "slope_float": -2.6726108824874255,
+   "joint_then_matter_readings_with_phase_applied": {
+    "g=0.01, k=1": [[0.9999888736833482, 0.4966644051719557], [0.5, 0.5]],
+    "g=0.01, k=0": [[0.999721180204569, 0.4833044300800256], [0.5, 0.5]],
+    "g=0.01, k=-1": [[0.9990965646821919, 0.4699563796716408], [0.5, 0.5]],
+    "g=1.0, k=1": [[0.8928022153326985, 0.19063545835095405], [0.5, 0.5]],
+    "g=1.0, k=0": [[0.009783007282911076, 0.5984240826800717], [0.5, 0.5]],
+    "g=1.0, k=-1": [[0.9817733007237385, 0.6337702758827776], [0.5, 0.5]]
+   }
+  }
+ },
+ "D1_cell": {
+  "registers_that_differ": [30, 20],
+  "matter": {
+   "1": ["1/2", "1/2"],
+   "0": ["1/2", "1/2"],
+   "-1": ["1/2", "1/2"]
+  },
+  "joint": {
+   "1": ["1", "1/2"],
+   "0": ["1", "1/2"],
+   "-1": ["1", "1/2"]
+  },
+  "action_form_relative_exponent": {
+   "1": "-532402301/43046721",
+   "0": "-47361481/14348907",
+   "-1": "248233415/43046721"
+  },
+  "action_form_slope": "-390317858/43046721"
+ },
+ "D3_single_face_free_seam": {
+  "seam value 3, unit weight": [1.0, 0.5],
+  "seam value 3, action or electric form, g=+1": [0.394602100285, 0.011234941167],
+  "seam value 3, electric form, g=-1 (Hamiltonian sign)": [0.394602100285, 0.988765058833],
+  "seam value 3, closed forms": {
+   "delayed minus prompt exponent per unit g": "-9/2",
+   "q h E - h q^2/2": "-9/2"
+  },
+  "seam value 0, unit weight": [1.0, 0.5],
+  "seam value 0, action or electric form, g=+1": [0.535368600834, 0.998747493302],
+  "seam value 0, electric form, g=-1 (Hamiltonian sign)": [0.535368600834, 0.001252506698],
+  "seam value 0, closed forms": {
+   "delayed minus prompt exponent per unit g": "-3/2",
+   "q h E - h q^2/2": "-3/2"
+  },
+  "seam value -3, unit weight": [1.0, 0.5],
+  "seam value -3, action or electric form, g=+1": [0.535368600834, 0.001252506698],
+  "seam value -3, electric form, g=-1 (Hamiltonian sign)": [0.535368600834, 0.998747493302],
+  "seam value -3, closed forms": {
+   "delayed minus prompt exponent per unit g": "3/2",
+   "q h E - h q^2/2": "3/2"
+  }
+ },
+ "E1_one_single_two_transports": {
+  "none": {
+   "P_agree": "3/4",
+   "P_first_bright": "1/2",
+   "law": {
+    "(1, 1)": "3/8",
+    "(1, -1)": "1/8",
+    "(-1, 1)": "1/8",
+    "(-1, -1)": "3/8"
+   }
+  },
+  "one step": {
+   "P_agree": "1/2",
+   "P_first_bright": "1/2",
+   "law": {
+    "(1, 1)": "1/4",
+    "(1, -1)": "1/4",
+    "(-1, 1)": "1/4",
+    "(-1, -1)": "1/4"
+   }
+  },
+  "step and inverse": {
+   "P_agree": "3/4",
+   "P_first_bright": "1/2",
+   "law": {
+    "(1, 1)": "3/8",
+    "(1, -1)": "1/8",
+    "(-1, 1)": "1/8",
+    "(-1, -1)": "3/8"
+   }
+  },
+  "three steps": {
+   "P_agree": "1/2",
+   "P_first_bright": "1/2",
+   "law": {
+    "(1, 1)": "1/4",
+    "(1, -1)": "1/4",
+    "(-1, 1)": "1/4",
+    "(-1, -1)": "1/4"
+   }
+  }
+ },
+ "E1_two_different_singles_same_face": {
+  "P_agree": "3/4"
+ },
+ "E3_sector_phase": {
+  "forward, 0 step": [0.625, 0.716506350946],
+  "forward, 1 step": [0.5, 0.5],
+  "blank, 0 step": [0.5, 0.5],
+  "blank, 1 step": [0.5, 0.5],
+  "reverse, 0 step": [0.625, 0.283493649054],
+  "reverse, 1 step": [0.5, 0.5],
+  "closed_forms_at_pi_over_3": [0.625, 0.7165063509461096, 0.28349364905389035]
+ },
+ "E2_two_births_on_one_seam": {
+  "cell seam (0,1), value 0, 0 steps": {
+   "P_agree": "3/4",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value 0, 1 steps": {
+   "P_agree": "1/2",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value 0, 2 steps": {
+   "P_agree": "1/2",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value 3, 0 steps": {
+   "P_agree": "3/4",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value 3, 1 steps": {
+   "P_agree": "1/2",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value 3, 2 steps": {
+   "P_agree": "1/2",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value -3, 0 steps": {
+   "P_agree": "3/4",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value -3, 1 steps": {
+   "P_agree": "1/2",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "cell seam (0,1), value -3, 2 steps": {
+   "P_agree": "1/2",
+   "P_pair1_opposite": "1/2",
+   "P_pair2_opposite": "1/2"
+  },
+  "face-free line, value 0, 0 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value 0, 1 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value 0, 2 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value 3, 0 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value 3, 1 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value 3, 2 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value -3, 0 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value -3, 1 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value -3, 2 steps": {
+   "P_agree": "3/4"
+  },
+  "face-free line, value 0, seam read sharply between the births": {
+   "P_agree": "1/2"
+  },
+  "face-free line, value 0, 0 steps, electric form g=0.2": {
+   "P_agree": 0.75,
+   "closed_form": 0.75
+  },
+  "face-free line, value 0, 1 steps, electric form g=0.2": {
+   "P_agree": 0.738834122281,
+   "closed_form": 0.738834122281
+  },
+  "face-free line, value 0, 2 steps, electric form g=0.2": {
+   "P_agree": 0.706333903727,
+   "closed_form": 0.706333903727
+  },
+  "face-free line, value 3, 0 steps, electric form g=0.2": {
+   "P_agree": 0.75,
+   "closed_form": 0.75
+  },
+  "face-free line, value 3, 1 steps, electric form g=0.2": {
+   "P_agree": 0.655402492068,
+   "closed_form": 0.655402492068
+  },
+  "face-free line, value 3, 2 steps, electric form g=0.2": {
+   "P_agree": 0.443199476327,
+   "closed_form": 0.443199476327
+  },
+  "face-free line, value -3, 0 steps, electric form g=0.2": {
+   "P_agree": 0.75,
+   "closed_form": 0.75
+  },
+  "face-free line, value -3, 1 steps, electric form g=0.2": {
+   "P_agree": 0.738834122281,
+   "closed_form": 0.738834122281
+  },
+  "face-free line, value -3, 2 steps, electric form g=0.2": {
+   "P_agree": 0.706333903727,
+   "closed_form": 0.706333903727
+  }
+ },
+ "primitives_against_registered_code": {
+  "material_term_comparisons": 588,
+  "face_step_comparisons": 80,
+  "result": "equal"
+ }
+}

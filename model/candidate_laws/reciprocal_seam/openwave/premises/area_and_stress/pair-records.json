@@ -1,0 +1,148 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "pair_records.py",
+ "inputs": {
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+ },
+ "strict_write_equals_specification_text_both_orientations": true,
+ "one_pair": {
+  "double at the lower address": {
+   "register_subsets": 31,
+   "register_subsets_equal_to_arm_I_in_arms_D_and_F": 27,
+   "subsets_whose_reduced_density_matrix_differs_from_arm_I": {
+    "D, Z on A": ["ABL", "ABLC", "ABLK", "ABLCK"],
+    "D, Z on B": ["ABL", "ABLC", "ABLK", "ABLCK"],
+    "F, Z on A": ["ABL", "ABLC", "ABLK", "ABLCK"],
+    "F, Z on B": ["ABL", "ABLC", "ABLK", "ABLCK"]
+   },
+   "every_sharp_joint_law_and_every_load_equal_in_every_arm": true,
+   "preparations_equal_to_arm_D": ["D, Z on B", "unread half-period phase kick on L", "unread sharp reading of L", "unread sharp charge reading of A"],
+   "odd_exchange_probability_registered_exchange_with_flux_transport": {
+    "I": "1",
+    "D, Z on A": "1/2",
+    "D, Z on B": "1/2",
+    "F, Z on A": "0",
+    "F, Z on B": "0"
+   },
+   "odd_exchange_probability_changed_law_without_flux_transport": {
+    "I": "1/2",
+    "D, Z on A": "1/2",
+    "D, Z on B": "1/2",
+    "F, Z on A": "1/2",
+    "F, Z on B": "1/2"
+   },
+   "exchange_eigenvalue_of_the_written_pair_and_of_the_known_reversal": [-1, 1],
+   "regional_entropy_of_the_five_registers_bits": {
+    "I": "0",
+    "D, Z on A": "1",
+    "F, Z on A": "0"
+   },
+   "mean_of_the_modular_reading_of_the_randomized_preparation_nats": {
+    "I": "log(2)",
+    "D, Z on A": "log(2)",
+    "F, Z on A": "log(2)"
+   }
+  },
+  "double at the higher address": {
+   "register_subsets": 31,
+   "register_subsets_equal_to_arm_I_in_arms_D_and_F": 27,
+   "subsets_whose_reduced_density_matrix_differs_from_arm_I": {
+    "D, Z on A": ["ABL", "ABLC", "ABLK", "ABLCK"],
+    "D, Z on B": ["ABL", "ABLC", "ABLK", "ABLCK"],
+    "F, Z on A": ["ABL", "ABLC", "ABLK", "ABLCK"],
+    "F, Z on B": ["ABL", "ABLC", "ABLK", "ABLCK"]
+   },
+   "every_sharp_joint_law_and_every_load_equal_in_every_arm": true,
+   "preparations_equal_to_arm_D": ["D, Z on B", "unread half-period phase kick on L", "unread sharp reading of L", "unread sharp charge reading of A"],
+   "odd_exchange_probability_registered_exchange_with_flux_transport": {
+    "I": "1",
+    "D, Z on A": "1/2",
+    "D, Z on B": "1/2",
+    "F, Z on A": "0",
+    "F, Z on B": "0"
+   },
+   "odd_exchange_probability_changed_law_without_flux_transport": {
+    "I": "1/2",
+    "D, Z on A": "1/2",
+    "D, Z on B": "1/2",
+    "F, Z on A": "1/2",
+    "F, Z on B": "1/2"
+   },
+   "exchange_eigenvalue_of_the_written_pair_and_of_the_known_reversal": [-1, 1],
+   "regional_entropy_of_the_five_registers_bits": {
+    "I": "0",
+    "D, Z on A": "1",
+    "F, Z on A": "0"
+   },
+   "mean_of_the_modular_reading_of_the_randomized_preparation_nats": {
+    "I": "log(2)",
+    "D, Z on A": "log(2)",
+    "F, Z on A": "log(2)"
+   }
+  }
+ },
+ "every_birth": [
+  {
+   "level": 1,
+   "births": 3,
+   "cases_checked": 12,
+   "pure_components_enumerated": 245
+  },
+  {
+   "level": 2,
+   "births": 20,
+   "cases_checked": 80,
+   "pure_components_enumerated": 14840
+  }
+ ],
+ "whole_spheres_closed_form": [
+  {
+   "level": 1,
+   "owners": 80,
+   "enrolled_bonds": 105,
+   "births": [
+    [1, 3],
+    [10, 11],
+    [25, 66]
+   ],
+   "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+   "primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+   "declared_generator_whole_sphere_I_D_F": ["7661/20", "7651/20", "7641/20"],
+   "work_meter_site_half_units_all_arms": 18,
+   "work_meter_bond_all_arms": 0
+  },
+  {
+   "level": 2,
+   "owners": 320,
+   "enrolled_bonds": 411,
+   "births": [
+    [1, 66],
+    [8, 20],
+    [10, 11],
+    [17, 28],
+    [36, 148],
+    [84, 87],
+    [100, 103],
+    [101, 266],
+    [122, 125],
+    [166, 167],
+    [177, 188],
+    [193, 204],
+    [218, 289],
+    [234, 235],
+    [250, 253],
+    [257, 259],
+    [264, 267],
+    [276, 279],
+    [277, 285],
+    [310, 311]
+   ],
+   "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+   "primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+   "declared_generator_whole_sphere_I_D_F": ["5914/5", "11823/10", "5909/5"],
+   "work_meter_site_half_units_all_arms": 57,
+   "work_meter_bond_all_arms": 0
+  }
+ ]
+}

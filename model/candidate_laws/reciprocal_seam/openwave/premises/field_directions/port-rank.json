@@ -1,0 +1,408 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs_sha256": {"runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a", "runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e"},
+ "chart": {
+  "owners": 80,
+  "enrolled_seams": 105,
+  "intact_faces": 18,
+  "face_lengths": {"5": 7, "6": 11},
+  "owners_by_enrolled_gateways": {"1": 3, "2": 24, "3": 53},
+  "faces": [
+   [1, 25, 66, 28, 18],
+   [2, 5, 21, 62, 24],
+   [4, 8, 11, 9, 6, 7],
+   [5, 7, 6, 20, 23, 21],
+   [6, 9, 37, 78, 20],
+   [9, 11, 10, 36, 39, 37],
+   [10, 13, 33, 74, 36],
+   [13, 15, 14, 32, 35, 33],
+   [14, 17, 29, 70, 32],
+   [22, 76, 58, 41, 61],
+   [33, 35, 34, 73, 75, 74],
+   [37, 39, 38, 77, 79, 78],
+   [40, 56, 52, 48, 44],
+   [41, 43, 42, 60, 63, 61],
+   [44, 48, 51, 49, 46, 47],
+   [48, 52, 55, 53, 50, 51],
+   [53, 55, 54, 72, 75, 73],
+   [57, 59, 58, 76, 79, 77]
+  ]
+ },
+ "row_29_record": {
+  "source_face": [11, 9, 6, 7, 4, 8],
+  "receivers": {
+   "5->21": ["0", "-1/9", "-5/27", "-59/729", "1147/6561", "22453/59049", "58048/177147"],
+   "2->5": ["0", "0", "1/81", "29/729", "128/2187", "1880/59049", "-9079/177147"]
+  },
+  "linear_launch_equals_registered_replay_on_both_seams_through_6_steps": true,
+  "stored_record_cites_level1_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0"
+ },
+ "port_chart": {
+  "unit_port_gram_by_port_distance": {"0": "1", "1": "1/sqrt5", "2": "-1/sqrt5", "3": "-1"},
+  "owners_by_mouth_class": {"(1, 2, 3)": 24, "(2, 2, 2)": 56},
+  "c_squared_by_mouth_class": {
+   "(1, 2, 3)": ["0"],
+   "(2, 2, 2)": ["1/3 + (-2/15)*sqrt5"]
+  },
+  "c_for_class_222": 0.1875924740850798
+ },
+ "registered": {
+  "owners": 80,
+  "seams": 105,
+  "faces": 18,
+  "step": "1/3",
+  "steps": 40,
+  "components": 1,
+  "divergence_free_dimension": 26,
+  "face_boundary_rank": 18,
+  "loop_closure_step_max": 16,
+  "loop_krylov_dimension_min_max": [1, 17],
+  "owner_readings": 203360,
+  "owner_readings_with_a_nonzero_divergence": 0,
+  "launches": 62,
+  "rank_census": {
+   "all": [
+    {"enrolled_gateways": 1, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 2, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 1},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 23},
+    {"enrolled_gateways": 3, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 0, "receivers": 50}
+   ],
+   "all_t0": [
+    {"enrolled_gateways": 1, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 2, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 1},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 23},
+    {"enrolled_gateways": 3, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 0, "receivers": 50}
+   ],
+   "propagating": [
+    {"enrolled_gateways": 1, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 2, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 8},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 16},
+    {"enrolled_gateways": 3, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 5},
+    {"enrolled_gateways": 3, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 16},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 0, "receivers": 32}
+   ],
+   "remote_loops": [
+    {"enrolled_gateways": 1, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 2, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 9},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 15},
+    {"enrolled_gateways": 3, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 9},
+    {"enrolled_gateways": 3, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 12},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 0, "receivers": 32}
+   ],
+   "magnetic": [
+    {"enrolled_gateways": 1, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 3},
+    {"enrolled_gateways": 2, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 8},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 16},
+    {"enrolled_gateways": 3, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 5},
+    {"enrolled_gateways": 3, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 16},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 0, "receivers": 32}
+   ]
+  },
+  "owners_whose_step_zero_ranks_equal_their_ranks_through_closure": 80,
+  "owners_whose_seam_reading_rank_is_gateways_on_cycles_minus_one": 80,
+  "owners_with_normal_rank_zero_in_every_family": 80,
+  "three_gateway_receivers_by_mouth_class_complete_space": [
+   {
+    "mouth_class": [1, 2, 3],
+    "vector": 2,
+    "normal": 0,
+    "in_plane": 2,
+    "seam_readings": 2,
+    "gateway_sum": 0,
+    "receivers": 17
+   },
+   {
+    "mouth_class": [2, 2, 2],
+    "vector": 1,
+    "normal": 0,
+    "in_plane": 1,
+    "seam_readings": 1,
+    "gateway_sum": 0,
+    "receivers": 3
+   },
+   {
+    "mouth_class": [2, 2, 2],
+    "vector": 2,
+    "normal": 0,
+    "in_plane": 2,
+    "seam_readings": 2,
+    "gateway_sum": 0,
+    "receivers": 33
+   }
+  ],
+  "first_readings": {
+   "pairs": 954,
+   "pairs_with_a_response": 752,
+   "pairs_never_reached": 202,
+   "pairs_where_the_gateway_sum_responds": 0,
+   "pairs_by_gateways_reading_at_the_first_step": {"2": 746, "3": 6},
+   "first_step_patterns": [
+    {"relation": "on_loop", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 85},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 661},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "zero_sum", "pairs": 6}
+   ]
+  },
+  "owner_ranks": {
+   "columns": ["all.vector", "all.normal", "all.in_plane", "all.seam_readings", "all.gateway_sum", "all_t0.vector", "all_t0.normal", "all_t0.in_plane", "all_t0.seam_readings", "all_t0.gateway_sum", "propagating.vector", "propagating.normal", "propagating.in_plane", "propagating.seam_readings", "propagating.gateway_sum", "remote_loops.vector", "remote_loops.normal", "remote_loops.in_plane", "remote_loops.seam_readings", "remote_loops.gateway_sum", "magnetic.vector", "magnetic.normal", "magnetic.in_plane", "magnetic.seam_readings", "magnetic.gateway_sum"],
+   "rows": [
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0],
+    [2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0, 2, 0, 2, 2, 0]
+   ]
+  }
+ },
+ "matter_preparation": {
+  "charged_owners_in_thirds": {"11": -3, "13": 1, "15": 1, "36": 1},
+  "arms": 2,
+  "steps": 40,
+  "owner_readings": 6560,
+  "owner_readings_where_the_gateway_sum_differs_from_the_charge": 0
+ },
+ "control_planted_radial": {
+  "plant": "a second copy of the enrolled seams and intact faces, one radial seam a - a' per owner, one four-seam face (a, b, b', a') per enrolled seam; reader unchanged on the first copy",
+  "owners": 160,
+  "seams": 290,
+  "faces": 141,
+  "steps": 12,
+  "divergence_free_dimension": 131,
+  "owner_readings_with_a_nonzero_divergence": 0,
+  "complete_launch_space": {
+   "rank_census_all": [
+    {"enrolled_gateways": 1, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 1, "receivers": 1},
+    {"enrolled_gateways": 1, "vector": 1, "normal": 1, "in_plane": 1, "seam_readings": 1, "gateway_sum": 1, "receivers": 2},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 2, "gateway_sum": 1, "receivers": 2},
+    {"enrolled_gateways": 2, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 1, "receivers": 4},
+    {"enrolled_gateways": 2, "vector": 2, "normal": 1, "in_plane": 2, "seam_readings": 2, "gateway_sum": 1, "receivers": 18},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 3, "gateway_sum": 1, "receivers": 17},
+    {"enrolled_gateways": 3, "vector": 3, "normal": 1, "in_plane": 2, "seam_readings": 3, "gateway_sum": 1, "receivers": 36}
+   ],
+   "three_gateway_receivers_by_mouth_class": [
+    {
+     "mouth_class": [1, 2, 3],
+     "vector": 2,
+     "normal": 0,
+     "in_plane": 2,
+     "seam_readings": 3,
+     "gateway_sum": 1,
+     "receivers": 17
+    },
+    {
+     "mouth_class": [2, 2, 2],
+     "vector": 3,
+     "normal": 1,
+     "in_plane": 2,
+     "seam_readings": 3,
+     "gateway_sum": 1,
+     "receivers": 36
+    }
+   ]
+  },
+  "registered_source_faces": {
+   "three_gateway_receivers_by_mouth_class": [
+    {
+     "mouth_class": [1, 2, 3],
+     "vector": 1,
+     "normal": 0,
+     "in_plane": 1,
+     "seam_readings": 1,
+     "gateway_sum": 0,
+     "receivers": 5
+    },
+    {
+     "mouth_class": [1, 2, 3],
+     "vector": 2,
+     "normal": 0,
+     "in_plane": 2,
+     "seam_readings": 2,
+     "gateway_sum": 0,
+     "receivers": 12
+    },
+    {
+     "mouth_class": [2, 2, 2],
+     "vector": 0,
+     "normal": 0,
+     "in_plane": 0,
+     "seam_readings": 0,
+     "gateway_sum": 0,
+     "receivers": 5
+    },
+    {
+     "mouth_class": [2, 2, 2],
+     "vector": 1,
+     "normal": 0,
+     "in_plane": 1,
+     "seam_readings": 1,
+     "gateway_sum": 0,
+     "receivers": 11
+    },
+    {
+     "mouth_class": [2, 2, 2],
+     "vector": 2,
+     "normal": 0,
+     "in_plane": 2,
+     "seam_readings": 2,
+     "gateway_sum": 0,
+     "receivers": 20
+    }
+   ],
+   "first_readings": {
+    "pairs": 954,
+    "pairs_with_a_response": 752,
+    "pairs_never_reached": 202,
+    "pairs_where_the_gateway_sum_responds": 0,
+    "pairs_by_gateways_reading_at_the_first_step": {"2": 746, "3": 6},
+    "first_step_patterns": [
+     {"relation": "on_loop", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 85},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 661},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "zero_sum", "pairs": 6}
+    ]
+   }
+  },
+  "planted_faces": {
+   "sources": 105,
+   "owner_readings_with_a_nonzero_divergence": 0,
+   "rank_census_remote_loops": [
+    {"enrolled_gateways": 1, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 1, "receivers": 1},
+    {"enrolled_gateways": 1, "vector": 1, "normal": 1, "in_plane": 1, "seam_readings": 1, "gateway_sum": 1, "receivers": 2},
+    {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 2, "gateway_sum": 1, "receivers": 2},
+    {"enrolled_gateways": 2, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 1, "receivers": 4},
+    {"enrolled_gateways": 2, "vector": 2, "normal": 1, "in_plane": 2, "seam_readings": 2, "gateway_sum": 1, "receivers": 18},
+    {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 3, "gateway_sum": 1, "receivers": 17},
+    {"enrolled_gateways": 3, "vector": 3, "normal": 1, "in_plane": 2, "seam_readings": 3, "gateway_sum": 1, "receivers": 36}
+   ],
+   "three_gateway_receivers_by_mouth_class_remote": [
+    {
+     "mouth_class": [1, 2, 3],
+     "vector": 2,
+     "normal": 0,
+     "in_plane": 2,
+     "seam_readings": 3,
+     "gateway_sum": 1,
+     "receivers": 17
+    },
+    {
+     "mouth_class": [2, 2, 2],
+     "vector": 3,
+     "normal": 1,
+     "in_plane": 2,
+     "seam_readings": 3,
+     "gateway_sum": 1,
+     "receivers": 36
+    }
+   ],
+   "first_readings": {
+    "pairs": 5565,
+    "pairs_with_a_response": 5565,
+    "pairs_never_reached": 0,
+    "pairs_where_the_gateway_sum_responds": 5565,
+    "pairs_by_gateways_reading_at_the_first_step": {"1": 2791, "2": 2636, "3": 138},
+    "first_step_patterns": [
+     {"relation": "on_loop", "gateways_reading_at_the_first_step": 1, "sum": "nonzero_sum", "pairs": 159},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 1, "sum": "nonzero_sum", "pairs": 2632},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "nonzero_sum", "pairs": 443},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 2193},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "nonzero_sum", "pairs": 114},
+     {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "zero_sum", "pairs": 24}
+    ]
+   }
+  }
+ },
+ "control_port_chart": {
+  "derangement_seed_of_S1": 2026120501,
+  "S1_each_owner_receives_another_owners_triple": {
+   "owners_by_mouth_class": {"(1, 2, 3)": 24, "(2, 2, 2)": 56},
+   "c_squared_values": ["0", "1/3 + (-2/15)*sqrt5"],
+   "owners_with_the_ranks_of_the_registered_port_chart": 80
+  },
+  "S2_every_owner_0_2_8": {
+   "owners_by_mouth_class": {"(2, 2, 2)": 80},
+   "c_squared_values": ["1/3 + (-2/15)*sqrt5"],
+   "owners_with_the_ranks_of_the_registered_port_chart": 80
+  },
+  "S3_every_owner_0_1_5": {
+   "owners_by_mouth_class": {"(1, 1, 1)": 80},
+   "c_squared_values": ["1/3 + (2/15)*sqrt5"],
+   "owners_with_the_ranks_of_the_registered_port_chart": 80
+  }
+ }
+}

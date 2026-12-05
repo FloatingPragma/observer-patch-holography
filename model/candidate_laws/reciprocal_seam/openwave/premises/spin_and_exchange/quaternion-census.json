@@ -1,0 +1,305 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "release_data_read": false,
+ "seed": null,
+ "inputs_sha256": {
+  "code/defect_particle_classes/exact.py": "f72c36294f570d959c98e157a3a95c1e12cae9ad6a9023b93f3a6ce77ef1b543"
+ },
+ "group_order": 120,
+ "class_sizes": [
+  1,
+  20,
+  12,
+  12,
+  30,
+  12,
+  12,
+  20,
+  1
+ ],
+ "class_table": [
+  {
+   "size": 1,
+   "characters": {
+    "1": "1+0r5",
+    "2": "-2+0r5",
+    "3": "3+0r5",
+    "4'": "-4+0r5",
+    "5": "5+0r5",
+    "6": "-6+0r5",
+    "2'": "-2+0r5",
+    "3'": "3+0r5",
+    "4": "4+0r5"
+   },
+   "records": {
+    "ports": "12",
+    "signed_seams": "30",
+    "faces": "20",
+    "directed_collars": "60",
+    "trR": "3+0r5",
+    "slow_band": "3+0r5"
+   }
+  },
+  {
+   "size": 20,
+   "characters": {
+    "1": "1+0r5",
+    "2": "-1+0r5",
+    "3": "0+0r5",
+    "4'": "1+0r5",
+    "5": "-1+0r5",
+    "6": "0+0r5",
+    "2'": "-1+0r5",
+    "3'": "0+0r5",
+    "4": "1+0r5"
+   },
+   "records": {
+    "ports": "0",
+    "signed_seams": "0",
+    "faces": "2",
+    "directed_collars": "0",
+    "trR": "0+0r5",
+    "slow_band": "0+0r5"
+   }
+  },
+  {
+   "size": 12,
+   "characters": {
+    "1": "1+0r5",
+    "2": "-1/2+-1/2r5",
+    "3": "1/2+1/2r5",
+    "4'": "-1+0r5",
+    "5": "0+0r5",
+    "6": "1+0r5",
+    "2'": "-1/2+1/2r5",
+    "3'": "1/2+-1/2r5",
+    "4": "-1+0r5"
+   },
+   "records": {
+    "ports": "2",
+    "signed_seams": "0",
+    "faces": "0",
+    "directed_collars": "0",
+    "trR": "1/2+1/2r5",
+    "slow_band": "1/2+1/2r5"
+   }
+  },
+  {
+   "size": 12,
+   "characters": {
+    "1": "1+0r5",
+    "2": "-1/2+1/2r5",
+    "3": "1/2+-1/2r5",
+    "4'": "-1+0r5",
+    "5": "0+0r5",
+    "6": "1+0r5",
+    "2'": "-1/2+-1/2r5",
+    "3'": "1/2+1/2r5",
+    "4": "-1+0r5"
+   },
+   "records": {
+    "ports": "2",
+    "signed_seams": "0",
+    "faces": "0",
+    "directed_collars": "0",
+    "trR": "1/2+-1/2r5",
+    "slow_band": "1/2+-1/2r5"
+   }
+  },
+  {
+   "size": 30,
+   "characters": {
+    "1": "1+0r5",
+    "2": "0+0r5",
+    "3": "-1+0r5",
+    "4'": "0+0r5",
+    "5": "1+0r5",
+    "6": "0+0r5",
+    "2'": "0+0r5",
+    "3'": "-1+0r5",
+    "4": "0+0r5"
+   },
+   "records": {
+    "ports": "0",
+    "signed_seams": "-2",
+    "faces": "0",
+    "directed_collars": "0",
+    "trR": "-1+0r5",
+    "slow_band": "-1+0r5"
+   }
+  },
+  {
+   "size": 12,
+   "characters": {
+    "1": "1+0r5",
+    "2": "1/2+-1/2r5",
+    "3": "1/2+-1/2r5",
+    "4'": "1+0r5",
+    "5": "0+0r5",
+    "6": "-1+0r5",
+    "2'": "1/2+1/2r5",
+    "3'": "1/2+1/2r5",
+    "4": "-1+0r5"
+   },
+   "records": {
+    "ports": "2",
+    "signed_seams": "0",
+    "faces": "0",
+    "directed_collars": "0",
+    "trR": "1/2+-1/2r5",
+    "slow_band": "1/2+-1/2r5"
+   }
+  },
+  {
+   "size": 12,
+   "characters": {
+    "1": "1+0r5",
+    "2": "1/2+1/2r5",
+    "3": "1/2+1/2r5",
+    "4'": "1+0r5",
+    "5": "0+0r5",
+    "6": "-1+0r5",
+    "2'": "1/2+-1/2r5",
+    "3'": "1/2+-1/2r5",
+    "4": "-1+0r5"
+   },
+   "records": {
+    "ports": "2",
+    "signed_seams": "0",
+    "faces": "0",
+    "directed_collars": "0",
+    "trR": "1/2+1/2r5",
+    "slow_band": "1/2+1/2r5"
+   }
+  },
+  {
+   "size": 20,
+   "characters": {
+    "1": "1+0r5",
+    "2": "1+0r5",
+    "3": "0+0r5",
+    "4'": "-1+0r5",
+    "5": "-1+0r5",
+    "6": "0+0r5",
+    "2'": "1+0r5",
+    "3'": "0+0r5",
+    "4": "1+0r5"
+   },
+   "records": {
+    "ports": "0",
+    "signed_seams": "0",
+    "faces": "2",
+    "directed_collars": "0",
+    "trR": "0+0r5",
+    "slow_band": "0+0r5"
+   }
+  },
+  {
+   "size": 1,
+   "characters": {
+    "1": "1+0r5",
+    "2": "2+0r5",
+    "3": "3+0r5",
+    "4'": "4+0r5",
+    "5": "5+0r5",
+    "6": "6+0r5",
+    "2'": "2+0r5",
+    "3'": "3+0r5",
+    "4": "4+0r5"
+   },
+   "records": {
+    "ports": "12",
+    "signed_seams": "30",
+    "faces": "20",
+    "directed_collars": "60",
+    "trR": "3+0r5",
+    "slow_band": "3+0r5"
+   }
+  }
+ ],
+ "census": {
+  "weak levels (charge 0 and -e)": {
+   "2'": 1
+  },
+  "colour levels (charge +e/3)": {
+   "3": 1
+  },
+  "determinant double (charge -e)": {
+   "1": 1
+  },
+  "port address (12)": {
+   "1": 1,
+   "3": 1,
+   "3'": 1,
+   "5": 1
+  },
+  "collar orientation and seam flux, signed seams (30)": {
+   "3": 2,
+   "3'": 2,
+   "4": 2,
+   "5": 2
+  },
+  "oriented collar records (60 directed seams)": {
+   "1": 1,
+   "3": 3,
+   "3'": 3,
+   "4": 4,
+   "5": 5
+  },
+  "oriented faces (20)": {
+   "1": 1,
+   "3": 1,
+   "3'": 1,
+   "4": 2,
+   "5": 1
+  },
+  "slow band of thm:rank-three (5 - sqrt5)": {
+   "3": 1
+  },
+  "clock pair orbit: uniform + slow band": {
+   "1": 1,
+   "3": 1
+  }
+ },
+ "joint_spaces": {
+  "weak levels x port address (12)": {
+   "2'": 2,
+   "4'": 2,
+   "6": 2
+  },
+  "weak levels x collar orientation and seam flux, signed seams (30)": {
+   "2": 2,
+   "2'": 2,
+   "4'": 4,
+   "6": 6
+  },
+  "weak levels x oriented faces (20)": {
+   "2": 2,
+   "2'": 2,
+   "4'": 2,
+   "6": 4
+  },
+  "weak levels x oriented collar records (60 directed seams)": {
+   "2": 4,
+   "2'": 4,
+   "4'": 8,
+   "6": 12
+  },
+  "weak levels x slow band of thm:rank-three (5 - sqrt5)": {
+   "6": 1
+  }
+ },
+ "wigner_eckart": {
+  "mult_2_in_2x3'": "0",
+  "mult_2'_in_2'x3'": "1",
+  "mult_4'_in_4'x3'": "1",
+  "mult_6_in_6x3'": "2",
+  "mult_2_in_2x3": "1"
+ },
+ "lifts_keeping_a_weak_line": {
+  "2-fold coordinate axis (0,0,1) (the registered electric axis)": 4,
+  "3-fold axis (1,1,1)": 6,
+  "5-fold axis through a conjugate-frame port": 10
+ },
+ "full_turn_on_weak_levels_scalar_part_after_galois_map": "-1+0r5"
+}

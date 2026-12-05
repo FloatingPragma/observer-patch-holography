@@ -1,0 +1,83 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "method": "Collider wiring from the registered seed, own face tracer, Collider ElectricField, Gram route in Q(sqrt5); normal rank set from the gateway sum and c^2",
+ "inputs_sha256": {"level1-chart.json": "bd804c7a081abc1bf808a2b3a513303912a2ec859ff1993a3d6dd061bd5628b2", "port-rank.json": "f4d88b55e06d6110ccacada1228a6346f05111629a600c3cc4445dd8d31558d9"},
+ "collider_modules_sha256": {"native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6", "whole-sphere.js": "6dc15e5caa1d1525ed6de7e2e799b5001f9644f5be9f472c3cc607380afe34c3", "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6", "sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0", "sphere-geometry.js": "6f9fee813ea1e3665991391be7ca8934a71d87e36f6ccf8a54224ab68dc45bdf", "causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532"},
+ "chart": {"owners": 80, "enrolled_seams": 105, "intact_faces": 18},
+ "row_29_record": {
+  "5->21": ["0", "-1/9", "-5/27", "-59/729", "1147/6561", "22453/59049", "58048/177147"],
+  "2->5": ["0", "0", "1/81", "29/729", "128/2187", "1880/59049", "-9079/177147"]
+ },
+ "registered": {
+  "launches": 62,
+  "steps": 40,
+  "nonzero_owner_divergences": 0,
+  "rank_census_all": [
+   {"enrolled_gateways": 3, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 3},
+   {"enrolled_gateways": 3, "vector": 2, "normal": 0, "in_plane": 2, "seam_readings": 2, "gateway_sum": 0, "receivers": 50},
+   {"enrolled_gateways": 2, "vector": 1, "normal": 0, "in_plane": 1, "seam_readings": 1, "gateway_sum": 0, "receivers": 23},
+   {"enrolled_gateways": 1, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 3},
+   {"enrolled_gateways": 2, "vector": 0, "normal": 0, "in_plane": 0, "seam_readings": 0, "gateway_sum": 0, "receivers": 1}
+  ],
+  "owners_whose_step_zero_ranks_equal_their_ranks_through_closure": 80,
+  "owners_with_normal_rank_zero_in_every_family": 80,
+  "first_readings": {
+   "pairs": 954,
+   "pairs_with_a_response": 752,
+   "pairs_never_reached": 202,
+   "pairs_where_the_gateway_sum_responds": 0,
+   "pairs_by_gateways_reading_at_the_first_step": {"2": 746, "3": 6},
+   "first_step_patterns": [
+    {"relation": "on_loop", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 85},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 661},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "zero_sum", "pairs": 6}
+   ]
+  }
+ },
+ "planted": {
+  "seams": 290,
+  "faces": 141,
+  "steps": 12,
+  "complete_launch_space_by_mouth_class": [
+   {
+    "mouth_class": [2, 2, 2],
+    "vector": 3,
+    "normal": 1,
+    "in_plane": 2,
+    "seam_readings": 3,
+    "gateway_sum": 1,
+    "receivers": 36
+   },
+   {
+    "mouth_class": [1, 2, 3],
+    "vector": 2,
+    "normal": 0,
+    "in_plane": 2,
+    "seam_readings": 3,
+    "gateway_sum": 1,
+    "receivers": 17
+   }
+  ],
+  "planted_faces_first_readings": {
+   "pairs": 5565,
+   "pairs_with_a_response": 5565,
+   "pairs_never_reached": 0,
+   "pairs_where_the_gateway_sum_responds": 5565,
+   "pairs_by_gateways_reading_at_the_first_step": {"1": 2791, "2": 2636, "3": 138},
+   "first_step_patterns": [
+    {"relation": "on_loop", "gateways_reading_at_the_first_step": 1, "sum": "nonzero_sum", "pairs": 159},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 1, "sum": "nonzero_sum", "pairs": 2632},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "nonzero_sum", "pairs": 443},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 2, "sum": "zero_sum", "pairs": 2193},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "nonzero_sum", "pairs": 114},
+    {"relation": "remote", "gateways_reading_at_the_first_step": 3, "sum": "zero_sum", "pairs": 24}
+   ]
+  }
+ },
+ "comparison_with_port_rank": {
+  "compared": 372,
+  "mismatches": 0,
+  "notes": []
+ }
+}

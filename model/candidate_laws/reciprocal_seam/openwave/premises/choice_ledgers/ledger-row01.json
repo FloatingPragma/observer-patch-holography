@@ -1,0 +1,961 @@
+{
+ "schema": "reciprocal-seam.choice-ledgers.ledger-row01.v1",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+ "input_sha256": {
+  "neighbors.u32": "b7a1ad4779a0b600253d398703626c3da3654f3cbd24b0d8df2d2f70d7b7b808",
+  "reverse.u8": "466ee738c4cc132183db6445ac4e5ca4850022f0e4cdee7f230731dfa7334674",
+  "rows.u8": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a"
+ },
+ "dated_sources": {
+  "issues_733_740_opened": "2026-08-12",
+  "SeamChargeContinuity.lean": [
+   "f57b0c8eb",
+   "2026-08-26"
+  ],
+  "reciprocal_seam_registered": [
+   "df6f9356a",
+   "2026-12-01"
+  ],
+  "first_row01_commit": [
+   "8d7ebb85f",
+   "2026-12-02"
+  ],
+  "electric_seam_rule_table_and_electric.py": [
+   "161baf823",
+   "2026-12-03"
+  ],
+  "thm_hypercharge_label": [
+   "98679e9f3",
+   "2026-03-09"
+  ],
+  "thm_hypercharge_in_gauge_paper": [
+   "fed8e95b9",
+   "2026-10-28"
+  ],
+  "one_higgs_branch_Q_equals_T3_plus_Y": [
+   "96df883b3",
+   "2026-07-12"
+  ],
+  "PORT_CHARGES_of_joined_seam_replay": [
+   "dfd616d94",
+   "2026-12-01"
+  ],
+  "specification_table_citation_row_01_regional_moments.py": [
+   "45e501368",
+   "2026-12-02"
+  ]
+ },
+ "port_charges_sixths": [
+  0,
+  2,
+  2,
+  2,
+  -3,
+  -3,
+  -6
+ ],
+ "charge_thirds": [
+  0,
+  1,
+  1,
+  1,
+  0,
+  -3,
+  -3
+ ],
+ "L1_neutral_reference": [
+  {
+   "c_e_per_owner": "0",
+   "components_size_and_blank_total_thirds": [
+    [
+     80,
+     "0"
+    ]
+   ],
+   "gauss_solvable_without_compensating_reference": true,
+   "strict_term_flux_changes_thirds": [
+    "0",
+    "3"
+   ],
+   "one_owner_cut_after_birth_e_if_calibrated_on_an_open_aperture": [
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "c_e_per_owner": "1/2",
+   "components_size_and_blank_total_thirds": [
+    [
+     80,
+     "120"
+    ]
+   ],
+   "gauss_solvable_without_compensating_reference": false,
+   "strict_term_flux_changes_thirds": [
+    "0",
+    "3"
+   ],
+   "one_owner_cut_after_birth_e_if_calibrated_on_an_open_aperture": [
+    "1/2",
+    "-1/2"
+   ]
+  },
+  {
+   "c_e_per_owner": "1",
+   "components_size_and_blank_total_thirds": [
+    [
+     80,
+     "240"
+    ]
+   ],
+   "gauss_solvable_without_compensating_reference": false,
+   "strict_term_flux_changes_thirds": [
+    "0",
+    "3"
+   ],
+   "one_owner_cut_after_birth_e_if_calibrated_on_an_open_aperture": [
+    "1",
+    "0"
+   ]
+  },
+  {
+   "c_e_per_owner": "-1/3",
+   "components_size_and_blank_total_thirds": [
+    [
+     80,
+     "-80"
+    ]
+   ],
+   "gauss_solvable_without_compensating_reference": false,
+   "strict_term_flux_changes_thirds": [
+    "0",
+    "3"
+   ],
+   "one_owner_cut_after_birth_e_if_calibrated_on_an_open_aperture": [
+    "-1/3",
+    "-4/3"
+   ]
+  }
+ ],
+ "L2_charge_tables": [
+  {
+   "name": "specification (0,1,1,1,0,-3,-3)",
+   "scale": "1",
+   "alpha": 1,
+   "t_thirds_per_load": "0",
+   "table_thirds": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "-3",
+    "-3"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "-1",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "0",
+       "-1"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1",
+       "0"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "-1",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "0",
+       "-1"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1",
+       "0"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(0, -1)": "1/2",
+     "(-1, 0)": "1/2"
+    }
+   }
+  },
+  {
+   "name": "unit doubled",
+   "scale": "2",
+   "alpha": 1,
+   "t_thirds_per_load": "0",
+   "table_thirds": [
+    "0",
+    "2",
+    "2",
+    "2",
+    "0",
+    "-6",
+    "-6"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "-2",
+      "cut_both_e": "-2",
+      "enclosed_e": [
+       "0",
+       "-2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-2",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "-2",
+      "enclosed_e": [
+       "-2",
+       "0"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "-2",
+      "cut_both_e": "-2",
+      "enclosed_e": [
+       "0",
+       "-2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-2",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "-2",
+      "enclosed_e": [
+       "-2",
+       "0"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(0, -2)": "1/2",
+     "(-2, 0)": "1/2"
+    }
+   }
+  },
+  {
+   "name": "weak labels exchanged",
+   "scale": "1",
+   "alpha": -1,
+   "t_thirds_per_load": "0",
+   "table_thirds": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "-3",
+    "0",
+    "-3"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1",
+       "0"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "-1",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "0",
+       "-1"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1",
+       "0"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "-1",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "0",
+       "-1"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(-1, 0)": "1/2",
+     "(0, -1)": "1/2"
+    }
+   }
+  },
+  {
+   "name": "load shift t = 3 (one e per load)",
+   "scale": "1",
+   "alpha": 1,
+   "t_thirds_per_load": "3",
+   "table_thirds": [
+    "0",
+    "4",
+    "4",
+    "4",
+    "3",
+    "0",
+    "3"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "1",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "1",
+      "enclosed_e": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "1",
+      "cut_both_e": "1",
+      "enclosed_e": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "1",
+      "cut_vacancy_end_e": "0",
+      "cut_both_e": "1",
+      "enclosed_e": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "0",
+      "cut_vacancy_end_e": "1",
+      "cut_both_e": "1",
+      "enclosed_e": [
+       "0",
+       "1"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(1, 0)": "1/2",
+     "(0, 1)": "1/2"
+    }
+   }
+  },
+  {
+   "name": "Q = Y (alpha = 0)",
+   "scale": "1",
+   "alpha": 0,
+   "t_thirds_per_load": "0",
+   "table_thirds": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "-3/2",
+    "-3/2",
+    "-3"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1/2",
+      "cut_vacancy_end_e": "-1/2",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1/2",
+       "-1/2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1/2",
+      "cut_vacancy_end_e": "-1/2",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1/2",
+       "-1/2"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1/2",
+      "cut_vacancy_end_e": "-1/2",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1/2",
+       "-1/2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1/2",
+      "cut_vacancy_end_e": "-1/2",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-1/2",
+       "-1/2"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(-1/2, -1/2)": "1"
+    }
+   }
+  },
+  {
+   "name": "load shift t = 3/2 (half e per load)",
+   "scale": "1",
+   "alpha": 1,
+   "t_thirds_per_load": "3/2",
+   "table_thirds": [
+    "0",
+    "5/2",
+    "5/2",
+    "5/2",
+    "3/2",
+    "-3/2",
+    "0"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "1/2",
+      "cut_vacancy_end_e": "-1/2",
+      "cut_both_e": "0",
+      "enclosed_e": [
+       "1/2",
+       "-1/2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1/2",
+      "cut_vacancy_end_e": "1/2",
+      "cut_both_e": "0",
+      "enclosed_e": [
+       "-1/2",
+       "1/2"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "1/2",
+      "cut_vacancy_end_e": "-1/2",
+      "cut_both_e": "0",
+      "enclosed_e": [
+       "1/2",
+       "-1/2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-1/2",
+      "cut_vacancy_end_e": "1/2",
+      "cut_both_e": "0",
+      "enclosed_e": [
+       "-1/2",
+       "1/2"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(1/2, -1/2)": "1/2",
+     "(-1/2, 1/2)": "1/2"
+    }
+   }
+  },
+  {
+   "name": "alpha = 3",
+   "scale": "1",
+   "alpha": 3,
+   "t_thirds_per_load": "0",
+   "table_thirds": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "3",
+    "-6",
+    "-3"
+   ],
+   "one_cell_birth_gain_1": {
+    "terms": [
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "1",
+      "cut_vacancy_end_e": "-2",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "1",
+       "-2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-2",
+      "cut_vacancy_end_e": "1",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-2",
+       "1"
+      ]
+     },
+     {
+      "stocks": [
+       4,
+       5
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "1",
+      "cut_vacancy_end_e": "-2",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "1",
+       "-2"
+      ]
+     },
+     {
+      "stocks": [
+       5,
+       4
+      ],
+      "probability": "1/4",
+      "cut_double_end_e": "-2",
+      "cut_vacancy_end_e": "1",
+      "cut_both_e": "-1",
+      "enclosed_e": [
+       "-2",
+       "1"
+      ]
+     }
+    ],
+    "endpoint_joint": {
+     "(1, -2)": "1/2",
+     "(-2, 1)": "1/2"
+    }
+   }
+  }
+ ],
+ "L3_balanced_preparation": {
+  "birth": [
+   1,
+   3
+  ],
+  "route": [
+   1,
+   25,
+   27,
+   24
+  ],
+  "runs": [
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "1",
+    "joint_readings": {
+     "ends ('0', '-1') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('0', '-1')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 0
+   },
+   {
+    "compensators": [
+     28,
+     66,
+     4
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "1",
+    "joint_readings": {
+     "ends ('0', '-1') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('0', '-1')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 0
+   },
+   {
+    "compensators": [
+     79,
+     78,
+     77
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "1",
+    "joint_readings": {
+     "ends ('0', '-1') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('0', '-1')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 0
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "one supplied +e",
+    "calibrated": true,
+    "gain": "1",
+    "joint_readings": {
+     "ends ('0', '-1') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('0', '-1')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 0
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "1/2",
+    "joint_readings": {
+     "ends ('-1/2', '-1/2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('-1/2', '-1/2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     28,
+     66,
+     4
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "1/2",
+    "joint_readings": {
+     "ends ('-1/2', '-1/2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('-1/2', '-1/2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     79,
+     78,
+     77
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "1/2",
+    "joint_readings": {
+     "ends ('-1/2', '-1/2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('-1/2', '-1/2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "one supplied +e",
+    "calibrated": true,
+    "gain": "1/2",
+    "joint_readings": {
+     "ends ('-1/2', '-1/2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('-1/2', '-1/2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "0",
+    "joint_readings": {
+     "ends ('-1', '0') receivers ('-1', '0')": "1"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     28,
+     66,
+     4
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "0",
+    "joint_readings": {
+     "ends ('-1', '0') receivers ('-1', '0')": "1"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     79,
+     78,
+     77
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "0",
+    "joint_readings": {
+     "ends ('-1', '0') receivers ('-1', '0')": "1"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "one supplied +e",
+    "calibrated": true,
+    "gain": "0",
+    "joint_readings": {
+     "ends ('-1', '0') receivers ('-1', '0')": "1"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "2",
+    "joint_readings": {
+     "ends ('1', '-2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('1', '-2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     28,
+     66,
+     4
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "2",
+    "joint_readings": {
+     "ends ('1', '-2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('1', '-2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     79,
+     78,
+     77
+    ],
+    "form": "three colours",
+    "calibrated": true,
+    "gain": "2",
+    "joint_readings": {
+     "ends ('1', '-2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('1', '-2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "one supplied +e",
+    "calibrated": true,
+    "gain": "2",
+    "joint_readings": {
+     "ends ('1', '-2') receivers ('-1', '0')": "1/2",
+     "ends ('-1', '0') receivers ('1', '-2')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 8
+   },
+   {
+    "compensators": [
+     54,
+     59,
+     55
+    ],
+    "form": "three colours",
+    "calibrated": false,
+    "gain": "1",
+    "joint_readings": {
+     "ends ('1', '-1') receivers ('0', '0')": "1/2",
+     "ends ('0', '0') receivers ('1', '-1')": "1/2"
+    },
+    "owner_gauss_residuals_summed_over_terms": 16
+   }
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+# Row 12 · Quarks: fractional charge
+
+**Well-posed observation with a mechanism clause.** The requirement names a partial winding of a quark string as the
+source of the fractional charge. Official requirement ([OW-12](../../../../evaluation/openwave_criteria.json)):
+"Recover fractional electric charge from a partial winding of a quark string." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
+[row 12](../row_12/README.md).
+
+## The observation
+
+Physicists hold two records together.
+
+1. **No isolated third.** Every free charge ever read is a whole multiple of e: Millikan-type searches in bulk matter
+   (fractional-charge abundances below about 10⁻²² per nucleon), the neutrality bound |q_p + q_e|/e < 10⁻²¹, and
+   collider searches that exclude stable particles with charge between e/3 and 0.9e at 95% CL
+   ([gauge paper, L958-963](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L958)).
+   The instruments are electrometers, ionization (dE/dx) against track curvature, and time of flight.
+2. **Thirds at high resolution.** Deep inelastic electron scattering (SLAC-MIT, from 1968) records point-like
+   constituents: the structure functions scale, the Callan-Gross relation reads spin ½, and on an isoscalar target the
+   electron-to-neutrino ratio F₂^eN / F₂^νN ≈ 5/18 = (4/9 + 1/9)/2 fixes the squared charges 4/9 and 1/9. In e⁺e⁻
+   annihilation R = σ(hadrons)/σ(μ⁺μ⁻) = 3 Σ e_q², the 3 counting colours.
+
+The conclusion physicists draw: thirds occur only inside colour-neutral composites. In an OPH universe the same two
+records belong to named observers. **Long-range readers** are the owners on the seams of a closed cut; each reads its
+outward seam flux in e/3 on its own journal, the facing owner reads the opposite sign
+([electric seams](../../SPEC.md#electric-seams)), and they compare the sum, and its class modulo 3, across nested cuts.
+**Resolving readers** read one stock or one filling: the material charge meter on fresh copies, or a probe whose response
+sums squared constituent charges. Observation 1 is: every long-range closed cut around a separable region reads whole
+units, on every later journal version. Observation 2 is: readers that resolve single constituents return +2/3, −1/3,
++1/3 or −2/3 inside a composite whose enclosing cut reads their whole sum. The row is static: preparation order is the
+preparer's journal order, and no duration enters.
+
+## The chain
+
+1. **proved** Finite matter image,
+   [flagship `thm:matter-image`, L2042-2062](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2042);
+   Lean [`selection_unique`](../../../../../Lean/Screen/ExteriorSelection.lean#L101),
+   [`kernel_card`, `kernel_cyclic`](../../../../../Lean/Screen/TraceBalancedKernel.lean#L70). Consumes the
+   trace-balanced module V = ℂ³₋₁/₃ ⊕ ℂ²₁/₂. Gives Q = (3,2)₁/₆, u^c, d^c, L, e^c, vanishing anomalies and the faithful
+   image (SU(3)×SU(2)×U(1))/ℤ₆. On the law the module is **declared**: the single load carries the dual module V*
+   ([flagship L2163-2167](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2163);
+   [`tab:joins`, L2959-2961](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2959)).
+2. **proved** Hypercharge from anomaly freedom and Yukawas,
+   [gauge paper `thm:hypercharge`, L895-908](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L895).
+   Consumes the gauge group, one generation, the three Yukawa channels and Q = T₃ + Y. Gives Y_Q = 1/6, Y_u = −2/3,
+   Y_d = 1/3 at N_c = 3, so constituent charges +2/3 and −1/3. Textbook argument; no Lean module for this theorem.
+3. **declared** Q = T₃ + Y on the law: the electric calibration (0, 1, 1, 1, 0, −3, −3) in e/3
+   ([specification](../../SPEC.md#electric-seams)) is the generator diag(1/3, 1/3, 1/3, 0, −1) fixed by the cell
+   before any count. The analyzer is **measured**: weak-component contrast 0.18861 (0.18196-0.19526) against 0.18928
+   predicted, hypercharge projection −0.00078
+   ([gauge paper L1213-1223](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1213)).
+4. **measured** Resolving readers read thirds. Prepared Level 13 fillings read +0.66200 ± 0.02075, −0.34221 ± 0.03112,
+   +0.33287 ± 0.01037, −0.66986 ± 0.02075 (simultaneous 99%), Casimir 4/3, centre responses at the two nontrivial cube
+   roots ([flagship L2123-2133](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2123);
+   [quark readings](../../particles/standard_model/QUARKS.md)). The fillings are supplied
+   ([L2140-2141](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2140)). The release's sharp
+   read of each load-one home ([`single_charge`](../../coupled/electric_run.cpp#L77)) returns a colour level with
+   probability 3/5 (125 of 223 and 535 of 919 on Levels 2 and 3;
+   [exact test of this premise](../premises/fractional_endpoints/README.md)).
+5. **standard** Scattering reading of link 4: a U(1)_Q field coupled to point constituents gives an incoherent sum
+   Σ e_q² at large momentum transfer (parton model; Bjorken, Feynman). On the law this needs the seam field to act on
+   matter amplitudes, PR-161, **open**. Link 4 is the law's direct substitute for this reading.
+6. **proved** Conditional charge quantization,
+   [gauge paper `thm:charge-quantization`, L943-956](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L943);
+   Lean [`fractional_singlet_kernel_is_trivial`](../../../../../Lean/Screen/Z6Descent.lean#L92),
+   [`descent_criterion`, `control_label_blocked`](../../../../../Lean/Screen/GlobalFormCharacterDescent.lean#L115).
+   With links 1 and 3, every colour singlet of the packet has integer charge. Law form:
+   [`charge_class`](../row_12/ColourTurn.lean#L11) (charge in thirds ≡ colour count mod 3). Descent classifies labels;
+   it says nothing on whether an isolated colour charge can be recorded.
+7. **proved, measured** Region residue,
+   [flagship `sec:whole-charge`, L1852-1858](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1852);
+   Lean [`region_residue`, `throughout_history`, `excludes_one_third_excess`](../row_01/fragmentation/Fragmentation.lean#L16).
+   Completed primary services move charge between regions only in whole units. Measured: Level 202 reads
+   (−1, 0, 0, 0) against (0, −1/3, −1/3, −1/3) for a changed interaction
+   ([L1860-1866](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1860)); on complete Level 2
+   and 3 spheres 0 of 3,229 nested cuts change class, 0 of 206,656 over 64 shots
+   ([exact test of this premise](../premises/fractional_endpoints/README.md)). Booked full exchanges move colour
+   stocks: one changes the class of 19 of 469 and 37 of 2,760 nested cuts (same record).
+8. **proved** Gauss on closed cuts: [`preserves_budget`](../row_01/seam_field/SeamField.lean#L8);
+   [`enclosing_turn`, `isolated_endpoint`, `charge_from_reference`](../row_12/StringEndpoint.lean#L28). If the opening
+   field satisfies DE = ρ, the outward sum on a closed cut is the enclosed charge.
+9. **open (first open link)** The absolute opening record of the release. The release stores changes of the field from
+   the preparation and no balanced field. On the closed sphere a balanced field exists only for zero total, and the
+   shot-0 totals are −182 e/3 (Level 2) and −637 e/3 (Level 3); the specification gives the held reference of each
+   five-level code no seam charge. Under the stored changes every nested cut reads whole units (469 of 469, 2,760 of
+   2,760). Under a balanced field with an added compensating charge and uncharged references, 285 of 469 and 1,783 of
+   2,760 cuts read a nonzero class. With each held reference carrying the conjugate class, none does
+   ([exact test of this premise](../premises/fractional_endpoints/README.md)). The reading therefore depends on the
+   class a held reference carries. The flagship's rule that protected classes on one closed carrier add to zero
+   ([L2158-2160](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2158)) holds only in the
+   last case.
+10. **open** Long-range separation costs unbounded work (confinement). **standard** in lattice gauge theory once colour
+    links act ([row 22](row_22.md)). On the law the electric work is identical in every colour sector at every
+    separation (a charge-only reader), and the material meter separates sectors only at contact.
+11. **open** The "string" clause: on balanced replicas a path of fractional readings joins the two owners after any
+    number of source-free steps ([`endpoint_records_persist`](../row_12/StringEndpoint.lean#L162), hypotheses:
+    balance, closed faces, exactly two fractional owners; 72 of 72 certificates, [row 12](../row_12/README.md)), but
+    the flux spreads: 49.36% to 85.28% of the squared field lies off the opening seam at dimensionless time one. A tube
+    and ordinary dressing give the same enclosing turns.
+
+With links 9 and 10 discharged, observers would record exactly the observation pair: thirds on readers that resolve
+single constituents (link 4) and whole units on every long-range closed cut (links 6 to 9), with separations held short
+by link 10. The string clause of the requirement is link 11 and stands apart from that pair.
+
+## The premises
+
+- PR-59 (Demonstrated, declared) in the [register](../../../../../docs/registers/OBSERVABLES.json): matter from the
+  exterior algebra of 3 + 2 modes, filtered by anomalies. Feeds links 1-2.
+- Q = T₃ + Y: declared on the law by the electric calibration; register `charge-quantization` Conditional
+  [PR-35, PR-46, PR-47, PR-59].
+- PR-94 (Open): protected defects carry the five-level code with conserved ℤ₆ classes that observers read. The exact
+  test finds that no operation outside the booked exchange writes a colour level and that no strict birth carries a
+  nonzero class (0 native fractional endpoints on Levels 2 and 3).
+- The absolute opening record with the class of each held reference (no register id): open, link 9.
+- PR-54 (Partial) with PR-35 (Open): colour links acting on the code, for link 10 and for the physical global form
+  ([gauge paper L1059-1070](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1059);
+  [flagship L2079-2081](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2079)). PR-46 (Open):
+  choice among the four quotients.
+- PR-161 (Open): the seam field acts on charged matter, for the scattering form of link 5.
+
+## The experiment
+
+**E12a, link 9: whether an owner with its held reference encloses a whole unit.** Preparation: one load-one home with the
+registered five-level code maximally entangled with its held reference ([specification](../../SPEC.md), step 1;
+[`single_charge`](../../coupled/electric_run.cpp#L77)), then the complete Level 2 sphere, shot 0 (manifest SHA-256
+`1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`). Declare the balanced opening field before any read,
+in two arms: references uncharged, references carrying the conjugate generator. Observers: the home owner; the three
+facing owners on its gateways (outward flux sum); a fourth owner running the release's charge reader on the data half.
+Comparison: the home's closed-cut class before and after one booked exchange with a neutral enrolled neighbour (the
+stock moves, the held reference stays, specification step 3), against the data-half reading. The conjugate arm predicts
+the observation pair: cut class 0 before, data half +1/3, home cut −1/3 and neighbour cut +1/3 during the booking, 0
+after its inverse. The uncharged arm predicts fractional cuts at 3/5 of load-one homes before any booking. Controls that
+can fail: the planted ±e/3 pair two rings apart (the reader must find both ends); colour levels relabelled as charge
+zero (every fractional count must vanish, else the label-to-charge step is idle). In both arms the closed sphere needs a
+compensating whole charge, since doubles and lower weak stocks read −e. Where and size: exact on one owner, then 320
+owners × 64 shots in seconds, in [row 12](../row_12/README.md) with a
+[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) replay. Discharges the balance
+hypothesis of [`StringEndpoint`](../row_12/StringEndpoint.lean) and the closed-carrier rule on the release. Serves
+rows 12, 13 (constituent identity) and 18 (a hole read as an antiquark).
+
+**E12b, links 10 and 11:** the reader-level colour-link experiment of [row 22](row_22.md) (E22), with a transverse cut
+halfway between the endpoints read at three separations (number of seams carrying the fractional flux).
+
+## The challenge
+
+**Literal clause:** fractional charge is to come from a partial winding of a quark string. A reading of the row takes
+that winding as a classical texture that turns by a fraction of π along a tube. OPH keeps one exact reading of "partial
+winding": the perimeter turn exp(2πiQ/e) around a closed cut equals the colour-centre phase of what it encloses
+([`charge_class`](../row_12/ColourTurn.lean#L11)), so a cut turns by a third exactly when it encloses odd triality. Not
+yet shown: a localized string that carries the turn. The flux spreads, and a tube and ordinary dressing give the same
+enclosing turns (link 11).
+
+**Alternate explanation:** the third is the hypercharge content that anomaly cancellation fixes, and the ℤ₆ quotient
+ties every third to colour, so colour-neutral states carry whole charges. In the Standard Model too, fractional charge
+is no winding. The QCD "string" is the flux tube of the confining phase; it accounts for the cost of separation
+(row 22), not for the third. The observation pair then says that cuts with a fractional turn occur only at short range.
+This explanation does not count towards the literal clause.
+
+## Answer to OpenWave
+
+The row asks for fractional charge as a partial winding of a quark string. In an OPH universe the observation behind it
+is a pair of records: observers with readers that resolve single constituents record thirds, and observers on long-range
+closed cuts record whole units. That pair is what deep inelastic scattering and the null fractional-charge searches
+report.
+
+**Literal clause:** fractional charge is to come from a partial winding of a quark string. Measured: a one-third
+perimeter turn at 21 homes selected by the native booking ballot. Not yet shown: a localized string rather than
+spreading flux.
+
+**Alternate explanation:** the thirds are hypercharge content tied to colour. Proved: the matter image, the
+hypercharges, integer charge for every colour singlet, and whole-unit transport between regions under the law's primary
+services (0 of 3,229 cuts change class on complete spheres). Measured: thirds on prepared fillings with Casimir 4/3. Not
+yet shown: the absolute balanced record of the release (whether a held reference carries the conjugate class) and the
+cost of separating colour to long range. This explanation does not count towards the literal clause.

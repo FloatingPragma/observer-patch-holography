@@ -1,0 +1,267 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": {
+  "level1": 2026120113,
+  "level202": 2026120202
+ },
+ "inputs": {
+  "level202_tile_sha256": "bca0618e3421bca9cf4e19c123055cd8093d0a016af34c217b33a622360aaf63",
+  "level1_arrays_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "current_epoch_records_sha256": "a3b29a1876389c974518ced2a800e6df1c1ae97ce2f4396dae3bebfb4d110581"
+ },
+ "register": "twelve-port address of one load-one stock: a commissioned construction",
+ "frame": {
+  "squared_norm_of_each_coordinate": "10 + 2*sqrt(5)",
+  "in_the_band_and_orthogonal": true,
+  "weight_at_the_mouths_of_S": {
+   "0": ["0", "1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)"],
+   "2": ["1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "0"],
+   "8": ["0", "1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)"]
+  }
+ },
+ "one_contact_on_the_fixture_gateway": {
+  "gateway_seam_S_port_R_port": [2, 1],
+  "load_one_at_R": {
+   "x": ["1/8 - 1/40*sqrt(5)", 0.069098],
+   "y": ["1/8 + 1/40*sqrt(5)", 0.180902],
+   "z": ["0", 0.0]
+  },
+  "home_load_reader_total_variation": {
+   "xy": ["1/20*sqrt(5)", 0.111803],
+   "xz": ["1/8 - 1/40*sqrt(5)", 0.069098],
+   "yz": ["1/8 + 1/40*sqrt(5)", 0.180902]
+  },
+  "rank_band_of_S_to_ports_of_R": 1,
+  "port_law_at_R_given_arrival": {
+   "x": ["0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"],
+   "y": ["0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"],
+   "z": null
+  },
+  "port_reader_total_variation": {
+   "xy": ["0", 0.0]
+  }
+ },
+ "one_contact_first_of_the_route": {
+  "gateway_seam_S_port_R_port": [0, 0],
+  "load_one_at_R": {
+   "x": ["0", 0.0],
+   "y": ["1/8 - 1/40*sqrt(5)", 0.069098],
+   "z": ["1/8 + 1/40*sqrt(5)", 0.180902]
+  },
+  "home_load_reader_total_variation": {
+   "xy": ["1/8 - 1/40*sqrt(5)", 0.069098],
+   "xz": ["1/8 + 1/40*sqrt(5)", 0.180902],
+   "yz": ["1/20*sqrt(5)", 0.111803]
+  },
+  "rank_band_of_S_to_ports_of_R": 1,
+  "port_law_at_R_given_arrival": {
+   "x": null,
+   "y": ["1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"],
+   "z": ["1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+  },
+  "port_reader_total_variation": {
+   "yz": ["0", 0.0]
+  }
+ },
+ "whole_stock_route": {
+  "contacts": 84,
+  "every_contact_is_a_seam_of_the_joined_pair": true,
+  "word_is_the_exchange_of_corresponding_addresses": true,
+  "load_one_at_R": {
+   "x": ["1", 1.0],
+   "y": ["1", 1.0],
+   "z": ["1", 1.0]
+  },
+  "home_load_reader_total_variation": {
+   "xy": ["0", 0.0],
+   "xz": ["0", 0.0],
+   "yz": ["0", 0.0]
+  },
+  "rank_band_of_S_to_ports_of_R": 3,
+  "port_law_at_R_given_arrival": {
+   "x": ["0", "1/8 - 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "0", "1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "0", "1/8 + 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "0"],
+   "y": ["1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)", "0", "0", "1/8 + 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "0", "0", "1/8 - 1/40*sqrt(5)"],
+   "z": ["1/8 + 1/40*sqrt(5)", "0", "0", "1/8 + 1/40*sqrt(5)", "0", "1/8 - 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "0", "1/8 + 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "1/8 - 1/40*sqrt(5)", "1/8 + 1/40*sqrt(5)"]
+  },
+  "port_reader_total_variation": {
+   "xy": ["1/2 + 1/10*sqrt(5)", 0.723607],
+   "xz": ["1/2 + 1/10*sqrt(5)", 0.723607],
+   "yz": ["1/2 + 1/10*sqrt(5)", 0.723607]
+  }
+ },
+ "closed_cell_exchange_and_route": {
+  "cell_multiplicities_of_adjacency_levels": {
+   "5": 1,
+   "-1": 5,
+   "sqrt(5)": 3,
+   "-sqrt(5)": 3
+  },
+  "one_closed_cell_commuting_operators": 44,
+  "exchange_and_route_commute_and_route_is_an_involution": true,
+  "spectral_projectors_verified": true,
+  "joint_multiplicities": {
+   "level 80 of 2H, route sign +1": 1,
+   "level 80 of 2H, route sign -1": 1,
+   "level 86 of 2H, route sign +1": 5,
+   "level 86 of 2H, route sign -1": 5,
+   "level 85 - sqrt(5) of 2H, route sign +1": 3,
+   "level 85 - sqrt(5) of 2H, route sign -1": 3,
+   "level 85 + sqrt(5) of 2H, route sign +1": 3,
+   "level 85 + sqrt(5) of 2H, route sign -1": 3
+  },
+  "commuting_operators": 88,
+  "value_projectors_on_S_and_R_commute_with_exchange_and_route": true,
+  "value_projectors_are_orthogonal_and_sum_to_the_band": true,
+  "band_level_of_2H": "85 - sqrt(5)",
+  "band_level_multiplicity": 3,
+  "every_band_value_has_that_level": true
+ },
+ "collar_exchange_alone": {
+  "two_cells_S_R": {
+   "gates": [
+    [2, 13]
+   ],
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "band_directions_of_S_that_reach_R_at_some_exposure": 1
+  },
+  "guide_P_S_R": {
+   "gates": [
+    [3, 12],
+    [14, 25]
+   ],
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "band_directions_of_S_that_reach_R_at_some_exposure": 2,
+   "total_variation_at_the_reported_exposure": 0.603301,
+   "arrival_probability_xyz": [0.001134, 0.003401, 0.000895],
+   "exposure": 13,
+   "values": "yz"
+  },
+  "S_with_three_full_peers": {
+   "gates": [
+    [3, 12],
+    [14, 25],
+    [20, 46]
+   ],
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "band_directions_of_S_that_reach_R_at_some_exposure": 2,
+   "total_variation_at_the_reported_exposure": 0.156049,
+   "arrival_probability_xyz": [0.001034, 0.004469, 0.0],
+   "exposure": 13,
+   "values": "xy"
+  },
+  "level1_hexagon": {
+   "gates": [
+    [2, 13],
+    [22, 32],
+    [24, 39],
+    [37, 50],
+    [56, 70],
+    [63, 0]
+   ],
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "band_directions_of_S_that_reach_R_at_some_exposure": 2,
+   "total_variation_at_the_reported_exposure": 0.646557,
+   "arrival_probability_xyz": [0.001196, 0.003491, 0.000825],
+   "exposure": 13,
+   "values": "yz"
+  }
+ },
+ "levels_of_S_with_three_held_receivers": {
+  "0-2-8": {
+   "distinct_levels_of_the_15": 10,
+   "square_free_factors_degree_and_multiplicity": [
+    [5, 1],
+    [5, 2]
+   ],
+   "multiplicity_of_each_reported_band_derived_level": [1, 2, 2],
+   "closed_cell_band_level_is_an_exact_level": false,
+   "level1_owners": 32,
+   "port_maps_of_the_cell_that_cycle_the_mouths": 2,
+   "distinct_band_derived_levels": 2
+  },
+  "1-3-10": {
+   "distinct_levels_of_the_15": 10,
+   "square_free_factors_degree_and_multiplicity": [
+    [5, 1],
+    [5, 2]
+   ],
+   "multiplicity_of_each_reported_band_derived_level": [1, 2, 2],
+   "closed_cell_band_level_is_an_exact_level": false,
+   "level1_owners": 24,
+   "port_maps_of_the_cell_that_cycle_the_mouths": 2,
+   "distinct_band_derived_levels": 2
+  },
+  "0-1-2": {
+   "distinct_levels_of_the_15": 13,
+   "square_free_factors_degree_and_multiplicity": [
+    [1, 3],
+    [12, 1]
+   ],
+   "multiplicity_of_each_reported_band_derived_level": [1, 1, 1],
+   "closed_cell_band_level_is_an_exact_level": true,
+   "level1_owners": 8,
+   "port_maps_of_the_cell_that_cycle_the_mouths": 0,
+   "distinct_band_derived_levels": 3
+  },
+  "0-2-3": {
+   "distinct_levels_of_the_15": 13,
+   "square_free_factors_degree_and_multiplicity": [
+    [1, 3],
+    [12, 1]
+   ],
+   "multiplicity_of_each_reported_band_derived_level": [1, 1, 1],
+   "closed_cell_band_level_is_an_exact_level": true,
+   "level1_owners": 8,
+   "port_maps_of_the_cell_that_cycle_the_mouths": 0,
+   "distinct_band_derived_levels": 3
+  },
+  "0-3-10": {
+   "distinct_levels_of_the_15": 13,
+   "square_free_factors_degree_and_multiplicity": [
+    [1, 3],
+    [12, 1]
+   ],
+   "multiplicity_of_each_reported_band_derived_level": [1, 1, 1],
+   "closed_cell_band_level_is_an_exact_level": true,
+   "level1_owners": 4,
+   "port_maps_of_the_cell_that_cycle_the_mouths": 0,
+   "distinct_band_derived_levels": 3
+  },
+  "1-2-10": {
+   "distinct_levels_of_the_15": 13,
+   "square_free_factors_degree_and_multiplicity": [
+    [1, 3],
+    [12, 1]
+   ],
+   "multiplicity_of_each_reported_band_derived_level": [1, 1, 1],
+   "closed_cell_band_level_is_an_exact_level": true,
+   "level1_owners": 4,
+   "port_maps_of_the_cell_that_cycle_the_mouths": 0,
+   "distinct_band_derived_levels": 3
+  }
+ },
+ "agrees_with_the_first_method": {
+  "collar exchange, two_cells_S_R: gates, rank and band projector": true,
+  "collar exchange, guide_P_S_R: total variation and arrival": true,
+  "collar exchange, guide_P_S_R: gates, rank and band projector": true,
+  "collar exchange, S_with_three_full_peers: total variation and arrival": true,
+  "collar exchange, S_with_three_full_peers: gates, rank and band projector": true,
+  "collar exchange, level1_hexagon: total variation and arrival": true,
+  "collar exchange, level1_hexagon: gates, rank and band projector": true,
+  "mouth triple 0-2-8": true,
+  "mouth triple 1-3-10": true,
+  "mouth triple 0-1-2": true,
+  "mouth triple 0-2-3": true,
+  "mouth triple 0-3-10": true,
+  "mouth triple 1-2-10": true,
+  "one_contact_on_the_fixture_gateway: home-load reader": true,
+  "one_contact_on_the_fixture_gateway: port reader": true,
+  "one_contact_first_of_the_route: home-load reader": true,
+  "one_contact_first_of_the_route: port reader": true,
+  "whole_stock_route: home-load reader": true,
+  "whole_stock_route: port reader": true,
+  "commuting operators of the closed-cell exchange and the route": true,
+  "band level and its multiplicity": true
+ },
+ "all_agree": true
+}

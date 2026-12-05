@@ -1,0 +1,205 @@
+# Row 06 · Spin ħ/2
+
+**Well-posed observation with a mechanism clause.** The requirement names the field of the electron state as the
+carrier of the angular momentum. Official requirement ([OW-06](../../../../evaluation/openwave_criteria.json)):
+"Measure angular momentum of magnitude ℏ/2 carried by the field of the same electron state." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`, radius-7,904 manifest
+SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. Row record: the
+[electron decision record](../row_02/defect_comparison/electron_decision/README.md) with its
+[spin readings](../row_02/defect_comparison/electron_decision/spin_measurement/weak-lift.json). Exact test of the
+open premise: [spin and exchange](../premises/spin_and_exchange/README.md).
+
+## The observation
+
+No instrument reads angular momentum "in the field" of an electron. Physicists read four things.
+
+1. **Two outcomes on every axis.** A Stern-Gerlach magnet splits a beam of silver atoms into two spots (1922).
+2. **The half-angle law.** The second of two analyzers, turned by θ, passes with probability cos²(θ/2).
+3. **One unit per flip.** Reversing the magnetization of an iron rod turns the rod (Einstein and de Haas): each
+   reversed electron hands over one unit ħ, the step from +ħ/2 to −ħ/2.
+4. **A sign after a full turn.** A neutron spin turned once in one interferometer arm inverts the fringe (1975).
+
+In an OPH universe **P** prepares one charge-identified excitation, the lower weak single that source 1431127786
+delivers to observer 1431127787 on footprint 4293383343, and a parked copy as phase reference. **R**, the receiver,
+holds three calibrated directions of its own (its sky; on one cell twelve bearings) and points a two-outcome analyzer
+along any direction of that sky. The three owners facing R's gateways read the charge on the closed cut around R.
+They compare: (i) two outcomes on every axis; (ii) the flip probability sin²(θ/2) when the analyzer is turned by θ
+about an axis perpendicular to it, (5−√5)/8 and (5+√5)/8 at one and two turns of 72°; (iii) a turned arm against the
+parked arm after one and two full turns of R's chart; (iv) charge −1 on the cut in every branch. All are probabilities
+on R's records; no duration enters. The magnitude is the eigenvalue ½, in units of ħ, of the generator of R's turns.
+
+## The chain
+
+The chain runs from one observer's records to a two-valued reading. Its first open link is link 5.
+
+1. **proved** *An observer has a sky.*
+   [Flagship `thm:rank-three`, L1262-1274](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262):
+   the slow response of a cell has exactly three directions, on which the sixty proper carrier maps act faithfully and
+   isometrically (Lean [`selected_band_action_faithful`](../../../../../Lean/Screen/PortGramA5Isometry.lean#L115)).
+   [`thm:source-causal-precursor`, L1539-1566, F2](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1539):
+   unit directions, S² and future null rays are equivalent (Lean
+   [`futureNullRayEquivCelestial`](../../../../../Lean/Geometry/CelestialNullCone.lean#L123)). Holds in one cell; as
+   decoded space it consumes the realization map M1
+   ([L3031-3033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3031)), open.
+2. **standard, imported; finite part proved** *The group of the sky and its two-valued lift.*
+   [Flagship `eq:lorentz`, L1518-1525](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1518):
+   Conf⁺(S²) ≅ PSL(2,ℂ) ≅ SO⁺(3,1), "imported and not source-derived"
+   ([microphysics paper L2402-2405](../../../../../paper/screen_microphysics_and_observer_synchronization.tex#L2402)).
+   The rotations of R's sky are the subgroup SO(3) that fixes R's frame. A ↦ (H ↦ AHA†) maps SL(2,ℂ) onto SO⁺(3,1)
+   with kernel {±I}, and SU(2) onto SO(3): a sky point is a rank-one matrix ξξ†, which fixes its two-component
+   coordinate ξ up to a phase, and with a tangent direction up to a sign (Penrose and Rindler, Spinors and
+   Space-Time). Lean holds the model ([`det_toMatrix`](../../../../../Lean/Geometry/CanonicalLorentzModule.lean#L100)),
+   a Lorentz-valued cocycle of chart overlaps as a declared contract
+   ([`LorentzOverlapCocycle.act_cocycle`](../../../../../Lean/Geometry/LorentzOverlapCocycle.lean#L108)) and the
+   cover of the sixty rotations
+   ([`slToPort_ker`, `slToPort_neg_one`](../../../../../Lean/Screen/SL2F5PortCover.lean#L65)); none covers SL(2,ℂ).
+3. **proved, then standard** *Records fix a description up to phase.*
+   [Flagship `thm:born`, L1119-1139](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1119):
+   every record probability is a trace;
+   [particle paper, "Classical records select no coherent phase", L332-338](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L332).
+   Two descriptions of one public history
+   ([`thm:confluence`, L977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)) whose sky
+   charts differ by a rotation agree on every probability, so the map between them is unitary up to phase and
+   rotations act through SU(2) (Wigner; Bargmann; Weinberg, The Quantum Theory of Fields, vol. 1, ch. 2). On an
+   irreducible record space the full turn is (−1)^{2j}: two values.
+4. **standard** *Two levels force the sign.* The sixty rotations have no two-dimensional irreducible representation.
+   Their cover has two: 2, with Bloch vector in the slow band (R's directions), and 2′, with Bloch vector in the
+   conjugate band; both have full turn −1, and 2′ first occurs inside spin 7/2 (character table of the binary
+   icosahedral group; the [exact test of this premise](../premises/spin_and_exchange/README.md) decomposes every
+   record space into its nine characters). So a two-level record at fixed charge that follows R's directions has
+   full turn −1 and magnitude ½. The analyzer names the type: flip probabilities at two turns and one turn of 72°
+   have ratio (3+√5)/2 = 2.618 for 2 and (3−√5)/2 = 0.382 for 2′.
+5. **open (first open link)** *Such a record on the charge-identified excitation:* two levels at fixed charge on which
+   the rotations of R's sky act, independently of the internal currents. The stack takes it as a premise: the
+   spin-doublet premise of
+   [`prop:defect-statistics`, L114-120](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L114); the
+   commuting actions on ℂ²⊗ℂ¹⁵ with "physical-spin central element −I on all thirty states" and the test they have to
+   pass ([gauge paper L482-503](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L482));
+   the Weyl fields in the hypothesis of
+   [`thm:hypercharge`, L895-908](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L895).
+   "On that law the spin doublet is a premise"
+   ([particle paper L105-108](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L105)), and
+   "a conjugate scalar doublet has the same internal numbers"
+   ([flagship L1837-1839](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1837)). Lean
+   [`InheritanceMatrix`, row 2](../../../../../Lean/QFT/InheritanceMatrix.lean#L43): the finite observer net carries
+   no symmetry-group action. To be proved or measured: a lift of the overlap cocycle to SL(2,ℂ) that acts on this
+   excitation at fixed charge with type 2.
+6. **proved, measured** *The sign that one cell carries is the weak one.* The full turn of the carrier's rotation
+   cover acts on the code as diag(1,1,1,−1,−1) = e^{iπ·6Y}
+   ([flagship L2202-2204](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2202)). Lean
+   [`hCube_trivial_on_realized_weights`](../../../../../Lean/Screen/Z6Descent.lean#L99): the weak centre equals the
+   hypercharge half-turn on every realized weight;
+   [`no_universal_fermion_minus_one`](../../../../../Lean/Screen/Z6Descent.lean#L106): no central element is −1 on
+   all five matter multiplets. A record invariant under weak rotations has mean charge Y, and the weak doublets have
+   Y = −1/2 (L), +1/6 (Q), +1/2 (H) (gauge paper `thm:hypercharge`): odd multiples of e/6. The
+   [exact test of this premise](../premises/spin_and_exchange/README.md) finds this on the law: on one cell, under the
+   declared rechartings (120 lifts, a declared intervention), booked moves or both, every invariant record with full
+   turn −1 has mean code charge an odd multiple of e/6 and none sits at −e. Measured: the weak analyzer turns 144°
+   per turn of 72°, ratio 0.3848 (joint 99%: 0.364 to 0.406) against 0.382 and 2.618
+   ([weak-lift record](../row_02/defect_comparison/electron_decision/spin_measurement/weak-lift.json)); address
+   patterns at fixed charge read +1 after a full turn (11,661 bright, 0 dark,
+   [transport record](../row_02/defect_comparison/electron_decision/spin_measurement/transport.json)). So the weak
+   pair as a whole carries the weak sign. That sign marks weak doublets and no spin: it is +1 on the charged singlet.
+   The spatial sign is −1 on all five multiplets and sits at fixed charge −e, an even multiple of e/6. An electron's
+   chiral halves differ in the first and share the second.
+7. **standard, conditional on link 5** *The clause on the carrier.* The literal clause needs a derived field whose
+   contribution supplies the ½. One candidate is the effective spin-½ field itself: the excitation is a quantum of
+   it, J generates its sky rotations, and at rest ħ/2 is the circulating momentum density of the wave field
+   (Belinfante 1939; Ohanian, "What is spin?", 1986). The other is the seam field: a charge whose transport around
+   the twenty faces of R's sky returns loop phases that sum to 2π carries its half unit as a flux (the full turn is
+   (−1)^k on a port space of flux k,
+   [fragment L106-108](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L106)). Neither is on record.
+   The first consumes link 5. For the second, the registered exchange has unit amplitude, and the loop reader of
+   [row 05](row_05.md) reads no phase on the tested face
+   ([exact test of that premise](../premises/seam_field_on_matter/README.md)).
+
+## The premises
+
+Register ids refer to the [register of observables and premises](../../../../../docs/registers/OBSERVABLES.json).
+
+- **PR-47** spacetime Spin and fermion-chirality attachment: Open, derivable; `ow-06-angular-momentum` and
+  `spin-statistics` are Open. The [exact test of this premise](../premises/spin_and_exchange/README.md) stops one
+  mechanism on one cell; excitations over several cells and rotations of a larger region are outside its domain.
+- **M1** with PR-52 (Partial) and PR-164 (Open): R's directions as decoded space beyond one cell, and calibrated
+  bearings ([flagship L2879-2885](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2879)).
+- **PR-59** exterior grammar behind the hypercharges: Demonstrated, declared.
+- The [criteria file](../../../../evaluation/openwave_criteria.json) holds no note of this law for OW-06.
+
+## The experiment
+
+**E06, link 5: the sky turn at fixed charge.** The exact test of the premise turned the stock inside one cell; this
+test turns the sky of the observer. It discharges the spin-doublet premise of `prop:defect-statistics` in the form
+the gauge paper asks for
+([L500-503](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L500)):
+rotations identified on R's own directions, independent of the internal currents. It serves [row 05](row_05.md)
+(link 6 there), [row 07](row_07.md) (rotation route) and the spin clauses of rows 11, 13, 25 and 31.
+
+- **Preparation and observers.** Source 1431127786 on footprint 4293383343 releases the lower single to R = 1431127787
+  with the partner reading upper; a parked copy is the phase reference. R holds its slow-band directions, a path
+  meter and every two-outcome analyzer it can apply at fixed charge; the owners on R's closed cut read the charge.
+- **What turns.** R's chart of bearings (the labels of its twelve directions, the analyzer axis, the address word of
+  the turned arm), by a booked coordinate turn ([`compile_rotation`](../row_02/compact_lepton_tag.py#L170)). A
+  recharting is implemented internally (premise A2,
+  [flagship L1976-1983](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1976); a declared
+  intervention on this law, [recharting certificate](../../coupled/gauge/atomic-rechart.json)) and acts on the code.
+  Here no pulse acts on the code; readers (c) check it.
+- **Readings.** (a) A fixed analyzer perpendicular to the arrival bearing, after one and two turns of 72° about it.
+  (b) The path meter after k = 1 to 10 such turns. (c) Code charge and closed cut in every branch. (d) The phase of
+  three analyzer filters around each of the twenty faces of R's sky, summed. (e) The loop phase of the charge itself,
+  carried around each of the twenty faces with no applied field, summed: the loop reader of row 05.
+- **The premise holds if** (a) reads (5−√5)/8 and (5+√5)/8, (b) reads bright (1 + cos(36°k))/2, so 0 at k = 5 and 1
+  at k = 10, (c) reads −1 throughout and (d) reads 2π. By link 4, (a) with (c) gives the sign and the magnitude.
+  Reading (e) belongs to the literal clause alone: 2π if a seam field carries the half unit, 0 if the two-valued
+  record travels with the excitation.
+- **Controls that can fail.** A planted record of type 2 at fixed charge has to pass (a) to (d) (the exact test of
+  the premise: ratio 2.618, full turn −1). The declared weak lift has to give 0.382 in (a) and to break (c): its code
+  charge reads −e with probability (3−√5)/8 after the first turn. Address patterns have to read +1 in (b). A changed
+  law that keeps alphabet, routing and symmetry and drops the candidate record has to lose the result.
+- **On record.** The weak-lift ratio, the +1 of the address patterns, and a calculated band with supplied projectors:
+  π/10 per face and sum 2π in its geometric setting, 7π/10 and 7 × 2π in its weak setting, charge reader between 1/3
+  and 2/3 ([radial record](../row_02/defect_comparison/electron_decision/spin_measurement/radial.json)). Not yet
+  shown: a record for which (a) and (c) hold together.
+- **Where and size.** The exact census of subspaces at charge −e that the sky turns map into themselves, on one cell
+  and on the 43-unit chamber of the electron decision record (minutes); then the
+  [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) with 16,384 conditioned inputs per
+  bank.
+
+## The challenge
+
+The wording names the field of the electron state as the carrier of the angular momentum. The reading behind it is
+natural: a classical wave with circulating energy carries angular momentum. In ordinary quantum field theory the
+electron is a quantum of its field, only the total angular momentum exchanged with an apparatus is read, and its
+division into field and matter parts depends on the description. The clause and the OPH account of the same readings
+are tracked apart.
+
+**Literal clause.** Angular momentum ħ/2 carried by a field of the same excitation is not yet shown. It needs a
+derived field whose contribution supplies the ½: the effective spin-½ field, or a seam field through which the charge
+carries its half unit as a flux. Neither is on record on the tested law.
+
+**Alternate explanation.** Angular momentum is the generator of the rotations of an observer's own sky acting on its
+records, and ħ/2 is the eigenvalue ½ of a two-valued record at fixed charge. This account assigns the ½ to no
+carrier. It is a distinct claim, conditional on the open link 5, and it is no result on the literal clause.
+
+The two give the same two outcomes on every axis, the same half-angle law and the same sign after a full turn. They
+differ in reading (e) of the experiment: 2π over the closed sky when a seam field carries the half unit, 0 when the
+two-valued record travels with the excitation.
+
+## Answer to OpenWave
+
+The row asks for angular momentum ħ/2 carried by the field of the electron state. An observer in an OPH universe
+holds three directions of its own, and the rotations of that sky act on its records through the two-valued group
+SU(2), so a two-level record at fixed charge that follows those directions has magnitude ½ and returns −1 after one
+full turn; this implication is proved up to textbook steps. Measured on the Reciprocal Seam law: the charge-identified
+excitation reads −0.99647, its weak pair turns at twice the rate of the sky (ratio 0.385 against 0.382 for the weak
+frame and 2.618 for spin ½), and its address patterns read +1 after a full turn. An exact one-cell test shows that the
+sign on one cell is the weak one: every record with full turn −1 has a mean charge that is an odd multiple of e/6,
+the identity weak centre = e^{iπ·6Y}, which marks weak doublets and no spin.
+
+**Literal clause.** Angular momentum carried by a field of the same excitation is not yet shown. It needs a derived
+field that supplies the ½, and none is on record.
+
+**Alternate explanation.** The ½ as the eigenvalue of a two-valued record under the rotations of the observer's own
+sky is not yet shown either: no two-level record at fixed charge −e that those rotations move is on record. It is the
+record that separates a lepton from a scalar doublet with the same charges. This account is tracked apart and counts
+as no result on the literal clause.

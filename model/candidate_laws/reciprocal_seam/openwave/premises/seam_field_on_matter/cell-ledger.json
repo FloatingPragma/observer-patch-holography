@@ -1,0 +1,109 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+ },
+ "a_strict_write_ledger": {
+  "forward": {
+   "seam_0_1_reading_before_thirds": "4/3",
+   "terms": [
+    {
+     "stocks_at_0_1": [4, 5],
+     "collar": [0, 2],
+     "written_shift_thirds": "3",
+     "change_of_half_sum_of_squared_seam_readings": "17/2"
+    },
+    {
+     "stocks_at_0_1": [5, 4],
+     "collar": [0, 2],
+     "written_shift_thirds": "0",
+     "change_of_half_sum_of_squared_seam_readings": "0"
+    },
+    {
+     "stocks_at_0_1": [4, 5],
+     "collar": [1, 2],
+     "written_shift_thirds": "3",
+     "change_of_half_sum_of_squared_seam_readings": "17/2"
+    },
+    {
+     "stocks_at_0_1": [5, 4],
+     "collar": [1, 2],
+     "written_shift_thirds": "0",
+     "change_of_half_sum_of_squared_seam_readings": "0"
+    }
+   ]
+  },
+  "blank": {
+   "seam_0_1_reading_before_thirds": "-1/3",
+   "terms": [
+    {
+     "stocks_at_0_1": [4, 5],
+     "collar": [0, 2],
+     "written_shift_thirds": "3",
+     "change_of_half_sum_of_squared_seam_readings": "7/2"
+    },
+    {
+     "stocks_at_0_1": [5, 4],
+     "collar": [0, 2],
+     "written_shift_thirds": "0",
+     "change_of_half_sum_of_squared_seam_readings": "0"
+    },
+    {
+     "stocks_at_0_1": [4, 5],
+     "collar": [1, 2],
+     "written_shift_thirds": "3",
+     "change_of_half_sum_of_squared_seam_readings": "7/2"
+    },
+    {
+     "stocks_at_0_1": [5, 4],
+     "collar": [1, 2],
+     "written_shift_thirds": "0",
+     "change_of_half_sum_of_squared_seam_readings": "0"
+    }
+   ]
+  },
+  "reverse": {
+   "seam_0_1_reading_before_thirds": "-2",
+   "terms": [
+    {
+     "stocks_at_0_1": [4, 5],
+     "collar": [0, 2],
+     "written_shift_thirds": "3",
+     "change_of_half_sum_of_squared_seam_readings": "-3/2"
+    },
+    {
+     "stocks_at_0_1": [5, 4],
+     "collar": [0, 2],
+     "written_shift_thirds": "0",
+     "change_of_half_sum_of_squared_seam_readings": "0"
+    },
+    {
+     "stocks_at_0_1": [4, 5],
+     "collar": [1, 2],
+     "written_shift_thirds": "3",
+     "change_of_half_sum_of_squared_seam_readings": "-3/2"
+    },
+    {
+     "stocks_at_0_1": [5, 4],
+     "collar": [1, 2],
+     "written_shift_thirds": "0",
+     "change_of_half_sum_of_squared_seam_readings": "0"
+    }
+   ]
+  },
+  "matter_records_identical_in_all_three_settings": true,
+  "rule": "change = shift * incident reading + shift^2 / 2, in (e/3)^2"
+ },
+ "b_bookkeeping_against_registered_row05_replay": {
+  "held_seam": [7, 10],
+  "contrast_in_e_after_two_waits": "-1/81",
+  "registered_value": "-1/81"
+ },
+ "c_settings_of_S_as_registered_round_trips": {
+  "row 5 forward loop 1-0-7-1": "reverse (k = -1)",
+  "row 5 reverse loop 1-7-0-1": "forward (k = +1)"
+ }
+}

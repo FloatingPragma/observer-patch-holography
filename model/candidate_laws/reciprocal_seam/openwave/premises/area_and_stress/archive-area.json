@@ -1,0 +1,272 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "archive_area.py",
+ "inputs": {
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "collider_area_json_sha256": "8bab6e4b106b32cb13c922e0247f1fd2bb8b80995a854e18bf374dcb033eb8e7",
+  "level1_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "level1_primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "level2_archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "level2_primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976"
+ },
+ "levels": [
+  {
+   "level": 1,
+   "owners": 80,
+   "enrolled_seams": 105,
+   "births": [
+    [1, 3],
+    [10, 11],
+    [25, 66]
+   ],
+   "seams_checked_by_brute_force": 96,
+   "birth_probability_least": "115836555082/4747561509943",
+   "birth_probability_greatest": "2/49",
+   "expected_births": "654681712879241570192/191581231380566414401",
+   "observer_balls": 847,
+   "two_cell_cuts": 120,
+   "matched_volume": {
+    "observer_balls: coin_count against own_boundary_words": {
+     "pairs": 2303,
+     "least": "1",
+     "greatest": "1",
+     "pooled": "1"
+    },
+    "observer_balls: coin_count against carrier_sides": {
+     "pairs": 2218,
+     "least": "-1",
+     "greatest": "3/2",
+     "pooled": "-5/5938"
+    },
+    "observer_balls: coin_count against enrolled_rim_seams": {
+     "pairs": 5705,
+     "least": "-2",
+     "greatest": "2",
+     "pooled": "4/6433"
+    },
+    "observer_balls: coin_count against rim_matching": {
+     "pairs": 2236,
+     "least": "-3",
+     "greatest": "2",
+     "pooled": "-116/5869"
+    },
+    "observer_balls: coin_count against shell_count": {
+     "pairs": 4875,
+     "least": "-3",
+     "greatest": "2",
+     "pooled": "-2/7143"
+    },
+    "observer_balls: mean_coin_count against own_boundary_words": {
+     "pairs": 2303,
+     "least": "-1087041856765650752/3909821048582988049",
+     "greatest": "26819682130/96889010407",
+     "pooled": "-986375362466449487760/252695644190967100594919"
+    },
+    "observer_balls: mean_coin_count against carrier_sides": {
+     "pairs": 2218,
+     "least": "-289863046877158681/3909821048582988049",
+     "greatest": "3631359934663/33232930569601",
+     "pooled": "24900340542901985557503/1137609351937803368713138"
+    },
+    "observer_balls: mean_coin_count against enrolled_rim_seams": {
+     "pairs": 5705,
+     "least": "-964152051546/33232930569601",
+     "greatest": "2957222592028/33232930569601",
+     "pooled": "39765710606651340622949/1232442061471183743841633"
+    },
+    "observer_balls: mean_coin_count against rim_matching": {
+     "pairs": 2236,
+     "least": "-839755039716055184/3909821048582988049",
+     "greatest": "9017777417864/33232930569601",
+     "pooled": "48250068187807506989964/1124390246972544286119469"
+    },
+    "observer_balls: mean_coin_count against shell_count": {
+     "pairs": 4875,
+     "least": "-839755039716055184/3909821048582988049",
+     "greatest": "1154364956776/4747561509943",
+     "pooled": "49368123473638237400063/1368464735751385898066343"
+    },
+    "two_cell_cuts: coin_count against own_boundary_words": {
+     "pairs": 1209,
+     "least": "1",
+     "greatest": "1",
+     "pooled": "1"
+    },
+    "two_cell_cuts: coin_count against carrier_sides": {
+     "pairs": 0
+    },
+    "two_cell_cuts: coin_count against enrolled_rim_seams": {
+     "pairs": 3782,
+     "least": "-1",
+     "greatest": "2",
+     "pooled": "1/21"
+    },
+    "two_cell_cuts: coin_count against rim_matching": {
+     "pairs": 351,
+     "least": "0",
+     "greatest": "2",
+     "pooled": "4/39"
+    },
+    "two_cell_cuts: mean_coin_count against own_boundary_words": {
+     "pairs": 1209,
+     "least": "-940/16807",
+     "greatest": "10236572848/96889010407",
+     "pooled": "6158783924136892239/3065299702089062630416"
+    },
+    "two_cell_cuts: mean_coin_count against carrier_sides": {
+     "pairs": 0
+    },
+    "two_cell_cuts: mean_coin_count against enrolled_rim_seams": {
+     "pairs": 3782,
+     "least": "-276561552212778940/191581231380566414401",
+     "greatest": "1680276009625597528/27368747340080916343",
+     "pooled": "129017661433180605308/4023205858991894702421"
+    },
+    "two_cell_cuts: mean_coin_count against rim_matching": {
+     "pairs": 351,
+     "least": "170/16807",
+     "greatest": "1972/16807",
+     "pooled": "105960374665054279616/1724231082425097729609"
+    }
+   }
+  },
+  {
+   "level": 2,
+   "owners": 320,
+   "enrolled_seams": 411,
+   "births": [
+    [1, 66],
+    [8, 20],
+    [10, 11],
+    [17, 28],
+    [36, 148],
+    [84, 87],
+    [100, 103],
+    [101, 266],
+    [122, 125],
+    [166, 167],
+    [177, 188],
+    [193, 204],
+    [218, 289],
+    [234, 235],
+    [250, 253],
+    [257, 259],
+    [264, 267],
+    [276, 279],
+    [277, 285],
+    [310, 311]
+   ],
+   "seams_checked_by_brute_force": 379,
+   "birth_probability_least": "6464448/282475249",
+   "birth_probability_greatest": "2/49",
+   "expected_births": "5079305944445885158877548021770/378818692265664781682717625943",
+   "observer_balls": 6743,
+   "two_cell_cuts": 480,
+   "matched_volume": {
+    "observer_balls: coin_count against own_boundary_words": {
+     "pairs": 62492,
+     "least": "1",
+     "greatest": "1",
+     "pooled": "1"
+    },
+    "observer_balls: coin_count against carrier_sides": {
+     "pairs": 51053,
+     "least": "-5/2",
+     "greatest": "5/2",
+     "pooled": "14075/708484"
+    },
+    "observer_balls: coin_count against enrolled_rim_seams": {
+     "pairs": 106007,
+     "least": "-5",
+     "greatest": "5",
+     "pooled": "68333/1166517"
+    },
+    "observer_balls: coin_count against rim_matching": {
+     "pairs": 57426,
+     "least": "-5",
+     "greatest": "5",
+     "pooled": "33039/370594"
+    },
+    "observer_balls: coin_count against shell_count": {
+     "pairs": 99762,
+     "least": "-5",
+     "greatest": "5",
+     "pooled": "41935/604414"
+    },
+    "observer_balls: mean_coin_count against own_boundary_words": {
+     "pairs": 62492,
+     "least": "-311203722646223506/558545864083284007",
+     "greatest": "997447180463612/1628413597910449",
+     "pooled": "413755682993404776705868152144698/21943830386873163808534783918000161"
+    },
+    "observer_balls: mean_coin_count against carrier_sides": {
+     "pairs": 51053,
+     "least": "-144800459694/678223072849",
+     "greatest": "184735769709/678223072849",
+     "pooled": "2243242438098953444305872221393123/134193491185573623592849257249300206"
+    },
+    "observer_balls: mean_coin_count against enrolled_rim_seams": {
+     "pairs": 106007,
+     "least": "-29733365912396877356052222902/378818692265664781682717625943",
+     "greatest": "233788728413832/1628413597910449",
+     "pooled": "1566769104919161965181618625258646/49099827160629609348242079651350059"
+    },
+    "observer_balls: mean_coin_count against rim_matching": {
+     "pairs": 57426,
+     "least": "-67961092608062/232630513987207",
+     "greatest": "30334611465193036/79792266297612001",
+     "pooled": "3209019786976125187759054695972741/70193967220750887051462527934360071"
+    },
+    "observer_balls: mean_coin_count against shell_count": {
+     "pairs": 99762,
+     "least": "-459959452294080/1628413597910449",
+     "greatest": "1515649264204580356/3909821048582988049",
+     "pooled": "4428535622577255496183496401707010/114481660533529756677989045583356201"
+    },
+    "two_cell_cuts: coin_count against own_boundary_words": {
+     "pairs": 30173,
+     "least": "1",
+     "greatest": "1",
+     "pooled": "1"
+    },
+    "two_cell_cuts: coin_count against carrier_sides": {
+     "pairs": 0
+    },
+    "two_cell_cuts: coin_count against enrolled_rim_seams": {
+     "pairs": 65785,
+     "least": "-2",
+     "greatest": "2",
+     "pooled": "80/2233"
+    },
+    "two_cell_cuts: coin_count against rim_matching": {
+     "pairs": 10511,
+     "least": "-1",
+     "greatest": "2",
+     "pooled": "880/10511"
+    },
+    "two_cell_cuts: mean_coin_count against own_boundary_words": {
+     "pairs": 30173,
+     "least": "-567376/5764801",
+     "greatest": "4399372/40353607",
+     "pooled": "172626185817514079700021700836/45837061764145438583608832739103"
+    },
+    "two_cell_cuts: mean_coin_count against carrier_sides": {
+     "pairs": 0
+    },
+    "two_cell_cuts: mean_coin_count against enrolled_rim_seams": {
+     "pairs": 65785,
+     "least": "-21609695501155396/3909821048582988049",
+     "greatest": "132568144/1977326743",
+     "pooled": "26475141264188354560226355394990/845902139829229457497508458730719"
+    },
+    "two_cell_cuts: mean_coin_count against rim_matching": {
+     "pairs": 10511,
+     "least": "-3936504/282475249",
+     "greatest": "40/343",
+     "pooled": "221389948320938656138325610711000/3981763274404402520267044966286873"
+    }
+   }
+  }
+ ]
+}

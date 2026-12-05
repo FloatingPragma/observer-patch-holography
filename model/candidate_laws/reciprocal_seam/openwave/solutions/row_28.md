@@ -1,0 +1,183 @@
+# Row 28 · Cosmological constant
+
+**Well-posed on observer records.** Official requirement ([OW-28](../../../../evaluation/openwave_criteria.json)):
+"Obtain a cosmological constant that explains acceleration from the model dynamics, identify outstanding gaps and give
+a falsification test." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Level 202 radius-7,904
+[run manifest](../../runs/level202-r7904/manifest.json) SHA-256
+`c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`; complete spheres of Levels 1 to 4, [run
+manifest](../../runs/manifest.json) SHA-256 `dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a`. Every
+cited record keeps its own input digest. Row record: [row 28](../row_28/README.md). Level 202 is the declared premise
+for our universe and is not derived here. The row asks for a value (links 1 to 5), its gaps (the open links and the
+premises) and a test that can fail (the experiment).
+
+## The observation
+
+Astronomers read three kinds of record. Photometers and spectrographs give the peak brightness of Type Ia supernovae
+against redshift, and the distant ones are fainter than a decelerating expansion predicts. Galaxy surveys read the
+acoustic ruler in pair counts along and across the line of sight. Microwave telescopes read the angular scale of the
+acoustic peaks. A flat ΛCDM fit needs a constant vacuum term and fits it: Planck 2018 gives `Λ = 1.08914e-52 m^-2`.
+
+In an OPH universe these are readings of named observers. Two freely falling observers on the vacuum branch compare
+their agreed separation `D` at successive readings of their own calibrated clocks and find `D''/D = c²Λ/3`. On the
+static branch observer 0 (the central receiver, key 1597151118) ranges a stationary shell of beacons of area `A_s` and
+reads their lapse `q = T_emit/T_rec` from successive crests of one identified signal: `A_s/A_202 + q² = 1`, and `q =
+sech(H_Λ T/2)` for a beacon with prompt round-trip time `T` on observer 0's clock. The late survey instrument is a
+further observer. It reads directions, spectra and source pairs on its accessible past.
+
+## The chain
+
+1. **declared** The carrier. The screen is the Level 202 sphere of `C = 20·4^202 ≈ 8.2632e122` cells, one observer per
+   cell (premise A1; [Level 202 fragment,
+   L1-15](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L1); Lean
+   [`ObservedSphere.level`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L17),
+   [`ObservedSphere.cells`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L20),
+   [`ObservedSphere.observed_cells`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L27);
+   register PR-205).
+2. **declared** The cell area. Each cell carries `P* l_P²`. `P* = 1.6309682414` is the certified root of the declared
+   source map `P = φ + √π/A(P)` in its gauge-width variant, with `A` the declared coupling readout ([flagship
+   `sec:closure-principle`,
+   L2742-2752](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2742); [closure fragment,
+   L38-40](../../../../../paper/tex_fragments/CLOSURE_PRINCIPLE.tex#L38)), and `l_P = 1.616255e-35 m` is measured.
+   This gives `A_202 = C P* l_P² = 3.52057e53 m²` ([Level 202 fragment,
+   L22-27](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L22)). Register PR-17, Open.
+3. **open (first open link)** The screen is the horizon. `A_202` is the proper area of one round de Sitter horizon of
+   the same observers: hypothesis `screen_horizon` of Lean
+   [`ObservedSphere.level202_amplitudes_from_horizon_area`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L32)
+   ([Level 202 fragment, L26-29](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L26); [vacuum
+   paper, L89-106](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L89); register PR-207,
+   with the capacity form PR-105). It consumes a shell area and a clock lapse on one shell, or two waist areas on one
+   clock.
+   [`ObservedSphere.fixed_screen_allows_larger_horizon`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L118)
+   proves that a screen of fixed area is an interior shell of any larger static horizon with a suitable lapse, so the
+   identification needs its own record.
+4. **standard**, on an **open** branch. The de Sitter relations `A_H = 12π/Λ` and `H_Λ² = c²Λ/3` (hypotheses
+   `deSitter_area`, `vacuum_clock`; any text on general relativity) hold on the Einstein branch that the law's own
+   records have to supply ([row 26](row_26.md), [row 27](row_27.md); register `einstein` Conditional, PR-112 Open).
+   The horizon also has to carry the area coefficient `η*` of ordinary matter, since `l_P` is that of the measured
+   `G_N = 1/(4η*)` ([spacetime paper,
+   L1518-1520](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1518)).
+5. **proved** The theorem and the value.
+   [`ObservedSphere.level202_amplitudes_from_horizon_area`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L32)
+   turns links 3 and 4 into `Λ l_P² = 12π/(C P*)` ([Level 202 fragment `eq:discrete-screen-lambda`,
+   L30-33](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L30)). With links 1 and 2: `Λ =
+   1.07082e-52 m^-2`, `H_Λ = 55.2674 km/s/Mpc`, `D''/D = 3.20803e-36 s^-2` ([Level 202 fragment
+   `tab:level202-constants`, L52-82](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L52)). The
+   Planck length alone carries a relative uncertainty of 2.2e-5 in `Λ`, so the value is quoted to six digits. Further
+   digits of a printed evaluation are arithmetic on the rounded `l_P`.
+6. **proved** The same value at every epoch. A screen that keeps its cell count, cell area and identification has
+   `(w0, wa) = (-1, 0)` on the comoving clocks of the FLRW branch ([vacuum paper,
+   L426-438](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L426); Lean
+   [`FixedCapacityWLaw.CapacityLaw.w_eq_neg_one_of_constN`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean#L127)).
+   The constancy is **declared** (register PR-104 Partial, PR-139 Open).
+7. **standard**, with **open** inputs. From the constant to the astronomers' records: `D''/D = c²Λ/3 > 0` on the
+   vacuum branch and `3ä/a = Λ - 4πG(ρ + 3p)` with matter ([vacuum paper,
+   L260-277](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L260)). `H0 = H_Λ/√(1 -
+   Ω_m)` (Lean
+   [`ObservedSphere.present_clock_rate`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L397))
+   uses the supplied matter fraction 0.3153 (register PR-206). A native matter fraction, a native sound ruler and the
+   relation of received spectral intervals to the observers' clock intervals are not yet shown ([BAO and ΛCDM,
+   L5](../../../../../code/cosmology/level202_screen/BAO_LCDM.md); [BAO check, L20](../row_28/BAO_OBSERVER_CHECK.md)).
+
+**The value against the published fits.** Every OPH entry is conditional on links 1 to 4, every offset uses the
+standard redshift and clock interpretation, and all cosmology lies outside the [falsification programme,
+L94-100](../../../../../docs/OPH_FALSIFICATION_PROGRAM.md).
+
+| Quantity | OPH at the declared level | Published fit | Offset | Scope |
+| --- | --- | --- | --- | --- |
+| `Λ` | `1.07082e-52 m^-2` | Planck 2018 flat ΛCDM central values: `1.08914e-52` | 1.68 percent lower, inside the benchmark's uncertainty of about 2.7 percent. CMB-only posterior: 0.35 standard deviations below the mean | The CMB data share information with the selection of the level ([level selection and posterior](../../../mamenas_visser/openwave/gravity_geometry/row28_level/README.md)) |
+| `Λ l_P²` | `2.79729e-122` | DESI DR2 BAO+CMB flat ΛCDM chains: `(2.96770 ± 0.03978)e-122`, central 95 percent `[2.88997, 3.04530]e-122` | 4.28 posterior standard deviations below the mean. No integer level lies inside the 95 percent interval | Same sharing. The papers state this tension ([Level 202 fragment, L48-50](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L48)) |
+| `Ω_Λ h²` | 0.305449, rigid to about 2e-5 at fixed level | Planck 0.3107, DESI DR2 BAO+CMB 0.3240 | The same two offsets | [vacuum paper, L309-315](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L309) |
+| Vacuum rate | 55.267 km/s/Mpc. Levels 201 and 203 give 110.535 and 27.634 | 99 percent band 34.508 to 94.555 from two radial BAO distances and stellar differential ages | Level 202 alone lies in the band on the integer grid | This is the selection of the level. It is no test of it ([Level 202 fragment, L8-15](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L8)) |
+| `H0` | 66.79 ± 0.36 with the supplied `Ω_m = 0.3153 ± 0.0073` | Planck 67.4 ± 0.5. Distance ladder 73.04 ± 1.04 | 1.2 and 6.0 in units of the quoted width of each fit | OPH fixes `H_Λ`. `H0` and the age of 13.92 Gyr need a measured matter fraction ([vacuum paper, L316-326](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L316)) |
+| `(w0, wa)` | `(-1, 0)` exactly | DESI DR2 `w0 wa` chains: BAO+CMB, then with Pantheon+, Union3 and DESY5 | 2.61, 2.60, 3.38 and 3.93 standard deviations from the fitted means (normal equivalent of the two-parameter distance) | The point is shared with base ΛCDM, so agreement gives OPH no distinctive support. These are data seen before registration ([postdiction ledger](../../../../../code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md)) |
+| BAO distances | No native sound ruler and no native matter fraction | Thirteen DESI DR2 distances | `χ² = 21.466` on nominally 12 degrees of freedom with the Planck drag ruler and one fitted matter amplitude ([level selection and posterior, L67](../../../mamenas_visser/openwave/gravity_geometry/row28_level/README.md)). With the shared ruler and no fit: 65.73 for the OPH substitution, 29.42 for the Planck curve | A control that inserts the OPH vacuum rate into the standard conversion. It is no native prediction ([BAO check, L16](../row_28/BAO_OBSERVER_CHECK.md)) |
+
+## The premises
+
+Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
+what [the exact test of this premise](../premises/horizon_area/README.md) found on complete spheres of Levels 1 to 4.
+
+| Premise of the chain | Register | On the tested law | The exact test |
+| --- | --- | --- | --- |
+| Level 202 carrier | PR-205, Demonstrated | Declared. The integer was pinned with two radial BAO distances and stellar differential ages ([Level 202 fragment, L8-15](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L8)) | No task of the test |
+| Cell area `P* l_P²` | PR-17, Open | Declared calibration. The CODATA coupling reads back `P = 1.6309682094` ([closure fragment, L40-43](../../../../../paper/tex_fragments/CLOSURE_PRINCIPLE.tex#L40)) | Not tested |
+| The calibrated screen area is the horizon area that its observers measure | PR-207, Open | An added beacon clock on sampled replicas of the Level 202 radius-3,000 certified core ([beacon observation](../row_28/beacon_observation/results.json), journal SHA-256 `678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318`) reads `q = 0.99997528`, 99 percent interval `[0.99910304, 1.00084828]`. The interval contains one, so a flat and two de Sitter descriptions fit the same records ([vacuum paper, L174-205](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L174)) | The screen as the horizon, the screen as an interior shell of a larger static horizon and a flat description give identical journals on every complete sphere, because the journal rule holds no clock reading and no proper area. An observer's record horizon is its enrolled component by the renewal rule. It is no reading of a de Sitter horizon and says nothing about PR-207, which is not established and not excluded |
+| Capacity form: the correctable public capacity of that horizon is `C P*/4` nats | PR-105, Open | Exact bounds on record: zero writable nats for the sealed sharp journal at fixed preparation, at most `ln(2)/2 = 0.3466` nats per cell from strict births, at least `ln(20)/5 = 0.5991` with external writes, against `P*/4 = 0.4077` ([direct horizon code, items 1 and 2](../row_28/direct_horizon_code/README.md), [fixed capacity, L30](../row_28/fixed_capacity/README.md)) | The joint journal of all observers carries 1.9476 bits per cell, beside 0.5882 bits (0.4077 nats) for `P*/4`. That number is the Shannon entropy of the preparation draws (loads 1/7, 5/7, 1/7 and offers 15/16), because the journals are a one-to-one image of the home loads and the enrolled gateways. It is a different quantity from the capacity `log M_ε` of the papers, which counts recoverable endogenous writes. The papers state that these journals copy the preparers' registers and form no horizon repertoire ([capacity fragment, L293-297](../../../../../paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex#L293)). PR-105 for a restricted horizon code at a declared tolerance is not tested |
+| de Sitter branch and flat comoving clocks | PR-112 Open, `einstein` Conditional, PR-16 Open, PR-52 Partial | Waits for the premises of [row 26](row_26.md) and [row 27](row_27.md) | Not tested |
+| One area coefficient for the horizon and for ordinary matter | PR-28, Partial | Not yet shown: no proper area is read on this law, hence no `η` ([row 26](row_26.md); gate G6, [spacetime paper `tab:rs-premises`, L1366](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1366)) | Not tested |
+| A clock unit in seconds and a constant screen along the history | PR-15 Open, PR-104 Partial, PR-139 Open | One clock unit from Level 10 to Level 202. The law fixes no duration per journal version. The census is constant by construction | Not tested |
+| Matter fraction, for `H0` and the age only | PR-206, Demonstrated | Supplied: Planck 0.3153 | Not tested |
+
+## The experiment
+
+**For PR-207, the area route (hypothesis `screen_horizon`).**
+
+- Preparation and observers: complete spheres of the same law on Levels 8, 10 and 13 at proper durations matched as
+  1:4:32, Level 13 held out ([cross-level plan](../row_28/LEVEL_SCALING.md)). The central observer of each sphere
+  reads on its own clock the lapse `q` of each beacon of a stationary shell, from successive crests of one identified
+  signal on hands whose dependence on proper time is independently established, and ranges an arc of the same round
+  shell, which gives `A_s`. Alternatively it surveys the waist areas `W(T)`, `W(2T)` and a held `W(4T)`.
+- Comparison: `A_s/A_L + q² = 1` with `A_L = 20·4^L a_L` (Lean
+  [`ObservedSphere.static_shell_area_readback`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L99),
+  [`ObservedSphere.horizon_area_from_shell`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L110)),
+  or `W(2T)(1 + W(T)/A_H)² = 4 W(T)`
+  ([`ObservedSphere.deSitter_diamond_double_duration`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L273)),
+  and across levels the rate ratio 32:8:1 ([`LevelScaling.normalized_rate_sq`](../row_28/LevelScaling.lean#L17)). At
+  matched `H T = 0.9` the identification predicts `W(2T)/W(T) = 2.88251` and `W(4T)/W(T) = 5.03622`, and a flat
+  description 4 and 16.
+- Control that can fail: the reader has to return the supplied radius on a planted static de Sitter arrangement
+  (radius 2.5 is on record, [vacuum paper,
+  L225-226](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L225)). The hands on record
+  read the ratio of their booked exposures, exactly one at equal duty on all 63 mark pairs and 0.49998054 when one
+  exposure is doubled ([vacuum paper,
+  L190-198](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L190)): they resolve a change
+  of hand rate and hold no information on a static lapse.
+- Where, size and what it discharges: the [Large Defect
+  Collider](https://github.com/muellerberndt/large-defect-collider) on Level 8 (1,310,720 owners) and Level 10
+  (20,971,520 owners), once a proper clock and a prompt signal are qualified on a small complete sphere. That
+  instrument is not yet shown, and rows 20, 21, 26, 27, 29 and 30 wait for it as well: the two rulers that a reader
+  compiles from the agreed order carry no unit of time and identify no signal ([clock and
+  ruler](../premises/clock_and_ruler/README.md)). The record discharges `screen_horizon` at the tested levels. The
+  transfer to Level 202 needs the identification and the same cell area at both levels with an exact transport
+  implication. A direct Level 202 reading is far below any resolution: granting 100 Planck times of proper round-trip
+  flight, the lapse deficit is about `1.17e-119` ([criterion note, L33](../row_28/simpler_route/CRITERION.md)).
+
+**For PR-105, the capacity route.** On the complete Level 1 and Level 2 spheres (80 and 320 owners), bound from both
+sides `log M_ε`, the number of messages that the admitted readers recover after every admitted continuation, for a
+record class derived from the repair and transport laws, with policy, continuation menu and tolerance frozen before
+the count. Comparison: `C P*/4 = 32.62` and `130.48` nats. Control that can fail: the counter has to return the three
+bounds on record. A class chosen with 0.4077 in view would calibrate this row.
+
+**The tests in the sky.** A confirmed evolving `w` contradicts the fixed screen with its cell-area calibration and
+horizon identification ([vacuum paper,
+L436-438](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L436)). That test is registered
+as [FZ-13](../../../../../docs/FROZEN_PREDICTION_LADDER.md#fz-13) for the first DESI DR3 release, as a conditional
+branch. A vacuum amplitude that stays away from `Ω_Λ h² = 0.305449` as the data sharpen contradicts the same premises.
+No frozen registration is attached to that amplitude.
+
+## The challenge
+
+The wording names a cosmological constant that explains acceleration from the model dynamics, and it needs no
+background. A reading of "acceleration" takes the stretching of a space that holds the observers; on observer records
+it is the second difference of the separation that two freely falling observers agree on, taken on their own clocks. A
+reading of "from the model dynamics" takes something that evolves to produce the constant; in OPH the mechanism is a
+screen of fixed cell count and cell area, whose horizon area is fixed, and `Λ = 12π/A` is that area read as a
+curvature. In standard physics too `Λ` is a geometric constant of the Einstein equation; a vacuum energy is an
+interpretation. A Friedmann equation with a fitted `Λ` is a familiar equation with a fitted constant and no
+explanation of it.
+
+## Answer to OpenWave
+
+The row asks for a cosmological constant from the model's own mechanism, with its gaps and a falsification test. In
+OPH our universe is the declared Level 202 screen of `20·4^202` cells of calibrated area `P* l_P²`, and if that screen
+is the de Sitter horizon that its observers measure, a theorem checked in Lean gives `Λ = 12π/A = 1.07082e-52 m^-2`,
+the same at every epoch of the screen, so that `w = -1` and two freely falling observers record `D''/D = c²Λ/3` on
+their own clocks. Proved are that implication and the equation of state of a fixed screen. Measured on the model are
+one clock unit across levels and beacon lapses whose interval contains one, which a flat description also gives. Open
+are the identification of the screen with the horizon, the calibration of the cell area, the Einstein branch on the
+law's own records and a native matter fraction and sound ruler, and the level is supplied (it was selected with BAO
+distances and stellar ages). The tests that can fail are a stationary shell whose surveyed area and lapse violate
+`A_s/A + q² = 1`, an evolving `w` (registered for the first DESI DR3 release) and a vacuum amplitude away from `Ω_Λ h²
+= 0.305449`, which stands 4.28 posterior standard deviations below the DESI DR2 BAO+CMB flat fit.

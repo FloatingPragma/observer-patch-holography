@@ -1,0 +1,136 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "release_data_read": false,
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806"
+ },
+ "full_turn_z": {
+  "colour_block_identity": true,
+  "weak_block_minus_identity": true,
+  "port_map_identity": true,
+  "weak_determinant_one_on_every_lift": true
+ },
+ "group_average_of_lower_projector_equals_half_identity": {
+  "1 weak stocks, lower projector on stock 1": true,
+  "2 weak stocks, lower projector on stock 1": true,
+  "2 weak stocks, lower projector on stock 2": true,
+  "3 weak stocks, lower projector on stock 1": true,
+  "3 weak stocks, lower projector on stock 2": true,
+  "3 weak stocks, lower projector on stock 3": true
+ },
+ "one_cell_fillings": {
+  "fillings_with_at_most_12_stocks": 455,
+  "fillings_with_odd_k": 203,
+  "odd_k_fillings_whose_mean_is_an_odd_multiple_of_e_over_6": 203,
+  "odd_k_fillings_with_mean_minus_e": 0
+ },
+ "fixed_charge_reader": {
+  "code block (upper, lower, double), declared recharting": {
+   "fixed_charge_dimension": 2,
+   "largest_invariant_dimension": 1,
+   "full_turn_plus_one_dimension": 1,
+   "full_turn_minus_one_dimension": 0,
+   "weight_on_lower_rows_is_zero": true
+  },
+  "code x port address, recharting and booked permutation together": {
+   "fixed_charge_dimension": 24,
+   "largest_invariant_dimension": 12,
+   "full_turn_plus_one_dimension": 12,
+   "full_turn_minus_one_dimension": 0,
+   "weight_on_lower_rows_is_zero": true
+  },
+  "code x port address, booked permutation only": {
+   "fixed_charge_dimension": 24,
+   "largest_invariant_dimension": 24,
+   "full_turn_plus_one_dimension": 24,
+   "full_turn_minus_one_dimension": 0,
+   "weight_on_lower_rows_is_zero": false
+  },
+  "code x port address, declared recharting only": {
+   "fixed_charge_dimension": 24,
+   "largest_invariant_dimension": 12,
+   "full_turn_plus_one_dimension": 12,
+   "full_turn_minus_one_dimension": 0,
+   "weight_on_lower_rows_is_zero": true
+  },
+  "2 weak stocks, total code charge 0 e": {
+   "fixed_charge_dimension": 1,
+   "largest_invariant_dimension": 0,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 0
+  },
+  "2 weak stocks, total code charge -1 e": {
+   "fixed_charge_dimension": 2,
+   "largest_invariant_dimension": 1,
+   "full_turn_plus_one_dimension": 1,
+   "full_turn_minus_one_dimension": 0
+  },
+  "2 weak stocks, total code charge -2 e": {
+   "fixed_charge_dimension": 1,
+   "largest_invariant_dimension": 0,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 0
+  },
+  "3 weak stocks, total code charge 0 e": {
+   "fixed_charge_dimension": 1,
+   "largest_invariant_dimension": 0,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 0
+  },
+  "3 weak stocks, total code charge -1 e": {
+   "fixed_charge_dimension": 3,
+   "largest_invariant_dimension": 0,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 0
+  },
+  "3 weak stocks, total code charge -2 e": {
+   "fixed_charge_dimension": 3,
+   "largest_invariant_dimension": 0,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 0
+  },
+  "3 weak stocks, total code charge -3 e": {
+   "fixed_charge_dimension": 1,
+   "largest_invariant_dimension": 0,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 0
+  },
+  "the 4 charge-keeping lifts alone, code block": {
+   "fixed_charge_dimension": 2,
+   "largest_invariant_dimension": 2,
+   "full_turn_plus_one_dimension": 1,
+   "full_turn_minus_one_dimension": 1,
+   "weight_on_lower_rows_is_zero": false
+  }
+ },
+ "charge_keeping_subgroup": {
+  "lifts_keeping_the_lower_line": 4,
+  "pairwise_commuting": true,
+  "cyclic_generated_by_one_lift": true
+ },
+ "controls": {
+  "changed charges (both weak levels read -e), code block": {
+   "fixed_charge_dimension": 3,
+   "largest_invariant_dimension": 3,
+   "full_turn_plus_one_dimension": 1,
+   "full_turn_minus_one_dimension": 2
+  },
+  "changed charges, code x port address, recharting and booked permutation together": {
+   "fixed_charge_dimension": 36,
+   "largest_invariant_dimension": 36,
+   "full_turn_plus_one_dimension": 12,
+   "full_turn_minus_one_dimension": 24
+  },
+  "declared two-level record turned by the Galois conjugate of the weak block, code held": {
+   "fixed_charge_dimension": 4,
+   "largest_invariant_dimension": 4,
+   "full_turn_plus_one_dimension": 0,
+   "full_turn_minus_one_dimension": 4
+  }
+ }
+}

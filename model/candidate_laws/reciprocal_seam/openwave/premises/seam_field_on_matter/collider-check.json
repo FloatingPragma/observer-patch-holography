@@ -1,0 +1,318 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": "2026120113",
+ "inputs_sha256": {
+  "docs/LSS/engine/lss.wasm": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+  "docs/LSS/native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+  "docs/LSS/whole-sphere.js": "6dc15e5caa1d1525ed6de7e2e799b5001f9644f5be9f472c3cc607380afe34c3",
+  "docs/LSS/sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+  "docs/LSS/sphere-geometry.js": "6f9fee813ea1e3665991391be7ca8934a71d87e36f6ccf8a54224ab68dc45bdf",
+  "docs/LSS/causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532"
+ },
+ "engine": {
+  "sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "electric_pin": "161baf823dbdb809627b254cf5c2020964460dc2"
+ },
+ "cell_seams": [
+  [0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 8], [1, 9], [2, 3], [2, 4], [2, 6], [2, 10], [2, 11],
+  [3, 4], [3, 6], [3, 8], [3, 9], [4, 5], [4, 9], [4, 11], [5, 9], [5, 11], [6, 7], [6, 8], [6, 10], [7, 8], [7, 10],
+  [8, 9], [10, 11]
+ ],
+ "level1": {
+  "owners": 80,
+  "enrolled_seams": 105,
+  "strict_seams_with_rank": [[1, 3, 36], [10, 11, 32], [25, 66, 8]],
+  "faces": 18,
+  "smallest_route": [1, 18, 28, 66, 25],
+  "face_free_seam": [0, 3],
+  "home_loads_on_route": {
+   "1": 2,
+   "18": 1,
+   "25": 2,
+   "28": 0,
+   "66": 0
+  },
+  "services": {
+   "strict": 3,
+   "quiet": 102,
+   "abstained": 15
+  }
+ },
+ "kernel_terms_operation_left_right_new_left_new_right_amplitude_halves_coin_collar_change": [
+  ["repair", 0, 0, 0, 0, 2, null, null, 0], ["repair", 0, 1, 0, 1, 2, null, null, 0],
+  ["repair", 0, 2, 0, 2, 2, null, null, 0], ["repair", 0, 3, 0, 3, 2, null, null, 0],
+  ["repair", 0, 4, 0, 4, 2, null, null, 0], ["repair", 0, 5, 0, 5, 2, null, null, 0],
+  ["repair", 0, 6, 4, 5, 1, 0, -2, 0], ["repair", 0, 6, 5, 4, -1, 0, -2, -3], ["repair", 0, 6, 4, 5, 1, 1, -2, 0],
+  ["repair", 0, 6, 5, 4, -1, 1, -2, -3], ["repair", 1, 0, 1, 0, 2, null, null, 0],
+  ["repair", 1, 1, 1, 1, 2, null, null, 0], ["repair", 1, 2, 1, 2, 2, null, null, 0],
+  ["repair", 1, 3, 1, 3, 2, null, null, 0], ["repair", 1, 4, 1, 4, 2, null, null, 0],
+  ["repair", 1, 5, 1, 5, 2, null, null, 0], ["repair", 1, 6, 1, 6, 2, null, null, 0],
+  ["repair", 2, 0, 2, 0, 2, null, null, 0], ["repair", 2, 1, 2, 1, 2, null, null, 0],
+  ["repair", 2, 2, 2, 2, 2, null, null, 0], ["repair", 2, 3, 2, 3, 2, null, null, 0],
+  ["repair", 2, 4, 2, 4, 2, null, null, 0], ["repair", 2, 5, 2, 5, 2, null, null, 0],
+  ["repair", 2, 6, 2, 6, 2, null, null, 0], ["repair", 3, 0, 3, 0, 2, null, null, 0],
+  ["repair", 3, 1, 3, 1, 2, null, null, 0], ["repair", 3, 2, 3, 2, 2, null, null, 0],
+  ["repair", 3, 3, 3, 3, 2, null, null, 0], ["repair", 3, 4, 3, 4, 2, null, null, 0],
+  ["repair", 3, 5, 3, 5, 2, null, null, 0], ["repair", 3, 6, 3, 6, 2, null, null, 0],
+  ["repair", 4, 0, 4, 0, 2, null, null, 0], ["repair", 4, 1, 4, 1, 2, null, null, 0],
+  ["repair", 4, 2, 4, 2, 2, null, null, 0], ["repair", 4, 3, 4, 3, 2, null, null, 0],
+  ["repair", 4, 4, 4, 4, 2, null, null, 0], ["repair", 4, 5, 4, 5, 2, null, null, 0],
+  ["repair", 4, 6, 4, 6, 2, null, null, 0], ["repair", 5, 0, 5, 0, 2, null, null, 0],
+  ["repair", 5, 1, 5, 1, 2, null, null, 0], ["repair", 5, 2, 5, 2, 2, null, null, 0],
+  ["repair", 5, 3, 5, 3, 2, null, null, 0], ["repair", 5, 4, 5, 4, 2, null, null, 0],
+  ["repair", 5, 5, 5, 5, 2, null, null, 0], ["repair", 5, 6, 5, 6, 2, null, null, 0], ["repair", 6, 0, 4, 5, 1, 0, 2, 3],
+  ["repair", 6, 0, 5, 4, -1, 0, 2, 0], ["repair", 6, 0, 4, 5, 1, 1, 2, 3], ["repair", 6, 0, 5, 4, -1, 1, 2, 0],
+  ["repair", 6, 1, 6, 1, 2, null, null, 0], ["repair", 6, 2, 6, 2, 2, null, null, 0],
+  ["repair", 6, 3, 6, 3, 2, null, null, 0], ["repair", 6, 4, 6, 4, 2, null, null, 0],
+  ["repair", 6, 5, 6, 5, 2, null, null, 0], ["repair", 6, 6, 6, 6, 2, null, null, 0],
+  ["exchange", 0, 0, 0, 0, 2, null, null, 0], ["exchange", 0, 1, 1, 0, 2, null, null, 1],
+  ["exchange", 0, 2, 2, 0, 2, null, null, 1], ["exchange", 0, 3, 3, 0, 2, null, null, 1],
+  ["exchange", 0, 4, 4, 0, 2, null, null, 0], ["exchange", 0, 5, 5, 0, 2, null, null, -3],
+  ["exchange", 0, 6, 6, 0, 2, null, null, -3], ["exchange", 1, 0, 0, 1, 2, null, null, -1],
+  ["exchange", 1, 1, 1, 1, 2, null, null, 0], ["exchange", 1, 2, 2, 1, 2, null, null, 0],
+  ["exchange", 1, 3, 3, 1, 2, null, null, 0], ["exchange", 1, 4, 4, 1, 2, null, null, -1],
+  ["exchange", 1, 5, 5, 1, 2, null, null, -4], ["exchange", 1, 6, 6, 1, 2, null, null, -4],
+  ["exchange", 2, 0, 0, 2, 2, null, null, -1], ["exchange", 2, 1, 1, 2, 2, null, null, 0],
+  ["exchange", 2, 2, 2, 2, 2, null, null, 0], ["exchange", 2, 3, 3, 2, 2, null, null, 0],
+  ["exchange", 2, 4, 4, 2, 2, null, null, -1], ["exchange", 2, 5, 5, 2, 2, null, null, -4],
+  ["exchange", 2, 6, 6, 2, 2, null, null, -4], ["exchange", 3, 0, 0, 3, 2, null, null, -1],
+  ["exchange", 3, 1, 1, 3, 2, null, null, 0], ["exchange", 3, 2, 2, 3, 2, null, null, 0],
+  ["exchange", 3, 3, 3, 3, 2, null, null, 0], ["exchange", 3, 4, 4, 3, 2, null, null, -1],
+  ["exchange", 3, 5, 5, 3, 2, null, null, -4], ["exchange", 3, 6, 6, 3, 2, null, null, -4],
+  ["exchange", 4, 0, 0, 4, 2, null, null, 0], ["exchange", 4, 1, 1, 4, 2, null, null, 1],
+  ["exchange", 4, 2, 2, 4, 2, null, null, 1], ["exchange", 4, 3, 3, 4, 2, null, null, 1],
+  ["exchange", 4, 4, 4, 4, 2, null, null, 0], ["exchange", 4, 5, 5, 4, 2, null, null, -3],
+  ["exchange", 4, 6, 6, 4, 2, null, null, -3], ["exchange", 5, 0, 0, 5, 2, null, null, 3],
+  ["exchange", 5, 1, 1, 5, 2, null, null, 4], ["exchange", 5, 2, 2, 5, 2, null, null, 4],
+  ["exchange", 5, 3, 3, 5, 2, null, null, 4], ["exchange", 5, 4, 4, 5, 2, null, null, 3],
+  ["exchange", 5, 5, 5, 5, 2, null, null, 0], ["exchange", 5, 6, 6, 5, 2, null, null, 0],
+  ["exchange", 6, 0, 0, 6, 2, null, null, 3], ["exchange", 6, 1, 1, 6, 2, null, null, 4],
+  ["exchange", 6, 2, 2, 6, 2, null, null, 4], ["exchange", 6, 3, 3, 6, 2, null, null, 4],
+  ["exchange", 6, 4, 4, 6, 2, null, null, 3], ["exchange", 6, 5, 5, 6, 2, null, null, 0],
+  ["exchange", 6, 6, 6, 6, 2, null, null, 0], ["withhold", 0, 0, 0, 0, 2, null, null, 0],
+  ["withhold", 0, 1, 0, 1, 2, null, null, 0], ["withhold", 0, 2, 0, 2, 2, null, null, 0],
+  ["withhold", 0, 3, 0, 3, 2, null, null, 0], ["withhold", 0, 4, 0, 4, 2, null, null, 0],
+  ["withhold", 0, 5, 0, 5, 2, null, null, 0], ["withhold", 0, 6, 0, 6, 2, null, null, 0],
+  ["withhold", 1, 0, 1, 0, 2, null, null, 0], ["withhold", 1, 1, 1, 1, 2, null, null, 0],
+  ["withhold", 1, 2, 1, 2, 2, null, null, 0], ["withhold", 1, 3, 1, 3, 2, null, null, 0],
+  ["withhold", 1, 4, 1, 4, 2, null, null, 0], ["withhold", 1, 5, 1, 5, 2, null, null, 0],
+  ["withhold", 1, 6, 1, 6, 2, null, null, 0], ["withhold", 2, 0, 2, 0, 2, null, null, 0],
+  ["withhold", 2, 1, 2, 1, 2, null, null, 0], ["withhold", 2, 2, 2, 2, 2, null, null, 0],
+  ["withhold", 2, 3, 2, 3, 2, null, null, 0], ["withhold", 2, 4, 2, 4, 2, null, null, 0],
+  ["withhold", 2, 5, 2, 5, 2, null, null, 0], ["withhold", 2, 6, 2, 6, 2, null, null, 0],
+  ["withhold", 3, 0, 3, 0, 2, null, null, 0], ["withhold", 3, 1, 3, 1, 2, null, null, 0],
+  ["withhold", 3, 2, 3, 2, 2, null, null, 0], ["withhold", 3, 3, 3, 3, 2, null, null, 0],
+  ["withhold", 3, 4, 3, 4, 2, null, null, 0], ["withhold", 3, 5, 3, 5, 2, null, null, 0],
+  ["withhold", 3, 6, 3, 6, 2, null, null, 0], ["withhold", 4, 0, 4, 0, 2, null, null, 0],
+  ["withhold", 4, 1, 4, 1, 2, null, null, 0], ["withhold", 4, 2, 4, 2, 2, null, null, 0],
+  ["withhold", 4, 3, 4, 3, 2, null, null, 0], ["withhold", 4, 4, 4, 4, 2, null, null, 0],
+  ["withhold", 4, 5, 4, 5, 2, null, null, 0], ["withhold", 4, 6, 4, 6, 2, null, null, 0],
+  ["withhold", 5, 0, 5, 0, 2, null, null, 0], ["withhold", 5, 1, 5, 1, 2, null, null, 0],
+  ["withhold", 5, 2, 5, 2, 2, null, null, 0], ["withhold", 5, 3, 5, 3, 2, null, null, 0],
+  ["withhold", 5, 4, 5, 4, 2, null, null, 0], ["withhold", 5, 5, 5, 5, 2, null, null, 0],
+  ["withhold", 5, 6, 5, 6, 2, null, null, 0], ["withhold", 6, 0, 6, 0, 2, null, null, 0],
+  ["withhold", 6, 1, 6, 1, 2, null, null, 0], ["withhold", 6, 2, 6, 2, 2, null, null, 0],
+  ["withhold", 6, 3, 6, 3, 2, null, null, 0], ["withhold", 6, 4, 6, 4, 2, null, null, 0],
+  ["withhold", 6, 5, 6, 5, 2, null, null, 0], ["withhold", 6, 6, 6, 6, 2, null, null, 0]
+ ],
+ "cases": {
+  "one cell, face (0, 1, 7)": {
+   "face_value_thirds_at_start": {
+    "forward": "-3",
+    "blank": "0",
+    "reverse": "3"
+   },
+   "D1": {
+    "registers": [30, 20],
+    "readings": {
+     "forward": {
+      "matter": [0.5, 0.5],
+      "joint": [1, 0.5]
+     },
+     "blank": {
+      "matter": [0.5, 0.5],
+      "joint": [1, 0.5]
+     },
+     "reverse": {
+      "matter": [0.5, 0.5],
+      "joint": [1, 0.5]
+     }
+    },
+    "planted": {
+     "1/6 turn": {
+      "matter": [0.5, 0.5],
+      "joint": [0.7500000000000002, 0.9330127018922194],
+      "closed_form": [0.75, 0.4330127018922193]
+     },
+     "1/360 turn": {
+      "matter": [0.5000000000000002, 0.5000000000000002],
+      "joint": [0.9999238475781961, 0.5087262032186419],
+      "closed_form": [0.9999238475781956, 0.008726203218641756]
+     },
+     "2^-20 turn": {
+      "matter": [0.5, 0.5],
+      "joint": [0.9999999999910236, 0.5000029960562264],
+      "closed_form": [0.9999999999910236, 0.0000029960562263212138]
+     }
+    }
+   },
+   "D2": {
+    "registers": [19, 11],
+    "readings": {
+     "forward": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "blank": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "reverse": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     }
+    },
+    "planted": {
+     "1/6 turn": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [0.7500000000000003, 0.06698729810778077],
+      "closed_form": [0.75, 0.4330127018922193]
+     },
+     "1/360 turn": {
+      "matter": [0.5000000000000002, 0.5000000000000002],
+      "joint": [0.9999238475781961, 0.4912737967813585],
+      "closed_form": [0.9999238475781956, 0.008726203218641756]
+     },
+     "2^-20 turn": {
+      "matter": [0.5, 0.5],
+      "joint": [0.9999999999910237, 0.49999700394377367],
+      "closed_form": [0.9999999999910236, 0.0000029960562263212138]
+     }
+    }
+   },
+   "D3": {
+    "crossed_seam": [1, 7],
+    "registers": [13, 6],
+    "seam_value_thirds_at_start": {
+     "forward": "5/3",
+     "blank": "0",
+     "reverse": "-5/3"
+    },
+    "readings": {
+     "forward": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "blank": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "reverse": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     }
+    }
+   }
+  },
+  "Level 1 sphere, route (1, 18, 28, 66, 25)": {
+   "face_value_thirds_at_start": {
+    "forward": "-5",
+    "blank": "0",
+    "reverse": "5"
+   },
+   "D1": {
+    "registers": [5, 1],
+    "readings": {
+     "forward": {
+      "matter": [0.5, 0.5],
+      "joint": [1, 0.5]
+     },
+     "blank": {
+      "matter": [0.5, 0.5],
+      "joint": [1, 0.5]
+     },
+     "reverse": {
+      "matter": [0.5, 0.5],
+      "joint": [1, 0.5]
+     }
+    },
+    "planted": {
+     "1/6 turn": {
+      "matter": [0.5000000000000003, 0.5000000000000003],
+      "joint": [0.7500000000000004, 0.06698729810778072],
+      "closed_form": [0.75, 0.4330127018922193]
+     },
+     "1/360 turn": {
+      "matter": [0.5, 0.5],
+      "joint": [0.9999238475781959, 0.4912737967813583],
+      "closed_form": [0.9999238475781956, 0.008726203218641756]
+     },
+     "2^-20 turn": {
+      "matter": [0.5, 0.5],
+      "joint": [0.9999999999910236, 0.49999700394377367],
+      "closed_form": [0.9999999999910236, 0.0000029960562263212138]
+     }
+    }
+   },
+   "D2": {
+    "registers": [5, 1],
+    "readings": {
+     "forward": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "blank": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "reverse": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     }
+    },
+    "planted": {
+     "1/6 turn": {
+      "matter": [0.5000000000000002, 0.5000000000000002],
+      "joint": [0.7500000000000002, 0.9330127018922194],
+      "closed_form": [0.75, 0.4330127018922193]
+     },
+     "1/360 turn": {
+      "matter": [0.5000000000000001, 0.5000000000000001],
+      "joint": [0.9999238475781957, 0.5087262032186418],
+      "closed_form": [0.9999238475781956, 0.008726203218641756]
+     },
+     "2^-20 turn": {
+      "matter": [0.5, 0.5],
+      "joint": [0.9999999999910237, 0.5000029960562262],
+      "closed_form": [0.9999999999910236, 0.0000029960562263212138]
+     }
+    }
+   },
+   "D3": {
+    "crossed_seam": [0, 3],
+    "registers": [0, 0],
+    "seam_value_thirds_at_start": {
+     "forward": "3",
+     "blank": "0",
+     "reverse": "-3"
+    },
+    "readings": {
+     "forward": {
+      "matter": [1.0000000000000002, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "blank": {
+      "matter": [1.0000000000000002, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     },
+     "reverse": {
+      "matter": [1.0000000000000002, 0.5000000000000001],
+      "joint": [1.0000000000000002, 0.5000000000000001]
+     }
+    }
+   }
+  }
+ }
+}

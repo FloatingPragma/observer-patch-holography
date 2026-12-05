@@ -1,0 +1,129 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": "none: declared inputs only, no sampling",
+ "inputs": {
+  "sha256": {
+   "model/cosmology.py": "3647de1533bc882fd2bf98ec625e755199300b83ee92a23218d6324776b1eb1e",
+   "model/executable_model/spherical_carrier.py": "1b45698d7803ea6285eb7617a9c42ef01c029e3748483fbd0741a14802ec35dd",
+   "paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex": "4b524a40ee7701f6ef50ee0a81fb4ac9716dcb2456d9ee55f4576f96b81392d4",
+   "model/candidate_laws/reciprocal_seam/openwave/row_28/beacon_observation/results.json": "5735f574a308bd1c36c808906237848c1e41dd2e27935437327d9dfb854e47c7"
+  },
+  "level": 202,
+  "cells": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+  "cells_float": "8.263200E+122",
+  "cells_equal_5_times_2_pow_406": true,
+  "decimal_digits": 60,
+  "P_star": "1.6309682414",
+  "planck_length_m": "1.616255E-35",
+  "planck_length_relative_uncertainty": "1.1E-5",
+  "G_for_the_precision_check": "6.67430E-11",
+  "matter_fraction": "0.3153"
+ },
+ "area_route_decimal": {
+  "C_times_P_star": "1.3477016E+123",
+  "area_m2": "3.52057427E+53",
+  "radius_m": "1.67379329E+26",
+  "Lambda_lP2": "2.7972892117E-122",
+  "Lambda_m-2": "1.0708227949E-52",
+  "H_Lambda_per_s": "1.79109606E-18",
+  "H_Lambda_km_s_Mpc": "55.26744969",
+  "vacuum_acceleration_s-2": "3.20802511E-36"
+ },
+ "capacity_and_radius_routes_sympy": {
+  "N_nats": "3.369254034e+122",
+  "Lambda_lP2": "2.7972892117e-122",
+  "Lambda_m-2": "1.0708227949e-52",
+  "Lambda_m-2_from_radius": "1.0708227949e-52"
+ },
+ "registered_executable": {
+  "Lambda_m-2": "1.0708227949E-52",
+  "Lambda_lP2": "2.7972892117E-122",
+  "H_Lambda_km_s_Mpc": "55.26744969",
+  "entropy_bits": "4.860806E+122",
+  "H0_km_s_Mpc_with_matter_fraction": "66.791202",
+  "arithmetic_digits_are_measurement_precision": false
+ },
+ "three_readings_agree_to_eleven_digits": true,
+ "precision": {
+  "relative_uncertainty_from_planck_length": "2.20E-5",
+  "absolute_m-2": "2.36E-57",
+  "planck_length_from_hbar_G_c_m": "1.61625502442E-35",
+  "Lambda_with_that_length_m-2": "1.0708227626E-52",
+  "relative_change": "-3.02E-8"
+ },
+ "fixed_screen_equation_of_state": {
+  "w": -1,
+  "cpl_w0_wa": [-1, 0],
+  "lean": "CapacityLaw.w_eq_neg_one_of_constN, CapacityLaw.cpl_forced_of_constN"
+ },
+ "quarter_area": {
+  "per_cell_nats": "0.40774206035",
+  "per_cell_bits": "0.5882474484",
+  "level_202_bits": "4.860806E+122",
+  "whole_sphere_nats_level_1_and_2": ["32.62", "130.48"]
+ },
+ "row_28_journal_bounds_recomputed_nats_per_cell": {
+  "external_writes_lower_ln20_over_5": "0.5991",
+  "strict_births_upper_ln2_over_2": "0.3466"
+ },
+ "comparisons_in_the_papers": {
+  "Planck_2018_Lambda_m-2": "1.0891E-52",
+  "percent_below_Planck": "1.68",
+  "DESI_DR2_BAO_CMB_posterior_Lambda_lP2_1e-122": ["2.96770360226", "0.0397765841842"],
+  "offset_in_posterior_sd": "-4.28"
+ },
+ "beacon_readings_under_stated_assumptions": {
+  "assumptions": [
+   "the whole Level L sphere is the de Sitter horizon of its observers",
+   "each cell has the Level 202 calibrated area a = P* l_P^2",
+   "a prompt signal crosses one link per tick of a qualified proper clock",
+   "the beacon's prompt round trip lasts two ticks"
+  ],
+  "conventions": {
+   "one link of sqrt(a) per tick (vacuum paper, Level 202 unit convention)": {
+    "link_over_sqrt_a": 1.0,
+    "levels": [1, 2, 3, 8],
+    "H_times_tick": [0.396333, 0.198166, 0.0990832, 0.00309635],
+    "horizon_radius_in_links": [2.523, 5.046, 10.09, 323.0],
+    "lapse_two_tick_round_trip": [0.926292, 0.980681, 0.995111, 0.999995],
+    "lapse_deficit": [0.0737, 0.0193, 0.00489, 4.79e-06],
+    "waist_ratio_two_tick": [3.0672, 3.7106, 3.9231, 3.9999]
+   },
+   "link = centroid spacing of flat triangular cells of area a": {
+    "link_over_sqrt_a": 0.87738,
+    "levels": [1, 2, 3, 8],
+    "H_times_tick": [0.347735, 0.173868, 0.0869339, 0.00271668],
+    "horizon_radius_in_links": [2.876, 5.751, 11.5, 368.1],
+    "lapse_two_tick_round_trip": [0.942443, 0.985073, 0.996233, 0.999996],
+    "lapse_deficit": [0.0576, 0.0149, 0.00377, 3.69e-06],
+    "waist_ratio_two_tick": [3.236, 3.7731, 3.9405, 3.9999]
+   },
+   "link = side of flat triangular cells of area a": {
+    "link_over_sqrt_a": 1.5197,
+    "levels": [1, 2, 3, 8],
+    "H_times_tick": [0.602296, 0.301148, 0.150574, 0.00470543],
+    "horizon_radius_in_links": [1.66, 3.321, 6.641, 212.5],
+    "lapse_two_tick_round_trip": [0.84251, 0.956308, 0.98877, 0.999989],
+    "lapse_deficit": [0.157, 0.0437, 0.0112, 1.11e-05],
+    "waist_ratio_two_tick": [2.403, 3.3948, 3.8271, 3.9998]
+   }
+  },
+  "lapse_range_levels_1_to_3": [0.84251, 0.996233],
+  "row_plan_LEVEL_SCALING": {
+   "levels": [8, 10, 13],
+   "duration_ratio": "1:4:32",
+   "matched_H_T": 0.9,
+   "W2T_over_WT": 2.88251,
+   "W4T_over_WT": 5.03622,
+   "flat_description": [4, 16]
+  },
+  "level_202_H_times_tick_vacuum_paper": "1.2332E-61",
+  "resolution_on_record": {
+   "source": "row_28/beacon_observation/results.json",
+   "replicas": "Level 202",
+   "phase_ratio_99_percent_bounds": [0.99910304, 1.00084828],
+   "half_width_percent": 0.0873,
+   "condition": "conditional on the detector model; covers sampling only"
+  }
+ }
+}

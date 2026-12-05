@@ -1,0 +1,753 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "pair_seam_kernel.mjs",
+ "inputs": {
+  "kernel_lss_wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "kernel_electric_pin": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "collider_modules_sha256": {
+   "native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+   "native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+   "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+   "whole-sphere.js": "6dc15e5caa1d1525ed6de7e2e799b5001f9644f5be9f472c3cc607380afe34c3",
+   "sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+   "causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532"
+  },
+  "pair_seam_json_sha256": "878e6a008a347eaf69585420926ab3a448df4746744581e90c1175eb50d35387"
+ },
+ "levels": [
+  {
+   "level": 1,
+   "owners": 80,
+   "enrolled_bonds": 105,
+   "births": [
+    [1, 3],
+    [10, 11],
+    [25, 66]
+   ],
+   "declared_generator_whole_sphere_arm_I": "7661/20",
+   "pairs": [
+    {
+     "pair": [1, 3],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 1": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 1": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 3": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 3": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [10, 11],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 10": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 10": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 11": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 11": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [25, 66],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 25": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 25": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 66": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 66": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1", "0"]
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "owners": 320,
+   "enrolled_bonds": 411,
+   "births": [
+    [1, 66],
+    [8, 20],
+    [10, 11],
+    [17, 28],
+    [36, 148],
+    [84, 87],
+    [100, 103],
+    [101, 266],
+    [122, 125],
+    [166, 167],
+    [177, 188],
+    [193, 204],
+    [218, 289],
+    [234, 235],
+    [250, 253],
+    [257, 259],
+    [264, 267],
+    [276, 279],
+    [277, 285],
+    [310, 311]
+   ],
+   "declared_generator_whole_sphere_arm_I": "5914/5",
+   "pairs": [
+    {
+     "pair": [1, 66],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 1": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 1": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 66": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 66": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [8, 20],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 8": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 8": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 20": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 20": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [10, 11],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 10": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 10": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 11": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 11": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [17, 28],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 17": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 17": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 28": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 28": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [36, 148],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 36": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 36": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 148": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 148": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [84, 87],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 84": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 84": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 87": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 87": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [100, 103],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 100": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 100": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 103": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 103": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [101, 266],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 101": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 101": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 266": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 266": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [122, 125],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 122": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 122": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 125": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 125": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [166, 167],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 166": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 166": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 167": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 167": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [177, 188],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 177": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 177": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 188": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 188": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [193, 204],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 193": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 193": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 204": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 204": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [218, 289],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 218": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 218": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 289": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 289": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [234, 235],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 234": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 234": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 235": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 235": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [250, 253],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 250": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 250": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 253": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 253": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [257, 259],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 257": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 257": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 259": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 259": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [264, 267],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 264": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 264": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 267": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 267": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [276, 279],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 276": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 276": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 279": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 279": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [277, 285],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 277": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 277": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 285": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 285": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1", "0"]
+       }
+      }
+     }
+    },
+    {
+     "pair": [310, 311],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arms": {
+      "D, Z on owner 310": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 310": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1", "0"]
+       }
+      },
+      "D, Z on owner 311": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1/2", "0"]
+       }
+      },
+      "F, Z on owner 311": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1", "0"]
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

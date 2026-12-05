@@ -1,0 +1,1278 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "pair_seam.py",
+ "units": "declared bond generator in exchange units (odd exchange 1, squared load contrast 8); work meter site assignment in half-units",
+ "kappa": 8,
+ "charge_thirds": [0, 1, 1, 1, 0, -3, -3],
+ "inputs": {
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "level1_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "level1_primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "level2_archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "level2_primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976"
+ },
+ "registered_reader_small_case": [
+  {
+   "home_word": [2, 0],
+   "bonds": [
+    [10, 11],
+    [10, 12],
+    [11, 13]
+   ],
+   "contrast_and_odd": [
+    ["0", "1"],
+    ["0", "1/4"],
+    ["0", "1/4"]
+   ]
+  },
+  {
+   "home_word": [0, 2],
+   "bonds": [
+    [10, 11],
+    [10, 12],
+    [11, 13]
+   ],
+   "contrast_and_odd": [
+    ["0", "1"],
+    ["0", "1/4"],
+    ["0", "1/4"]
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "owners": 80,
+   "enrolled_bonds": 105,
+   "births": [
+    [1, 3],
+    [10, 11],
+    [25, 66]
+   ],
+   "declared_generator_whole_sphere_arm_I": "7661/20",
+   "work_meter_site_half_units_all_arms": 18,
+   "work_meter_bond_all_arms": 0,
+   "pairs": [
+    {
+     "pair": [1, 3],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [0, 3],
+      [1, 25],
+      [1, 3],
+      [1, 18]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 1": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 1": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 3": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 3": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-3": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [10, 11],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [8, 11],
+      [9, 11],
+      [10, 13],
+      [10, 11],
+      [10, 36]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 10": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 10": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 11": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 11": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [25, 66],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [1, 25],
+      [25, 66],
+      [25, 27],
+      [28, 66],
+      [66, 67]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 25": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 25": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 66": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 66": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "25-66": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "owners": 320,
+   "enrolled_bonds": 411,
+   "births": [
+    [1, 66],
+    [8, 20],
+    [10, 11],
+    [17, 28],
+    [36, 148],
+    [84, 87],
+    [100, 103],
+    [101, 266],
+    [122, 125],
+    [166, 167],
+    [177, 188],
+    [193, 204],
+    [218, 289],
+    [234, 235],
+    [250, 253],
+    [257, 259],
+    [264, 267],
+    [276, 279],
+    [277, 285],
+    [310, 311]
+   ],
+   "declared_generator_whole_sphere_arm_I": "5914/5",
+   "work_meter_site_half_units_all_arms": 57,
+   "work_meter_bond_all_arms": 0,
+   "pairs": [
+    {
+     "pair": [1, 66],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [1, 12],
+      [1, 3],
+      [1, 66],
+      [66, 67],
+      [66, 78]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 1": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 1": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 66": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 66": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "1-66": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [8, 20],
+     "home_loads": [0, 2],
+     "bonds_touching_the_pair": [
+      [8, 20],
+      [8, 11],
+      [20, 84],
+      [20, 23]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 8": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 8": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 20": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 20": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "8-20": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [10, 11],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [8, 11],
+      [9, 11],
+      [10, 97],
+      [10, 11],
+      [10, 13]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 10": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 10": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 11": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 11": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "10-11": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [17, 28],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [2, 17],
+      [17, 28],
+      [17, 19],
+      [22, 28],
+      [28, 31]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 17": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 17": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 28": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 28": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "17-28": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [36, 148],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [24, 36],
+      [36, 148],
+      [36, 39],
+      [148, 312],
+      [148, 151]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 36": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 36": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 148": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 148": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "36-148": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [84, 87],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [20, 84],
+      [84, 248],
+      [84, 87],
+      [85, 87],
+      [86, 87]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 84": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 84": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 87": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 87": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "84-87": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [100, 103],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [4, 100],
+      [100, 264],
+      [100, 103],
+      [101, 103],
+      [102, 103]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 100": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 100": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 103": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 103": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "100-103": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [101, 266],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [101, 109],
+      [101, 103],
+      [101, 266],
+      [266, 267],
+      [266, 269]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 101": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 101": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 266": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 266": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "101-266": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [122, 125],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [117, 125],
+      [122, 277],
+      [122, 123],
+      [122, 125],
+      [125, 127]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 122": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 122": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 125": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 125": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "122-125": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [166, 167],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [164, 167],
+      [165, 167],
+      [166, 233],
+      [166, 167],
+      [166, 172]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 166": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 166": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 167": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 167": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "166-167": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [177, 188],
+     "home_loads": [0, 2],
+     "bonds_touching_the_pair": [
+      [162, 177],
+      [177, 188],
+      [177, 179],
+      [182, 188],
+      [188, 191]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 177": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 177": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 188": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 188": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "177-188": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [193, 204],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [178, 193],
+      [193, 204],
+      [193, 195],
+      [198, 204],
+      [204, 207]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 193": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 193": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 204": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 204": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "193-204": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [218, 289],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [218, 289],
+      [218, 219],
+      [218, 221],
+      [289, 300]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 218": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 218": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 289": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 289": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "218-289": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [234, 235],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [232, 235],
+      [234, 305],
+      [234, 235]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 234": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 234": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 235": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 235": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "234-235": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [250, 253],
+     "home_loads": [0, 2],
+     "bonds_touching_the_pair": [
+      [85, 250],
+      [245, 253],
+      [250, 251],
+      [250, 253],
+      [253, 255]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 250": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 250": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 253": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 253": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "250-253": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [257, 259],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [186, 257],
+      [257, 268],
+      [257, 259],
+      [258, 259]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 257": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 257": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 259": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 259": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "257-259": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [264, 267],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [100, 264],
+      [264, 267],
+      [265, 267],
+      [266, 267]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 264": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 264": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 267": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 267": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "264-267": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [276, 279],
+     "home_loads": [2, 0],
+     "bonds_touching_the_pair": [
+      [120, 276],
+      [196, 276],
+      [276, 279],
+      [278, 279]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 276": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 276": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 279": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 279": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "276-279": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [277, 285],
+     "home_loads": [0, 2],
+     "bonds_touching_the_pair": [
+      [122, 277],
+      [277, 285],
+      [282, 285],
+      [285, 287]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 277": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 277": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 285": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 285": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "277-285": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    },
+    {
+     "pair": [310, 311],
+     "home_loads": [0, 2],
+     "bonds_touching_the_pair": [
+      [229, 310],
+      [309, 311],
+      [310, 311],
+      [310, 316]
+     ],
+     "arm_I_pair_seam_contrast_and_odd": ["0", "1"],
+     "arm_I_transverse_material_readers_opposite": "1/2",
+     "arm_I_transducer_gap_spent_link_unread": "1/2",
+     "arms": {
+      "D, Z on owner 310": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 310": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "D, Z on owner 311": {
+       "generator_minus_arm_I": "-1/2",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1/2", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      },
+      "F, Z on owner 311": {
+       "generator_minus_arm_I": "-1",
+       "bonds_that_changed_odd_and_contrast": {
+        "310-311": ["-1", "0"]
+       },
+       "every_sharp_record_law_equal_to_arm_I": true,
+       "transverse_material_readers_opposite": "1/2",
+       "transducer_gap_spent_link_unread": "1/2"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

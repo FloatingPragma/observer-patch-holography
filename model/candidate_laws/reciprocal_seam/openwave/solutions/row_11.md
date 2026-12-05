@@ -1,0 +1,149 @@
+# Row 11 · Charged-lepton families
+
+**Well-posed on observer records.** Official requirement ([OW-11](../../../../evaluation/openwave_criteria.json)):
+"Resolve precisely three charged-lepton minima and compare their relative masses with 1, 207 and 3477."
+[All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Related records:
+[charged and neutral leptons](../../particles/standard_model/LEPTONS.md), [row programme](../ROW_PROGRAM.md).
+
+## The observation
+
+Physicists assume three charged leptons because three excitations with the same charge readings show different
+inertia and different rest frequencies. Anderson and Neddermeyer (1936) found the muon in cosmic-ray cloud chambers:
+the curvature in a known magnetic field gives the momentum, the ionization and range give the velocity, and together
+they give a rest energy between those of the electron and the proton. Perl and collaborators (SLAC, 1975) found the tau
+as e⁺e⁻ → e^± μ^∓ events with missing energy that appear above a beam-energy threshold. The ratios come from
+frequencies on one instrument: the muon's spin-precession and muonium hyperfine frequencies in one magnet, and the tau
+pair-production threshold scanned against the beam energy. "Precisely three" comes from the absence of a fourth such
+branch in every search and from the width of the Z, which counts three light neutral partners.
+
+The same observation in an OPH universe has these records:
+
+- **Herald and receiver.** A source owner heralds a charged excitation (charge −1, colour singlet) and a receiving
+  owner at a distinct address confirms the same charge after transport, joined by a booking receipt.
+- **Family record.** The receiver reads which band value arrived (its port-address arrival record after the
+  whole-stock route) and the beat its own spatial clock reads on the arrived stock against the uniform mode. A family is
+  a rate class that recurs on owners of different geometry. On the tested law the twelve-port spatial register that
+  carries the band exists under a commissioned exposure (the matched spatial-clock cohort or the declared joined-cell
+  channel); the primary settlement has no port frame
+  ([collider `ENGINE.md`, line 103](https://github.com/muellerberndt/large-defect-collider/blob/main/ENGINE.md)).
+- **Rest energy.** Each class is weighed on one vacuum reference that the same observers read: a recoil at two momenta
+  with a held third, or a preparation cost against a vacuum that does not shift with the load.
+- **Joint record.** Three rate classes with equal charge records; a bound that excludes a fourth; ratios of the three
+  rest energies on one calibration.
+
+## The chain
+
+1. **One charged branch, identified by charge and colour.**
+   [`thm:matter-image`, flagship L2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2043):
+   the five-level code carries the conjugate pair (d^c, L) that third observers read. **Proved.** The lower weak half
+   delivered from 1431127786 to 1431127787 at Level 202 reads −0.99647 (95%: −1.04501 to −0.95114), colour-triplet weight
+   below 0.310% ([fragment L211](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L211),
+   [L308](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L308)). **Measured.** An electron,
+   a muon, a tau and the charged component of a scalar doublet share these readings
+   ([fragment L371](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L371);
+   [flagship L1948](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1948)).
+2. **The bare stock carries no hidden label.**
+   [`sec:rs-searches`, fragment L362 to L375](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L362):
+   on the connected twelve-port guide the only protected projectors on the bare weak stock are 0 and the identity; three
+   weak copies give nine conserved operators. **Proved** (collider proof on the pre-electric law). The one-stock
+   generator is [8D + (D − A)/2] ⊗ I₅ ([flavour transport](../../particles/FLAVOUR_TRANSPORT.md)). **Measured.**
+3. **Three as a selected band, which is also the three directions of the cell.**
+   [`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1261);
+   Lean [`OPH.A5FamilyBand.family_band_selected`](../../../../../Lean/Screen/A5FamilyBand.lean#L378). Hypotheses: one
+   complete faithful band in the window realizes the family carrier; the lower cost selects. **Proved** (conditional).
+   [`OPH.PortGramRepairBand.selected_family_band_is_port_gram`](../../../../../Lean/Screen/PortGramRepairBand.lean#L125):
+   it is the same band that
+   [`thm:rank-three`, flagship L1263](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1263)
+   reads as the three directions of the cell and the cell clock reads as its band; the gauge paper's
+   [`sec:carrier-rotations`, L453](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L453)
+   keeps the roles distinct. Attachment: PR-36 (Partial).
+4. **First open link: records that separate the family role, with three rate classes that travel with the stock.** The
+   [exact test of this premise](../premises/family_label/README.md) gives: one π contact does not carry the band; the
+   registered whole-stock route carries it as a conserved three-valued record (commutant 88) that the receiver separates
+   (total variation 0.7236), with one rate; the open-mouth collar generator gives two band levels on the regular triple
+   {0, 2, 8} (82.924459, 83.852317 twice) and three on the irregular triples (0, 1, 2) and (0, 2, 3) (82.763932,
+   83.419257, 84.949707), as eigenvalues of a declared generator. No receiver clock reading that separates three charged
+   branches is on record. **Open.**
+5. **Bound on rates of a symmetric register.** Proposition "Real cyclic averaging forces a repeated eigenvalue"
+   ([particle paper L350](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L350)): a real
+   three-fold symmetric kernel gives at most two values; three need a complex input or a geometry without that symmetry.
+   **Proved.** The flagship ([L2215 to L2233](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2215))
+   poses the same choice on the triple-birth faces 30004293383343 and 79044096602096, where circulants with two or three
+   squared rates give identical electrode and flux records.
+6. **From a rate to a rest energy.** Lean
+   [`OPH.C1Lorentz.hasDerivAt_restPhase`](../../../../../Lean/Geometry/InternalClockRestFrequency.lean#L81): the rest
+   phase advances at the mass parameter. **Proved.**
+   [`thm:rs-mass-identifiability`, fragment L451](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L451):
+   a common energy per unit of load is invisible to native records. **Proved.** Differences of rates are therefore
+   readable, while the ratios 1 : 207 : 3477 need each rest energy above the vacuum: a recoil
+   ([`mass_shell_increment`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L34)) or a
+   vacuum-referenced cost ([flagship `sec:mass`, L1898](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1898)).
+   **Open** (row 02's premise).
+7. **Precisely three.**
+   [`prop:generation-window`, gauge paper L1239](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1239):
+   under the declared CP-capability and weak ultraviolet clauses, 3 ≤ N_g ≤ 5, no count selected;
+   [`cor:declared-completion`, L1302](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1302):
+   N_g = 3 by declaration. **Proved** (conditional). A bound on the law that excludes a fourth rate class with equal
+   charge records: **open**.
+8. **The numbers.** The row names 1, 207 and 3477. The comparison is made once the three classes are weighed on one
+   reference, with its tolerance fixed beforehand. No ratio is compared here.
+
+## The premises
+
+| Premise | Register and status | First exact tests |
+| --- | --- | --- |
+| Family band attached to charged matter | PR-36, Partial; three-generations, Partial | [Family label](../premises/family_label/README.md): conserved three-valued record under the whole-stock route, one rate |
+| Protected defect labels | PR-94, Open | Not tested |
+| Second and third charged branch | pc-mu, Partial; pc-tau, Partial | [Family label](../premises/family_label/README.md): the home-load reader separates the −e double from the −e single; which branch is heavier is not yet shown |
+| Rest energy above vacuum | PR-156, Open | [Free body](../premises/free_body/README.md): free in every native record |
+| Spin and chirality of the branch | PR-47, Open | Not tested |
+| The numbers | `ow-11-lepton-spectrum`, Open; muon-mass, Open; tau-mass, Partial; koide, Open | Not compared |
+
+Register: [observables](../../../../../docs/registers/OBSERVABLES.json).
+
+## The experiment
+
+**Family-rate test, shared with rows 10, 18 and 24.** Stage A (whether the band travels: S = 1431127786 to R = 1431127787 on
+Level 202 component 4293383343, tile SHA-256 `bca0618e3421bca9cf4e19c123055cd8093d0a016af34c217b33a622360aaf63`,
+manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`; predictions total variation 0 for
+one π contact, 0.7236 for the whole-stock route) and Stage B (three beats on an irregular-mouth Level 1 owner that recur
+on a second owner of different geometry; Level 1 manifest SHA-256
+`af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`) are specified in the [row 10 solution](row_10.md)
+with their controls: the vertex-turn recharting that moves a direction of the cell and leaves a rate class, the planted
+spectator triplet, the changed law with complex link phases, and the home-load reader that must read total variation 0.
+
+**Stage D for this row (discharges link 7's "no fourth class" and feeds link 6).**
+
+- Preparation: the charged lower half heralded on each rate class found in Stage B, at two owners of different
+  geometry.
+- Observers: the herald, the receiver, and an owner holding the empty chamber.
+- Readings: the full spectrum of the band generator on the charged sector of each owner, exact, to show which classes
+  exist and that none beyond three recurs; then each class weighed by the row 02 route on one vacuum reference.
+- Control that can fail: the three-rate circulant b = (7 + i)/10 and the two-rate circulant b = 1/√2
+  ([triple-birth comparison, line 42](../flux_settling_20261203/small_slice_leptons/README.md)) must be separated by the
+  reader; reversing the three-mark orientation must swap the two complex classes if the rate split comes from a complex
+  coefficient.
+- Where and size: exact one-owner computations in seconds; the weighing waits on row 02's free branch or vacuum
+  reference.
+
+## The challenge
+
+A reading of the row takes "minima" as three valleys of one classical field energy, each holding a resting lump. The
+muon and the tau are unstable, so in ordinary quantum field theory they are no minima of anything; they are three poles
+of one charged-lepton propagator, the eigenvalues of a mass matrix on a family space whose basis is free (a U(3) frame).
+OPH reads the same thing in records: three rate classes on an observer's clock for excitations with identical charge
+records. The ratios are ratios of energies above the vacuum, so they need a vacuum-referenced reading and not only
+differences of rates.
+
+## Answer to OpenWave
+
+The row asks for exactly three charged-lepton minima with relative masses 1, 207 and 3477. In an OPH universe the minima
+are taken as rate classes that an observer's clock reads on excitations with identical charge records, and the ratios
+are ratios of their rest energies above one vacuum reference. On the Reciprocal Seam law one charged branch is measured
+(charge −0.99647, colour singlet), and the papers select a three-fold band as the family band by a proved conditional
+theorem; under the registered whole-stock route that band arrives at a receiver as a conserved three-valued record with
+one rate. The same band is the three directions of the cell, so records that separate the two roles are needed. A
+symmetric real register gives at most two rates (proved), irregular cells give three band levels of a declared
+generator, and three receiver-confirmed classes with their rest energies are not yet shown. No ratio is compared.

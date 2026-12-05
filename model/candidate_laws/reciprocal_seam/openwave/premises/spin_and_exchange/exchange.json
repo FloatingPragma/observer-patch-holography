@@ -1,0 +1,339 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "release_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/phase-aperture.json": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange_routes.py": "b4164eb682341e7b29ae82fff18dbee0538aff14c69494bf1d454a55e3a5aeb5",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/local_visibility.py": "076d29623e16c6b07098bdf23ff0e594281bf1362f253a66f439a7f591f4efd8"
+ },
+ "swap_terms_checked": 245,
+ "material_amplitude_census": {
+  "distinct_amplitudes": [
+   "-1/2",
+   "1",
+   "1/2",
+   "sqrt(2)/2"
+  ],
+  "negative_repair_terms": [
+   {
+    "input": [
+     0,
+     6
+    ],
+    "output": [
+     5,
+     4
+    ],
+    "amplitude": "-1/2",
+    "collar": [
+     0,
+     -2
+    ],
+    "flux": "-3"
+   },
+   {
+    "input": [
+     0,
+     6
+    ],
+    "output": [
+     5,
+     4
+    ],
+    "amplitude": "-1/2",
+    "collar": [
+     1,
+     -2
+    ],
+    "flux": "-3"
+   },
+   {
+    "input": [
+     6,
+     0
+    ],
+    "output": [
+     5,
+     4
+    ],
+    "amplitude": "-1/2",
+    "collar": [
+     0,
+     2
+    ],
+    "flux": "0"
+   },
+   {
+    "input": [
+     6,
+     0
+    ],
+    "output": [
+     5,
+     4
+    ],
+    "amplitude": "-1/2",
+    "collar": [
+     1,
+     2
+    ],
+    "flux": "0"
+   }
+  ],
+  "input_pairs_with_one_repair_term": 47,
+  "of_which_amplitude_one": 47,
+  "inputs_writing_lower_lower": [
+   [
+    5,
+    5
+   ]
+  ]
+ },
+ "registered_replay_equivalence_checks": 16,
+ "junction_sites": {
+  "ring": [
+   1557804353,
+   1557804866,
+   1557804867,
+   1557804864,
+   1557804352,
+   1557804355
+  ],
+  "spur": 1557804878,
+  "sources": [
+   1557804353,
+   1557804867
+  ],
+  "hub": 1557804866
+ },
+ "ordered_code_basis_inputs": 36,
+ "overlap_kernels": {
+  "tree, field held": {
+   "kernel_equals_swap_restricted_to_equal_charges": true,
+   "nonzero_entries": 14,
+   "entries": [
+    "1"
+   ],
+   "lower_lower_coherence": "1"
+  },
+  "tree, one field update per booking": {
+   "kernel_equals_swap_restricted_to_equal_charges": false,
+   "nonzero_entries": 1,
+   "entries": [
+    "1"
+   ],
+   "lower_lower_coherence": "0",
+   "nonzero_at": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   ]
+  },
+  "ring_cw, field held": {
+   "kernel_equals_swap_restricted_to_equal_charges": false,
+   "nonzero_entries": 1,
+   "entries": [
+    "1"
+   ],
+   "lower_lower_coherence": "0",
+   "nonzero_at": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   ]
+  },
+  "ring_cw, one field update per booking": {
+   "kernel_equals_swap_restricted_to_equal_charges": false,
+   "nonzero_entries": 1,
+   "entries": [
+    "1"
+   ],
+   "lower_lower_coherence": "0",
+   "nonzero_at": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   ]
+  },
+  "ring_ccw, field held": {
+   "kernel_equals_swap_restricted_to_equal_charges": false,
+   "nonzero_entries": 1,
+   "entries": [
+    "1"
+   ],
+   "lower_lower_coherence": "0",
+   "nonzero_at": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   ]
+  },
+  "ring_ccw, one field update per booking": {
+   "kernel_equals_swap_restricted_to_equal_charges": false,
+   "nonzero_entries": 1,
+   "entries": [
+    "1"
+   ],
+   "lower_lower_coherence": "0",
+   "nonzero_at": [
+    [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   ]
+  }
+ },
+ "charge_sectors_thirds": {
+  "1": [
+   1,
+   2,
+   3
+  ],
+  "0": [
+   4
+  ],
+  "-3": [
+   5,
+   6
+  ]
+ },
+ "tree_field_held_coherence_on_basis_products": {
+  "lower,lower": "1",
+  "upper,upper": "1",
+  "lower,upper": "0",
+  "double,double": "1",
+  "lower,double": "0",
+  "colour1,colour1": "1",
+  "colour1,colour2": "0"
+ },
+ "sign_sources": {
+  "strict_write_terms_per_collar": [
+   {
+    "input": [
+     6,
+     0
+    ],
+    "collar": [
+     0,
+     2
+    ],
+    "amplitudes": {
+     "4,5": "1/2",
+     "5,4": "-1/2"
+    }
+   },
+   {
+    "input": [
+     6,
+     0
+    ],
+    "collar": [
+     1,
+     2
+    ],
+    "amplitudes": {
+     "4,5": "1/2",
+     "5,4": "-1/2"
+    }
+   },
+   {
+    "input": [
+     0,
+     6
+    ],
+    "collar": [
+     0,
+     -2
+    ],
+    "amplitudes": {
+     "4,5": "1/2",
+     "5,4": "-1/2"
+    }
+   },
+   {
+    "input": [
+     0,
+     6
+    ],
+    "collar": [
+     1,
+     -2
+    ],
+    "amplitudes": {
+     "4,5": "1/2",
+     "5,4": "-1/2"
+    }
+   }
+  ],
+  "repair_terms_of_double_vacancy_by_collar": {
+   "(0, 2)": [
+    [
+     4,
+     5,
+     "1/2",
+     "3"
+    ],
+    [
+     5,
+     4,
+     "-1/2",
+     "0"
+    ]
+   ],
+   "(1, 2)": [
+    [
+     4,
+     5,
+     "1/2",
+     "3"
+    ],
+    [
+     5,
+     4,
+     "-1/2",
+     "0"
+    ]
+   ]
+  },
+  "load_one_labels_at_charge_minus_e": [
+   5
+  ]
+ }
+}

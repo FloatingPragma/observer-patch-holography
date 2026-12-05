@@ -1,0 +1,282 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs": {
+  "release_manifest_sha256": {
+   "L1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+   "L2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+  },
+  "archived_rows_npz_sha256": {
+   "L1": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+   "L2": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  },
+  "atomic_rechart_json_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "table_contract_json_sha256": "47142f2e53356f9c666491bf70c4db7a6f43ec3b7bd517f56237e36fa0317cb8",
+  "collider_settlement_json_sha256": "cf3044b58fef8f0cf6577ecfa143b0bed5bc8cbc2dbb947bf83ed0b837b2e60c"
+ },
+ "port_pulses": {
+  "pulses_checked": 72,
+  "pulses_mixing_colour_and_weak": 0,
+  "pulses_mixing_weak_upper_and_lower": 72,
+  "pulses_mixing_the_three_colours": 72
+ },
+ "charts_and_trials": {
+  "signed_charts": 120,
+  "charts_mixing_colour_and_weak": 0,
+  "trials": 157,
+  "trials_mixing_colour_and_weak": 0
+ },
+ "L1": {
+  "archived_primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "mismatches_with_collider_replay": {
+   "home": 0,
+   "load": 0,
+   "formed_vs_payload": 0,
+   "partner": 0,
+   "words": 0,
+   "offered": 0,
+   "peers": 0,
+   "back": 0,
+   "ranks": 0
+  },
+  "settled_loads_0_1_2": [9, 62, 9],
+  "settled_singles": 62,
+  "prepared_code_singles": 56,
+  "formed_weak_halves": 6,
+  "strict_ready_enrolled_contacts_after_settlement": 0,
+  "terminal_status_counts": {
+   "1": 14,
+   "2": 18,
+   "3": 3,
+   "4": 11,
+   "7": 33,
+   "8": 1
+  },
+  "operations": {
+   "ordinary_contact": {
+    "kind": "native",
+    "instances": 164,
+    "instances_moving": 0,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 0,
+    "moved_probability_sum": "0",
+    "singles_moved": 0
+   },
+   "abstention": {
+    "kind": "native",
+    "instances": 22,
+    "instances_moving": 0,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 0,
+    "moved_probability_sum": "0",
+    "singles_moved": 0
+   },
+   "booked_exchange": {
+    "kind": "booked",
+    "instances": 164,
+    "instances_moving": 164,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 164,
+    "moved_probability_sum": "164",
+    "singles_moved": 62
+   },
+   "booked_exchange_then_inverse": {
+    "kind": "booked",
+    "instances": 164,
+    "instances_moving": 0,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 0,
+    "moved_probability_sum": "0",
+    "singles_moved": 0
+   },
+   "changed_quiet_to_exchange": {
+    "kind": "changed law (control)",
+    "instances": 164,
+    "instances_moving": 164,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 164,
+    "moved_probability_sum": "164",
+    "singles_moved": 62
+   },
+   "changed_unguarded_write": {
+    "kind": "changed law (control)",
+    "instances": 164,
+    "instances_moving": 42,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 42,
+    "moved_probability_sum": "21",
+    "singles_moved": 32
+   }
+  },
+  "terminal_comparisons": {
+   "acquired_rows": 14,
+   "acquired_on_settled_single": 14,
+   "arms_evaluated": 28,
+   "moved_after_return": 0,
+   "constituent_changing": 0,
+   "receiver_stock_changed_after_return": 0
+  },
+  "release_receipts": {
+   "services_with_single_present": 149,
+   "quiet": 149,
+   "strict": 0,
+   "peer_receipt_agrees": 149,
+   "primary_flux_change_nonzero_on_quiet_gateways": 0,
+   "after_formation_services_of_formed_halves": 2,
+   "after_formation_quiet": 2
+  }
+ },
+ "L2": {
+  "archived_primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+  "mismatches_with_collider_replay": {
+   "home": 0,
+   "load": 0,
+   "formed_vs_payload": 0,
+   "partner": 0,
+   "words": 0,
+   "offered": 0,
+   "peers": 0,
+   "back": 0,
+   "ranks": 0
+  },
+  "settled_loads_0_1_2": [29, 263, 28],
+  "settled_singles": 263,
+  "prepared_code_singles": 223,
+  "formed_weak_halves": 40,
+  "strict_ready_enrolled_contacts_after_settlement": 0,
+  "terminal_status_counts": {
+   "1": 55,
+   "2": 57,
+   "3": 20,
+   "4": 38,
+   "7": 146,
+   "8": 4
+  },
+  "operations": {
+   "ordinary_contact": {
+    "kind": "native",
+    "instances": 671,
+    "instances_moving": 0,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 0,
+    "moved_probability_sum": "0",
+    "singles_moved": 0
+   },
+   "abstention": {
+    "kind": "native",
+    "instances": 118,
+    "instances_moving": 0,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 0,
+    "moved_probability_sum": "0",
+    "singles_moved": 0
+   },
+   "booked_exchange": {
+    "kind": "booked",
+    "instances": 671,
+    "instances_moving": 671,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 671,
+    "moved_probability_sum": "671",
+    "singles_moved": 263
+   },
+   "booked_exchange_then_inverse": {
+    "kind": "booked",
+    "instances": 671,
+    "instances_moving": 0,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 0,
+    "moved_probability_sum": "0",
+    "singles_moved": 0
+   },
+   "changed_quiet_to_exchange": {
+    "kind": "changed law (control)",
+    "instances": 671,
+    "instances_moving": 671,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 671,
+    "moved_probability_sum": "671",
+    "singles_moved": 263
+   },
+   "changed_unguarded_write": {
+    "kind": "changed law (control)",
+    "instances": 671,
+    "instances_moving": 125,
+    "instances_changing_own_constituents": 0,
+    "instances_changing_total_constituents": 0,
+    "instances_changing_peer_record": 125,
+    "moved_probability_sum": "125/2",
+    "singles_moved": 108
+   }
+  },
+  "terminal_comparisons": {
+   "acquired_rows": 55,
+   "acquired_on_settled_single": 55,
+   "arms_evaluated": 110,
+   "moved_after_return": 0,
+   "constituent_changing": 0,
+   "receiver_stock_changed_after_return": 0
+  },
+  "release_receipts": {
+   "services_with_single_present": 599,
+   "quiet": 599,
+   "strict": 0,
+   "peer_receipt_agrees": 599,
+   "primary_flux_change_nonzero_on_quiet_gateways": 0,
+   "after_formation_services_of_formed_halves": 39,
+   "after_formation_quiet": 39
+  }
+ },
+ "alphabet": {
+  "repair_terms": {
+   "columns": 49,
+   "terms": 55,
+   "constituent_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_one_label_leaves_its_end": 0,
+   "flux_change_differs_from_charge_transfer": 0
+  },
+  "swap_term": {
+   "columns": 49,
+   "terms": 49,
+   "constituent_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_one_label_leaves_its_end": 40,
+   "flux_change_differs_from_charge_transfer": 0
+  }
+ },
+ "clock_and_face": {
+  "clock_exposure_seam_generator": {
+   "kappa": 8,
+   "pair_space_dimension": 49,
+   "commutes_with_total_colour_count": true,
+   "commutes_with_total_weak_count": true,
+   "carried_code_of_moving_stock_unchanged": true
+  },
+  "registered_one_cell_spatial_channel": {
+   "all_open_free_generator_on_carried_code": "(L/2 + 40 I) tensor I_5",
+   "slow_spatial_rank": 3,
+   "slow_laplacian_eigenvalue": "5 - sqrt(5)"
+  },
+  "cell_ports": 12,
+  "clock_ports_all_in_one_cell": true,
+  "face_step_one_triangle": {
+   "flux_before": ["3", "0", "3"],
+   "flux_after_one_step": ["7/3", "-2/3", "7/3"],
+   "divergence_unchanged": true,
+   "inverse_restores": true,
+   "matter_arguments_of_the_update": 0
+  }
+ }
+}

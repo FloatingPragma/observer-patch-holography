@@ -1,0 +1,153 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": "2026120113",
+ "collider_modules_sha256": {
+  "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+  "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "docs/LSS/engine/lss.wasm": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0"
+ },
+ "levels": [
+  {
+   "level": 2,
+   "inputs": {
+    "rows_u8_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+    "electric_i8_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+   },
+   "owners": 320,
+   "enrolled_seams": 411,
+   "strict_births": 20,
+   "replay_vs_archive_rows_mismatches": 0,
+   "initial_charge_vs_archive_mismatches": 0,
+   "settled_charge_vs_archive_mismatches": 0,
+   "faces_fully_enrolled": 68,
+   "nested_pair_cuts": 469,
+   "cuts_digest": "3536c8c55e9ca342b45ac562df4aeef73fa7255c632fda5dfae2aff96f183dd6",
+   "cuts_equal_first_method": true,
+   "R0_whole_unit_cuts": 469,
+   "R1_class_mod3": [
+    184,
+    129,
+    156
+   ],
+   "control_a": {
+    "face_step_h": "1/3",
+    "face_steps": 3,
+    "seams_non_integer_after_circulation_and_three_face_steps": 306,
+    "seams": 411,
+    "nested_cuts": 1096,
+    "whole_unit_cuts": 1096
+   },
+   "control_b": {
+    "endpoint": 161,
+    "partner": 227,
+    "endpoint_sequence": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "partner_sequence": [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "owners_with_fractional_one_owner_cut": [
+     161,
+     227
+    ]
+   },
+   "shots_0_63": {
+    "cuts": 30016,
+    "cuts_whose_class_changed": 0,
+    "colour_read_outcomes_min_max": [
+     117,
+     148
+    ],
+    "giant_component_total_thirds_shots_0_1": [
+     -182,
+     -145
+    ]
+   }
+  },
+  {
+   "level": 3,
+   "inputs": {
+    "rows_u8_sha256": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01",
+    "electric_i8_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb"
+   },
+   "owners": 1280,
+   "enrolled_seams": 1671,
+   "strict_births": 61,
+   "replay_vs_archive_rows_mismatches": 0,
+   "initial_charge_vs_archive_mismatches": 0,
+   "settled_charge_vs_archive_mismatches": 0,
+   "faces_fully_enrolled": 281,
+   "nested_pair_cuts": 2760,
+   "cuts_digest": "f428fc6ba4ffae875439f8caaf7fc1af06627551b7a18d4253502cd965eb4aa9",
+   "cuts_equal_first_method": true,
+   "R0_whole_unit_cuts": 2760,
+   "R1_class_mod3": [
+    977,
+    876,
+    907
+   ],
+   "control_a": {
+    "face_step_h": "1/3",
+    "face_steps": 3,
+    "seams_non_integer_after_circulation_and_three_face_steps": 1238,
+    "seams": 1671,
+    "nested_cuts": 1922,
+    "whole_unit_cuts": 1922
+   },
+   "control_b": {
+    "endpoint": 641,
+    "partner": 640,
+    "endpoint_sequence": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "partner_sequence": [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "owners_with_fractional_one_owner_cut": [
+     640,
+     641
+    ]
+   },
+   "shots_0_63": {
+    "cuts": 176640,
+    "cuts_whose_class_changed": 0,
+    "colour_read_outcomes_min_max": [
+     523,
+     576
+    ],
+    "giant_component_total_thirds_shots_0_1": [
+     -637,
+     -564
+    ]
+   }
+  }
+ ]
+}

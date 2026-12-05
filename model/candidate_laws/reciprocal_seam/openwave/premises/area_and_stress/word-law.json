@@ -1,0 +1,49 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "word_law.py",
+ "preparation": "home loads independent with odds 1, 5, 1; Book of the seed held fixed",
+ "inputs": {
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "level1_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "level1_primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a"
+ },
+ "level_1_cuts": [
+  {
+   "owners_inside": [1, 25],
+   "carrier_sides": 4,
+   "enrolled_rim_seams": 4,
+   "words_in_the_registered_history": 4,
+   "probability_of_1_2_4_words": ["595429495189/678223072849", "11388886952/96889010407", "3071368996/678223072849"],
+   "decimal": [0.877926, 0.117546, 0.004529],
+   "mean_bits": "85864946656/678223072849"
+  },
+  {
+   "owners_inside": [1, 3],
+   "carrier_sides": 4,
+   "enrolled_rim_seams": 3,
+   "words_in_the_registered_history": 1,
+   "probability_of_1_2_4_words": ["615534510085/678223072849", "61348304364/678223072849", "1340258400/678223072849"],
+   "decimal": [0.907569, 0.090454, 0.001976],
+   "mean_bits": "77748/823543"
+  },
+  {
+   "owners_inside": [10, 11],
+   "carrier_sides": 4,
+   "enrolled_rim_seams": 4,
+   "words_in_the_registered_history": 1,
+   "probability_of_1_2_4_words": ["84727078315/96889010407", "11727023384/96889010407", "434908708/96889010407"],
+   "decimal": [0.874476, 0.121036, 0.004489],
+   "mean_bits": "12596840800/96889010407"
+  },
+  {
+   "owners_inside": [25, 66],
+   "carrier_sides": 4,
+   "enrolled_rim_seams": 4,
+   "words_in_the_registered_history": 1,
+   "probability_of_1_2_4_words": ["100921/117649", "16052/117649", "676/117649"],
+   "decimal": [0.857814, 0.13644, 0.005746],
+   "mean_bits": "17404/117649"
+  }
+ ]
+}

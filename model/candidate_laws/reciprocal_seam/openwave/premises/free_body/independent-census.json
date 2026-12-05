@@ -1,0 +1,185 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs": {
+  "archived_rows_npz_sha256": {
+   "L1": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+   "L2": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  }
+ },
+ "alphabet": {
+  "guarded_service": {
+   "terms": 51,
+   "constituent_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_one_label_leaves_its_end": 0
+  },
+  "full_exchange": {
+   "terms": 49,
+   "constituent_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_one_label_leaves_its_end": 40
+  },
+  "unguarded_write": {
+   "terms": 71,
+   "constituent_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_one_label_leaves_its_end": 20
+  }
+ },
+ "L1": {
+  "owners": 80,
+  "primary_services_quiet_strict_abstained": [102, 3, 15],
+  "settled_loads": [9, 62, 9],
+  "singles": 62,
+  "prepared": 56,
+  "formed": 6,
+  "enrolled_contacts_with_abs_contrast_two": 0,
+  "operations": {
+   "native_service": {
+    "instances": 164,
+    "instances_moving": 0,
+    "singles_moved": 0,
+    "expected_transfers": "0",
+    "instances_changing_totals": 0
+   },
+   "abstention": {
+    "instances": 22,
+    "instances_moving": 0,
+    "singles_moved": 0,
+    "expected_transfers": "0",
+    "instances_changing_totals": 0
+   },
+   "exchange": {
+    "instances": 164,
+    "instances_moving": 164,
+    "singles_moved": 62,
+    "expected_transfers": "164",
+    "instances_changing_totals": 0
+   },
+   "exchange_then_inverse": {
+    "instances": 164,
+    "instances_moving": 0,
+    "singles_moved": 0,
+    "expected_transfers": "0",
+    "instances_changing_totals": 0
+   },
+   "unguarded_write": {
+    "instances": 164,
+    "instances_moving": 42,
+    "singles_moved": 32,
+    "expected_transfers": "21",
+    "instances_changing_totals": 0
+   }
+  },
+  "release_receipts_with_single_present": 149,
+  "identifiability_pairs": {
+   "invariant_every_component": 87,
+   "matching_component_only": 1876,
+   "cross_sector": 1197
+  },
+  "identifiability_by_class_pair": {
+   "dbl vs dbl": 36,
+   "dbl vs formed": 54,
+   "dbl vs prepared": 504,
+   "dbl vs vac": 81,
+   "formed vs formed": 15,
+   "formed vs prepared": 336,
+   "formed vs vac": 54,
+   "prepared vs prepared": 1540,
+   "prepared vs vac": 504,
+   "vac vs vac": 36
+  }
+ },
+ "L2": {
+  "owners": 320,
+  "primary_services_quiet_strict_abstained": [391, 20, 69],
+  "settled_loads": [29, 263, 28],
+  "singles": 263,
+  "prepared": 223,
+  "formed": 40,
+  "enrolled_contacts_with_abs_contrast_two": 0,
+  "operations": {
+   "native_service": {
+    "instances": 671,
+    "instances_moving": 0,
+    "singles_moved": 0,
+    "expected_transfers": "0",
+    "instances_changing_totals": 0
+   },
+   "abstention": {
+    "instances": 118,
+    "instances_moving": 0,
+    "singles_moved": 0,
+    "expected_transfers": "0",
+    "instances_changing_totals": 0
+   },
+   "exchange": {
+    "instances": 671,
+    "instances_moving": 671,
+    "singles_moved": 263,
+    "expected_transfers": "671",
+    "instances_changing_totals": 0
+   },
+   "exchange_then_inverse": {
+    "instances": 671,
+    "instances_moving": 0,
+    "singles_moved": 0,
+    "expected_transfers": "0",
+    "instances_changing_totals": 0
+   },
+   "unguarded_write": {
+    "instances": 671,
+    "instances_moving": 125,
+    "singles_moved": 108,
+    "expected_transfers": "125/2",
+    "instances_changing_totals": 0
+   }
+  },
+  "release_receipts_with_single_present": 599,
+  "identifiability_pairs": {
+   "invariant_every_component": 1564,
+   "matching_component_only": 33673,
+   "cross_sector": 15803
+  },
+  "identifiability_by_class_pair": {
+   "dbl vs dbl": 378,
+   "dbl vs formed": 1120,
+   "dbl vs prepared": 6244,
+   "dbl vs vac": 812,
+   "formed vs formed": 780,
+   "formed vs prepared": 8920,
+   "formed vs vac": 1160,
+   "prepared vs prepared": 24753,
+   "prepared vs vac": 6467,
+   "vac vs vac": 406
+  }
+ },
+ "phase_directions": {
+  "common/held_plus": {},
+  "common/vacuum_referenced": {},
+  "colour_vs_weak/held_plus": {
+   "22-33": "3/10"
+  },
+  "colour_vs_weak/vacuum_referenced": {
+   "22-33": "3/10"
+  },
+  "upper_vs_lower/held_plus": {
+   "33-44": "3/10"
+  },
+  "upper_vs_lower/vacuum_referenced": {
+   "33-44": "3/10"
+  },
+  "common_plus_colour_vs_weak/held_plus": {
+   "22-33": "3/10"
+  },
+  "common_plus_colour_vs_weak/vacuum_referenced": {
+   "22-33": "7/10"
+  }
+ },
+ "face_step_from_3_0_3": {
+  "(0, 1)": "7/3",
+  "(1, 2)": "-2/3",
+  "(2, 0)": "7/3"
+ }
+}

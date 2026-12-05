@@ -1,0 +1,269 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs": {
+  "archived_rows_npz_sha256": {
+   "L1": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+   "L2": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  }
+ },
+ "L1": {
+  "owner_classes": {
+   "double": 9,
+   "formed weak half": 6,
+   "prepared code stock": 56,
+   "vacancy": 9
+  },
+  "owner_pairs_by_class": {
+   "unchanged_by_every_constituent_offset": 87,
+   "cross_sector": 1197,
+   "unchanged_only_for_matching_components": 1876
+  },
+  "owner_pair_comparisons": [
+   {
+    "pair": ["double", "double"],
+    "owner_pairs": 36,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, 0]
+    ],
+    "class": "unchanged_by_every_constituent_offset"
+   },
+   {
+    "pair": ["double", "formed weak half"],
+    "owner_pairs": 54,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -1, -1, 0],
+     [0, -1, -1, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["double", "prepared code stock"],
+    "owner_pairs": 504,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -1, -1, 0],
+     [0, -1, -1, 3],
+     [1, -2, -1, 4]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["double", "vacancy"],
+    "owner_pairs": 81,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -2, -2, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["formed weak half", "formed weak half"],
+    "owner_pairs": 15,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, -3],
+     [0, 0, 0, 0],
+     [0, 0, 0, 3]
+    ],
+    "class": "unchanged_by_every_constituent_offset"
+   },
+   {
+    "pair": ["formed weak half", "prepared code stock"],
+    "owner_pairs": 336,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, -3],
+     [0, 0, 0, 0],
+     [0, 0, 0, 3],
+     [1, -1, 0, 1],
+     [1, -1, 0, 4]
+    ],
+    "class": "unchanged_only_for_matching_components"
+   },
+   {
+    "pair": ["formed weak half", "vacancy"],
+    "owner_pairs": 54,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -1, -1, 0],
+     [0, -1, -1, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["prepared code stock", "prepared code stock"],
+    "owner_pairs": 1540,
+    "possible_change_colour_weak_load_charge3": [
+     [-1, 1, 0, -4],
+     [-1, 1, 0, -1],
+     [0, 0, 0, -3],
+     [0, 0, 0, 0],
+     [0, 0, 0, 3],
+     [1, -1, 0, 1],
+     [1, -1, 0, 4]
+    ],
+    "class": "unchanged_only_for_matching_components"
+   },
+   {
+    "pair": ["prepared code stock", "vacancy"],
+    "owner_pairs": 504,
+    "possible_change_colour_weak_load_charge3": [
+     [-1, 0, -1, -1],
+     [0, -1, -1, 0],
+     [0, -1, -1, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["vacancy", "vacancy"],
+    "owner_pairs": 36,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, 0]
+    ],
+    "class": "unchanged_by_every_constituent_offset"
+   }
+  ]
+ },
+ "L2": {
+  "owner_classes": {
+   "double": 28,
+   "formed weak half": 40,
+   "prepared code stock": 223,
+   "vacancy": 29
+  },
+  "owner_pairs_by_class": {
+   "unchanged_by_every_constituent_offset": 1564,
+   "cross_sector": 15803,
+   "unchanged_only_for_matching_components": 33673
+  },
+  "owner_pair_comparisons": [
+   {
+    "pair": ["double", "double"],
+    "owner_pairs": 378,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, 0]
+    ],
+    "class": "unchanged_by_every_constituent_offset"
+   },
+   {
+    "pair": ["double", "formed weak half"],
+    "owner_pairs": 1120,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -1, -1, 0],
+     [0, -1, -1, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["double", "prepared code stock"],
+    "owner_pairs": 6244,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -1, -1, 0],
+     [0, -1, -1, 3],
+     [1, -2, -1, 4]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["double", "vacancy"],
+    "owner_pairs": 812,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -2, -2, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["formed weak half", "formed weak half"],
+    "owner_pairs": 780,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, -3],
+     [0, 0, 0, 0],
+     [0, 0, 0, 3]
+    ],
+    "class": "unchanged_by_every_constituent_offset"
+   },
+   {
+    "pair": ["formed weak half", "prepared code stock"],
+    "owner_pairs": 8920,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, -3],
+     [0, 0, 0, 0],
+     [0, 0, 0, 3],
+     [1, -1, 0, 1],
+     [1, -1, 0, 4]
+    ],
+    "class": "unchanged_only_for_matching_components"
+   },
+   {
+    "pair": ["formed weak half", "vacancy"],
+    "owner_pairs": 1160,
+    "possible_change_colour_weak_load_charge3": [
+     [0, -1, -1, 0],
+     [0, -1, -1, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["prepared code stock", "prepared code stock"],
+    "owner_pairs": 24753,
+    "possible_change_colour_weak_load_charge3": [
+     [-1, 1, 0, -4],
+     [-1, 1, 0, -1],
+     [0, 0, 0, -3],
+     [0, 0, 0, 0],
+     [0, 0, 0, 3],
+     [1, -1, 0, 1],
+     [1, -1, 0, 4]
+    ],
+    "class": "unchanged_only_for_matching_components"
+   },
+   {
+    "pair": ["prepared code stock", "vacancy"],
+    "owner_pairs": 6467,
+    "possible_change_colour_weak_load_charge3": [
+     [-1, 0, -1, -1],
+     [0, -1, -1, 0],
+     [0, -1, -1, 3]
+    ],
+    "class": "cross_sector"
+   },
+   {
+    "pair": ["vacancy", "vacancy"],
+    "owner_pairs": 406,
+    "possible_change_colour_weak_load_charge3": [
+     [0, 0, 0, 0]
+    ],
+    "class": "unchanged_by_every_constituent_offset"
+   }
+  ]
+ },
+ "held_reference_phase_directions": {
+  "blades": 24,
+  "idle": {
+   "blades_per_reading": {
+    "1/2": 24
+   },
+   "blades_not_one_half": {}
+  },
+  "common one-load quarter phase": {
+   "blades_per_reading": {
+    "1/2": 24
+   },
+   "blades_not_one_half": {}
+  },
+  "colour-versus-weak quarter phase": {
+   "blades_per_reading": {
+    "1/2": 23,
+    "3/10": 1
+   },
+   "blades_not_one_half": {
+    "22-33": "3/10"
+   }
+  },
+  "upper-versus-lower quarter phase": {
+   "blades_per_reading": {
+    "1/2": 23,
+    "3/10": 1
+   },
+   "blades_not_one_half": {
+    "33-44": "3/10"
+   }
+  }
+ }
+}

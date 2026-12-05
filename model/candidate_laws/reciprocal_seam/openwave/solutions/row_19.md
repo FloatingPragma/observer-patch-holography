@@ -1,0 +1,230 @@
+# Row 19 · Dark matter
+
+**Well-posed observation with a mechanism clause.** The requirement names a stable massive excitation as the
+dark-matter candidate. Official requirement ([OW-19](../../../../evaluation/openwave_criteria.json)): "Demonstrate a
+stable massive excitation with measured neutrality as a dark-matter candidate." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Level 202 radius-3,000
+run manifest SHA-256 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47` ([two-collar source
+record](../row_19/two-collar-source.json)); complete spheres of Levels 1 to 4, [run
+manifest](../../runs/manifest.json) SHA-256 `dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a`. Every
+cited record keeps its own input digest. Row record: [row 19](../row_19/README.md). The literal particle test and the
+particle-free account of the excess gravity are tracked apart on this page, and the second earns no credit on the
+first.
+
+## The observation
+
+Three records make physicists assume dark matter. Rotation curves: Doppler shifts of the 21-cm and optical lines along
+a galactic disk give orbital speeds that stay flat where the luminous mass predicts a fall. Lensing: background
+galaxies are sheared by more than the luminous mass bends light, and in a merging cluster the lensing peaks lie away
+from the X-ray gas. Acoustic peaks: the peak heights of the microwave sky fit a cold component that light does not
+couple to (`Ω_c h² = 0.1200 ± 0.0012` beside `Ω_b h² = 0.02237 ± 0.00015` in the Planck fit). Clocks, ranges and light
+record more gravity than the luminous inventory accounts for. That a particle carries the excess is one hypothesis
+about its carrier.
+
+In an OPH universe the observation is a comparison of named observers. A distant receiver reads Doppler line records
+of gas on both sides of a disk, a survey receiver reads the shapes of emitters behind a lens, and two static clocks at
+surveyed areal radii `r < s` compare tick spacings. Each compares its reading with the response of the luminous
+inventory at the coupling `G_N` fixed on ordinary matter. On the model a preparer keeps every single observer's
+records fixed and changes a joint record alone, which a third observer (observer 13 of the 80-observer sphere) reads.
+
+## The chain
+
+**The mechanism, as the papers derive it** ([dark-sector paper,
+L84-92](../../../../../cosmology/oph_dark_matter_paper.tex#L84); [spacetime paper,
+L72-96](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L72);
+[flagship `sec:einstein`, L2358-2372](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2358)).
+Observers draw the entropy `S` and the boundary area `A` of a region from one budget of screen records, `S + ηA ≤
+C(V)`, and the reference attains the ceiling. Entropy added at fixed proper volume lowers the boundary area, and that
+is curvature. The papers' candidate source of gravity without light is the part of the regional modular response that
+belongs to records which two observers share and neither reads alone, and which the calibrated electromagnetic channel
+omits ([spacetime paper,
+L693-698](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L693);
+[dark-sector paper, L161-165](../../../../../cosmology/oph_dark_matter_paper.tex#L161)): "A particle species is
+unnecessary for this proposed source" ([dark-sector paper,
+L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
+
+1. **measured** A record that two observers share and neither reads alone. Raising the agreement of two fair seam
+   readings from 1/2 to 3/4 lowers the joint entropy at observer 13 by 0.130812 nats while every arrival record stays
+   the same ([spacetime paper,
+   L1237-1254](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1237);
+   [dark-sector paper, L355-378](../../../../../cosmology/oph_dark_matter_paper.tex#L355); the preparation weights are
+   supplied). A single complete record reads no such fluctuation ([dark-sector paper `prop:fluctuation-record`,
+   L382-404](../../../../../cosmology/oph_dark_matter_paper.tex#L382)). For one formed pair, [the exact test of this
+   premise](../premises/area_and_stress/README.md) finds that one joint reading of both members and their link
+   separates the pair from its copy after an unread sign randomization of one member (odd-exchange probability 1
+   against 1/2), while every reading that omits one member or the link is the same.
+2. **open (first open link)** That record is a stress that observers weigh, with its sign, its pressures and the
+   ordinary normalization (gates G2 and G6 of the [spacetime paper premises,
+   L183-196](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L183);
+   [dark-sector paper, L429-454](../../../../../cosmology/oph_dark_matter_paper.tex#L429); [flagship,
+   L2703-2709](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2703); register PR-100,
+   PR-134). A modular reading supplies the source "when its reference, proper-ball normalization, sign, pressure and
+   refinement are those used in the theorem" ([spacetime paper,
+   L729-731](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L729)).
+   In the paper's convention strengthening a correlation has negative modular variation and weakening it positive
+   ([dark-sector paper, L2426-2428](../../../../../cosmology/oph_dark_matter_paper.tex#L2426)). On record: agreement
+   between two births reads zero material energy on every bond and zero or negative electric energy ([sphere transfer,
+   L34-36](../row_26/guard_reconstruction/SPHERE_TRANSFER.md); [joint exterior,
+   L38-42](../row_26/guard_reconstruction/JOINT_EXTERIOR.md)), and on one formed pair the registered work meter reads
+   no difference ([exact test of this premise](../premises/area_and_stress/README.md)). A declared bond generator
+   assigns the formed pair half an exchange unit more than its randomized copy, and no observer weighs that half unit.
+3. **proved**, on **open** premises. Ordinary gravity: [spacetime paper `thm:record-stationarity`,
+   L229-245](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229),
+   [spacetime paper `thm:record-area-response`,
+   L262-279](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L262),
+   [spacetime paper `thm:regional-einstein-bound`,
+   L327-365](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L327)
+   (which is [flagship `thm:einstein`,
+   L2448-2481](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2448)) and [spacetime paper
+   `thm:record-einstein-limit`,
+   L367-390](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L367)
+   give `G + Λg = 8π G_N T`, `G_N = 1/(4η*)` (Lean
+   [`StationarityReadout.saturated_ceiling_on_fixed_volume_path`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L40),
+   [`QuantitativeSmallBall.small_ball_tensor_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L175)).
+   They consume the gates G1 to G6 on one region, and none of the six is closed on the law's own matter ([row
+   26](row_26.md), [row 27](row_27.md)).
+4. **proved** A measured overlap stress enters at the ordinary coupling: [spacetime paper `thm:overlap-response`,
+   L700-723](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L700)
+   ([dark-sector paper, L146-159](../../../../../cosmology/oph_dark_matter_paper.tex#L146)). With equal ordinary
+   stress, `G[g_1] + Λg_1 - G[g_0] - Λg_0 = 8π G_N (T¹_ov - T⁰_ov)` within the summed residuals (Lean
+   [`DarkSector.overlap_response_difference_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L149),
+   [`DarkSector.geometry_responds_to_all_charge`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L96)).
+   [`DarkSector.UniversalCoupling`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L91) is
+   a hypothesis there ([dark-sector paper `pre:universal`,
+   L175](../../../../../cosmology/oph_dark_matter_paper.tex#L175); register PR-134).
+5. **proved** Extra attraction: [spacetime paper `thm:record-newton-attraction`,
+   L637-667](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L637);
+   Lean
+   [`DarkSector.inward_acceleration_of_extra_mass`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L166).
+   A positive enclosed active overlap mass, density plus three pressures, gives `Δa_r = -G_N ΔM_act/r²`. The sign of a
+   modular charge alone does not give the pressures ([spacetime paper,
+   L674-675](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L674)).
+6. **proved** equivalence, **open** coefficient. A finite stress `τ` needs a collar energy `E_ℓ = (8π²/15)ℓ⁴ τ +
+   o(ℓ⁴)` on shrinking proper balls ([dark-sector paper `eq:tanom`,
+   L220-247](../../../../../cosmology/oph_dark_matter_paper.tex#L220); Lean
+   [`DarkSector.anomalousStress_tendsto_iff_normalized_residual`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L263)).
+   The collar localization and the recovery envelope are hypotheses (register PR-135, PR-136).
+7. **open** How much source, where and when. Scale covariance and quadrature composition force `M_A(r) = r√(M_b
+   a_0/G)`, hence flat rotation and `v⁴ = G M_b a_0` ([dark-sector paper `thm:char`,
+   L585-596](../../../../../cosmology/oph_dark_matter_paper.tex#L585); Lean
+   [`DeepProfileClosure.deepProfile_characterization`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DeepProfileClosure.lean#L186);
+   register PR-137). Not derived: `a_0`, the pressure law that lensing reads (PR-138; Lean
+   [`HaloStress.pressureChangesOrbit`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/HaloStress.lean#L30)),
+   the abundance and a population before light release ([dark-sector paper,
+   L2318-2395](../../../../../cosmology/oph_dark_matter_paper.tex#L2318)).
+8. **standard** From such a stress to the three records: a cold source in the Einstein equation gives flat rotation
+   curves, shear and the peak heights (texts on galactic dynamics and cosmology). Astronomical records fix what it has
+   to supply: at least 1.278 extra cold units per baryon on the flat branch under the stated bounds, and in 23 of 136
+   SPARC galaxies a distribution that no rescaling of the visible templates gives ([dark-sector paper,
+   L811-839](../../../../../cosmology/oph_dark_matter_paper.tex#L811)).
+9. **declared** Where the chain closes: on the clock-pair material a coincidence stock of 8/33 beside the ordinary 1/3
+   is weighed first, and clocks and releases return the mass lengths 1/12 and 19/132 ([spacetime paper,
+   L448-450](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L448),
+   [spacetime paper,
+   L679-682](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L679)).
+
+## The premises
+
+Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
+what [the exact test of this premise](../premises/area_and_stress/README.md) found on every strict birth of the
+complete Level 1 and Level 2 spheres.
+
+| Premise | Register | On the tested law | The exact test |
+| --- | --- | --- | --- |
+| A record that single observers do not read | No id | 0.130812 nats at fixed arrival records. Two-collar modular contrast `-log(3)/4` at the 3/4 reference and 0 at the product reference ([two-collar source](../row_19/TWO_COLLAR_SOURCE.md)) | For every strict birth, 27 of the 31 subsets of the pair's five registers read the same in all arms. The four that hold both stocks and the link differ. The randomized arm is the preparation that an unread sharp reading of the seam's flux leaves |
+| That record is a stress that observers weigh: sign, pressures, ordinary units | PR-100, Open | Resting meters read zero or negative for agreement between two births. The driven work of 1/32 gap is predicted by product inputs. The calibrations on record admit every sign ([resting stress](../row_19/resting_stress/README.md)) | Not yet shown, and the standing of the row does not change. The registered work meter reads the same in the three arms. A declared bond generator reads 1, 1/2 and 0 on the pair's seam (formed, randomized, reversed), and the regional entropy reads 0, 1 and 0 bits, so that generator and the entropy move in opposite directions and G2 is not satisfied with it as the stress. On both assignments the unread randomization of a formed pair is no positive energy term. No observer weighs the difference: no work, clock, range or bearing record enters, and the work exchanged with the randomizing controller is not booked |
+| The reference is fixed before the test | Part of PR-100 | The unforced cohort agrees in 213 of 403 releases (47.85 to 57.81 percent), consistent with the product reference, at which the modular contrast is zero ([gravity chain, L39 and L63](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
+| One coupling for ordinary and overlap stress | PR-134, Open | A hypothesis in Lean | Not addressed |
+| The calibrated electromagnetic channel omits the record ("non-luminous", [dark-sector paper, L161-165](../../../../../cosmology/oph_dark_matter_paper.tex#L161)) | No id | Charge, flux and magnetic readings agree across the four two-collar arms. A calibrated electromagnetic inventory is not yet shown | The arms differ by a phase of the electric link, and no calibrated channel is defined |
+| G1, G4, G5: common geometry, proper area, frames | PR-26, PR-27, PR-28 Partial, PR-16 Open | As [row 26](row_26.md) and [row 27](row_27.md) | As row 26 |
+| Collar localization, recovery envelope, fourth-order scaling | PR-135, PR-136, Open | Hypotheses | The recovery remainder of the paper and the material energy stored in a seam have separate definitions ([dark-sector paper, L253-254](../../../../../cosmology/oph_dark_matter_paper.tex#L253)), and the test makes no statement about the first. The modular reading on the randomized preparation is equal in the three arms |
+| Distribution and abundance: deep profile, pressure, early population | PR-137, PR-138, `cosmo-dm-abundance`, Open | No record of the law. Astronomical fits with `a_0` fitted: 0.151 dex on 115 held-out SPARC galaxies, as the empirical relation. Six dwarfs overshot by a median factor 2.27. Six of seven KiDS-bright lensing bins underpredicted ([gravity chain, L17-23](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
+| Literal clause: one freely persistent neutral excitation with a vacuum-referenced rest energy | `ow-19-dark-matter-candidate`, Partial | Neutral preparations on supplied apparatus. An energy offset per unit of load leaves their rest energy unidentified ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) | Untouched by the test |
+
+## The experiment
+
+**E. Does a registered process pay for the joint record?** An exact computation on two owners and one link, the
+smallest deciding record that [the exact test of this premise](../premises/area_and_stress/README.md) names. It
+decides between two energy assignments: the declared bond generator and that of the registered work meter.
+
+- Preparation and observers: one formed pair, and the same pair after a known sign reversal of one member. One
+  registered process, no added actuator, changes the exchange parity of the pair's seam while a store with a positive
+  scale fixed beforehand takes up the difference: a weight whose gap is fixed on the vacancy and double standard, or
+  the field storage of the face steps. The two endpoint owners and the holder of the store read it in both directions.
+- Comparison: the declared bond generator predicts a transfer of one exchange unit from the formed pair and none from
+  the reversed pair. The work meter's assignment predicts no transfer from either.
+- Control that can fail: the store has to read the known transfer of its standard. The controller's work is booked.
+
+**F. The active stress on one surveyed region** (serves rows 19, 26 and 27). It discharges G2 with G6 for the overlap
+record: an undriven work and momentum-flux reading of the formed and of the randomized pair on one surveyed region,
+with the work exchanged with the randomizing controller booked and one ordinary calibration fixed before the reading
+([spacetime paper,
+L1296-1298](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1296)).
+Reversible strokes between two surveyed volumes give the pressures ([dark-sector paper,
+L440-447](../../../../../cosmology/oph_dark_matter_paper.tex#L440)). A momentum and traction ledger on a stationary
+complete source removes the pressures, and exterior clocks at `r < s` then read `⟨ΔΦ⟩_s - ⟨ΔΦ⟩_r = G_N ΔE(1/r - 1/s)`
+([spacetime paper `par:static-clock-mass`,
+L1532-1558](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1532);
+Lean
+[`StaticMassFlux.shell_average`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean#L38)).
+Control that can fail: the meter has to read the vacancy and double standard at its known value. Entropy and stress
+share one preparation. It runs in the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider)
+on the 16-station region of the 80-observer sphere that no strict transfer crosses ([gravity chain,
+L115](../row_19/GRAVITY_CHAIN.md)), with the ruler of [row 26](row_26.md). A reading of this kind establishes the
+source premise that it measures and settles no other premise of the chain. With every premise closed on one region the
+theorem gives the extra pull, and a direct detection of that pull is no further requirement.
+
+**Links 6 and 7** wait for F: the collar coefficient is the reading of F at several radii, and the profile needs a
+measured cut density per unit proper length and a variance per unit source mass ([dark-sector paper,
+L2467-2470](../../../../../cosmology/oph_dark_matter_paper.tex#L2467)). **The literal clause** is a separate
+experiment, shared with rows 2 and 9: release a neutral excitation and weigh it against a matched vacuum.
+
+## The challenge
+
+The wording names a stable massive excitation with measured neutrality as the dark-matter candidate. The observation
+behind it is excess gravity: rotation curves, lensing and the acoustic peaks measure a gravitating stress with a
+dilution law and a distribution, and in general relativity any conserved cold stress produces them, whatever carries
+it. The clause and the OPH account of the same readings are tracked apart.
+
+**Literal clause.** One freely persistent neutral excitation with a rest energy against a matched vacuum on the same
+object is not yet shown. Neutral preparations exist on supplied apparatus: a five-stock group that keeps its joint
+record through every later quiet service ([connected work and
+neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)), an eight-stock neutral singlet in a commissioned chamber
+([filtered neutral](../row_19/FILTERED_NEUTRAL.md)) and the neutral daughter of a strict repair ([row 9
+record](../row_09/FLUX_DAUGHTER.md)). A named excitation would also be no completed explanation of the observation:
+its abundance, its distribution and its gravity would have to follow.
+
+**Alternate explanation.** OPH proposes the stress of records that two observers share and neither reads alone, at the
+coupling fixed on ordinary matter. It is not yet shown: the weighing of that record as a stress is the first open link
+of the chain. It earns no credit on the literal particle test and excludes no particle.
+
+The two accounts give the same dilution of a conserved cold source ([dark-sector paper,
+L2347-2350](../../../../../cosmology/oph_dark_matter_paper.tex#L2347)). They differ elsewhere: a particle gives
+constituent records, a halo of its own for each galaxy and lensing peaks that leave the gas, while the overlap account
+gives an excess tied to ordinary matter and no constituent records, and owes a transport rule for mergers
+([dark-sector paper, L2272-2285](../../../../../cosmology/oph_dark_matter_paper.tex#L2272)) and a population before
+light release. A criterion that covers both: with ordinary matter and its gravitational calibration fixed, derive the
+excess response from an independently identified source and predict one held clock, orbit or light reading without a
+fitted coupling or profile.
+
+## Answer to OpenWave
+
+The row asks for a stable neutral massive excitation as a dark-matter candidate. The observation behind it is that
+clocks, ranges and light record more gravity than luminous matter accounts for. In an OPH universe observers record
+that excess as Doppler, shear and tick comparisons against the response of the luminous inventory at the coupling
+fixed on ordinary matter.
+
+**Literal clause.** On the model neutral preparations exist and keep their records through the quiet services. One
+freely persistent neutral excitation with a rest energy against a matched vacuum is not yet shown, and nothing in the
+next paragraph counts toward this clause.
+
+**Alternate explanation.** In OPH gravity is the response of a region's boundary area to its entropy records, and the
+proposed source of the excess is the stress of records that two observers share and neither reads alone, which the
+luminous inventory omits. Proved as implications, with Lean checks, are the Einstein relation from that balance, that
+a measured overlap stress gravitates at the coupling of ordinary matter, and extra attraction for a positive active
+source. Measured on the model is the record: a correlation that lowers a third observer's joint entropy by 0.130812
+nats at fixed single readings, and a formed pair that only a joint reading tells from a randomized copy. Not yet shown
+are the stress of that record as observers weigh it (the registered work meter reads no difference), its sign and
+pressures, the coupling, its amount and distribution and an early population. This account earns no credit on the
+literal particle test.

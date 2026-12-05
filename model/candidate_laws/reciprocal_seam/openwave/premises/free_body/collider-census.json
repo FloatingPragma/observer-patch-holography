@@ -1,0 +1,284 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": "2026120113",
+ "inputs": {
+  "kernel_lss_wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "kernel_electric_pin": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "replay_module_sha256": {
+   "native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+   "native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+   "whole-sphere.js": "6dc15e5caa1d1525ed6de7e2e799b5001f9644f5be9f472c3cc607380afe34c3",
+   "sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+   "causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532"
+  }
+ },
+ "spheres": {
+  "L1": {
+   "owners": 80,
+   "primary": {
+    "strict": 3,
+    "quiet": 102,
+    "abstained": 15,
+    "highest_rank": 38
+   },
+   "settled_loads_0_1_2": [9,62,9],
+   "settled_singles": 62,
+   "prepared_code_singles": 56,
+   "formed_weak_halves": 6,
+   "single_gateways_enrolled": 164,
+   "single_gateways_abstained": 22,
+   "enrolled_contacts": 105,
+   "strict_ready_enrolled_contacts_after_settlement": 0,
+   "strict_ready_unenrolled_contacts_after_settlement": 1,
+   "operations": {
+    "ordinary_contact": {
+     "kind": "native",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "abstention": {
+     "kind": "native",
+     "instances": 22,
+     "basis_inputs": 400,
+     "equal_label_inputs": 74,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "booked_exchange": {
+     "kind": "booked",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 164,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 164,
+     "moved_probability_sum": 164,
+     "singles_moved": 62
+    },
+    "booked_exchange_then_inverse": {
+     "kind": "booked",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "changed_quiet_to_exchange": {
+     "kind": "changed law (control)",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 164,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 164,
+     "moved_probability_sum": 164,
+     "singles_moved": 62
+    },
+    "changed_unguarded_write": {
+     "kind": "changed law (control)",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 42,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 42,
+     "moved_probability_sum": 21,
+     "singles_moved": 32
+    },
+    "planted_colour_to_weak": {
+     "kind": "planted (control)",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 147,
+     "instances_changing_total_constituents": 147,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "planted_weak_from_vacancy": {
+     "kind": "planted (control)",
+     "instances": 164,
+     "basis_inputs": 2957,
+     "equal_label_inputs": 562,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 23,
+     "instances_changing_peer_record": 23,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    }
+   }
+  },
+  "L2": {
+   "owners": 320,
+   "primary": {
+    "strict": 20,
+    "quiet": 391,
+    "abstained": 69,
+    "highest_rank": 51
+   },
+   "settled_loads_0_1_2": [29,263,28],
+   "settled_singles": 263,
+   "prepared_code_singles": 223,
+   "formed_weak_halves": 40,
+   "single_gateways_enrolled": 671,
+   "single_gateways_abstained": 118,
+   "enrolled_contacts": 411,
+   "strict_ready_enrolled_contacts_after_settlement": 0,
+   "strict_ready_unenrolled_contacts_after_settlement": 0,
+   "operations": {
+    "ordinary_contact": {
+     "kind": "native",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "abstention": {
+     "kind": "native",
+     "instances": 118,
+     "basis_inputs": 2352,
+     "equal_label_inputs": 454,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "booked_exchange": {
+     "kind": "booked",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 671,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 671,
+     "moved_probability_sum": 671,
+     "singles_moved": 263
+    },
+    "booked_exchange_then_inverse": {
+     "kind": "booked",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "changed_quiet_to_exchange": {
+     "kind": "changed law (control)",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 671,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 671,
+     "moved_probability_sum": 671,
+     "singles_moved": 263
+    },
+    "changed_unguarded_write": {
+     "kind": "changed law (control)",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 125,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 0,
+     "instances_changing_peer_record": 125,
+     "moved_probability_sum": 62.5,
+     "singles_moved": 108
+    },
+    "planted_colour_to_weak": {
+     "kind": "planted (control)",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 560,
+     "instances_changing_total_constituents": 560,
+     "instances_changing_peer_record": 0,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    },
+    "planted_weak_from_vacancy": {
+     "kind": "planted (control)",
+     "instances": 671,
+     "basis_inputs": 11791,
+     "equal_label_inputs": 2304,
+     "instances_moving": 0,
+     "instances_changing_own_constituents": 0,
+     "instances_changing_total_constituents": 68,
+     "instances_changing_peer_record": 68,
+     "moved_probability_sum": 0,
+     "singles_moved": 0
+    }
+   }
+  }
+ },
+ "alphabet": {
+  "repair": {
+   "columns": 49,
+   "terms": 55,
+   "colour_total_changed": 0,
+   "weak_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_total_changed": 0,
+   "load_one_label_leaves_its_end": 0,
+   "columns_with_a_load_one_label": 45,
+   "strict_columns": 2
+  },
+  "exchange": {
+   "columns": 49,
+   "terms": 49,
+   "colour_total_changed": 0,
+   "weak_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_total_changed": 0,
+   "load_one_label_leaves_its_end": 40,
+   "columns_with_a_load_one_label": 45,
+   "strict_columns": 0
+  },
+  "withhold": {
+   "columns": 49,
+   "terms": 49,
+   "colour_total_changed": 0,
+   "weak_total_changed": 0,
+   "charge_total_changed": 0,
+   "load_total_changed": 0,
+   "load_one_label_leaves_its_end": 0,
+   "columns_with_a_load_one_label": 45,
+   "strict_columns": 0
+  }
+ }
+}

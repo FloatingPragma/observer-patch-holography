@@ -1,0 +1,253 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": {
+  "level202": 2026120202
+ },
+ "inputs": {
+  "release_run_manifest_level202_r7904_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "level202_tile_sha256": "bca0618e3421bca9cf4e19c123055cd8093d0a016af34c217b33a622360aaf63",
+  "level202_tile_decompressed_sha256": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+  "fixture_archive_sha256": "bbb185a7f505f5f80dd405e4c6b739e26a561f613df157f9d63a902d3e2bcd83",
+  "lean_family_band_sha256": "da86f97b63a871bedc4a5418c4b7b154ab3d354b7fdb41e9184f4c3b343e1521",
+  "registered_modules_sha256": {
+   "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+   "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+   "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+   "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+   "model/candidate_laws/reciprocal_seam/coupled/joint_structure.py": "e0728faa929770b416b50a9ca2b88d0070509a4182a6197e5e0e9fed613cd206"
+  }
+ },
+ "register": "twelve-port address of one load-one stock of charge -e: a commissioned construction; a settled single holds a sharp mouth pointer at the terminal cut and primary settlement has no port frame",
+ "band_values": {
+  "basis": "frame coordinates x, y, z of the registered oriented cell frame, declared by this test",
+  "squared_norm_of_each_coordinate": "2*sqrt(5) + 10",
+  "weight_at_the_mouths_of_S": {
+   "0": ["0", "1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8"],
+   "2": ["1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8", "0"],
+   "8": ["0", "1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8"]
+  },
+  "band_gram_matrix_of_the_mouths_of_S": [
+   ["1/4", "-sqrt(5)/20", "-sqrt(5)/20"],
+   ["-sqrt(5)/20", "1/4", "-sqrt(5)/20"],
+   ["-sqrt(5)/20", "-sqrt(5)/20", "1/4"]
+  ],
+  "rank_of_that_gram_matrix": 3
+ },
+ "fixture": {
+  "component": 4293383343,
+  "S": 1431127786,
+  "R": 1431127787,
+  "booked_gateway_S_port_R_port": [2, 1],
+  "mouths_of_S": [0, 2, 8],
+  "cells": 46,
+  "cells_with_a_regular_mouth_triple": 46
+ },
+ "one_contact_on_the_fixture_gateway": {
+  "construction": "S = owner 1431127786 and R = owner 1431127787 of the Level 202 fixture",
+  "gateway_seam_S_port_R_port": [2, 1],
+  "home_load_reader_probability_of_load_one_at_R": {
+   "x": ["1/8 - sqrt(5)/40", 0.069098],
+   "y": ["sqrt(5)/40 + 1/8", 0.180902],
+   "z": ["0", 0.0]
+  },
+  "home_load_reader_total_variation_between_values": {
+   "xy": ["sqrt(5)/20", 0.111803],
+   "xz": ["1/8 - sqrt(5)/40", 0.069098],
+   "yz": ["sqrt(5)/40 + 1/8", 0.180902]
+  },
+  "sum_of_the_three_arrival_probabilities": ["1/4", 0.25],
+  "rank_of_the_map_from_the_band_of_S_to_the_ports_of_R": 1,
+  "port_reader_law_at_R_given_arrival": {
+   "x": ["0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"],
+   "y": ["0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"],
+   "z": null
+  },
+  "port_reader_total_variation_between_arriving_values": {
+   "xy": ["0", 0.0]
+  }
+ },
+ "one_contact_first_of_the_route": {
+  "construction": "two copies of the cell joined at port 0 of each, the gateway control of the registered current epoch; S is the source cell and R the receiver cell",
+  "gateway_seam_S_port_R_port": [0, 0],
+  "home_load_reader_probability_of_load_one_at_R": {
+   "x": ["0", 0.0],
+   "y": ["1/8 - sqrt(5)/40", 0.069098],
+   "z": ["sqrt(5)/40 + 1/8", 0.180902]
+  },
+  "home_load_reader_total_variation_between_values": {
+   "xy": ["1/8 - sqrt(5)/40", 0.069098],
+   "xz": ["sqrt(5)/40 + 1/8", 0.180902],
+   "yz": ["sqrt(5)/20", 0.111803]
+  },
+  "sum_of_the_three_arrival_probabilities": ["1/4", 0.25],
+  "rank_of_the_map_from_the_band_of_S_to_the_ports_of_R": 1,
+  "port_reader_law_at_R_given_arrival": {
+   "x": null,
+   "y": ["1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"],
+   "z": ["1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+  },
+  "port_reader_total_variation_between_arriving_values": {
+   "yz": ["0", 0.0]
+  }
+ },
+ "whole_stock_route": {
+  "construction": "two copies of the cell joined at port 0 of each, the gateway control of the registered current epoch; S is the source cell and R the receiver cell",
+  "gateway_seam": [0, 12],
+  "contacts": 84,
+  "first_contact": [0, 12],
+  "contacts_on_the_gateway_seam": 23,
+  "every_contact_is_a_seam_of_the_joined_pair": true,
+  "word_is_the_exchange_of_corresponding_addresses": true,
+  "home_load_reader_probability_of_load_one_at_R": {
+   "x": ["1", 1.0],
+   "y": ["1", 1.0],
+   "z": ["1", 1.0]
+  },
+  "home_load_reader_total_variation_between_values": {
+   "xy": ["0", 0.0],
+   "xz": ["0", 0.0],
+   "yz": ["0", 0.0]
+  },
+  "sum_of_the_three_arrival_probabilities": ["3", 3.0],
+  "rank_of_the_map_from_the_band_of_S_to_the_ports_of_R": 3,
+  "port_reader_law_at_R_given_arrival": {
+   "x": ["0", "1/8 - sqrt(5)/40", "1/8 - sqrt(5)/40", "0", "1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8", "sqrt(5)/40 + 1/8", "1/8 - sqrt(5)/40", "0", "sqrt(5)/40 + 1/8", "sqrt(5)/40 + 1/8", "0"],
+   "y": ["1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8", "sqrt(5)/40 + 1/8", "1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8", "0", "0", "sqrt(5)/40 + 1/8", "1/8 - sqrt(5)/40", "0", "0", "1/8 - sqrt(5)/40"],
+   "z": ["sqrt(5)/40 + 1/8", "0", "0", "sqrt(5)/40 + 1/8", "0", "1/8 - sqrt(5)/40", "1/8 - sqrt(5)/40", "0", "sqrt(5)/40 + 1/8", "1/8 - sqrt(5)/40", "1/8 - sqrt(5)/40", "sqrt(5)/40 + 1/8"]
+  },
+  "port_reader_total_variation_between_arriving_values": {
+   "xy": ["sqrt(5)/10 + 1/2", 0.723607],
+   "xz": ["sqrt(5)/10 + 1/2", 0.723607],
+   "yz": ["sqrt(5)/10 + 1/2", 0.723607]
+  }
+ },
+ "commuting_operators": {
+  "one_closed_cell": {
+   "dimension_by_exact_integer_rank": 44,
+   "dimension_by_singular_values": 44,
+   "smallest_nonzero_singular_value": 1.236068
+  },
+  "closed_cell_exchange_of_each_cell_and_route": {
+   "dimension_by_exact_integer_rank": 88,
+   "dimension_by_singular_values": 88,
+   "smallest_nonzero_singular_value": 1.236068,
+   "value_projectors_on_S_and_R_commute_with_every_operation": {
+    "x": true,
+    "y": true,
+    "z": true
+   },
+   "band_projector_commutes_with_every_operation": true
+  },
+  "closed_cell_exchange_of_S_and_of_R_at_separate_exposures_and_route": {
+   "dimension_by_exact_integer_rank": 44,
+   "dimension_by_singular_values": 44,
+   "smallest_nonzero_singular_value": 1.236068,
+   "value_projectors_on_S_and_R_commute_with_every_operation": {
+    "x": true,
+    "y": true,
+    "z": true
+   },
+   "band_projector_commutes_with_every_operation": true
+  },
+  "closed_cell_exchange_of_each_cell_route_and_one_contact_on_the_gateway_seam": {
+   "dimension_by_exact_integer_rank": 69,
+   "dimension_by_singular_values": 69,
+   "smallest_nonzero_singular_value": 0.628803,
+   "value_projectors_on_S_and_R_commute_with_every_operation": {
+    "x": true,
+    "y": false,
+    "z": false
+   },
+   "band_projector_commutes_with_every_operation": false
+  },
+  "collar_exchange_with_the_gateway_seam_open_and_route": {
+   "dimension_by_exact_integer_rank": 56,
+   "dimension_by_singular_values": 56,
+   "smallest_nonzero_singular_value": 0.453443,
+   "value_projectors_on_S_and_R_commute_with_every_operation": {
+    "x": true,
+    "y": false,
+    "z": false
+   },
+   "band_projector_commutes_with_every_operation": false
+  }
+ },
+ "S_with_three_held_receivers": {
+  "mouths_of_S": [0, 2, 8],
+  "sites": 15,
+  "collar_exchange_and_three_single_contacts": {
+   "dimension_by_exact_integer_rank": 5,
+   "dimension_by_singular_values": 5,
+   "smallest_nonzero_singular_value": 0.072252
+  },
+  "collar_exchange_alone": {
+   "dimension_by_exact_integer_rank": 25,
+   "dimension_by_singular_values": 25,
+   "smallest_nonzero_singular_value": 1.3e-05
+  },
+  "block_reached_from_a_receiver_site": 13,
+  "trapped_modes_of_the_five_band_with_zero_amplitude_at_the_mouths": 2,
+  "trapped_modes_have_level_86_and_are_fixed_by_every_contact": true,
+  "commuting_operators_equal_one_plus_operators_on_the_trapped_modes": true
+ },
+ "closed_cell_levels": {
+  "registered_generator": "(L/2 + 40 I) tensor I_5",
+  "levels_of_2H_with_multiplicity": [["80", 1], ["85 - sqrt(5)", 3], ["86", 5], ["sqrt(5) + 85", 3]],
+  "band_level_of_2H": "85 - sqrt(5)",
+  "band_level_multiplicity": 3,
+  "registered_band_rank": 3,
+  "registered_band_seam_cost": "5 - sqrt(5)"
+ },
+ "code_register_commuting_operators": {
+  "twelve_generators_P_minus_Q_exact": 2,
+  "colour_block_alone": 1,
+  "weak_block_alone": 1,
+  "twelve_generators_of_the_current_epoch_rule_exact": 2,
+  "reading": "dimension 2 is the span of the colour and weak block identities"
+ },
+ "readers_on_charge_minus_e": {
+  "charge_in_thirds_of_e": {
+   "lower_weak_single": -3,
+   "double": -3
+  },
+  "home_load": {
+   "lower_weak_single": 1,
+   "double": 2
+  },
+  "seam_flux_shift_of_a_booked_exchange_with_a_vacancy_in_thirds_of_e": {
+   "lower_weak_single": ["3", "3", "3", "3"],
+   "double": ["3", "3", "3", "3"]
+  },
+  "prior_fluxes": ["0", "3", "-7/3", "11"],
+  "strict_write_of_double_and_vacancy": [
+   {
+    "left_label": 4,
+    "right_label": 5,
+    "flux_in_thirds_of_e": 3,
+    "probability": "1/2"
+   },
+   {
+    "left_label": 5,
+    "right_label": 4,
+    "flux_in_thirds_of_e": 0,
+    "probability": "1/2"
+   }
+  ],
+  "quiet_service_of_lower_single_and_vacancy_terms": 1
+ },
+ "selected_band": {
+  "lean_theorem": "OPH.A5FamilyBand.family_band_selected",
+  "lean_selected_candidate": {
+   "label": "3",
+   "rank": 3,
+   "seam_cost": "5 - sqrt(5)"
+  },
+  "band_of_this_test": {
+   "rank": 3,
+   "adjacency_level": "sqrt(5)",
+   "seam_cost": "5 - sqrt(5)"
+  },
+  "port_relabelling_from_the_cell_seams_to_the_lean_table": [0, 1, 10, 11, 8, 2, 9, 3, 7, 5, 6, 4],
+  "lean_projector_table_equals_the_band_projector_of_the_cell": true
+ }
+}

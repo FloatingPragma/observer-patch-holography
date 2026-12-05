@@ -1,0 +1,2129 @@
+{
+ "schema": "reciprocal-seam.choice-ledgers.gain-sweep-ldc.v1",
+ "release": "20261203-electric-seams-v1",
+ "seed": "2026120113",
+ "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+ "collider_file_sha256": {
+  "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+  "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "docs/LSS/engine/lss.wasm": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0"
+ },
+ "settlement_census": {
+  "owners": 80,
+  "seed": "2026120113",
+  "strict": 3,
+  "quiet": 102,
+  "abstained": 15,
+  "gateways": 120
+ },
+ "enrolled_seams": 105,
+ "route_hops": 3,
+ "charge_thirds": [
+  0,
+  1,
+  1,
+  1,
+  0,
+  -3,
+  -3
+ ],
+ "gains": [
+  "1",
+  "1/2",
+  "0",
+  "2"
+ ],
+ "registered_gain_one_copies_checked": 12,
+ "preparation": "neutral spectators (vacancy for home load 0, weak upper otherwise); three colour stocks on the farthest owners outside every cut; field calibrated DE = rho on a spanning tree rooted at the double end",
+ "units": "cut and enclosed readings in e; residuals G = DE - rho in e",
+ "births": [
+  {
+   "birth": {
+    "double": 1,
+    "vacancy": 3
+   },
+   "route": [
+    1,
+    25,
+    27,
+    24
+   ],
+   "stop": 24,
+   "compensators": [
+    54,
+    59,
+    55
+   ],
+   "strict_terms": [
+    {
+     "left": 4,
+     "right": 5,
+     "amplitude": 0.5,
+     "coin": 0,
+     "outward_change_thirds": 3
+    },
+    {
+     "left": 5,
+     "right": 4,
+     "amplitude": -0.5,
+     "coin": 0,
+     "outward_change_thirds": 0
+    },
+    {
+     "left": 4,
+     "right": 5,
+     "amplitude": 0.5,
+     "coin": 1,
+     "outward_change_thirds": 3
+    },
+    {
+     "left": 5,
+     "right": 4,
+     "amplitude": -0.5,
+     "coin": 1,
+     "outward_change_thirds": 0
+    }
+   ],
+   "gains": [
+    {
+     "gain": "1",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      }
+     ]
+    },
+    {
+     "gain": "1/2",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "1": "-1/2",
+        "3": "1/2"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1/2",
+        "3": "1/2"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1/2",
+        "24": "1/2"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "1": "-1/2",
+        "3": "1/2"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1/2",
+        "3": "1/2"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1/2",
+        "24": "1/2"
+       }
+      }
+     ]
+    },
+    {
+     "gain": "0",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "1": "-1",
+        "3": "1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1",
+        "3": "1"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1",
+        "24": "1"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "1": "-1",
+        "3": "1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1",
+        "3": "1"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "-1",
+        "24": "1"
+       }
+      }
+     ]
+    },
+    {
+     "gain": "2",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "1": "1",
+        "3": "-1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "1",
+        "3": "-1"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "1",
+        "24": "-1"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "1": "1",
+        "3": "-1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "1",
+        "3": "-1"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "1": "1",
+        "24": "-1"
+       }
+      }
+     ]
+    }
+   ],
+   "calibration_controls_branch0_gain1": {
+    "closed_walk": [
+     2,
+     5,
+     7,
+     4,
+     0,
+     3,
+     1,
+     25,
+     27,
+     24,
+     2
+    ],
+    "tree_rooted_at_stop": {
+     "near_birth_region": "-1",
+     "far_stop": "0",
+     "endpoint_double": "0",
+     "endpoint_vacancy": "-1",
+     "initial_seams_differing_from_base_field": 29
+    },
+    "added_circulation": {
+     "near_birth_region": "-1",
+     "far_stop": "0",
+     "endpoint_double": "0",
+     "endpoint_vacancy": "-1",
+     "initial_seams_differing_from_base_field": 10
+    }
+   }
+  },
+  {
+   "birth": {
+    "double": 10,
+    "vacancy": 11
+   },
+   "route": [
+    10,
+    13,
+    15,
+    14
+   ],
+   "stop": 14,
+   "compensators": [
+    26,
+    45,
+    42
+   ],
+   "strict_terms": [
+    {
+     "left": 4,
+     "right": 5,
+     "amplitude": 0.5,
+     "coin": 0,
+     "outward_change_thirds": 3
+    },
+    {
+     "left": 5,
+     "right": 4,
+     "amplitude": -0.5,
+     "coin": 0,
+     "outward_change_thirds": 0
+    },
+    {
+     "left": 4,
+     "right": 5,
+     "amplitude": 0.5,
+     "coin": 1,
+     "outward_change_thirds": 3
+    },
+    {
+     "left": 5,
+     "right": 4,
+     "amplitude": -0.5,
+     "coin": 1,
+     "outward_change_thirds": 0
+    }
+   ],
+   "gains": [
+    {
+     "gain": "1",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      }
+     ]
+    },
+    {
+     "gain": "1/2",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "10": "-1/2",
+        "11": "1/2"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1/2",
+        "11": "1/2"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1/2",
+        "14": "1/2"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "10": "-1/2",
+        "11": "1/2"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1/2",
+        "11": "1/2"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1/2",
+        "14": "1/2"
+       }
+      }
+     ]
+    },
+    {
+     "gain": "0",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "10": "-1",
+        "11": "1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1",
+        "11": "1"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1",
+        "14": "1"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "10": "-1",
+        "11": "1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1",
+        "11": "1"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "-1",
+        "14": "1"
+       }
+      }
+     ]
+    },
+    {
+     "gain": "2",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "10": "1",
+        "11": "-1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "1",
+        "11": "-1"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "1",
+        "14": "-1"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "10": "1",
+        "11": "-1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "1",
+        "11": "-1"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "10": "1",
+        "14": "-1"
+       }
+      }
+     ]
+    }
+   ],
+   "calibration_controls_branch0_gain1": {
+    "closed_walk": [
+     6,
+     7,
+     4,
+     8,
+     11,
+     10,
+     11,
+     9,
+     6
+    ],
+    "tree_rooted_at_stop": {
+     "near_birth_region": "-1",
+     "far_stop": "0",
+     "endpoint_double": "0",
+     "endpoint_vacancy": "-1",
+     "initial_seams_differing_from_base_field": 30
+    },
+    "added_circulation": {
+     "near_birth_region": "-1",
+     "far_stop": "0",
+     "endpoint_double": "0",
+     "endpoint_vacancy": "-1",
+     "initial_seams_differing_from_base_field": 6
+    }
+   }
+  },
+  {
+   "birth": {
+    "double": 25,
+    "vacancy": 66
+   },
+   "route": [
+    25,
+    1,
+    3,
+    0
+   ],
+   "stop": 0,
+   "compensators": [
+    72,
+    38,
+    54
+   ],
+   "strict_terms": [
+    {
+     "left": 4,
+     "right": 5,
+     "amplitude": 0.5,
+     "coin": 0,
+     "outward_change_thirds": 3
+    },
+    {
+     "left": 5,
+     "right": 4,
+     "amplitude": -0.5,
+     "coin": 0,
+     "outward_change_thirds": 0
+    },
+    {
+     "left": 4,
+     "right": 5,
+     "amplitude": 0.5,
+     "coin": 1,
+     "outward_change_thirds": 3
+    },
+    {
+     "left": 5,
+     "right": 4,
+     "amplitude": -0.5,
+     "coin": 1,
+     "outward_change_thirds": 0
+    }
+   ],
+   "gains": [
+    {
+     "gain": "1",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {}
+      }
+     ]
+    },
+    {
+     "gain": "1/2",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "25": "-1/2",
+        "66": "1/2"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "25": "-1/2",
+        "66": "1/2"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "0": "1/2",
+        "25": "-1/2"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "25": "-1/2",
+        "66": "1/2"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "25": "-1/2",
+        "66": "1/2"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1/2",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-1/2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "0": "1/2",
+        "25": "-1/2"
+       }
+      }
+     ]
+    },
+    {
+     "gain": "0",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "25": "-1",
+        "66": "1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "25": "-1",
+        "66": "1"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "0": "1",
+        "25": "-1"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "25": "-1",
+        "66": "1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "25": "-1",
+        "66": "1"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "0": "1",
+        "25": "-1"
+       }
+      }
+     ]
+    },
+    {
+     "gain": "2",
+     "branches": [
+      {
+       "branch": 0,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "25": "1",
+        "66": "-1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "25": "1",
+        "66": "-1"
+       }
+      },
+      {
+       "branch": 1,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "0": "-1",
+        "25": "1"
+       }
+      },
+      {
+       "branch": 2,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        4,
+        5
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "endpoint_vacancy": {
+         "cut": "-2",
+         "enclosed": "-1"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {
+        "25": "1",
+        "66": "-1"
+       },
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "far_stop": {
+         "cut": "0",
+         "enclosed": "0"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "25": "1",
+        "66": "-1"
+       }
+      },
+      {
+       "branch": 3,
+       "probability": "1/4",
+       "stocks_after_birth": [
+        5,
+        4
+       ],
+       "after_birth": {
+        "endpoint_double": {
+         "cut": "-1",
+         "enclosed": "-1"
+        },
+        "endpoint_vacancy": {
+         "cut": "0",
+         "enclosed": "0"
+        },
+        "both_endpoints": {
+         "cut": "-1",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_birth_e": {},
+       "receivers_after_route": {
+        "near_birth_region": {
+         "cut": "1",
+         "enclosed": "0"
+        },
+        "far_stop": {
+         "cut": "-2",
+         "enclosed": "-1"
+        }
+       },
+       "gauss_residuals_after_route_e": {
+        "0": "-1",
+        "25": "1"
+       }
+      }
+     ]
+    }
+   ],
+   "calibration_controls_branch0_gain1": {
+    "closed_walk": [
+     5,
+     21,
+     62,
+     24,
+     27,
+     25,
+     27,
+     24,
+     2,
+     5
+    ],
+    "tree_rooted_at_stop": {
+     "near_birth_region": "-1",
+     "far_stop": "0",
+     "endpoint_double": "0",
+     "endpoint_vacancy": "-1",
+     "initial_seams_differing_from_base_field": 22
+    },
+    "added_circulation": {
+     "near_birth_region": "-1",
+     "far_stop": "0",
+     "endpoint_double": "0",
+     "endpoint_vacancy": "-1",
+     "initial_seams_differing_from_base_field": 5
+    }
+   }
+  }
+ ]
+}

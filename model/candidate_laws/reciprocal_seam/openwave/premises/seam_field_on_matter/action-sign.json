@@ -1,0 +1,58 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "Lean/Geometry/PortChargeMinimalCoupling.lean": "2338d753f57b3fdc3e00a3281eabadaeac020f821ba947dae62572f35fe4d916",
+  "Lean/Geometry/TransportedChargeForceLaw.lean": "7d63a0a44fe14edf70411c92f4a2ed5ec16fb4239d3c57725efd8555fc21f23e",
+  "Lean/Screen/ScaledMaxwellStability.lean": "17ea17019539ecc5a0b5ef1fae9c2f3f666f7c659a6957ffd11ee4007482a458"
+ },
+ "1_delayed_minus_prompt_exponent_on_one_face_free_seam": {
+  "a_field_part_of_the_declared_action_as_word_phase_at_g_plus_1": "E*h*q - h*q**2/2",
+  "b_source_part_of_the_declared_coupled_action": "-E*h*q",
+  "c_full_declared_coupled_action_on_the_registered_words": "-h*q**2/2",
+  "d_electric_term_of_a_lattice_gauge_theory": "-E*h*q + h*q**2/2",
+  "exchange_action_difference_in_registered_orientation": "-E*h*q",
+  "b_equals_the_theorem": true,
+  "value_dependent_part_of_a_is_minus_the_theorem": true,
+  "value_dependent_part_of_d_equals_the_theorem": true,
+  "c_has_no_value_dependence": true,
+  "at_q_minus_3_h_one_third": {
+   "a": "-E - 3/2",
+   "b_and_theorem": "E",
+   "d": "E + 3/2",
+   "theorem_at_seam_values_3_0_minus_3": ["3", "0", "-3"]
+  }
+ },
+ "2_matter_reader_against_number_of_circulation_sectors_theta_pi_over_3": {
+  "1": {
+   "bright": 0.5,
+   "closed_form": 0.5,
+   "quadrature": 0.5,
+   "closed_form_quadrature": 0.5
+  },
+  "2": {
+   "bright": 0.625,
+   "closed_form": 0.625,
+   "quadrature": 0.716506350946,
+   "closed_form_quadrature": 0.716506350946
+  },
+  "3": {
+   "bright": 0.666666666667,
+   "closed_form": 0.666666666667,
+   "quadrature": 0.788675134595,
+   "closed_form_quadrature": 0.788675134595
+  },
+  "8": {
+   "bright": 0.71875,
+   "closed_form": 0.71875,
+   "quadrature": 0.878886114156,
+   "closed_form_quadrature": 0.878886114156
+  },
+  "64": {
+   "bright": 0.74609375,
+   "closed_form": 0.74609375,
+   "quadrature": 0.926246878425,
+   "closed_form_quadrature": 0.926246878425
+  }
+ }
+}

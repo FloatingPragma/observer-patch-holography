@@ -1,0 +1,209 @@
+# Row 26 · Newton limit
+
+**Well-posed on observer records.** Official requirement ([OW-26](../../../../evaluation/openwave_criteria.json)):
+"Recover an attractive inverse-square force between masses from the gravitoelectromagnetic limit. Credit for the
+strength requires G to follow from the mechanism." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Level 202 radius-3,000
+run manifest SHA-256 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47` ([shared birth diamond
+record](../row_26/causal_stationarity/shared-birth-diamond.json)); complete spheres of Levels 1 to 4, [run
+manifest](../../runs/manifest.json) SHA-256 `dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a`. Every
+cited record keeps its own input digest. Row record: [row 26](../row_26/README.md).
+
+## The observation
+
+Three records make physicists assume an inverse-square pull. Cavendish's torsion balance gives the pull between lead
+spheres at a measured separation from the twist of a fibre. Orbital periods read on a clock against orbit sizes read
+by ranging obey Kepler's third law. Laser ranging of the Moon and timed falls agree. All give an inward acceleration
+proportional to the mass of the source and falling as the inverse square of the distance, with one constant G.
+
+In an OPH universe this is a comparison of named observers. A preparer changes an independently weighed source, for
+instance the birth agreement of the six owners 1597173349, 1597173351, 1597173354, 1597173365, 1597173357 and
+1597173370 of the Level 202 region. Exterior observers survey the areal radius `r` of their shell from its area `4πr²`
+and range one identified released probe on their own calibrated clocks. They compare the change of its inward proper
+acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` and one quarter of it, with `G_N =
+1/(4η*)` fixed beforehand by the entropy per proper area of ordinary matter.
+
+## The chain
+
+**The mechanism, as the papers derive it** ([spacetime paper,
+L72-96](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L72);
+[flagship `sec:einstein`, L2358-2372](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2358)).
+Every shared record lives on the two-dimensional screen, so observers who describe a three-dimensional region draw its
+entropy `S` and boundary area `A` from one budget of screen records: `S + ηA ≤ C(V)`. The reference attains this
+ceiling. Matter in the region adds entropy. At fixed proper volume the sum has no room to rise, so the boundary area
+falls. A smaller boundary around the same proper volume means less volume inside the same radius: "the volume of the
+3+1 description contracts. That is curvature." The stationary quantity is `S + ηA`, and saturation is a premise of its
+own ([spacetime paper,
+L203-207](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L203)).
+
+1. **proved, measured** One public history and an agreed order: [flagship `thm:confluence`,
+   L976](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L976), [flagship
+   `thm:source-causal-precursor`,
+   L1539](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1539). The central order of the
+   Level 202 region embeds in 2+1 and in 3+1 Minkowski space and excludes 1+1 ([spacetime paper `tab:rs-premises`,
+   L1355-1374](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1355),
+   G1). The order fixes no range, area or clock rate, and a chart with three directions that reproduces the order is
+   no reading of a geometry.
+2. **proved, measured** The ceiling of the screen records. For `N` equally weighted joint words in which interior word
+   `i` has `d_i` exterior completions, `H(p) + Σ p_i log d_i = log N - D(p‖p*) ≤ log N` ([spacetime paper,
+   L247-258](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L247);
+   [spacetime paper `par:capacity-stationarity-test`,
+   L2059](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2059)).
+   On two Level 202 two-birth apertures the inside-sum reader has 4, 8 and 4 completions and the sum is `3 + h_2(p)`
+   bits, four bits at the ordinary preparation `p = 1/2` ([shared birth diamond,
+   L15-23](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md); Lean
+   [`PrimaryReferenceSelection.signed_sum_completion_counts`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/PrimaryReferenceSelection.lean#L107)).
+3. **open (first open link)** The boundary term is an area: `Σ p_i log d_i = ηA` on the same proper balls, with `A`
+   surveyed independently of the count and one `η > 0` fixed on ordinary matter ([spacetime paper,
+   L253-255](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L253);
+   closing relation `ln d_i - ηA_i = c + λV_i`, [spacetime paper `tab:rs-premises` G4,
+   L1364](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1364);
+   Lean
+   [`TileCapacity.fixed_volume_capacity_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/TileCapacity.lean#L95);
+   register PR-26). On record: three cuts with equal carrier rims carry 1, 2 and 4 boundary words ([boundary
+   fibres](../row_26/causal_stationarity/BOUNDARY_FIBRES.md)), radial ranging leaves the area free (93.75, 100 and
+   106.25 percent of flat fit every radial reading, [spacetime paper,
+   L1271-1290](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1271)),
+   and every statistic of the unmarked journal order is the same in all source arms ([shared birth diamond,
+   L11](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)).
+4. **proved** Stationarity: [spacetime paper `thm:record-stationarity`,
+   L229-245](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229);
+   Lean
+   [`StationarityReadout.saturated_ceiling_on_fixed_volume_path`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L40).
+   With link 3 and equality at the reference on a two-sided family at constant proper volume, `δS + η δA = 0`. The
+   reference that repair selects is **measured**: the fair one, which saturates, on two Level 202 apertures ([primary
+   reference](../row_26/causal_stationarity/PRIMARY_REFERENCE.md)), and 6/11 on histories with a shared earlier owner
+   ([guard reference](../row_26/causal_stationarity/guard_reference/README.md)).
+5. **proved** An entropy surplus requires an area deficit: [spacetime paper `thm:record-area-response`,
+   L262-279](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L262);
+   Lean
+   [`QuantitativeSmallBall.two_stock_area_interval`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L258),
+   [`QuantitativeSmallBall.shared_area_error_floor`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L268).
+   [`NestedVolumes.radius_contrast`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean#L12)
+   turns it into less volume at a fixed radius ([spacetime paper,
+   L281-299](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L281)).
+6. **open** Matter adds entropy at the rate of its stress: `s_u = 2π C_ℓ T_uu`, `C_ℓ = 4πℓ⁴/15`, the modular first law
+   with the action stress of the same material (G2; [spacetime paper,
+   L319-325](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L319);
+   Lean
+   [`SmallBall.bulkSmallBallCoefficient`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean#L51);
+   register PR-23). On record: `Δ⟨K⟩ = (10 ln 5/243) Δ⟨E⟩` on six guard bonds ([rim capacity,
+   L59](../row_26/rim_capacity/README.md)), and unstrained records admit the active contrasts `+33/2`, `0` and `-33/2`
+   ([source force, L54](../row_26/source_force/README.md)). The geometric half, `a_u = -C_ℓ(G_uu - Λ)`, is
+   **standard** (small geodesic balls; Lean
+   [`SmallBall.fixedVolumeAreaCoefficient`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean#L58)).
+7. **proved** Ten frames give every component: [spacetime paper `thm:regional-einstein-bound`,
+   L327-365](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L327),
+   which is [flagship `thm:einstein`,
+   L2448-2481](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2448); Lean
+   [`QuantitativeSmallBall.small_ball_tensor_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L175).
+   From the errors `e_b`, `e_a`, `e_s` in ten timelike directions on one source: `‖G + Λg - (2π/η)T‖ ≤ 17(e_b + η e_a
+   + e_s)/(8η C_ℓ)`. G5 is **open**.
+8. **proved** The equation and its strength: [spacetime paper `thm:record-einstein-limit`,
+   L367-390](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L367);
+   Lean
+   [`QuantitativeSmallBall.tensor_tendsto_zero`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L220).
+   With errors `o(ℓ⁴)`: `G + Λg = 8π G_N T`, `G_N = 1/(4η*)`. The strength follows from the area calibration, and no
+   pull is fitted. G6 is **open**.
+9. **proved** Attraction as the inverse square: [spacetime paper `thm:record-newton-attraction`,
+   L637-667](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L637);
+   Lean
+   [`DarkSector.inward_acceleration_of_extra_mass`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L166),
+   [`StaticMassFlux.mass_flux`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean#L29).
+   In a static weak field `∇²Φ = 4π G_N(ρ + Σ p_i)`, so a body released at areal radius `r` reads `-G_N M_act/r²` and
+   one quarter of it at `2r` (**standard** spherical exterior). A residual `ε_E` on a ball of radius `R` moves this by
+   at most `2 ε_E R³/(3r²)` ([spacetime paper,
+   L669-675](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L669)).
+10. **declared** Where the chain closes: on the clock-pair material ([spacetime paper
+    `thm:spherical-record-realization`,
+    L551-584](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L551))
+    clocks and releases return the supplied `G_N = 1/4` as 0.2500000000 and 0.2499999999 ([spacetime paper,
+    L677-683](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L677)).
+    On this law the records close none of G1 to G6 in full ([spacetime paper,
+    L207-210](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L207)).
+
+## The premises
+
+The premises are the six gates of the [spacetime paper premises,
+L183-196](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L183).
+Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
+what the exact tests of the open premises found: [area and stress](../premises/area_and_stress/README.md) on the
+complete Level 1 and Level 2 spheres, and [clock and ruler](../premises/clock_and_ruler/README.md) on complete spheres
+of Levels 6 to 8. None of the six gates is closed on the law's own matter.
+
+| Premise | Register | On the tested law | The exact tests |
+| --- | --- | --- | --- |
+| G1: proper regions, clocks and rulers in common frames | PR-16 Open, PR-52 Partial, PR-160 Partial | One causal order under every schedule, embeddings in 2+1 and in 3+1, one clock unit from Level 10 to Level 202. Ranges along a dispersive added guide. Native journals give order and shells of handoffs ([flagship, L1727-1732](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1727)) | Clock and ruler: a reader compiles two rulers from the agreed order of the records, first receipts and read chains. Both are functions of that order and no independent measurement, and neither has a unit of time. On the registered spheres both miss a flat chart with two directions by 2.5 to 5.4 percent on average, and for 4 to 16 percent of the pairs the chain range exceeds a detour through a third station by more than one percent. An observer with its own row holds two ranges to each station and no bearing. The reader identifies no signal, has no calibrated clock and reads no limiting speed. The six-sided front of first receipts is a property of the wiring that stores the records |
+| G2: a regional entropy that measures the stress of the same material | PR-23 Partial, PR-24 Partial | Energy meters on six and twelve bonds. Equal entropy 1.255482 nats with work 1/32 and 3/32, so the work is no function of the entropy ([spacetime paper, L1256-1269](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1256)) | Area and stress: on one formed pair the mean of a declared bond generator and the regional entropy move in opposite directions under an unread sign randomization, and the registered work meter reads no difference. No observer weighs the half exchange unit of that generator. G2 is open ([row 19](row_19.md)) |
+| G3: conservation of that stress | PR-24 Partial | Every write conserves load. Both ends account for every unit in 25,600 records. Momentum flux is not yet shown | Not addressed |
+| G4: a saturated ceiling with a calibrated proper area at fixed proper volume | PR-26 Partial, PR-27 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: the coin reader's count of a region is 2 to the number of births whose seam crosses the rim. It has coefficient 1 against its own count by definition, which decides nothing about the area. None of four counts of the wiring and of the journals (carrier sides, enrolled rim seams, rim matching, shell count) gives one coefficient against the coin count at matched volume, and each is the same for every interior word of a region. That stops those four counts as the area with the coin count as the edge term. The coin register is a narrow register and no count of the whole recoverable boundary information |
+| G5: ten frames with controlled errors on shrinking balls | PR-27 Partial, PR-28 Partial | Matched Level 201 and 202 wiring. The home worldlines of the chart span one direction ([shell mass](../row_26/shell_mass/README.md)) | Not addressed |
+| G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch. No `η` is read, since the area of G4 is not yet shown | Not addressed |
+
+## The experiment
+
+**A. The complete edge record of one region.** An exact computation that decides which records count as the edge term
+of G4. On the complete Level 1 sphere (80 owners, seed 2026120113), on the cut of owners 1 and 25 with partners 3 and
+66, the owners on both sides of the rim read the completion count of the complete two-ended record (signed collars,
+coins and flux) for two interior words. Comparison: the four wiring counts are the same for every interior word and
+the coin count is not, and the reading decides on which side the fuller count falls. Control that can fail: the coin
+count on this cut has to return 1, 2 and 4 words with probabilities 0.877926, 0.117546 and 0.004529 ([area and
+stress](../premises/area_and_stress/README.md)).
+
+**B. The rim area by an observer's ruler at matched volume.** It discharges G4 as `thm:record-stationarity` consumes
+it, bounds the error `e_s` of `thm:regional-einstein-bound` and reads `η`, hence `G_N = 1/(4η*)`. It serves rows 26,
+27 and 19, and its `η` enters [row 28](row_28.md).
+
+- Preparation and observers: the two-birth aperture of the Level 202 radius-3,000 cut, first on the Level 1 cut of
+  experiment A. The inside owners 1597173417 and 1597173462 keep the sum of their signed readings (-4, 0, +4). The
+  partners 1597173422 and 1597173463 keep the exterior completions (4, 8, 4). A third observer outside surveys the rim
+  area `A_i` and the enclosed volume `V_i` with a ruler that does not read the count. Entropy, area and stress have to
+  be read on one preparation, as `thm:regional-einstein-bound` requires. The coin reader conditions on a sharp
+  material exit, and on such a copy the seam of a formed pair reads as randomized, so the entropy and the stress on
+  record are not read on one preparation ([area and stress](../premises/area_and_stress/README.md)).
+- Comparison: at matched proper volume `|η(A_0 - A_±4) - 1 bit| ≤ e_0 + e_±4` (Lean
+  [`PrimaryReferenceSelection.signed_sum_area_contrast`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/PrimaryReferenceSelection.lean#L113)),
+  with `η` and the length unit frozen beforehand on an ordinary preparation.
+- Control that can fail: the ruler has to separate two planted flat arrangements of equal volume 25,280 and rim areas
+  15,768.226 and 15,773.732 in chart units ([shared birth diamond,
+  L35](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)). A ruler that follows the journal version returns equal
+  areas in every bin, and `thm:record-area-response` then gives a residual of half a bit. The two rulers of [clock and
+  ruler](../premises/clock_and_ruler/README.md) take the enrolled gateways alone, with no outcome of the repair, so
+  they return one area for every interior word.
+- Where and size: the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), 4 birth owners,
+  14 stations, 30 events, 16 completions. The ruler is the open instrument: a narrowband delay on the observer's own
+  two-fringe clock, with three lamps and one held station ([row
+  programme](../ROW_PROGRAM.md#ten-open-premises-behind-the-rows)).
+- What it settles: G4 on this region and no other gate. A count of rim records alone settles neither the stress nor
+  the frames nor the coupling. With all six gates closed on one region the theorem gives the pull, and a direct
+  reading of the pull is no further requirement.
+
+**C. The stress of the same source** (G2, G6): an undriven work and momentum-flux reading in ordinary units ([row
+19](row_19.md)). G3 and G5 follow with the same ruler and clock: momentum flux, and the three readings in ten moving
+frames.
+
+## The challenge
+
+The wording names a force between masses and a gravitoelectromagnetic limit, and neither term needs a background. A
+reading of "force between masses" takes point masses in a space and a pull that crosses it. In OPH, as in general
+relativity, a released body is free, and the inward acceleration is what supported observers read on their own clocks
+and ranges. A reading of "gravitoelectromagnetic limit" takes a background metric with a small perturbation; as an
+effective route it is the weak static branch of the Einstein relation that observers reconstruct from their records,
+in which the lapse plays the gravitoelectric potential and the gravitomagnetic part answers a mechanical momentum
+current, a separate reading ([signed loop](../row_26/SIGNED_LOOP.md)). A static result claims the static part alone,
+and an inverse-square law with G set from the pull would be a familiar equation with a fitted constant and no
+explanation.
+
+## Answer to OpenWave
+
+The row asks for an attractive inverse-square pull between masses with a strength that follows from the mechanism. In
+OPH the pull is what exterior observers record when they range a released probe on their own clocks: the screen
+records of a region have a ceiling, entropy added by matter lowers the boundary area at fixed proper volume, and that
+area deficit is curvature. Proved as implications, with Lean checks, are stationarity at a saturated ceiling, the area
+response, the bound on every Einstein component from ten moving observers, the limit `G_N = 1/(4η*)` and the
+inverse-square attraction of every positive active source. Measured on the model are one agreed causal order, one
+clock unit across levels, conservation of load at every write and the record count of a region with the reference that
+repair selects. Open on the model's own matter are an area of the region's rim read by an observer's ruler at matched
+volume, a stress reading with pressures, a common frame, controlled refinement and one coupling, so the pull and its
+strength are not yet shown there. The chain closes on a declared clock-pair material.

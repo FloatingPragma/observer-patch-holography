@@ -1,0 +1,460 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "release_data_read": false,
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/spin_measurement/weak-lift.json": "798fa9da6c1175fd58ecfd4520cbf5b533401cb8754ba71bf7dde30796e3f715"
+ },
+ "group": "120 signed lifts of the atomic-rechart.json vertex-turn words, exact over Q(sqrt5, i)",
+ "classes": [
+  {
+   "I_class": "C2",
+   "sign_of_scalar_part_in_2": "0",
+   "size": 30,
+   "characters": {
+    "1": "1",
+    "2": "0",
+    "2'": "0",
+    "3": "-1",
+    "3'": "-1",
+    "4": "0",
+    "4'": "0",
+    "5": "1",
+    "6": "0"
+   },
+   "ports": 0,
+   "signed_seams": -2,
+   "faces": 0,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "C3",
+   "sign_of_scalar_part_in_2": "+",
+   "size": 20,
+   "characters": {
+    "1": "1",
+    "2": "1",
+    "2'": "1",
+    "3": "0",
+    "3'": "0",
+    "4": "1",
+    "4'": "-1",
+    "5": "-1",
+    "6": "0"
+   },
+   "ports": 0,
+   "signed_seams": 0,
+   "faces": 2,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "C3",
+   "sign_of_scalar_part_in_2": "-",
+   "size": 20,
+   "characters": {
+    "1": "1",
+    "2": "-1",
+    "2'": "-1",
+    "3": "0",
+    "3'": "0",
+    "4": "1",
+    "4'": "1",
+    "5": "-1",
+    "6": "0"
+   },
+   "ports": 0,
+   "signed_seams": 0,
+   "faces": 2,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "C5(72)",
+   "sign_of_scalar_part_in_2": "+",
+   "size": 12,
+   "characters": {
+    "1": "1",
+    "2": "1/2 + sqrt(5)/2",
+    "2'": "1/2 - sqrt(5)/2",
+    "3": "1/2 + sqrt(5)/2",
+    "3'": "1/2 - sqrt(5)/2",
+    "4": "-1",
+    "4'": "1",
+    "5": "0",
+    "6": "-1"
+   },
+   "ports": 2,
+   "signed_seams": 0,
+   "faces": 0,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "C5(72)",
+   "sign_of_scalar_part_in_2": "-",
+   "size": 12,
+   "characters": {
+    "1": "1",
+    "2": "-sqrt(5)/2 - 1/2",
+    "2'": "-1/2 + sqrt(5)/2",
+    "3": "1/2 + sqrt(5)/2",
+    "3'": "1/2 - sqrt(5)/2",
+    "4": "-1",
+    "4'": "-1",
+    "5": "0",
+    "6": "1"
+   },
+   "ports": 2,
+   "signed_seams": 0,
+   "faces": 0,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "C5^2(144)",
+   "sign_of_scalar_part_in_2": "+",
+   "size": 12,
+   "characters": {
+    "1": "1",
+    "2": "-1/2 + sqrt(5)/2",
+    "2'": "-sqrt(5)/2 - 1/2",
+    "3": "1/2 - sqrt(5)/2",
+    "3'": "1/2 + sqrt(5)/2",
+    "4": "-1",
+    "4'": "-1",
+    "5": "0",
+    "6": "1"
+   },
+   "ports": 2,
+   "signed_seams": 0,
+   "faces": 0,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "C5^2(144)",
+   "sign_of_scalar_part_in_2": "-",
+   "size": 12,
+   "characters": {
+    "1": "1",
+    "2": "1/2 - sqrt(5)/2",
+    "2'": "1/2 + sqrt(5)/2",
+    "3": "1/2 - sqrt(5)/2",
+    "3'": "1/2 + sqrt(5)/2",
+    "4": "-1",
+    "4'": "1",
+    "5": "0",
+    "6": "-1"
+   },
+   "ports": 2,
+   "signed_seams": 0,
+   "faces": 0,
+   "directed_collars": 0
+  },
+  {
+   "I_class": "e",
+   "sign_of_scalar_part_in_2": "+",
+   "size": 1,
+   "characters": {
+    "1": "1",
+    "2": "2",
+    "2'": "2",
+    "3": "3",
+    "3'": "3",
+    "4": "4",
+    "4'": "4",
+    "5": "5",
+    "6": "6"
+   },
+   "ports": 12,
+   "signed_seams": 30,
+   "faces": 20,
+   "directed_collars": 60
+  },
+  {
+   "I_class": "e",
+   "sign_of_scalar_part_in_2": "-",
+   "size": 1,
+   "characters": {
+    "1": "1",
+    "2": "-2",
+    "2'": "-2",
+    "3": "3",
+    "3'": "3",
+    "4": "4",
+    "4'": "-4",
+    "5": "5",
+    "6": "-6"
+   },
+   "ports": 12,
+   "signed_seams": 30,
+   "faces": 20,
+   "directed_collars": 60
+  }
+ ],
+ "census": {
+  "weak levels (charge 0 and -e)": {
+   "decomposition": {
+    "2'": 1
+   },
+   "full_turn_sign": "-1"
+  },
+  "colour levels (charge +e/3)": {
+   "decomposition": {
+    "3": 1
+   },
+   "full_turn_sign": "1"
+  },
+  "determinant double (charge -e)": {
+   "decomposition": {
+    "1": 1
+   },
+   "full_turn_sign": "1"
+  },
+  "port address (12)": {
+   "decomposition": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "5": 1
+   },
+   "full_turn_sign": "1"
+  },
+  "collar orientation and seam flux, signed seams (30)": {
+   "decomposition": {
+    "3": 2,
+    "3'": 2,
+    "4": 2,
+    "5": 2
+   },
+   "full_turn_sign": "1"
+  },
+  "unsigned seams (30)": {
+   "decomposition": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "4": 2,
+    "5": 3
+   },
+   "full_turn_sign": "1"
+  },
+  "oriented collar records (60 directed seams)": {
+   "decomposition": {
+    "1": 1,
+    "3": 3,
+    "3'": 3,
+    "4": 4,
+    "5": 5
+   },
+   "full_turn_sign": "1"
+  },
+  "oriented faces (20)": {
+   "decomposition": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "4": 2,
+    "5": 1
+   },
+   "full_turn_sign": "1"
+  },
+  "slow band of thm:rank-three (5 - sqrt5)": {
+   "decomposition": {
+    "3": 1
+   },
+   "full_turn_sign": "1"
+  },
+  "conjugate band (5 + sqrt5)": {
+   "decomposition": {
+    "3'": 1
+   },
+   "full_turn_sign": "1"
+  },
+  "clock pair orbit: uniform + slow band": {
+   "decomposition": {
+    "1": 1,
+    "3": 1
+   },
+   "full_turn_sign": "1"
+  }
+ },
+ "joint_spaces_weak_levels_with_a_record_turned_through_the_port_map": {
+  "weak levels x port address (12)": {
+   "decomposition": {
+    "2'": 2,
+    "4'": 2,
+    "6": 2
+   },
+   "full_turn_sign": "-1"
+  },
+  "weak levels x collar orientation and seam flux, signed seams (30)": {
+   "decomposition": {
+    "2": 2,
+    "2'": 2,
+    "4'": 4,
+    "6": 6
+   },
+   "full_turn_sign": "-1"
+  },
+  "weak levels x oriented faces (20)": {
+   "decomposition": {
+    "2": 2,
+    "2'": 2,
+    "4'": 2,
+    "6": 4
+   },
+   "full_turn_sign": "-1"
+  },
+  "weak levels x oriented collar records (60 directed seams)": {
+   "decomposition": {
+    "2": 4,
+    "2'": 4,
+    "4'": 8,
+    "6": 12
+   },
+   "full_turn_sign": "-1"
+  },
+  "weak levels x slow band of thm:rank-three (5 - sqrt5)": {
+   "decomposition": {
+    "6": 1
+   },
+   "full_turn_sign": "-1"
+  }
+ },
+ "charge_minus_e_line": {
+  "lifts_keeping_the_lower_line": 4,
+  "maps": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   [
+    11,
+    2,
+    1,
+    8,
+    7,
+    10,
+    9,
+    4,
+    3,
+    6,
+    5,
+    0
+   ]
+  ],
+  "phases_on_lower": [
+   "-1",
+   "-I",
+   "1",
+   "I"
+  ],
+  "lifts_moving_part_of_the_lower_level_to_the_upper_level": 116,
+  "z_on_lower_line": "-1",
+  "weak_lift_equals_galois_conjugate_on_charge_keeping_lifts": true,
+  "birth_pair_singlet_invariant_under_all_120_lifts": true,
+  "identity_map_word": {
+   "word": [
+    2,
+    2,
+    6,
+    2,
+    2,
+    6
+   ],
+   "charge_minus_e_probability_after_each_vertex_turn": [
+    "3/8 - sqrt(5)/8",
+    "sqrt(5)/8 + 3/8",
+    "sqrt(5)/8 + 3/8",
+    "1/4",
+    "3/4",
+    "1"
+   ],
+   "final_lower_amplitude": "-1"
+  }
+ },
+ "clock_pair_at_port_0": {
+  "maps_fixing_bright_mode_pointwise": 5,
+  "all_fix_port_0": true
+ },
+ "fixed_analyzer_ratio_2_to_1": {
+  "weak_lift": "3/2 - sqrt(5)/2",
+  "planted_type_2": "sqrt(5)/2 + 3/2",
+  "weak_lift_float": 0.381966,
+  "planted_type_2_float": 2.618034,
+  "registered_record_weak_lift_json": {
+   "ratio": 0.3847809997981565,
+   "interval_joint_99": [
+    0.36444290080039604,
+    0.40573458394303935
+   ],
+   "ratio_rounded": 0.3848,
+   "interval_joint_99_rounded": [
+    0.364,
+    0.406
+   ]
+  }
+ },
+ "control_a_planted_doublet": {
+  "census_decomposition": {
+   "2": 1
+  },
+  "full_turn_sign": "-1",
+  "bloch_vector_co_rotates_with_slow_band_on_all_120_lifts": true,
+  "fixed_analyzer_ratio_2_to_1": "sqrt(5)/2 + 3/2",
+  "locked_to_weak_lift": {
+   "decomposition": {
+    "4": 1
+   },
+   "full_turn_sign": "1"
+  }
+ },
+ "theorem_side": {
+  "C2_x_M15_independent_spin_factor_minus_one_on": 30,
+  "C2_x_M15_locked_diagonal": {
+   "minus": 14,
+   "plus": 16
+  },
+  "central_signs_on_seven_levels": {
+   "minus_one_to_N": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "rho_z": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "minus_one_to_3Q": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ]
+  }
+ }
+}

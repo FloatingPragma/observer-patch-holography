@@ -1,0 +1,166 @@
+# Row 03 · de Broglie clock (Zitterbewegung)
+
+**Well-posed on observer records.** Official requirement ([OW-03](../../../../evaluation/openwave_criteria.json)):
+"Measure an internally initiated, frequency-rigid oscillation whose angular frequency equals the measured rest energy
+divided by ℏ." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)). Row record: [row 03](../row_03/README.md). Clock record:
+[what times an observer's history](../../CLOCKS.md).
+
+## The observation
+
+Physicists read matter-wave phases in interferometers: electron diffraction and atom interferometers record fringes
+that follow the phase p·x − Et/ℏ. Extended to a body at rest, that phase turns at E0/ℏ, and de Broglie read it as a
+clock the body carries. Dirac's equation adds Zitterbewegung: Schrödinger (1930) found that the position of a free
+electron trembles at 2mc²/ℏ, from the interference of its positive- and negative-frequency parts. No laboratory
+record resolves that tremble on a free electron; trapped-ion simulations of the Dirac equation (Gerritsma and
+co-workers, 2010) record it on a prepared superposition. Every one of these readings is a fringe or a beat on the
+experimenter's clock.
+
+In OPH no particle carries a clock. A particle exists only in the effective field descriptions that observers fit to
+their records once the sphere has settled, and every clock is some observer's own record. What observers can record is
+a beat along their own clocks, and the chain below proves that they do. On Reciprocal Seam:
+
+- **Preparer and reader.** The owner of a twelve-port cell prepares one load in a fresh cosine or sine preparation of
+  the cell's two port-zero modes (the uniform mode and the slow mode bright at port zero), exposes it by its own booked
+  pulses, which advance its hand, and reads its port-zero detector.
+- **Clock.** The owner's own hand: booked exposure, in native units. No journal version carries a sample of it.
+- **Compared records.** Click fractions at 33 exposures in cosine and sine cohorts, across 3,785,140 observers per
+  arm on Level 10; the Level 10 rate against 32 held-out click counts in the Level 202 region; seven labelled turns
+  that a beacon sends to the central observer of the region, read on that observer's own hand.
+- **What they record.** A beat at Δ = (5 − √5)/2 = 1.381966 per unit of booked exposure, the same on every sphere and
+  unchanged when a pair forms. The clock receipts come from release `20261201-versioned-v3`
+  ([frequency transfer](../../clocks/frequency-transfer.json), Level 10 input SHA-256
+  `9afd63da559717c11ff665c328df355411e406973d1e073024ebefff00899999`).
+
+## The chain
+
+1. **proved.** Consensus normal form, `thm:confluence`
+   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)): the click
+   records are shared records.
+2. **proved.** Observer clocks. [`ClockComparison.lean`](../../../../../Lean/Time/ClockComparison.lean#L106):
+   `calibration_unique` (two shared events fix the positive affine comparison of two clocks) and
+   `affineConsistent_iff_crossMultiplication` (a third event tests it).
+   [`PhysicalCalibrationImport.lean`](../../../../../Lean/Thermodynamics/PhysicalCalibrationImport.lean#L543)
+   `tick_declaration_not_forced`: journal versions fix no duration. **declared:** the clock exposures of booked swaps
+   and pulses (`sec:supplied`, [flagship line 3014](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3014)).
+3. **proved, exact.** Cell levels, `thm:rank-three`
+   ([flagship lines 1262 to 1281](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262)): the
+   twelve-port adjacency has eigenvalues 5, √5, −1, −√5 with multiplicities 1, 3, 5, 3, so the cell generator
+   (5I − A)/2 has levels 0, Δ, 3 and (5 + √5)/2, and the three-direction band sits at Δ (join "Three-dimensional
+   carrier completion", [line 2943](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2943):
+   "the clock reads that band").
+4. **proved, exact.** The click law, `sec:cell-clock`
+   ([flagship lines 1406 to 1412](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1406)):
+   fresh cosine and sine preparations give port-zero arrival probabilities 1/6 + cos(Δt)/(4√3) and
+   1/6 + sin(Δt)/(4√3) at exposure t. It follows from link 3: port zero carries weight 1/12 in the uniform mode and
+   1/4 in the slow mode aligned with it, so an equal superposition gives (1/12 + 1/4)/2 = 1/6 plus a beat of amplitude
+   (1/12 · 1/4)^½ = 1/(4√3).
+5. **measured.** The observers' fits contain Δ: Level 10, 1.381997 (1.381823 to 1.382175) outbound and 1.381940
+   (1.381837 to 1.382028) on the corrected round trip, simultaneous 99%; Level 13, 1.381955 to 1.381978 at 95%;
+   2,273,398 bookings in the Level 202 region, 1.382059 (1.381818 to 1.382284)
+   ([flagship lines 1413 to 1420](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1413);
+   [clock results](../../clocks/results.json)).
+6. **measured.** Frequency rigidity, with a held-out transfer. From 3,528,248 Level 10 bookings, 0.1151656 revolutions
+   per booked π/6 pulse (99%: 0.1151510 to 0.1151808) predicts all 32 held-out click counts of 2,438,364 bookings in
+   the Level 202 region, outbound and on return; a rate 0.1% slower leaves 13 outside, 0.1% faster leaves 9; the rate
+   ratio lies in 0.999752 to 1.000186. The Level 202 rate predicts all eight click fractions of 12,831 formed-pair
+   bookings on Level 13. A beacon's turns read on the central hand at period ratio 0.999975 (0.999103 to 1.000848);
+   doubling only the central exposure gives 0.499981
+   ([flagship lines 1422 to 1435](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1422)).
+   Nothing drives the beat during the exposure except the reader's own hand; the solution reads "internally
+   initiated" in this sense.
+7. **proved,** on the declared Lorentz module.
+   [`InternalClockRestFrequency.lean`](../../../../../Lean/Geometry/InternalClockRestFrequency.lean#L81):
+   `hasDerivAt_restPhase` (the rest phase turns at the declared mass) and `internalClock_period_rigidity` (its periods
+   are exactly 2πn/mass), with
+   [`NativeMassIdentifiability.lean`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L11)
+   `outcome_phase_invisible` (a common phase changes no outcome). Gives: the de Broglie rest phase belongs to the
+   effective plane-wave description, and what an observer records of it is a beat between two alternatives.
+8. **proved,** on the programmed scalar instrument. `thm:scalar-limit`
+   ([flagship lines 1349 to 1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1349)): on
+   the cyclic plane of the equal coin the walk rotates through E(θ) and e*Uⁿe = cos(nE). The probability that the
+   detector finds the prepared code again is cos²(nE) = ½ + ½cos(2nE). At zero momentum E = hω0 + O((hω0)³), with the
+   rest frequency ω0 = π|s|/L ([line 1388](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1388)).
+   Read on the instrument's fair material clock, every event probability at t = 2rh lies within
+   tε/h + B²th + Pr(N_r > C) of the Klein–Gordon value. Gives: the detection probability trembles at 2ω0, twice the
+   rest frequency, on the instrument's own clock. **declared:** routing, order of contacts, private register and clock
+   cadence ([lines 1399 to 1401](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1399)).
+9. **standard.** A Klein–Gordon or Dirac field at rest evolves as cos(ω0t) = (e^{iω0t} + e^{−iω0t})/2, and every
+   probability read on it beats at 2ω0 = 2mc²/ℏ. The beat is the difference of two branch energies, unchanged by a
+   common energy shift (Schrödinger 1930; Bjorken and Drell, Relativistic Quantum Mechanics, chapter 3).
+10. **open (first open link).** An independent energy reading of the same gap: a work meter that prices the gap whose
+    beat the clock records, with one ℏ for every line. The chamber's spectral analyzer reads lines at 40, 41.381966,
+    43 and 43.618034 with weights 1/12, 1/4, 5/12, 1/4, spaced by the cell levels
+    ([energy exchange, lines 346 to 349](../row_02/energy_exchange/README.md)); it projects on the eigenbasis of the
+    same declared generator ([`project_spectrum`](../row_02/energy_exchange/vacancy_spectrum.py#L87)), so it is not
+    independent.
+11. **not yet shown.** The programmed scalar's chart and limit from the law's own records
+    ([flagship line 2913](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2913)), so that the
+    beat of links 4 to 6 and the tremble of link 8 belong to one excitation in one effective description.
+12. **not yet shown.** The gap identified with the rest energy of the excitation that [row 02](row_02.md) weighs
+    (PR-156), and seconds: one booked pulse of one Planck time would turn the hand 2.1362 × 10⁴² times per second
+    ([flagship line 1452](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1452)).
+
+## The premises
+
+- **Observer clocks** (links 2, 5, 6): PR-175 (Partial) and PR-176 (Partial) in the
+  [register](../../../../../docs/registers/OBSERVABLES.json). The cell-clock fits, the held-out transfer and the
+  beacon comparison measure them on Levels 10, 13 and 202 of release `20261201-versioned-v3`. The Level 10 manifest of
+  release `20261203-electric-seams-v1` (SHA-256 `e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b`)
+  does not carry the clock input digest; a reread on that release binds the clock to it.
+- **Booked exposures and fresh preparations** (link 2): declared by the construction.
+- **PR-157** (Partial): the plane-wave phase, with phase rate equal to energy. The resonance below would discharge that
+  identification for the cell's gaps on the observer's own clock.
+- **PR-156** (Open) and **PR-15** (Open): rest energy of a named excitation, and laboratory units (link 12).
+- **Programmed scalar** (link 8): proved on declared apparatus; from the law's own records not yet shown (link 11).
+- **Reunion of two alternatives of unequal proper duration**, another OPH reading of the row: it needs a translation
+  branch, which no native operation supplies on the complete Level 1 and Level 2 spheres, and every tested reunion has
+  equal route clocks ([the exact test of the free-body premise](../premises/free_body/README.md)). The beat along the
+  observer's own clock does not need that route.
+- The register row `ow-03-de-broglie-clock` (Partial) lists PR-157 only.
+
+## The experiment
+
+**Resonance on one cell (premise: the energy-rate identification of PR-157 for the cell's gaps).** Preparation: one
+load placed at port zero of one twelve-port cell under the registered one-cell generator; separately the fresh cosine
+and sine preparations of the clock. Observers: the cell owner O reads port-zero clicks at 33 exposures of its own hand
+with no battery and fits every line; the battery observer B holds a battery of rung spacing g on rung 0, coupled to the
+cell by a booked port-zero contact of fixed strength and exposure, and reads the rungs gained; a weight observer W
+calibrates B's rung in energy units by the weight step of `sec:mass`, with no reference to O's clock. Scan g from 0.40
+to 4.00 in steps of 0.01. Prediction: both O and B read the six level differences 0.618, Δ, 1.618, √5, 3 and
+(5 + √5)/2, and the three lines from the uniform level draw on the band populations ¼, 5/12 and ¼ of a port-zero
+load. Comparison: one constant ℏ = (battery line) / (click line), fixed on the line at 3, holds out the other five.
+Controls that can fail: a cell with two ports disconnected moves every line, and O's lines must move with B's; a hand
+pulsed once per journal version changes O's click record ([clock record](../../CLOCKS.md): at least 0.10261 against a
+99% halfwidth of 0.00583) and leaves B's lines; a common energy per unit of load moves no line, since both modes carry
+one load; a detuned battery stays on rung 0. Size: 12 ports times 3 rungs, 361 exact propagations, seconds; the
+[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) replays the observers' click and
+battery records. A battery scan of this kind on commissioned rails captured on every start at the two holding gaps,
+8 and 9, and at most four times on any detuned bank ([attachments](../row_03/local_clock_fringe/ATTACHMENTS.md)). The same battery serves row 02 (the work standard a
+vacuum-referenced weighing needs) and rows 30 and 31 (lines on one clock).
+
+## The challenge
+
+A reading of the row takes the oscillation as a clock that a particle carries. The solution does not adopt that
+reading. In OPH a particle exists only in the effective field descriptions that observers fit once the sphere has
+settled, and a clock is always some observer's own record. Ordinary quantum theory says the same about the readings:
+the rest phase e^{−iE0t/ℏ} of a stationary state is a global phase that no detector registers, every recorded
+oscillation is a beat between two levels or two paths, and Zitterbewegung appears only in a prepared superposition of
+positive- and negative-frequency parts, at their difference frequency. In place of a carried clock the solution takes
+what observers read along their own clocks: a beat at an energy gap divided by ℏ, which in the effective field
+description is the tremble at twice the rest frequency. What is proved and measured is the beat that an observer reads
+along its own clock (links 4 to 6). The energy reading of its gap, the tremble from the law's own records and the
+identification of the gap with a rest energy are links 10 to 12.
+
+## Answer to OpenWave
+
+The row asks for a self-starting, frequency-rigid oscillation at the rest energy divided by ℏ. In the Reciprocal Seam
+universe no excitation carries a clock; each observer reads, on its own hand, a beat at (5 − √5)/2 per unit of booked
+exposure between the two port-zero modes of its cell. Proved: the click law 1/6 + cos(Δt)/(4√3) from the cell's exact
+levels, and, on the programmed scalar instrument, a return amplitude cos(nE) whose detection probability trembles at
+twice the rest frequency of the Klein–Gordon description on the instrument's own clock. Measured, on release
+`20261201-versioned-v3`: the beat on Levels 10, 13 and 202, with the Level 10 rate predicting all 32 held-out Level 202
+counts to a rate ratio between 0.999752 and 1.000186. Not yet shown: an independent energy reading of the same gap, by
+a resonance on one cell, the same tremble from the law's own records, and the gap identified with the rest energy that
+row 02 weighs.

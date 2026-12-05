@@ -1,0 +1,225 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": {
+  "level1": 2026120113,
+  "level202": 2026120202
+ },
+ "inputs": {
+  "level1_arrays_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "run_manifest_that_lists_the_level1_arrays_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "level202_tile_sha256": "bca0618e3421bca9cf4e19c123055cd8093d0a016af34c217b33a622360aaf63",
+  "fixture_archive_sha256": "bbb185a7f505f5f80dd405e4c6b739e26a561f613df157f9d63a902d3e2bcd83",
+  "registered_modules_sha256": {
+   "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+   "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d"
+  }
+ },
+ "register": "twelve-port address of one load-one stock: a commissioned construction; a settled single holds a sharp mouth pointer at the terminal cut and primary settlement has no port frame",
+ "generator": "H = 8 D + (D - A)/2 with the gateway seams of the construction open; exposure is its parameter",
+ "band_values": "frame coordinates x, y, z of the registered oriented cell frame, declared by this test",
+ "exposures": [0.25, 0.5, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377],
+ "arrival_threshold": 1e-09,
+ "booked_gateway_S_port_R_port": [2, 1],
+ "collar_exchange_as_transport": {
+  "two_cells_S_R": {
+   "cells": [1431127786, 1431127787],
+   "gates": [[2, 13]],
+   "source_owner": 1431127786,
+   "receiver_owner": 1431127787,
+   "sites": 24,
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "largest_rank_on_the_exposures": 1,
+   "largest_total_variation_between_arriving_values": {
+    "total_variation": 0.0
+   },
+   "per_exposure_arrival_xyz_rank_and_total_variation_xy_xz_yz": [
+    [0.25, [0.000895, 0.002343, 0.0], 1, [0.0, null, null]],
+    [0.5, [0.002864, 0.007497, 0.0], 1, [0.0, null, null]],
+    [1, [0.011774, 0.030825, 0.0], 1, [0.0, null, null]],
+    [2, [0.035823, 0.093787, 0.0], 1, [0.0, null, null]],
+    [3, [0.051514, 0.134865, 0.0], 1, [0.0, null, null]],
+    [5, [0.020812, 0.054487, 0.0], 1, [0.0, null, null]],
+    [8, [0.027664, 0.072426, 0.0], 1, [0.0, null, null]],
+    [13, [0.001667, 0.004363, 0.0], 1, [0.0, null, null]],
+    [21, [0.034291, 0.089774, 0.0], 1, [0.0, null, null]],
+    [34, [0.042841, 0.11216, 0.0], 1, [0.0, null, null]],
+    [55, [0.054014, 0.14141, 0.0], 1, [0.0, null, null]],
+    [89, [0.027721, 0.072575, 0.0], 1, [0.0, null, null]],
+    [144, [0.113676, 0.297608, 0.0], 1, [0.0, null, null]],
+    [233, [0.192886, 0.504982, 0.0], 1, [0.0, null, null]],
+    [377, [0.229186, 0.600016, 0.0], 1, [0.0, null, null]]
+   ]
+  },
+  "guide_P_S_R": {
+   "cells": [1431127797, 1431127786, 1431127787],
+   "gates": [[3, 12], [14, 25]],
+   "source_owner": 1431127786,
+   "receiver_owner": 1431127787,
+   "sites": 36,
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "largest_rank_on_the_exposures": 2,
+   "largest_total_variation_between_arriving_values": {
+    "total_variation": 0.603301,
+    "values": "yz",
+    "exposure": 13,
+    "arrival_probability_xyz": [0.001134, 0.003401, 0.000895]
+   },
+   "per_exposure_arrival_xyz_rank_and_total_variation_xy_xz_yz": [
+    [0.25, [0.000895, 0.002349, 0.0], 2, [3.2e-05, 0.01241, 0.012378]],
+    [0.5, [0.002864, 0.007629, 2e-06], 2, [9.4e-05, 0.00579, 0.005696]],
+    [1, [0.01177, 0.031104, 1.1e-05], 2, [0.000421, 0.018024, 0.018445]],
+    [2, [0.035747, 0.09444, 0.000255], 2, [0.000684, 0.018269, 0.017648]],
+    [3, [0.051034, 0.135934, 0.000605], 2, [0.001181, 0.010709, 0.010951]],
+    [5, [0.020142, 0.053389, 0.000695], 2, [0.003595, 0.031327, 0.031767]],
+    [8, [0.026368, 0.072075, 0.002347], 2, [0.007585, 0.038374, 0.040255]],
+    [13, [0.001134, 0.003401, 0.000895], 2, [0.088956, 0.514345, 0.603301]],
+    [21, [0.027024, 0.081235, 0.022525], 2, [0.016748, 0.06108, 0.046738]],
+    [34, [0.020063, 0.078193, 0.053655], 2, [0.014578, 0.025636, 0.011059]],
+    [55, [0.003303, 0.045043, 0.101678], 2, [0.029698, 0.026223, 0.003474]],
+    [89, [0.000596, 0.00219, 0.001054], 2, [0.301282, 0.14645, 0.306482]],
+    [144, [0.041519, 0.10275, 0.006502], 2, [0.017899, 0.149863, 0.131964]],
+    [233, [0.018311, 0.06027, 0.067161], 2, [0.004629, 0.012333, 0.007965]],
+    [377, [0.014886, 0.080299, 0.028839], 2, [0.013204, 0.035323, 0.048527]]
+   ]
+  },
+  "S_with_three_full_peers": {
+   "cells": [1431127797, 1431127786, 1431127787, 1431127789],
+   "gates": [[3, 12], [14, 25], [20, 46]],
+   "source_owner": 1431127786,
+   "receiver_owner": 1431127787,
+   "sites": 48,
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "largest_rank_on_the_exposures": 2,
+   "largest_total_variation_between_arriving_values": {
+    "total_variation": 0.156049,
+    "values": "xy",
+    "exposure": 13,
+    "arrival_probability_xyz": [0.001034, 0.004469, 0.0]
+   },
+   "per_exposure_arrival_xyz_rank_and_total_variation_xy_xz_yz": [
+    [0.25, [0.000895, 0.002355, 0.0], 2, [6.3e-05, null, null]],
+    [0.5, [0.002864, 0.007762, 0.0], 2, [0.000183, null, null]],
+    [1, [0.011766, 0.031404, 0.0], 2, [0.000862, null, null]],
+    [2, [0.035684, 0.095529, 0.0], 2, [0.001562, null, null]],
+    [3, [0.050515, 0.139033, 0.0], 2, [0.002986, null, null]],
+    [5, [0.019223, 0.055188, 0.0], 2, [0.006734, null, null]],
+    [8, [0.025575, 0.077445, 0.0], 2, [0.006939, null, null]],
+    [13, [0.001034, 0.004469, 0.0], 2, [0.156049, null, null]],
+    [21, [0.021613, 0.110985, 0.0], 2, [0.005102, null, null]],
+    [34, [0.010835, 0.146953, 0.0], 2, [0.034453, null, null]],
+    [55, [0.008603, 0.138613, 0.0], 2, [0.0045, null, null]],
+    [89, [0.000478, 0.003556, 0.0], 2, [0.12802, null, null]],
+    [144, [0.006443, 0.134334, 0.0], 2, [0.044595, null, null]],
+    [233, [0.004083, 0.126828, 0.0], 2, [0.019798, null, null]],
+    [377, [0.029615, 0.128378, 0.0], 2, [0.01361, null, null]]
+   ]
+  },
+  "level1_hexagon": {
+   "cells": [37, 39, 38, 77, 79, 78],
+   "gates": [[2, 13], [22, 32], [24, 39], [37, 50], [56, 70], [63, 0]],
+   "every_face_gateway_enrolled_by_both_owners": true,
+   "every_owner_has_a_regular_mouth_triple": true,
+   "source_owner": 37,
+   "receiver_owner": 39,
+   "sites": 72,
+   "band_projector_of_the_cells_commutes_with_the_generator": false,
+   "largest_rank_on_the_exposures": 2,
+   "largest_total_variation_between_arriving_values": {
+    "total_variation": 0.646557,
+    "values": "yz",
+    "exposure": 13,
+    "arrival_probability_xyz": [0.001196, 0.003491, 0.000825]
+   },
+   "per_exposure_arrival_xyz_rank_and_total_variation_xy_xz_yz": [
+    [0.25, [0.000895, 0.002349, 0.0], 2, [3.2e-05, 0.012406, 0.012374]],
+    [0.5, [0.002864, 0.00763, 2e-06], 2, [9.3e-05, 0.005694, 0.005601]],
+    [1, [0.011769, 0.031102, 1.1e-05], 2, [0.000425, 0.016788, 0.017213]],
+    [2, [0.035722, 0.094377, 0.000255], 2, [0.000696, 0.019759, 0.019154]],
+    [3, [0.05094, 0.135682, 0.000605], 2, [0.001202, 0.01328, 0.012291]],
+    [5, [0.01995, 0.052885, 0.000697], 2, [0.00291, 0.042855, 0.043982]],
+    [8, [0.026531, 0.072463, 0.002305], 2, [0.007754, 0.032913, 0.035273]],
+    [13, [0.001196, 0.003491, 0.000825], 2, [0.088536, 0.567963, 0.646557]],
+    [21, [0.027945, 0.08224, 0.019856], 2, [0.015426, 0.183784, 0.174453]],
+    [34, [0.023657, 0.080422, 0.041666], 2, [0.129752, 0.479177, 0.355142]],
+    [55, [0.014244, 0.050306, 0.05233], 2, [0.177698, 0.53228, 0.411357]],
+    [89, [0.008748, 0.017945, 0.023156], 2, [0.476159, 0.328245, 0.571019]],
+    [144, [0.024302, 0.068973, 0.097866], 2, [0.471548, 0.509388, 0.452739]],
+    [233, [0.064898, 0.147735, 0.161814], 2, [0.344348, 0.381789, 0.519512]],
+    [377, [0.097167, 0.20243, 0.250242], 2, [0.446809, 0.358534, 0.62567]]
+   ]
+  }
+ },
+ "band_levels_by_mouth_triple": {
+  "level1_owners": 80,
+  "level1_owners_with_a_regular_triple": 56,
+  "level202_fixture_cells_with_a_regular_triple": [46, 46],
+  "by_triple": {
+   "0-2-8": {
+    "level1_owners": 32,
+    "regular": true,
+    "rotations_of_the_cell_that_cycle_the_mouths": 2,
+    "those_rotations_are_symmetries_of_the_generator": true,
+    "band_derived_levels_of_2H": [82.924459, 83.852317, 83.852317],
+    "band_weight_of_those_levels": [0.9266, 0.7171, 0.7171],
+    "distinct_band_derived_levels": 2,
+    "distinct_levels_of_the_15": 10,
+    "square_free_factors_degree_and_multiplicity": [[5, 1], [5, 2]]
+   },
+   "1-3-10": {
+    "level1_owners": 24,
+    "regular": true,
+    "rotations_of_the_cell_that_cycle_the_mouths": 2,
+    "those_rotations_are_symmetries_of_the_generator": true,
+    "band_derived_levels_of_2H": [82.924459, 83.852317, 83.852317],
+    "band_weight_of_those_levels": [0.9266, 0.7171, 0.7171],
+    "distinct_band_derived_levels": 2,
+    "distinct_levels_of_the_15": 10,
+    "square_free_factors_degree_and_multiplicity": [[5, 1], [5, 2]]
+   },
+   "0-1-2": {
+    "level1_owners": 8,
+    "regular": false,
+    "rotations_of_the_cell_that_cycle_the_mouths": 0,
+    "those_rotations_are_symmetries_of_the_generator": null,
+    "band_derived_levels_of_2H": [82.763932, 83.419257, 84.949707],
+    "band_weight_of_those_levels": [1.0, 0.8199, 0.5184],
+    "distinct_band_derived_levels": 3,
+    "distinct_levels_of_the_15": 13,
+    "square_free_factors_degree_and_multiplicity": [[1, 3], [12, 1]]
+   },
+   "0-2-3": {
+    "level1_owners": 8,
+    "regular": false,
+    "rotations_of_the_cell_that_cycle_the_mouths": 0,
+    "those_rotations_are_symmetries_of_the_generator": null,
+    "band_derived_levels_of_2H": [82.763932, 83.419257, 84.949707],
+    "band_weight_of_those_levels": [1.0, 0.8199, 0.5184],
+    "distinct_band_derived_levels": 3,
+    "distinct_levels_of_the_15": 13,
+    "square_free_factors_degree_and_multiplicity": [[1, 3], [12, 1]]
+   },
+   "0-3-10": {
+    "level1_owners": 4,
+    "regular": false,
+    "rotations_of_the_cell_that_cycle_the_mouths": 0,
+    "those_rotations_are_symmetries_of_the_generator": null,
+    "band_derived_levels_of_2H": [82.763932, 83.419257, 84.949707],
+    "band_weight_of_those_levels": [1.0, 0.8199, 0.5184],
+    "distinct_band_derived_levels": 3,
+    "distinct_levels_of_the_15": 13,
+    "square_free_factors_degree_and_multiplicity": [[1, 3], [12, 1]]
+   },
+   "1-2-10": {
+    "level1_owners": 4,
+    "regular": false,
+    "rotations_of_the_cell_that_cycle_the_mouths": 0,
+    "those_rotations_are_symmetries_of_the_generator": null,
+    "band_derived_levels_of_2H": [82.763932, 83.419257, 84.949707],
+    "band_weight_of_those_levels": [1.0, 0.8199, 0.5184],
+    "distinct_band_derived_levels": 3,
+    "distinct_levels_of_the_15": 13,
+    "square_free_factors_degree_and_multiplicity": [[1, 3], [12, 1]]
+   }
+  }
+ }
+}

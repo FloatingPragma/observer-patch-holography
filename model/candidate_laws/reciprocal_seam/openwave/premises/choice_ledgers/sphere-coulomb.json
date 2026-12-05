@@ -1,0 +1,1440 @@
+{
+ "schema": "reciprocal-seam.choice-ledgers.sphere-coulomb.v1",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+ "input_sha256": {
+  "neighbors.u32": "b7a1ad4779a0b600253d398703626c3da3654f3cbd24b0d8df2d2f70d7b7b808",
+  "reverse.u8": "466ee738c4cc132183db6445ac4e5ca4850022f0e4cdee7f230731dfa7334674",
+  "rows.u8": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "electric.i8": "800c8dcfd295d4d563499861cc39a1fa1d01b77475a44a7733d1ef97a9299b9a"
+ },
+ "units": "cut and enclosed readings in e",
+ "native_charge_column_of_electric_i8": 5,
+ "route_hops": 3,
+ "route_rule": "shortest enrolled path from the double end avoiding the vacancy end to the largest-key owner",
+ "one_cell": {
+  "ports": {
+   "double": 0,
+   "vacancy": 1,
+   "compensator": 2,
+   "release": 3
+  },
+  "rows": [
+   {
+    "gain": "1",
+    "stocks_a_b": [
+     "up",
+     "low"
+    ],
+    "endpoint_cuts_e": [
+     "0",
+     "-1"
+    ],
+    "release_cut_e": "-1",
+    "release_enclosed_e": "-1",
+    "residuals_e": {}
+   },
+   {
+    "gain": "1",
+    "stocks_a_b": [
+     "low",
+     "up"
+    ],
+    "endpoint_cuts_e": [
+     "-1",
+     "0"
+    ],
+    "release_cut_e": "0",
+    "release_enclosed_e": "0",
+    "residuals_e": {}
+   },
+   {
+    "gain": "1/2",
+    "stocks_a_b": [
+     "up",
+     "low"
+    ],
+    "endpoint_cuts_e": [
+     "-1/2",
+     "-1/2"
+    ],
+    "release_cut_e": "-1/2",
+    "release_enclosed_e": "-1",
+    "residuals_e": {
+     "0": "-1/2",
+     "3": "1/2"
+    }
+   },
+   {
+    "gain": "1/2",
+    "stocks_a_b": [
+     "low",
+     "up"
+    ],
+    "endpoint_cuts_e": [
+     "-1",
+     "0"
+    ],
+    "release_cut_e": "0",
+    "release_enclosed_e": "0",
+    "residuals_e": {}
+   },
+   {
+    "gain": "0",
+    "stocks_a_b": [
+     "up",
+     "low"
+    ],
+    "endpoint_cuts_e": [
+     "-1",
+     "0"
+    ],
+    "release_cut_e": "0",
+    "release_enclosed_e": "-1",
+    "residuals_e": {
+     "0": "-1",
+     "3": "1"
+    }
+   },
+   {
+    "gain": "0",
+    "stocks_a_b": [
+     "low",
+     "up"
+    ],
+    "endpoint_cuts_e": [
+     "-1",
+     "0"
+    ],
+    "release_cut_e": "0",
+    "release_enclosed_e": "0",
+    "residuals_e": {}
+   },
+   {
+    "gain": "2",
+    "stocks_a_b": [
+     "up",
+     "low"
+    ],
+    "endpoint_cuts_e": [
+     "1",
+     "-2"
+    ],
+    "release_cut_e": "-2",
+    "release_enclosed_e": "-1",
+    "residuals_e": {
+     "0": "1",
+     "3": "-1"
+    }
+   },
+   {
+    "gain": "2",
+    "stocks_a_b": [
+     "low",
+     "up"
+    ],
+    "endpoint_cuts_e": [
+     "-1",
+     "0"
+    ],
+    "release_cut_e": "0",
+    "release_enclosed_e": "0",
+    "residuals_e": {}
+   }
+  ]
+ },
+ "enrolled_seams": 105,
+ "births": [
+  [
+   1,
+   3
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   25,
+   66
+  ]
+ ],
+ "sphere_runs": [
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 59,
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 59,
+   "gain_strict": "1/2",
+   "gain_swap": "1/2",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "1": "-1/2",
+     "3": "1/2"
+    },
+    {
+     "1": "-1/2",
+     "67": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 59,
+   "gain_strict": "0",
+   "gain_swap": "0",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-1', '0') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1', '0') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "1": "-1",
+     "3": "1"
+    },
+    {
+     "1": "-1",
+     "67": "1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 59,
+   "gain_strict": "2",
+   "gain_swap": "2",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('1', '-2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('1', '-2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "1": "1",
+     "3": "-1"
+    },
+    {
+     "1": "1",
+     "67": "-1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 59,
+   "gain_strict": "1/2",
+   "gain_swap": "1",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "1": "-1/2",
+     "3": "1/2"
+    },
+    {}
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 59,
+   "gain_strict": "1",
+   "gain_swap": "1/2",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {
+     "1": "-1/2",
+     "67": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 59,
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-2', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 59,
+   "gain_strict": "1/2",
+   "gain_swap": "1/2",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-3/2', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1/2') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "3": "1/2",
+     "25": "-1/2"
+    },
+    {
+     "25": "-1/2",
+     "67": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 59,
+   "gain_strict": "0",
+   "gain_swap": "0",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-1', '0') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '0') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "3": "1",
+     "25": "-1"
+    },
+    {
+     "25": "-1",
+     "67": "1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 59,
+   "gain_strict": "2",
+   "gain_swap": "2",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('1', '-2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-3', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-2') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "3": "-1",
+     "25": "1"
+    },
+    {
+     "25": "1",
+     "67": "-1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 59,
+   "gain_strict": "1/2",
+   "gain_swap": "1",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-2', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "1": "-1/2",
+     "3": "1/2"
+    },
+    {}
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 59,
+   "gain_strict": "1",
+   "gain_swap": "1/2",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-3/2', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1/2') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "1": "1/2",
+     "25": "-1/2"
+    },
+    {
+     "25": "-1/2",
+     "67": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    1,
+    3
+   ],
+   "preparation": "neutral spectators",
+   "weakened_reader": "operated seam dropped",
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    1,
+    25,
+    66,
+    67
+   ],
+   "endpoint_cuts": {
+    "('-6662947573322968737/9164384121387474854', '-2501436548064506117/9164384121387474854') enclosed ('0', '-1')": "1/2",
+    "('-6662947573322968737/9164384121387474854', '-2501436548064506117/9164384121387474854') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 45,
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 45,
+   "gain_strict": "1/2",
+   "gain_swap": "1/2",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "10": "-1/2",
+     "11": "1/2"
+    },
+    {
+     "10": "-1/2",
+     "75": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 45,
+   "gain_strict": "0",
+   "gain_swap": "0",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-1', '0') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1', '0') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "10": "-1",
+     "11": "1"
+    },
+    {
+     "10": "-1",
+     "75": "1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 45,
+   "gain_strict": "2",
+   "gain_swap": "2",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('1', '-2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('1', '-2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "10": "1",
+     "11": "-1"
+    },
+    {
+     "10": "1",
+     "75": "-1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 45,
+   "gain_strict": "1/2",
+   "gain_swap": "1",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "10": "-1/2",
+     "11": "1/2"
+    },
+    {}
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 45,
+   "gain_strict": "1",
+   "gain_swap": "1/2",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {
+     "10": "-1/2",
+     "75": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 45,
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-2', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 45,
+   "gain_strict": "1/2",
+   "gain_swap": "1/2",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-3/2', '1/6') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1/3') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "11": "1/2",
+     "36": "-1/2",
+     "74": "-1/6",
+     "75": "1/6"
+    },
+    {
+     "36": "-1/2",
+     "74": "-1/6",
+     "75": "2/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 45,
+   "gain_strict": "0",
+   "gain_swap": "0",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-1', '0') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '1/3') enclosed ('-2', '0')": "1/2",
+    "('-1', '1/3') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "11": "1",
+     "36": "-1",
+     "74": "-1/3",
+     "75": "1/3"
+    },
+    {
+     "36": "-1",
+     "74": "-1/3",
+     "75": "4/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 45,
+   "gain_strict": "2",
+   "gain_swap": "2",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('1', '-2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-3', '-1/3') enclosed ('-2', '0')": "1/2",
+    "('-1', '-7/3') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "11": "-1",
+     "36": "1",
+     "74": "1/3",
+     "75": "-1/3"
+    },
+    {
+     "36": "1",
+     "74": "1/3",
+     "75": "-4/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 45,
+   "gain_strict": "1/2",
+   "gain_swap": "1",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-2', '0') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "10": "-1/2",
+     "11": "1/2"
+    },
+    {}
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 45,
+   "gain_strict": "1",
+   "gain_swap": "1/2",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-3/2', '1/6') enclosed ('-2', '0')": "1/2",
+    "('-1', '-1/3') enclosed ('-1', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "10": "1/2",
+     "36": "-1/2",
+     "74": "-1/6",
+     "75": "1/6"
+    },
+    {
+     "36": "-1/2",
+     "74": "-1/6",
+     "75": "2/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    10,
+    11
+   ],
+   "preparation": "neutral spectators",
+   "weakened_reader": "operated seam dropped",
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    10,
+    36,
+    74,
+    75
+   ],
+   "endpoint_cuts": {
+    "('-868005595348497953/1309197731626782122', '-441192136278284169/1309197731626782122') enclosed ('0', '-1')": "1/2",
+    "('-868005595348497953/1309197731626782122', '-441192136278284169/1309197731626782122') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 72,
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 72,
+   "gain_strict": "1/2",
+   "gain_swap": "1/2",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "25": "-1/2",
+     "66": "1/2"
+    },
+    {
+     "25": "-1/2",
+     "62": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 72,
+   "gain_strict": "0",
+   "gain_swap": "0",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-1', '0') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1', '0') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "25": "-1",
+     "66": "1"
+    },
+    {
+     "25": "-1",
+     "62": "1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 72,
+   "gain_strict": "2",
+   "gain_swap": "2",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('1', '-2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('1', '-2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "25": "1",
+     "66": "-1"
+    },
+    {
+     "25": "1",
+     "62": "-1"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 72,
+   "gain_strict": "1/2",
+   "gain_swap": "1",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "25": "-1/2",
+     "66": "1/2"
+    },
+    {}
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "reference_owner": 72,
+   "gain_strict": "1",
+   "gain_swap": "1/2",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {
+     "25": "-1/2",
+     "62": "1/2"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 72,
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-2/3', '0') enclosed ('-2/3', '0')": "1/2",
+    "('1/3', '-1') enclosed ('1/3', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 72,
+   "gain_strict": "1/2",
+   "gain_swap": "1/2",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-5/6', '1/6') enclosed ('-2/3', '0')": "1/2",
+    "('-1/3', '-1/3') enclosed ('1/3', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "24": "-2/3",
+     "25": "-2/3",
+     "27": "2/3",
+     "62": "1/6",
+     "66": "1/2"
+    },
+    {
+     "24": "-2/3",
+     "25": "-2/3",
+     "27": "2/3",
+     "62": "2/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 72,
+   "gain_strict": "0",
+   "gain_swap": "0",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-1', '0') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '1/3') enclosed ('-2/3', '0')": "1/2",
+    "('-1', '1/3') enclosed ('1/3', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "24": "-4/3",
+     "25": "-4/3",
+     "27": "4/3",
+     "62": "1/3",
+     "66": "1"
+    },
+    {
+     "24": "-4/3",
+     "25": "-4/3",
+     "27": "4/3",
+     "62": "4/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 72,
+   "gain_strict": "2",
+   "gain_swap": "2",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('1', '-2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1/3', '-1/3') enclosed ('-2/3', '0')": "1/2",
+    "('5/3', '-7/3') enclosed ('1/3', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "24": "4/3",
+     "25": "4/3",
+     "27": "-4/3",
+     "62": "-1/3",
+     "66": "-1"
+    },
+    {
+     "24": "4/3",
+     "25": "4/3",
+     "27": "-4/3",
+     "62": "-4/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 72,
+   "gain_strict": "1/2",
+   "gain_swap": "1",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-1/2', '-1/2') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-2/3', '0') enclosed ('-2/3', '0')": "1/2",
+    "('1/3', '-1') enclosed ('1/3', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "25": "-1/2",
+     "66": "1/2"
+    },
+    {}
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "archived native initial charges",
+   "reference_owner": 72,
+   "gain_strict": "1",
+   "gain_swap": "1/2",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('0', '-1') enclosed ('0', '-1')": "1/2",
+    "('-1', '0') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-5/6', '1/6') enclosed ('-2/3', '0')": "1/2",
+    "('-1/3', '-1/3') enclosed ('1/3', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {
+     "24": "-2/3",
+     "25": "-1/6",
+     "27": "2/3",
+     "62": "1/6"
+    },
+    {
+     "24": "-2/3",
+     "25": "-2/3",
+     "27": "2/3",
+     "62": "2/3"
+    }
+   ]
+  },
+  {
+   "birth": [
+    25,
+    66
+   ],
+   "preparation": "neutral spectators",
+   "weakened_reader": "operated seam dropped",
+   "gain_strict": "1",
+   "gain_swap": "1",
+   "route": [
+    25,
+    27,
+    24,
+    62
+   ],
+   "endpoint_cuts": {
+    "('-5031847328360695733/9164384121387474854', '-4132536793026779121/9164384121387474854') enclosed ('0', '-1')": "1/2",
+    "('-5031847328360695733/9164384121387474854', '-4132536793026779121/9164384121387474854') enclosed ('-1', '0')": "1/2"
+   },
+   "receivers_near_far": {
+    "('-1', '0') enclosed ('-1', '0')": "1/2",
+    "('0', '-1') enclosed ('0', '-1')": "1/2"
+   },
+   "residuals_e": [
+    {},
+    {}
+   ]
+  }
+ ]
+}

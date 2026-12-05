@@ -1,0 +1,169 @@
+# Row 01 · Charge quantization
+
+**Well-posed observation with a mechanism clause.** The requirement names the charge as topological. Official
+requirement ([OW-01](../../../../evaluation/openwave_criteria.json)): "Exhibit an integer topological electric charge
+and exclude division of one unit between two half-charged excitations." [All rows](README.md)
+
+Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
+[row 01](../row_01/README.md).
+
+## The observation
+
+Physicists read whole charges in three ways. Millikan timed oil drops in a known field and found that the charge of a
+drop changes only in whole steps of e; automated Millikan-type searches find no free fractional charge. An
+electrometer on a closed Faraday cup reads the same enclosed charge whatever the shape of the cup, which is Gauss's law.
+Bulk matter reads neutral to about 10⁻²¹ e per atom (the bound quoted beside `thm:charge-quantization` in the
+[gauge paper](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L944)).
+From these readings they infer a charge that is a whole number and that no deformation of the surface changes.
+
+The same observation in an OPH universe:
+
+- **Preparer.** The native strict repair of a Level 202 birth in the radius-7,904 slice (manifest SHA-256
+  `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`; strict ranks 49 and 5; catalogue rank 1 with
+  receiver 1431127787), on a balanced electric preparation: three compensating colour stocks sit outside the read rims.
+- **Readers.** The enrolled owners on two disjoint closed rims of seams. Each seam is read with opposite signs by its
+  two endpoints, and each rim observer sums the outward readings it receives, in thirds of e. Each owner also compares
+  its own outward seam sum with its own material charge reading (the Gauss reading G = DE − ρ).
+- **Clock.** The rim observers read at each parked and transferred stop of the booked route, after 0, 1 and 3 free
+  face updates of the declared face chart. The stops and updates order the readings and give no duration.
+- **Compared records.** The two rim sums on one run and their product (zero for one unit at one stop, ¼ for two sharp
+  halves), the same sums on a deformed rim, and every owner's G.
+- **What they record.** (−1, 0) or (0, −1), each with probability ½ and cross moment zero; G = 0 at every owner; all
+  590 independent spatial periods of the radius-24 aperture agree with the signed winding count at ticks 0, 1 and 3
+  ([spatial degree](../row_01/spatial-degree.json), [enclosing stations](../row_01/enclosing-stations.json)).
+
+## The chain
+
+1. **proved.** Consensus normal form, `thm:confluence`
+   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)). Consumes journals
+   with protected initial readings, a descending count and commuting appends. Gives one completed journal per observer
+   under every accepted schedule, so the rim sums are shared records.
+2. **proved** on a declared module. Finite matter image, `thm:matter-image`
+   ([flagship line 2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2043)), and gauge
+   Lie-type forcing, `thm:inner-action-closure` ([line 1986](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1986)).
+   Consume the five-level code and its twelve port generators. Give the conjugate pair (d^c, L) and the integrated
+   group S(U(3)×U(2)) on one cell.
+3. **proved** on its premises. `thm:hypercharge`
+   ([gauge paper line 896](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L896))
+   fixes Y up to normalization on the declared packet. `thm:charge-quantization` ([line 944](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L944)):
+   if the faithful image is the packet group and Q = T3 + Y on a separately assumed electroweak branch, every colour
+   singlet has integer charge. Lean [`Z6Descent.lean`](../../../../../Lean/Screen/Z6Descent.lean#L73):
+   `kernel_on_realized_weights` and `fractional_singlet_kernel_is_trivial`.
+4. **declared.** The electric seam rule and the charge table (0, 1, 1, 1, 0, −3, −3) in thirds on (vacancy, three
+   colours, weak upper, weak lower, double), which is Q = T3 + Y ([specification, electric seams](../../SPEC.md#electric-seams)).
+   The overall sign is a convention (`prop:conditional-matter-image`,
+   [gauge paper line 869](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L869)).
+5. **measured.** The isospin weight. A comparator calibrated on the two weak levels reads the three colour levels at
+   0.363, 0.353 and 0.333 of the weak unit; each interval contains ⅓ and excludes 0, ½ and 1
+   ([flagship lines 2113 to 2121](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2113)). These
+   are difference readings. In the family Q = s(αT3 + Y) + tN, with N the load, they give (⅓ − (α − 1)/2)/α = ⅓, so
+   α = 1. They exclude Q = Y, the table under which a strict birth reads (−½, −½) with probability one. They leave t
+   free, because every reader of one fixed-load stock is blind to a common shift.
+6. **open (first open link).** The zero of charge per unit of load, t = 0. The declared table is traceless on the five
+   codes (1 + 1 + 1 + 0 − 3 = 0) and so lies in the algebra of S(U(3)×U(2)); an added tN has trace 5t and leaves it.
+   The choice decides the reading: a shift of ½ e per unit of load (t = 3/2 in thirds) gives the forbidden pair (½, −½)
+   or (−½, ½) ([the exact test of this premise](../premises/choice_ledgers/README.md)). The comparator's calibration,
+   with the upper weak level set to 0, and the gauge paper's one-Higgs branch supply t = 0 as inputs. What would have
+   to be proved: the law's electric seam couples to a generator of the integrated group on the code. The record that
+   decides it is a same-source response of the code to a seam-link phase
+   ([specification line 37](../../SPEC.md); [flagship line 2889](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2889)).
+7. **proved.** The seam gain. The Lean module of [the exact test of this premise](../premises/choice_ledgers/README.md)
+   proves `gauss_write`, `endpoints_preserved_iff`, `all_owners_preserved_iff`, `gauss_cut` and `cuts_agree_iff` on
+   every finite owner graph: for a write that moves charge q across one seam and shifts it by g·q, only g = 1 keeps
+   every owner's G and makes every cut equal its enclosed material reading. The requirement predates the law:
+   [`SeamChargeContinuity.lean`](../../../../../Lean/Screen/SeamChargeContinuity.lean#L463),
+   `sourced_maxwell_solvable_iff` and `single_hopping_charge_solvable_iff_zero` (Gauss at every step exists only for a
+   neutral closed carrier, so the exterior reference is forced).
+8. **proved.** Gauss and topology on the law. [`ChargeSector.lean`](../row_01/ChargeSector.lean#L35):
+   `gaussResidual_step`, `gaussResidual_prefix`, `balanced_cut_eq_charge`, `calibrated_prefix_excludes_half`,
+   `disjoint_cuts_one_marker`; [`ClosedCut.lean`](../row_01/closed_cut/ClosedCut.lean#L51) `deformation`;
+   [`SeamField.lean`](../row_01/seam_field/SeamField.lean#L8) `preserves_budget`. Consume a G = 0 preparation and the
+   registered writes. Give: every closed cut reads its enclosed charge, a deformation across neutral owners or a face
+   circulation changes no cut, and no completed prefix leaves a sharp half on two cuts.
+9. **proved and measured.** Whole-unit transport, [`Fragmentation.lean`](../row_01/fragmentation/Fragmentation.lean#L23):
+   `region_residue`, `throughout_history`, `excludes_one_third_excess`, `excludes_half_excess` (`sec:whole-charge`,
+   [flagship line 1852](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1852); join "Region
+   residue", [line 2973](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2973)). On two Level 202
+   formations the source and three neighbours read (−1, 0, 0, 0) under the law and (0, −⅓, −⅓, −⅓) under an altered
+   interaction.
+10. **measured.** The rims above; closed cuts of six and seven seams read −1 inside and 0 after the booked exit
+    ([flagship lines 1869 to 1876](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1869)). The
+    readers resolve halves: depositing half the current gives (−½, −½) with cross moment ¼. On all three strict births
+    of the complete Level 1 sphere (manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`),
+    g = 1 gives whole units equal to the enclosed charge, g = ½ gives halves, and g = 0 and g = 2 give whole units that
+    differ from the enclosed material reading ([the exact test of this premise](../premises/choice_ledgers/README.md)).
+11. **standard.** In the effective field description the flux through any closed surface equals the enclosed charge
+    (Gauss's theorem; Jackson, Classical Electrodynamics, chapter 1). With whole enclosed charges every Faraday-cup
+    reading is whole.
+
+## The premises
+
+- **Q = T3 + Y with t = 0** (links 5 and 6). The isospin weight is measured; the zero per unit of load is declared by
+  the one-Higgs branch (`96df883b3`, 2026-07-12) and the comparator calibration. The
+  [register](../../../../../docs/registers/OBSERVABLES.json) entry `charge-quantization` is Conditional on PR-35 (Open),
+  PR-46 (Open), PR-47 (Open) and PR-59 (Demonstrated). The same record from the other side: an absolute charge reading
+  of the weak pair without assigning −1 and 0 to calibration references.
+- **Electric seam field written by charge transfer** (link 4). Declared in the law (`161baf823`, 2026-12-03). The
+  August 2026 programme asked for a sourced field with Maxwell-shaped dynamics (issue #733, 2026-08-12); that this
+  request fixes the seam field is not yet shown. Register PR-179 (Partial).
+- **Gain one** (link 7). Proved. The row's wording also admits g = 0 and g = 2; the owners' Gauss comparison selects
+  g = 1.
+- **Gauss calibration and neutral exterior reference.** Declared preparation, forced by the August requirement: a zero
+  initial field reads transfers, not charges, and the placement and form of the compensators change no reading.
+  Register PR-19 (Partial).
+- **Neutral route spectators.** Declared. With the archived native spectator charges the receivers read (−2, 0) or
+  (−1, −1) at births (1, 3) and (10, 11), and (−⅔, 0) or (⅓, −1) at (25, 66), each equal to its enclosed charge. The
+  whole-unit statement holds; the receiver table (−1, 0), (0, −1) belongs to the neutral route.
+- **A seam value that acts on the code** (link 6): not yet shown on the registered operations.
+- The register row `ow-01-charge-quantization` (Partial) lists PR-151, a premise of another candidate law.
+
+## The experiment
+
+**Step 1, exact census on one cell (whether the law supplies the record of link 6).** Preparation: the registered cell
+with the electric seam rule; each of the five codes and the vacancy at port 0 with a held reference; seam values set
+by booked transfers elsewhere in the cell. Reading: for every registered operation (strict write, quiet service,
+booked exchange and inverse, port pulse, face step), whether any code amplitude depends on a seam value. The face step
+takes no material argument ([the exact test of the free-body premise](../premises/free_body/README.md)). Control that
+can fail: a planted coupling exp(iθQ) on one seam must be flagged. Size: exact, seconds.
+
+**Step 2, Aharonov–Bohm loop on one cell (premise: Q = T3 + Y of `thm:charge-quantization`, with its zero).** One
+load-one stock with a held reference at port 0 makes a closed route of three booked exchanges around one face whose
+circulation is set to θ. The link-phase response comes from the law if Step 1 finds one; otherwise it is a declared
+extension, a construction of its own, and the run calibrates the detector without discharging the premise. The home
+owner reads the reunion fringe against the held reference at two settings; a rim observer reads the circulation.
+Prediction for Q = T3 + Y: fringe slopes ⅓, ⅓, ⅓, 0, −1 in θ for the five codes, 0 for the vacancy (the zero by
+load). Controls that can fail: t = 3/2 adds ½ to every code; Q = Y gives −½ on both weak levels; a route around no
+face gives zero; a which-route record erases the fringe. One cell, exact; the
+[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) records the fringes. Rows 05, 20 and
+31 need the same record, a field value that changes a matter record, so one instrument serves four rows.
+
+## The challenge
+
+**Literal clause:** the charge is to be topological. A reading of the row takes that as the winding of a field
+configuration in space. Proved on a balanced preparation (link 8): the reading on a closed cut of seams does not change
+when the cut is deformed across neutral owners or when the field circulates, and every owner's own Gauss comparison
+stays balanced. Not yet shown: a topological invariant of the records that fixes the whole value of the reading.
+
+**Alternate explanation:** the integer comes from the gauge group of the matter code (its Z6 quotient makes every
+colour singlet whole) and from the owners' Gauss comparison, which fixes the gain. It accounts for the same whole-unit
+readings without a winding. It does not count towards the literal clause.
+
+A reading of the row takes "excitation" as a lump that owns a charge. Read it as: a region whose closed cut reads
+nonzero; "two half-charged excitations" means two disjoint cuts that each read −½ on the same run.
+
+## Answer to OpenWave
+
+The row asks for a whole topological charge that no process splits into two halves. In the Reciprocal Seam universe,
+observers on two disjoint closed rims around a Level 202 release read (−1, 0) or (0, −1) with probability ½ each and
+zero cross moment, and every owner's comparison of its own seam sum with its own charge balances.
+
+**Literal clause:** the charge is to be topological. Proved: every closed cut reads its enclosed charge and keeps it
+under deformation. Not yet shown: a topological invariant of the records that fixes the whole value.
+
+**Alternate explanation:** the whole unit comes from the gauge group of the matter code and from the owners' Gauss
+comparison. Proved: only gain one keeps those comparisons balanced on any finite graph, completed services move charge
+between regions only in whole units, and colour singlets of the gauge group carry whole charge. Measured: the same
+readers resolve two sharp halves when half the current is deposited, and the colour levels read one third of the weak
+unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of load as a record
+of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response of the code to a
+seam-link phase would read it. This explanation does not count towards the literal clause.

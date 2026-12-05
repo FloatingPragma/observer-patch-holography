@@ -1,0 +1,22 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs_sha256": {
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "material-terms.json": "6807f2bf0ed0b6cffd712d9b9b3bfd3fe2d8ffbc2c2f96ebf861992a74e06055",
+  "level1-census.json": "b49b3fec260acc05e5d48c2cfdacbf07d4c2c82290051d6d6776276dcad7d009",
+  "interference.json": "4dbd2b9d39b9aa24be6fb6469c001ad567145eb0720239c0e272e5273f9f54ba",
+  "collider-check.json": "80b4beac57cbfe6d9b0a8280487e7eb2cb7512e3d3774397a9e23a248c4b753b"
+ },
+ "cell_seams_equal_registered_carrier": true,
+ "material_terms_equal": {
+  "ordered_pairs": 49,
+  "operations": ["repair", "exchange"],
+  "terms": 104,
+  "withhold_is_the_identity_with_zero_change_on_all_49": true
+ },
+ "level1_wiring_equal": true,
+ "readings_compared": 120,
+ "largest_difference": 4.996003610813204e-16,
+ "engine_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0"
+}
