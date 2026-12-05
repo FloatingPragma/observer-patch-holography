@@ -20,6 +20,16 @@ The sender and far station now timestamp the same two signed marks on local two-
 
 ## Draft result and exact scope
 
+On the Level 202 five-station aperture, seven updates after launch identify
+all seventeen static face gains. The recovered gains predict the next
+725 signed readings under each of two curl steps. Changing the birth
+currents preserves the tagged response, while an explicit transmitter
+on the first birth enables an outside observer to recover both currents.
+Finite local hand readings discriminate a changed propagation operator.
+The angular-radar test that predicts a held bend and a second clock
+ratio uses the spherical-dust source and its calibrated ring.
+[Source, optics and apparatus scope](../optical_transfer/README.md)
+
 In the Level 202 electric control, observer 1557806150 reads its own seam at launch and on return. The far face first responds at field update 3. At update 5 the source seam resolves the active versus parked electrical reflector, with a signed contrast that reverses for the opposite circulation. Removing the neutral birth stock preserves the contrast. Neither birth endpoint nor the remote work receiver has a native hand on that pulse. On the separate radius-3,000 chart the material tag survives a controlled return and the added hand resolves a held reflector pause. Fixed co-booked exposure is not proper travel time. Neither result measures a gravity-dependent delay or light direction. [Electrical return](../../row_26/field_budget/README.md) · [Native clock endpoint audit](../FIELD_CLOCK_ENDPOINTS.md) · [Held material return](../../row_26/held_ruler/README.md) · [Illustrated criterion](https://floatingpragma.ai/experiments/reciprocal-seam-row-27.html)
 
 ## What would clear the scientific hold

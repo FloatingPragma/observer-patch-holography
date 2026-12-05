@@ -1,0 +1,534 @@
+{
+  "survey_sha256_lf": "33ffe4a432cd4203f50787bb991008923fb2fa31d10e289096557ae78a898bd9",
+  "native_sha256_lf": "8bcdb5d20f8312227e3666099fbbaf08625540688c7a9eabaf14a0df66d269f0",
+  "receiver_clock_unit": "one millionth of the calibrated hand unit",
+  "flux_thresholds_in_e_over_3": [
+    "1/1000",
+    "1/100"
+  ],
+  "appointments_per_receiver": [
+    27,
+    27,
+    27,
+    27,
+    27
+  ],
+  "shots_per_quadrature": 1048576,
+  "joint_clock_coverage_at_least": "39/40",
+  "directed_receiver_records": [
+    {
+      "sender": 1597173373,
+      "receiver": 1597170305,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          775468,
+          824348
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597173373,
+      "receiver": 1597170308,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          774724,
+          823604
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597173373,
+      "receiver": 1597173337,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          774651,
+          823531
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597173373,
+      "receiver": 1597170331,
+      "signed": {
+        "first_crossings": [
+          15,
+          23
+        ],
+        "elapsed_micro": [
+          3175700,
+          3224581
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          10,
+          13
+        ],
+        "elapsed_micro": [
+          1174749,
+          1223630
+        ]
+      }
+    },
+    {
+      "sender": 1597170305,
+      "receiver": 1597173373,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          777508,
+          826389
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170305,
+      "receiver": 1597170308,
+      "signed": {
+        "first_crossings": [
+          1,
+          1
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          1,
+          1
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170305,
+      "receiver": 1597173337,
+      "signed": {
+        "first_crossings": [
+          7,
+          12
+        ],
+        "elapsed_micro": [
+          1976370,
+          2025251
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          5,
+          8
+        ],
+        "elapsed_micro": [
+          1175449,
+          1224329
+        ]
+      }
+    },
+    {
+      "sender": 1597170305,
+      "receiver": 1597170331,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          774623,
+          823504
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170308,
+      "receiver": 1597173373,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          777508,
+          826389
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170308,
+      "receiver": 1597170305,
+      "signed": {
+        "first_crossings": [
+          1,
+          1
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          1,
+          1
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170308,
+      "receiver": 1597173337,
+      "signed": {
+        "first_crossings": [
+          7,
+          12
+        ],
+        "elapsed_micro": [
+          1976370,
+          2025251
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          5,
+          8
+        ],
+        "elapsed_micro": [
+          1175449,
+          1224329
+        ]
+      }
+    },
+    {
+      "sender": 1597170308,
+      "receiver": 1597170331,
+      "signed": {
+        "first_crossings": [
+          3,
+          4
+        ],
+        "elapsed_micro": [
+          374076,
+          422956
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          3,
+          3
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597173337,
+      "receiver": 1597173373,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          777508,
+          826389
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597173337,
+      "receiver": 1597170305,
+      "signed": {
+        "first_crossings": [
+          7,
+          12
+        ],
+        "elapsed_micro": [
+          1975134,
+          2024015
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          5,
+          8
+        ],
+        "elapsed_micro": [
+          1174665,
+          1223545
+        ]
+      }
+    },
+    {
+      "sender": 1597173337,
+      "receiver": 1597170308,
+      "signed": {
+        "first_crossings": [
+          7,
+          12
+        ],
+        "elapsed_micro": [
+          1974883,
+          2023764
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          5,
+          8
+        ],
+        "elapsed_micro": [
+          1174749,
+          1223630
+        ]
+      }
+    },
+    {
+      "sender": 1597173337,
+      "receiver": 1597170331,
+      "signed": {
+        "first_crossings": [
+          20,
+          26
+        ],
+        "elapsed_micro": [
+          2374445,
+          2423326
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          11,
+          16
+        ],
+        "elapsed_micro": [
+          1974447,
+          2023328
+        ]
+      }
+    },
+    {
+      "sender": 1597170331,
+      "receiver": 1597173373,
+      "signed": {
+        "first_crossings": [
+          15,
+          23
+        ],
+        "elapsed_micro": [
+          3175168,
+          3224049
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          10,
+          13
+        ],
+        "elapsed_micro": [
+          1175637,
+          1224518
+        ]
+      }
+    },
+    {
+      "sender": 1597170331,
+      "receiver": 1597170305,
+      "signed": {
+        "first_crossings": [
+          5,
+          7
+        ],
+        "elapsed_micro": [
+          775468,
+          824348
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          4,
+          4
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170331,
+      "receiver": 1597170308,
+      "signed": {
+        "first_crossings": [
+          3,
+          4
+        ],
+        "elapsed_micro": [
+          374697,
+          423578
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          3,
+          3
+        ],
+        "elapsed_micro": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "sender": 1597170331,
+      "receiver": 1597173337,
+      "signed": {
+        "first_crossings": [
+          20,
+          26
+        ],
+        "elapsed_micro": [
+          2376454,
+          2425335
+        ]
+      },
+      "changed_signed": {
+        "first_crossings": [
+          11,
+          16
+        ],
+        "elapsed_micro": [
+          1975216,
+          2024097
+        ]
+      }
+    }
+  ],
+  "gain_control": {
+    "sender": 1597173373,
+    "receiver": 1597170305,
+    "compatible_crossing_pairs": [
+      [
+        5,
+        7,
+        "609/64"
+      ],
+      [
+        7,
+        9,
+        "15463/2304"
+      ],
+      [
+        10,
+        12,
+        "1506611/494816"
+      ],
+      [
+        15,
+        17,
+        "2419451161/1542769664"
+      ]
+    ],
+    "supremum_threshold_ratio": "609/64",
+    "excluded_closed_gain_interval": [
+      "9/20",
+      "1/2"
+    ],
+    "threshold_ratio_at_least": 10,
+    "certified_panels": 18,
+    "max_depth": 5
+  }
+}

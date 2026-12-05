@@ -1,5 +1,13 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+Five exterior stations identify the gain of each of the 17 enrolled faces from
+eight appointments. All nine birth-current pairs give the same propagation
+readings. A source-local relay lets an outside observer recover both currents
+and their changed covariance. An independent change of the curl step gives
+a different gain on every face. The receivers therefore distinguish an
+encoded source report from a change in the propagation of their independent
+signal. [Measured responses, finite clocks and optical inverse](optical_transfer/README.md)
+
 The six-owner curved maps now give explicit forecasts for the *same reflected signal*. With two fixed beacons, their local bearing predictions differ by 25.0 microradians. The central radial clock predicts a return of 1.00000000 or 0.99999167. The separate spherical-dust beacons actually measure a held bend of 0.08080650 rad and 0.50946964 extra proper-time units. [Observers, signals, chart units and full optical comparison](LIGHT_AND_CLOCKS.md).
 
 A curved 3+1D description of 98 events reproduces the six-owner region’s area response and all 4,753 recorded causal comparisons. Two static descriptions agree on the stationary readouts yet predict different curvature for a moving observer. A free colour mark supplies a candidate-specific timing profile on three enrolled contacts. Its source dependence changes the shape of the profile. [Curved chart and independent material signal](../row_26/shell_mass/README.md)

@@ -1,0 +1,132 @@
+{
+  "source_sha256": "3afd090552ff64aa0b8d2dffeb8786f70d6d8ac789208a094d28bb94798866b6",
+  "tick": "1/16777216",
+  "sight_unit": "1/16777216",
+  "aperture_radians": "1/1024",
+  "ring_records": {
+    "blank": {
+      "90_degree": {
+        "return_counts": [
+          569159480,
+          569437593,
+          569715571
+        ],
+        "center_sight_count": 13176794
+      },
+      "120_degree": {
+        "return_counts": [
+          697219081,
+          697415772,
+          697612297
+        ],
+        "center_sight_count": 8784529
+      }
+    },
+    "held": {
+      "90_degree": {
+        "return_counts": [
+          572490902,
+          572775589,
+          573060149
+        ],
+        "center_sight_count": 13578549
+      },
+      "120_degree": {
+        "return_counts": [
+          705752978,
+          705963254,
+          706173383
+        ],
+        "center_sight_count": 9462383
+      }
+    },
+    "collar_blind": {
+      "90_degree": {
+        "return_counts": [
+          571095150,
+          571377091,
+          571658902
+        ],
+        "center_sight_count": 13409547
+      },
+      "120_degree": {
+        "return_counts": [
+          702198500,
+          702403184,
+          702607713
+        ],
+        "center_sight_count": 9181354
+      }
+    }
+  },
+  "inferences": {
+    "blank": {
+      "radius": [
+        11.996904564326586,
+        12.0030783574625
+      ],
+      "target_bearing_radians": [
+        0.5231953382226902,
+        0.5240033367337521
+      ],
+      "finite_distance_bend_radians": [
+        -0.0008068747512172135,
+        0.0008091222709063705
+      ]
+    },
+    "held": {
+      "radius": [
+        11.997150733008034,
+        12.002844506864097
+      ],
+      "target_bearing_radians": [
+        0.5636189291583481,
+        0.5643854811144037
+      ],
+      "finite_distance_bend_radians": [
+        0.08004030712009888,
+        0.0815734110322094
+      ],
+      "compactness": [
+        0.011718749999999998,
+        0.012695312500000002
+      ],
+      "geometric_mass": [
+        0.1405916101524379,
+        0.1523798619035481
+      ],
+      "predicted_inner_to_outer_frequency": [
+        0.9578759899272945,
+        0.9614515397317497
+      ],
+      "recorded_inner_to_outer_frequency": [
+        0.9604420750838834,
+        0.9604420750843117
+      ]
+    },
+    "collar_blind": {
+      "radius": [
+        11.997053405289005,
+        12.002930412092535
+      ],
+      "target_bearing_radians": [
+        0.5468591293793026,
+        0.5476429717029532
+      ],
+      "finite_distance_bend_radians": [
+        0.04652070756200784,
+        0.04808839220930853
+      ]
+    }
+  },
+  "excess_return_over_blank": {
+    "held": [
+      0.5094693899154662,
+      0.5094698667526246
+    ],
+    "collar_blind": [
+      0.29727268218994135,
+      0.29727315902709966
+    ]
+  }
+}
