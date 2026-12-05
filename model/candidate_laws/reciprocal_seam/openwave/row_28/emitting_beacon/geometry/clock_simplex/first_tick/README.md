@@ -58,7 +58,7 @@ total phase advance by a separate one-tick calibration, with a
 simultaneous 99% probability bound across both quadratures and
 all checkpoints. The bounds below are rounded outwards.
 
-| Instrument comparison | Decoded ticks | First tick at stop |
+| Instrument | Decoded ticks | First tick at stop |
 | --- | ---: | --- |
 | Running hand kept stationary for the same exposure | 1.259397–1.260470 | Yes |
 | Running hand carried on the named Level 1 circuit | 1.259448–1.260521 | Yes |

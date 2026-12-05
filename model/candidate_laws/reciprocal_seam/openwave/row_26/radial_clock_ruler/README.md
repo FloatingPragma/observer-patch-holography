@@ -28,7 +28,7 @@ The same $f(r)$ supplies the proper radial shell measure $4\pi r^2\,dr/\sqrt{f(r
 
 The synthetic fixture uses A, B and C at fixture radii 2, 4 and 7. The Hamiltonian detector acquires three stations' local mark records and both radar returns using the free-fall carrier's ingoing and outgoing speeds. The inverse reads only local elapsed ticks. An interval calculation checks each synthetic detector reading against the corresponding flight integral. The inverse encloses the root using the strictly ordered ratio and propagates a two-tick interval on every elapsed measurement (one tick is $10^{-8}$ fixture time units). The two arms use the deposited count law and fixture coupling $1/4$, with ordinary source count $1/3$ in each arm and extra overlap count $8/33$ in the held arm. No source count or fixture coupling is passed to the clock inverse. [Independent carrier action and source counts](../../../../interval_echo_published_records/spherical_dust/EXTERIOR_READER.md)
 
-| Dust arm | Inferred mass length | Measured time on the fourth clock between the same marks | Measured prompt return to A from the fourth clock |
+| Dust arm | Inferred mass length | Time read on the fourth clock between the same marks | Prompt return to A read from the fourth clock |
 |---|---:|---:|---:|
 | Ordinary | 0.0833308140–0.0833356786 | 1.03718733 | 19.74367393 |
 | Extra overlap count | 0.1439373135–0.1439417994 | 1.06776308 | 19.52905456 |
