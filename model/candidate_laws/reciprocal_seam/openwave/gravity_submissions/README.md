@@ -1,5 +1,7 @@
 # Gravity and dark-sector OpenWave readiness
 
+**Stationary-source audit.** The complete Level 2 ledger retains +40½ field-energy units after a closed tour with identical exterior readings. A compact stationary preparation on both Level 202 cuts also leaves the exterior pulse unchanged. The native face update preserves the hidden field contrast exactly, so feedback from the same outside records cannot make it visible. This excludes rerunning the same detector as a path to either gravity claim. The ordinary work to active stress and proper record attachment require a different tested implication, followed by the overlap control for the particle-free OW-19 interpretation. [Stationary source, falsifying control and proofs](../row_26/stationary_source/README.md)
+
 **Exterior clock-ruler audit.** The [three-clock replay](../row_26/radial_clock_ruler/README.md) gives a bounded reviewer check for the mathematical inference and a comparison against the same two source counts in the dust control. On Reciprocal Seam it verifies receipt identities and distinguishes circuit timings from proper times. The M10 criterion and standing were read against [OpenWave `e1b8e71`](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#L454). The table below records the affected claim-level scientific findings. The research drafts have no outgoing award request.
 
 | Draft | Scientific gate supported on the dust fixture | Scientific release blocker on Reciprocal Seam |

@@ -1,5 +1,7 @@
 # Voltage and route memory on the Level 202 camera
 
+**Which faces are live?** The closed route remains stationary on the declared camera. With the full mounted radius-7,904 face registry, five distinct enrolled faces meet that same ten-seam rim and four give nonzero magnetic readings on the first kick. Use the camera result with its stated incidence. [Full-registry check](../row_26/stationary_source/README.md#control-the-source-release-all-incident-faces)
+
 A released charge can return to its starting station and leave a permanent signed reading around its route. On the 901-owner camera, a meter connected to two of those stations reads zero voltage difference between the returned and parked preparations. Moving the same charge across one seam gives a positive reading, and reversing that move reverses the reading. On six separate catalogue-selected preparations the voltage predicted from the charge placement agrees with two independent ways of combining the observers' electric readings. [Closed-route experiment](route-memory.json) · [Six receiver measurements](terminal-voltage.json)
 
 ## What survives a free wait?
