@@ -57,7 +57,17 @@ The same observation in an OPH universe has these records:
    [3, 2, 1, 0, 7, 6, 5, 4, 11, 10, 9, 8], has no unitary implementation on the five-level code (an exact linear solve
    gives a solution space of dimension 0) and a two-dimensional space of antiunitary ones. Inversion of the port frame
    acts on the code only together with complex conjugation. This is a diagnostic of the computation: the strict write,
-   the collar, the seam flux and the π/6 contact angle are not included, so it decides nothing about the law. **Open.**
+   the collar, the seam flux and the π/6 contact angle are not included, so it decides nothing about the law. The
+   [mirror comparison of one native strict birth](../experiments/mirror_birth/README.md) includes them on two owners
+   and one seam and stops one mechanism there. A mirror copy reverses the port labels, the analyzer axes, the turn
+   axis, the collar orientation, the flux sign and the sense of every turn. With all of these reflected, the strict
+   write, the booked exchange and the booked port turns give the mirror group the readings of the native group at
+   every setting, under the two reflections that admit a code map, for both placements of the double and on the 157
+   registered turn trials. A mirror arm weakened in one setting reads a difference on 144 and on 44 of those trials.
+   As diagnostics of the computation, port inversion has no code map once the code charge reader, the strict write
+   and the exchange are included, and the two reflections through the electric axis have an antiunitary one that
+   leaves collar and flux records unchanged. Whether the law's own records change under reflection on a complete
+   sphere, or through an unbooked operation of fixed sense or a non-real write amplitude, is not yet shown. **Open.**
 5. **The internal grading attached to spacetime spin and handedness.** PR-47 (Open); register `chirality` is
    Conditional. [`sec:rs-spin`, fragment L337](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L337):
    205 Level 13 pair readings reject the weak axes as spatial spin axes. **Open.**
@@ -75,7 +85,7 @@ The same observation in an OPH universe has these records:
 
 | Premise | Register and status | First exact tests |
 | --- | --- | --- |
-| A parity-odd record of the native law | No register row; feeds PR-47 | Not tested; port-generator diagnostic in link 4 |
+| A parity-odd record of the native law | No register row; feeds PR-47 | [Mirror comparison](../experiments/mirror_birth/README.md): one mechanism stopped on two owners and one seam; not yet shown |
 | Spin and chirality attached to the matter grading | PR-47, Open; chirality, Conditional | Not tested |
 | Conjugation of the full process | PR-178, Partial | [Row 8](row_08.md), link 1, on the weak defect |
 | An identified neutron and proton | Rows 13, 14 | Not tested |
@@ -92,7 +102,9 @@ reflection; a precondition of PR-47 and of the "two plus a mirror" distinction o
 - Construction: two owners joined by one seam, a double at one end and a vacancy at the other. Each owner is a full
   twelve-port cell with its five-level code, the pinned electric strict write with its oriented collar and flux shift,
   booked exchange and the source-free face step. The mirror arm is the reflected copy: every port relabelled by the
-  reflection that fixes the seam, the collar orientation and the flux sign reflected, every analyzer reflected.
+  reflection that fixes the seam, the collar orientation and the flux sign reflected, every analyzer reflected, and
+  the sense of every booked turn reversed. A reflection reverses the sense of a rotation, so the copy of a turn of
+  exposure t at a port is the turn of exposure −t at the reflected port.
 - Observers and readings: the two endpoint owners read the collar sign, the signed flux change and their weak readings
   on all 24 internal analyzers and the 12 port-frame analyzers; a third receiver reads the delivered half. The mirror
   group reads the reflected settings.
@@ -102,13 +114,32 @@ reflection; a precondition of PR-47 and of the "two plus a mirror" distinction o
 - Joint record: the complete outcome law of the native preparation against the reflected outcome law of the mirror
   preparation, in exact probabilities over the strict write's completed terms.
 - Controls that can fail: a reflection-invariant preparation must give zero difference; a planted chiral term must give a
-  difference that the readers resolve; a changed law that exchanges the roles of the two Galois-conjugate frames
-  (5 − √5 and 5 + √5), keeping alphabet, routing and symmetry, must reverse the sign of any parity-odd record.
+  difference that the readers resolve; a mirror arm weakened in one setting must give a difference. Design note: the
+  design also named a changed law that exchanges the roles of the two Galois-conjugate frames (5 − √5 and 5 + √5),
+  keeping alphabet, routing and symmetry, and expected it to reverse the sign of any parity-odd record. That
+  expectation had no basis: the two frames give the same orientation on all 20 faces of the cell, so the exchanged
+  law keeps the sense of every turn and is no mirror image of the registered law. It ran as a changed law that the
+  reader resolves. This weakens the design of that control and leaves the result as it is.
 - Outcome: exact equality at every analyzer is a finite obstruction to a parity-odd record on this construction; a
   difference names the record that carries handedness, and its attachment to spin belongs to PR-47.
-- Where and size: exact arithmetic in Q(√5, i) on two owners and one seam, seconds; then the complete Level 2 sphere
-  (320 observers, manifest SHA-256 `1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`) in the
-  [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) before any Level 202 claim.
+- **The exact part ran** ([record](../experiments/mirror_birth/README.md)). One mechanism is stopped on two owners
+  and one seam: the strict write with its collar and flux shift, the booked exchange and the booked port turns give
+  no parity-odd record. Static record: under the two reflections that admit a code map, for both placements of the
+  double, three readers and 1,296 analyzer pairs, 0 of 258,752 entries differ between the two groups. These entries
+  are instances of one identity: the registered write has real amplitudes in the code basis, and the two reflections
+  have a diagonal antiunitary code map. Turn records: with the turn sense reflected, 0 of the 157 registered trials
+  differ, for both reflections and both placements, where a mirror arm with unreflected weak axes differs on 144
+  trials and one with two exchanged ports on 44. An arm that keeps the exposure sign differs on 24 of 24 single turns
+  and on 120 of 132 ordered pairs (for one turn, equal signs with probability 0.287337 against 0.712663). It equals
+  the native arm with every turn inverted: it compares a turn with its inverse and is no parity-odd record. A phase
+  planted between the two weak terms of the write is resolved by the pair-and-link meter alone (1,104 of 9,952
+  entries); the sharp and the unread reader resolve no relative phase. No spin record was read, so the result bears
+  neither on PR-47 nor on row 06.
+- Where and size: the exact part on two owners and one seam ran in minutes. The third receiver, which needs a second
+  seam, did not run. The complete Level 2 sphere (320 observers, manifest SHA-256
+  `1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`) in the
+  [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) did not run; there the mirror copy
+  also reflects the slot order of the gateways and the pointed charts. It precedes any Level 202 claim.
 - Serves the `chirality` observable and row 06, which also needs spin attached to the observers' spatial records.
 
 ## The challenge
@@ -125,6 +156,9 @@ The row asks for neutron decay into a proton, an electron and an antineutrino, a
 an OPH universe the decay is a herald's record of an identified neutral composite joined to receivers' records of the
 three products, and parity violation is a count difference between two observer groups whose apparatus are mirror
 copies. On the Reciprocal Seam law the all-left internal representation is proved and measured, and the charged current
-acts on doublets only (proved). Whether the law's own records change under reflection is not yet shown; the first
-experiment is the exact mirror comparison of one native strict birth. The identified neutron, the free decay and the
-attachment of handedness to spin are not yet shown.
+acts on doublets only (proved). Whether the law's own records change under reflection is not yet shown. One mechanism
+is stopped: on two owners and one seam the strict birth, the booked exchange and the booked port turns give two
+groups with mirror-copy apparatus the same readings at every setting, where the copy reverses port labels, analyzer
+axes, collar orientation, flux sign and the sense of every turn. The next records are an unbooked operation of fixed
+sense or a non-real write amplitude, and the same comparison on a complete sphere. The identified neutron, the free
+decay and the attachment of handedness to spin are not yet shown.

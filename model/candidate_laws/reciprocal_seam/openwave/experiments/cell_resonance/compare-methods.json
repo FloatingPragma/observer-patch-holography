@@ -1,0 +1,55 @@
+{
+ "release": {"clock_receipt": "20261201-versioned-v3", "current_reciprocal_seam_release": "20261203-electric-seams-v1 (no run file is read: one cell, exact)", "weight_step_receipt": "20261201-versioned-v3"},
+ "seed": "none: every reading is an exact probability",
+ "inputs_sha256": {"resonance.json": "855f66174f076fedddafa3e592574b9b7c860c4c60ea7c45e35f9540bc1a5307", "second-method.json": "2a96bbb2acc6e5965a2e2f212d5e6d472c9f46ede0e5ca0236a228d5052291ee", "prony-check.json": "19efaf4d6cc976e775d250791b9cce2370b4b4d17a5882a974e4960d4fca185b"},
+ "cells": {
+  "complete_cell": {
+   "B_scan_points_compared": 361,
+   "B_scan_largest_difference_of_a_gain": 3.0473401579911297e-12,
+   "B_grid_lines_equal": true,
+   "B_grid_lines": [0.62, 1.38, 1.62, 2.24, 3, 3.62],
+   "B_refined_centres_largest_difference": 1.9256098937603383e-07,
+   "O_click_largest_difference_numpy_against_node": 1.2256862191861728e-13,
+   "O_click_largest_difference_numpy_against_60_digits": 4.063416270128073e-14,
+   "O_lines_equal_in_number": true,
+   "O_lines_largest_difference_fit_against_prony": 7.993605777301127e-15,
+   "O_lines_prony_distance_to_closed_forms": "1.5662e-56"
+  },
+  "ports_1_and_2_disconnected": {
+   "B_scan_points_compared": 361,
+   "B_scan_largest_difference_of_a_gain": 2.0122792321330962e-12,
+   "B_grid_lines_equal": true,
+   "B_grid_lines": [0.5, 0.62, 0.88, 1.12, 1.62, 2, 2.24, 2.5, 3.12],
+   "B_refined_centres_largest_difference": 1.6052955276180114e-07,
+   "O_click_largest_difference_numpy_against_node": 2.0949908474676704e-13,
+   "O_click_largest_difference_numpy_against_60_digits": 2.5202062658991053e-14,
+   "O_lines_equal_in_number": true,
+   "O_lines_largest_difference_fit_against_prony": 3.029798634202052e-13,
+   "O_lines_prony_distance_to_closed_forms": "1.5598e-49"
+  }
+ },
+ "rate_ratio_from_second_methods": {
+  "from_refined_centre": 0.9999333536656717,
+  "from_grid_line": 1.0,
+  "from_refined_centre_in_resonance_py": 0.9999334178526671,
+  "held_out_largest_grid_deviation": 0.004081048234219509,
+  "held_out_largest_refined_deviation": 0.0014461413836879267,
+  "refined_centre_over_O_line": [
+   {"O_line": 0.6180339887498949, "B_refined_centre": 0.6192244725263091, "ratio": 1.0019262432132934},
+   {"O_line": 1.381966011250105, "B_refined_centre": 1.382172532772472, "ratio": 1.0001494403774664},
+   {"O_line": 1.618033988749895, "B_refined_centre": 1.6178230934611821, "ratio": 0.9998696595435083},
+   {"O_line": 2.23606797749979, "B_refined_centre": 2.237251755400155, "ratio": 1.0005294015710957},
+   {"O_line": 3.0, "B_refined_centre": 2.999800060997015, "ratio": 0.9999333536656717},
+   {"O_line": 3.618033988749895, "B_refined_centre": 3.6192390014307576, "ratio": 1.0003330573136155}
+  ]
+ },
+ "W_population_constants": {
+  "recomputed": [-0.7949633201719064, -0.5364793041447001, -0.31570759781174834, -0.3036489684962034, 0.0, 0.826533221577739],
+  "largest_difference": 5.551115123125783e-17
+ },
+ "withdrawn_release_exposures": {
+  "fit_lines_of_resonance_py": [0.6180339887498969, 2.2360679774997885, 2.381966011250107, 2.6180339887498882, 3.0, 4.618033988749826, 5.3819660112501415],
+  "the_same_list_at_60_digits_largest_residual": "2.0186e-58",
+  "largest_difference_of_the_two_lists": 6.927791673660977e-14
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "common.py": "1662c4b4c0fa549c6ba5eedccf191538bcc312bfb3f94d2f388d1d317d612696",
+  "outcome_law.py": "2b47c7f40090a1f02cd1a230be9cb19f56e90ee426d05236983f57ff9a0e9728"
+ },
+ "preparation": "double at A, vacancy at B, ends kept",
+ "readers": {
+  "sharp": "the seam flux is read",
+  "matter": "the seam is unread",
+  "connected": "pair-and-link meter, as modelled by this test"
+ },
+ "mirror x": {
+  "P0_no_plant": {
+   "sharp": {"entries": 12544, "entries_that_differ": 0},
+   "matter": {"entries": 9952, "entries_that_differ": 0},
+   "connected": {"entries": 9848, "entries_that_differ": 0}
+  },
+  "P1_term_R_y(pi/3)_on_B_same_in_both_arms": {
+   "sharp": {"entries": 17024, "entries_that_differ": 4032},
+   "matter": {"entries": 11552, "entries_that_differ": 2016},
+   "connected": {"entries": 11548, "entries_that_differ": 3840}
+  },
+  "P1r_mirror_arm_carries_the_reflected_term": {
+   "sharp": {"entries": 17024, "entries_that_differ": 0},
+   "matter": {"entries": 11552, "entries_that_differ": 0},
+   "connected": {"entries": 11548, "entries_that_differ": 0}
+  },
+  "P2_phase_i_on_the_coin_1_lower_upper_term": {
+   "sharp": {"entries": 12544, "entries_that_differ": 0},
+   "matter": {"entries": 9952, "entries_that_differ": 0},
+   "connected": {"entries": 9900, "entries_that_differ": 552}
+  },
+  "P3_images_of_port_frame_1_and_5_exchanged": {
+   "sharp": {"entries": 12544, "entries_that_differ": 1712},
+   "matter": {"entries": 9952, "entries_that_differ": 880},
+   "connected": {"entries": 9864, "entries_that_differ": 896}
+  }
+ },
+ "mirror y": {
+  "P0_no_plant": {
+   "sharp": {"entries": 12544, "entries_that_differ": 0},
+   "matter": {"entries": 9952, "entries_that_differ": 0},
+   "connected": {"entries": 9848, "entries_that_differ": 0}
+  },
+  "P1_term_R_y(pi/3)_on_B_same_in_both_arms": {
+   "sharp": {"entries": 17024, "entries_that_differ": 0},
+   "matter": {"entries": 11552, "entries_that_differ": 0},
+   "connected": {"entries": 11548, "entries_that_differ": 0}
+  },
+  "P1r_mirror_arm_carries_the_reflected_term": {
+   "sharp": {"entries": 17024, "entries_that_differ": 0},
+   "matter": {"entries": 11552, "entries_that_differ": 0},
+   "connected": {"entries": 11548, "entries_that_differ": 0}
+  },
+  "P2_phase_i_on_the_coin_1_lower_upper_term": {
+   "sharp": {"entries": 12544, "entries_that_differ": 0},
+   "matter": {"entries": 9952, "entries_that_differ": 0},
+   "connected": {"entries": 9900, "entries_that_differ": 552}
+  },
+  "P3_images_of_port_frame_1_and_5_exchanged": {
+   "sharp": {"entries": 12544, "entries_that_differ": 1712},
+   "matter": {"entries": 9952, "entries_that_differ": 880},
+   "connected": {"entries": 9864, "entries_that_differ": 896}
+  }
+ }
+}

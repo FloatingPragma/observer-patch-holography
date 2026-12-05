@@ -94,8 +94,20 @@ families.
    Links 4 and 5 give the algebraic action on a chart, and link 6 reads no signal. To prove: one identified signal of
    the law whose two-way time on a cell clock is one function of range for every pair of stations and is the shortest of
    all channels, kept when the rest family is exchanged for a moving one; and a reading of the third space direction, of
-   which the hyperboloid of records has two. [Register](../../../../../docs/registers/OBSERVABLES.json): PR-160
-   (Partial); PR-53, PR-74, PR-164 (Open).
+   which the hyperboloid of records has two. In the theorem roundness is the conclusion: a round fastest channel on a
+   chart with two directions identifies the section of the cone there and discharges neither the rotation hypothesis in
+   three directions nor the boost hypothesis. The race E21-A ([signal race](../experiments/signal_race/README.md))
+   leaves this link not yet shown. On the Level 6 control sphere with every gateway enrolled, on a declared ring chart,
+   step, calendar and launch, a released pulse of the seam field read at the envelope peak of a 16-record carrier is one
+   function of the chain range in every bearing of the chain chart with two directions (0.70 percent over 300 pairs, no
+   harmonic of order 2, 4 or 6 above random bearings). The sixfold symmetry of the complete wiring supplies this
+   roundness in the long-wave band, and it is lost at an 8-record carrier. Which channel returns first follows from
+   declared calendar constants and the detector floor, so the shortest-channel clause is undecided. On the registered
+   enrollment no declared face chart gave the pulse as one function of range: on the ring chart A's pulse stays on its
+   own ring (0 of 24 reflectors), a finite obstruction of that chart rule, and on the chart of the simple faces it
+   reaches 24 of 24 and misses one function of range by 25 percent. **measured**; **declared**: the face chart, the
+   step, the number of face steps per committed record, the carrier and the hands.
+   [Register](../../../../../docs/registers/OBSERVABLES.json): PR-160 (Partial); PR-53, PR-74, PR-164 (Open).
 8. **A boost from two free wave trains.** Two free trains of the seam field on a periodic planar screen give a clock and
    a ruler whose transition converges to a Lorentz boost, with error falling as N⁻². At period 512 the held waveform at
    seven receivers is met within 0.01606, against 0.89754 for a common time ([optical boost
@@ -115,7 +127,11 @@ families.
    **standard** (Rindler, Introduction to Special Relativity). The exact test of this premise ([free
    body](../premises/free_body/README.md)): no native operation moves a settled single on the complete Level 1 and Level
    2 spheres (164 contacts and 22 abstentions; 671 and 118; Lean
-   [`services_keep_single`](../premises/free_body/FreeBodyCensus.lean)). A clock carried by booked exchanges reads its
+   [`services_keep_single`](../premises/free_body/FreeBodyCensus.lean)). A load difference that travels before
+   settlement reads relay for a launched code stock with a held reference: in the 21 such launches of the complete
+   Level 1 sphere whose difference ends at another owner, that owner reads at most 1/25 on the reunion detector and the
+   launch owner reads 1; for one load of a double it is not decided
+   ([one body or a relay](../experiments/one_body_or_relay/README.md)). A clock carried by booked exchanges reads its
    active exposure, 1.042969 to 1.051546 at reunion against 31.812528 to 31.842070 for uniform radar legs ([reunion
    record](../row_21/signal_order/CLOCK_SIGNAL.md#clock-departure-and-reunion)). **measured**. PR-156 (Open), PR-157
    (Partial).
@@ -134,17 +150,27 @@ families.
 
 - PR-160 (Partial): the cell clock beats at (5 − √5)/2 per booked exposure on Levels 10, 13 and 202 ([flagship
   L1408-1420](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1408), measured). A duration per
-  journal version: not yet shown.
+  journal version: not yet shown. A number of face steps per committed record: not yet shown. The [signal
+  race](../experiments/signal_race/README.md) declares one, and the order of its channels turns on that number: above
+  1.36 steps per record the round long-wave reading returns before the journal receipt in every pair, below 0.97 after
+  it.
 - PR-53 (Open), one null signal: the long waves of the declared field have limiting group speed squared 1/2 in the
   neutral range, directed tags reach 3/4 and 9/16, and in the neutral one-stock sector the chance of an arrival decays
   outside a cone of half an owner hop per exchange exposure ([signal cone
-  record](../row_21/signal_order/SIGNAL_CONE.md)). A cone shared by all channels: not yet shown. The front of journal
+  record](../row_21/signal_order/SIGNAL_CONE.md)). A cone shared by all channels: not yet shown. In the signal race the
+  long-wave pulse is one function of the chain range on the control sphere with every gateway enrolled, at the declared
+  carrier and against the chain ruler; against the first-receipt range the same times carry a sixth harmonic of 6.1
+  percent, and on the registered enrollment no declared face chart gives one function of range. The front of journal
   deliveries is no reading of a signal speed.
 - PR-52 (Partial), PR-16, PR-164 (Open): the consensus reader supplies a chart of the agreed order. Ranges and clock
   readings on the same events: not yet shown.
 - PR-74, PR-156 (Open), PR-157 (Partial): the free-body test stops one mechanism, translation of a settled single by
-  native operations. Its untested alternative is a load difference that travels through ordinary contacts before
-  settlement.
+  native operations. Its alternative, a load difference that travels through ordinary contacts before settlement, reads
+  relay for a launched code stock with a held reference
+  ([one body or a relay](../experiments/one_body_or_relay/README.md)); for one load of a double it is not decided. What
+  differs along the path is the strict or quiet flag between two separately prepared copies, which no observer of one
+  copy reads. It is a candidate for a signal from a commissioned launch choice to later owners, and it carries no
+  tagged stock.
 - PR-119 (Open): `thm:conditional-cap-modular` ([spacetime paper
   L1804-1818](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1804)),
   the papers' route from caps to boosts as flows of records; no record of it on this law. Register row
@@ -154,24 +180,36 @@ families.
 ## The experiment
 
 **E21-A, a race of identified signals on one clock (link 7; serves rows 20, 26, 27, 29, 30).** Record sought: the round
-cone that `thm:operational-cone-selection` returns, and the largest two-way speed over all channels. Preparation: a
-Level 6 sphere with every gateway enrolled, where the chain ruler is flat to 0.21 percent, and the registered Level 6
-sphere; stations on one large face as in the ruler test, with chains long against the separations. Observer A holds the
-port-zero hand under one declared exposure per own committed record, and each of 24 reflectors holds a hand of its own.
-Channels, each launched by A on a bit chosen after setup: J, the journal first receipt; F, a released long-wave pulse of
-the seam field read by narrowband phase delay; M, a neutral stock on open bonds. Readings in A's own row: for every
-reflector its two ranges, and for every channel the launch and the return on A's hand less the turnaround on the
-reflector's hand. Comparison: whether the two-way time of a channel is one function of the chain range for all
-reflectors, at two chain lengths, and which channel is fastest. Controls that can fail: J returns after twice the
-first-receipt range and has to scatter against the chain range with the six-sided pattern of the ruler test (2/35 with
-every gateway enrolled); with the curl switched off F has to vanish; booking on alternate appointments has to reverse
-the order of M and F, as the row 29 record finds. Where: a new module of the collider on its ruler reader and field
-stepper, with its replay saved; minutes.
+cone that `thm:operational-cone-selection` returns, and the largest two-way speed over all channels. It ran ([signal
+race](../experiments/signal_race/README.md)) on the Level 6 sphere with every gateway enrolled, where the chain chart of
+the race misses the chain range by 0.19 percent, and on the registered Level 6 sphere, with stations on one large face
+as in the ruler test. Observer A and each of 24 reflectors hold a hand of their own under a declared calendar of one
+face step per committed record. Channels: J, the journal first receipt; F, a released pulse of the seam field on a
+declared face chart, read through a narrowband filter; M, a neutral stock under booked exchanges. Readings in A's own
+row: for every reflector its two ranges, and for every channel the launch and the return on A's hand less the turnaround
+on the reflector's hand. Outcome: link 7 is not yet shown. With every gateway enrolled F at the envelope peak of a
+16-record carrier is one function of the chain range in every bearing, at two chain lengths (0.70 percent over 300
+pairs). The regular wiring supplies that roundness in the long-wave band, and an 8-record carrier reads a sixth harmonic
+of 2.2 percent. J and the first nonzero reading of F return before it and carry the six-sided pattern of the ruler test
+(5.8 and 6.0 percent, 2/35 for J), and which channel returns first follows from declared calendar constants and the
+detector floor. On the registered enrollment no declared face chart gave F as one function of range: on the ring chart 0
+of 24 reflectors read A's pulse, a finite obstruction of that chart rule, and on the chart of the simple faces 24 of 24
+read it with a misfit of 25 percent. The controls that test the reader responded: J returned after twice the
+first-receipt range with 2/35, and a planted anisotropy was read. The curl-off check and the reversal of M against F on
+alternate appointments are identities of the update and of the calendar and decide nothing. J carries no bit that A
+chooses after setup. The race ran on the collider's registered modules, with no new collider module and no saved replay.
+Next record: on a face chart and a calendar fixed by a record of the law, the two-way time of F on the registered
+enrollment, at a reception rule validated by a planted control on that same chart, as one function of the chain range
+with no sixth harmonic above random bearings, and the same reading at a second carrier period.
 
 **E21-B, reciprocal Doppler and the contracted reading (link 9; serves rows 02, 03, 30).** Record sought: the boost
-hypothesis of the cone theorem and the transition of the null tests. A mover comes first: on one Level 1 launch compare
-the single arriving after ordinary contacts with the launched stock's held reference through the joined-seam reunion
-projector ([free body](../premises/free_body/README.md#scope)). Then A and the mover exchange ticks and each reads the
+hypothesis of the cone theorem and the transition of the null tests. A mover comes first. Its first step ran on the 136
+signed launches of the complete Level 1 sphere ([one body or a relay](../experiments/one_body_or_relay/README.md)):
+through the joined-seam reunion projector the end owner of a launched code stock reads at most 1/25, the value of an
+independent stock, and the launch owner reads 1, a relay; for one load of a double it is not decided. A mover for this
+experiment is a body on a booked or declared branch, with the seams of its route in every reunion comparison, or a
+second displacement of the travelling difference, which one primary pass does not show.
+Then A and the mover exchange ticks and each reads the
 period ratio k on its own hand; two movers at a fixed comoving range give the endpoint records. Control: a clock that
 follows the journal version reads k = 1 both ways. Complete Level 1 or Level 2 sphere, exact amplitudes. Link 10: the
 decision on the phase of the coherent face step, then the delayed crossing of a face-free seam at two seam values ([seam
@@ -198,5 +236,8 @@ the receiver. Measured on Reciprocal Seam: a chart with three directions keeps 9
 Lorentz transformations of the chart keep the chart's own order of every pair; two free wave trains of the declared
 field give a clock and a ruler that converge to a boost. Not yet shown: one identified signal with one limiting speed in
 every bearing on an observer's own clock, a freely moving body with a clock of its own, and a field value that changes a
-charge's record. The six-sided front of journal deliveries is a property of the wiring that stores the records and bears
-on none of these.
+charge's record. In a race of three channels on one hand, a released pulse of the declared field is one function of
+range in every bearing on a control sphere with every gateway enrolled, where the regular wiring supplies that
+roundness, and on the registered enrollment no declared face chart gives it as one function of range; which channel
+returns first follows from declared calendar constants. The six-sided front of journal deliveries is a property of the
+wiring that stores the records and bears on none of these.

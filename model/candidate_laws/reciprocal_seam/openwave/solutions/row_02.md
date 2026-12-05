@@ -72,8 +72,12 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
    change: a recoil at two momenta on one shell (`mass_shell_increment`, with `shell_selects_offset` in the Lean module
    of [the exact test](../premises/free_body/README.md): the shell holds for one offset only), or a preparation cost
    from a vacuum reference whose supplier is calibrated independently. Its precondition is a translation branch of the
-   same excitation. [`RecoilReadout.lean`](../row_02/RecoilReadout.lean#L14) `impulse_alone`: a momentum reading alone
-   leaves every rest energy open.
+   same excitation. One mechanism is stopped for it on the complete Level 1 sphere, the law's own primary pass as the
+   translation of a code stock with a held reference: where a one-load difference ends at another owner, the reunion
+   detector accepts that owner's stock with probability at most 1/25, the value of an independent stock, and the launch
+   owner's with probability 1 ([one body or a relay](../experiments/one_body_or_relay/README.md)).
+   [`RecoilReadout.lean`](../row_02/RecoilReadout.lean#L14) `impulse_alone`: a momentum reading alone leaves every rest
+   energy open.
 8. **open.** The second quantity: the kinetic increment at a held momentum p2 predicted from the rest energy at p1 and
    the anchor, or the inertia of two separated copies on a joint meter that can resolve an interaction.
 9. **declared.** The 511 keV anchor, the row's one permitted calibration. Register PR-15 (Open) attaches native energy
@@ -90,37 +94,58 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
   the row. [The exact test of this premise](../premises/free_body/README.md) stops one mechanism: native free
   translation of a settled single on the complete Level 1 and Level 2 spheres of seed 2026120113 (0 of 186, 0 of 789;
   a transporting changed law moves 62 of 62 and 263 of 263 singles). Every translation of a single between owners on
-  this law is booked or declared. An untested native candidate exists: before settlement a one-load difference
-  travels through ordinary contacts (136 and 543 signed launches on Levels 1 and 2,
-  [row 30, lines 92 to 109](../row_30/README.md)).
+  this law is booked or declared. Before settlement a one-load difference travels through ordinary contacts (136 and
+  543 signed launches on Levels 1 and 2, [row 30, lines 92 to 109](../row_30/README.md)). Step 1 below read it at
+  reunion ([one body or a relay](../experiments/one_body_or_relay/README.md)): for a launched code stock with a held
+  reference the launch owner's detector accepts with probability 1 and the end owner's with at most 1/25, as
+  `services_keep_single` and the quiet restoration of link 2 entail. For one load of a double, and for the difference
+  read as a defect that a relay of stocks carries, a translation branch is not yet shown: in one primary pass the
+  difference stops after at most three hops and no owner changes load twice.
 - **PR-157** (Partial): the plane-wave phase p·x − Et along the translation.
 - **c and ranges** for the recoil: rows 21 and 29 (PR-164 Open; PR-175 and PR-176 Partial).
 - **Writes conserve total load** (link 5). Confirmed on every operation in the census; on the further booked and
   declared operations of the record (the Level 13 circuit, joined-seam dwells, weighing instruments) not yet shown.
 - **Commissioned weighings** assign an energy to one charged stock ([weighings](../../particles/WEIGHING.md)); their
-  values come from the declared generator and depend on the support.
+  values come from the declared generator and depend on the support. A work standard that is calibrated independently of
+  that generator is not yet shown. On one cell the commissioned battery of [row 03](row_03.md) gains rungs at the
+  owner's click lines because its rung is a rate on the owner's booked exposure, so a weighing against it stays in the
+  units of the declared generator. As an independent calibration the weight step of `sec:mass` is stopped on the
+  registered work probe, where a nonzero price is the declared bias
+  ([resonance on one cell](../experiments/cell_resonance/README.md)).
 - The register row `ow-02-electron-rest-energy` (Partial) lists no premises.
 
 ## The experiment
 
-**Step 1, one body or a relay (precondition of link 7).** Preparation: the complete Level 1 sphere (manifest SHA-256
-`af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`), one extra load at each of the 136 launch stations
-of the row 30 record, carried by a code stock maximally entangled with a conjugate reference in a private register of
-the launch owner. Native replay to completion. Observers: the launch owner keeps the reference; the owner where the
-difference ends reads its load; at reunion the two compare the arriving stock and the reference against the matched
-entangled projector. Prediction: acceptance 1 if the same stock arrived, 1/25 for an independent replacement
-([joined seam, line 29](../../../../experiments/joined_seam/README.md)). Controls that can fail: a planted relay gives
-1/25; a full swap gives 1. Premise discharged: the translation branch that `mass_shell_increment` consumes, on a native
-process. Size: 136 launches, one stock each, exact, seconds, in the
-[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider). Serves rows 02, 03, 21 and 30.
+**Step 1, one body or a relay (precondition of link 7): ran.** Record:
+[one body or a relay](../experiments/one_body_or_relay/README.md). Preparation: the complete Level 1 sphere (manifest
+SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`) and, for each of the 136 signed launches of
+the row 30 record, a second replica with the home load of one owner changed by one. Every load-one home stock is a code
+stock maximally entangled with a reference in a private register of its owner. One native primary pass. Observers: the
+launch owner keeps its reference; the end owner is the one owner whose settled load differs between the two replicas;
+at reunion the two compare the end owner's stock and the reference against the matched entangled projector
+([joined seam, line 29](../../../../experiments/joined_seam/README.md)), which accepts the launched stock with
+probability 1 and an independent one with 1/25. Result, by two methods that share no code: in the 68 launches whose
+extra load is a code stock the difference ends at another owner 21 times, and there the end owner reads 0 in 18 and
+1/25 in 3 while the launch owner reads 1 in all, a relay. In the 68 launches whose extra load is the second load of a
+double the detector reads the replica without that load and gives no reading on it; in 20 of the 21 that end at
+another owner a weak half written by a strict birth sits there in the loaded replica. Controls: a planted relay reads
+1/25 where the native reading is 1; a booked full swap along the path reads 1 with the seams of the route included and
+11/25 on the matter-only projector, because a booked exchange writes the moved charge on the gateway; a changed law
+that exchanges at every quiet contact reads 1 at the final holder in 136 of 136 launches. The outcome was entailed by
+`services_keep_single` and the quiet restoration of link 2, and the run confirms it on the reconstructed launches. It
+does not decide whether the difference, read as a defect that a relay of stocks carries, forms a translation branch.
+The deciding record is a second displacement of the difference, and in one primary pass none occurs. A replication on
+the complete Level 2 sphere reads the same (74 relay among 272 code-stock launches). Serves rows 02, 03, 21 and 30.
 
 **Step 2, recoil on the branch (links 7 and 8).** On a branch that reads 1: observer A delivers impulses p1 and p2
 by absorbed field signals whose momenta B and C fix from measured wavelengths; A reads the kinetic increments K(p1),
 K(p2) as beats against the resting alternative of the same stock; D and E time a front for c. Infer the rest energy
 at p1, apply the anchor, predict K(p3) and hold it out. Controls: reversed impulse (drift), parked excitation (zero
-increment), a changed exchange rate (must move the dispersion). If Step 1 reads 1/25 the native route closes on that
-construction, and the routes left are the freely moving object that observers track across records (row 21) and a
-vacuum reference with an independently calibrated supplier.
+increment), a changed exchange rate (must move the dispersion). Step 1 read at most 1/25 for a code stock, so the law's
+own primary pass is stopped as that branch on its construction. The routes left are the freely moving object that
+observers track across records (row 21) and a vacuum reference with an independently calibrated supplier. On a booked
+branch the reunion comparison of this step has to include the seams of the route or to stay within codes of one
+charge: the matter-only projector reads 11/25 on a stock that a booked exchange delivered.
 
 ## The challenge
 
@@ -138,6 +163,9 @@ In the Reciprocal Seam universe a native strict repair forms a charged weak stoc
 keeps its charge reading at the same address: 577,724 births in the Level 202 core, with 546,053 later contacts
 reading zero current. Proved: later contacts restore the stock, and for writes that conserve total load a common
 energy per unit of load changes no native record. Measured: weighing on added apparatus adds, two charges reading
-1.9993 times one, on a compact mode that native births do not reach. Not yet shown: a recoil at two momenta on a
+1.9993 times one, on a compact mode that native births do not reach. Stopped on the complete Level 1 and Level 2
+spheres: the law's own primary pass as the translation branch of a code stock with a held reference. Where a load
+difference ends at another owner, a reunion detector accepts that owner's stock with probability at most 1/25, the
+value of an independent stock, and the launch owner's with probability 1. Not yet shown: a recoil at two momenta on a
 translation branch of the selected excitation, which fixes the rest energy on a mass shell and lets the anchor predict
 a held kinetic reading.

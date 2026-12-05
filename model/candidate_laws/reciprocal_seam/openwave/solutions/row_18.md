@@ -54,7 +54,12 @@ pair on one owner and the single on another. Expected: odd with probability 1 on
 preparation, so only the separated preparation can carry a grouping. (b) Hole: fill one 12-port cell with colour stocks,
 remove one, read the hole's charge, colour centre and Casimir with the readers of the
 [quark readings](../../particles/standard_model/QUARKS.md). A hole read as the conjugate of a colour stock lets a pair
-form at fixed N_C (shares experiment E12a of [row 12](row_12.md)). After the flavour premise: identify π-type and K-type
+form at fixed N_C (shares experiment E12a of [row 12](row_12.md)). E12a ran
+([record](../experiments/held_reference_class/README.md)): the charge of a home that holds its held reference alone is
+not yet shown. With each held reference declared conjugate to its stock, the three facing owners of such a home read
+−1/3 in 31 of 31 booked exchanges (30 commissioned), the declared value returned through the Gauss comparison. The
+registered calibration leaves the class of a held reference undecided, and colour centre and Casimir of that home were
+not read. After the flavour premise: identify π-type and K-type
 assemblies, then a flavour-tagged parent at A with proton and π⁻ tags at B and C; controls: a surviving parent, a
 non-strange udd parent, a changed law without the weak pulse.
 

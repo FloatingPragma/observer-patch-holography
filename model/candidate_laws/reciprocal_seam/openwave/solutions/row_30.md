@@ -19,8 +19,9 @@ wavenumber read on a ruler, taken by separate instruments, obey ω² = c²k²�
 In an OPH universe a preparer releases an excitation. Observer O reads its frequency ω as a phase rate on its own cell
 clock, against a parked reference of the same kind. Receivers at stations that O has placed with its own ruler, by range
 and bearing, read the spatial phase, which gives k. O fits ω² = c²k² + ω₀² at two momenta and predicts a third held out.
-Two further comparisons make this the row's relation: the slope c equals the limiting speed of the race of [row
-21](row_21.md), and ω₀ stays the same when O turns the bearing of the launch.
+Two further comparisons make this the row's relation: the slope c equals the limiting speed that the race of [row
+21](row_21.md) is to supply and that is not yet shown ([signal race](../experiments/signal_race/README.md)), and ω₀
+stays the same when O turns the bearing of the launch.
 
 ## The chain
 
@@ -41,7 +42,11 @@ Two further comparisons make this the row's relation: the slope c equals the lim
    Lean [`common_random_time`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean#L63)):
    two fringes with irrational frequency ratio fix one elapsed time. **proved**; **measured** on Levels 10, 13 and 202.
    The law fixes no duration per journal version (Lean
-   [`Time.ClockComparison`](../../../../../Lean/Time/ClockComparison.lean)).
+   [`Time.ClockComparison`](../../../../../Lean/Time/ClockComparison.lean)). On one cell an owner reads all six lines of
+   a port-zero load on one hand from 33 consecutive pulses, and nine on a cell with two ports disconnected
+   ([resonance on one cell](../experiments/cell_resonance/README.md)). On the booked exposures of release
+   `20261201-versioned-v3`, which lie on four residues of the twelve-pulse period, a list of several lines needs a
+   declared branch, a reader with nonnegative amplitudes and the fewest lines, or exposures on all residues.
 3. **Rulers.** The exact test of this premise ([clock and ruler](../premises/clock_and_ruler/README.md)) reads
    first-receipt ranges and chain ranges from the agreed order on complete spheres of Levels 6 to 8. With every gateway
    enrolled the chain ruler fits a flat chart with two directions to 0.10 to 0.21 percent. On the registered spheres
@@ -102,7 +107,12 @@ Two further comparisons make this the row's relation: the slope c equals the lim
    body](../premises/free_body/README.md)): no native operation moves a settled single on the complete Level 1 and Level
    2 spheres (164 contacts and 22 abstentions; 671 and 118; Lean
    [`services_keep_single`](../premises/free_body/FreeBodyCensus.lean)); every translation on record is booked or
-   declared. (b) O's clock and ruler on the same events: the central journal read as a field fails the uniform
+   declared. Among the 136 signed launches of the complete Level 1 sphere, whose load difference travels before
+   settlement, the reunion detector accepts a launched code stock with probability 1 at its launch owner and with at
+   most 1/25, the value of an independent stock, at every other owner
+   ([one body or a relay](../experiments/one_body_or_relay/README.md)); on the primary pass the one transfer of load is
+   the single step of a strict birth.
+   (b) O's clock and ruler on the same events: the central journal read as a field fails the uniform
    nearest-neighbour wave equation, and a first detection reads no gap (`prop:first-arrival-gap`, [spacetime paper
    L1079-1097](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1079)).
    (c) A record that says which direction is space for O, which decides between the massless and the massive reading of
@@ -112,8 +122,10 @@ Two further comparisons make this the row's relation: the slope c equals the lim
 ## The premises
 
 - PR-156 (Open), PR-157 (Partial), a free body with one mass for rest energy and inertia: the free-body test stops one
-  mechanism, translation of a settled single by native operations, on Levels 1 and 2. A load difference that travels
-  through ordinary contacts before settlement is its untested alternative. Lean
+  mechanism, translation of a settled single by native operations, on Levels 1 and 2. Its alternative, a load difference
+  that travels through ordinary contacts before settlement, reads relay for a launched code stock with a held reference
+  ([one body or a relay](../experiments/one_body_or_relay/README.md)); for one load of a double it is not decided, and a
+  second displacement of the difference is not on record. Lean
   [`shell_selects_offset`](../premises/free_body/FreeBodyCensus.lean) fixes the mass term once kinetic increments at
   several momenta exist.
 - PR-160, PR-52 (Partial), clock and ruler on the same events: the cell clock and the record rulers exist separately,
@@ -138,11 +150,17 @@ probabilities beside the row 30 record; under a minute per setting.
 **E30-B, dispersion of a mover on one clock and ruler (links 8a, 8b; serves rows 02, 03, 21).** Record sought: the
 kinetic increments at several momenta that `shell_selects_offset` and
 [`mass_shell_increment`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L34) consume. A
-mover comes first: on one Level 1 launch compare the single that arrives after ordinary contacts with the launched
-stock's held reference through the joined-seam reunion projector ([free body](../premises/free_body/README.md#scope)).
+mover comes first. That step ran on the 136 signed launches of the complete Level 1 sphere
+([one body or a relay](../experiments/one_body_or_relay/README.md)): through the joined-seam reunion projector the end
+owner of a launched code stock reads at most 1/25, the value of an independent stock, and the launch owner reads 1, a
+relay. For link 8(a) a mover is not yet shown, and the deciding record is a second step of one stock under the law's
+own process.
 Then on the complete Level 1 sphere (80 owners, 960 ports): O, owner 0, reads ω by Ramsey quadratures on its two-fringe
 clock against a parked reference; three receivers placed by O's ruler read the spatial phase; O fits two momenta,
-predicts the third and compares the slope with the limiting speed of E21-A. Controls that can fail: ordinary primary
+predicts the third and compares the slope with a limiting speed. E21-A supplied none ([signal
+race](../experiments/signal_race/README.md)): its neutral stock is a booked transport whose time is the booking
+calendar. The record that would give one is the two-way time of a freely evolving stock under exchange exposure at those
+stations ([signal cone record](../row_21/signal_order/SIGNAL_CONE.md)). Controls that can fail: ordinary primary
 service leaves the stock at home; a field-only pulse and an instrument-driven guide have to give a different relation;
 journal versions as clock with hop counts as ruler have to reproduce the recorded failures; reassigned mouths change the
 predicted levels ([sphere record](../row_30/PORT_GRAPH.md#can-every-owner-use-the-regular-screens-spectral-map)). Exact

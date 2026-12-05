@@ -1,0 +1,641 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "pay_census.py",
+ "declared_chart_seed": "none: part B to F use a declared chart and no drawn number",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/runs/level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "model/candidate_laws/reciprocal_seam/thermal_probes/work/work_probe.py": "7e24093fd59ca0b1c7715cd071d55ccc3c0905f14a23b1deb2148a356fd58513",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/tagged_energy.py": "9233d826cde6398b5cb5cd778bb5dd7bc3fd6f3eb524e92ca5fdfa5ffcde723f",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/common_port.py": "e88c5e39a609e57232206672d094122ff8ee5f73d4bf199eb12a348e68868ef1",
+  "model/candidate_laws/reciprocal_seam/coupled/joint_structure.py": "e0728faa929770b416b50a9ca2b88d0070509a4182a6197e5e0e9fed613cd206",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/area_and_stress/pair_seam.py": "6a08b13767dd1408a280d4d830ceae6e8b8f39d80401e717121672932fd4736f",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/level1_chart.py": "8ad9d79da5da5db582b57ef49bdedb7d96992e75fb548599b2d45d7770562d2a",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/alternatives.py": "3ac7737222cbabb00322b7777c32852a911f8e23de6fbc102a972b6c743ef7db",
+  "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "model/candidate_laws/reciprocal_seam/coupled/electric_run.cpp": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "model/candidate_laws/reciprocal_seam/engine.py": "0a5260a233d5cb3c51f1222e86a90c7b8315df61617082bad0d536b1cf6c147f",
+  "model/candidate_laws/reciprocal_seam/candidate.py": "1625823a92cdf2fa4dfbceec7696f6932c3791303340c79467a0ba6d0d8fbdf6",
+  "model/candidate_laws/reciprocal_seam/SPEC.md": "b13779669181473237b04b03c64f050c72d0812c8d90688331681ce178c082c8"
+ },
+ "collider_inputs_sha256": {
+  "docs/LSS/work-meter.js": "bde42e85a4d059a0805d5ee1abc2ba0afe8f948928ee7dbac3a274465f8a6928",
+  "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "ENGINE.md": "bac4e1cfde54a892590d73bf9028a3d42e2218a55fdaa9c79553dd0f41dab512",
+  "FEATURES.md": "4dffd5dfb29c844b343392e1fad9095c693eebefed26d3ad08ee0ec1546285c7"
+ },
+ "census_citations_checked": [
+  {"what": "strict write and quiet repair", "file": "model/candidate_laws/reciprocal_seam/electric.py", "line": 46, "contains": "def repair_terms"},
+  {"what": "quiet repair is the identity term", "file": "model/candidate_laws/reciprocal_seam/electric.py", "line": 52, "contains": "return (LinkTerm(left, right, flux, 1, None, flux),)"},
+  {"what": "booked full exchange with flux transport", "file": "model/candidate_laws/reciprocal_seam/electric.py", "line": 57, "contains": "def swap_term"},
+  {"what": "field object holds one sharp word", "file": "model/candidate_laws/reciprocal_seam/electric.py", "line": 69, "contains": "One sharp electric comparison"},
+  {"what": "face step", "file": "model/candidate_laws/reciprocal_seam/electric.py", "line": 128, "contains": "def step"},
+  {"what": "one strict write per owner", "file": "model/candidate_laws/reciprocal_seam/electric.py", "line": 152, "contains": "more than one strict write"},
+  {"what": "registered exchange is the pi exposure of the contact", "file": "model/candidate_laws/reciprocal_seam/candidate.py", "line": 23, "contains": "'contrast_coupling': 8, 'isolated_contact_exposure': 'pi'"},
+  {"what": "specification, quiet branch and joint reading", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 20, "contains": "A connected measurement on the pair and its link reads the weak singlet"},
+  {"what": "specification, the hand", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 23, "contains": "Staging parks the hand. Booked swaps and current pulses advance it."},
+  {"what": "specification, face step on values", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 33, "contains": "reversible exact comparisons on the registered link and face values"},
+  {"what": "exposure between journal entries unspecified", "file": "model/candidate_laws/reciprocal_seam/CLOCKS.md", "line": 3, "contains": "leaves that exposure unspecified for the subsequent journal readout"},
+  {"what": "weight: assignment functions of loads", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/work_probe.py", "line": 83, "contains": "def energy(loads, model)"},
+  {"what": "weight: strokes", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/work_probe.py", "line": 92, "contains": "def step(reading, weight, move, energy, model)"},
+  {"what": "weight: no third stroke", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/work_probe.py", "line": 104, "contains": "raise ValueError(move)"},
+  {"what": "weight: ledger rule", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/work_probe.py", "line": 106, "contains": "new_weight = weight + energy(reading, model) - energy(proposed, model)"},
+  {"what": "archive holds no work-storage reading", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/README.md", "line": 11, "contains": "contains no work-storage reading"},
+  {"what": "weight is an added instrument", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/README.md", "line": 15, "contains": "The added instrument has a weight"},
+  {"what": "no native calorimeter", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/README.md", "line": 17, "contains": "no native calorimeter or weight coupled to them"},
+  {"what": "weight follows the supplied model", "file": "model/candidate_laws/reciprocal_seam/thermal_probes/work/README.md", "line": 34, "contains": "For each model the weight changes by the energy difference across a stroke"},
+  {"what": "transducer: declared apparatus", "file": "model/candidate_laws/reciprocal_seam/openwave/row_02/tagged_energy.py", "line": 43, "contains": "orthogonal complement is assigned identity in this declared apparatus"},
+  {"what": "transducer: transposition", "file": "model/candidate_laws/reciprocal_seam/openwave/row_02/tagged_energy.py", "line": 44, "contains": "exchange = sp.eye(9) - (returned - written) * (returned - written).H"},
+  {"what": "known sign reversal is a control", "file": "model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py", "line": 80, "contains": "phase_flip = sp.diag(*(-1 if left == WEAK_DOWN else 1"},
+  {"what": "signed port pulse", "file": "model/candidate_laws/reciprocal_seam/coupled/joint_structure.py", "line": 84, "contains": "def pulse(projectors, exponent)"},
+  {"what": "signed port pulse, text", "file": "model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md", "line": 93, "contains": "The signed turn is"},
+  {"what": "the hand's exposure is set by the booking", "file": "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp", "line": 231, "contains": "unsigned outbound=12*table.length[chart]+ticks+12;"},
+  {"what": "row schema: the hand's exposure", "file": "model/candidate_laws/reciprocal_seam/coupled/row_schema.json", "line": 195, "contains": "\"name\": \"raw_exposure\""},
+  {"what": "face step on superposed terms is commissioned", "file": "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md", "line": 11, "contains": "No registered code and no line of the specification applies the face step to superposed terms"},
+  {"what": "area and stress record: the generator is declared", "file": "model/candidate_laws/reciprocal_seam/openwave/premises/area_and_stress/README.md", "line": 15, "contains": "The specification registers port generators and the booked exchange, not this sum"},
+  {"what": "meters of final records give zero contrast", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/TWO_COLLAR_SOURCE.md", "line": 34, "contains": "necessarily gives zero contrast on the matched readout"},
+  {"what": "prototype: written and blank form of the generator", "file": "model/experiments/joined_seam/README.md", "line": 23, "contains": "conjugates the written generator"},
+  {"what": "prototype: free generator of the cell", "file": "model/experiments/joined_seam/replay.py", "line": 262, "contains": "free += (identity - endpoint_swap) / 2 + KAPPA * contrast"},
+  {"what": "collider kernel: three material operations", "file": "COLLIDER/docs/LSS/electric-field.js", "line": 16, "contains": "const ops={repair:0,exchange:1,withhold:2};"},
+  {"what": "collider meter: one chosen branch of the write", "file": "COLLIDER/docs/LSS/work-meter.js", "line": 73, "contains": "const birth = materialTerms(kernel,'repair',6,0).findIndex"},
+  {"what": "collider meter: field budget", "file": "COLLIDER/docs/LSS/work-meter.js", "line": 79, "contains": "const fieldBudget"},
+  {"what": "collider meter: ledger rule", "file": "COLLIDER/docs/LSS/work-meter.js", "line": 125, "contains": "const rungChange = 2*(config.donorExcess-config.bankExcess+config.controllerWork)-fieldDelta72/36;"},
+  {"what": "collider meter: integral rung changes only", "file": "COLLIDER/docs/LSS/work-meter.js", "line": 128, "contains": "Transfer does not match an available weight spacing"},
+  {"what": "collider meter: commissioned", "file": "COLLIDER/docs/LSS/work-meter.js", "line": 167, "contains": "commissioned:"},
+  {"what": "collider meter: no native removal energy", "file": "COLLIDER/docs/LSS/work-meter.js", "line": 170, "contains": "nativeDonorRemovalEnergy:null"},
+  {"what": "collider engine guide", "file": "COLLIDER/ENGINE.md", "line": 77, "contains": "The commissioned weight has rungs 0 through 8"},
+  {"what": "collider feature guide", "file": "COLLIDER/FEATURES.md", "line": 11, "contains": "Commissioned apparatus"}
+ ],
+ "units": "weight in half-units of the vacancy and double gap; declared bond generator in exchange units (odd exchange 1, squared load contrast 8); field budget in bench units sum(E^2)/18",
+ "arms": [
+  "I, the pair as the registered strict write leaves it", "F, known sign reversal of the member at the lower address",
+  "F, known sign reversal of the member at the higher address", "D, fair unread mixture of I and F (reversal on the lower address)"
+ ],
+ "tables": "rows list the values of their columns in order; a reading per arm is a list in the order of arms, a reading per assignment of the work meter a list in the order site, bond",
+ "A_registered_spheres": [
+  {
+   "level": 1,
+   "owners": 80,
+   "enrolled_bonds": 105,
+   "births": [[1, 3], [10, 11], [25, 66]],
+   "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+   "primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+   "standard": {
+    "columns": [
+     "vacancy_double", "service_rank", "weight_half_units", "net_gap_units", "no_stroke_net_gap_units",
+     "declared_generator_released_by_the_standard_exchange_units"
+    ],
+    "rows": [
+     [[3, 1], 36, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "787/20"],
+     [[11, 10], 32, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "233/5"],
+     [[66, 25], 8, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "949/20"]
+    ]
+   },
+   "cases": {
+    "columns": [
+     "pair", "member", "neighbour", "neighbour_settled_load", "neighbour_in_a_pair", "bonds_read", "pair_seam_odd_before", "pair_seam_odd_after",
+     "registered_weight_change_half_units", "field_budget_mean_change_bench_units", "declared_generator_change_on_touching_bonds",
+     "declared_generator_change_I_minus_F", "every_sharp_record_law_equal_in_all_arms", "load_word_sharp_and_equal_in_all_arms", "inverse_restores"
+    ],
+    "rows": [
+     [[1, 3], 1, 18, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[1, 3], 1, 25, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[1, 3], 3, 0, 0, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["-87/10", "-77/10", "-77/10", "-41/5"], "-1", true, true, true],
+     [[10, 11], 10, 13, 0, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["319/10", "329/10", "329/10", "162/5"], "-1", true, true, true],
+     [[10, 11], 10, 36, 2, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["153/10", "163/10", "163/10", "79/5"], "-1", true, true, true],
+     [[10, 11], 11, 8, 0, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["15/2", "17/2", "17/2", "8"], "-1", true, true, true],
+     [[10, 11], 11, 9, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[25, 66], 25, 1, 1, true, 7, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[25, 66], 25, 27, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[25, 66], 66, 28, 0, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[25, 66], 66, 67, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true]
+    ]
+   },
+   "tally": {
+    "cases": 11,
+    "sharp_law_equal_in_all_arms": 11,
+    "load_word_sharp_and_equal_in_all_arms": 11,
+    "inverse_restores_wave_and_weight": 11,
+    "pair_seam_odd_before_I_F": [["1", "0"]],
+    "pair_seam_odd_after": [["1/2", "1/2"], ["1/4", "1/4"], ["2/5", "2/5"]],
+    "declared_generator_change_I_minus_F": ["-1"],
+    "weight_site_half_units": [0],
+    "weight_bond_half_units": [-1, 0],
+    "field_budget_mean_change": ["1/4", "23/60"],
+    "declared_generator_change_arm_I_least_and_greatest": ["-87/10", "319/10"]
+   },
+   "weight": "the weight change of a case is computed once, from the settled loads; its equality in the arms follows from their equal sharp load words and is no reading per arm",
+   "controller_work_booked": "under the site and the bond assignment, with the weight as their ledger: 0 in every case; under the declared bond generator, which no store of this census books: its change on the touching bonds, listed per arm"
+  },
+  {
+   "level": 2,
+   "owners": 320,
+   "enrolled_bonds": 411,
+   "births": [
+    [1, 66], [8, 20], [10, 11], [17, 28], [36, 148], [84, 87], [100, 103], [101, 266], [122, 125], [166, 167], [177, 188], [193, 204], [218, 289],
+    [234, 235], [250, 253], [257, 259], [264, 267], [276, 279], [277, 285], [310, 311]
+   ],
+   "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+   "primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+   "standard": {
+    "columns": [
+     "vacancy_double", "service_rank", "weight_half_units", "net_gap_units", "no_stroke_net_gap_units",
+     "declared_generator_released_by_the_standard_exchange_units"
+    ],
+    "rows": [
+     [[66, 1], 12, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "316/5"],
+     [[8, 20], 30, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "561/10"],
+     [[11, 10], 31, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "1599/20"],
+     [[28, 17], 2, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "473/10"],
+     [[148, 36], 8, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "639/10"],
+     [[87, 84], 33, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "1267/20"],
+     [[103, 100], 31, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "321/5"],
+     [[266, 101], 17, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "321/5"],
+     [[125, 122], 16, [[2, 4], [2, 5]], [1.0, 1.5], [0.0, 0.0], "1599/20"],
+     [[167, 166], 1, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "316/5"],
+     [[177, 188], 30, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "639/10"],
+     [[204, 193], 7, [[2, 4], [2, 4]], [1.0, 1.0], [0.0, 0.0], "399/5"],
+     [[289, 218], 42, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "279/5"],
+     [[235, 234], 30, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "477/10"],
+     [[250, 253], 35, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "307/10"],
+     [[259, 257], 19, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "196/5"],
+     [[267, 264], 46, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "561/10"],
+     [[279, 276], 18, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "279/5"],
+     [[277, 285], 19, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "787/20"],
+     [[310, 311], 6, [[2, 4], [2, 3]], [1.0, 0.5], [0.0, 0.0], "279/5"]
+    ]
+   },
+   "cases": {
+    "columns": [
+     "pair", "member", "neighbour", "neighbour_settled_load", "neighbour_in_a_pair", "bonds_read", "pair_seam_odd_before", "pair_seam_odd_after",
+     "registered_weight_change_half_units", "field_budget_mean_change_bench_units", "declared_generator_change_on_touching_bonds",
+     "declared_generator_change_I_minus_F", "every_sharp_record_law_equal_in_all_arms", "load_word_sharp_and_equal_in_all_arms", "inverse_restores"
+    ],
+    "rows": [
+     [[1, 66], 1, 3, 0, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["40", "41", "41", "81/2"], "-1", true, true, true],
+     [[1, 66], 1, 12, 2, false, 5, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["63/2", "65/2", "65/2", "32"], "-1", true, true, true],
+     [[1, 66], 66, 67, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[1, 66], 66, 78, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[8, 20], 8, 11, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[8, 20], 20, 23, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[8, 20], 20, 84, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[10, 11], 10, 13, 0, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[10, 11], 10, 97, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[10, 11], 11, 8, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[10, 11], 11, 9, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[17, 28], 17, 2, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[17, 28], 17, 19, 2, false, 5, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["78/5", "83/5", "83/5", "161/10"], "-1", true, true, true],
+     [[17, 28], 28, 22, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[17, 28], 28, 31, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[36, 148], 36, 24, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[36, 148], 36, 39, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[36, 148], 148, 151, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[36, 148], 148, 312, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[84, 87], 84, 20, 1, true, 7, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[84, 87], 84, 248, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[84, 87], 87, 85, 0, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["303/20", "323/20", "323/20", "313/20"], "-1", true, true, true],
+     [[84, 87], 87, 86, 2, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["319/10", "329/10", "329/10", "162/5"], "-1", true, true, true],
+     [[100, 103], 100, 4, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[100, 103], 100, 264, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[100, 103], 103, 101, 1, true, 7, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[100, 103], 103, 102, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[101, 266], 101, 103, 1, true, 7, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[101, 266], 101, 109, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[101, 266], 266, 267, 1, true, 7, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[101, 266], 266, 269, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[122, 125], 122, 123, 0, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["153/20", "173/20", "173/20", "163/20"], "-1", true, true, true],
+     [[122, 125], 122, 277, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[122, 125], 125, 117, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[122, 125], 125, 127, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[166, 167], 166, 172, 2, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["40", "41", "41", "81/2"], "-1", true, true, true],
+     [[166, 167], 166, 233, 0, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, -1], "1/4", ["40", "41", "41", "81/2"], "-1", true, true, true],
+     [[166, 167], 167, 164, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[166, 167], 167, 165, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[177, 188], 177, 162, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[177, 188], 177, 179, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[177, 188], 188, 182, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[177, 188], 188, 191, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[193, 204], 193, 178, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[193, 204], 193, 195, 0, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[193, 204], 204, 198, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[193, 204], 204, 207, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[218, 289], 218, 219, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[218, 289], 218, 221, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[218, 289], 289, 300, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[234, 235], 234, 305, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[234, 235], 235, 232, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[250, 253], 250, 85, 0, false, 7, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["-3/4", "1/4", "1/4", "-1/4"], "-1", true, true, true],
+     [[250, 253], 250, 251, 1, false, 7, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[250, 253], 253, 245, 2, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["15/2", "17/2", "17/2", "8"], "-1", true, true, true],
+     [[250, 253], 253, 255, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[257, 259], 257, 186, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[257, 259], 257, 268, 2, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["16", "17", "17", "33/2"], "-1", true, true, true],
+     [[257, 259], 259, 258, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[264, 267], 264, 100, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[264, 267], 267, 265, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-9/20", "11/20", "11/20", "1/20"], "-1", true, true, true],
+     [[264, 267], 267, 266, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[276, 279], 276, 120, 1, false, 5, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[276, 279], 276, 196, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[276, 279], 279, 278, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[277, 285], 277, 122, 1, true, 6, ["1", "0", "0", "1/2"], ["1/4", "1/4", "1/4", "1/4"], [0, 0], "1/4", ["-3/2", "-1/2", "-1/2", "-1"], "-1", true, true, true],
+     [[277, 285], 285, 282, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[277, 285], 285, 287, 2, false, 6, ["1", "0", "0", "1/2"], ["1/2", "1/2", "1/2", "1/2"], [0, 0], "1/4", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[310, 311], 310, 229, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[310, 311], 310, 316, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true],
+     [[310, 311], 311, 309, 1, false, 6, ["1", "0", "0", "1/2"], ["2/5", "2/5", "2/5", "2/5"], [0, 0], "23/60", ["-3/5", "2/5", "2/5", "-1/10"], "-1", true, true, true]
+    ]
+   },
+   "tally": {
+    "cases": 71,
+    "sharp_law_equal_in_all_arms": 71,
+    "load_word_sharp_and_equal_in_all_arms": 71,
+    "inverse_restores_wave_and_weight": 71,
+    "pair_seam_odd_before_I_F": [["1", "0"]],
+    "pair_seam_odd_after": [["1/2", "1/2"], ["1/4", "1/4"], ["2/5", "2/5"]],
+    "declared_generator_change_I_minus_F": ["-1"],
+    "weight_site_half_units": [0],
+    "weight_bond_half_units": [-1, 0],
+    "field_budget_mean_change": ["1/4", "23/60"],
+    "declared_generator_change_arm_I_least_and_greatest": ["-3/2", "40"]
+   },
+   "weight": "the weight change of a case is computed once, from the settled loads; its equality in the arms follows from their equal sharp load words and is no reading per arm",
+   "controller_work_booked": "under the site and the bond assignment, with the weight as their ledger: 0 in every case; under the declared bond generator, which no store of this census books: its change on the touching bonds, listed per arm"
+  }
+ ],
+ "B_declared_chart_sequences": {
+  "chart": {"owners": [0, 1, 2], "seams": [[0, 1], [0, 2], [1, 2]], "faces": [[0, 1, 2]], "step": "1/3"},
+  "operations": ["exchange (0, 1)", "exchange (0, 2)", "exchange (1, 2)", "repair (0, 1)", "repair (0, 2)", "repair (1, 2)", "step False", "step True"],
+  "longest_sequence": 4,
+  "third_stocks": [0, 1, 2, 3, 4, 5, 6],
+  "orientations": 2,
+  "census": {
+   "sequences": 65520,
+   "nodes_with_equal_sharp_law_in_all_arms": 65520,
+   "nodes_with_equal_registered_weight": 65520,
+   "nodes_with_conserved_face_storage_law_under_steps": 16380,
+   "step_nodes": 16380,
+   "pair_seam_odd_I_and_F": {"1, 0": 10416, "1/2, 1/2": 44704, "1/4, 1/4": 10400},
+   "declared_generator_I_minus_F": {"1": 13412, "0": 52108},
+   "registered_weight_site_half_units": [0],
+   "registered_weight_bond_half_units": [0],
+   "nodes_where_the_pair_seam_reads_the_arm": 10416,
+   "seam_whose_joint_reading_tells_the_arms_apart": {"0-1": 10416, "no seam": 52108, "0-2": 1498, "1-2": 1498}
+  },
+  "single_operations": {
+   "third stock 0, double at owner 0": {
+    "before": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "18", "F, reversal on 0": "17", "F, reversal on 1": "17", "D, on 0": "35/2"}
+    },
+    "exchange (0, 1)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "18", "F, reversal on 0": "17", "F, reversal on 1": "17", "D, on 0": "35/2"}
+    },
+    "exchange (0, 2)": {
+     "pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"1/2": "1"},
+     "face_storage_law": {"9/2": "1"},
+     "declared_generator_three_bonds": {"I": "35/2", "F, reversal on 0": "35/2", "F, reversal on 1": "35/2", "D, on 0": "35/2"}
+    },
+    "exchange (1, 2)": {
+     "pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1": "1/2"},
+     "face_storage_law": {"0": "1/2", "9": "1/2"},
+     "declared_generator_three_bonds": {"I": "35/2", "F, reversal on 0": "35/2", "F, reversal on 1": "35/2", "D, on 0": "35/2"}
+    },
+    "repair (0, 1)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "18", "F, reversal on 0": "17", "F, reversal on 1": "17", "D, on 0": "35/2"}
+    },
+    "repair (0, 2)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "18", "F, reversal on 0": "17", "F, reversal on 1": "17", "D, on 0": "35/2"}
+    },
+    "repair (1, 2)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "18", "F, reversal on 0": "17", "F, reversal on 1": "17", "D, on 0": "35/2"}
+    },
+    "step False": {
+     "pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "11/27": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "35/2", "F, reversal on 0": "35/2", "F, reversal on 1": "35/2", "D, on 0": "35/2"}
+    },
+    "step True": {
+     "pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "35/2", "F, reversal on 0": "35/2", "F, reversal on 1": "35/2", "D, on 0": "35/2"}
+    }
+   },
+   "third stock 4, double at owner 0": {
+    "before": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "3/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1"}
+    },
+    "exchange (0, 1)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "3/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1"}
+    },
+    "exchange (0, 2)": {
+     "pair_seam_odd": {"I": "1/4", "F, reversal on 0": "1/4", "F, reversal on 1": "1/4", "D, on 0": "1/4"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"1/2": "1"},
+     "face_storage_law": {"9/2": "1"},
+     "declared_generator_three_bonds": {"I": "1", "F, reversal on 0": "1", "F, reversal on 1": "1", "D, on 0": "1"}
+    },
+    "exchange (1, 2)": {
+     "pair_seam_odd": {"I": "1/4", "F, reversal on 0": "1/4", "F, reversal on 1": "1/4", "D, on 0": "1/4"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1": "1/2"},
+     "face_storage_law": {"0": "1/2", "9": "1/2"},
+     "declared_generator_three_bonds": {"I": "1", "F, reversal on 0": "1", "F, reversal on 1": "1", "D, on 0": "1"}
+    },
+    "repair (0, 1)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "3/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1"}
+    },
+    "repair (0, 2)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "3/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1"}
+    },
+    "repair (1, 2)": {
+     "pair_seam_odd": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "3/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1"}
+    },
+    "step False": {
+     "pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "11/27": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "1", "F, reversal on 0": "1", "F, reversal on 1": "1", "D, on 0": "1"}
+    },
+    "step True": {
+     "pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+     "registered_weight_change_half_units": {"site": 0, "bond": 0},
+     "field_budget_law": {"0": "1/2", "1/2": "1/2"},
+     "face_storage_law": {"0": "1/2", "9/2": "1/2"},
+     "declared_generator_three_bonds": {"I": "1", "F, reversal on 0": "1", "F, reversal on 1": "1", "D, on 0": "1"}
+    }
+   }
+  }
+ },
+ "C_port_pulses": {
+  "pulses": 24,
+  "members": 2,
+  "orientations": 2,
+  "route": "exchange over the forming seam, pulse at the receiver, exchange back",
+  "cases": 96,
+  "cases_with_every_sharp_record_law_equal_in_both_arms": 96,
+  "pair_seam_odd_before_I_F": ["1", "0"],
+  "pair_seam_odd_after_formed": ["(2 + sqrt 3)/4"],
+  "pair_seam_odd_after_formed_float": 0.9330127018922193,
+  "pair_seam_odd_after_reversed_counts": {"(2 - sqrt 3)(5 - sqrt 5)/40": 32, "0": 32, "(2 - sqrt 3)(5 + sqrt 5)/40": 32},
+  "pair_seam_odd_after_reversed_floats": {"0": 0.0, "(2 - sqrt 3)(5 - sqrt 5)/40": 0.018514833834086277, "(2 - sqrt 3)(5 + sqrt 5)/40": 0.0484724642736944},
+  "store_coupled_by_the_pulse": "none in the registered kernel; the hand's booked exposure is the same in both arms",
+  "closed_form": "formed |tr U|^2/4, reversed |tr(sigma_z U)|^2/4 on the weak block U of the pulse"
+ },
+ "D_strict_write_adjoint": {
+  "gap_spent_link_unread_registered_transducer": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+  "gap_spent_link_coherent_lift": {"I": "1", "F, reversal on 0": "0", "F, reversal on 1": "0", "D, on 0": "1/2"},
+  "lift_with_flux_label_dropped_equals_registered_matrix": true,
+  "gap_spent_orthogonal_collar_control": "0",
+  "balance_of_the_transposition": [
+   {
+    "assignment": "work meter, site assignment sum (q - 1)^2",
+    "unit": "half-units of the gap",
+    "mean_on_blank_vacancy_double": "2",
+    "mean_on_formed_I": "0",
+    "mean_on_reversed_F": "0",
+    "variance_on_blank_and_on_formed": ["0", "0"],
+    "gap_at_which_the_operator_identity_holds": "[{g: 2}]",
+    "gap_at_which_the_means_balance": ["2"]
+   },
+   {
+    "assignment": "declared bond generator (I - S)/2 + 8 (n_a - n_b)^2",
+    "unit": "exchange units",
+    "mean_on_blank_vacancy_double": "65/2",
+    "mean_on_formed_I": "1",
+    "mean_on_reversed_F": "0",
+    "variance_on_blank_and_on_formed": ["1/4", "0"],
+    "gap_at_which_the_operator_identity_holds": "[]",
+    "gap_at_which_the_means_balance": ["63/2"]
+   },
+   {
+    "assignment": "written form of the declared bond generator, (I - R')/2 + 8 D^2 on a written collar (model/experiments/joined_seam/README.md L23-27)",
+    "unit": "exchange units",
+    "mean_on_blank_vacancy_double": "65/2",
+    "mean_on_formed_I": "65/2",
+    "mean_on_reversed_F": "65/2",
+    "variance_on_blank_and_on_formed": ["1/4", "1/4"],
+    "gap_at_which_the_operator_identity_holds": "[]",
+    "gap_at_which_the_means_balance": ["0"]
+   }
+  ],
+  "balance_of_the_planted_transposition": [
+   {"assignment": "work meter, site assignment", "rung_spacing_at_which_the_operator_identity_holds": "[{g: 0}]"},
+   {"assignment": "declared bond generator", "rung_spacing_at_which_the_operator_identity_holds": "[{g: 1}]"},
+   {"assignment": "written form of the declared bond generator", "rung_spacing_at_which_the_operator_identity_holds": "[]"}
+  ],
+  "blank_vacancy_double_exchange_parity_components": {"odd_probability": "1/2", "declared_generator_eigenvalues_on_the_vacancy_double_sector": ["32", "33"]},
+  "registered_weight_on_load_records": {
+   "vacancy_double_to_two_singles_weight_half_units": [0, 2],
+   "two_singles_to_vacancy_double_weight_half_units": [2, 0],
+   "note": "work_probe.step reads loads only: the reverse stroke takes any two singles, formed or reversed"
+  }
+ },
+ "E_F_planted_and_changed_law": {
+  "double at owner 0": {
+   "planted_two_rung_store": {
+    "I": {
+     "store_on_rung_0_gains_exchange_units": "1",
+     "store_on_rung_1_gains_exchange_units": "0",
+     "pair_seam_odd_before": "1",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "1"
+    },
+    "F, reversal on 0": {
+     "store_on_rung_0_gains_exchange_units": "0",
+     "store_on_rung_1_gains_exchange_units": "-1",
+     "pair_seam_odd_before": "0",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "0"
+    },
+    "F, reversal on 1": {
+     "store_on_rung_0_gains_exchange_units": "0",
+     "store_on_rung_1_gains_exchange_units": "-1",
+     "pair_seam_odd_before": "0",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "0"
+    },
+    "D, on 0": {
+     "store_on_rung_0_gains_exchange_units": "1/2",
+     "store_on_rung_1_gains_exchange_units": "-1/2",
+     "pair_seam_odd_before": "1/2",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "1/2"
+    }
+   },
+   "planted_two_rung_store_read_by": "projection onto the formed and the reversed pair; independent_check.py reads the rung as a sharp record",
+   "changed_law_exchange_without_flux_transport_pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+   "known_sign_reversal_as_a_process": {
+    "pair_seam_odd": {"I to F": ["1", "0"], "F to I": ["0", "1"]},
+    "every_sharp_record_law_unchanged": true,
+    "store_of_the_census_coupled": "none",
+    "booked_controller_work_exchange_units": {"site and bond assignment": ["0", "0"], "declared bond generator": ["-1", "1"], "written form of the declared bond generator": ["0", "0"]}
+   }
+  },
+  "double at owner 1": {
+   "planted_two_rung_store": {
+    "I": {
+     "store_on_rung_0_gains_exchange_units": "1",
+     "store_on_rung_1_gains_exchange_units": "0",
+     "pair_seam_odd_before": "1",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "1"
+    },
+    "F, reversal on 0": {
+     "store_on_rung_0_gains_exchange_units": "0",
+     "store_on_rung_1_gains_exchange_units": "-1",
+     "pair_seam_odd_before": "0",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "0"
+    },
+    "F, reversal on 1": {
+     "store_on_rung_0_gains_exchange_units": "0",
+     "store_on_rung_1_gains_exchange_units": "-1",
+     "pair_seam_odd_before": "0",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "0"
+    },
+    "D, on 0": {
+     "store_on_rung_0_gains_exchange_units": "1/2",
+     "store_on_rung_1_gains_exchange_units": "-1/2",
+     "pair_seam_odd_before": "1/2",
+     "pair_seam_odd_after_from_rung_0": "0",
+     "pair_seam_odd_after_from_rung_1": "1",
+     "controller_work_if_the_site_assignment_is_the_energy": "1/2"
+    }
+   },
+   "planted_two_rung_store_read_by": "projection onto the formed and the reversed pair; independent_check.py reads the rung as a sharp record",
+   "changed_law_exchange_without_flux_transport_pair_seam_odd": {"I": "1/2", "F, reversal on 0": "1/2", "F, reversal on 1": "1/2", "D, on 0": "1/2"},
+   "known_sign_reversal_as_a_process": {
+    "pair_seam_odd": {"I to F": ["1", "0"], "F to I": ["0", "1"]},
+    "every_sharp_record_law_unchanged": true,
+    "store_of_the_census_coupled": "none",
+    "booked_controller_work_exchange_units": {"site and bond assignment": ["0", "0"], "declared bond generator": ["-1", "1"], "written form of the declared bond generator": ["0", "0"]}
+   }
+  }
+ },
+ "G_face_step_on_level1_births": {
+  "chart": "declaration of the premise record seam_field_on_matter: every closed route of five or six enrolled gateways of Level 1 is a face",
+  "faces_in_the_chart": 18,
+  "births": [
+   {
+    "pair": [1, 3],
+    "declared_faces_through_the_seam": [],
+    "pair_seam_odd_before": {"I": "1", "F, reversal on 1": "0", "F, reversal on 3": "0", "D, on 1": "1/2"},
+    "pair_seam_odd_after_one_step": {"I": "1", "F, reversal on 1": "0", "F, reversal on 3": "0", "D, on 1": "1/2"},
+    "face_storage_law_before_and_after_in_every_arm": {"0": "1/2", "9/2": "1/2"},
+    "inverse_step_restores": true
+   },
+   {
+    "pair": [10, 11],
+    "declared_faces_through_the_seam": [[9, 11, 10, 36, 39, 37]],
+    "pair_seam_odd_before": {"I": "1", "F, reversal on 10": "0", "F, reversal on 11": "0", "D, on 10": "1/2"},
+    "pair_seam_odd_after_one_step": {"I": "1/2", "F, reversal on 10": "1/2", "F, reversal on 11": "1/2", "D, on 10": "1/2"},
+    "face_storage_law_before_and_after_in_every_arm": {"0": "1/2", "9/2": "1/2"},
+    "inverse_step_restores": true
+   },
+   {
+    "pair": [25, 66],
+    "declared_faces_through_the_seam": [[1, 18, 28, 66, 25]],
+    "pair_seam_odd_before": {"I": "1", "F, reversal on 25": "0", "F, reversal on 66": "0", "D, on 25": "1/2"},
+    "pair_seam_odd_after_one_step": {"I": "1/2", "F, reversal on 25": "1/2", "F, reversal on 66": "1/2", "D, on 25": "1/2"},
+    "face_storage_law_before_and_after_in_every_arm": {"0": "1/2", "9/2": "1/2"},
+    "inverse_step_restores": true
+   }
+  ]
+ },
+ "registered_kernels": {
+  "words_searched_in_any_case": ["weight", "work", "energy", "battery", "calorimeter"],
+  "lines": {
+   "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp": 325,
+   "model/candidate_laws/reciprocal_seam/coupled/electric_run.cpp": 174,
+   "model/candidate_laws/reciprocal_seam/electric.py": 193,
+   "model/candidate_laws/reciprocal_seam/engine.py": 227
+  },
+  "lines_in_all": 919,
+  "lines_naming_one_of_the_words": {
+   "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp": 0,
+   "model/candidate_laws/reciprocal_seam/coupled/electric_run.cpp": 0,
+   "model/candidate_laws/reciprocal_seam/electric.py": 0,
+   "model/candidate_laws/reciprocal_seam/engine.py": 0
+  }
+ },
+ "summary": {
+  "census_citations_checked": 40,
+  "births": 23,
+  "outside_exchanges": 82,
+  "standard_site_gain_gaps": [1.0],
+  "standard_bond_gain_gaps_counts": {"0.5": 15, "1.0": 7, "1.5": 1},
+  "standard_on_declared_generator_least_and_greatest_exchange_units": ["307/10", "1599/20"],
+  "standard_on_declared_generator_isolated_seam_exchange_units": "63/2",
+  "outside_exchanges_with_every_sharp_record_law_equal_in_all_arms": 82,
+  "outside_exchanges_with_a_sharp_load_word_equal_in_all_arms": 82,
+  "outside_exchanges_whose_inverse_restores_word_and_weight": 82,
+  "outside_exchanges_with_one_pair_seam_odd_after_in_all_arms": 82,
+  "outside_exchanges_by_pair_seam_odd_after": {"1/2": 19, "2/5": 49, "1/4": 14},
+  "outside_exchanges_by_neighbour_and_pair_seam_odd_after": {"double: 1/2": 8, "member of another pair: 1/4": 14, "unformed single: 2/5": 49, "vacancy: 1/2": 11},
+  "outside_exchanges_by_field_budget_mean_change": {"1/4": 33, "23/60": 49},
+  "registered_weight_site_change_counts": {"0": 82},
+  "registered_weight_bond_change_counts": {"0": 74, "-1": 8},
+  "declared_generator_change_I_minus_F_counts": {"-1": 82},
+  "sequences_after_which_a_seam_other_than_the_pair_seam_tells_the_arms_apart": 2996,
+  "one_exchange_unit_as_a_share_of_the_isolated_standard": "2/63"
+ }
+}

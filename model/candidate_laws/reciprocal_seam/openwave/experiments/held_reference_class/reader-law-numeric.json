@@ -1,0 +1,153 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "note": "one-owner calculation on the registered instrument; no sphere and no seed enters",
+ "partition_scan": {
+  "partitions": 52,
+  "partitions_equal_to_the_production_law": ["01234"],
+  "smallest_number_of_differing_settings_among_the_others_all_charts_and_trials": 333764,
+  "smallest_number_of_differing_settings_among_the_others_charts_30_31_single_port": 672
+ },
+ "inputs_sha256": {
+  "tables.bin (decompressed)": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "coupled/tables.bin.gz": "c6465f29f865df4822f97f098555eebeced3046cfc3e05d7051e42f752a005d8",
+  "coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "coupled/make_tables.py (recipe copied)": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00"
+ },
+ "rebuilt_pre_trace_law_largest_difference_from_registered_table": 1.1102230246251565e-16,
+ "brute_force_state_vector_against_vectorised_400_random_settings": {
+  "C": 6.106226635438361e-16,
+  "Ua": 6.661338147750939e-16,
+  "Ub": 6.661338147750939e-16,
+  "Uc": 6.661338147750939e-16
+ },
+ "seam_sectors": {
+  "C": 7,
+  "Ua": 9,
+  "Ub": 3,
+  "Uc": 9
+ },
+ "all_120_charts_157_trials": {
+  "C": {
+   "settings": 904320,
+   "settings_differing_by_more_than_1e-9": 0,
+   "largest_difference": 2.220446049250313e-16,
+   "mean_difference_over_differing_settings": 0.0,
+   "largest_at": {
+    "chart": 4,
+    "trial_within_157": 134,
+    "blade": "22-33",
+    "arm": "corrected"
+   }
+  },
+  "Ua": {
+   "settings": 904320,
+   "settings_differing_by_more_than_1e-9": 333892,
+   "largest_difference": 0.19921941040157387,
+   "mean_difference_over_differing_settings": 0.024167424802381432,
+   "largest_at": {
+    "chart": 0,
+    "trial_within_157": 89,
+    "blade": "22-33",
+    "arm": "raw"
+   }
+  },
+  "Ub": {
+   "settings": 904320,
+   "settings_differing_by_more_than_1e-9": 405716,
+   "largest_difference": 0.19921941040157387,
+   "mean_difference_over_differing_settings": 0.02281260597044825,
+   "largest_at": {
+    "chart": 0,
+    "trial_within_157": 89,
+    "blade": "22-33",
+    "arm": "raw"
+   }
+  },
+  "Uc": {
+   "settings": 904320,
+   "settings_differing_by_more_than_1e-9": 333892,
+   "largest_difference": 0.19921941040157387,
+   "mean_difference_over_differing_settings": 0.024167424802381432,
+   "largest_at": {
+    "chart": 0,
+    "trial_within_157": 89,
+    "blade": "22-33",
+    "arm": "raw"
+   }
+  }
+ },
+ "all_120_charts_signed_single_port_trials": {
+  "C": {
+   "settings": 138240,
+   "settings_differing_by_more_than_1e-9": 0,
+   "largest_difference": 1.1102230246251565e-16,
+   "mean_difference_over_differing_settings": 0.0,
+   "largest_at": {
+    "chart": 0,
+    "trial_within_24": 1,
+    "blade": "12_re",
+    "arm": "raw"
+   }
+  },
+  "Ua": {
+   "settings": 138240,
+   "settings_differing_by_more_than_1e-9": 43680,
+   "largest_difference": 0.17113682815224207,
+   "mean_difference_over_differing_settings": 0.02442145131482672,
+   "largest_at": {
+    "chart": 18,
+    "trial_within_24": 10,
+    "blade": "33-44",
+    "arm": "raw"
+   }
+  },
+  "Ub": {
+   "settings": 138240,
+   "settings_differing_by_more_than_1e-9": 55200,
+   "largest_difference": 0.17113682815224207,
+   "mean_difference_over_differing_settings": 0.022436488416493785,
+   "largest_at": {
+    "chart": 18,
+    "trial_within_24": 10,
+    "blade": "33-44",
+    "arm": "raw"
+   }
+  },
+  "Uc": {
+   "settings": 138240,
+   "settings_differing_by_more_than_1e-9": 43680,
+   "largest_difference": 0.17113682815224207,
+   "mean_difference_over_differing_settings": 0.02442145131482672,
+   "largest_at": {
+    "chart": 18,
+    "trial_within_24": 10,
+    "blade": "33-44",
+    "arm": "raw"
+   }
+  }
+ },
+ "charts_30_31_signed_single_port_trials_as_first_method": {
+  "C": {
+   "settings": 2304,
+   "settings_differing_by_more_than_1e-9": 0,
+   "largest_difference": 1.1102230246251565e-16
+  },
+  "Ua": {
+   "settings": 2304,
+   "settings_differing_by_more_than_1e-9": 672,
+   "largest_difference": 0.12010697390595437
+  },
+  "Ub": {
+   "settings": 2304,
+   "settings_differing_by_more_than_1e-9": 864,
+   "largest_difference": 0.12010697390595437
+  },
+  "Uc": {
+   "settings": 2304,
+   "settings_differing_by_more_than_1e-9": 672,
+   "largest_difference": 0.12010697390595437
+  }
+ },
+ "Uc_equals_Ua_largest_difference": 0.0
+}

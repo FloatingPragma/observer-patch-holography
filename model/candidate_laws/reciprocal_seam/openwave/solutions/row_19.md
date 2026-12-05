@@ -69,6 +69,11 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
    L38-42](../row_26/guard_reconstruction/JOINT_EXTERIOR.md)), and on one formed pair the registered work meter reads
    no difference ([exact test of this premise](../premises/area_and_stress/README.md)). A declared bond generator
    assigns the formed pair half an exchange unit more than its randomized copy, and no observer weighs that half unit.
+   In [experiment E](../experiments/joint_record_payment/README.md) the records do not tell the work meter's
+   assignment from that of the declared generator. Under booked exchanges, quiet repairs, face steps and single port
+   pulses the stores of its census that are functions of the sharp records read a formed and a reversed pair equal, by
+   their definitions. The two stores that follow the joint record are a declared lift and a commissioned ledger, and
+   their construction supplies their reading.
 3. **proved**, on **open** premises. Ordinary gravity: [spacetime paper `thm:record-stationarity`,
    L229-245](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229),
    [spacetime paper `thm:record-area-response`,
@@ -128,16 +133,17 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
 
 Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
 what [the exact test of this premise](../premises/area_and_stress/README.md) found on every strict birth of the
-complete Level 1 and Level 2 spheres.
+complete Level 1 and Level 2 spheres, and for the stress premise what [experiment
+E](../experiments/joint_record_payment/README.md) found on the same births.
 
 | Premise | Register | On the tested law | The exact test |
 | --- | --- | --- | --- |
 | A record that single observers do not read | No id | 0.130812 nats at fixed arrival records. Two-collar modular contrast `-log(3)/4` at the 3/4 reference and 0 at the product reference ([two-collar source](../row_19/TWO_COLLAR_SOURCE.md)) | For every strict birth, 27 of the 31 subsets of the pair's five registers read the same in all arms. The four that hold both stocks and the link differ. The randomized arm is the preparation that an unread sharp reading of the seam's flux leaves |
-| That record is a stress that observers weigh: sign, pressures, ordinary units | PR-100, Open | Resting meters read zero or negative for agreement between two births. The driven work of 1/32 gap is predicted by product inputs. The calibrations on record admit every sign ([resting stress](../row_19/resting_stress/README.md)) | Not yet shown, and the standing of the row does not change. The registered work meter reads the same in the three arms. A declared bond generator reads 1, 1/2 and 0 on the pair's seam (formed, randomized, reversed), and the regional entropy reads 0, 1 and 0 bits, so that generator and the entropy move in opposite directions and G2 is not satisfied with it as the stress. On both assignments the unread randomization of a formed pair is no positive energy term. No observer weighs the difference: no work, clock, range or bearing record enters, and the work exchanged with the randomizing controller is not booked |
+| That record is a stress that observers weigh: sign, pressures, ordinary units | PR-100, Open | Resting meters read zero or negative for agreement between two births. The driven work of 1/32 gap is predicted by product inputs. The calibrations on record admit every sign ([resting stress](../row_19/resting_stress/README.md)) | Not yet shown, and the standing of the row does not change. The registered work meter reads the same in the three arms. A declared bond generator reads 1, 1/2 and 0 on the pair's seam (formed, randomized, reversed), and the regional entropy reads 0, 1 and 0 bits, so that generator and the entropy move in opposite directions and G2 is not satisfied with it as the stress. On both assignments the unread randomization of a formed pair is no positive energy term. No observer weighs the difference: no work, clock, range or bearing record enters, and the work exchanged with the randomizing controller is not booked. [Experiment E](../experiments/joint_record_payment/README.md): the records do not tell the declared bond generator from the work meter's assignment as the weighed energy. Under booked exchanges, quiet repairs, face steps and single port pulses every store of its census that is a function of the sharp records reads the formed and the reversed pair equal, and that equality follows from the definitions of the stores. A commissioned exchange-strength ledger takes 1/4 unit from the formed pair and none from the reversed pair when the supplied gain of the pair's seam falls from 1 to 3/4. Its Hamiltonian is the exchange term of the declared generator, so it supplies one of the two assignments and does not decide between them |
 | The reference is fixed before the test | Part of PR-100 | The unforced cohort agrees in 213 of 403 releases (47.85 to 57.81 percent), consistent with the product reference, at which the modular contrast is zero ([gravity chain, L39 and L63](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
 | One coupling for ordinary and overlap stress | PR-134, Open | A hypothesis in Lean | Not addressed |
 | The calibrated electromagnetic channel omits the record ("non-luminous", [dark-sector paper, L161-165](../../../../../cosmology/oph_dark_matter_paper.tex#L161)) | No id | Charge, flux and magnetic readings agree across the four two-collar arms. A calibrated electromagnetic inventory is not yet shown | The arms differ by a phase of the electric link, and no calibrated channel is defined |
-| G1, G4, G5: common geometry, proper area, frames | PR-26, PR-27, PR-28 Partial, PR-16 Open | As [row 26](row_26.md) and [row 27](row_27.md) | As row 26 |
+| G1, G4, G5: common geometry, proper area, frames | PR-26, PR-27, PR-28 Partial, PR-16 Open | As [row 26](row_26.md) and [row 27](row_27.md) | As row 26. The [edge record](../experiments/edge_record/README.md) of one Level 1 cut bears on G4 alone and reads no stress |
 | Collar localization, recovery envelope, fourth-order scaling | PR-135, PR-136, Open | Hypotheses | The recovery remainder of the paper and the material energy stored in a seam have separate definitions ([dark-sector paper, L253-254](../../../../../cosmology/oph_dark_matter_paper.tex#L253)), and the test makes no statement about the first. The modular reading on the randomized preparation is equal in the three arms |
 | Distribution and abundance: deep profile, pressure, early population | PR-137, PR-138, `cosmo-dm-abundance`, Open | No record of the law. Astronomical fits with `a_0` fitted: 0.151 dex on 115 held-out SPARC galaxies, as the empirical relation. Six dwarfs overshot by a median factor 2.27. Six of seven KiDS-bright lensing bins underpredicted ([gravity chain, L17-23](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
 | Literal clause: one freely persistent neutral excitation with a vacuum-referenced rest energy | `ow-19-dark-matter-candidate`, Partial | Neutral preparations on supplied apparatus. An energy offset per unit of load leaves their rest energy unidentified ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) | Untouched by the test |
@@ -145,16 +151,31 @@ complete Level 1 and Level 2 spheres.
 ## The experiment
 
 **E. Does a registered process pay for the joint record?** An exact computation on two owners and one link, the
-smallest deciding record that [the exact test of this premise](../premises/area_and_stress/README.md) names. It
-decides between two energy assignments: the declared bond generator and that of the registered work meter.
+smallest deciding record that [the exact test of this premise](../premises/area_and_stress/README.md) names, between
+two energy assignments: the declared bond generator and that of the registered work meter. It ran, and the records do
+not tell the two assignments apart ([record](../experiments/joint_record_payment/README.md)). The result bears on link
+2 and on no other premise of the chain.
 
-- Preparation and observers: one formed pair, and the same pair after a known sign reversal of one member. One
-  registered process, no added actuator, changes the exchange parity of the pair's seam while a store with a positive
-  scale fixed beforehand takes up the difference: a weight whose gap is fixed on the vacancy and double standard, or
-  the field storage of the face steps. The two endpoint owners and the holder of the store read it in both directions.
+- Preparation and observers: one formed pair, and the same pair after a known sign reversal of one member, on every
+  strict birth of the complete Level 1 and Level 2 spheres and on a declared chart of three owners. The two endpoint
+  owners take the joint reading of the pair's seam, and the holder of each store reads it.
 - Comparison: the declared bond generator predicts a transfer of one exchange unit from the formed pair and none from
   the reversed pair. The work meter's assignment predicts no transfer from either.
-- Control that can fail: the store has to read the known transfer of its standard. The controller's work is booked.
+- Readings: a booked exchange with an outside neighbour, a face step and a port pulse change the joint reading of the
+  pair's seam. Every sharp record, and with it every store of the census that is a function of the sharp records (the
+  weight of the work meter under both assignments, the weight and field budget of the Collider's commissioned meter,
+  the storage that the face step conserves), reads the formed and the reversed pair equal: on 82 of 82 outside
+  exchanges, after 65,520 of 65,520 sequences of one to four operations and after 96 of 96 pulses. That equality
+  follows from the definitions of these stores and is no weighing.
+- Two stores follow the joint record, each by its construction: a declared lift of the strict-write adjoint, and a
+  commissioned exchange-strength ledger, which takes 1/4 unit from the formed pair and none from the reversed pair
+  when the supplied gain of the pair's seam falls from 1 to 3/4. The ledger's Hamiltonian is the exchange term of the
+  declared generator, so it supplies one of the two assignments and does not decide between them.
+- Controls that can fail: each weight reads its standard, and a reader of a planted store returns one unit from the
+  formed pair and none from the reversed pair.
+- The record that would decide is a declaration, of which nothing was run: the exposure of a formed pair's own seam
+  per tick of a member's hand, fixed in the specification and read as a battery line on a formed against a reversed
+  pair. For experiment F it follows that a meter of the final sharp records reads the three preparations equal.
 
 **F. The active stress on one surveyed region** (serves rows 19, 26 and 27). It discharges G2 with G6 for the overlap
 record: an undriven work and momentum-flux reading of the formed and of the randomized pair on one surveyed region,
@@ -225,6 +246,6 @@ luminous inventory omits. Proved as implications, with Lean checks, are the Eins
 a measured overlap stress gravitates at the coupling of ordinary matter, and extra attraction for a positive active
 source. Measured on the model is the record: a correlation that lowers a third observer's joint entropy by 0.130812
 nats at fixed single readings, and a formed pair that only a joint reading tells from a randomized copy. Not yet shown
-are the stress of that record as observers weigh it (the registered work meter reads no difference), its sign and
-pressures, the coupling, its amount and distribution and an early population. This account earns no credit on the
-literal particle test.
+are the stress of that record as observers weigh it, its sign and pressures, the coupling, its amount and distribution
+and an early population. The registered work meter reads no difference, and the records of experiment E do not tell an
+energy of one exchange unit on the formed pair from none. This account earns no credit on the literal particle test.

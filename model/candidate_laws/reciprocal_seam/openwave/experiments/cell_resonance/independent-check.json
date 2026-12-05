@@ -1,0 +1,178 @@
+{
+ "release": {"clock_receipt": "20261201-versioned-v3", "current_reciprocal_seam_release": "20261203-electric-seams-v1 (no run file is read: one cell, exact)"},
+ "seed": "none: every reading is an exact probability",
+ "digits": 50,
+ "inputs_sha256": {"model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd", "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806", "model/candidate_laws/reciprocal_seam/clocks/results.json": "dfe422b19d7584295da5d702a5efe0cbe1c1aadc467ef5222c4751c16f75af33"},
+ "ports_1_and_2_graph_distance": 3,
+ "exact_cell": {
+  "complete_cell": {
+   "open_seams_per_port": [5],
+   "levels_and_port_zero_weights": [["40", "1/12"], ["85/2 - sqrt(5)/2", "1/4"], ["43", "5/12"], ["sqrt(5)/2 + 85/2", "1/4"]],
+   "lines_and_click_amplitudes": [["-1/2 + sqrt(5)/2", 0.6180339887498949, "5/24"], ["5/2 - sqrt(5)/2", 1.381966011250105, "1/24"], ["1/2 + sqrt(5)/2", 1.618033988749895, "5/24"], ["sqrt(5)", 2.23606797749979, "1/8"], ["3", 3.0, "5/72"], ["sqrt(5)/2 + 5/2", 3.618033988749895, "1/24"]]
+  },
+  "ports_1_and_2_disconnected": {
+   "open_seams_per_port": [4],
+   "levels_and_port_zero_weights": [["32", "1/10"], ["34 - sqrt(5)/2", "1/5"], ["34", "1/10"], ["69/2", "2/5"], ["sqrt(5)/2 + 34", "1/5"]],
+   "lines_and_click_amplitudes": [["1/2", 0.5, "2/25"], ["-1/2 + sqrt(5)/2", 0.6180339887498949, "4/25"], ["2 - sqrt(5)/2", 0.8819660112501051, "1/25"], ["sqrt(5)/2", 1.118033988749895, "2/25"], ["1/2 + sqrt(5)/2", 1.618033988749895, "4/25"], ["2", 2.0, "1/50"], ["sqrt(5)", 2.23606797749979, "2/25"], ["5/2", 2.5, "2/25"], ["sqrt(5)/2 + 2", 3.118033988749895, "1/25"]]
+  }
+ },
+ "O": {
+  "complete_cell": {
+   "rank": 13,
+   "singular_value_last_kept": 0.041505578825664205,
+   "singular_value_first_dropped": 5.0148891472013314e-51,
+   "lines": [0.61803398875, 1.38196601125, 1.61803398875, 2.2360679775, 3.0, 3.61803398875],
+   "exponentials_expected": 13,
+   "largest_distance_to_an_exact_line": 2.1005419625907962e-13
+  },
+  "ports_1_and_2_disconnected": {
+   "rank": 19,
+   "singular_value_last_kept": 0.00022747763932730406,
+   "singular_value_first_dropped": 5.251981496261364e-51,
+   "lines": [0.5, 0.61803398875, 0.88196601125, 1.11803398875, 1.61803398875, 2.0, 2.2360679775, 2.5, 3.11803398875],
+   "exponentials_expected": 19,
+   "largest_distance_to_an_exact_line": 2.1005419625907962e-13
+  },
+  "largest_change_of_a_click_probability_when_ports_1_and_2_are_disconnected": 0.37947252814052
+ },
+ "B": {
+  "ratio_fixed_on_the_line_at_3": 0.9999334146883672,
+  "complete_cell": {
+   "grid_lines": [0.62, 1.38, 1.62, 2.24, 3.0, 3.62],
+   "refined_centres": [0.6192244556084581, 1.3821725606783746, 1.6178230552183992, 2.23725181911726, 2.9998002440651015, 3.61923907559809],
+   "largest_grid_deviation_from_ratio_times_line": 0.004080911783324481,
+   "largest_refined_deviation_from_ratio_times_line": 0.0014459947688338914
+  },
+  "ports_1_and_2_disconnected": {
+   "grid_lines": [0.5, 0.62, 0.88, 1.12, 1.62, 2.0, 2.24, 2.5, 3.12],
+   "refined_centres": [0.500169704755732, 0.6194791575996869, 0.8821314704477721, 1.1175803252591527, 1.618132675763202, 1.9956837057859262, 2.2376380369332174, 2.500168456342384, 3.1197021501835014],
+   "largest_grid_deviation_from_ratio_times_line": 0.004080911783324481,
+   "largest_refined_deviation_from_ratio_times_line": 0.00418312359080808
+  },
+  "ratio_fixed_on_each_line_in_turn": [
+   {"anchor_line": 0.618034, "ratio": 1.0019262158396356, "largest_grid_deviation_of_the_other_five": 0.0057786475189067765, "largest_refined_deviation_of_the_other_five": 0.005978403453805292},
+   {"anchor_line": 1.381966, "ratio": 1.0001494605703671, "largest_grid_deviation_of_the_other_five": 0.003597818504913697, "largest_refined_deviation_of_the_other_five": 0.0010980951460983768},
+   {"anchor_line": 1.618034, "ratio": 0.9998696359081686, "largest_grid_deviation_of_the_other_five": 0.004223525471370504, "largest_refined_deviation_of_the_other_five": 0.0016767485633537582},
+   {"anchor_line": 2.236068, "ratio": 1.0005294300662513, "largest_grid_deviation_of_the_other_five": 0.0026976656069983562, "largest_refined_deviation_of_the_other_five": 0.0017880461336523545},
+   {"anchor_line": 3.0, "ratio": 0.9999334146883672, "largest_grid_deviation_of_the_other_five": 0.004080911783324481, "largest_refined_deviation_of_the_other_five": 0.0014459947688338914},
+   {"anchor_line": 3.618034, "ratio": 1.000333077812962, "largest_grid_deviation_of_the_other_five": 0.0031872378686306213, "largest_refined_deviation_of_the_other_five": 0.001198989373784709}
+  ],
+  "battery_three_percent_fast": {"rate_of_the_rung": "1.03 g", "ratio_fixed_on_the_line_at_3": 0.9708091408144351, "largest_refined_deviation_from_ratio_times_line": 0.001403876212676014},
+  "full_width_at_half_height_of_the_line_at_3": 0.03699999999999992
+ },
+ "release_exposures": {
+  "candidate_lines": {
+   "rule": "every line in (0, 6) congruent to +-0.618, +-0.236 or 0 modulo 1",
+   "number": 29,
+   "lines": [0.236068, 0.381966, 0.618034, 0.763932, 1.0, 1.236068, 1.381966, 1.618034, 1.763932, 2.0, 2.236068, 2.381966, 2.618034, 2.763932, 3.0, 3.236068, 3.381966, 3.618034, 3.763932, 4.0, 4.236068, 4.381966, 4.618034, 4.763932, 5.0, 5.236068, 5.381966, 5.618034, 5.763932]
+  },
+  "declared_branch_of_the_registered_clock_fit": [1.2, 1.55],
+  "arms": {
+   "outbound": {
+    "pulses": [13, 14, 23, 24, 25, 26, 35, 37, 38, 47, 49, 50, 59, 60, 61, 62, 71, 72, 73, 74, 83, 84, 85, 86, 95, 96, 97, 98, 107, 108, 109, 110, 119],
+    "pulses_modulo_12": [0, 1, 2, 11],
+    "lists_at_50_digits": {
+     "lines_of_the_generator": {
+      "lines": [0.618034, 1.381966, 1.618034, 2.236068, 3.0, 3.618034],
+      "largest_residual": 6.347816186468965e-50,
+      "amplitudes_constant_first": [0.305556, 0.208333, 0.041667, 0.208333, 0.125, 0.069444, 0.041667],
+      "smallest_amplitude": 0.041667,
+      "largest_residual_on_pulses_0_to_32": 1.202744119541488e-50
+     },
+     "six_lines_b": {
+      "lines": [0.381966, 1.618034, 2.236068, 3.0, 4.381966, 5.618034],
+      "largest_residual": 6.14735883321205e-50,
+      "amplitudes_constant_first": [0.305556, 0.146697, 0.339779, 0.125, 0.069444, -0.006446, 0.01997],
+      "smallest_amplitude": -0.006446,
+      "largest_residual_on_pulses_0_to_32": 0.3163861879252679
+     },
+     "six_lines_c": {
+      "lines": [0.618034, 2.236068, 2.618034, 3.0, 3.381966, 5.381966],
+      "largest_residual": 8.486027954542721e-50,
+      "amplitudes_constant_first": [0.305556, 0.339779, 0.125, 0.146697, 0.069444, 0.01997, -0.006446],
+      "smallest_amplitude": -0.006446,
+      "largest_residual_on_pulses_0_to_32": 0.2904768509519509
+     },
+     "seven_lines": {
+      "lines": [0.618034, 2.236068, 2.381966, 2.618034, 3.0, 4.618034, 5.381966],
+      "largest_residual": 6.28099706871666e-50,
+      "amplitudes_constant_first": [0.305556, 0.33247, 0.125, 0.016053, 0.155965, 0.069444, -0.010702, 0.006214],
+      "smallest_amplitude": -0.010702,
+      "largest_residual_on_pulses_0_to_32": 0.26713234586869994
+     }
+    },
+    "lists_of_at_most_six_candidate_lines": {
+     "tested": 621615,
+     "exact_with_amplitudes_of_either_sign": [[0.381966, 1.618034, 2.236068, 3.0, 4.381966, 5.618034], [0.618034, 1.381966, 1.618034, 2.236068, 3.0, 3.618034], [0.618034, 2.236068, 2.618034, 3.0, 3.381966, 5.381966]],
+     "largest_residual_of_an_exact_list": 3.9968028886505635e-15,
+     "smallest_residual_of_any_other_list": 0.001233594972380958,
+     "exact_with_nonnegative_amplitudes": [[0.618034, 1.381966, 1.618034, 2.236068, 3.0, 3.618034]]
+    },
+    "nonnegative_fits_with_all_candidate_lines": {
+     "lines_outside_the_list_of_the_generator_that_can_carry_amplitude": {"0.381966": 0.129086509, "1.0": 0.259170195, "2.0": 0.088052027, "2.381966": 0.020833333, "2.618034": 0.129086509, "3.381966": 0.01116455, "4.0": 0.029350676, "4.381966": 0.008173018, "4.618034": 0.020833333, "5.0": 0.018607583, "5.381966": 0.008173018, "5.618034": 0.01116455},
+     "largest_such_amplitude": 0.259170195
+    },
+    "one_line_fit_of_the_two_mode_clock_record": {
+     "residual_at_the_gap": 2.220446049250313e-16,
+     "local_minima_on_a_scan_of_step_0p0001": [[1.382, 0.00013403311583679023], [2.3827, 0.10295950334380909], [0.3853, 0.1091630740888283], [4.1494, 0.1515780216490782]]
+    }
+   },
+   "corrected_roundtrip": {
+    "pulses": [13, 14, 23, 36, 37, 38, 47, 61, 62, 71, 85, 86, 95, 108, 109, 110, 119, 132, 133, 134, 143, 156, 157, 158, 167, 180, 181, 182, 191, 204, 205, 206, 215],
+    "pulses_modulo_12": [0, 1, 2, 11],
+    "lists_at_50_digits": {
+     "lines_of_the_generator": {
+      "lines": [0.618034, 1.381966, 1.618034, 2.236068, 3.0, 3.618034],
+      "largest_residual": 1.0156505898350343e-49,
+      "amplitudes_constant_first": [0.305556, 0.208333, 0.041667, 0.208333, 0.125, 0.069444, 0.041667],
+      "smallest_amplitude": 0.041667,
+      "largest_residual_on_pulses_0_to_32": 1.202744119541488e-50
+     },
+     "six_lines_b": {
+      "lines": [0.381966, 1.618034, 2.236068, 3.0, 4.381966, 5.618034],
+      "largest_residual": 1.1626526488901051e-49,
+      "amplitudes_constant_first": [0.305556, 0.146697, 0.339779, 0.125, 0.069444, -0.006446, 0.01997],
+      "smallest_amplitude": -0.006446,
+      "largest_residual_on_pulses_0_to_32": 0.3163861879252679
+     },
+     "six_lines_c": {
+      "lines": [0.618034, 2.236068, 2.618034, 3.0, 3.381966, 5.381966],
+      "largest_residual": 1.282927060844254e-49,
+      "amplitudes_constant_first": [0.305556, 0.339779, 0.125, 0.146697, 0.069444, 0.01997, -0.006446],
+      "smallest_amplitude": -0.006446,
+      "largest_residual_on_pulses_0_to_32": 0.2904768509519509
+     },
+     "seven_lines": {
+      "lines": [0.618034, 2.236068, 2.381966, 2.618034, 3.0, 4.618034, 5.381966],
+      "largest_residual": 1.216107943091949e-49,
+      "amplitudes_constant_first": [0.305556, 0.33247, 0.125, 0.016053, 0.155965, 0.069444, -0.010702, 0.006214],
+      "smallest_amplitude": -0.010702,
+      "largest_residual_on_pulses_0_to_32": 0.26713234586869994
+     }
+    },
+    "lists_of_at_most_six_candidate_lines": {
+     "tested": 621615,
+     "exact_with_amplitudes_of_either_sign": [[0.381966, 1.618034, 2.236068, 3.0, 4.381966, 5.618034], [0.618034, 1.381966, 1.618034, 2.236068, 3.0, 3.618034], [0.618034, 2.236068, 2.618034, 3.0, 3.381966, 5.381966]],
+     "largest_residual_of_an_exact_list": 6.994405055138486e-15,
+     "smallest_residual_of_any_other_list": 0.0012494157694621366,
+     "exact_with_nonnegative_amplitudes": [[0.618034, 1.381966, 1.618034, 2.236068, 3.0, 3.618034]]
+    },
+    "nonnegative_fits_with_all_candidate_lines": {
+     "lines_outside_the_list_of_the_generator_that_can_carry_amplitude": {"0.381966": 0.129086509, "1.0": 0.259170195, "2.0": 0.088052027, "2.381966": 0.020833333, "2.618034": 0.129086509, "3.381966": 0.01116455, "4.0": 0.029350676, "4.381966": 0.008173018, "4.618034": 0.020833333, "5.0": 0.018607583, "5.381966": 0.008173018, "5.618034": 0.01116455},
+     "largest_such_amplitude": 0.259170195
+    },
+    "one_line_fit_of_the_two_mode_clock_record": {
+     "residual_at_the_gap": 1.1102230246251565e-16,
+     "local_minima_on_a_scan_of_step_0p0001": [[1.382, 0.00024524847256926496], [2.3821, 0.10351709429225936], [0.3832, 0.10709420611984387], [0.1175, 0.13748030693589194]]
+    }
+   }
+  },
+  "pulses_0_to_32": {"largest_amplitude_of_a_line_outside_the_list_of_the_generator_in_a_nonnegative_fit": 0.0}
+ },
+ "work_probe_energy_models_on_the_one_load_words": {"site": [11], "bond": [0]},
+ "disconnection_census": {
+  "pairs_by_number_of_persisting_lines": {"0": 50, "1": 0, "2": 0, "3": 5, "4": 0, "5": 0, "6": 0},
+  "pairs_with_three_persisting_lines": [[1, 2], [4, 7], [5, 6], [8, 11], [9, 10]],
+  "largest_line_among_the_pairs_with_no_persisting_line": 18.111553
+ }
+}

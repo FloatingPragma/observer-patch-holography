@@ -1,0 +1,231 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "note": "the kernel draws every recorded bit from the registered table (coupled/coupled_run.cpp), so these bits show which table the kernel sampled: a diagnostic of the computation",
+ "calibration_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+ "kernel_source_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+ "arm_C_law_largest_difference_from_production_table": 2.220446049250313e-16,
+ "levels": {
+  "2": {
+   "inputs": {
+    "run_manifest": "observations/level2/manifest.json",
+    "run_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "run_file": "runs/level2-seed2026120113.npz",
+    "run_file_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+    "rows_u8_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976"
+   },
+   "owners": 320,
+   "load_one_homes": 223,
+   "acquired_held_reference_comparisons": 49,
+   "recorded_plus_bits": 98,
+   "kernel_trial_and_blade_choices_that_differ_from_the_rows": 0,
+   "bits_that_differ_under_the_registered_law": 0,
+   "bits_that_differ_under_the_uncharged_arm": {
+    "Ua": 0,
+    "Ub": 0
+   },
+   "log_likelihood_of_the_recorded_bits_registered_over_uncharged": {
+    "Ua": -0.06535522817579816,
+    "Ub": -0.021534895362864383
+   },
+   "expected_log_likelihood_ratio_under_the_registered_law": {
+    "Ua": 0.1552586525820097,
+    "Ub": 0.16696031974432424
+   },
+   "expected_number_of_differing_bits_sum_of_probability_gaps": {
+    "Ua": 0.9344243200930027,
+    "Ub": 1.1897674091472177
+   },
+   "settings_whose_probability_differs_by_more_than_1e-9": {
+    "Ua": 31,
+    "Ub": 45
+   },
+   "largest_probability_gap_on_a_recorded_setting": {
+    "Ua": 0.1687678087296116,
+    "Ub": 0.1687678087296116
+   },
+   "first_differing_records_arm_Ua": []
+  },
+  "3": {
+   "inputs": {
+    "run_manifest": "observations/level3/manifest.json",
+    "run_manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "run_file": "runs/level3-seed2026120113.npz",
+    "run_file_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "rows_u8_sha256": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01"
+   },
+   "owners": 1280,
+   "load_one_homes": 919,
+   "acquired_held_reference_comparisons": 207,
+   "recorded_plus_bits": 414,
+   "kernel_trial_and_blade_choices_that_differ_from_the_rows": 0,
+   "bits_that_differ_under_the_registered_law": 0,
+   "bits_that_differ_under_the_uncharged_arm": {
+    "Ua": 3,
+    "Ub": 5
+   },
+   "log_likelihood_of_the_recorded_bits_registered_over_uncharged": {
+    "Ua": -0.23412888077369864,
+    "Ub": -0.27768492784218035
+   },
+   "expected_log_likelihood_ratio_under_the_registered_law": {
+    "Ua": 0.6748542749816497,
+    "Ub": 0.7056972635707909
+   },
+   "expected_number_of_differing_bits_sum_of_probability_gaps": {
+    "Ua": 3.9098322745124277,
+    "Ub": 4.576819970237354
+   },
+   "settings_whose_probability_differs_by_more_than_1e-9": {
+    "Ua": 134,
+    "Ub": 174
+   },
+   "largest_probability_gap_on_a_recorded_setting": {
+    "Ua": 0.1723173261885046,
+    "Ub": 0.1723173261885046
+   },
+   "first_differing_records_arm_Ua": [
+    {
+     "owner": 459,
+     "return_arm": "corrected",
+     "chart": 31,
+     "trial": 42,
+     "blade": 2,
+     "recorded_plus_bit": 1,
+     "draw": 0.594627971291872,
+     "registered_probability": 0.6242670171802983,
+     "uncharged_arm_probability": 0.513305820763966
+    },
+    {
+     "owner": 885,
+     "return_arm": "corrected",
+     "chart": 30,
+     "trial": 108,
+     "blade": 2,
+     "recorded_plus_bit": 1,
+     "draw": 0.5419819910220389,
+     "registered_probability": 0.6242670171802984,
+     "uncharged_arm_probability": 0.513305820763966
+    },
+    {
+     "owner": 1041,
+     "return_arm": "raw",
+     "chart": 30,
+     "trial": 102,
+     "blade": 3,
+     "recorded_plus_bit": 1,
+     "draw": 0.5131831564198038,
+     "registered_probability": 0.5194415437703763,
+     "uncharged_arm_probability": 0.5
+    }
+   ]
+  },
+  "4": {
+   "inputs": {
+    "run_manifest": "observations/level4/manifest.json",
+    "run_manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "run_file": "runs/level4-seed2026120113.npz",
+    "run_file_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "rows_u8_sha256": "8ab09f68a93efa33976d20e604bccc14947415e349408b4b4fc37ed8512d84c2"
+   },
+   "owners": 5120,
+   "load_one_homes": 3689,
+   "acquired_held_reference_comparisons": 855,
+   "recorded_plus_bits": 1710,
+   "kernel_trial_and_blade_choices_that_differ_from_the_rows": 0,
+   "bits_that_differ_under_the_registered_law": 0,
+   "bits_that_differ_under_the_uncharged_arm": {
+    "Ua": 10,
+    "Ub": 13
+   },
+   "log_likelihood_of_the_recorded_bits_registered_over_uncharged": {
+    "Ua": -1.0649711944779088,
+    "Ub": -1.0216732576875696
+   },
+   "expected_log_likelihood_ratio_under_the_registered_law": {
+    "Ua": 2.15581308163549,
+    "Ub": 2.2857516865641494
+   },
+   "expected_number_of_differing_bits_sum_of_probability_gaps": {
+    "Ua": 13.59597406049823,
+    "Ub": 16.19796155359489
+   },
+   "settings_whose_probability_differs_by_more_than_1e-9": {
+    "Ua": 571,
+    "Ub": 715
+   },
+   "largest_probability_gap_on_a_recorded_setting": {
+    "Ua": 0.1723173261885046,
+    "Ub": 0.1723173261885046
+   },
+   "first_differing_records_arm_Ua": [
+    {
+     "owner": 459,
+     "return_arm": "corrected",
+     "chart": 31,
+     "trial": 42,
+     "blade": 2,
+     "recorded_plus_bit": 1,
+     "draw": 0.594627971291872,
+     "registered_probability": 0.6242670171802983,
+     "uncharged_arm_probability": 0.513305820763966
+    },
+    {
+     "owner": 885,
+     "return_arm": "corrected",
+     "chart": 92,
+     "trial": 108,
+     "blade": 2,
+     "recorded_plus_bit": 1,
+     "draw": 0.5419819910220389,
+     "registered_probability": 0.6136857539781787,
+     "uncharged_arm_probability": 0.4956306597499999
+    },
+    {
+     "owner": 1041,
+     "return_arm": "raw",
+     "chart": 30,
+     "trial": 102,
+     "blade": 3,
+     "recorded_plus_bit": 1,
+     "draw": 0.5131831564198038,
+     "registered_probability": 0.5194415437703763,
+     "uncharged_arm_probability": 0.5
+    },
+    {
+     "owner": 1662,
+     "return_arm": "corrected",
+     "chart": 20,
+     "trial": 95,
+     "blade": 2,
+     "recorded_plus_bit": 1,
+     "draw": 0.6551624065917134,
+     "registered_probability": 0.6813925778811953,
+     "uncharged_arm_probability": 0.5142950705255958
+    },
+    {
+     "owner": 3891,
+     "return_arm": "raw",
+     "chart": 1,
+     "trial": 95,
+     "blade": 3,
+     "recorded_plus_bit": 1,
+     "draw": 0.5033571841242823,
+     "registered_probability": 0.5677239362667175,
+     "uncharged_arm_probability": 0.5
+    },
+    {
+     "owner": 3907,
+     "return_arm": "corrected",
+     "chart": 21,
+     "trial": 91,
+     "blade": 2,
+     "recorded_plus_bit": 1,
+     "draw": 0.6472846771137244,
+     "registered_probability": 0.6791743236686513,
+     "uncharged_arm_probability": 0.5084938965816966
+    }
+   ]
+  }
+ }
+}

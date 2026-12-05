@@ -1,0 +1,221 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": "2026120113",
+ "level": 2,
+ "electric_shot": 0,
+ "inputs": {
+  "run_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "rows_u8_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+  "electric_i8_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c",
+  "first_method_sphere_arms_json_sha256": "5fc4ddea50106beabb10c5c918df498c6deaaadee5d779c76b7dc71687e8de77"
+ },
+ "collider_modules_sha256": {
+  "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+  "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "docs/LSS/engine/lss.wasm": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0"
+ },
+ "owners": 320,
+ "enrolled_seams": 411,
+ "strict_births": 20,
+ "faces_fully_enrolled": 68,
+ "native_bookings": 55,
+ "replay_vs_archive_rows_mismatches": 0,
+ "initial_charge_vs_archive_mismatches": 0,
+ "digests_equal_to_the_first_method": 20,
+ "digests_compared": 20,
+ "arms": [
+  {
+   "arm": "U",
+   "placement": "smallest",
+   "opening_field_seams_non_integer": 301,
+   "settled_charge_vs_archive_mismatches": 0,
+   "cut_minus_enclosed_charge_mismatches": 0,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_before_any_booking": 124,
+   "nested_cuts": 469,
+   "nested_cuts_with_nonzero_class": 285,
+   "native_bookings": {
+    "exchanges": 55,
+    "colour_with_neutral": 14,
+    "class_pattern_C": 0,
+    "class_pattern_U": 14,
+    "fractional_home_cut_during": 37
+   },
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "colour_with_neutral": 68,
+    "class_pattern_C": 1,
+    "class_pattern_U": 66,
+    "fractional_home_cut_during": 67
+   },
+   "digests": {
+    "owner_cuts": "b62ace3737778aef18c23b72e83663948f55cf8d4764e14e5972f0e3c99dfe69",
+    "nested": "5f7a37a0a271e6e5f9e13195c0eaa0b189acc102ea37ffeeac3442fa2675d6f8",
+    "native_bookings": "47c64a2a15295241bcfe9912dc154d3aa50ce0ff26c728a4811ab4ae04da7b51",
+    "commissioned_exchanges": "6a041204d7ed8f734c6d4de384ad9568e2f3545eb0b46dc766ae8555c17097e3"
+   },
+   "equal_first_method": {
+    "owner_cuts": true,
+    "nested": true,
+    "native_bookings": true,
+    "commissioned_exchanges": true
+   }
+  },
+  {
+   "arm": "U",
+   "placement": "largest",
+   "opening_field_seams_non_integer": 306,
+   "settled_charge_vs_archive_mismatches": 0,
+   "cut_minus_enclosed_charge_mismatches": 0,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_before_any_booking": 126,
+   "nested_cuts": 469,
+   "nested_cuts_with_nonzero_class": 297,
+   "native_bookings": {
+    "exchanges": 55,
+    "colour_with_neutral": 14,
+    "class_pattern_C": 0,
+    "class_pattern_U": 13,
+    "fractional_home_cut_during": 36
+   },
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "colour_with_neutral": 68,
+    "class_pattern_C": 0,
+    "class_pattern_U": 65,
+    "fractional_home_cut_during": 65
+   },
+   "digests": {
+    "owner_cuts": "490f9d64d14ce2386fbb078a8506d893fef086fe36a0d21f85661d82b80c2918",
+    "nested": "3b4155ae03c96cea12605ff3789339588813fc43c86912ab1b94a375ec241ea9",
+    "native_bookings": "fae1905f3f79a6c7fdf6af709e90e5b35f89160e1336245106b14dbc73441382",
+    "commissioned_exchanges": "ad037f9a8f92ebeef4d06f5722785161d6d0d64d6676a3144be68e479219b45e"
+   },
+   "equal_first_method": {
+    "owner_cuts": true,
+    "nested": true,
+    "native_bookings": true,
+    "commissioned_exchanges": true
+   }
+  },
+  {
+   "arm": "C",
+   "placement": "smallest",
+   "opening_field_seams_non_integer": 293,
+   "settled_charge_vs_archive_mismatches": 0,
+   "cut_minus_enclosed_charge_mismatches": 0,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings": {
+    "exchanges": 55,
+    "colour_with_neutral": 14,
+    "class_pattern_C": 14,
+    "class_pattern_U": 0,
+    "fractional_home_cut_during": 25
+   },
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "colour_with_neutral": 68,
+    "class_pattern_C": 68,
+    "class_pattern_U": 0,
+    "fractional_home_cut_during": 68
+   },
+   "digests": {
+    "owner_cuts": "8ca9c6211856ac326110cb339244223022fffd882d98d14c98dd0d8076e80357",
+    "nested": "4dd6542265470938adf441cf309149891d47c479fb50670fe858fba9eb1e1d93",
+    "native_bookings": "4158219bc14ff9ac50749d9f011220c8af5899ee0b945d5792e6d42936228f9b",
+    "commissioned_exchanges": "cbf82dd058385df80455b1f4037f62cd690acf727d9964f586124c74950a53b7"
+   },
+   "equal_first_method": {
+    "owner_cuts": true,
+    "nested": true,
+    "native_bookings": true,
+    "commissioned_exchanges": true
+   }
+  },
+  {
+   "arm": "C",
+   "placement": "largest",
+   "opening_field_seams_non_integer": 293,
+   "settled_charge_vs_archive_mismatches": 0,
+   "cut_minus_enclosed_charge_mismatches": 0,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings": {
+    "exchanges": 55,
+    "colour_with_neutral": 14,
+    "class_pattern_C": 14,
+    "class_pattern_U": 0,
+    "fractional_home_cut_during": 25
+   },
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "colour_with_neutral": 68,
+    "class_pattern_C": 68,
+    "class_pattern_U": 0,
+    "fractional_home_cut_during": 68
+   },
+   "digests": {
+    "owner_cuts": "eb6009f64ff89da37d0f4bb1e87204448aae9290a3b9891839aa4bfd2e84cf23",
+    "nested": "9fc46fcfa28be15b669b8c8d9d00e6808a6c103f673a245a253a4f0306729909",
+    "native_bookings": "cafd9747b1003c00e010ccbdc095953fb21072f0a5f0dbc91ee00590f7c42661",
+    "commissioned_exchanges": "6c16d85be49b7ad4e81592f9f16d2e9a850ba84f63d7538f4b0ff3c82626bf78"
+   },
+   "equal_first_method": {
+    "owner_cuts": true,
+    "nested": true,
+    "native_bookings": true,
+    "commissioned_exchanges": true
+   }
+  },
+  {
+   "arm": "C",
+   "placement": "home",
+   "opening_field_seams_non_integer": 47,
+   "settled_charge_vs_archive_mismatches": 0,
+   "cut_minus_enclosed_charge_mismatches": 0,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings": {
+    "exchanges": 55,
+    "colour_with_neutral": 14,
+    "class_pattern_C": 14,
+    "class_pattern_U": 0,
+    "fractional_home_cut_during": 25
+   },
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "colour_with_neutral": 68,
+    "class_pattern_C": 68,
+    "class_pattern_U": 0,
+    "fractional_home_cut_during": 68
+   },
+   "digests": {
+    "owner_cuts": "80ef208525230e2280862d824c6854cf677e24f0a61637772474b915e1c066a0",
+    "nested": "60e1954248e9ad753d5aa1ebf1ef2fb917a202ac5d16af16a616a9b809a773c2",
+    "native_bookings": "22ad3c2ff81c537a01e8f73e8cb51aa0fbbd9ed12d2edac76b2bcbd60eb7524c",
+    "commissioned_exchanges": "3670f105849d229df8b20a7356a826e99d4eeb8df213b0d7433a831c68e5adfb"
+   },
+   "equal_first_method": {
+    "owner_cuts": true,
+    "nested": true,
+    "native_bookings": true,
+    "commissioned_exchanges": true
+   }
+  }
+ ],
+ "control_planted_pair": {
+  "planted_plus_third_at": 161,
+  "planted_minus_third_at": 227,
+  "owners_with_fractional_cut": [161,227],
+  "class_sequence_around_the_plus_end": [1,1,0,0,0,0,0,0],
+  "class_sequence_around_the_minus_end": [2,2,0,0,0,0,0,0]
+ },
+ "planted_pair_equal_first_method": true
+}

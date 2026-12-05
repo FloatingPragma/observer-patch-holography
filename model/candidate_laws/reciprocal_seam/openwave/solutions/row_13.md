@@ -6,7 +6,9 @@
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1` (Level 202 manifest SHA-256
 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`). Row record: [row 13](../row_13/README.md). The
 exact tests of the [colour-endpoint premise](../premises/fractional_endpoints/README.md) and of the
-[spin and exchange premise](../premises/spin_and_exchange/README.md) leave the row not yet shown.
+[spin and exchange premise](../premises/spin_and_exchange/README.md) and the test of the
+[class of a held reference](../experiments/held_reference_class/README.md), which moved one stock at a time and read no
+assembly of three, leave the row not yet shown.
 
 ## The observation
 

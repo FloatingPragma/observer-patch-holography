@@ -1,0 +1,231 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "note": "one-owner calculation on the registered instrument; no sphere and no seed enters",
+ "supplied_by_construction": "arm C carries the seam tags of the registered derivation (asserted before any law is computed), so its equality with held_plus checks this reader and is no finding about the release",
+ "inputs_sha256": {
+  "coupled/tables.bin.gz": "c6465f29f865df4822f97f098555eebeced3046cfc3e05d7051e42f752a005d8",
+  "tables.bin (decompressed)": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "coupled/joint_structure.py": "e0728faa929770b416b50a9ca2b88d0070509a4182a6197e5e0e9fed613cd206",
+  "electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d"
+ },
+ "code_level_charges_thirds": [1, 1, 1, 0, -3],
+ "levels": "0, 1, 2 colour; 3 upper weak; 4 lower weak",
+ "charts": [30, 31],
+ "signed_single_port_pulses": 24,
+ "blades": ["00-11", "11-22", "22-33", "33-44", "01_re", "01_im", "02_re", "02_im", "03_re", "03_im", "04_re", "04_im", "12_re", "12_im", "13_re", "13_im", "14_re", "14_im", "23_re", "23_im", "24_re", "24_im", "34_re", "34_im"],
+ "return_arms": ["raw", "corrected"],
+ "arms": {
+  "C": {
+   "joint_law_of_data_half_reading_and_home_cut_before_booking_thirds": {
+    "data half +1, home cut +0": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut +0": "1/5"
+   },
+   "joint_law_of_data_half_reading_and_home_cut_while_the_stock_is_away_thirds": {
+    "data half +1, home cut -1": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut +3": "1/5"
+   },
+   "home_cut_before_booking_by_level_thirds": ["0", "0", "0", "0", "0"],
+   "home_cut_while_the_stock_is_away_neutral_receiver_stock_thirds": ["-1", "-1", "-1", "0", "3"],
+   "distinct_final_field_tags": 7,
+   "levels_grouped_by_opening_field": [
+    [0, 1, 2, 3, 4]
+   ]
+  },
+  "Ua": {
+   "joint_law_of_data_half_reading_and_home_cut_before_booking_thirds": {
+    "data half +1, home cut +1": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut -3": "1/5"
+   },
+   "joint_law_of_data_half_reading_and_home_cut_while_the_stock_is_away_thirds": {
+    "data half +1, home cut +0": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut +0": "1/5"
+   },
+   "home_cut_before_booking_by_level_thirds": ["1", "1", "1", "0", "-3"],
+   "home_cut_while_the_stock_is_away_neutral_receiver_stock_thirds": ["0", "0", "0", "0", "0"],
+   "distinct_final_field_tags": 9,
+   "levels_grouped_by_opening_field": [
+    [0, 1, 2],
+    [3],
+    [4]
+   ]
+  },
+  "Ub": {
+   "joint_law_of_data_half_reading_and_home_cut_before_booking_thirds": {
+    "data half +1, home cut +1": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut -3": "1/5"
+   },
+   "joint_law_of_data_half_reading_and_home_cut_while_the_stock_is_away_thirds": {
+    "data half +1, home cut +0": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut +0": "1/5"
+   },
+   "home_cut_before_booking_by_level_thirds": ["1", "1", "1", "0", "-3"],
+   "home_cut_while_the_stock_is_away_neutral_receiver_stock_thirds": ["0", "0", "0", "0", "0"],
+   "distinct_final_field_tags": 3,
+   "levels_grouped_by_opening_field": [
+    [0, 1, 2],
+    [3],
+    [4]
+   ]
+  },
+  "Uc": {
+   "joint_law_of_data_half_reading_and_home_cut_before_booking_thirds": {
+    "data half +1, home cut +1": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut -3": "1/5"
+   },
+   "joint_law_of_data_half_reading_and_home_cut_while_the_stock_is_away_thirds": {
+    "data half +1, home cut +0": "3/5",
+    "data half +0, home cut +0": "1/5",
+    "data half -3, home cut +0": "1/5"
+   },
+   "home_cut_before_booking_by_level_thirds": ["1", "1", "1", "0", "-3"],
+   "home_cut_while_the_stock_is_away_neutral_receiver_stock_thirds": ["0", "0", "0", "0", "0"],
+   "distinct_final_field_tags": 9,
+   "levels_grouped_by_opening_field": [
+    [0, 1, 2],
+    [3],
+    [4]
+   ]
+  }
+ },
+ "arm_C_equals_registered_held_plus_exactly": [2304, 2304],
+ "arm_C_largest_difference_from_production_table": 3.3306690738754696e-16,
+ "arms_against_registered_law": {
+  "C": {
+   "settings": 2304,
+   "settings_that_differ_from_the_registered_law": 0,
+   "largest_difference": 0.0,
+   "largest_difference_at": null,
+   "differing_settings_by_blade_in_the_order_of_blades": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  },
+  "Ua": {
+   "settings": 2304,
+   "settings_that_differ_from_the_registered_law": 672,
+   "largest_difference": 0.12010697390595447,
+   "largest_difference_at": {
+    "chart": 30,
+    "arm": "corrected",
+    "port": 4,
+    "sign": "+",
+    "blade": "22-33",
+    "registered": 0.6218151778384537,
+    "this_arm": 0.5017082039324993
+   },
+   "differing_settings_by_blade_in_the_order_of_blades": [80, 80, 96, 80, 48, 64, 48, 64, 0, 0, 0, 0, 48, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  },
+  "Ub": {
+   "settings": 2304,
+   "settings_that_differ_from_the_registered_law": 864,
+   "largest_difference": 0.12010697390595447,
+   "largest_difference_at": {
+    "chart": 30,
+    "arm": "corrected",
+    "port": 4,
+    "sign": "+",
+    "blade": "22-33",
+    "registered": 0.6218151778384537,
+    "this_arm": 0.5017082039324993
+   },
+   "differing_settings_by_blade_in_the_order_of_blades": [80, 80, 96, 80, 48, 64, 48, 64, 0, 0, 0, 0, 48, 64, 0, 0, 0, 0, 0, 0, 0, 0, 96, 96]
+  },
+  "Uc": {
+   "settings": 2304,
+   "settings_that_differ_from_the_registered_law": 672,
+   "largest_difference": 0.12010697390595447,
+   "largest_difference_at": {
+    "chart": 30,
+    "arm": "corrected",
+    "port": 4,
+    "sign": "+",
+    "blade": "22-33",
+    "registered": 0.6218151778384537,
+    "this_arm": 0.5017082039324993
+   },
+   "differing_settings_by_blade_in_the_order_of_blades": [80, 80, 96, 80, 48, 64, 48, 64, 0, 0, 0, 0, 48, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  }
+ },
+ "corrected_arm_colour_block_blades_contrast_uncharged_times_3_plus_sqrt3_equals_3_times_registered": [192, 192],
+ "corrected_arm_colour_blade_contrasts_nonzero_registered": 120,
+ "contrast_example": {
+  "chart": 30,
+  "port": 0,
+  "blade": "00-11",
+  "arm": "corrected",
+  "signed_contrast_registered": 0.0261581335182752,
+  "signed_contrast_uncharged": 0.016583592135001258
+ },
+ "partition_scan": {
+  "partitions": 52,
+  "partitions_equal_to_registered_law_on_all_settings": ["01234"],
+  "uncharged_arm_blocks": "012|3|4",
+  "smallest_number_of_differing_settings_among_the_other_51": 672,
+  "settings_that_differ_by_partition": {
+   "01234": 0,
+   "0|1234": 880,
+   "01|234": 880,
+   "0234|1": 880,
+   "0|1|234": 928,
+   "012|34": 672,
+   "034|12": 880,
+   "0|12|34": 880,
+   "02|134": 880,
+   "0134|2": 880,
+   "0|134|2": 928,
+   "01|2|34": 880,
+   "02|1|34": 880,
+   "034|1|2": 928,
+   "0|1|2|34": 928,
+   "0123|4": 768,
+   "04|123": 896,
+   "0|123|4": 896,
+   "023|14": 896,
+   "014|23": 896,
+   "0|14|23": 952,
+   "01|23|4": 896,
+   "023|1|4": 896,
+   "04|1|23": 960,
+   "0|1|23|4": 952,
+   "013|24": 896,
+   "024|13": 896,
+   "0|13|24": 952,
+   "03|124": 896,
+   "0124|3": 768,
+   "0|124|3": 896,
+   "01|24|3": 896,
+   "03|1|24": 960,
+   "024|1|3": 896,
+   "0|1|24|3": 952,
+   "012|3|4": 672,
+   "03|12|4": 896,
+   "04|12|3": 896,
+   "0|12|3|4": 880,
+   "02|13|4": 896,
+   "013|2|4": 896,
+   "04|13|2": 952,
+   "0|13|2|4": 960,
+   "02|14|3": 896,
+   "03|14|2": 952,
+   "014|2|3": 896,
+   "0|14|2|3": 960,
+   "01|2|3|4": 880,
+   "02|1|3|4": 880,
+   "03|1|2|4": 952,
+   "04|1|2|3": 952,
+   "0|1|2|3|4": 928
+  }
+ },
+ "reader_control_weak_xy_blades": {
+  "settings": 192,
+  "registered_law_reads_one_half": 192,
+  "same_reader_with_no_seam_record_differs_from_one_half": 160
+ }
+}

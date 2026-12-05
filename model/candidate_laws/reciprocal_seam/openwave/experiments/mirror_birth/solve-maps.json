@@ -1,0 +1,701 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/candidate_laws/reciprocal_seam/SPEC.md": "b13779669181473237b04b03c64f050c72d0812c8d90688331681ce178c082c8",
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/alternatives.py": "3ac7737222cbabb00322b7777c32852a911f8e23de6fbc102a972b6c743ef7db",
+  "model/candidate_laws/reciprocal_seam/engine.py": "0a5260a233d5cb3c51f1222e86a90c7b8315df61617082bad0d536b1cf6c147f",
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/runs/level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "common.py": "1662c4b4c0fa549c6ba5eedccf191538bcc312bfb3f94d2f388d1d317d612696"
+ },
+ "seed_note": "seed of the registered Level 1 and Level 2 runs read in part G; parts A to F read no run",
+ "self_check": {
+  "exact_generators_and_turns_against_make_tables_float_replica": 1.5700924586837752e-16,
+  "port_maps": 120,
+  "proper": 60,
+  "improper": 60,
+  "weak_heights_z_p": [
+   -0.525731112119, 0.0, 0.0, 0.525731112119, 0.0, 0.850650808352, -0.850650808352, 0.0, 0.525731112119,
+   -0.850650808352, 0.850650808352, -0.525731112119
+  ]
+ },
+ "A_generators_alone": {
+  "proper_maps": {"linear dim 2, unitary map yes; antilinear dim 0, antiunitary map no": 60},
+  "improper_maps": {"linear dim 0, unitary map no; antilinear dim 2, antiunitary map yes": 60},
+  "port_inversion_of_the_row_solution": {
+   "linear_solution_dim": 0,
+   "unitary_map_exists": false,
+   "antilinear_solution_dim": 2,
+   "antiunitary_map_exists": true
+  }
+ },
+ "B_generators_and_charge_reader": {
+  "proper_maps": {
+   "linear dim 2, unitary map yes; antilinear dim 0, antiunitary map no": 2,
+   "linear dim 1, unitary map no; antilinear dim 0, antiunitary map no": 58
+  },
+  "improper_maps": {
+   "linear dim 0, unitary map no; antilinear dim 1, antiunitary map no": 58,
+   "linear dim 0, unitary map no; antilinear dim 2, antiunitary map yes": 2
+  },
+  "port_inversion_of_the_row_solution": {
+   "linear_solution_dim": 0,
+   "unitary_map_exists": false,
+   "antilinear_solution_dim": 1,
+   "antiunitary_map_exists": false
+  },
+  "improper_maps_with_an_antiunitary_map": [
+   {
+    "map": [0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11],
+    "fixed_ports": [0, 3, 8, 11],
+    "image_of_electric_axis": ["0", "0", "1"]
+   },
+   {
+    "map": [11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0],
+    "fixed_ports": [5, 6, 9, 10],
+    "image_of_electric_axis": ["0", "0", "1"]
+   }
+  ],
+  "proper_maps_with_a_unitary_map": [
+   {
+    "map": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "fixed_ports": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "image_of_electric_axis": ["0", "0", "1"]
+   },
+   {"map": [11, 2, 1, 8, 7, 10, 9, 4, 3, 6, 5, 0], "fixed_ports": [], "image_of_electric_axis": ["0", "0", "1"]}
+  ],
+  "note": "a one-dimensional solution space without an invertible element is the colour block alone: it vanishes on the two weak levels (asserted for every such space)",
+  "half_turn_about_the_normal_of_each_mirror_through_the_electric_axis": [
+   {
+    "mirror": "mirror x",
+    "half_turn": [3, 4, 7, 0, 1, 9, 10, 2, 11, 5, 6, 8],
+    "det": 1,
+    "image_of_electric_axis": ["0", "0", "-1"],
+    "unitary_map_with_charge_reader": false
+   },
+   {
+    "mirror": "mirror y",
+    "half_turn": [8, 7, 4, 11, 2, 6, 5, 1, 0, 10, 9, 3],
+    "det": 1,
+    "image_of_electric_axis": ["0", "0", "-1"],
+    "unitary_map_with_charge_reader": false
+   }
+  ]
+ },
+ "C_explicit_code_maps": [
+  {
+   "map": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+   "name": "identity",
+   "antiunitary": false,
+   "colour_block": "[[1, 0, 0], [0, 1, 0], [0, 0, 1]]",
+   "weak_block": "[[1, 0], [0, 1]]",
+   "verified_on_literal_projectors_and_charge_reader": true
+  },
+  {
+   "map": [0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11],
+   "name": "mirror x",
+   "antiunitary": true,
+   "colour_block": "[[1, 0, 0], [0, -1, 0], [0, 0, -1]]",
+   "weak_block": "[[1, 0], [0, -1]]",
+   "verified_on_literal_projectors_and_charge_reader": true
+  },
+  {
+   "map": [11, 2, 1, 8, 7, 10, 9, 4, 3, 6, 5, 0],
+   "name": "half turn about the electric axis",
+   "antiunitary": false,
+   "colour_block": "[[1, 0, 0], [0, 1, 0], [0, 0, -1]]",
+   "weak_block": "[[1, 0], [0, -1]]",
+   "verified_on_literal_projectors_and_charge_reader": true
+  },
+  {
+   "map": [11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0],
+   "name": "mirror y",
+   "antiunitary": true,
+   "colour_block": "[[1, 0, 0], [0, -1, 0], [0, 0, 1]]",
+   "weak_block": "[[1, 0], [0, 1]]",
+   "verified_on_literal_projectors_and_charge_reader": true
+  }
+ ],
+ "D_write_and_exchange": [
+  {
+   "code_map": "identity",
+   "antiunitary": false,
+   "free_unit_phases": ["c1 (colour)", "c2 (weak)"],
+   "induced_on_vacancy": "1",
+   "induced_on_double": "c2**2",
+   "candidates_tested": 32,
+   "label_pairs": 49,
+   "incident_fluxes": [0, 3, -3, 17],
+   "induced_maps_that_intertwine_write_and_exchange": {
+    "columns": ["owners exchanged", "coin flipped", "contrast sign", "flux sign", "sign on the written collar"],
+    "rows": [[false, false, 1, 1, 1], [false, true, 1, 1, 1], [true, false, -1, -1, -1], [true, true, -1, -1, -1]]
+   }
+  },
+  {
+   "code_map": "mirror x",
+   "antiunitary": true,
+   "free_unit_phases": ["c1 (colour)", "c2 (weak)"],
+   "induced_on_vacancy": "1",
+   "induced_on_double": "-c2**2",
+   "candidates_tested": 32,
+   "label_pairs": 49,
+   "incident_fluxes": [0, 3, -3, 17],
+   "induced_maps_that_intertwine_write_and_exchange": {
+    "columns": ["owners exchanged", "coin flipped", "contrast sign", "flux sign", "sign on the written collar"],
+    "rows": [[false, false, 1, 1, 1], [false, true, 1, 1, 1], [true, false, -1, -1, -1], [true, true, -1, -1, -1]]
+   }
+  },
+  {
+   "code_map": "half turn about the electric axis",
+   "antiunitary": false,
+   "free_unit_phases": ["c1 (colour)", "c2 (weak)"],
+   "induced_on_vacancy": "1",
+   "induced_on_double": "-c2**2",
+   "candidates_tested": 32,
+   "label_pairs": 49,
+   "incident_fluxes": [0, 3, -3, 17],
+   "induced_maps_that_intertwine_write_and_exchange": {
+    "columns": ["owners exchanged", "coin flipped", "contrast sign", "flux sign", "sign on the written collar"],
+    "rows": [[false, false, 1, 1, 1], [false, true, 1, 1, 1], [true, false, -1, -1, -1], [true, true, -1, -1, -1]]
+   }
+  },
+  {
+   "code_map": "mirror y",
+   "antiunitary": true,
+   "free_unit_phases": ["c1 (colour)", "c2 (weak)"],
+   "induced_on_vacancy": "1",
+   "induced_on_double": "c2**2",
+   "candidates_tested": 32,
+   "label_pairs": 49,
+   "incident_fluxes": [0, 3, -3, 17],
+   "induced_maps_that_intertwine_write_and_exchange": {
+    "columns": ["owners exchanged", "coin flipped", "contrast sign", "flux sign", "sign on the written collar"],
+    "rows": [[false, false, 1, 1, 1], [false, true, 1, 1, 1], [true, false, -1, -1, -1], [true, true, -1, -1, -1]]
+   }
+  }
+ ],
+ "E_finite_turns": [
+  {"dwell": "pi/6", "map": "identity", "linear_solution_dim": 2, "antilinear_solution_dim": 0},
+  {
+   "dwell": "pi/6",
+   "map": "half turn about the electric axis",
+   "linear_solution_dim": 2,
+   "antilinear_solution_dim": 0
+  },
+  {"dwell": "pi/6", "map": "mirror x", "linear_solution_dim": 0, "antilinear_solution_dim": 0},
+  {"dwell": "pi/6", "map": "mirror y", "linear_solution_dim": 0, "antilinear_solution_dim": 0},
+  {"dwell": "pi/6", "map": "port inversion", "linear_solution_dim": 0, "antilinear_solution_dim": 0},
+  {"dwell": "pi", "map": "identity", "linear_solution_dim": 2, "antilinear_solution_dim": 0},
+  {"dwell": "pi", "map": "half turn about the electric axis", "linear_solution_dim": 2, "antilinear_solution_dim": 0},
+  {"dwell": "pi", "map": "mirror x", "linear_solution_dim": 0, "antilinear_solution_dim": 2},
+  {"dwell": "pi", "map": "mirror y", "linear_solution_dim": 0, "antilinear_solution_dim": 2},
+  {"dwell": "pi", "map": "port inversion", "linear_solution_dim": 0, "antilinear_solution_dim": 2}
+ ],
+ "F_face_step": {
+  "chart": "registered one-cell chart: 30 seams, 20 faces",
+  "step": "1/3",
+  "random_rational_words": 3,
+  "generator_seed_of_the_words": 20261206,
+  "relabellings_that_commute_with_the_registered_step": {
+   "oriented": {"proper_commute": 60, "improper_commute": 60},
+   "outward_kept": {"proper_commute": 60, "improper_commute": 0},
+   "outward_negated": {"proper_commute": 0, "improper_commute": 60}
+  }
+ },
+ "G_mouths": {
+  "reflections_with_four_fixed_ports": 15,
+  "reflections_fixing_a_port": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 5,
+   "4": 5,
+   "5": 5,
+   "6": 5,
+   "7": 5,
+   "8": 5,
+   "9": 5,
+   "10": 5,
+   "11": 5
+  },
+  "ports_fixed_by_a_reflection_that_admits_a_code_map": {
+   "0": [[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]],
+   "1": [],
+   "2": [],
+   "3": [[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]],
+   "4": [],
+   "5": [[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]],
+   "6": [[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]],
+   "7": [],
+   "8": [[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]],
+   "9": [[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]],
+   "10": [[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]],
+   "11": [[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]]
+  },
+  "levels": {
+   "1": {
+    "archive": "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "seed": 2026120113,
+    "owners": 80,
+    "strict_births": 3,
+    "births_with_a_seam_fixing_reflection_that_admits_a_code_map": 1,
+    "births": {
+     "columns": [
+      "double owner", "vacancy owner", "mouth at the double end", "mouth at the vacancy end",
+      "reflections fixing both mouths", "of these with a code map"
+     ],
+     "rows": [[1, 3, 10, 8, 1, 0], [10, 11, 0, 2, 1, 0], [25, 66, 3, 0, 5, 1]]
+    }
+   },
+   "2": {
+    "archive": "model/candidate_laws/reciprocal_seam/runs/level2-seed2026120113.npz",
+    "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+    "seed": 2026120113,
+    "owners": 320,
+    "strict_births": 20,
+    "births_with_a_seam_fixing_reflection_that_admits_a_code_map": 7,
+    "births": {
+     "columns": [
+      "double owner", "vacancy owner", "mouth at the double end", "mouth at the vacancy end",
+      "reflections fixing both mouths", "of these with a code map"
+     ],
+     "rows": [
+      [1, 66, 3, 0, 5, 1], [10, 11, 10, 1, 1, 0], [17, 28, 0, 3, 5, 1], [20, 8, 1, 2, 5, 0], [36, 148, 10, 8, 1, 0],
+      [84, 87, 2, 1, 5, 0], [100, 103, 0, 2, 1, 0], [101, 266, 3, 0, 5, 1], [122, 125, 10, 8, 1, 0],
+      [166, 167, 1, 2, 5, 0], [188, 177, 3, 0, 5, 1], [193, 204, 2, 1, 5, 0], [218, 289, 3, 0, 5, 1],
+      [234, 235, 0, 3, 5, 1], [253, 250, 8, 10, 1, 0], [257, 259, 2, 1, 5, 0], [264, 267, 8, 10, 1, 0],
+      [276, 279, 2, 1, 5, 0], [285, 277, 1, 2, 5, 0], [311, 310, 0, 3, 5, 1]
+     ]
+    }
+   }
+  }
+ },
+ "all_120_maps": {
+  "columns": [
+   "map", "det", "fixed ports", "image of the electric axis", "generators: linear dim", "unitary map",
+   "antilinear dim", "antiunitary map", "with the charge reader: linear dim", "unitary map", "antilinear dim",
+   "antiunitary map"
+  ],
+  "rows": [
+   [
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 1, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], ["0", "0", "1"], 2, true, 0,
+    false, 2, true, 0, false
+   ],
+   [
+    [0, 1, 2, 3, 6, 7, 4, 5, 9, 8, 11, 10], -1, [0, 1, 2, 3], ["-1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 0,
+    false, 2, true, 0, false, 1, false
+   ],
+   [
+    [0, 5, 6, 3, 2, 11, 8, 1, 9, 4, 7, 10], 1, [0, 3], ["-1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [0, 5, 6, 3, 8, 1, 2, 11, 4, 9, 10, 7], -1, [0, 3, 9, 10], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "1/2"], 0, false,
+    2, true, 0, false, 1, false
+   ],
+   [[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11], -1, [0, 3, 8, 11], ["0", "0", "1"], 0, false, 2, true, 0, false, 2, true],
+   [
+    [0, 7, 4, 3, 9, 1, 2, 10, 6, 8, 11, 5], 1, [0, 3], ["1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [0, 10, 9, 3, 4, 11, 8, 7, 6, 2, 1, 5], -1, [0, 3, 4, 7], ["1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 0, false,
+    2, true, 0, false, 1, false
+   ],
+   [
+    [0, 10, 9, 3, 8, 7, 4, 11, 2, 6, 5, 1], 1, [0, 3], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [0, 11, 8, 3, 6, 10, 9, 5, 4, 2, 1, 7], 1, [0, 3], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [0, 11, 8, 3, 9, 5, 6, 10, 2, 4, 7, 1], -1, [0, 3, 5, 6], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "1/2"], 0, false,
+    2, true, 0, false, 1, false
+   ],
+   [
+    [1, 0, 3, 2, 4, 5, 6, 7, 10, 11, 8, 9], -1, [4, 5, 6, 7], ["1/4 - sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 0, false,
+    2, true, 0, false, 1, false
+   ],
+   [
+    [1, 0, 3, 2, 6, 7, 4, 5, 11, 10, 9, 8], 1, [], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [1, 5, 6, 2, 3, 9, 10, 0, 11, 4, 7, 8], -1, [], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "-1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[1, 5, 6, 2, 10, 0, 3, 9, 4, 11, 8, 7], 1, [], ["0", "1", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [1, 7, 4, 2, 3, 8, 11, 0, 10, 6, 5, 9], 1, [], ["1/4 - sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 2, true, 0, false, 1,
+    false, 0, false
+   ],
+   [
+    [1, 7, 4, 2, 11, 0, 3, 8, 6, 10, 9, 5], -1, [], ["1/4 - sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [1, 8, 11, 2, 4, 9, 10, 7, 6, 3, 0, 5], 1, [4, 7], ["1/4 - sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [1, 8, 11, 2, 10, 7, 4, 9, 3, 6, 5, 0], -1, [], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[1, 9, 10, 2, 6, 8, 11, 5, 4, 3, 0, 7], -1, [], ["0", "1", "0"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [1, 9, 10, 2, 11, 5, 6, 8, 3, 4, 7, 0], 1, [5, 6], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [2, 3, 0, 1, 5, 4, 7, 6, 8, 9, 10, 11], -1, [8, 9, 10, 11], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "1/2"], 0,
+    false, 2, true, 0, false, 1, false
+   ],
+   [
+    [2, 3, 0, 1, 7, 6, 5, 4, 9, 8, 11, 10], 1, [], ["-1/4 + sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [2, 4, 7, 1, 0, 11, 8, 3, 9, 5, 6, 10], -1, [], ["-1/4 + sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2,
+    true, 0, false, 1, false
+   ],
+   [
+    [2, 4, 7, 1, 8, 3, 0, 11, 5, 9, 10, 6], 1, [9, 10], ["-1/4 + sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [2, 6, 5, 1, 0, 10, 9, 3, 8, 7, 4, 11], 1, [8, 11], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [[2, 6, 5, 1, 9, 3, 0, 10, 7, 8, 11, 4], -1, [], ["0", "-1", "0"], 0, false, 2, true, 0, false, 1, false],
+   [[2, 10, 9, 1, 5, 11, 8, 6, 7, 0, 3, 4], 1, [], ["0", "-1", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [2, 10, 9, 1, 8, 6, 5, 11, 0, 7, 4, 3], -1, [], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "-1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [2, 11, 8, 1, 7, 10, 9, 4, 5, 0, 3, 6], -1, [], ["-1/4 + sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [2, 11, 8, 1, 9, 4, 7, 10, 0, 5, 6, 3], 1, [], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [3, 2, 1, 0, 5, 4, 7, 6, 10, 11, 8, 9], 1, [], ["1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [[3, 2, 1, 0, 7, 6, 5, 4, 11, 10, 9, 8], -1, [], ["0", "0", "-1"], 0, false, 2, true, 0, false, 1, false],
+   [[3, 4, 7, 0, 1, 9, 10, 2, 11, 5, 6, 8], 1, [], ["0", "0", "-1"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [3, 4, 7, 0, 10, 2, 1, 9, 5, 11, 8, 6], -1, [], ["-1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [3, 6, 5, 0, 1, 8, 11, 2, 10, 7, 4, 9], -1, [], ["1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [3, 6, 5, 0, 11, 2, 1, 8, 7, 10, 9, 4], 1, [], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [3, 8, 11, 0, 5, 9, 10, 6, 7, 1, 2, 4], -1, [], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "-1/2"], 0, false, 2,
+    true, 0, false, 1, false
+   ],
+   [
+    [3, 8, 11, 0, 10, 6, 5, 9, 1, 7, 4, 2], 1, [], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [3, 9, 10, 0, 7, 8, 11, 4, 5, 1, 2, 6], 1, [], ["-1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [3, 9, 10, 0, 11, 4, 7, 8, 1, 5, 6, 2], -1, [], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "-1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [4, 2, 1, 7, 0, 11, 8, 3, 6, 10, 9, 5], 1, [], ["1/4 - sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [4, 2, 1, 7, 8, 3, 0, 11, 10, 6, 5, 9], -1, [], ["1/4 - sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [4, 3, 0, 7, 1, 9, 10, 2, 6, 8, 11, 5], -1, [], ["1/4 - sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [4, 3, 0, 7, 10, 2, 1, 9, 8, 6, 5, 11], 1, [8, 11], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [4, 5, 6, 7, 8, 9, 10, 11, 0, 1, 2, 3], 1, [], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [[4, 5, 6, 7, 10, 11, 8, 9, 1, 0, 3, 2], -1, [], ["0", "-1", "0"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [4, 9, 10, 7, 0, 5, 6, 3, 8, 1, 2, 11], -1, [5, 6, 8, 11], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "1/2"], 0,
+    false, 2, true, 0, false, 1, false
+   ],
+   [[4, 9, 10, 7, 6, 3, 0, 5, 1, 8, 11, 2], 1, [], ["0", "-1", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [4, 11, 8, 7, 1, 5, 6, 2, 10, 0, 3, 9], 1, [5, 6], ["1/4 - sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [4, 11, 8, 7, 6, 2, 1, 5, 0, 10, 9, 3], -1, [], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "-1/2"], 0, false, 2,
+    true, 0, false, 1, false
+   ],
+   [
+    [5, 0, 3, 6, 2, 11, 8, 1, 7, 10, 9, 4], -1, [], ["1/4 - sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[5, 0, 3, 6, 8, 1, 2, 11, 10, 7, 4, 9], 1, [], ["1", "0", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [5, 1, 2, 6, 3, 9, 10, 0, 7, 8, 11, 4], 1, [1, 2], ["1/4 - sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [5, 1, 2, 6, 10, 0, 3, 9, 8, 7, 4, 11], -1, [1, 2, 8, 11], ["1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 0, false,
+    2, true, 0, false, 1, false
+   ],
+   [
+    [5, 4, 7, 6, 8, 9, 10, 11, 2, 3, 0, 1], -1, [], ["1/4 - sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [5, 4, 7, 6, 10, 11, 8, 9, 3, 2, 1, 0], 1, [], ["1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [5, 9, 10, 6, 2, 4, 7, 1, 8, 3, 0, 11], 1, [8, 11], ["1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [5, 9, 10, 6, 7, 1, 2, 4, 3, 8, 11, 0], -1, [], ["1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[5, 11, 8, 6, 3, 4, 7, 0, 10, 2, 1, 9], -1, [], ["1", "0", "0"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [5, 11, 8, 6, 7, 0, 3, 4, 2, 10, 9, 1], 1, [], ["1/4 - sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [6, 2, 1, 5, 0, 10, 9, 3, 4, 11, 8, 7], -1, [], ["-1/4 + sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [6, 2, 1, 5, 9, 3, 0, 10, 11, 4, 7, 8], 1, [], ["-1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [6, 3, 0, 5, 1, 8, 11, 2, 4, 9, 10, 7], 1, [9, 10], ["-1/4 + sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [[6, 3, 0, 5, 11, 2, 1, 8, 9, 4, 7, 10], -1, [], ["-1", "0", "0"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [6, 7, 4, 5, 9, 8, 11, 10, 0, 1, 2, 3], -1, [], ["-1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [6, 7, 4, 5, 11, 10, 9, 8, 1, 0, 3, 2], 1, [], ["-1/4 + sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [[6, 8, 11, 5, 0, 7, 4, 3, 9, 1, 2, 10], 1, [], ["-1", "0", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [6, 8, 11, 5, 4, 3, 0, 7, 1, 9, 10, 2], -1, [4, 7, 9, 10], ["-1/4 + sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 0,
+    false, 2, true, 0, false, 1, false
+   ],
+   [
+    [6, 10, 9, 5, 1, 7, 4, 2, 11, 0, 3, 8], -1, [], ["-1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 0, false, 2,
+    true, 0, false, 1, false
+   ],
+   [
+    [6, 10, 9, 5, 4, 2, 1, 7, 0, 11, 8, 3], 1, [4, 7], ["-1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [7, 0, 3, 4, 2, 10, 9, 1, 5, 11, 8, 6], 1, [], ["-1/4 + sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [7, 0, 3, 4, 9, 1, 2, 10, 11, 5, 6, 8], -1, [], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "-1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [7, 1, 2, 4, 3, 8, 11, 0, 5, 9, 10, 6], -1, [1, 2, 9, 10], ["-1/4 + sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 0,
+    false, 2, true, 0, false, 1, false
+   ],
+   [
+    [7, 1, 2, 4, 11, 0, 3, 8, 9, 5, 6, 10], 1, [1, 2], ["-1/4 + sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [[7, 6, 5, 4, 9, 8, 11, 10, 2, 3, 0, 1], 1, [], ["0", "1", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [7, 6, 5, 4, 11, 10, 9, 8, 3, 2, 1, 0], -1, [], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [7, 8, 11, 4, 2, 6, 5, 1, 9, 3, 0, 10], -1, [], ["-1/4 + sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [7, 8, 11, 4, 5, 1, 2, 6, 3, 9, 10, 0], 1, [9, 10], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [7, 10, 9, 4, 3, 6, 5, 0, 11, 2, 1, 8], 1, [], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [[7, 10, 9, 4, 5, 0, 3, 6, 2, 11, 8, 1], -1, [], ["0", "1", "0"], 0, false, 2, true, 0, false, 1, false],
+   [[8, 1, 2, 11, 4, 9, 10, 7, 0, 5, 6, 3], -1, [1, 2, 4, 7], ["0", "0", "-1"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [8, 1, 2, 11, 10, 7, 4, 9, 5, 0, 3, 6], 1, [1, 2], ["-1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [8, 3, 0, 11, 5, 9, 10, 6, 2, 4, 7, 1], 1, [], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [8, 3, 0, 11, 10, 6, 5, 9, 4, 2, 1, 7], -1, [], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "-1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [8, 6, 5, 11, 0, 7, 4, 3, 2, 10, 9, 1], -1, [], ["-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4", "-1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [8, 6, 5, 11, 4, 3, 0, 7, 10, 2, 1, 9], 1, [4, 7], ["1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [[8, 7, 4, 11, 2, 6, 5, 1, 0, 10, 9, 3], 1, [], ["0", "0", "-1"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [8, 7, 4, 11, 5, 1, 2, 6, 10, 0, 3, 9], -1, [], ["1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [8, 9, 10, 11, 0, 1, 2, 3, 4, 5, 6, 7], 1, [], ["1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4", "-1/2"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [8, 9, 10, 11, 2, 3, 0, 1, 5, 4, 7, 6], -1, [], ["-1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 0, false, 2,
+    true, 0, false, 1, false
+   ],
+   [
+    [9, 1, 2, 10, 6, 8, 11, 5, 0, 7, 4, 3], 1, [1, 2], ["1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [9, 1, 2, 10, 11, 5, 6, 8, 7, 0, 3, 4], -1, [1, 2, 5, 6], ["1/4 - sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 0, false,
+    2, true, 0, false, 1, false
+   ],
+   [
+    [9, 3, 0, 10, 7, 8, 11, 4, 2, 6, 5, 1], -1, [], ["1/4 - sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[9, 3, 0, 10, 11, 4, 7, 8, 6, 2, 1, 5], 1, [], ["1", "0", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [9, 4, 7, 10, 0, 5, 6, 3, 2, 11, 8, 1], 1, [5, 6], ["1/4 - sqrt(5)/4", "1/2", "1/4 + sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [9, 4, 7, 10, 6, 3, 0, 5, 11, 2, 1, 8], -1, [], ["1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [9, 5, 6, 10, 2, 4, 7, 1, 0, 11, 8, 3], -1, [], ["1/2", "1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [9, 5, 6, 10, 7, 1, 2, 4, 11, 0, 3, 8], 1, [], ["1/2", "-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [[9, 8, 11, 10, 0, 1, 2, 3, 6, 7, 4, 5], -1, [], ["1", "0", "0"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [9, 8, 11, 10, 2, 3, 0, 1, 7, 6, 5, 4], 1, [], ["1/4 - sqrt(5)/4", "-1/2", "1/4 + sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [10, 0, 3, 9, 4, 11, 8, 7, 1, 5, 6, 2], 1, [4, 7], ["-1/4 + sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [[10, 0, 3, 9, 8, 7, 4, 11, 5, 1, 2, 6], -1, [], ["-1", "0", "0"], 0, false, 2, true, 0, false, 1, false],
+   [
+    [10, 2, 1, 9, 5, 11, 8, 6, 3, 4, 7, 0], -1, [], ["-1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [10, 2, 1, 9, 8, 6, 5, 11, 4, 3, 0, 7], 1, [], ["-1/4 + sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [10, 6, 5, 9, 1, 7, 4, 2, 3, 8, 11, 0], 1, [], ["-1/2", "-sqrt(5)/4 - 1/4", "1/4 - sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [10, 6, 5, 9, 4, 2, 1, 7, 8, 3, 0, 11], -1, [4, 7, 8, 11], ["-1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 0,
+    false, 2, true, 0, false, 1, false
+   ],
+   [
+    [10, 7, 4, 9, 3, 6, 5, 0, 1, 8, 11, 2], -1, [], ["-1/4 + sqrt(5)/4", "-1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2,
+    true, 0, false, 1, false
+   ],
+   [
+    [10, 7, 4, 9, 5, 0, 3, 6, 8, 1, 2, 11], 1, [8, 11], ["-1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [10, 11, 8, 9, 1, 0, 3, 2, 4, 5, 6, 7], -1, [], ["-1/4 + sqrt(5)/4", "1/2", "-sqrt(5)/4 - 1/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[10, 11, 8, 9, 3, 2, 1, 0, 5, 4, 7, 6], 1, [], ["-1", "0", "0"], 2, true, 0, false, 1, false, 0, false],
+   [
+    [11, 0, 3, 8, 6, 10, 9, 5, 1, 7, 4, 2], -1, [], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [11, 0, 3, 8, 9, 5, 6, 10, 7, 1, 2, 4], 1, [5, 6], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [[11, 2, 1, 8, 7, 10, 9, 4, 3, 6, 5, 0], 1, [], ["0", "0", "1"], 2, true, 0, false, 2, true, 0, false],
+   [
+    [11, 2, 1, 8, 9, 4, 7, 10, 6, 3, 0, 5], -1, [], ["1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0], -1, [5, 6, 9, 10], ["0", "0", "1"], 0, false, 2, true, 0, false, 2, true],
+   [
+    [11, 4, 7, 8, 6, 2, 1, 5, 9, 3, 0, 10], 1, [], ["-1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 2, true, 0, false,
+    1, false, 0, false
+   ],
+   [
+    [11, 5, 6, 8, 3, 4, 7, 0, 1, 9, 10, 2], 1, [9, 10], ["1/4 + sqrt(5)/4", "-1/4 + sqrt(5)/4", "1/2"], 2, true, 0,
+    false, 1, false, 0, false
+   ],
+   [
+    [11, 5, 6, 8, 7, 0, 3, 4, 9, 1, 2, 10], -1, [], ["-1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 0, false, 2, true,
+    0, false, 1, false
+   ],
+   [
+    [11, 10, 9, 8, 1, 0, 3, 2, 6, 7, 4, 5], 1, [], ["1/2", "1/4 + sqrt(5)/4", "1/4 - sqrt(5)/4"], 2, true, 0, false, 1,
+    false, 0, false
+   ],
+   [
+    [11, 10, 9, 8, 3, 2, 1, 0, 7, 6, 5, 4], -1, [], ["-sqrt(5)/4 - 1/4", "-1/4 + sqrt(5)/4", "1/2"], 0, false, 2, true,
+    0, false, 1, false
+   ]
+  ]
+ }
+}

@@ -40,7 +40,11 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
    [`Time.ClockComparison`](../../../../../Lean/Time/ClockComparison.lean)): each cell beats at (5 − √5)/2 per booked
    exposure, and the rate calibrated on Level 10 predicts all 32 held click counts of the level-202 region, the ratio of
    the two rates lying between 0.999752 and 1.000186. **measured** ([clock record](../../CLOCKS.md)). Ratios of beats on
-   one clock need no unit of time.
+   one clock need no unit of time. On one cell an owner reads all six lines of a port-zero load on one hand from 33
+   consecutive pulses ([resonance on one cell](../experiments/cell_resonance/README.md)). A commissioned battery gains
+   rungs at the same lines by construction and calibrates no energy. On the booked exposures of release
+   `20261201-versioned-v3`, which lie on four residues of the twelve-pulse period, a list of several lines needs a
+   declared branch, a reader with nonnegative amplitudes and the fewest lines, or exposures on all residues.
 3. **A potential from the charge.** Closed cuts read whole enclosed charges, and the time-averaged seam readings define
    a potential that two stations read ([row 20](row_20.md), links 2 and 3; Lean
    [`sourced_maxwell_solvable_iff`](../../../../../Lean/Screen/SeamChargeContinuity.lean#L463); [camera

@@ -100,7 +100,14 @@ clock, against that of every other channel. A journal delivery or a driven input
    receipt is a journal delivery, and the test identifies no signal and reads no limiting speed. On the declared field,
    directed tags reach squared speeds 3/4 and 9/16 against the wave's 1/2 on the one-exchange calendar, and booking on
    alternate appointments reverses the order ([row 29
-   record](../row_29/README.md#is-the-wave-speed-the-limiting-signal-speed)).
+   record](../row_29/README.md#is-the-wave-speed-the-limiting-signal-speed)). The race of the pulse against the journal
+   receipt and a neutral stock on one hand ([signal race](../experiments/signal_race/README.md)) reads the long-wave
+   band of a released pulse as one function of the chain range at 24 bearings on the Level 6 sphere with every gateway
+   enrolled: 0.70 percent over 300 pairs at a 16-record carrier, with the lattice phase speed to 0.3 percent. The
+   regular wiring supplies that roundness, and which channel returns first follows from declared calendar constants. On
+   the registered enrollment no declared face chart gives the pulse as one function of range: on the declared ring chart
+   A's released pulse changes no seam outside its own ring, a property of that chart. **measured**; **declared**: the
+   face chart, the step, the calendar and the carrier.
    [Register](../../../../../docs/registers/OBSERVABLES.json): PR-53, PR-87 (Open), PR-160 (Partial).
 9. **Matter as a receiver: open.** A material detector of the wave needs a seam value to change a matter record. For all
    49 ordered stock pairs a shift of the incoming electric word leaves the matter, amplitude and collar of every repair
@@ -145,11 +152,15 @@ handedness of a launch pair; their two lines of sight predict the bearing of rec
 off; internal faces removed, which has to return the gateway-only readings; a planted cubic chart with three directions,
 which has to pass. Exact rationals on the complete Level 1 sphere; minutes.
 
-**E29-B, the limiting speed (link 8b).** The race E21-A of [row 21](row_21.md) with the released transverse pulse as
-channel F and the three-seam receivers as the reflector's detector: for every reflector, the two-way time on one clock
-against the observer's own range to it, for the pulse, the journal and a neutral stock. Link 9: the decision on the
-phase of the coherent face step, then the delayed crossing of a face-free seam at two seam values ([seam field on
-matter](../premises/seam_field_on_matter/README.md)).
+**E29-B, the limiting speed (link 8b).** The race E21-A of [row 21](row_21.md) ran with a released pulse as channel F
+and each reflector's own gateway seams as its detector ([signal race](../experiments/signal_race/README.md)): for every
+reflector, the two-way time on one hand against the observer's own range to it, for the pulse, the journal and a neutral
+stock. One limiting speed is not yet shown. The round reading of the long-wave band belongs to the control sphere with
+every gateway enrolled, to a 16-record carrier and to the chain ruler. The journal receipt and the first nonzero field
+reading return before it on the declared calendar, and on the registered enrollment no declared face chart gives the
+pulse as one function of range. Next record: the two-way time of the pulse on a face chart and a calendar fixed by a
+record of the law, at two carrier periods. Link 9: the decision on the phase of the coherent face step, then the delayed
+crossing of a face-free seam at two seam values ([seam field on matter](../premises/seam_field_on_matter/README.md)).
 
 ## The challenge
 
@@ -170,5 +181,6 @@ with two polarizations on a supplied domain with three directions. Measured on R
 update: released pulses obey the Maxwell recurrence, three receivers identify all 207 preparations, 3,504 held magnetic
 readings are predicted, and the screen wave is transverse with one channel per momentum. Not yet shown: a second
 transverse response at one momentum, and one limiting speed on an observer's clock. No record on file identifies a
-signal with a limiting speed: a journal delivery is no free wave, and directed tags outrun the wave on one booking
-calendar.
+signal with a limiting speed: a journal delivery is no free wave, directed tags outrun the wave on one booking calendar,
+and in a race of three channels on one hand the round reading of the long-wave pulse belongs to a control sphere whose
+regular wiring supplies it.

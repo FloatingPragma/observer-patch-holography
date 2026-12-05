@@ -120,15 +120,16 @@ and ruler](../premises/clock_and_ruler/README.md). None of the six gates is clos
 | --- | --- | --- | --- |
 | G1, clock: a hand that reads proper time on the events of the signal | PR-160 Partial, PR-15 Open | One clock unit from Level 10 to Level 202. Hands resolve an inserted wait and count booked exposure. On the radius-7,904 three-face chart two of 14 owners hold a terminal hand, neither at an endpoint of the pulse ([field clock endpoints](../row_27/FIELD_CLOCK_ENDPOINTS.md)) | Clock and ruler: each observer counts its own records by version, and a version is no elapsed time. The reader has no calibrated clock. Area and stress adds no reading for row 27 |
 | G1, light: an identified null channel with a bearing calibration | PR-53 Open | Electric marks are identified, delayed marks are resolved and the side of entry is read. A side of entry is no angle. First returns fit no flat and no geodesic ruler ([instrumented survey, L32-44](../row_26/instrumented_survey/README.md)) | Clock and ruler: the reader identifies no signal and reads no limiting speed. An observer with its own row holds two ranges to each station and no bearing. The six-sided front of first receipts is a property of the wiring that stores the records |
-| G1 and G4: a proper area at matched proper volume on the region whose entropy is read | PR-26 Partial, PR-52 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: four counts of the wiring and the journals are stopped as the area with the coin count as the edge term. The coin register is a narrow register ([row 26](row_26.md)) |
+| G1 and G4: a proper area at matched proper volume on the region whose entropy is read | PR-26 Partial, PR-52 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: four counts of the wiring and the journals are stopped as the area with the coin count as the edge term. The coin register is a narrow register. [Edge record](../experiments/edge_record/README.md): on one cut of the Level 1 sphere the same four counts are stopped as the area for every edge record that varies over the interior words, and which record is the edge term is a declared convention that the records do not decide. That test adds no reading for this row ([row 26](row_26.md)) |
 | G2, G3: the stress of the same source, with pressures, and its conservation | PR-23 Partial, PR-24 Partial | Weighed sources: circuits that store 27 and 54 units of electric-field energy ([neutral field source, L3](../row_26/neutral_field_source/README.md)) and a material energy of 81/20 per unit of birth agreement ([instrumented survey, L52](../row_26/instrumented_survey/README.md)). Their gravitational normalization is not yet shown | Open ([row 19](row_19.md)) |
 | G5, G6: ten frames, refinement, one coupling | PR-27 Partial, PR-28 Partial | No `η` is read | Not addressed |
 | The optical coefficient `γ = 1` | `gravity-clock-deflection-nonidentifiability`, Partial | Follows from link 6. A lapse alone does not fix it | Not addressed |
 
 ## The experiment
 
-**Experiments A, B and C of [row 26](row_26.md)** come first. Without the area, the stress and `η` no `μ` is fixed
-before the clocks and the light are read.
+**Experiments B and C of [row 26](row_26.md)** come first. Experiment A of that row ran and added no reading for this
+row ([edge record](../experiments/edge_record/README.md)). Without the area, the stress and `η` no `μ` is fixed before
+the clocks and the light are read.
 
 **D. Two marks, one echo and one bearing on native histories with their own clocks.** It discharges the clock and
 light part of G1: "Nondispersive reciprocal ranging with bearings" and "the hand timed against a physical frequency"
@@ -155,7 +156,12 @@ L1361](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_
   switch and fails as the clock of this test.
 - Where and size: the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), 15 stations and
   98 events. A hand whose rate follows proper time and a prompt signal are the open instrument, which rows 20, 21, 28,
-  29 and 30 share.
+  29 and 30 share. The race of [row 21](row_21.md) did not supply it ([signal
+  race](../experiments/signal_race/README.md)): its hands follow a declared calendar of one face step per committed
+  record, its two-way time does not depend on the zeros of the hands by an identity of the protocol and assumes equal
+  hand rates, its round long-wave reading belongs to a control sphere with every gateway enrolled, and no source was
+  present. The record for this row is the two-way time of one identified signal past a weighed source against the same
+  pair without it.
 
 Once G1 to G6 hold on one region, links 6 to 8 give the three effects by theorem, also where they lie below the
 resolution of the instrument. A direct reading is then an additional comparison ([spacetime paper,

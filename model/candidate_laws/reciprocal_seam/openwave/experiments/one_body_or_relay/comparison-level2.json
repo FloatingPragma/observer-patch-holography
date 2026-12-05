@@ -1,0 +1,30 @@
+{
+ "test": "One body or a relay (row 02, Step 1): method A against method B, the third way and the archives",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 2,
+ "inputs_sha256": {
+  "reunion-python-level2.json": "044d891a341ea51145404f42577069edfad861c6a1dc252feaa12023567cddb3",
+  "runs/level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "openwave/row_30/material-routes.json": "93bf317115311848c905da56f2d79dad342e9bf8cf3061f989f63d993323e415"
+ },
+ "method_A_against_method_B": "method B was not run on this level",
+ "third_way_launches": 543,
+ "third_way_disagreements_with_method_A": 0,
+ "archive_of_the_row_30_record_against_the_release_archive": {
+  "pinned_revision": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "archive_of_the_row_30_record_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+  "equals_the_digest_named_in_the_row_30_record": true,
+  "neighbors_reverse_mouths_equal": true,
+  "row_bytes_0_to_21_equal": true,
+  "row_byte_columns_that_differ": [
+   32,
+   35,
+   36,
+   38,
+   46
+  ]
+ },
+ "earlier_record_of_the_detector": "read on Level 1 only",
+ "sector_sum_for_a_delivered_stock (3^2 + 1^2 + 1^2)/25": "11/25"
+}

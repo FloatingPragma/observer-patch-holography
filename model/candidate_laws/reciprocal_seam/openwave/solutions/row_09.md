@@ -116,6 +116,10 @@ Register: [observables](../../../../../docs/registers/OBSERVABLES.json). The com
 - Outcome: certainty makes the moving response one body, and recoil at two momenta with a held third follows by
   `mass_shell_increment`; 1/25 shows a relay of fresh stocks. [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider),
   Level 1, minutes.
+- Ran, on all 136 signed launches of the complete Level 1 sphere
+  ([one body or a relay](../experiments/one_body_or_relay/README.md)): for a launched code stock with a held reference
+  the end owner reads at most 1/25 and the launch owner reads 1, a relay. For one load of a double, which a strict
+  birth writes at the end owner as a weak half, the detector gives no reading and the outcome is not decided.
 
 ## The challenge
 

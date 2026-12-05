@@ -1,0 +1,274 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 2,
+ "electric_shot": 0,
+ "inputs_sha256": {
+  "coupled/tables.bin.gz": "c6465f29f865df4822f97f098555eebeced3046cfc3e05d7051e42f752a005d8",
+  "tables.bin (decompressed)": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "coupled/ELECTRIC_READERS.md": "e2c1c4d44a03cf1de5c4bb14e2aaa85a3f3a3594ac2650e85217c37d4c561e65",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "observations/level2/manifest.json": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "level2/material/rows.u8": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+  "level2/material/electric.i8": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c",
+  "level2/material/neighbors.u32": "26f473c938ff4482be650982c1ab576f79e2aa729691a9df73f52d441c32627a"
+ },
+ "one_owner": {
+  "settings": {
+   "charts": 120,
+   "signed_single_port_pulses": 24,
+   "return_arms": 2,
+   "blades": 24,
+   "total": 138240
+  },
+  "code_level_charges_thirds": [1, 1, 1, 0, -3],
+  "levels": "0, 1, 2 colour; 3 upper weak; 4 lower weak",
+  "law_from_the_reader_text_largest_difference_from_the_production_table": 5.551115123125783e-16,
+  "declarations": {
+   "conjugate_reference": {
+    "reading_of_the_held_reference_by_level_thirds": [-1, -1, -1, 0, 3],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_balanced_at_the_home_by_level": [true, true, true, true, true],
+    "opening_equal_for_all_five_levels": true,
+    "home_cut_before_booking_by_level_thirds": [0, 0, 0, 0, 0],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [0, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [0, 138240],
+    "largest_difference": 0.0
+   },
+   "reference_reads_a_constant_of_the_home_minus_the_stock_constant_plus_one_third": {
+    "reading_of_the_held_reference_by_level_thirds": [0, 0, 0, 1, 4],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [1, 1, 1, 1, 1],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_balanced_at_the_home_by_level": [true, true, true, true, true],
+    "opening_equal_for_all_five_levels": true,
+    "home_cut_before_booking_by_level_thirds": [1, 1, 1, 1, 1],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [0, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [0, 138240],
+    "largest_difference": 0.0
+   },
+   "reference_reads_a_constant_of_the_home_minus_the_stock_constant_minus_one_third": {
+    "reading_of_the_held_reference_by_level_thirds": [-2, -2, -2, -1, 2],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [-1, -1, -1, -1, -1],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_balanced_at_the_home_by_level": [true, true, true, true, true],
+    "opening_equal_for_all_five_levels": true,
+    "home_cut_before_booking_by_level_thirds": [-1, -1, -1, -1, -1],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [0, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [0, 138240],
+    "largest_difference": 0.0
+   },
+   "uncharged_reference_on_an_unbalanced_opening_common_to_all_levels": {
+    "reading_of_the_held_reference_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_balanced_at_the_home_by_level": [false, false, false, true, false],
+    "opening_equal_for_all_five_levels": true,
+    "home_cut_before_booking_by_level_thirds": [0, 0, 0, 0, 0],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [0, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [0, 138240],
+    "largest_difference": 0.0
+   },
+   "uncharged_reference_balanced_flux_off_the_booked_seam": {
+    "reading_of_the_held_reference_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [1, 1, 1, 0, -3],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_balanced_at_the_home_by_level": [true, true, true, true, true],
+    "opening_equal_for_all_five_levels": false,
+    "home_cut_before_booking_by_level_thirds": [1, 1, 1, 0, -3],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [672, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [43680, 138240],
+    "largest_difference": 0.17113682815224235
+   },
+   "uncharged_reference_balanced_flux_on_the_booked_seam": {
+    "reading_of_the_held_reference_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [1, 1, 1, 0, -3],
+    "opening_balanced_at_the_home_by_level": [true, true, true, true, true],
+    "opening_equal_for_all_five_levels": false,
+    "home_cut_before_booking_by_level_thirds": [1, 1, 1, 0, -3],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [864, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [55200, 138240],
+    "largest_difference": 0.17113682815224235
+   },
+   "conjugate_reference_with_a_whole_unit_added_on_the_lower_weak_level": {
+    "reading_of_the_held_reference_by_level_thirds": [-1, -1, -1, 0, 6],
+    "opening_flux_of_the_home_off_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 3],
+    "opening_flux_of_the_home_on_the_booked_seam_by_level_thirds": [0, 0, 0, 0, 0],
+    "opening_balanced_at_the_home_by_level": [true, true, true, true, true],
+    "opening_equal_for_all_five_levels": false,
+    "home_cut_before_booking_by_level_thirds": [0, 0, 0, 0, 3],
+    "settings_that_differ_from_the_registered_law_charts_30_31": [768, 2304],
+    "settings_that_differ_from_the_registered_law_all_120_charts": [46080, 138240],
+    "largest_difference": 0.13415652669373168
+   }
+  },
+  "largest_difference_on_charts_30_31": {
+   "chart": 30,
+   "arm": "corrected",
+   "port": 4,
+   "sign": "+",
+   "blade": "22-33",
+   "registered": 0.6218151778384539,
+   "uncharged_reference_balanced": 0.5017082039324994
+  },
+  "random_integer_charge_tables": {
+   "tables": 60,
+   "tables_with_a_level_dependent_charge": 60,
+   "conjugate_reference_equals_the_one_opening_law_on_all_settings": 60,
+   "uncharged_balanced_reference_differs_on_some_setting": 60
+  }
+ },
+ "level_2_sphere_without_a_field": {
+  "owners": 320,
+  "load_one_homes": 223,
+  "strict_births": 20,
+  "native_bookings": 55,
+  "components_of_enrolled_gateways": [317, 3],
+  "data_half_readings_at_load_one_homes_thirds": {
+   "-3": 54,
+   "0": 44,
+   "1": 125
+  },
+  "planted_owners_preparation_load_and_data_half_reading_thirds": {
+   "161": [1, 1],
+   "227": [1, 1]
+  },
+  "U_smallest": {
+   "compensating_charges_thirds": {
+    "0": 182,
+    "112": -1
+   },
+   "load_one_homes_with_fractional_cut_before_any_booking": 124,
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 285,
+   "native_bookings_of_a_colour_stock_with_a_neutral_stock": 14,
+   "of_these_with_the_class_pattern_of_the_arm": 14
+  },
+  "U_largest": {
+   "compensating_charges_thirds": {
+    "115": -1,
+    "319": 182
+   },
+   "load_one_homes_with_fractional_cut_before_any_booking": 126,
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 297,
+   "native_bookings_of_a_colour_stock_with_a_neutral_stock": 14,
+   "of_these_with_the_class_pattern_of_the_arm": 13
+  },
+  "C_smallest": {
+   "compensating_charges_thirds": {
+    "0": 144
+   },
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings_of_a_colour_stock_with_a_neutral_stock": 14,
+   "of_these_with_the_class_pattern_of_the_arm": 14
+  },
+  "C_largest": {
+   "compensating_charges_thirds": {
+    "319": 144
+   },
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings_of_a_colour_stock_with_a_neutral_stock": 14,
+   "of_these_with_the_class_pattern_of_the_arm": 14
+  },
+  "weakened_readers_and_constants": {
+   "registered_data_half_readings": {
+    "U": {
+     "load_one_homes_with_fractional_cut": 124,
+     "first_such_homes": [9, 14, 16, 18, 21, 23, 27, 29, 30, 31],
+     "compensating_charges_thirds": {
+      "0": 182,
+      "112": -1
+     },
+     "compensating_charges_all_whole_units": false,
+     "sum_of_the_constants_thirds": 0
+    },
+    "C": {
+     "load_one_homes_with_fractional_cut": 0,
+     "first_such_homes": [],
+     "compensating_charges_thirds": {
+      "0": 144
+     },
+     "compensating_charges_all_whole_units": true,
+     "sum_of_the_constants_thirds": 0
+    }
+   },
+   "data_half_readings_shuffled_among_the_homes": {
+    "U": {
+     "load_one_homes_with_fractional_cut": 125,
+     "first_such_homes": [2, 4, 16, 18, 21, 24, 29, 32, 34, 35],
+     "compensating_charges_thirds": {
+      "0": 178,
+      "112": 3
+     },
+     "compensating_charges_all_whole_units": false,
+     "sum_of_the_constants_thirds": 0
+    },
+    "C": {
+     "load_one_homes_with_fractional_cut": 0,
+     "first_such_homes": [],
+     "compensating_charges_thirds": {
+      "0": 144
+     },
+     "compensating_charges_all_whole_units": true,
+     "sum_of_the_constants_thirds": 0
+    }
+   },
+   "every_data_half_reading_set_to_plus_one_third": {
+    "U": {
+     "load_one_homes_with_fractional_cut": 223,
+     "first_such_homes": [2, 4, 5, 6, 7, 9, 14, 15, 16, 18],
+     "compensating_charges_thirds": {
+      "0": -77,
+      "112": -2
+     },
+     "compensating_charges_all_whole_units": false,
+     "sum_of_the_constants_thirds": 0
+    },
+    "C": {
+     "load_one_homes_with_fractional_cut": 0,
+     "first_such_homes": [],
+     "compensating_charges_thirds": {
+      "0": 144
+     },
+     "compensating_charges_all_whole_units": true,
+     "sum_of_the_constants_thirds": 0
+    }
+   },
+   "arm_C_with_reference_constants_plus_one_third_and_minus_one_third_at_the_planted_owners": {
+    "load_one_homes_with_fractional_cut": 2,
+    "first_such_homes": [161, 227],
+    "compensating_charges_thirds": {
+     "0": 144
+    },
+    "compensating_charges_all_whole_units": true,
+    "sum_of_the_constants_thirds": 0
+   },
+   "arm_C_with_reference_constant_plus_one_third_at_three_homes": {
+    "load_one_homes_with_fractional_cut": 3,
+    "first_such_homes": [2, 4, 5],
+    "compensating_charges_thirds": {
+     "0": 141
+    },
+    "compensating_charges_all_whole_units": true,
+    "sum_of_the_constants_thirds": 3
+   },
+   "arm_C_with_one_common_reference_constant_plus_one_third_at_every_load_one_home": {
+    "load_one_homes_with_fractional_cut": 223,
+    "first_such_homes": [2, 4, 5, 6, 7, 9, 14, 15, 16, 18],
+    "compensating_charges_thirds": {
+     "0": -77,
+     "112": -2
+    },
+    "compensating_charges_all_whole_units": false,
+    "sum_of_the_constants_thirds": 223
+   }
+  }
+ }
+}

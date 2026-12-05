@@ -1,0 +1,557 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+ "release_data_read": false,
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/compact_lepton_tag.py": "77fd9f8460a29175918ca35f8b0a87dd940a3a9cf8ca1d5938c2f3dd93ed66a6",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/spin_and_exchange/lifts.py": "1ab006b74e35d149380e036d95cbcea3b5ced4395ed55d96a9a25078a7bb5b6e",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/chamber.json": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/spin_measurement/weak-lift.json": "798fa9da6c1175fd58ecfd4520cbf5b533401cb8754ba71bf7dde30796e3f715",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/spin_measurement/radial.json": "c6cefcdd873a10110c381347a6f124f3d2eb65ee166e667dfcba12932f12fab0",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/spin_measurement/orbital.json": "80619839f63b7d8d02c0ebd2cad01636b5120476d00c2245f0cac3646d03bf9b",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/spin_measurement/transport.json": "e5c546c01dba14d5c79b34a05dabbc7d6b47312e9e911034ee648a3e5523b17e",
+  "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/source/compact-cells.json.gz": "bca0618e3421bca9cf4e19c123055cd8093d0a016af34c217b33a622360aaf63",
+  "Lean/SourceLaw/MagneticVacancy.lean": "ed1df39629cdcc6117b960ed34cedb3deb3720e468df28cf424b9eb95b14bd3c"
+ },
+ "tile_sha256_decompressed": "5b2dd1d617b3b8d2d4d9a3ac8e63960f9452390faf55b7cd200ec60a483b3413",
+ "preparation": {
+  "footprint": 4293383343,
+  "source": 1431127786,
+  "receiver": 1431127787,
+  "arrival_port": 1,
+  "receiver_mouths_from_the_registered_tile": [3, 1, 10],
+  "stock": "lower weak single, code level 5, CHARGE_THIRDS -3"
+ },
+ "operation": "booked transport of the stocks of one cell by a port map: the registered word compile_rotation(G_cell, g, 0) of booked full exchanges; the analyzers and the parked arm of the receiver stay fixed and no pulse acts on the code",
+ "part1_booked_transport_on_sharp_records": {
+  "sharp_records_run": 2880,
+  "address_equals_port_map": 2880,
+  "amplitude_one": 2880,
+  "code_labels_unchanged": 2880,
+  "code_charge_reads_minus_3_thirds": 2880,
+  "closed_cut_reads_minus_3_thirds_before_and_after": 2880,
+  "gauss_calibrated_after": 2880,
+  "gateway_seams_unchanged": 2880,
+  "stocks": ["lower weak single (level 5)", "determinant double (level 6)"],
+  "backgrounds": ["vacancies", "neutral upper singles"],
+  "swaps_per_word": {
+   "0": 1,
+   "16": 44,
+   "18": 15
+  },
+  "registered_calls_in_a_word": ["swap_term", "ElectricField.apply_term"],
+  "swap_term_label_pairs_with_amplitude_one_and_labels_exchanged": 49
+ },
+ "registered_words": {
+  "0 1 2 3 4 5 6 7 8 9 10 11": "",
+  "0 5 6 3 2 11 8 1 9 4 7 10": "1-5 1-0 0-11 1-0 1-0 0-10 1-0 1-7 2-6 2-3 3-8 2-3 2-3 3-9 2-3 2-4",
+  "0 7 4 3 9 1 2 10 6 8 11 5": "1-7 1-0 0-10 1-0 1-0 0-11 1-0 1-5 2-4 2-3 3-9 2-3 2-3 3-8 2-3 2-6",
+  "0 10 9 3 8 7 4 11 2 6 5 1": "1-0 0-10 1-0 1-5 1-7 1-0 0-11 1-0 2-3 3-9 2-3 2-6 2-4 2-3 3-8 2-3",
+  "0 11 8 3 6 10 9 5 4 2 1 7": "1-0 0-11 1-0 1-7 1-5 1-0 0-10 1-0 2-3 3-8 2-3 2-4 2-6 2-3 3-9 2-3",
+  "1 0 3 2 6 7 4 5 11 10 9 8": "0-1 2-3 4-2 2-6 4-2 5-0 0-7 5-0 8-1 1-0 0-11 1-0 8-1 9-1 1-0 0-10 1-0 9-1",
+  "1 5 6 2 10 0 3 9 4 11 8 7": "0-1 0-5 2-6 2-3 4-2 2-10 4-2 4-3 3-8 4-3 7-1 1-9 7-1 7-0 0-11 7-0",
+  "1 7 4 2 3 8 11 0 10 6 5 9": "0-1 0-7 2-4 2-3 5-1 1-8 5-1 5-0 0-10 5-0 6-2 2-11 6-2 6-3 3-9 6-3",
+  "1 8 11 2 4 9 10 7 6 3 0 5": "0-1 0-1 1-8 0-1 0-7 7-6 0-7 0-10 2-11 2-4 4-5 2-4 2-3 3-9 2-3 2-3",
+  "1 9 10 2 11 5 6 8 3 4 7 0": "0-1 0-1 1-9 0-1 0-5 5-4 0-5 0-11 2-10 2-6 6-7 2-6 2-3 3-8 2-3 2-3",
+  "2 3 0 1 7 6 5 4 9 8 11 10": "0-10 10-2 0-10 1-8 8-3 1-8 4-2 2-6 6-7 2-6 4-2 5-0 0-7 7-6 0-7 5-0 8-9 10-11",
+  "2 4 7 1 8 3 0 11 5 9 10 6": "0-10 10-2 0-10 0-7 0-11 0-7 7-6 0-7 1-5 5-4 1-5 1-8 1-5 1-8 8-3 1-8",
+  "2 6 5 1 0 10 9 3 8 7 4 11": "0-10 10-2 0-10 0-5 0-10 0-5 5-4 0-5 1-7 7-6 1-7 1-9 1-7 1-8 8-3 1-8",
+  "2 10 9 1 5 11 8 6 7 0 3 4": "0-10 10-2 0-10 0-1 1-9 0-1 1-0 0-10 1-0 1-8 8-3 1-8 4-5 4-11 6-8 6-7",
+  "2 11 8 1 9 4 7 10 0 5 6 3": "0-10 10-2 0-10 0-1 1-8 0-1 1-0 0-11 1-0 1-8 8-3 1-8 4-9 4-5 6-7 6-10",
+  "3 2 1 0 5 4 7 6 10 11 8 9": "0-1 1-8 8-3 1-8 0-1 1-0 0-10 10-2 0-10 1-0 4-5 6-7 8-6 6-10 8-6 9-4 4-11 9-4",
+  "3 4 7 0 1 9 10 2 11 5 6 8": "0-1 1-8 8-3 1-8 0-1 1-5 5-4 1-5 2-6 6-7 2-6 5-9 6-10 8-1 1-0 0-11 1-0 8-1",
+  "3 6 5 0 11 2 1 8 7 10 9 4": "0-1 1-8 8-3 1-8 0-1 1-7 7-6 1-7 2-4 4-5 2-4 4-11 7-8 9-1 1-0 0-10 1-0 9-1",
+  "3 8 11 0 10 6 5 9 1 7 4 2": "0-1 1-8 8-3 1-8 0-1 1-8 2-11 4-2 2-10 4-2 5-0 0-7 7-6 0-7 5-0 7-1 1-9 7-1",
+  "3 9 10 0 7 8 11 4 5 1 2 6": "0-1 1-8 8-3 1-8 0-1 1-9 2-10 4-2 2-6 6-7 2-6 4-2 5-1 1-8 5-1 6-2 2-11 6-2",
+  "4 2 1 7 0 11 8 3 6 10 9 5": "0-5 5-4 0-5 1-0 0-10 10-2 0-10 1-0 3-6 6-7 3-6 5-11 6-8 9-1 1-0 0-10 1-0 9-1",
+  "4 3 0 7 10 2 1 9 8 6 5 11": "0-5 5-4 0-5 0-10 0-5 0-10 10-2 0-10 1-8 8-3 1-8 1-7 1-9 1-7 7-6 1-7",
+  "4 5 6 7 8 9 10 11 0 1 2 3": "0-5 5-4 0-5 0-1 1-8 0-1 1-5 1-9 2-6 2-10 3-6 6-7 3-6 3-2 2-11 3-2",
+  "4 9 10 7 6 3 0 5 1 8 11 2": "0-5 5-4 0-5 0-7 7-6 0-7 1-9 1-8 2-10 2-11 3-6 6-7 3-6 3-4 4-5 3-4",
+  "4 11 8 7 1 5 6 2 10 0 3 9": "0-5 5-4 0-5 0-1 0-11 0-1 1-9 0-1 2-3 3-8 2-3 2-10 2-3 2-6 6-7 2-6",
+  "5 0 3 6 8 1 2 11 10 7 4 9": "0-5 0-1 2-3 2-6 4-3 3-8 4-3 4-2 2-10 4-2 7-0 0-11 7-0 7-1 1-9 7-1",
+  "5 1 2 6 3 9 10 0 7 8 11 4": "0-5 0-1 1-9 0-1 0-1 1-8 0-1 0-7 3-6 3-2 2-10 3-2 3-2 2-11 3-2 3-4",
+  "5 4 7 6 10 11 8 9 3 2 1 0": "0-5 0-11 1-5 5-4 1-5 1-0 0-10 1-0 2-6 6-7 2-6 2-3 3-9 2-3 3-6 3-8",
+  "5 9 10 6 2 4 7 1 8 3 0 11": "0-5 0-5 5-4 0-5 0-10 10-2 0-10 0-10 1-9 1-8 8-3 1-8 1-7 7-6 1-7 1-7",
+  "5 11 8 6 7 0 3 4 2 10 9 1": "0-5 1-0 0-11 1-0 2-3 3-8 2-3 3-6 4-2 2-6 6-7 2-6 4-2 9-1 1-0 0-10 1-0 9-1",
+  "6 2 1 5 9 3 0 10 11 4 7 8": "0-7 7-6 0-7 1-0 0-10 10-2 0-10 1-0 3-4 4-5 3-4 4-9 7-10 8-1 1-0 0-11 1-0 8-1",
+  "6 3 0 5 1 8 11 2 4 9 10 7": "0-7 7-6 0-7 0-11 0-7 0-10 10-2 0-10 1-8 8-3 1-8 1-5 1-8 1-5 5-4 1-5",
+  "6 7 4 5 11 10 9 8 1 0 3 2": "0-7 7-6 0-7 0-1 1-9 0-1 1-7 1-8 2-4 2-11 3-4 4-5 3-4 3-2 2-10 3-2",
+  "6 8 11 5 0 7 4 3 9 1 2 10": "0-7 7-6 0-7 0-5 5-4 0-5 1-8 1-9 2-11 2-10 3-4 4-5 3-4 3-6 6-7 3-6",
+  "6 10 9 5 4 2 1 7 0 11 8 3": "0-7 7-6 0-7 0-1 0-10 0-1 1-8 0-1 2-3 3-9 2-3 2-11 2-3 2-4 4-5 2-4",
+  "7 0 3 4 2 10 9 1 5 11 8 6": "0-7 0-1 2-3 2-4 5-0 0-10 5-0 5-1 1-8 5-1 6-3 3-9 6-3 6-2 2-11 6-2",
+  "7 1 2 4 11 0 3 8 9 5 6 10": "0-7 0-1 1-8 0-1 0-1 1-9 0-1 0-5 3-4 3-2 2-11 3-2 3-2 2-10 3-2 3-6",
+  "7 6 5 4 9 8 11 10 2 3 0 1": "0-7 0-10 1-7 7-6 1-7 1-0 0-11 1-0 2-4 4-5 2-4 2-3 3-8 2-3 3-4 3-9",
+  "7 8 11 4 5 1 2 6 3 9 10 0": "0-7 0-7 7-6 0-7 0-10 10-2 0-10 0-11 1-8 1-8 8-3 1-8 1-5 5-4 1-5 1-5",
+  "7 10 9 4 3 6 5 0 11 2 1 8": "0-7 1-0 0-10 1-0 2-3 3-9 2-3 3-4 5-0 0-7 7-6 0-7 5-0 8-1 1-0 0-11 1-0 8-1",
+  "8 1 2 11 10 7 4 9 5 0 3 6": "0-1 1-8 0-1 0-5 0-7 0-1 1-9 0-1 3-2 2-11 3-2 3-6 3-4 3-2 2-10 3-2",
+  "8 3 0 11 5 9 10 6 2 4 7 1": "0-1 1-8 0-1 0-10 10-2 0-10 1-8 8-3 1-8 1-0 0-11 1-0 4-5 4-9 6-10 6-7",
+  "8 6 5 11 4 3 0 7 10 2 1 9": "0-1 1-8 0-1 0-10 0-1 0-7 7-6 0-7 2-4 4-5 2-4 2-3 2-11 2-3 3-9 2-3",
+  "8 7 4 11 2 6 5 1 0 10 9 3": "0-1 1-8 0-1 1-7 2-4 3-2 2-11 3-2 5-0 0-7 7-6 0-7 5-0 9-1 1-0 0-10 1-0 9-1",
+  "8 9 10 11 0 1 2 3 4 5 6 7": "0-1 1-8 0-1 0-5 5-4 0-5 1-9 1-5 2-10 2-6 3-2 2-11 3-2 3-6 6-7 3-6",
+  "9 1 2 10 6 8 11 5 0 7 4 3": "0-1 1-9 0-1 0-7 0-5 0-1 1-8 0-1 3-2 2-10 3-2 3-4 3-6 3-2 2-11 3-2",
+  "9 3 0 10 11 4 7 8 6 2 1 5": "0-1 1-9 0-1 0-10 10-2 0-10 1-8 8-3 1-8 1-0 0-10 1-0 4-11 4-5 6-7 6-8",
+  "9 4 7 10 0 5 6 3 2 11 8 1": "0-1 1-9 0-1 0-11 0-1 0-5 5-4 0-5 2-6 6-7 2-6 2-3 2-10 2-3 3-8 2-3",
+  "9 5 6 10 7 1 2 4 11 0 3 8": "0-1 1-9 0-1 1-5 2-6 3-2 2-10 3-2 4-2 2-6 6-7 2-6 4-2 8-1 1-0 0-11 1-0 8-1",
+  "9 8 11 10 2 3 0 1 7 6 5 4": "0-1 1-9 0-1 0-7 7-6 0-7 1-8 1-7 2-11 2-4 3-2 2-10 3-2 3-4 4-5 3-4",
+  "10 0 3 9 4 11 8 7 1 5 6 2": "0-10 0-7 7-6 0-7 0-1 1-8 0-1 0-1 2-3 2-3 3-9 2-3 2-4 4-5 2-4 2-11",
+  "10 2 1 9 8 6 5 11 4 3 0 7": "0-10 1-0 0-10 10-2 0-10 1-0 3-9 4-3 3-8 4-3 5-0 0-7 7-6 0-7 5-0 7-0 0-11 7-0",
+  "10 6 5 9 1 7 4 2 3 8 11 0": "0-10 0-11 1-7 7-6 1-7 1-5 5-4 1-5 2-4 4-5 2-4 2-6 6-7 2-6 3-9 3-8",
+  "10 7 4 9 5 0 3 6 8 1 2 11": "0-10 0-10 10-2 0-10 0-5 5-4 0-5 0-5 1-7 1-7 7-6 1-7 1-8 8-3 1-8 1-9",
+  "10 11 8 9 3 2 1 0 5 4 7 6": "0-10 0-7 1-0 0-11 1-0 1-7 7-6 1-7 2-3 3-8 2-3 2-4 4-5 2-4 3-9 3-4",
+  "11 0 3 8 9 5 6 10 7 1 2 4": "0-11 0-5 5-4 0-5 0-1 1-9 0-1 0-1 2-3 2-3 3-8 2-3 2-6 6-7 2-6 2-10",
+  "11 2 1 8 7 10 9 4 3 6 5 0": "0-11 1-0 0-10 10-2 0-10 1-0 3-8 4-2 2-6 6-7 2-6 4-2 5-0 0-10 5-0 6-3 3-9 6-3",
+  "11 4 7 8 6 2 1 5 9 3 0 10": "0-11 0-10 1-5 5-4 1-5 1-7 7-6 1-7 2-6 6-7 2-6 2-4 4-5 2-4 3-8 3-9",
+  "11 5 6 8 3 4 7 0 1 9 10 2": "0-11 0-10 10-2 0-10 0-7 7-6 0-7 0-7 1-5 1-5 5-4 1-5 1-8 8-3 1-8 1-8",
+  "11 10 9 8 1 0 3 2 6 7 4 5": "0-11 0-5 1-0 0-10 1-0 1-5 5-4 1-5 2-3 3-9 2-3 2-6 6-7 2-6 3-8 3-6"
+ },
+ "part2_identity_words": {
+  "opposite_orders_of_perpendicular_half_turns": {
+   "pairs_x_ports": 180,
+   "same_address_both_orders_amplitudes_one": 180,
+   "same_flux_word_both_orders": 16,
+   "commutator_loop_address_home_amplitude_one": 180,
+   "commutator_loop_flux_word_home": 16,
+   "code_and_cut_minus_e": 180,
+   "perpendicular_pairs": 15,
+   "path_meter_bright_reader_H": "1",
+   "from_the_sharp_arrival_port_pairs_whose_two_orders_leave_identical_records": [
+    {"half_turns": [[2, 3, 0, 1, 7, 6, 5, 4, 9, 8, 11, 10], [3, 2, 1, 0, 5, 4, 7, 6, 10, 11, 8, 9]], "both_orders_end_at_port": 0},
+    {"half_turns": [[3, 9, 10, 0, 7, 8, 11, 4, 5, 1, 2, 6], [4, 2, 1, 7, 0, 11, 8, 3, 6, 10, 9, 5]], "both_orders_end_at_port": 10}
+   ],
+   "path_meter_bright_reader_S_on_a_sharp_address": "1 where both orders leave the same flux word, else 1/2"
+  },
+  "certificate_word_of_the_central_element": {
+   "word_in_vertex_turns": [2, 2, 6, 2, 2, 6],
+   "ports": 12,
+   "address_home_amplitude_one": 12,
+   "flux_word_home": 4,
+   "code_and_cut_minus_e": 12,
+   "ports_where_the_flux_word_is_home": [1, 2, 9, 10],
+   "from_the_sharp_arrival_port_bright_under_both_readers": "1",
+   "each_generator_occurs_an_even_number_of_times": true,
+   "path_meter_bright_reader_H": "1"
+  },
+  "readings_unable_to_fail": {
+   "why_two_half_turns_and_full_turns": "compile_rotation books every transposition along one route and back, so each stock retraces its route and every link phase cancels: with a planted link sign and with a planted unit of face flux both readings stay the same (part 8)",
+   "two_half_turns_about_one_axis": {
+    "axes_x_ports": 180,
+    "complete_sharp_record_home_amplitude_one": 180,
+    "path_meter_bright_under_both_readers": "1"
+   },
+   "full_turns_about_one_axis": {
+    "words_x_ports": 708,
+    "address_home_amplitude_one": 708,
+    "flux_word_home": 708,
+    "code_and_cut_minus_e": 708,
+    "axes": {
+     "72_and_144_degrees": 24,
+     "120_degrees": 20,
+     "180_degrees": 15
+    },
+    "path_meter_bright_reader_H": "1",
+    "path_meter_bright_reader_S": "1 where the flux word is home"
+   },
+   "registered_preparation_k_turns_about_the_arrival_bearing": {
+    "why": "the arrival port is a fixed point of the turn, so the charged stock stays at its port whatever the word; with the last term of the word dropped the record stays the same (part 8)",
+    "turn": [7, 1, 2, 4, 11, 0, 3, 8, 9, 5, 6, 10],
+    "fixed_ports": [1, 2],
+    "series": [
+     {"k": 1, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 2, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 3, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 4, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 5, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 6, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 7, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 8, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 9, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"},
+     {"k": 10, "address": 1, "amplitude": "1", "flux_word_equals_parked_arm": true, "code_and_cut_minus_e": true, "path_meter_bright": "1"}
+    ],
+    "record_after_every_turn_identical_to_the_record_before": true,
+    "a_flip_of_any_fixed_analyzer_after_one_and_two_turns": ["0", "0"],
+    "b_bright_k_1_to_10": ["1", "1", "1", "1", "1", "1", "1", "1", "1", "1"]
+   }
+  }
+ },
+ "part3_census": {
+  "label": "a diagnostic of the address register under the field-held reader H; no finding about spin",
+  "address_record_under_the_sixty_turns": {
+   "decomposition": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "5": 1
+   },
+   "group_closed_order": 60,
+   "rank_of_the_span_of_the_sixty_permutation_matrices": 44,
+   "commutant_dimension": 4,
+   "subspaces_mapped_into_themselves": 16,
+   "their_dimensions": [0, 1, 3, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 9, 11, 12],
+   "two_dimensional_among_them": 0
+  },
+  "with_the_second_charge_minus_e_level": {
+   "record": "span{lower single, determinant double} x address; every turn acts as the identity on the level",
+   "decomposition": {
+    "1": 2,
+    "3": 2,
+    "3'": 2,
+    "5": 2
+   },
+   "two_dimensional_invariant_subspaces": "one, span{lower, double} x uniform pattern: a sum of components W_a x V_a has dimension 2 only with W_1 of dimension 2",
+   "turn_on_them": "identity"
+  },
+  "turn_about_the_arrival_bearing": {
+   "cycles": [[0, 7, 8, 9, 5], [1], [2], [3, 4, 11, 10, 6]],
+   "eigenvalue_exp(2 pi i m/5)_multiplicity": {
+    "0": 4,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2
+   }
+  }
+ },
+ "part4_address_doublets_about_the_arrival_bearing": {
+  "reader": "H: each turn acts on address amplitudes by the port map, with amplitude one on every sharp address as part 1 found with the registered words",
+  "analyzer_of_the_doublet_m=0_with_m=1": {
+   "difference_of_the_mean_bearings_of_its_two_outcomes_along_the_arrival_bearing": "0",
+   "length_squared_of_that_difference": "4/5",
+   "cosine_between_the_difference_before_and_after_one_turn": "-1/4 + 1/4*sqrt(5)",
+   "cos_72_degrees": "-1/4 + 1/4*sqrt(5)"
+  },
+  "arrival port (m=0) with m=1 on the five neighbours": {
+   "characters_m": [0, 1],
+   "a_flip_after_one_and_two_turns": ["5/8 - 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 + 1/2*sqrt(5)",
+   "b_bright_k_1_to_10": ["11/16 + 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "1", "11/16 + 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "1"],
+   "b_bright_float": [0.827254, 0.547746, 0.547746, 0.827254, 1.0, 0.827254, 0.547746, 0.547746, 0.827254, 1.0],
+   "c_code_charge_and_cut": "-e on every term (part 1)"
+  },
+  "m=0 with m=1 on the five neighbours": {
+   "characters_m": [0, 1],
+   "a_flip_after_one_and_two_turns": ["5/8 - 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 + 1/2*sqrt(5)",
+   "b_bright_k_1_to_10": ["11/16 + 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "1", "11/16 + 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "1"],
+   "b_bright_float": [0.827254, 0.547746, 0.547746, 0.827254, 1.0, 0.827254, 0.547746, 0.547746, 0.827254, 1.0],
+   "c_code_charge_and_cut": "-e on every term (part 1)"
+  },
+  "m=0 with m=2 on the five neighbours": {
+   "characters_m": [0, 2],
+   "a_flip_after_one_and_two_turns": ["5/8 + 1/8*sqrt(5)", "5/8 - 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 - 1/2*sqrt(5)",
+   "b_bright_k_1_to_10": ["11/16 - 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "1", "11/16 - 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "11/16 + 1/16*sqrt(5)", "11/16 - 1/16*sqrt(5)", "1"],
+   "b_bright_float": [0.547746, 0.827254, 0.827254, 0.547746, 1.0, 0.547746, 0.827254, 0.827254, 0.547746, 1.0],
+   "c_code_charge_and_cut": "-e on every term (part 1)"
+  },
+  "m=1 with m=-1 on the five neighbours": {
+   "characters_m": [1, -1],
+   "a_flip_after_one_and_two_turns": ["5/8 + 1/8*sqrt(5)", "5/8 - 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 - 1/2*sqrt(5)",
+   "b_bright_k_1_to_10": ["3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "1", "3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "1"],
+   "b_bright_float": [0.654508, 0.095492, 0.095492, 0.654508, 1.0, 0.654508, 0.095492, 0.095492, 0.654508, 1.0],
+   "c_code_charge_and_cut": "-e on every term (part 1)"
+  },
+  "m=2 with m=-2 on the five neighbours": {
+   "characters_m": [2, -2],
+   "a_flip_after_one_and_two_turns": ["5/8 - 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 + 1/2*sqrt(5)",
+   "b_bright_k_1_to_10": ["3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "1", "3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "1"],
+   "b_bright_float": [0.095492, 0.654508, 0.654508, 0.095492, 1.0, 0.095492, 0.654508, 0.654508, 0.095492, 1.0],
+   "c_code_charge_and_cut": "-e on every term (part 1)"
+  }
+ },
+ "part5_reading_d_on_address_filter_families": {
+  "families": {
+   "m=0": {
+    "families_sampled": 12,
+    "sum_of_face_phases_over_2pi": [0, 10],
+    "families_with_a_vanishing_overlap": 1
+   },
+   "m=1": {
+    "families_sampled": 14,
+    "sum_of_face_phases_over_2pi": [-8, 2],
+    "families_with_a_vanishing_overlap": 0
+   },
+   "m=2": {
+    "families_sampled": 14,
+    "sum_of_face_phases_over_2pi": [-6, 4],
+    "families_with_a_vanishing_overlap": 0
+   },
+   "m=-2": {
+    "families_sampled": 14,
+    "sum_of_face_phases_over_2pi": [-4, 6],
+    "families_with_a_vanishing_overlap": 0
+   },
+   "m=-1": {
+    "families_sampled": 14,
+    "sum_of_face_phases_over_2pi": [-2, 8],
+    "families_with_a_vanishing_overlap": 0
+   }
+  },
+  "all_values_of_the_sum_over_2pi": [-8, -6, -4, -2, 0, 2, 4, 6, 8, 10],
+  "all_even": true,
+  "the_value_1_occurs": false,
+  "branch_convention": "a face phase of pi is counted as +pi, which gives the value 10; the other branch gives -10",
+  "structural_statement": "for a linear representation of the sixty turns the face phase is 2 pi (3 m j)/5 plus 0 or pi, so the sum over twenty faces is an even multiple of 2 pi"
+ },
+ "reading_e_registered": {
+  "faces": 20,
+  "address_home_amplitude_modulus_one": 20,
+  "seams_with_a_flux_change": 60,
+  "code_and_cut_minus_e": 20,
+  "loop_phase_per_face_in_units_of_pi_over_10": [0],
+  "sum_of_loop_phases_over_2pi_reader_H": "0",
+  "reader_S_in_phase_and_quadrature_bright": ["1/2", "1/2"],
+  "reader_S_reads_a_loop_phase": false
+ },
+ "part6_chamber": {
+  "chamber": 1431127699,
+  "entry_port": 0,
+  "mouths": [0, 2, 8],
+  "band_of_energy_43_on_the_closed_cell": {
+   "dimension": 5,
+   "type": "5",
+   "twice_the_energy": 86
+  },
+  "compact_doublet": {
+   "dimension": 2,
+   "contains_the_recorded_mode": true,
+   "ports_where_every_vector_vanishes": [0, 1, 2, 3, 8, 11],
+   "those_are_the_mouths_and_their_antipodes": true
+  },
+  "turns_that_map_the_doublet_into_itself": {
+   "count_of_sixty": 6,
+   "orders_and_traces": {
+    "order 1, trace 2": 1,
+    "order 2, trace 0": 3,
+    "order 3, trace -1": 2
+   },
+   "contains_two_commuting_half_turns": false,
+   "two_half_turns_about_each_of_its_three_axes_act_as_the_identity_on_the_doublet": true,
+   "bloch_character_equals_that_of_a_spin_half_doublet_on_these_turns": true
+  },
+  "turn_of_120_degrees_about_the_mouth_axis": {
+   "port_map": [2, 11, 8, 1, 9, 4, 7, 10, 0, 5, 6, 3],
+   "word_equals_the_recorded_word": true,
+   "return_overlap_after_1_2_3_turns": ["-1/2", "-1/2", "1"],
+   "fixed_analyzer_flip_after_1_and_2_turns": ["3/4", "3/4"],
+   "planted_type_2_doublet_under_the_same_turn": {
+    "lift_of_order_3": {
+     "certificate_word": [2, 6, 6, 6],
+     "return_overlap_after_1_2_3_turns": ["-1/2", "-1/2", "1"],
+     "flip_after_1_and_2_turns": ["3/4", "3/4"]
+    },
+    "lift_of_order_6": {
+     "certificate_word": [2, 2, 6, 6, 2],
+     "return_overlap_after_1_2_3_turns": ["1/2", "-1/2", "-1"],
+     "flip_after_1_and_2_turns": ["3/4", "3/4"]
+    }
+   },
+   "doublet_equals_the_type_2_lift_of_order_3_in_returns_and_flips": true
+  },
+  "turn_of_72_degrees_about_the_entry_bearing_on_the_recorded_mode": {
+   "port_map": [0, 5, 6, 3, 2, 11, 8, 1, 9, 4, 7, 10],
+   "series": [
+    {"k": 1, "analyzer_reads_the_prepared_outcome": "1/36", "analyzer_flip": "1/12", "outside_the_doublet": "8/9", "path_meter_bright": "7/12"},
+    {"k": 2, "analyzer_reads_the_prepared_outcome": "4/9", "analyzer_flip": "1/3", "outside_the_doublet": "2/9", "path_meter_bright": "1/6"},
+    {"k": 3, "analyzer_reads_the_prepared_outcome": "4/9", "analyzer_flip": "1/3", "outside_the_doublet": "2/9", "path_meter_bright": "1/6"},
+    {"k": 4, "analyzer_reads_the_prepared_outcome": "1/36", "analyzer_flip": "1/12", "outside_the_doublet": "8/9", "path_meter_bright": "7/12"},
+    {"k": 5, "analyzer_reads_the_prepared_outcome": "1", "analyzer_flip": "0", "outside_the_doublet": "0", "path_meter_bright": "1"},
+    {"k": 6, "analyzer_reads_the_prepared_outcome": "1/36", "analyzer_flip": "1/12", "outside_the_doublet": "8/9", "path_meter_bright": "7/12"},
+    {"k": 7, "analyzer_reads_the_prepared_outcome": "4/9", "analyzer_flip": "1/3", "outside_the_doublet": "2/9", "path_meter_bright": "1/6"},
+    {"k": 8, "analyzer_reads_the_prepared_outcome": "4/9", "analyzer_flip": "1/3", "outside_the_doublet": "2/9", "path_meter_bright": "1/6"},
+    {"k": 9, "analyzer_reads_the_prepared_outcome": "1/36", "analyzer_flip": "1/12", "outside_the_doublet": "8/9", "path_meter_bright": "7/12"},
+    {"k": 10, "analyzer_reads_the_prepared_outcome": "1", "analyzer_flip": "0", "outside_the_doublet": "0", "path_meter_bright": "1"}
+   ]
+  },
+  "smallest_record_containing_the_doublet": {
+   "under_the_72_degree_turn_about_the_entry_bearing": 4,
+   "under_all_sixty_turns": 5
+  },
+  "opposite_orders_of_perpendicular_half_turns_on_the_43_band": {
+   "pairs_x_band_vectors": 75,
+   "both_orders_equal": 75
+  }
+ },
+ "part7_controls": {
+  "C1_planted_type_2_record_code_held": {
+   "b_prime_two_half_turns_equal_minus_identity_on_all_15_axes_both_lifts": true,
+   "one_turn": "lift of trace 2 cos 36 about the arrival bearing, certificate word [2, 2, 2, 6, 2, 2, 6]",
+   "a_flip_after_one_and_two_turns": ["5/8 - 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 + 1/2*sqrt(5)",
+   "b_bright_k_1_to_10": ["5/8 + 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "5/8 - 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "0", "3/8 - 1/8*sqrt(5)", "5/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)", "1"],
+   "b_bright_k_1_to_10_other_lift": {
+    "certificate_word": [2],
+    "values": ["3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "1", "3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "1"]
+   },
+   "b_prime_opposite_orders_anticommute_on_all_15_pairs": true,
+   "b_prime_certificate_word_equals_minus_identity": true,
+   "b_prime_path_meter_bright": "0",
+   "c_code_charge_and_cut": "-e on every term: the code is held and the address word is that of part 1",
+   "d_face_phase_in_units_of_pi_over_10": 1,
+   "d_sum_over_2pi": "1",
+   "e_sum_over_2pi": "0 (the address word carries the unit amplitudes of the registered run)"
+  },
+  "C2_declared_weak_lift": {
+   "b_prime_two_half_turns_equal_minus_identity_on_all_15_axes_both_lifts": true,
+   "a_flip_after_one_and_two_turns": ["5/8 + 1/8*sqrt(5)", "5/8 - 1/8*sqrt(5)"],
+   "a_ratio_two_to_one": "3/2 - 1/2*sqrt(5)",
+   "registered_record_ratio": 0.3847809997981565,
+   "registered_record_interval_joint_99": [0.36444290080039604, 0.40573458394303935],
+   "c_code_charge_minus_e_probability_after_the_first_turn": "3/8 - 1/8*sqrt(5)",
+   "c_closed_cut_after_the_first_turn_thirds": -3,
+   "c_probability_that_code_reader_and_cut_disagree": "5/8 + 1/8*sqrt(5)",
+   "b_bright_k_1_to_10_word_[2]": ["3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "1", "3/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "1"],
+   "b_bright_k_1_to_10_long_word": ["5/8 - 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)", "3/8 + 1/8*sqrt(5)", "0", "3/8 + 1/8*sqrt(5)", "5/8 + 1/8*sqrt(5)", "3/8 - 1/8*sqrt(5)", "5/8 - 1/8*sqrt(5)", "1"],
+   "b_prime_opposite_orders_anticommute_on_all_15_pairs": true,
+   "b_prime_certificate_word_equals_minus_identity": true,
+   "d_face_phase_in_units_of_pi_over_10": 7,
+   "d_sum_over_2pi": "7"
+  },
+  "C3_planted_unit_of_face_flux": {
+   "planted": "amplitude zeta20^n(a,b) when the charge -e stock crosses seam a-b; the code is untouched",
+   "loop_exponent_in_the_sense_of_reading_e_on_19_faces_and_on_the_root_face": [1, -19],
+   "through_the_booked_words_alone": {
+    "e_loop_reader": {
+     "faces": 20,
+     "address_home_amplitude_modulus_one": 20,
+     "seams_with_a_flux_change": 60,
+     "code_and_cut_minus_e": 20,
+     "loop_phase_per_face_in_units_of_pi_over_10": [1],
+     "sum_of_loop_phases_over_2pi_reader_H": "1",
+     "reader_S_in_phase_and_quadrature_bright": ["1/2", "1/2"],
+     "reader_S_reads_a_loop_phase": false
+    },
+    "single_words_of_four_turns": {
+     "words_x_ports": 48,
+     "address_follows_the_port_map_modulus_one_code_and_cut_minus_e": 48
+    },
+    "opposite_orders": {
+     "pairs_x_ports": 180,
+     "read_plus_one": 28,
+     "read_minus_one": 60,
+     "read_another_phase": 92,
+     "exponent_difference_counts": {
+      "0": 28,
+      "2": 8,
+      "4": 10,
+      "6": 10,
+      "8": 18,
+      "10": 60,
+      "12": 18,
+      "14": 10,
+      "16": 10,
+      "18": 8
+     }
+    },
+    "certificate_word_exponent_per_port": [10, 0, 0, 10, 9, 5, 16, 9, 5, 0, 0, 16],
+    "certificate_word_ports_at_plus_one": 4,
+    "commutator_loop_of_the_pair_on_file_exponent_per_port": [10, 10, 10, 10, 10, 0, 0, 10, 10, 0, 0, 10],
+    "commutator_loop_of_the_pair_on_file_ports_at_minus_one": 8,
+    "two_half_turns_about_one_axis_at_plus_one": [180, 180],
+    "full_turns_about_one_axis_at_plus_one": [708, 708],
+    "k_series_from_the_arrival_port_at_plus_one": [10, 10]
+   },
+   "with_compensator_phases_that_R_applies_a_commissioned_operation": {
+    "apparatus": "magnetic turn of g: the port map g with the phase zeta20^d_g(p) at port p, applied by the receiver port by port; it commutes with the planted hopping matrix; no booked word enters these readings",
+    "b_prime_opposite_orders": {
+     "pairs_x_ports": 180,
+     "orders_differ_by_ten_twentieths": 180,
+     "orders_agree": 0
+    },
+    "lean_order_phase_states_the_same_ten_twentieths": true,
+    "hopping_levels_and_multiplicities_float": {
+     "-1.902113": 6,
+     "0.726543": 4,
+     "4.253254": 2
+    },
+    "lowest_band_dimension": 2,
+    "lowest_band_half_angle_of_the_72_degree_turn_degrees": 36.0,
+    "a_flip_after_one_and_two_turns_float": [0.345491502813, 0.904508497187],
+    "b_bright_k_1_to_10_float": [0.904508497187, 0.654508497187, 0.345491502813, 0.095491502813, 0.0, 0.095491502813, 0.345491502813, 0.654508497187, 0.904508497187, 1.0],
+    "d_face_phase_over_pi_over_10_float_min_max": [1.0, 1.0],
+    "d_sum_over_2pi_float": 1.0
+   }
+  },
+  "C3_altered_amounts_of_planted_face_flux": {
+   "0 units": {
+    "booked_words_alone_e_sum_of_loop_phases_over_2pi": "0",
+    "with_compensator_phases_opposite_orders": {
+     "pairs_x_ports": 180,
+     "orders_differ_by_ten_twentieths": 0,
+     "orders_agree": 180
+    },
+    "lowest_band_dimension_float": 1
+   },
+   "2 units": {
+    "booked_words_alone_e_sum_of_loop_phases_over_2pi": "2",
+    "with_compensator_phases_opposite_orders": {
+     "pairs_x_ports": 180,
+     "orders_differ_by_ten_twentieths": 0,
+     "orders_agree": 180
+    },
+    "lowest_band_dimension_float": 3
+   }
+  }
+ },
+ "part8_reader_checks": {
+  "planted_link_sign_on_seam_0_1": {
+   "opposite_orders": {
+    "pairs_x_ports": 180,
+    "read_plus_one": 76,
+    "read_minus_one": 104,
+    "read_another_phase": 0,
+    "exponent_difference_counts": {
+     "0": 76,
+     "10": 104
+    }
+   },
+   "certificate_word_exponent_per_port": [10, 0, 0, 10, 0, 10, 0, 0, 10, 0, 0, 0],
+   "certificate_word_ports_at_plus_one": 8,
+   "commutator_loop_of_the_pair_on_file_exponent_per_port": [10, 0, 0, 10, 0, 10, 10, 0, 10, 10, 10, 10],
+   "commutator_loop_of_the_pair_on_file_ports_at_minus_one": 8,
+   "two_half_turns_about_one_axis_at_plus_one": [180, 180],
+   "full_turns_about_one_axis_at_plus_one": [708, 708],
+   "k_series_from_the_arrival_port_at_plus_one": [10, 10]
+  },
+  "word_of_the_turn_about_the_arrival_bearing_without_its_last_term": {
+   "terms": 15,
+   "port_map": [7, 1, 2, 4, 11, 0, 6, 8, 9, 5, 3, 10],
+   "is_one_of_the_sixty_port_maps": false,
+   "keeps_the_arrival_port": true,
+   "record_from_the_arrival_port_identical_at_k_1_to_5": true
+  }
+ },
+ "records_on_file": {
+  "radial_record_face_phase_geometry_and_weak": ["1*pi/10", "7*pi/10"],
+  "transport_record_full_turn_of_three_120_degree_turns_bright_dark": [11661, 0],
+  "that_word_with_the_registered_electric_exchange_complete_record_home_on_ports": 12,
+  "orbital_record_opposite_orders_at_the_free_receiver_bright_dark": [2846, 0],
+  "orbital_record_commutator_loop_on_the_chamber_bright_dark": [591, 0],
+  "orbital_record_sign_sensitive_control_bright_dark": [0, 625],
+  "that_pair_of_half_turns": [[3, 4, 7, 0, 1, 9, 10, 2, 11, 5, 6, 8], [8, 7, 4, 11, 2, 6, 5, 1, 0, 10, 9, 3]],
+  "that_pair_with_the_registered_electric_exchange": {
+   "ports": 12,
+   "two_orders_reach_the_same_address": 12,
+   "two_orders_leave_the_same_flux_word": 0,
+   "commutator_loop_address_home": 12,
+   "commutator_loop_flux_word_home": 0,
+   "from_the_arrival_port_seams_changed_by_order_a_then_b": [[1, 5], [2, 4], [4, 5]],
+   "from_the_arrival_port_seams_changed_by_order_b_then_a": [[1, 7], [2, 6], [6, 7]],
+   "commutator_loop_seams_changed_per_port": [6, 6, 6, 6, 6, 8, 8, 6, 6, 8, 8, 6],
+   "reading": "1 with the field held (H); 1/2 with sharp flux words (S), which a bare spin-1/2 attachment also reads"
+  }
+ },
+ "lean_file": {
+  "turn2_and_turn6_are_the_certificate_maps_of_the_words_[2]_and_[6]": true,
+  "halfR_and_halfS_are_turnR_and_turnS_of_SourceLaw.MagneticVacancy": true,
+  "halfR_and_halfS_are_commuting_half_turns_among_the_sixty_port_maps": true
+ }
+}

@@ -1,0 +1,512 @@
+{
+ "test": "One body or a relay (row 02, Step 1), method A: Python, registered electric law",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 1,
+ "owners": 80,
+ "scope": "declared test",
+ "charges_of_the_five_codes_in_thirds_of_e": [1, 1, 1, 0, -3],
+ "inputs_sha256": {
+  "release manifest level1/manifest.json (constant of this script)": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "runs/level1-seed2026120113.npz, as listed in the manifest": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "primary rows, as listed in the manifest": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "openwave/row_30/material-routes.json": "93bf317115311848c905da56f2d79dad342e9bf8cf3061f989f63d993323e415",
+  "electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806"
+ },
+ "reconstruction": {
+  "registered_pass_field_mismatches_against_archived_rows": 0,
+  "services_strict_quiet_abstained": [3, 102, 15],
+  "settled_loads_0_1_2": [9, 62, 9],
+  "home_loads_0_1_2": [12, 56, 12],
+  "enrolled_contacts": 105,
+  "enrolled_edge_list_equals_row_30_record": true,
+  "registered_strict_edge_indices": [4, 19, 38],
+  "registered_strict_edges_equal_row_30_record": true,
+  "launches_in_row_30_record": 136,
+  "launches_with_path_or_guard_edges_differing_from_the_record": 0
+ },
+ "one_seam_calibration_of_the_readers": {
+  "peer holds a vacancy": {
+   "native service: M at the launch owner, M at the peer": ["1", "0"],
+   "booked exchange: M at the launch owner, M at the peer, L at the peer": ["0", "11/25", "1"],
+   "exchange and its inverse: M at the launch owner": "1"
+  },
+  "peer holds a Choi single": {
+   "native service: M at the launch owner, M at the peer": ["1", "1/25"],
+   "booked exchange: M at the launch owner, M at the peer, L at the peer": ["1/25", "11/25", "1"],
+   "exchange and its inverse: M at the launch owner": "1"
+  },
+  "peer holds a double": {
+   "native service: M at the launch owner, M at the peer": ["1", "0"],
+   "booked exchange: M at the launch owner, M at the peer, L at the peer": ["0", "11/25", "1"],
+   "exchange and its inverse: M at the launch owner": "1"
+  },
+  "tagged stock on the three colour codes": {
+   "booked exchange onto a vacancy: M at the peer": "1",
+   "independent colour stock at the peer: M at the peer": "1/9"
+  }
+ },
+ "summary": {
+  "launches": 136,
+  "launches_by_sign": {
+   "-1": 68,
+   "1": 68
+  },
+  "difference_ends_at_another_owner": 42,
+  "difference_stays_at_the_launch_owner": 94,
+  "paths_by_number_of_hops": {
+   "1": 37,
+   "2": 4,
+   "3": 1
+  },
+  "largest_number_of_load_changes_of_one_owner_in_one_replica": 1,
+  "code_stock_launches (V+ and V-)": {
+   "launches": 68,
+   "difference_stays_at_the_launch_owner": 47,
+   "difference_ends_at_another_owner": 21,
+   "decision_where_the_difference_ends_at_another_owner": {
+    "relay (M_end, L_end <= 1/25 and M_home = 1)": 21,
+    "one body (L_end = 1 and M_home <= 1/25)": 0,
+    "other": 0
+   },
+   "M_home": {
+    "1": 68
+   },
+   "M_end_where_the_difference_ends_at_another_owner": {
+    "0": 18,
+    "1/25": 3
+   },
+   "first_hop": {
+    "the loaded replica stays as it is; the other replica writes": 21
+   }
+  },
+  "double_launches (D+ and D-), not decided": {
+   "reason": "the detector reads the load-one stock of the replica without the extra load",
+   "launches": 68,
+   "difference_stays_at_the_launch_owner": 47,
+   "difference_ends_at_another_owner": 21,
+   "M_home_on_that_stock": {
+    "1": 68
+   },
+   "M_end_on_that_stock_where_the_difference_ends_at_another_owner": {
+    "0": 20,
+    "1/25": 1
+   },
+   "with_a_weak_half_at_the_end_owner_in_the_loaded_replica": 20,
+   "first_hop": {
+    "a double of the loaded replica splits across the seam": 21
+   }
+  },
+  "M_home_all_launches": {
+   "1": 136
+  },
+  "distinct_readings_of_the_launch_owner": {
+   "distinct pairs of replica and owner": 80,
+   "registered singles, each read through one V- and one D+ launch": 56,
+   "launch replicas of V+ and D-": 24
+  },
+  "M_end_where_the_difference_ends_at_another_owner": {
+   "0": 38,
+   "1/25": 4
+  },
+  "L_end_where_the_difference_ends_at_another_owner": {
+   "0": 38,
+   "1/25": 4
+  },
+  "M_end_where_the_difference_stays": {
+   "1": 94
+  },
+  "launches_ending_at_another_owner_that_read_1_over_25_there_exactly_when_the_path_has_an_even_number_of_hops": 42,
+  "closed_form_matches_all_owner_profiles": true,
+  "owners_above_1_over_25_is_the_launch_owner_only": true,
+  "by_kind": {
+   "V+": {
+    "launches": 12,
+    "tagged_replica": "launch",
+    "loaded_replica": "launch",
+    "difference_stays_at_the_launch_owner": 9,
+    "difference_ends_at_another_owner": 3,
+    "hops_histogram": {
+     "0": 9,
+     "1": 2,
+     "2": 1
+    },
+    "M_home": {
+     "1": 12
+    },
+    "M_end_where_the_difference_ends_at_another_owner": {
+     "0": 2,
+     "1/25": 1
+    },
+    "L_end_where_the_difference_ends_at_another_owner": {
+     "0": 2,
+     "1/25": 1
+    },
+    "end_stock_in_tagged_replica": {
+     "own prepared double": 2,
+     "weak half": 1
+    },
+    "end_stock_in_other_replica": {
+     "vacancy": 1,
+     "weak half": 2
+    },
+    "end_stock_in_loaded_replica": {
+     "own prepared double": 2,
+     "weak half": 1
+    }
+   },
+   "V-": {
+    "launches": 56,
+    "tagged_replica": "registered",
+    "loaded_replica": "registered",
+    "difference_stays_at_the_launch_owner": 38,
+    "difference_ends_at_another_owner": 18,
+    "hops_histogram": {
+     "0": 38,
+     "1": 16,
+     "2": 2
+    },
+    "M_home": {
+     "1": 56
+    },
+    "M_end_where_the_difference_ends_at_another_owner": {
+     "0": 16,
+     "1/25": 2
+    },
+    "L_end_where_the_difference_ends_at_another_owner": {
+     "0": 16,
+     "1/25": 2
+    },
+    "end_stock_in_tagged_replica": {
+     "own prepared double": 16,
+     "weak half": 2
+    },
+    "end_stock_in_other_replica": {
+     "vacancy": 2,
+     "weak half": 16
+    },
+    "end_stock_in_loaded_replica": {
+     "own prepared double": 16,
+     "weak half": 2
+    }
+   },
+   "D+": {
+    "launches": 56,
+    "tagged_replica": "registered",
+    "loaded_replica": "launch",
+    "difference_stays_at_the_launch_owner": 38,
+    "difference_ends_at_another_owner": 18,
+    "hops_histogram": {
+     "0": 38,
+     "1": 16,
+     "2": 1,
+     "3": 1
+    },
+    "M_home": {
+     "1": 56
+    },
+    "M_end_where_the_difference_ends_at_another_owner": {
+     "0": 17,
+     "1/25": 1
+    },
+    "L_end_where_the_difference_ends_at_another_owner": {
+     "0": 17,
+     "1/25": 1
+    },
+    "end_stock_in_tagged_replica": {
+     "vacancy": 17,
+     "weak half": 1
+    },
+    "end_stock_in_other_replica": {
+     "own prepared double": 1,
+     "weak half": 17
+    },
+    "end_stock_in_loaded_replica": {
+     "own prepared double": 1,
+     "weak half": 17
+    }
+   },
+   "D-": {
+    "launches": 12,
+    "tagged_replica": "launch",
+    "loaded_replica": "registered",
+    "difference_stays_at_the_launch_owner": 9,
+    "difference_ends_at_another_owner": 3,
+    "hops_histogram": {
+     "0": 9,
+     "1": 3
+    },
+    "M_home": {
+     "1": 12
+    },
+    "M_end_where_the_difference_ends_at_another_owner": {
+     "0": 3
+    },
+    "L_end_where_the_difference_ends_at_another_owner": {
+     "0": 3
+    },
+    "end_stock_in_tagged_replica": {
+     "vacancy": 3
+    },
+    "end_stock_in_other_replica": {
+     "weak half": 3
+    },
+    "end_stock_in_loaded_replica": {
+     "weak half": 3
+    }
+   }
+  },
+  "tagged_replica": {
+   "end_stock_where_the_difference_ends_at_another_owner": {
+    "own prepared double": 18,
+    "vacancy": 20,
+    "weak half": 4
+   }
+  },
+  "loaded_replica": {
+   "end_stock_where_the_difference_ends_at_another_owner": {
+    "own prepared double": 19,
+    "weak half": 23
+   },
+   "hop_kinds": {
+    "a double of the loaded replica splits across the seam": 25,
+    "the loaded replica stays as it is; the other replica writes": 23
+   },
+   "launches_by_hop_kinds_in_order": {
+    "pass": 18,
+    "pass | split": 3,
+    "split": 19,
+    "split | pass": 1,
+    "split | pass | split": 1
+   },
+   "weak_half_arrivals": 23,
+   "pair_readings": {
+    "end_owner_reads_weak_upper": {
+     "1/2": 23
+    },
+    "the_two_owners_read_opposite_weak_labels": {
+     "1": 23
+    },
+    "determinant_projector_seam_unread": {
+     "1/2": 23
+    },
+    "determinant_projector_with_seam": {
+     "1": 23
+    }
+   }
+  },
+  "hops": 48,
+  "hops_by_replica_with_the_strict_write": {
+   "launch": 38,
+   "registered": 10
+  },
+  "launches_whose_differing_flags_are_not_exactly_their_hop_contacts": 0,
+  "hop_number_and_replica_with_the_strict_write": {
+   "hop 1, strict in the launch replica": 36,
+   "hop 1, strict in the registered replica": 6,
+   "hop 2, strict in the launch replica": 1,
+   "hop 2, strict in the registered replica": 4,
+   "hop 3, strict in the launch replica": 1
+  },
+  "C1_planted_relay": {
+   "values_M_and_L_over_all_launches_and_states": {
+    "1/25": 2176
+   },
+   "values_where_the_end_owner_is_the_launch_owner": {
+    "1/25": 1504
+   },
+   "launches_where_the_end_owner_is_the_launch_owner": 94,
+   "distinct_pairs_of_replica_and_owner_among_them": 69,
+   "values_where_the_end_owner_is_another_owner": {
+    "1/25": 672
+   }
+  },
+  "C2_full_swap": {
+   "launches_with_a_route": 136,
+   "distinct_pairs_of_replica_and_route": 100,
+   "stationary_launches_without_enrolled_gateway": 0,
+   "L_target": {
+    "1": 136
+   },
+   "M_target": {
+    "11/25": 136
+   },
+   "M_home": {
+    "0": 52,
+    "1/25": 84
+   },
+   "M_home_after_inverse": {
+    "1": 136
+   },
+   "load_law_target": {
+    "0 1 0": 136
+   }
+  },
+  "C3_changed_law": {
+   "code_assignments_of_the_other_singles": 8,
+   "assignments_agree_on_every_launch": true,
+   "distinct_pairs_of_replica_and_owner": 80,
+   "tagged_stock_left_home": 136,
+   "tagged_stock_ended_at_home": 0,
+   "M_home": {
+    "0": 33,
+    "1/25": 103
+   },
+   "M_final": {
+    "11/25": 136
+   },
+   "L_final": {
+    "1": 136
+   },
+   "walk_hops": {
+    "1": 51,
+    "2": 11,
+    "3": 36,
+    "4": 18,
+    "5": 14,
+    "6": 4,
+    "8": 2
+   }
+  }
+ },
+ "launch_columns": ["source", "sign", "kind", "tagged replica", "path", "end owner", "hops (from, to, dependency rank, replica with the strict write)", "settled load at the end owner (registered, launch)", "M at the launch owner", "M at the end owner", "L at the end owner", "load law at the end owner in the tagged replica", "C1 (the one value of all sixteen readings, or the table of the eight planted states)", "C2 route", "C2 (target, M at target, L at target, M at the launch owner, load law at target, M at the launch owner after the inverse)", "C3 (final holder, walk hops, M at the launch owner, M at final holder, L at final holder)", "agreement over the code assignments of the other singles", "sum of M over all owners", "end stock in the tagged replica", "end stock in the loaded replica"],
+ "launches": [
+  [1,-1,"D-","launch",[1,3],3,[[1,3,36,"registered"]],[1,0],"1","0","0",["1","0","0"],"1/25",[[1,3]],[3,"11/25","1","0",["0","1","0"],"1"],[25,1,"1/25","11/25","1"],true,"17/5","vacancy","weak half"],
+  [2,-1,"V-","registered",[2],2,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[2,5]],[5,"11/25","1","1/25",["0","1","0"],"1"],[78,5,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [4,-1,"V-","registered",[4],4,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[4,0]],[0,"11/25","1","0",["0","1","0"],"1"],[8,5,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [5,-1,"V-","registered",[5],5,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[5,21]],[21,"11/25","1","1/25",["0","1","0"],"1"],[16,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [6,-1,"V-","registered",[6,20],20,[[6,20,28,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[6,20]],[20,"11/25","1","0",["0","1","0"],"1"],[7,1,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [7,-1,"V-","registered",[7],7,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[7,5]],[5,"11/25","1","1/25",["0","1","0"],"1"],[62,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [9,-1,"V-","registered",[9],9,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[9,37]],[37,"11/25","1","1/25",["0","1","0"],"1"],[20,2,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [10,-1,"D-","launch",[10,11],11,[[10,11,32,"registered"]],[1,0],"1","0","0",["1","0","0"],"1/25",[[10,11]],[11,"11/25","1","0",["0","1","0"],"1"],[36,1,"0","11/25","1"],true,"17/5","vacancy","weak half"],
+  [12,-1,"D-","launch",[12],12,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[12,16]],[16,"11/25","1","1/25",["0","1","0"],"1"],[1,4,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [14,-1,"V-","registered",[14,17],17,[[14,17,34,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[14,17]],[17,"11/25","1","0",["0","1","0"],"1"],[17,1,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [15,-1,"V-","registered",[15],15,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[15,13]],[13,"11/25","1","0",["0","1","0"],"1"],[14,1,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [16,-1,"V-","registered",[16,12],12,[[16,12,6,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[16,12]],[12,"11/25","1","0",["0","1","0"],"1"],[12,1,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [17,-1,"D-","launch",[17],17,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[17,29]],[29,"11/25","1","1/25",["0","1","0"],"1"],[30,3,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [18,-1,"V-","registered",[18,1,3],3,[[18,1,35,"launch"],[1,3,36,"registered"]],[1,0],"1","1/25","1/25",["0","1","0"],"1/25",[[18,1],[1,3]],[3,"11/25","1","1/25",["0","1","0"],"1"],[29,3,"1/25","11/25","1"],true,"86/25","weak half","weak half"],
+  [19,-1,"D-","launch",[19],19,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[19,17]],[17,"11/25","1","0",["0","1","0"],"1"],[32,3,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [20,-1,"D-","launch",[20],20,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[20,6]],[6,"11/25","1","1/25",["0","1","0"],"1"],[23,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [21,-1,"V-","registered",[21],21,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[21,62]],[62,"11/25","1","1/25",["0","1","0"],"1"],[5,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [22,-1,"V-","registered",[22,61],61,[[22,61,21,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[22,61]],[61,"11/25","1","0",["0","1","0"],"1"],[6,5,"0","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [23,-1,"V-","registered",[23,20],20,[[23,20,15,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[23,20]],[20,"11/25","1","0",["0","1","0"],"1"],[24,3,"0","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [24,-1,"V-","registered",[24],24,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[24,2]],[2,"11/25","1","1/25",["0","1","0"],"1"],[27,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [25,-1,"D-","launch",[25,66],66,[[25,66,8,"registered"]],[1,0],"1","0","0",["1","0","0"],"1/25",[[25,66]],[66,"11/25","1","0",["0","1","0"],"1"],[2,3,"1/25","11/25","1"],true,"17/5","vacancy","weak half"],
+  [26,-1,"V-","registered",[26],26,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[26,60]],[60,"11/25","1","1/25",["0","1","0"],"1"],[41,4,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [27,-1,"V-","registered",[27,25,66],66,[[27,25,7,"launch"],[25,66,8,"registered"]],[1,0],"1","1/25","1/25",["0","1","0"],"1/25",[[27,25],[25,66]],[66,"11/25","1","1/25",["0","1","0"],"1"],[66,2,"1/25","11/25","1"],true,"86/25","weak half","weak half"],
+  [29,-1,"V-","registered",[29,17],17,[[29,17,31,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[29,17]],[17,"11/25","1","0",["0","1","0"],"1"],[13,5,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [30,-1,"V-","registered",[30],30,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[30,31]],[31,"11/25","1","1/25",["0","1","0"],"1"],[69,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [31,-1,"V-","registered",[31],31,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[31,29]],[29,"11/25","1","1/25",["0","1","0"],"1"],[28,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [32,-1,"V-","registered",[32],32,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[32,14]],[14,"11/25","1","1/25",["0","1","0"],"1"],[70,1,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [34,-1,"V-","registered",[34],34,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[34,68]],[68,"11/25","1","1/25",["0","1","0"],"1"],[33,6,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [35,-1,"V-","registered",[35],35,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[35,33]],[33,"11/25","1","0",["0","1","0"],"1"],[71,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [36,-1,"D-","launch",[36],36,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[36,10]],[10,"11/25","1","1/25",["0","1","0"],"1"],[72,3,"0","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [37,-1,"V-","registered",[37],37,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[37,78]],[78,"11/25","1","1/25",["0","1","0"],"1"],[9,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [38,-1,"D-","launch",[38],38,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[38,39]],[39,"11/25","1","1/25",["0","1","0"],"1"],[39,1,"0","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [39,-1,"V-","registered",[39,36],36,[[39,36,4,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[39,36]],[36,"11/25","1","0",["0","1","0"],"1"],[11,3,"0","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [41,-1,"V-","registered",[41,61],61,[[41,61,36,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[41,61]],[61,"11/25","1","0",["0","1","0"],"1"],[43,1,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [42,-1,"V-","registered",[42],42,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[42,43]],[43,"11/25","1","1/25",["0","1","0"],"1"],[56,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [43,-1,"V-","registered",[43],43,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[43,41]],[41,"11/25","1","1/25",["0","1","0"],"1"],[60,2,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [44,-1,"V-","registered",[44,47],47,[[44,47,33,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[44,47]],[47,"11/25","1","0",["0","1","0"],"1"],[47,1,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [45,-1,"V-","registered",[45],45,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[45,65]],[65,"11/25","1","1/25",["0","1","0"],"1"],[65,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [46,-1,"V-","registered",[46,47],47,[[46,47,24,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[46,47]],[47,"11/25","1","0",["0","1","0"],"1"],[48,3,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [47,-1,"D-","launch",[47],47,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[47,46]],[46,"11/25","1","1/25",["0","1","0"],"1"],[64,2,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [48,-1,"V-","registered",[48],48,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[48,44]],[44,"11/25","1","1/25",["0","1","0"],"1"],[52,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [51,-1,"V-","registered",[51],51,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[51,49]],[49,"11/25","1","0",["0","1","0"],"1"],[50,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [52,-1,"V-","registered",[52],52,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[52,48]],[48,"11/25","1","1/25",["0","1","0"],"1"],[77,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [53,-1,"V-","registered",[53],53,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[53,73]],[73,"11/25","1","0",["0","1","0"],"1"],[55,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [54,-1,"V-","registered",[54,57],57,[[54,57,26,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[54,57]],[57,"11/25","1","0",["0","1","0"],"1"],[73,3,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [55,-1,"V-","registered",[55],55,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[55,53]],[53,"11/25","1","1/25",["0","1","0"],"1"],[44,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [56,-1,"V-","registered",[56],56,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[56,52]],[52,"11/25","1","1/25",["0","1","0"],"1"],[49,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [57,-1,"D-","launch",[57],57,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[57,77]],[77,"11/25","1","1/25",["0","1","0"],"1"],[59,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [58,-1,"V-","registered",[58],58,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[58,41]],[41,"11/25","1","1/25",["0","1","0"],"1"],[63,4,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [59,-1,"V-","registered",[59,57],57,[[59,57,19,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[59,57]],[57,"11/25","1","0",["0","1","0"],"1"],[61,3,"0","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [60,-1,"V-","registered",[60],60,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[60,42]],[42,"11/25","1","1/25",["0","1","0"],"1"],[45,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [61,-1,"D-","launch",[61],61,[],[2,1],"1","1","1",["0","1","0"],"1/25",[[61,22]],[22,"11/25","1","1/25",["0","1","0"],"1"],[22,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","own prepared double"],
+  [62,-1,"V-","registered",[62],62,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[62,24]],[24,"11/25","1","1/25",["0","1","0"],"1"],[21,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [63,-1,"V-","registered",[63,61],61,[[63,61,24,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[63,61]],[61,"11/25","1","0",["0","1","0"],"1"],[42,2,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [64,-1,"V-","registered",[64],64,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[64,46]],[46,"11/25","1","1/25",["0","1","0"],"1"],[67,1,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [65,-1,"V-","registered",[65],65,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[65,26]],[26,"11/25","1","1/25",["0","1","0"],"1"],[51,5,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [67,-1,"V-","registered",[67],67,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[67,65]],[65,"11/25","1","1/25",["0","1","0"],"1"],[3,5,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [68,-1,"V-","registered",[68],68,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[68,71]],[71,"11/25","1","1/25",["0","1","0"],"1"],[53,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [69,-1,"V-","registered",[69],69,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[69,30]],[30,"11/25","1","1/25",["0","1","0"],"1"],[68,2,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [70,-1,"V-","registered",[70],70,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[70,32]],[32,"11/25","1","1/25",["0","1","0"],"1"],[19,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [71,-1,"V-","registered",[71],71,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[71,69]],[69,"11/25","1","1/25",["0","1","0"],"1"],[46,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [72,-1,"V-","registered",[72],72,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[72,54]],[54,"11/25","1","1/25",["0","1","0"],"1"],[40,8,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [74,-1,"V-","registered",[74,36],36,[[74,36,1,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[74,36]],[36,"11/25","1","0",["0","1","0"],"1"],[37,3,"0","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [75,-1,"V-","registered",[75],75,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[75,73]],[73,"11/25","1","0",["0","1","0"],"1"],[35,3,"0","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [76,-1,"V-","registered",[76],76,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[76,58]],[58,"11/25","1","1/25",["0","1","0"],"1"],[54,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [77,-1,"V-","registered",[77,38],38,[[77,38,30,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[77,38]],[38,"11/25","1","0",["0","1","0"],"1"],[79,1,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [78,-1,"V-","registered",[78,20],20,[[78,20,23,"launch"]],[2,1],"1","0","0",["0","0","1"],"1/25",[[78,20]],[20,"11/25","1","0",["0","1","0"],"1"],[57,5,"1/25","11/25","1"],true,"86/25","own prepared double","own prepared double"],
+  [79,-1,"V-","registered",[79],79,[],[1,0],"1","1","1",["0","1","0"],"1/25",[[79,77]],[77,"11/25","1","1/25",["0","1","0"],"1"],[76,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","prepared Choi single"],
+  [0,1,"V+","launch",[0],0,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[0,16]],[16,"11/25","1","1/25",["0","1","0"],"1"],[15,6,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [2,1,"D+","registered",[2],2,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[2,5]],[5,"11/25","1","1/25",["0","1","0"],"1"],[78,5,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [3,1,"V+","launch",[3,1],1,[[3,1,36,"registered"]],[1,2],"1","0","0",["0","0","1"],"1/25",[[3,1]],[1,"11/25","1","0",["0","1","0"],"1"],[0,1,"1/25","11/25","1"],true,"17/5","own prepared double","own prepared double"],
+  [4,1,"D+","registered",[4,0],0,[[4,0,24,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[4,0]],[0,"11/25","1","0",["0","1","0"],"1"],[8,5,"0","11/25","1"],true,"86/25","vacancy","weak half"],
+  [5,1,"D+","registered",[5],5,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[5,21]],[21,"11/25","1","1/25",["0","1","0"],"1"],[16,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [6,1,"D+","registered",[6],6,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[6,9]],[9,"11/25","1","1/25",["0","1","0"],"1"],[7,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [7,1,"D+","registered",[7],7,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[7,5]],[5,"11/25","1","1/25",["0","1","0"],"1"],[62,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [8,1,"V+","launch",[8],8,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[8,4]],[4,"11/25","1","1/25",["0","1","0"],"1"],[4,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [9,1,"D+","registered",[9,11,10,13],13,[[9,11,19,"launch"],[11,10,32,"registered"],[10,13,33,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[9,11],[11,10],[10,13]],[13,"11/25","1","1/25",["0","1","0"],"1"],[20,2,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [11,1,"V+","launch",[11,10,13],13,[[11,10,32,"registered"],[10,13,33,"launch"]],[0,1],"1","1/25","1/25",["0","1","0"],"1/25",[[11,10],[10,13]],[13,"11/25","1","1/25",["0","1","0"],"1"],[38,6,"1/25","11/25","1"],true,"87/25","weak half","weak half"],
+  [13,1,"V+","launch",[13],13,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[13,33]],[33,"11/25","1","0",["0","1","0"],"1"],[10,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [14,1,"D+","registered",[14],14,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[14,17]],[17,"11/25","1","0",["0","1","0"],"1"],[17,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [15,1,"D+","registered",[15,13],13,[[15,13,37,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[15,13]],[13,"11/25","1","0",["0","1","0"],"1"],[14,1,"0","11/25","1"],true,"86/25","vacancy","weak half"],
+  [16,1,"D+","registered",[16,0],0,[[16,0,25,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[16,0]],[0,"11/25","1","0",["0","1","0"],"1"],[12,1,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [18,1,"D+","registered",[18,28],28,[[18,28,5,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[18,28]],[28,"11/25","1","0",["0","1","0"],"1"],[29,3,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [21,1,"D+","registered",[21],21,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[21,62]],[62,"11/25","1","1/25",["0","1","0"],"1"],[5,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [22,1,"D+","registered",[22],22,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[22,76]],[76,"11/25","1","1/25",["0","1","0"],"1"],[6,5,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [23,1,"D+","registered",[23],23,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[23,21]],[21,"11/25","1","1/25",["0","1","0"],"1"],[24,3,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [24,1,"D+","registered",[24],24,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[24,2]],[2,"11/25","1","1/25",["0","1","0"],"1"],[27,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [26,1,"D+","registered",[26],26,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[26,60]],[60,"11/25","1","1/25",["0","1","0"],"1"],[41,4,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [27,1,"D+","registered",[27],27,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[27,25]],[25,"11/25","1","1/25",["0","1","0"],"1"],[66,2,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [28,1,"V+","launch",[28],28,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[28,18]],[18,"11/25","1","1/25",["0","1","0"],"1"],[18,4,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [29,1,"D+","registered",[29],29,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[29,70]],[70,"11/25","1","1/25",["0","1","0"],"1"],[13,5,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [30,1,"D+","registered",[30],30,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[30,31]],[31,"11/25","1","1/25",["0","1","0"],"1"],[69,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [31,1,"D+","registered",[31,28],28,[[31,28,6,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[31,28]],[28,"11/25","1","0",["0","1","0"],"1"],[28,1,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [32,1,"D+","registered",[32],32,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[32,14]],[14,"11/25","1","1/25",["0","1","0"],"1"],[70,1,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [33,1,"V+","launch",[33],33,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[33,74]],[74,"11/25","1","1/25",["0","1","0"],"1"],[74,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [34,1,"D+","registered",[34,73],73,[[34,73,11,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[34,73]],[73,"11/25","1","0",["0","1","0"],"1"],[33,6,"0","11/25","1"],true,"86/25","vacancy","weak half"],
+  [35,1,"D+","registered",[35,33],33,[[35,33,31,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[35,33]],[33,"11/25","1","0",["0","1","0"],"1"],[71,3,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [37,1,"D+","registered",[37],37,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[37,78]],[78,"11/25","1","1/25",["0","1","0"],"1"],[9,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [39,1,"D+","registered",[39],39,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[39,37]],[37,"11/25","1","1/25",["0","1","0"],"1"],[11,3,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [40,1,"V+","launch",[40],40,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[40,56]],[56,"11/25","1","1/25",["0","1","0"],"1"],[58,3,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [41,1,"D+","registered",[41],41,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[41,61]],[61,"11/25","1","0",["0","1","0"],"1"],[43,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [42,1,"D+","registered",[42],42,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[42,43]],[43,"11/25","1","1/25",["0","1","0"],"1"],[56,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [43,1,"D+","registered",[43,40],40,[[43,40,16,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[43,40]],[40,"11/25","1","0",["0","1","0"],"1"],[60,2,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [44,1,"D+","registered",[44,40],40,[[44,40,35,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[44,40]],[40,"11/25","1","0",["0","1","0"],"1"],[47,1,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [45,1,"D+","registered",[45],45,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[45,65]],[65,"11/25","1","1/25",["0","1","0"],"1"],[65,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [46,1,"D+","registered",[46,49],49,[[46,49,26,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[46,49]],[49,"11/25","1","0",["0","1","0"],"1"],[48,3,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [48,1,"D+","registered",[48],48,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[48,44]],[44,"11/25","1","1/25",["0","1","0"],"1"],[52,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [49,1,"V+","launch",[49],49,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[49,69]],[69,"11/25","1","1/25",["0","1","0"],"1"],[31,3,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [50,1,"V+","launch",[50],50,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[50,53]],[53,"11/25","1","1/25",["0","1","0"],"1"],[75,3,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [51,1,"D+","registered",[51,50],50,[[51,50,30,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[51,50]],[50,"11/25","1","0",["0","1","0"],"1"],[50,1,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [52,1,"D+","registered",[52],52,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[52,48]],[48,"11/25","1","1/25",["0","1","0"],"1"],[77,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [53,1,"D+","registered",[53,50],50,[[53,50,28,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[53,50]],[50,"11/25","1","0",["0","1","0"],"1"],[55,1,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [54,1,"D+","registered",[54],54,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[54,57]],[57,"11/25","1","0",["0","1","0"],"1"],[73,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [55,1,"D+","registered",[55],55,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[55,53]],[53,"11/25","1","1/25",["0","1","0"],"1"],[44,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [56,1,"D+","registered",[56,40],40,[[56,40,25,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[56,40]],[40,"11/25","1","0",["0","1","0"],"1"],[49,4,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [58,1,"D+","registered",[58],58,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[58,41]],[41,"11/25","1","1/25",["0","1","0"],"1"],[63,4,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [59,1,"D+","registered",[59],59,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[59,57]],[57,"11/25","1","0",["0","1","0"],"1"],[61,3,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [60,1,"D+","registered",[60],60,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[60,42]],[42,"11/25","1","1/25",["0","1","0"],"1"],[45,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [62,1,"D+","registered",[62],62,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[62,24]],[24,"11/25","1","1/25",["0","1","0"],"1"],[21,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [63,1,"D+","registered",[63],63,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[63,61]],[61,"11/25","1","0",["0","1","0"],"1"],[42,2,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [64,1,"D+","registered",[64],64,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[64,46]],[46,"11/25","1","1/25",["0","1","0"],"1"],[67,1,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [65,1,"D+","registered",[65],65,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[65,26]],[26,"11/25","1","1/25",["0","1","0"],"1"],[51,5,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [66,1,"V+","launch",[66,25],25,[[66,25,8,"registered"]],[1,2],"1","0","0",["0","0","1"],"1/25",[[66,25]],[25,"11/25","1","0",["0","1","0"],"1"],[26,3,"1/25","11/25","1"],true,"17/5","own prepared double","own prepared double"],
+  [67,1,"D+","registered",[67,66,25],25,[[67,66,1,"launch"],[66,25,8,"registered"]],[1,2],"1","1/25","1/25",["0","1","0"],"1/25",[[67,66],[66,25]],[25,"11/25","1","1/25",["0","1","0"],"1"],[3,5,"1/25","11/25","1"],true,"86/25","weak half","own prepared double"],
+  [68,1,"D+","registered",[68],68,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[68,71]],[71,"11/25","1","1/25",["0","1","0"],"1"],[53,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [69,1,"D+","registered",[69,49],49,[[69,49,8,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[69,49]],[49,"11/25","1","0",["0","1","0"],"1"],[68,2,"1/25","11/25","1"],true,"86/25","vacancy","weak half"],
+  [70,1,"D+","registered",[70],70,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[70,32]],[32,"11/25","1","1/25",["0","1","0"],"1"],[19,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [71,1,"D+","registered",[71],71,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[71,69]],[69,"11/25","1","1/25",["0","1","0"],"1"],[46,3,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [72,1,"D+","registered",[72],72,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[72,54]],[54,"11/25","1","1/25",["0","1","0"],"1"],[40,8,"0","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [73,1,"V+","launch",[73],73,[],[0,1],"1","1","1",["0","1","0"],"1/25",[[73,34]],[34,"11/25","1","1/25",["0","1","0"],"1"],[34,1,"1/25","11/25","1"],true,"87/25","prepared Choi single","prepared Choi single"],
+  [74,1,"D+","registered",[74,33],33,[[74,33,3,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[74,33]],[33,"11/25","1","0",["0","1","0"],"1"],[37,3,"0","11/25","1"],true,"86/25","vacancy","weak half"],
+  [75,1,"D+","registered",[75,73],73,[[75,73,32,"launch"]],[0,1],"1","0","0",["1","0","0"],"1/25",[[75,73]],[73,"11/25","1","0",["0","1","0"],"1"],[35,3,"0","11/25","1"],true,"86/25","vacancy","weak half"],
+  [76,1,"D+","registered",[76],76,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[76,58]],[58,"11/25","1","1/25",["0","1","0"],"1"],[54,4,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [77,1,"D+","registered",[77],77,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[77,38]],[38,"11/25","1","0",["0","1","0"],"1"],[79,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [78,1,"D+","registered",[78],78,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[78,20]],[20,"11/25","1","0",["0","1","0"],"1"],[57,5,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"],
+  [79,1,"D+","registered",[79],79,[],[1,2],"1","1","1",["0","1","0"],"1/25",[[79,77]],[77,"11/25","1","1/25",["0","1","0"],"1"],[76,1,"1/25","11/25","1"],true,"86/25","prepared Choi single","own prepared double"]
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/blind_spectroscopy/phase_access.py": "30a36f33c6bee1cb997c2dc382de96ee25d42d46c9ee9635d66cf0e59d836668",
+  "model/candidate_laws/reciprocal_seam/coupled/electric_audit.py": "9592be4b66fc6ae5c3d099be75576aab00b44595d9f5ef95b64295996b765e0f"
+ },
+ "note": "complex doubles; shares no code of the computation with the other scripts of this folder; a difference counts above 1e-12",
+ "generator_seed_for_generic_elements_of_a_solution_space": 7,
+ "A_code_maps": {
+  "improper / antilinear / generators": {"dim 2, invertible True": 60},
+  "improper / antilinear / with charge": {"dim 1, invertible False": 58, "dim 2, invertible True": 2},
+  "improper / linear / generators": {"dim 0, invertible False": 60},
+  "improper / linear / with charge": {"dim 0, invertible False": 60},
+  "proper / antilinear / generators": {"dim 0, invertible False": 60},
+  "proper / antilinear / with charge": {"dim 0, invertible False": 60},
+  "proper / linear / generators": {"dim 2, invertible True": 60},
+  "proper / linear / with charge": {"dim 2, invertible True": 2, "dim 1, invertible False": 58}
+ },
+ "A_maps_keeping_the_charge_reader": {
+  "unitary": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], [11, 2, 1, 8, 7, 10, 9, 4, 3, 6, 5, 0]],
+  "antiunitary": [[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11], [11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]]
+ },
+ "A_port_inversion_nullity_generators": {"linear": 0, "antilinear": 2},
+ "A_port_inversion_nullity_with_charge": {"linear": 0, "antilinear": 1},
+ "B_write_and_exchange": {
+  "[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]": {
+   "write_carried_with_collar_and_flux_unchanged": true,
+   "exchange_is_a_label_swap": true,
+   "code_map_is_diagonal": true,
+   "weak_diagonal_over_its_first_entry": [1.0, -1.0],
+   "colour_diagonal_over_its_first_entry": [1.0, -1.0, -1.0]
+  },
+  "[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]": {
+   "write_carried_with_collar_and_flux_unchanged": true,
+   "exchange_is_a_label_swap": true,
+   "code_map_is_diagonal": true,
+   "weak_diagonal_over_its_first_entry": [1.0, 1.0],
+   "colour_diagonal_over_its_first_entry": [1.0, -1.0, 1.0]
+  }
+ },
+ "C_turn_records": {
+  "[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]": {
+   "fixed_ports": [0, 3, 8, 11],
+   "double at A": {
+    "mirror_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.887379141862766e-15},
+     "single": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.887379141862766e-15},
+     "pairs": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.9984014443252818e-15}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.887379141862766e-15},
+     "single": {"trials_with_a_difference": 24, "entries_that_differ": 32, "largest": 0.850650808352039},
+     "pairs": {"trials_with_a_difference": 120, "entries_that_differ": 320, "largest": 1.536369053035144}
+    },
+    "named_turn_B_port_1_A_Z_B_Y_P_equal_signs": {
+     "native": 0.2873372979119901,
+     "mirror_arm": 0.2873372979119905,
+     "same_exposure_arm": 0.7126627020880095
+    }
+   },
+   "double at B": {
+    "mirror_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.887379141862766e-15},
+     "single": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.887379141862766e-15},
+     "pairs": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.9984014443252818e-15}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.887379141862766e-15},
+     "single": {"trials_with_a_difference": 24, "entries_that_differ": 32, "largest": 0.850650808352039},
+     "pairs": {"trials_with_a_difference": 120, "entries_that_differ": 320, "largest": 1.536369053035144}
+    }
+   }
+  },
+  "[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]": {
+   "fixed_ports": [5, 6, 9, 10],
+   "double at A": {
+    "mirror_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 9.992007221626409e-16},
+     "single": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 9.992007221626409e-16},
+     "pairs": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.1102230246251565e-15}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 9.992007221626409e-16},
+     "single": {"trials_with_a_difference": 24, "entries_that_differ": 32, "largest": 0.8506508083520394},
+     "pairs": {"trials_with_a_difference": 120, "entries_that_differ": 320, "largest": 1.5363690530351446}
+    },
+    "named_turn_B_port_1_A_Z_B_Y_P_equal_signs": {
+     "native": 0.2873372979119901,
+     "mirror_arm": 0.28733729791199025,
+     "same_exposure_arm": 0.7126627020880097
+    }
+   },
+   "double at B": {
+    "mirror_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 9.992007221626409e-16},
+     "single": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 9.992007221626409e-16},
+     "pairs": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 1.1102230246251565e-15}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials_with_a_difference": 0, "entries_that_differ": 0, "largest": 9.992007221626409e-16},
+     "single": {"trials_with_a_difference": 24, "entries_that_differ": 32, "largest": 0.8506508083520394},
+     "pairs": {"trials_with_a_difference": 120, "entries_that_differ": 320, "largest": 1.5363690530351446}
+    }
+   }
+  },
+  "registered_weak_pointers_vs_own_reader_max_abs": 3.3306690738754696e-16
+ },
+ "D_turn_geometry": {
+  "[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]": {
+   "det_Sw": -1,
+   "XK_reflects_weak_Bloch_vectors_by_Sw": true,
+   "max over p of |Sw R(p, +pi/6) Sw^-1 - R(sigma(p), -pi/6)|": 8.881784197001252e-16,
+   "ports p where Sw R(p, +pi/6) Sw^-1 equals R(sigma(p), +pi/6)": 0,
+   "smallest max-entry gap to R(sigma(p), +pi/6)": 0.8506508083520399,
+   "XK carries the registered pulse(p, +pi/6) to pulse(sigma(p), -pi/6) for all 12 ports": true,
+   "... and to pulse(sigma(p), +pi/6) for some port": false
+  },
+  "[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]": {
+   "det_Sw": -1,
+   "XK_reflects_weak_Bloch_vectors_by_Sw": true,
+   "max over p of |Sw R(p, +pi/6) Sw^-1 - R(sigma(p), -pi/6)|": 8.881784197001252e-16,
+   "ports p where Sw R(p, +pi/6) Sw^-1 equals R(sigma(p), +pi/6)": 0,
+   "smallest max-entry gap to R(sigma(p), +pi/6)": 0.8506508083520399,
+   "XK carries the registered pulse(p, +pi/6) to pulse(sigma(p), -pi/6) for all 12 ports": true,
+   "... and to pulse(sigma(p), +pi/6) for some port": false
+  }
+ },
+ "E_faces_and_changed_laws": {
+  "faces": 20,
+  "faces_whose_triple_orientation_agrees_between_the_two_frames": 20,
+  "port_labelled_single_turn_settings": 3456,
+  "registered_settings_with_a_difference": 1664,
+  "exchanged_frames": {"reversed": 832, "kept": 832, "exact_negative": 0},
+  "conjugate_projectors": {"reversed": 1664, "kept": 0, "exact_negative": 1664}
+ },
+ "F_weakened_arms_and_changed_laws": {
+  "[0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11]": {
+   "mirror_arm_with_weak_axes_left_unreflected": {"trials_with_a_difference_of_157": 144, "entries_that_differ": 144},
+   "mirror_arm_with_ports_1_and_2_exchanged_after_the_reflection": {
+    "trials_with_a_difference_of_157": 44,
+    "entries_that_differ": 128
+   },
+   "conjugate_projectors_mirror_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0},
+   "exchanged_frames_mirror_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0},
+   "exchanged_frames_same_exposure_arm": {"trials_with_a_difference_of_157": 144, "entries_that_differ": 352},
+   "dwell_pi_mirror_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0},
+   "dwell_pi_same_exposure_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0}
+  },
+  "[11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]": {
+   "mirror_arm_with_weak_axes_left_unreflected": {"trials_with_a_difference_of_157": 144, "entries_that_differ": 144},
+   "mirror_arm_with_ports_1_and_2_exchanged_after_the_reflection": {
+    "trials_with_a_difference_of_157": 44,
+    "entries_that_differ": 128
+   },
+   "conjugate_projectors_mirror_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0},
+   "exchanged_frames_mirror_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0},
+   "exchanged_frames_same_exposure_arm": {"trials_with_a_difference_of_157": 144, "entries_that_differ": 352},
+   "dwell_pi_mirror_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0},
+   "dwell_pi_same_exposure_arm": {"trials_with_a_difference_of_157": 0, "entries_that_differ": 0}
+  }
+ }
+}

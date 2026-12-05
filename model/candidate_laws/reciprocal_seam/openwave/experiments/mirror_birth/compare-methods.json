@@ -1,0 +1,91 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "common.py": "1662c4b4c0fa549c6ba5eedccf191538bcc312bfb3f94d2f388d1d317d612696",
+  "solve-maps.json": "8a47edbcbe420c3b619f9921edeed792d7facb1ac8a3d8b755b1a66025e88652",
+  "solve-turns.json": "c8e4b7d1ef4a7bd59dcb2bf42357d22419c32eead9cd67f41cb31f3e48314dab",
+  "outcome-law.json": "7f8e6141a1d76eab19443a20085ddeb85917483bb81fa293938563c97e00712a",
+  "planted-terms.json": "52bb5843bd2465bb04324806912d1b3fe04667be2ee7e1094b587ac2d815cdb3",
+  "second-method.json": "699b05ed88456573f14ec562f54c7dc52a58efaba36078aa1df3ba9de86a4eae",
+  "registered-reader-check.json": "eb104e44f57d54d3a87720d89a8ebe9531a8553fca51801ddbad3f63eb941531",
+  "independent-check.json": "152c84b9d4e0e92caee6d58536d6609eb60a617a85f35569a129d37a27d509f7"
+ },
+ "material_terms_equal": 104,
+ "solution_spaces": {
+  "improper_maps_without_unitary_map": {
+   "first_method_exact_solve": 60,
+   "second_method_trace_certificate": 60,
+   "smallest_trace_gap": 0.6805206466816318,
+   "independent_recomputation_singular_values": 60
+  },
+  "improper_maps_with_antiunitary_map_on_generators": {
+   "first_method": 60,
+   "second_method_closed_form": 60,
+   "independent_recomputation": 60
+  },
+  "antilinear_solution_dimension": {
+   "first_method": 2,
+   "second_method": "commutant of an algebra of dimension 13 = 9 + 4",
+   "independent_recomputation": 2
+  },
+  "improper_maps_with_antiunitary_map_and_charge_reader": [
+   [0, 7, 4, 3, 2, 10, 9, 1, 8, 6, 5, 11], [11, 4, 7, 8, 1, 5, 6, 2, 3, 9, 10, 0]
+  ],
+  "proper_maps_with_unitary_map_and_charge_reader": [
+   [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], [11, 2, 1, 8, 7, 10, 9, 4, 3, 6, 5, 0]
+  ],
+  "port_inversion_linear_and_antilinear_dimension": {"generators_alone": [0, 2], "with_the_charge_reader": [0, 1]},
+  "all_methods_name_the_same_maps": true
+ },
+ "static_record": {
+  "entries_equal_in_both_methods": {
+   "mirror x DV sharp": 12544,
+   "mirror x DV connected": 9848,
+   "mirror x VD sharp": 12544,
+   "mirror x VD connected": 9848,
+   "mirror y DV sharp": 12544,
+   "mirror y DV connected": 9848,
+   "mirror y VD sharp": 12544,
+   "mirror y VD connected": 9848
+  },
+  "entries_compared_first_method": 258752,
+  "entries_that_differ_between_arms": 0
+ },
+ "turn_records": {
+  "trials_with_a_difference_idle_single_turns_ordered_pairs": {
+   "mirror x, double at A, mirror_arm": [0, 0, 0],
+   "mirror x, double at A, same_exposure_arm": [0, 24, 120],
+   "mirror x, double at B, mirror_arm": [0, 0, 0],
+   "mirror x, double at B, same_exposure_arm": [0, 24, 120],
+   "mirror y, double at A, mirror_arm": [0, 0, 0],
+   "mirror y, double at A, same_exposure_arm": [0, 24, 120],
+   "mirror y, double at B, mirror_arm": [0, 0, 0],
+   "mirror y, double at B, same_exposure_arm": [0, 24, 120]
+  },
+  "computations_that_agree": [
+   "first method, exact", "second method, Collider kernel", "registered pulses and registered reader",
+   "independent recomputation"
+  ],
+  "named_reading_in_the_first_method_the_second_method_and_the_independent_recomputation": {
+   "native_arm": [0.28733729791199003, 0.28733729791199003, 0.2873372979119901],
+   "mirror_arm": [0.28733729791199003, 0.28733729791199003, 0.2873372979119905],
+   "same_exposure_arm": [0.71266270208801, 0.71266270208801, 0.7126627020880095]
+  }
+ },
+ "controls_agree": true,
+ "largest_float_gap_between_methods": {
+  "single_owner_table": 1.6653345369377348e-16,
+  "connected_port_pairs": 1.1102230246251565e-16,
+  "terminal_tables_DV": 3.3306690738754696e-16,
+  "terminal_tables_VD": 3.3306690738754696e-16,
+  "exact_tables_against_registered_reader": 5.551115123125783e-16,
+  "named_turn_reading_second_method": 0.0,
+  "named_turn_reading_independent_recomputation": 4.440892098500626e-16,
+  "planted phase chi = pi/6": 6.938893903907228e-17,
+  "planted phase chi = pi/2": 5.551115123125783e-17,
+  "planted twist": 1.1102230246251565e-16
+ }
+}

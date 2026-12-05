@@ -1,0 +1,190 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+ "release_data_read": false,
+ "seed": 6,
+ "seed_use": "seed 6: one random symmetric matrix for the generic commutant element of the census; seed 1: the random rank-two filter families of the diagnostic; no deciding reading depends on either",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/chamber.json": "67d2d23c0b280867b608cc73c2bcc12ce9dfe08ce2aed1042865f4ba76bd9537",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd"
+ },
+ "sky_turn_json_sha256": "908247312371074498ce6a1546cc5e66957226f7e1ee7fba6ac6eeb77a5f4e80",
+ "compared": 66,
+ "all_agree": true,
+ "tolerance": 1e-10,
+ "comparison_columns": ["agree", "second method", "first method"],
+ "comparison": {
+  "full turns home, flux home (708)": [true, 708, 708],
+  "opposite orders, same address (180)": [true, 180, 180],
+  "opposite orders, same flux word (16)": [true, 16, 16],
+  "central word, address home (12)": [true, 12, 12],
+  "central word, flux home ports": [true, [1, 2, 9, 10], [1, 2, 9, 10]],
+  "k series at the arrival port bright 1 (10)": [true, 10, 10],
+  "commutant dimension": [true, 4, 4],
+  "rank of the span of the sixty matrices": [true, 44, 44],
+  "dimensions of the invariant subspaces": [true, [0, 1, 3, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 9, 11, 12], [0, 1, 3, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 9, 11, 12]],
+  "multiplicities of the turn about the arrival bearing": [true, [4, 2, 2, 2, 2], [4, 2, 2, 2, 2]],
+  "(a) arrival port (m=0) with m=1 on the five neighbours": [true, [0.345491502813, 0.904508497187], [0.345491502813, 0.904508497187]],
+  "(b) arrival port (m=0) with m=1 on the five neighbours": [true, [0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0, 0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0], [0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0, 0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0]],
+  "(a) m=0 with m=1 on the five neighbours": [true, [0.345491502813, 0.904508497187], [0.345491502813, 0.904508497187]],
+  "(b) m=0 with m=1 on the five neighbours": [true, [0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0, 0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0], [0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0, 0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0]],
+  "(a) m=0 with m=2 on the five neighbours": [true, [0.904508497187, 0.345491502813], [0.904508497187, 0.345491502813]],
+  "(b) m=0 with m=2 on the five neighbours": [true, [0.547745751406, 0.827254248594, 0.827254248594, 0.547745751406, 1.0, 0.547745751406, 0.827254248594, 0.827254248594, 0.547745751406, 1.0], [0.547745751406, 0.827254248594, 0.827254248594, 0.547745751406, 1.0, 0.547745751406, 0.827254248594, 0.827254248594, 0.547745751406, 1.0]],
+  "(a) m=1 with m=-1 on the five neighbours": [true, [0.904508497187, 0.345491502813], [0.904508497187, 0.345491502813]],
+  "(b) m=1 with m=-1 on the five neighbours": [true, [0.654508497187, 0.095491502813, 0.095491502813, 0.654508497187, 1.0, 0.654508497187, 0.095491502813, 0.095491502813, 0.654508497187, 1.0], [0.654508497187, 0.095491502813, 0.095491502813, 0.654508497187, 1.0, 0.654508497187, 0.095491502813, 0.095491502813, 0.654508497187, 1.0]],
+  "(a) m=2 with m=-2 on the five neighbours": [true, [0.345491502813, 0.904508497187], [0.345491502813, 0.904508497187]],
+  "(b) m=2 with m=-2 on the five neighbours": [true, [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0], [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0]],
+  "(d) address families m=0: values lie in the set of the first method": [true, true, true],
+  "(d) address families m=1: values lie in the set of the first method": [true, true, true],
+  "(d) address families m=2: values lie in the set of the first method": [true, true, true],
+  "(d) address families m=-2: values lie in the set of the first method": [true, true, true],
+  "(d) address families m=-1: values lie in the set of the first method": [true, true, true],
+  "(d) every address family gives an even multiple of 2 pi": [true, true, true],
+  "C1 (a)": [true, [0.345491502813, 0.904508497187], [0.345491502813, 0.904508497187]],
+  "C1 (b)": [true, [0.904508497187, 0.654508497187, 0.345491502813, 0.095491502813, 0.0, 0.095491502813, 0.345491502813, 0.654508497187, 0.904508497187, 1.0], [0.904508497187, 0.654508497187, 0.345491502813, 0.095491502813, 0.0, 0.095491502813, 0.345491502813, 0.654508497187, 0.904508497187, 1.0]],
+  "C1 (b) other lift": [true, [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0], [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0]],
+  "C1 central word = -1": [true, true, true],
+  "C1 two half-turns = -1 on all 15 axes": [true, true, true],
+  "two half-turns: complete sharp record home (180)": [true, 180, 180],
+  "C1 orders anticommute": [true, true, true],
+  "C1 (d) per face over pi/10": [true, [1.0, 1.0], [1, 1]],
+  "address doublet m=2,-2 equals C1 other lift in (b)": [true, [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0], [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0]],
+  "C2 (a)": [true, [0.904508497187, 0.345491502813], [0.904508497187, 0.345491502813]],
+  "C2 (c) code charge -e after the first turn": [true, 0.095491502813, 0.095491502813],
+  "C2 (d) per face over pi/10": [true, [7.0, 7.0], [7, 7]],
+  "C3 (e) sum over 2 pi, booked loops": [true, 1.0, 1.0],
+  "C3 hopping levels (5 decimals)": [true, [-1.90211, 0.72654, 4.25325], [-1.90211, 0.72654, 4.25325]],
+  "C3 multiplicities": [true, [2, 4, 6], [2, 4, 6]],
+  "C3 with compensator phases: opposite orders differ by -1 (180 of 180)": [true, true, true],
+  "C3 with compensator phases: lowest band half-angle": [true, 36.0, 36.0],
+  "planted unit of face flux, booked words alone: opposite orders, counts per twentieth": [true, [28, 0, 8, 0, 10, 0, 10, 0, 18, 0, 60, 0, 18, 0, 10, 0, 10, 0, 8, 0], [28, 0, 8, 0, 10, 0, 10, 0, 18, 0, 60, 0, 18, 0, 10, 0, 10, 0, 8, 0]],
+  "planted unit of face flux, booked words alone: central word, twentieths per port": [true, [10, 0, 0, 10, 9, 5, 16, 9, 5, 0, 0, 16], [10, 0, 0, 10, 9, 5, 16, 9, 5, 0, 0, 16]],
+  "planted unit of face flux, booked words alone: commutator loop of the pair on file, twentieths per port": [true, [10, 10, 10, 10, 10, 0, 0, 10, 10, 0, 0, 10], [10, 10, 10, 10, 10, 0, 0, 10, 10, 0, 0, 10]],
+  "planted unit of face flux, booked words alone: two half-turns about one axis at +1 (180)": [true, 180, 180],
+  "planted unit of face flux, booked words alone: full turns about one axis at +1 (708)": [true, 708, 708],
+  "planted sign on seam (0, 1), booked words alone: opposite orders, counts per twentieth": [true, [76, 0, 0, 0, 0, 0, 0, 0, 0, 0, 104, 0, 0, 0, 0, 0, 0, 0, 0, 0], [76, 0, 0, 0, 0, 0, 0, 0, 0, 0, 104, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+  "planted sign on seam (0, 1), booked words alone: central word, twentieths per port": [true, [10, 0, 0, 10, 0, 10, 0, 0, 10, 0, 0, 0], [10, 0, 0, 10, 0, 10, 0, 0, 10, 0, 0, 0]],
+  "planted sign on seam (0, 1), booked words alone: commutator loop of the pair on file, twentieths per port": [true, [10, 0, 0, 10, 0, 10, 10, 0, 10, 10, 10, 10], [10, 0, 0, 10, 0, 10, 10, 0, 10, 10, 10, 10]],
+  "planted sign on seam (0, 1), booked words alone: two half-turns about one axis at +1 (180)": [true, 180, 180],
+  "planted sign on seam (0, 1), booked words alone: full turns about one axis at +1 (708)": [true, 708, 708],
+  "truncated word: port map": [true, [7, 1, 2, 4, 11, 0, 6, 8, 9, 5, 3, 10], [7, 1, 2, 4, 11, 0, 6, 8, 9, 5, 3, 10]],
+  "truncated word: one of the sixty port maps": [true, false, false],
+  "truncated word: record from the arrival port identical at k = 1 to 5": [true, true, true],
+  "pair on file: ports where the two orders reach the same address": [true, 12, 12],
+  "pair on file: ports where the two orders leave the same flux word": [true, 0, 0],
+  "pair on file: seams changed by order a then b from the arrival port": [true, [[1, 5], [2, 4], [4, 5]], [[1, 5], [2, 4], [4, 5]]],
+  "pair on file: seams changed by order b then a from the arrival port": [true, [[1, 7], [2, 6], [6, 7]], [[1, 7], [2, 6], [6, 7]]],
+  "chamber: turns that keep the doublet": [true, 6, 6],
+  "chamber: return overlaps": [true, [-0.5, -0.5, 1.0], [-0.5, -0.5, 1.0]],
+  "chamber: flips under 120 degrees": [true, [0.75, 0.75], [0.75, 0.75]],
+  "chamber: smallest records": [true, [4, 5], [4, 5]],
+  "chamber: 72 degree series (stay, flip, bright)": [true, [0.027777777778, 0.083333333333, 0.583333333333, 0.444444444444, 0.333333333333, 0.166666666667, 0.444444444444, 0.333333333333, 0.166666666667, 0.027777777778, 0.083333333333, 0.583333333333, 1.0, 0.0, 1.0, 0.027777777778, 0.083333333333, 0.583333333333, 0.444444444444, 0.333333333333, 0.166666666667, 0.444444444444, 0.333333333333, 0.166666666667, 0.027777777778, 0.083333333333, 0.583333333333, 1.0, 0.0, 1.0], [0.027777777778, 0.083333333333, 0.583333333333, 0.444444444444, 0.333333333333, 0.166666666667, 0.444444444444, 0.333333333333, 0.166666666667, 0.027777777778, 0.083333333333, 0.583333333333, 1.0, 0.0, 1.0, 0.027777777778, 0.083333333333, 0.583333333333, 0.444444444444, 0.333333333333, 0.166666666667, 0.444444444444, 0.333333333333, 0.166666666667, 0.027777777778, 0.083333333333, 0.583333333333, 1.0, 0.0, 1.0]],
+  "chamber: Bloch character equals spin 1/2 on those turns": [true, true, true]
+ },
+ "details": {
+  "sixty_rotations_from_flags_equal_the_certificate_maps": true,
+  "ledger_replay": {
+   "address_follows_the_port_map_and_gauss_holds_all_720": true,
+   "full_turns_home_with_flux_home": 708,
+   "opposite_orders_same_address": 180,
+   "opposite_orders_same_address_and_flux": 16,
+   "central_word_address_home": 12,
+   "central_word_flux_home_ports": [1, 2, 9, 10],
+   "k_series_at_the_arrival_port_identical_record": [true, true, true, true, true, true, true, true, true, true]
+  },
+  "address_record_identity_words": {
+   "full turns T^n = 1": true,
+   "perpendicular half-turns commute": true,
+   "central word = 1": true
+  },
+  "census": {
+   "commutant_dimension": 4,
+   "component_dimensions": [1, 3, 3, 5],
+   "rank_of_span": 44,
+   "invariant_subspace_dimensions": [0, 1, 3, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 9, 11, 12],
+   "two_dimensional": 0
+  },
+  "address_doublets": {
+   "arrival port (m=0) with m=1 on the five neighbours": {
+    "a": [0.345491502813, 0.904508497187],
+    "b": [0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0, 0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0]
+   },
+   "m=0 with m=1 on the five neighbours": {
+    "a": [0.345491502813, 0.904508497187],
+    "b": [0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0, 0.827254248594, 0.547745751406, 0.547745751406, 0.827254248594, 1.0]
+   },
+   "m=0 with m=2 on the five neighbours": {
+    "a": [0.904508497187, 0.345491502813],
+    "b": [0.547745751406, 0.827254248594, 0.827254248594, 0.547745751406, 1.0, 0.547745751406, 0.827254248594, 0.827254248594, 0.547745751406, 1.0]
+   },
+   "m=1 with m=-1 on the five neighbours": {
+    "a": [0.904508497187, 0.345491502813],
+    "b": [0.654508497187, 0.095491502813, 0.095491502813, 0.654508497187, 1.0, 0.654508497187, 0.095491502813, 0.095491502813, 0.654508497187, 1.0]
+   },
+   "m=2 with m=-2 on the five neighbours": {
+    "a": [0.345491502813, 0.904508497187],
+    "b": [0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0, 0.095491502813, 0.654508497187, 0.654508497187, 0.095491502813, 1.0]
+   }
+  },
+  "reading_d_address_families_sum_over_2pi": {
+   "0": [0],
+   "1": [-8, 2],
+   "2": [-6, 4],
+   "-2": [-4, 6],
+   "-1": [-2, 8]
+  },
+  "reading_d_all_even": true,
+  "diagnostic_rank_two_address_filters": {
+   "seed": 1,
+   "families": 4000,
+   "sum_over_2pi_min": -9.999,
+   "sum_over_2pi_max": 9.98,
+   "within_0.02_of_an_integer": 218,
+   "within_0.01_of_1": 13
+  },
+  "C1": {
+   "a": [0.345491502813, 0.904508497187],
+   "b": [0.904508497187, 0.654508497187, 0.345491502813, 0.095491502813, 0.0, 0.095491502813, 0.345491502813, 0.654508497187, 0.904508497187, 1.0],
+   "central_word": -1.0,
+   "orders_anticommute": true,
+   "d_sum_over_2pi": 1.0
+  },
+  "C2": {
+   "a": [0.904508497187, 0.345491502813],
+   "c_stay": 0.095491502813,
+   "d_sum_over_2pi": 7.0
+  },
+  "C3": {
+   "e_sum_over_2pi": 1.0,
+   "levels": {
+    "-1.902113": 6,
+    "0.726543": 4,
+    "4.253254": 2
+   },
+   "magnetic_turns_orders_anticommute_all_15": true,
+   "lowest_band_half_angle": 36.0
+  },
+  "planted unit of face flux, booked words alone": {
+   "opposite_orders_at_plus_one_and_minus_one": [28, 60],
+   "central_word_twentieths_per_port": [10, 0, 0, 10, 9, 5, 16, 9, 5, 0, 0, 16],
+   "commutator_loop_of_the_pair_on_file_twentieths_per_port": [10, 10, 10, 10, 10, 0, 0, 10, 10, 0, 0, 10],
+   "two_half_turns_at_plus_one": 180,
+   "full_turns_at_plus_one": 708
+  },
+  "planted sign on seam (0, 1), booked words alone": {
+   "opposite_orders_at_plus_one_and_minus_one": [76, 104],
+   "central_word_twentieths_per_port": [10, 0, 0, 10, 0, 10, 0, 0, 10, 0, 0, 0],
+   "commutator_loop_of_the_pair_on_file_twentieths_per_port": [10, 0, 0, 10, 0, 10, 10, 0, 10, 10, 10, 10],
+   "two_half_turns_at_plus_one": 180,
+   "full_turns_at_plus_one": 708
+  },
+  "chamber": {
+   "turns_keeping_the_doublet": 6,
+   "orders_and_traces": [[1, 2], [2, 0], [2, 0], [2, 0], [3, -1], [3, -1]],
+   "returns": [-0.5, -0.5, 1.0],
+   "flips_120": [0.75, 0.75],
+   "orbit_dimensions": [4, 5]
+  }
+ }
+}

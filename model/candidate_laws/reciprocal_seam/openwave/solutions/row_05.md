@@ -85,6 +85,9 @@ The first open link is link 5.
 6. **open** *A two-valued record that follows R's directions at fixed charge* ([row 06](row_06.md), link 5; PR-47).
    The invariant product σ·Π exists only for such a record: for the sixty rotations of a cell 3 ⊗ 3 holds one
    invariant and 3 ⊗ 3′ none (character table of the icosahedral group), and the weak pair turns in the band 3′.
+   The [sky turn E06](../experiments/sky_turn/README.md) stops one mechanism: the booked transport of the stocks
+   supplies no two-valued record for σ·Π on the address record with the field held and on sharp flux words, on one
+   cell and on the 43-unit chamber. Coherent records of the seam flux were not tested.
 7. **proved** *The Pauli square.* Lean
    [`pauliSquare`](../../../../../Lean/EventAlgebra/PauliMinimalCoupling.lean#L173): under
    [`CommutationHypothesis q X B`](../../../../../Lean/EventAlgebra/PauliMinimalCoupling.lean#L140),
@@ -118,7 +121,8 @@ Register ids refer to the [register of observables and premises](../../../../../
 - **PR-203** minimal spin coupling without a separate dipole term: Open, no test. **PR-47** spatial spin attachment:
   Open. The [exact test of this premise](../premises/spin_and_exchange/README.md) finds that on one cell, under the
   declared rechartings, booked moves and the code charge reader, no record of a charge −e stock carries a doublet at
-  fixed charge.
+  fixed charge. The [sky turn E06](../experiments/sky_turn/README.md) stops a second mechanism, the booked transport
+  of the stocks with the code held, on one cell and on the 43-unit chamber.
 - **PR-54** one action for field, current and matter: Partial. **PR-66** kinetic term and step of the temporal
   Maxwell action: Demonstrated, declared. **PR-15** clock and energy anchors: Open; the ratio g needs none.
 - Register observables: `pauli` Conditional [PR-47, PR-54, PR-04, PR-203]; `ow-05-magnetic-moment` Partial on
@@ -149,7 +153,10 @@ Register ids refer to the [register of observables and premises](../../../../../
   a second implementation on the kernel of the
   [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider).
 
-**E05b, link 6:** the sky turn of [row 06](row_06.md) (E06).
+**E05b, link 6:** the sky turn of [row 06](row_06.md) (E06). Its exact part ran
+([record](../experiments/sky_turn/README.md)): one mechanism is stopped on one cell and on the 43-unit chamber, the
+booked transport of the stocks with the code held, which returns +1 on the two orders of two perpendicular half-turns.
+The dipole, Larmor and circulation clauses are not addressed by it.
 
 **E05c, links 7 to 9, after both:** on one excitation and one setting of S, R reads ω_s and ω_c on its own clock, and
 a second reader with a second excitation at a ranged separation reads the dipolar shift on the same normalization of
@@ -194,4 +201,5 @@ a derived circulation of the same excitation, which waits for the open links.
 
 **Alternate explanation.** The moment as the coupling of a two-valued record is not yet shown either. With the field
 step at unit weight, a commissioned choice, the loop phase reads the same at three face values, and the two-valued
-spatial record has no deciding record. This account is tracked apart and counts as no result on the literal clause.
+spatial record has no deciding record: a turn booked as a transport of one cell's stocks, with the code held, supplies
+none. This account is tracked apart and counts as no result on the literal clause.

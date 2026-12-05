@@ -1,0 +1,423 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "edge_record.py",
+ "level": 1,
+ "owners": 80,
+ "preparation": "home loads independent with odds 1, 5, 1; Book of the seed held fixed",
+ "inputs": {
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "level1_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "level1_primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "electric_py_sha256": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "engine_py_sha256": "0a5260a233d5cb3c51f1222e86a90c7b8315df61617082bad0d536b1cf6c147f",
+  "row_schema_json_sha256": "2d8fadaf0450d8e3c7b627846568e5c23724dba1d2d1a711c012b301a692bab6",
+  "joined_seam_replay_py_sha256": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "archive_area_py_sha256": "2bf59066f3178e7bacff24b9fdb458b57d2a6252e4bcbb3f66837adce494f0a8",
+  "word_law_json_sha256": "97d8c21c116bc5175d10caea235e1a69e4b265344743186f47c026cc0c474334",
+  "collider_area_json_sha256": "8bab6e4b106b32cb13c922e0247f1fd2bb8b80995a854e18bf374dcb033eb8e7"
+ },
+ "registered_write": {
+  "quiet_ordered_stock_pairs_with_one_term_no_collar_flux_unchanged": 47,
+  "end_record": "(receipt, own signed collar, coin, own outward flux change in thirds of e, own stock label)",
+  "inside_double_outside_vacancy": [
+   [
+    "1/4",
+    ["strict", 2, 0, 3, 4],
+    ["strict", -2, 0, -3, 5]
+   ],
+   [
+    "1/4",
+    ["strict", 2, 0, 0, 5],
+    ["strict", -2, 0, 0, 4]
+   ],
+   [
+    "1/4",
+    ["strict", 2, 1, 3, 4],
+    ["strict", -2, 1, -3, 5]
+   ],
+   [
+    "1/4",
+    ["strict", 2, 1, 0, 5],
+    ["strict", -2, 1, 0, 4]
+   ]
+  ],
+  "inside_vacancy_outside_double": [
+   [
+    "1/4",
+    ["strict", -2, 0, 0, 4],
+    ["strict", 2, 0, 0, 5]
+   ],
+   [
+    "1/4",
+    ["strict", -2, 0, -3, 5],
+    ["strict", 2, 0, 3, 4]
+   ],
+   [
+    "1/4",
+    ["strict", -2, 1, 0, 4],
+    ["strict", 2, 1, 0, 5]
+   ],
+   [
+    "1/4",
+    ["strict", -2, 1, -3, 5],
+    ["strict", 2, 1, 3, 4]
+   ]
+  ],
+  "distinct_values_among_the_four_terms": {
+   "complete (signed collar, coin, flux, own stock)": 4,
+   "signed collar, coin and flux": 4,
+   "coin and flux": 4,
+   "coin (the registered coin reader)": 2,
+   "flux": 2,
+   "signed collar": 1,
+   "guard receipt": 1
+  },
+  "nonzero_spectrum_of_the_reduced_state_of_register_subsets_of_one_formed_pair": {
+   "coin": ["1"],
+   "inside stock": ["1/2", "1/2"],
+   "outside stock": ["1/2", "1/2"],
+   "flux": ["1/2", "1/2"],
+   "inside stock and flux": ["1/2", "1/2"],
+   "inside stock with coin, collar and flux": ["1/2", "1/2"],
+   "two stocks, collar and flux, without the coin": ["1"],
+   "all five registers": ["1"]
+  },
+  "amplitude_equal_for_both_coin_labels_on_every_other_reading": true
+ },
+ "cut": {
+  "owners_inside": [1, 25],
+  "volume_home_records_inside": 2,
+  "rim_seams_inside_outside_rank_registered_strict": [
+   [1, 3, 36, 1],
+   [1, 18, 35, 0],
+   [25, 66, 8, 1],
+   [25, 27, 7, 0]
+  ],
+  "four_wiring_counts": {
+   "carrier_sides": 4,
+   "enrolled_rim_seams": 4,
+   "rim_matching": 2,
+   "journal_shell": 4
+  },
+  "same_under_w_A_w_B_w_C": true,
+  "every_journal_version_and_supplier_of_owners_1_and_25_same_under_w_A_and_w_B": true,
+  "predecessor_closed_set": {
+   "owners": [0, 1, 3, 4, 5, 7, 12, 16, 18, 25, 27, 28, 66, 67],
+   "seams_a_b_rank": [
+    [5, 7, 1],
+    [66, 67, 1],
+    [28, 66, 4],
+    [18, 28, 5],
+    [12, 16, 6],
+    [25, 27, 7],
+    [25, 66, 8],
+    [1, 25, 9],
+    [4, 7, 16],
+    [0, 4, 24],
+    [0, 16, 25],
+    [0, 3, 26],
+    [1, 18, 35],
+    [1, 3, 36]
+   ]
+  },
+  "journal_version_at_which_owners_1_and_25_hold_every_home_load_of_that_set": [5, 5]
+ },
+ "home_load_words": {
+  "names": {
+   "w_A": "the registered history",
+   "w_B": "every owner of the set single",
+   "w_C": "the registered history with owner 66 single"
+  },
+  "w_A": {
+   "home_loads_in_the_order_of_the_owners_of_the_set": [0, 2, 0, 1, 1, 1, 2, 1, 1, 2, 1, 0, 0, 1],
+   "probability_of_the_word": "78125/678223072849",
+   "rim_skeleton_quiet_0_or_inside_signed_collar": [2, 0, 2, 0],
+   "crossing_births": 2,
+   "two_ended_words": {
+    "complete (signed collar, coin, flux, own stock)": 16,
+    "signed collar, coin and flux": 16,
+    "coin and flux": 16,
+    "coin (the registered coin reader)": 4,
+    "flux": 4,
+    "signed collar": 1,
+    "guard receipt": 1
+   },
+   "every_count_has_equally_weighted_words": true,
+   "inside_end_words_outside_end_words_and_pairs": [16, 16, 16],
+   "bookings_interior_words_and_exterior_completions_of_each": {
+    "home loads only": [1, 16],
+    "home loads and the inside owners' own stocks": [4, 4],
+    "home loads, own stocks and the inside ends' readings of collar, coin and flux": [16, 1]
+   }
+  },
+  "w_B": {
+   "home_loads_in_the_order_of_the_owners_of_the_set": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+   "probability_of_the_word": "6103515625/678223072849",
+   "rim_skeleton_quiet_0_or_inside_signed_collar": [0, 0, 0, 0],
+   "crossing_births": 0,
+   "two_ended_words": {
+    "complete (signed collar, coin, flux, own stock)": 1,
+    "signed collar, coin and flux": 1,
+    "coin and flux": 1,
+    "coin (the registered coin reader)": 1,
+    "flux": 1,
+    "signed collar": 1,
+    "guard receipt": 1
+   },
+   "every_count_has_equally_weighted_words": true,
+   "inside_end_words_outside_end_words_and_pairs": [1, 1, 1],
+   "bookings_interior_words_and_exterior_completions_of_each": {
+    "home loads only": [1, 1],
+    "home loads and the inside owners' own stocks": [1, 1],
+    "home loads, own stocks and the inside ends' readings of collar, coin and flux": [1, 1]
+   }
+  },
+  "w_C": {
+   "home_loads_in_the_order_of_the_owners_of_the_set": [0, 2, 0, 1, 1, 1, 2, 1, 1, 2, 1, 0, 1, 1],
+   "probability_of_the_word": "390625/678223072849",
+   "rim_skeleton_quiet_0_or_inside_signed_collar": [2, 0, 0, 0],
+   "crossing_births": 1,
+   "two_ended_words": {
+    "complete (signed collar, coin, flux, own stock)": 4,
+    "signed collar, coin and flux": 4,
+    "coin and flux": 4,
+    "coin (the registered coin reader)": 2,
+    "flux": 2,
+    "signed collar": 1,
+    "guard receipt": 1
+   },
+   "every_count_has_equally_weighted_words": true,
+   "inside_end_words_outside_end_words_and_pairs": [4, 4, 4],
+   "bookings_interior_words_and_exterior_completions_of_each": {
+    "home loads only": [1, 4],
+    "home loads and the inside owners' own stocks": [2, 2],
+    "home loads, own stocks and the inside ends' readings of collar, coin and flux": [4, 1]
+   }
+  }
+ },
+ "control_1_coin_law": {
+  "probability_of_1_2_4_coin_words": ["595429495189/678223072849", "11388886952/96889010407", "3071368996/678223072849"],
+  "decimal": [0.877926, 0.117546, 0.004529],
+  "area_and_stress_word_law_json": ["595429495189/678223072849", "11388886952/96889010407", "3071368996/678223072849"],
+  "equal": true
+ },
+ "control_1b_every_two_cell_cut_at_the_registered_word": {
+  "two_cell_cuts": 120,
+  "cuts_by_coin_words_and_complete_words": [
+   [1, 1, 109],
+   [2, 4, 10],
+   [4, 16, 1]
+  ],
+  "area_and_stress_cuts_by_boundary_words": {
+   "words 1": 109,
+   "words 2": 10,
+   "words 4": 1
+  },
+  "equal": true
+ },
+ "every_home_load_word": {
+  "coin_words_and_complete_two_ended_words_with_probability": [
+   [1, 1, "595429495189/678223072849", 0.877926],
+   [2, 4, "11388886952/96889010407", 0.117546],
+   [4, 16, "3071368996/678223072849", 0.004529]
+  ],
+  "complete_count_is_4_to_the_crossing_births_and_coin_count_2_to_it": true,
+  "mean_crossing_births": "85864946656/678223072849",
+  "mean_log2_complete_count_bits": ["171729893312/678223072849", 0.253206],
+  "finite_identity_with_the_home_word_as_interior_outcome": {
+   "note": "each single counted with its five labels; N = sum of d over the equally weighted fine home words; deficit = log2(E d) - E log2 d",
+   "joint_words_N_with_the_complete_record": 963460233781,
+   "E_coin_count": "767159388501/678223072849",
+   "E_complete_count": "963460233781/678223072849",
+   "deficit_bits_coin": 0.051164,
+   "deficit_bits_complete": 0.25326
+  }
+ },
+ "closing_relation_with_a_wiring_count_as_the_area": {
+  "area_and_volume_the_same_for_w_A_w_B_w_C": true,
+  "complete_words_at_w_A_w_B_w_C": [16, 1, 4],
+  "coin_words_at_w_A_w_B_w_C": [4, 1, 2],
+  "least_residual_for_w_A_and_w_B_half_the_difference_of_the_log_counts_bits": {
+   "complete record": 2.0,
+   "coin register": 1.0
+  }
+ },
+ "interior_word_is_the_two_inside_home_loads": {
+  "columns": ["probability", "complete record: exterior completions", "equally weighted", "least weight", "greatest weight", "entropy in bits", "coin register: exterior completions", "equally weighted", "least weight", "greatest weight", "entropy in bits"],
+  "inside_home_loads_of_owners_1_and_25": {
+   "[0, 0]": ["1/49", 81, false, "8484669/13841287201", "8129560140/13841287201", 2.969325, 25, false, "33938676/13841287201", "8129560140/13841287201", 2.500257],
+   "[0, 1]": ["5/49", 9, false, "220077649/7909306972", "1510186194/1977326743", 1.496922, 5, false, "220077649/3954653486", "1510186194/1977326743", 1.260674],
+   "[0, 2]": ["1/49", 73, false, "34881417/55365148804", "1842/2401", 1.818975, 21, false, "34881417/13841287201", "1842/2401", 1.531616],
+   "[1, 0]": ["5/49", 9, false, "54/2401", "1842/2401", 1.472609, 5, false, "108/2401", "1842/2401", 1.239789],
+   "[1, 1]": ["25/49", 1, true, "1", "1", 0.0, 1, true, "1", "1", 0.0],
+   "[1, 2]": ["5/49", 9, false, "54/2401", "1842/2401", 1.472609, 5, false, "108/2401", "1842/2401", 1.239789],
+   "[2, 0]": ["1/49", 73, false, "34881417/55365148804", "1842/2401", 1.818975, 21, false, "34881417/13841287201", "1842/2401", 1.531616],
+   "[2, 1]": ["5/49", 9, false, "220077649/7909306972", "1510186194/1977326743", 1.496922, 5, false, "220077649/3954653486", "1510186194/1977326743", 1.260674],
+   "[2, 2]": ["1/49", 81, false, "8484669/13841287201", "8129560140/13841287201", 2.969325, 25, false, "33938676/13841287201", "8129560140/13841287201", 2.500257]
+  }
+ },
+ "control_2_planted_law_collar_at_every_enrolled_comparison": {
+  "cut [1, 25], word registered": {
+   "enrolled_rim_seams": 4,
+   "coin_words": 16,
+   "equally_weighted": true,
+   "registered_law_complete_words": 16
+  },
+  "cut [1, 25], word every owner single": {
+   "enrolled_rim_seams": 4,
+   "coin_words": 16,
+   "equally_weighted": true,
+   "registered_law_complete_words": 1
+  },
+  "cut [1, 3], word registered": {
+   "enrolled_rim_seams": 3,
+   "coin_words": 8,
+   "equally_weighted": true,
+   "registered_law_complete_words": 1
+  },
+  "cut [1, 3], word every owner single": {
+   "enrolled_rim_seams": 3,
+   "coin_words": 8,
+   "equally_weighted": true,
+   "registered_law_complete_words": 1
+  },
+  "ordered_stock_pairs_on_which_the_prototype_write_leaves_a_fair_coin": 49,
+  "tally": "planted_coin_words, a function apart from the reader of the main reading"
+ },
+ "control_3_altered_preparations": {
+  "w_C_owner_66_from_vacancy_to_single": {
+   "complete_words": 4,
+   "crossing_births_whole_sphere_replay": 1
+  },
+  "every_home_load_outside_the_predecessor_closed_set_changed": {
+   "owners_changed": 66,
+   "crossing_births_whole_sphere_replay": 2,
+   "crossing_births_unchanged": true
+  }
+ },
+ "exposed_stocks_counted_from_a_declared_label_alphabet": {
+  "source": "the sharp labels of the exposed guard stocks of the six-owner instance of row_26/rim_capacity, carried to this cut with the births varying; counted from the alphabet, not read on this cut",
+  "booked_exchange_census": {
+   "labels_delivered_unchanged_to_a_receiver_holding_an_upper_weak_pilot": 7,
+   "classes_by_load_and_current": 5
+  },
+  "complete_words_at_w_A_w_B_w_C": [16, 1, 4],
+  "five labels per single that never formed": {
+   "labels_per_inside_stock": {
+    "vacancy": 1,
+    "double": 1,
+    "single that never formed": 5,
+    "formed": 2
+   },
+   "label_words_at_w_A_w_B_w_C": [4, 25, 2],
+   "law_of_the_label_words": [
+    [1, "16259120280/678223072849", 0.023973],
+    [2, "5147808504/96889010407", 0.053131],
+    [4, "3071368996/678223072849", 0.004529],
+    [5, "30271524000/96889010407", 0.312435],
+    [10, "9275010860/96889010407", 0.095728],
+    [25, "25/49", 0.510204]
+   ],
+   "order_against_the_complete_record": {
+    "w_A and w_B": "opposite",
+    "w_A and w_C": "same",
+    "w_C and w_B": "opposite",
+    "two_words_drawn_independently_from_the_ordinary_preparation": {
+     "opposite": ["1332040753836114483160/9387480337647754305649", 0.141895],
+     "same": ["33186682999300902440736/459986536544739960976801", 0.072147]
+    }
+   }
+  },
+  "one label per single that never formed": {
+   "labels_per_inside_stock": {
+    "vacancy": 1,
+    "double": 1,
+    "single that never formed": 1,
+    "formed": 2
+   },
+   "label_words_at_w_A_w_B_w_C": [4, 1, 2],
+   "law_of_the_label_words": [
+    [1, "574191968305/678223072849", 0.846612],
+    [2, "14422819364/96889010407", 0.148859],
+    [4, "3071368996/678223072849", 0.004529]
+   ],
+   "order_against_the_complete_record": {
+    "w_A and w_B": "same",
+    "w_A and w_C": "same",
+    "w_C and w_B": "same",
+    "two_words_drawn_independently_from_the_ordinary_preparation": {
+     "opposite": ["0", 0.0],
+     "same": ["95698983842429524672216/459986536544739960976801", 0.208047]
+    }
+   }
+  }
+ },
+ "ruler_test_on_this_cut": {
+  "relation": "at matched volume the closing relation gives eta (A(w_A) - A(w_B)) = ln d(w_A) - ln d(w_B)",
+  "columns": ["edge record", "count at w_A", "count at w_B", "eta times the area difference", "the same in bits"],
+  "candidate_predictions": [
+   ["complete record, the inside ends' readings booked as edge", 16, 1, "ln 16", 4.0],
+   ["booking of the registered coin reader", 4, 1, "ln 4", 2.0],
+   ["the inside ends' readings booked as interior", 1, 1, "0", 0.0],
+   ["exposed stocks, five labels per single that never formed", 4, 25, "-ln(25/4)", -2.643856],
+   ["exposed stocks, one label per single that never formed", 4, 1, "ln 4", 2.0]
+  ],
+  "orientation_arms_home_loads_of_1_3_25_66_with_the_registered_surroundings": {
+   "[2, 0, 2, 0]": {
+    "rim_skeleton": [2, 0, 2, 0],
+    "births_that_touch_owners_1_3_25_66": ["1-3", "25-66"]
+   },
+   "[2, 0, 0, 2]": {
+    "rim_skeleton": [0, 0, 0, 0],
+    "births_that_touch_owners_1_3_25_66": ["1-25", "28-66"]
+   },
+   "[0, 2, 2, 0]": {
+    "rim_skeleton": [0, 0, 2, 0],
+    "births_that_touch_owners_1_3_25_66": ["0-3", "25-66"]
+   },
+   "[0, 2, 0, 2]": {
+    "rim_skeleton": [0, 0, 0, 0],
+    "births_that_touch_owners_1_3_25_66": ["0-3", "28-66"]
+   }
+  },
+  "sign_patterns_with_two_crossing_births": 16,
+  "probability_that_the_two_inside_signed_collars_agree_given_two_crossing_births": ["780780541/1535684498", 0.508425]
+ },
+ "registered_flux_reader_on_the_two_births": {
+  "reader": "electric.primary_comparisons and electric.sharp_readings, shots 0 to 31",
+  "shots_per_flux_word_of_owner_1_to_3_and_owner_25_to_66": {
+   "[0, 0]": 7,
+   "[0, 3]": 10,
+   "[3, 0]": 6,
+   "[3, 3]": 9
+  },
+  "distinct_flux_words": 4,
+  "both_ends_read_opposite_signs_at_every_shot": true,
+  "archived_shot_zero": {
+   "1->3": 0,
+   "3->1": 0,
+   "25->66": 0,
+   "66->25": 0
+  },
+  "fields_of_the_archived_row": 30,
+  "fields_named_coin": 0,
+  "columns_of_the_archived_electric_record": 8
+ },
+ "booked_terminal_exchanges_across_the_rim_archived_shot_zero_not_counted": [
+  {
+   "owner": 25,
+   "peer": 27,
+   "outward_flux_change_thirds": 4,
+   "after_the_inverse": 0,
+   "own_settled_charge_thirds": -3
+  },
+  {
+   "owner": 27,
+   "peer": 25,
+   "outward_flux_change_thirds": -4,
+   "after_the_inverse": 0,
+   "own_settled_charge_thirds": 1
+  }
+ ]
+}

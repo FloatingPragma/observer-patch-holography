@@ -82,14 +82,22 @@ preparer's journal order, and no duration enters.
    field satisfies DE = ρ, the outward sum on a closed cut is the enclosed charge.
 9. **open (first open link)** The absolute opening record of the release. The release stores changes of the field from
    the preparation and no balanced field. On the closed sphere a balanced field exists only for zero total, and the
-   shot-0 totals are −182 e/3 (Level 2) and −637 e/3 (Level 3); the specification gives the held reference of each
-   five-level code no seam charge. Under the stored changes every nested cut reads whole units (469 of 469, 2,760 of
-   2,760). Under a balanced field with an added compensating charge and uncharged references, 285 of 469 and 1,783 of
-   2,760 cuts read a nonzero class. With each held reference carrying the conjugate class, none does
-   ([exact test of this premise](../premises/fractional_endpoints/README.md)). The reading therefore depends on the
-   class a held reference carries. The flagship's rule that protected classes on one closed carrier add to zero
-   ([L2158-2160](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2158)) holds only in the
-   last case.
+   shot-0 totals are −182 e/3 (Level 2) and −637 e/3 (Level 3); the specification lists no electric reading for the
+   held reference of a five-level code. Under the stored changes every nested cut reads whole units (469 of 469, 2,760
+   of 2,760). Under a balanced field with an added compensating charge and uncharged references, 285 of 469 and 1,783
+   of 2,760 cuts read a nonzero class. With each held reference carrying the conjugate class, none does
+   ([exact test of this premise](../premises/fractional_endpoints/README.md)). E12a
+   ([record](../experiments/held_reference_class/README.md)) stops one of these declarations on the registered
+   calibration of the terminal comparison: a balanced opening with uncharged references, shared with the cohort of
+   that comparison, changes its registered law on 672 of 2,304 settings. The calibration requires only that the opening
+   at a home be the same for all five levels. Conjugate references, a reference shifted by any constant of its home and
+   uncharged references on an unbalanced common opening return the same registered law, and the first and the last
+   give the same cuts when each double is compensated at its home. The balance of the preparation and the class of a
+   held reference are declarations, and whole units on every long-range cut are not yet shown. The flagship's rule
+   that protected classes on one closed carrier add to zero
+   ([L2158-2160](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2158)) holds with whole
+   compensating charges under conjugate references by construction, and on 3 of 64 shots under a balanced opening
+   with uncharged references.
 10. **open** Long-range separation costs unbounded work (confinement). **standard** in lattice gauge theory once colour
     links act ([row 22](row_22.md)). On the law the electric work is identical in every colour sector at every
     separation (a charge-only reader), and the material meter separates sectors only at contact.
@@ -112,7 +120,10 @@ by link 10. The string clause of the requirement is link 11 and stands apart fro
 - PR-94 (Open): protected defects carry the five-level code with conserved ℤ₆ classes that observers read. The exact
   test finds that no operation outside the booked exchange writes a colour level and that no strict birth carries a
   nonzero class (0 native fractional endpoints on Levels 2 and 3).
-- The absolute opening record with the class of each held reference (no register id): open, link 9.
+- The absolute opening record with the class of each held reference (no register id): open, link 9. The registered
+  calibration of the terminal comparison excludes a shared balanced opening with uncharged references and fixes
+  neither the balance of the preparation nor the class of a held reference
+  ([record](../experiments/held_reference_class/README.md)).
 - PR-54 (Partial) with PR-35 (Open): colour links acting on the code, for link 10 and for the physical global form
   ([gauge paper L1059-1070](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1059);
   [flagship L2079-2081](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2079)). PR-46 (Open):
@@ -121,23 +132,37 @@ by link 10. The string clause of the requirement is link 11 and stands apart fro
 
 ## The experiment
 
-**E12a, link 9: whether an owner with its held reference encloses a whole unit.** Preparation: one load-one home with the
-registered five-level code maximally entangled with its held reference ([specification](../../SPEC.md), step 1;
+**E12a, link 9: whether an owner with its held reference encloses a whole unit.** The experiment ran
+([record](../experiments/held_reference_class/README.md)). Preparation: one load-one home with the registered five-level
+code maximally entangled with its held reference ([specification](../../SPEC.md), step 1;
 [`single_charge`](../../coupled/electric_run.cpp#L77)), then the complete Level 2 sphere, shot 0 (manifest SHA-256
-`1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`). Declare the balanced opening field before any read,
-in two arms: references uncharged, references carrying the conjugate generator. Observers: the home owner; the three
-facing owners on its gateways (outward flux sum); a fourth owner running the release's charge reader on the data half.
-Comparison: the home's closed-cut class before and after one booked exchange with a neutral enrolled neighbour (the
-stock moves, the held reference stays, specification step 3), against the data-half reading. The conjugate arm predicts
-the observation pair: cut class 0 before, data half +1/3, home cut −1/3 and neighbour cut +1/3 during the booking, 0
-after its inverse. The uncharged arm predicts fractional cuts at 3/5 of load-one homes before any booking. Controls that
-can fail: the planted ±e/3 pair two rings apart (the reader must find both ends); colour levels relabelled as charge
-zero (every fractional count must vanish, else the label-to-charge step is idle). In both arms the closed sphere needs a
-compensating whole charge, since doubles and lower weak stocks read −e. Where and size: exact on one owner, then 320
-owners × 64 shots in seconds, in [row 12](../row_12/README.md) with a
-[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) replay. Discharges the balance
-hypothesis of [`StringEndpoint`](../row_12/StringEndpoint.lean) and the closed-carrier rule on the release. Serves
-rows 12, 13 (constituent identity) and 18 (a hole read as an antiquark).
+`1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`). The balanced opening field was declared before any
+read, in two arms: references uncharged, references carrying the conjugate generator. Observers: the home owner, who
+runs the registered held-reference comparison; the three facing owners on its gateways (outward flux sum); a fourth
+owner running the release's charge reader on the data half. Outcome: one mechanism is stopped on the registered
+calibration of the terminal comparison. A balanced opening with uncharged references, shared by the held-reference
+cohort and the flux cohort, changes the registered law of that comparison on 672 of 2,304 settings (333,892 of 904,320
+on the full menu). That both cohorts share one opening is a declaration of the test, which the specification leaves
+unfixed. The conjugate arm returns the registered law and the predicted cuts: class 0 at 223 of 223 homes before any
+booking, home cut −1/3 and neighbour cut +1/3 while a colour stock is exchanged with a neutral one, 0 after the
+inverse, with the data half reading +1/3 at 125 homes. The law and the cuts follow from the declared reading of the
+reference through the Gauss comparison, for any data-half record. A reference shifted by any constant of its home and
+uncharged references on an unbalanced opening common to all levels return the registered law equally, so the
+calibration leaves the class of a held reference undecided. The change of a home cut under a booked exchange is the
+same in both arms (123 of 123 exchanges): the cut comparison separates the arms only through the declared opening.
+Controls: the planted ±e/3 pair two hops apart is found at both ends and nowhere else, and read as two constants of the
+held reference it keeps whole compensating charges and the registered law; with colour levels relabelled as charge zero
+every fractional count vanishes. On the closed sphere the conjugate arm needs 48 whole compensating units for 48
+doubles, and the uncharged arm needs +182 e/3 and −e/3 at shot 0 and a fractional charge in 61 of 64 shots. The balance
+hypothesis of [`StringEndpoint`](../row_12/StringEndpoint.lean) and the closed-carrier rule are not yet shown on the
+release. Serves rows 12, 13 (constituent identity) and 18 (a hole read as an antiquark).
+
+**What decides link 9.** One record on one copy: a calibrated sharp charge reading of the held-reference half at one
+load-one home whose data half reads +1/3, together with the cut of its three facing owners. Conjugate references
+predict reference −1/3 and cut 0. Uncharged references on an unbalanced common opening predict 0 and 0. A reference
+shifted by a constant c of its home predicts c − 1/3 and cut c. A balanced flux cohort with uncharged references,
+prepared separately from the held-reference cohort, predicts 0 and +1/3. The specification lists no electric reading
+for a held reference, so the calibration of that reader has to be declared before the read.
 
 **E12b, links 10 and 11:** the reader-level colour-link experiment of [row 22](row_22.md) (E22), with a transverse cut
 halfway between the endpoints read at three separations (number of seams carrying the fractional flux).
@@ -173,5 +198,7 @@ hypercharges, integer charge for every colour singlet given the declared Q = T�
 regions under the law's primary services (0 of 3,229 cuts change class on complete spheres). Measured: thirds on
 prepared fillings with Casimir 4/3, and a one-third perimeter turn at 21 homes selected by the native booking ballot
 ([row 12 record](../row_12/README.md)).
-Not yet shown: the absolute balanced record of the release (whether a held reference carries the conjugate class) and
-the cost of separating colour to long range. This explanation does not count towards the literal clause.
+Not yet shown: the absolute balanced record of the release, that is the balance of the registered preparation and the
+class of a held reference, and the cost of separating colour to long range. The registered calibration of the terminal
+comparison excludes a shared balanced opening with uncharged references and fixes neither of the two
+([record](../experiments/held_reference_class/README.md)). This explanation does not count towards the literal clause.

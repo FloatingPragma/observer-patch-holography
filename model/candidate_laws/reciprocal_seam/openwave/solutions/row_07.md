@@ -64,7 +64,10 @@ theorem, link 7, ties the two signs inside the effective description.
    declared rechartings is the weak centre e^{iπ·6Y}
    ([flagship L2202-2204](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2202)). It marks
    weak doublets and no spin, and it mixes charges 0 and −e (same exact test). Address patterns at fixed
-   charge read +1 (11,661 bright, 0 dark; row 06, link 6). PR-47.
+   charge read +1 (11,661 bright, 0 dark; row 06, link 6). The [sky turn E06](../experiments/sky_turn/README.md) stops
+   the booked transport of the cell's stocks, with the code held, as a mechanism for the sign: the two orders of two
+   perpendicular half-turns and the certificate word of the central element read +1 with the field held, the declared
+   amplitude of the booked exchange. PR-47.
 5. **proved, conditional** *Statistics of the objects.*
    [`prop:defect-statistics`, L114-120](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L114): with
    the spin-doublet premise, the Gauss-sector central action and antisymmetric occupations, exactly one grading
@@ -98,7 +101,9 @@ Register ids refer to the [register of observables and premises](../../../../../
 
 - **PR-47** spatial spin attachment, the spin-doublet premise of the proposition: Open. The
   [exact test of this premise](../premises/spin_and_exchange/README.md) stops one mechanism on one cell (declared
-  rechartings, booked moves, code charge reader); larger regions are outside its domain.
+  rechartings, booked moves, code charge reader); larger regions are outside its domain. The
+  [sky turn E06](../experiments/sky_turn/README.md) stops the booked transport of the stocks with the code held, on
+  one cell and on the 43-unit chamber.
 - **PR-95** Gauss-sector central action and antisymmetric occupation: Open. The same test stops the booked-exchange
   mechanism: unit amplitudes give identical product preparations a coherence that is a sum of nonnegative terms on
   every route pair. The Gauss-sector premise is not yet shown.
@@ -110,10 +115,17 @@ Register ids refer to the [register of observables and premises](../../../../../
 ## The experiment
 
 **E07a, link 4:** reading (b) of the sky turn E06 of [row 06](row_06.md). R reads the path meter after k = 1 to 10
-turns of 72° of its chart about the arrival bearing, with code charge and closed cut at −1 in every branch. A
-two-valued record reads bright (1 + cos(36°k))/2: 0 after one full turn and 1 after two. The sign is read by
-interference with the parked arm, and the return after two turns is its control. Further controls: the planted record
-and the weak lift of E06.
+turns of 72° about the arrival bearing, booked as a transport of the stocks of its cell, with code charge and closed
+cut at −1 in every branch. A two-valued record reads bright (1 + cos(36°k))/2: 0 after one full turn and 1 after two.
+The sign is read by interference with the parked arm, and the return after two turns is its control. Further controls:
+the planted record and the weak lift of E06. The exact part ran ([record](../experiments/sky_turn/README.md)). From
+the registered arrival the series reads 1 at every k because the arrival port lies on the turn axis: the reading is
+the same for every word and decides nothing. For a record of type 2 the value at k = 5 depends on the lift of the
+turn, 0 under one lift and 1 under the other. E07a therefore decides as the comparison that does not depend on the
+lift: the two orders of two perpendicular half-turns against each other. On one cell that comparison and the
+certificate word of the central element read +1 with the field held under the booked transport of the stocks, where a
+planted link sign reads −1 on 104 of 180 comparisons through the same reader. This mechanism is stopped. The other
+route to the sign is the exchange route E07b.
 
 **E07b, link 6: the junction exchange on a filled reference.** It discharges the antisymmetric-occupation premise of
 `prop:defect-statistics`.
@@ -158,5 +170,7 @@ after two; with a spin doublet, the Gauss sector and antisymmetric occupations, 
 full turn and makes every code pattern a fermion. Measured on the Reciprocal Seam law: two independently heralded
 charge −e singles exchanged through the field-held junction read +1, a planted fermionic sign reads −1 on the same
 reader, and a prepared field imitates a minus only on routes that displace the field. That +1 is the declared
-amplitude of the booked swap. Not yet shown: a two-valued record at fixed charge that follows the observer's sky,
+amplitude of the booked swap. A turn booked as a transport of one cell's stocks reads +1 on the two orders of two
+perpendicular half-turns, by the same declared amplitude. Not yet shown: a two-valued record at fixed charge that
+follows the observer's sky,
 antisymmetric occupations from a filled reference, and the half-turn clause.

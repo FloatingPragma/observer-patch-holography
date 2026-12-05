@@ -1,0 +1,137 @@
+{
+ "schema": "reciprocal_seam.signal_race.second_method.v1",
+ "release": "20261203-electric-seams-v1",
+ "seed": "2026120113",
+ "inputs_sha256": {
+  "sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+  "level4-seed2026120113.npz": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "race.json": "0fa3f648fc8e29b8ccd2030bb70d1dc6a03310717fa5f200deccd8f60fd40be8"
+ },
+ "checks": {
+  "level_4_against_the_archived_run": {
+   "owners": 5120,
+   "gateways_equal_to_the_archive": true,
+   "peer_slots_equal_to_the_archive": true,
+   "offer_bits_equal_to_the_archive": true,
+   "ordered_pairs_of_one_component": 26142776,
+   "a_first_receipt_is_archived_exactly_for_the_pairs_of_one_component": true,
+   "first_receipts_of_the_archived_journals_equal_to_the_gateway_distance": true,
+   "suppliers_of_the_archived_journals_equal_to_the_lowest_slot_towards_the_origin": true
+  },
+  "every_gateway_enrolled": {
+   "enrolled_seams": 122880,
+   "enrolled_seams_of_race_mjs": 122880,
+   "stations": {"within_gateways_of_A":25,"least_gateways_apart":6,"first_receipt_ranges_equal_to_race_mjs":true},
+   "channel_J": {
+    "two_way_times_equal_to_race_mjs": true,
+    "against_the_chain_range_T_200": {
+     "pairs": 300,
+     "records_per_unit_of_chain_range": 21.952898,
+     "intercept_in_records": 0.24502092,
+     "mean_misfit": 0.0383061,
+     "harmonics_2_4_6_of_the_misfit": [0.0026187,0.0038733,0.058295]
+    }
+   },
+   "chain_range_T_120": {"greatest_difference_from_race_mjs":4.99e-06,"least_and_greatest_range":[0.681364,5.90353]},
+   "chain_range_T_200": {"greatest_difference_from_race_mjs":4.99e-06,"least_and_greatest_range":[0.528305,4.54181]},
+   "ring_chart": {"faces":40962,"clusters":1,"largest_cluster":40962,"greatest_curl_eigenvalue":8.9993644},
+   "walk_chart": {"faces":40962,"greatest_curl_eigenvalue":8.9993644,"faces_with_no_boundary":0},
+   "channel_F_ring_chart_step_one_third": {
+    "greatest_difference_of_a_two_way_envelope_peak_from_race_mjs_in_records": 0.00489,
+    "greatest_difference_of_a_two_way_phase_delay_from_race_mjs_in_records": 0.00448,
+    "envelope_peak_against_the_chain_range_T_200": {
+     "pairs": 300,
+     "records_per_unit_of_chain_range": 27.417526,
+     "intercept_in_records": -1.0786918,
+     "mean_misfit": 0.00695971,
+     "harmonics_2_4_6_of_the_misfit": [0.00051885,0.0011147,0.00061385]
+    },
+    "phase_delay_against_the_chain_range_T_200": {
+     "pairs": 300,
+     "records_per_unit_of_chain_range": 25.011475,
+     "intercept_in_records": 3.6796184,
+     "mean_misfit": 0.00621518,
+     "harmonics_2_4_6_of_the_misfit": [0.00030141,0.00082868,0.00086868]
+    },
+    "two_way_time_per_two_way_time_of_J": [0.973386,1.35583]
+   },
+   "first_nonzero_reading_as_a_distance_between_rings": {
+    "pairs_equal_to_the_whole_number_field_of_race_mjs": 300,
+    "pairs": 300,
+    "against_the_chain_range_T_200": {
+     "pairs": 300,
+     "records_per_unit_of_chain_range": 10.913708,
+     "intercept_in_records": -1.7569698,
+     "mean_misfit": 0.0466807,
+     "harmonics_2_4_6_of_the_misfit": [0.00043393,0.0049819,0.05988]
+    },
+    "two_way_time_per_two_way_time_of_J": [0.285714,0.489796]
+   }
+  },
+  "registered_enrollment": {
+   "enrolled_seams": 108060,
+   "enrolled_seams_of_race_mjs": 108060,
+   "stations": {"within_gateways_of_A":24,"least_gateways_apart":6,"first_receipt_ranges_equal_to_race_mjs":true},
+   "channel_J": {
+    "two_way_times_equal_to_race_mjs": true,
+    "against_the_chain_range_T_200": {
+     "pairs": 300,
+     "records_per_unit_of_chain_range": 19.464467,
+     "intercept_in_records": -0.027467957,
+     "mean_misfit": 0.0665358,
+     "harmonics_2_4_6_of_the_misfit": [0.0025925,0.011436,0.02182]
+    }
+   },
+   "chain_range_T_120": {"greatest_difference_from_race_mjs":4.98e-06,"least_and_greatest_range":[0.565043,6.3296]},
+   "chain_range_T_200": {"greatest_difference_from_race_mjs":5e-06,"least_and_greatest_range":[0.393328,4.95817]},
+   "ring_chart": {
+    "faces": 18936,
+    "clusters": 1153,
+    "largest_cluster": 1242,
+    "greatest_curl_eigenvalue": 8.7068748,
+    "stations_with_a_ring": 22,
+    "rings_through_A": 1,
+    "cluster_sizes_of_the_rings_of_A": [1],
+    "reflectors_with_a_seam_on_a_cluster_of_A": 0,
+    "pairs_that_share_a_cluster_both_ways": 26
+   },
+   "walk_chart": {
+    "faces": 26348,
+    "greatest_curl_eigenvalue": 63.510279,
+    "faces_with_no_boundary": 33,
+    "greatest_reading_of_A_on_its_own_seams_at_one_third_records_40_80_120_160_in_thirds": ["8.338e-01","1.318e+08","2.996e+26","7.790e+44"]
+   },
+   "channel_F_walk_chart_two_steps_of_one_sixth": {
+    "pairs_with_a_resolved_peak_both_ways": 289,
+    "the_same_pairs_as_race_mjs": true,
+    "greatest_difference_of_a_two_way_envelope_peak_from_race_mjs_in_records": 0.005,
+    "envelope_peak_against_the_chain_range_T_200": {
+     "pairs": 289,
+     "records_per_unit_of_chain_range": 30.363911,
+     "intercept_in_records": -2.5493594,
+     "mean_misfit": 0.416596,
+     "harmonics_2_4_6_of_the_misfit": [0.10816,0.067856,0.17426]
+    }
+   }
+  },
+  "theory_on_the_regular_lattice_of_rings": {
+   "ring_spacings_per_unit_of_chain_range_at_T_200": 5.0,
+   "carrier_wavelength_in_ring_spacings": 6.377,
+   "step_one_third": {
+    "group_speed_in_ring_spacings_per_record": 0.379103,
+    "phase_speed": 0.398565,
+    "sixth_harmonic_of_the_group_delay": 0.0004636,
+    "two_way_records_per_unit_of_chain_range_by_group_delay": 26.378,
+    "two_way_records_per_unit_of_chain_range_by_phase_delay": 25.09,
+    "read_by_race_mjs_envelope_peak": 27.4175,
+    "read_by_race_mjs_phase_delay": 25.0115,
+    "envelope_peak_read_relative_to_the_group_delay": 0.0394,
+    "phase_delay_read_relative_to_the_phase_delay_of_the_lattice": -0.00313
+   },
+   "two_steps_of_one_sixth": {"group_speed_in_ring_spacings_per_record":0.373247,"phase_speed":0.39652,"group_delay_relative_to_step_one_third":0.01569},
+   "long_wave_limit_speed_in_ring_spacings_per_record": 0.408248,
+   "planted_anisotropy_weight_0.8": {"second_harmonic_of_the_group_delay_at_the_carrier":0.04026,"second_harmonic_in_the_long_wave_limit":0.03571,"read_by_race_mjs":0.04432}
+  }
+ }
+}

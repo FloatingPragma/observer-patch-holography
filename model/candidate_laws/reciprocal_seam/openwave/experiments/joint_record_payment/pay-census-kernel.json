@@ -1,0 +1,107 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "pay_census_kernel.mjs",
+ "inputs": {
+  "kernel_lss_wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "kernel_electric_pin": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "collider_modules_sha256": {
+   "native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+   "native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+   "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+   "work-meter.js": "bde42e85a4d059a0805d5ee1abc2ba0afe8f948928ee7dbac3a274465f8a6928",
+   "player-camera.js": "b6169af6a8444d9e5912bc463db11dfdb56d9e0455a6975ac9264bf344728404"
+  },
+  "work_meter_camera_face_json_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "pay_census_json_sha256": "5d2a86c4b5d20b9a1a7a4b7a57f2da0aee539ea410275bbf31e10e7bda2989b1"
+ },
+ "A_registered_spheres": [{"level": 1, "births": 3, "outside_exchanges_compared": 11}, {"level": 2, "births": 20, "outside_exchanges_compared": 71}],
+ "B_declared_chart_sequences": {
+  "census": {
+   "sequences": 65520,
+   "equal_sharp_law": 65520,
+   "odd": {"1, 0": 10416, "1/2, 1/2": 44704, "1/4, 1/4": 10400},
+   "reader": {"0-1": 10416, "no seam": 52108, "0-2": 1498, "1-2": 1498}
+  },
+  "single_operations": {
+   "third stock 0, double at owner 0": {
+    "exchange (0, 1)": {"I": "1", "F": "0"},
+    "exchange (0, 2)": {"I": "1/2", "F": "1/2"},
+    "exchange (1, 2)": {"I": "1/2", "F": "1/2"},
+    "repair (0, 1)": {"I": "1", "F": "0"},
+    "repair (0, 2)": {"I": "1", "F": "0"},
+    "repair (1, 2)": {"I": "1", "F": "0"},
+    "step False": {"I": "1/2", "F": "1/2"},
+    "step True": {"I": "1/2", "F": "1/2"}
+   },
+   "third stock 4, double at owner 0": {
+    "exchange (0, 1)": {"I": "1", "F": "0"},
+    "exchange (0, 2)": {"I": "1/4", "F": "1/4"},
+    "exchange (1, 2)": {"I": "1/4", "F": "1/4"},
+    "repair (0, 1)": {"I": "1", "F": "0"},
+    "repair (0, 2)": {"I": "1", "F": "0"},
+    "repair (1, 2)": {"I": "1", "F": "0"},
+    "step False": {"I": "1/2", "F": "1/2"},
+    "step True": {"I": "1/2", "F": "1/2"}
+   }
+  }
+ },
+ "C_port_pulses": {
+  "formed_after": ["0.933012701892"],
+  "reversed_after_counts": {"0.018514833834": 32, "0.000000000000": 32, "0.048472464274": 32},
+  "largest_difference_from_closed_form": 2.220446049250313e-16
+ },
+ "D_strict_write_adjoint": {
+  "gap_spent_link_coherent": {"I": "1", "F": "0", "D": "1/2"},
+  "gap_spent_link_unread": {"I": "1/2", "F": "1/2", "D": "1/2"},
+  "means": {
+   "blank": {"site": 2, "blankForm": "65/2", "writtenForm": "65/2"},
+   "I": {"site": 0, "blankForm": "1", "writtenForm": "65/2"},
+   "F": {"site": 0, "blankForm": "0", "writtenForm": "65/2"}
+  },
+  "gap_at_which_the_means_balance": {"site_half_units": 2, "declared_generator_exchange_units": "63/2", "written_form_exchange_units": "0"}
+ },
+ "collider_work_meter": {
+  "standard": {
+   "stages": ["Ready", "Forward transfer", "Store one unit", "Return the stored unit", "Inverse transfer"],
+   "rungs": [2, 4, 2, 4, 2],
+   "field": ["37/36", "37/36", "37/36", "37/36", "37/36"],
+   "residual": [0, 0, 0, 0, 0],
+   "commissioned": "Balanced or biased initial circulation, supplied addition energies and controller work, finite weight and work receiver.",
+   "nativeDonorRemovalEnergy": null,
+   "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+   "release": "20261203-electric-seams-v1"
+  },
+  "other_birth_branch": {
+   "stages": ["Ready", "Forward transfer", "Store one unit", "Return the stored unit", "Inverse transfer"],
+   "rungs": [2, 4, 2, 4, 2],
+   "field": ["37/36", "37/36", "37/36", "37/36", "37/36"],
+   "residual": [0, 0, 0, 0, 0],
+   "commissioned": "Balanced or biased initial circulation, supplied addition energies and controller work, finite weight and work receiver.",
+   "nativeDonorRemovalEnergy": null,
+   "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+   "release": "20261203-electric-seams-v1"
+  },
+  "supplied_donor_energy_3": {
+   "stages": ["Ready", "Forward transfer", "Store one unit", "Return the stored unit", "Inverse transfer"],
+   "rungs": [2, 6, 4, 6, 2],
+   "field": ["37/36", "37/36", "37/36", "37/36", "37/36"],
+   "residual": [0, 0, 0, 0, 0],
+   "commissioned": "Balanced or biased initial circulation, supplied addition energies and controller work, finite weight and work receiver.",
+   "nativeDonorRemovalEnergy": null,
+   "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+   "release": "20261203-electric-seams-v1"
+  },
+  "disconnected": {
+   "stages": ["Ready", "Withheld"],
+   "rungs": [2, 2],
+   "field": ["37/36", "37/36"],
+   "residual": [0, 0],
+   "commissioned": "Balanced or biased initial circulation, supplied addition energies and controller work, finite weight and work receiver.",
+   "nativeDonorRemovalEnergy": null,
+   "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+   "release": "20261203-electric-seams-v1"
+  },
+  "note": "The meter starts from one chosen branch of the strict write (work-meter.js L73-74), a sharp word of the pair."
+ }
+}

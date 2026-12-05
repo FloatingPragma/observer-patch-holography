@@ -1,0 +1,123 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "generated_by": "independent_check.py",
+ "seed_note": "declared charts of two to four owners; no run of the registered seed is read",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/candidate_laws/reciprocal_seam/SPEC.md": "b13779669181473237b04b03c64f050c72d0812c8d90688331681ce178c082c8",
+  "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md": "b8ad7d9689bffd0dd3541aa3feffb2bd593dad1daa95073085b254fbd33a87d2"
+ },
+ "units": "declared bond generator and ledger in exchange units (odd exchange 1, squared load contrast 8)",
+ "strict_write_equals_registered_repair_terms_on_both_orientations": true,
+ "1_pair_seam_odd_reading": {
+  "double at owner 0": {"with flux transport": {"I": "1", "F": "0", "D": "1/2"}, "without flux transport": {"I": "1/2", "F": "1/2", "D": "1/2"}},
+  "double at owner 1": {"with flux transport": {"I": "1", "F": "0", "D": "1/2"}, "without flux transport": {"I": "1/2", "F": "1/2", "D": "1/2"}}
+ },
+ "2_outside_exchange": {
+  "chain": "owners 0 and 1 the pair, owner 2 the neighbour of the member, owner 3 the partner of a formed neighbour",
+  "tally": {
+   "cases": 16,
+   "sharp_law_equal_in_both_arms": 16,
+   "other_bonds_equal_after": 16,
+   "declared_generator_change_on_the_pair_seam_I_minus_F": {"-1": 16},
+   "pair_seam_odd_after_I_F_by_neighbour": {"vacancy: 1/2, 1/2": 4, "double: 1/2, 1/2": 4, "single: 2/5, 2/5": 4, "pair member: 1/4, 1/4": 4}
+  },
+  "cases": {
+   "columns": [
+    "pair", "member", "neighbour", "odd_before_I_F", "odd_after_I_F", "sharp_law_equal", "other_bonds_equal_after",
+    "declared_generator_change_on_pair_seam_I_minus_F"
+   ],
+   "rows": [
+    ["double at owner 0", 0, "vacancy", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 0", 0, "double", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 0", 0, "single", ["1", "0"], ["2/5", "2/5"], true, true, "-1"],
+    ["double at owner 0", 0, "pair member", ["1", "0"], ["1/4", "1/4"], true, true, "-1"],
+    ["double at owner 0", 1, "vacancy", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 0", 1, "double", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 0", 1, "single", ["1", "0"], ["2/5", "2/5"], true, true, "-1"],
+    ["double at owner 0", 1, "pair member", ["1", "0"], ["1/4", "1/4"], true, true, "-1"],
+    ["double at owner 1", 0, "vacancy", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 1", 0, "double", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 1", 0, "single", ["1", "0"], ["2/5", "2/5"], true, true, "-1"],
+    ["double at owner 1", 0, "pair member", ["1", "0"], ["1/4", "1/4"], true, true, "-1"],
+    ["double at owner 1", 1, "vacancy", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 1", 1, "double", ["1", "0"], ["1/2", "1/2"], true, true, "-1"],
+    ["double at owner 1", 1, "single", ["1", "0"], ["2/5", "2/5"], true, true, "-1"],
+    ["double at owner 1", 1, "pair member", ["1", "0"], ["1/4", "1/4"], true, true, "-1"]
+   ]
+  }
+ },
+ "3_port_pulse": {
+  "pulse": "U = I + (exp(i theta) - 1) P_n on the weak doublet, theta = pi/6 and -pi/6, n the twelve icosahedral directions",
+  "cases": 96,
+  "cases_in_which_the_formed_pair_reads_(2 + sqrt 3)/4": 96,
+  "pair_seam_odd_after_formed_float": 0.9330127018922193,
+  "pair_seam_odd_after_reversed_counts": {"0": 32, "(2 - sqrt 3)(5 - sqrt 5)/40": 32, "(2 - sqrt 3)(5 + sqrt 5)/40": 32},
+  "pair_seam_odd_after_reversed_floats": {"0": 0.0, "(2 - sqrt 3)(5 - sqrt 5)/40": 0.018514833834086277, "(2 - sqrt 3)(5 + sqrt 5)/40": 0.0484724642736944},
+  "cases_with_every_sharp_record_law_equal_in_both_arms": 96
+ },
+ "4_triangle": {
+  "one_face_step": {
+   "double at owner 0": {
+    "pair_seam_odd_after_one_step": {"I": "1/2", "F": "1/2", "D": "1/2"},
+    "storage_law_before": {"0": "1/2", "9/2": "1/2"},
+    "storage_law_after": {"0": "1/2", "9/2": "1/2"}
+   },
+   "double at owner 1": {
+    "pair_seam_odd_after_one_step": {"I": "1/2", "F": "1/2", "D": "1/2"},
+    "storage_law_before": {"0": "1/2", "9/2": "1/2"},
+    "storage_law_after": {"0": "1/2", "9/2": "1/2"}
+   }
+  },
+  "sequences_of_one_to_four_operations": {
+   "sequences": 65520,
+   "equal_sharp_law_in_all_arms": 65520,
+   "storage_law_conserved_on_steps": 16380,
+   "steps": 16380,
+   "pair_seam_odd_I_and_F": {"1, 0": 10416, "1/2, 1/2": 44704, "1/4, 1/4": 10400},
+   "seam_whose_joint_reading_tells_the_arms_apart": {"0-1": 10416, "no seam": 52108, "0-2": 1498, "1-2": 1498}
+  },
+  "face_step_orbit": {"steps": 12, "distinct_words": 12, "largest_denominators": [1, 3, 9, 27, 81, 243, 729, 2187, 6561, 19683, 59049, 177147]},
+  "booking_conditioned_on_a_sharp_record_sends_two_words_to_one": true
+ },
+ "5_strict_write_adjoint": {
+  "double at owner 0": {"gap_spent_link_coherent": {"I": "1", "F": "0", "D": "1/2"}, "gap_spent_link_unread": {"I": "1/2", "F": "1/2", "D": "1/2"}},
+  "double at owner 1": {"gap_spent_link_coherent": {"I": "1", "F": "0", "D": "1/2"}, "gap_spent_link_unread": {"I": "1/2", "F": "1/2", "D": "1/2"}}
+ },
+ "6_planted_store_read_as_a_sharp_record": {
+  "store": "two rungs, coupled by the transposition of |I, rung 0> and |F, rung 1>; rung spacing one exchange unit",
+  "law_of_the_rung_after_the_transposition_from_rung_0": {"I": {"1": "1"}, "F": {"0": "1"}},
+  "reader_without_the_store_register_tells_the_arms_apart": false,
+  "reader_tells_the_arms_apart_when_the_reversal_touches_no_word_of_the_pair": false
+ },
+ "7_exchange_strength_ledger": {
+  "hamiltonian": "supplied gain of the pair's seam times its exchange projector, the odd projector (I - S)/2",
+  "gain_from": "1",
+  "gain_to": "3/4",
+  "ledger_takes_up_exchange_units": {"I": "1/4", "F": "0", "D": "1/8"},
+  "the_formed_pair_is_the_odd_eigenvector_of_the_exchange": true,
+  "the_reversed_pair_is_the_even_eigenvector_of_the_exchange": true,
+  "load_words_of_the_pair_and_of_its_exchange": [[1, 1]],
+  "reading": "each arm is an eigenvector of the supplied Hamiltonian or a mixture of two, so the ramp changes no stock, load, flux or joint reading of the arm; the amount on the ledger is the lowering of the supplied gain times the mean of the exchange projector, which is the exchange term of the declared bond generator"
+ },
+ "8_cited_lines_checked": [
+  {"class": "commissioned store", "what": "exchange projector and Hamiltonian with supplied gains", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md", "line": 13, "contains": "be the collider's exchange projector on seam"},
+  {"class": "commissioned store", "what": "clock that exposes a chosen generator", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md", "line": 13, "contains": "A separate clock superposes exposure to a chosen generator with a reference"},
+  {"class": "commissioned store", "what": "the occupied ray is the same along a gain history", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md", "line": 30, "contains": "Along any such gain history the occupied ray is identical"},
+  {"class": "commissioned store", "what": "supplied reversible ledger", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md", "line": 32, "contains": "This support is a supplied reversible ledger for the controlled Hamiltonian"},
+  {"class": "commissioned store", "what": "apparatus of the release before the electric one", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/COMPACT_COUPLING_WORK.md", "line": 3, "contains": "The collider figures on this page use the commissioned source at the archived revision"},
+  {"class": "commissioned reader", "what": "exchange reader of the collider", "file": "model/candidate_laws/reciprocal_seam/openwave/row_19/LEVEL13_PAIR_ENERGY.md", "line": 5, "contains": "Commissioning the collider's exchange reader on those exact mouths"},
+  {"class": "commissioned reader", "what": "exchange exposure of the compact probe", "file": "model/candidate_laws/reciprocal_seam/openwave/row_26/compact_probe/README.md", "line": 3, "contains": "an exterior number meter distinguishes the two preparation addresses at exchange exposure 12"},
+  {"class": "registered operation", "what": "chart of the terminal trial, composed on the admitted stock", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 21, "contains": "Compose the native chart and the common port exposure on the admitted stock"},
+  {"class": "registered reader", "what": "coherent comparison that reads the cost of copying the orientation", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 20, "contains": "A separate coherent comparison measures the cost of copying that orientation"},
+  {"class": "registered reader", "what": "terminal pointers and analyzers", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 21, "contains": "The terminal material pointers sum Born probabilities over unread electric-link sectors"},
+  {"class": "registered reader", "what": "internal analyzers of the terminal comparison", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 22, "contains": "24 internal analyzers and one idle setting"},
+  {"class": "registered reader", "what": "electric shot", "file": "model/candidate_laws/reciprocal_seam/SPEC.md", "line": 31, "contains": "reads one flux outcome per enrolled seam"},
+  {"class": "registered operation", "what": "the hand's exposure is set by the booking", "file": "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp", "line": 231, "contains": "unsigned outbound=12*table.length[chart]+ticks+12;"},
+  {"class": "declared operation", "what": "pi/2 contact of the joined-seam prototype", "file": "model/experiments/joined_seam/README.md", "line": 35, "contains": "contact creates $(u+iv)/\\sqrt{2}$ up to common phase"},
+  {"class": "declared operation", "what": "free flight under the sum of the free seam generators", "file": "model/experiments/joined_seam/README.md", "line": 49, "contains": "Under the sum of the free seam generators, stocks move with their loads"}
+ ]
+}

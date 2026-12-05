@@ -1,0 +1,40 @@
+{
+ "test": "One body or a relay (row 02, Step 1): method A against method B, the third way and the archives",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 1,
+ "inputs_sha256": {
+  "reunion-python.json": "79d9f890b3246a898a73fa5167cf0e1e9849c03f4ed5c5b15a1e4b65c7a43ab4",
+  "reunion-collider.json": "707219b9a19dcd417a84c9a93d068e5415c65e7f4ef6a897932f374030f570a7",
+  "runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "openwave/row_30/material-routes.json": "93bf317115311848c905da56f2d79dad342e9bf8cf3061f989f63d993323e415"
+ },
+ "method_A_against_method_B": {
+  "launches_compared": 136,
+  "fields_compared_per_launch": 15,
+  "fields_compared": 2040,
+  "mismatches": 0,
+  "mismatch_list": []
+ },
+ "third_way_launches": 136,
+ "third_way_disagreements_with_method_A": 0,
+ "archive_of_the_row_30_record_against_the_release_archive": {
+  "pinned_revision": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "archive_of_the_row_30_record_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+  "equals_the_digest_named_in_the_row_30_record": true,
+  "neighbors_reverse_mouths_equal": true,
+  "row_bytes_0_to_21_equal": true,
+  "row_byte_columns_that_differ": [
+   35,
+   46
+  ]
+ },
+ "earlier_record_of_the_detector": {
+  "record": "openwave/row_04/material_flight/results.json",
+  "sha256": "db2503ea6936e67cf7ed2acb47ccc8411cddbfd19e014eb9aa2cd7ab06b26711",
+  "law_of_the_record": "20261201-versioned-v3",
+  "cases": 24,
+  "cases_with_another_path_or_end_reading_here": 0
+ },
+ "sector_sum_for_a_delivered_stock (3^2 + 1^2 + 1^2)/25": "11/25"
+}

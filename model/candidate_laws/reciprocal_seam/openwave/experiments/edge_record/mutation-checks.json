@@ -1,0 +1,62 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "generated_by": "mutation_checks.py",
+ "inputs": {
+  "edge_record_py_sha256": "a1d13819e3972e5b3653fb1da72d799b541c2987f463bbbe222120547cb10847",
+  "edge_record_kernel_mjs_sha256": "8067a4649eb6ba70a9ca5cc8d8799cf07b914efdd6d2044d363430a6921f36c1",
+  "edge_record_json_sha256": "63fa3f3b00e40e198311cbaa94cd4db2c6a0bde6ff284bb2e8920b2a4558f3c0",
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+ },
+ "changed_rules": 10,
+ "stopped": 9,
+ "ran_to_the_end": ["method 1, reader: the outside ends hold no coin"],
+ "results": [
+  {
+   "changed_rule": "none",
+   "outcome": "ran to the end",
+   "complete_words_at_w_A_w_B_w_C": [16, 1, 4]
+  },
+  {
+   "changed_rule": "method 1, preparation: odds 2, 3, 2 in place of 1, 5, 1",
+   "outcome": "FAILED: CONTROL 1 FAILED: the coin law differs from the area_and_stress record"
+  },
+  {
+   "changed_rule": "method 1, Book: owner 1 serves its gateway to 3 first and its gateway to 25 last",
+   "outcome": "FAILED: CONTROL 1 FAILED: the coin law differs from the area_and_stress record"
+  },
+  {
+   "changed_rule": "method 1, guard: two singles also take the strict branch",
+   "outcome": "FAILED: CONTROL 1 FAILED: the coin law differs from the area_and_stress record"
+  },
+  {
+   "changed_rule": "method 1, write: the strict branch leaves one coin label",
+   "outcome": "FAILED: strict pair"
+  },
+  {
+   "changed_rule": "method 1, write: the strict branch moves no flux",
+   "outcome": "FAILED: the term census of the strict write changed"
+  },
+  {
+   "changed_rule": "method 1, reader: both ends drop the coin from the complete record",
+   "outcome": "FAILED: the term census of the strict write changed"
+  },
+  {
+   "changed_rule": "method 1, reader: the outside ends hold no coin",
+   "outcome": "ran to the end",
+   "complete_words_at_w_A_w_B_w_C": [16, 1, 4]
+  },
+  {
+   "changed_rule": "method 2, Book: the seams are served in reversed rank order",
+   "outcome": "Error: DIFFERS FROM METHOD 1: the coin law: [\"101425/117649\",\"15548/117649\",\"676/117649\"] against [\"595429495189/678223072849\",\"11388886952/96889010407\",\"3071368996/678223072849\"]"
+  },
+  {
+   "changed_rule": "method 2, preparation: a single weighs 3",
+   "outcome": "Error: weights do not sum to 7^14"
+  },
+  {
+   "changed_rule": "method 2, reader: the flux is dropped from the complete record",
+   "outcome": "Error: a count is not a power of the number of crossing births"
+  }
+ ]
+}

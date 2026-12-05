@@ -1,0 +1,20 @@
+{
+ "test": "One body or a relay (row 02, Step 1): the release kernel against the sharp replay of method A",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 2,
+ "inputs_sha256": {
+  "coupled/coupled_run.cpp": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "detector table tables.bin": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "runs/level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "openwave/row_30/material-routes.json": "93bf317115311848c905da56f2d79dad342e9bf8cf3061f989f63d993323e415"
+ },
+ "kernel_geometry_equals_archive": true,
+ "kernel_registered_replica_equals_archived_rows_on_all_48_bytes": true,
+ "registered_replica_primary_mismatches_against_sharp_replay": 0,
+ "launch_replicas": 543,
+ "kernel_runs": 544,
+ "launch_replicas_with_changed_offers_ranks_or_ballots": 0,
+ "primary_field_mismatches_between_kernel_and_sharp_replay_over_all_launches": 0,
+ "launches_whose_one_differing_owner_is_not_the_recorded_end_owner": 0
+}

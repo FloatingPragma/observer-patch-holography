@@ -1,0 +1,118 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": null,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/coupled/electric_audit.py": "9592be4b66fc6ae5c3d099be75576aab00b44595d9f5ef95b64295996b765e0f",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/blind_spectroscopy/phase_access.py": "30a36f33c6bee1cb997c2dc382de96ee25d42d46c9ee9635d66cf0e59d836668",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "outcome-law.json": "7f8e6141a1d76eab19443a20085ddeb85917483bb81fa293938563c97e00712a"
+ },
+ "a_exact_tables_against_registered_reader": {
+  "DV": {"entries": 1413, "largest_absolute_difference": 5.551115123125783e-16},
+  "VD": {"entries": 1413, "largest_absolute_difference": 5.551115123125783e-16}
+ },
+ "b_reflected_arms_on_registered_values": {
+  "DV": {
+   "mirror x": {
+    "mirror_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {"trials": 24, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "ordered pairs": {"trials": 132, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {
+      "trials": 24,
+      "trials_with_a_difference_above_1e-12": 24,
+      "largest_difference": 0.8506508083520397
+     },
+     "ordered pairs": {
+      "trials": 132,
+      "trials_with_a_difference_above_1e-12": 120,
+      "largest_difference": 1.5363690530351453
+     }
+    },
+    "c_same_exposure_arm_minus_opposite_signed_turn_largest": 0.0
+   },
+   "mirror y": {
+    "mirror_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {"trials": 24, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "ordered pairs": {"trials": 132, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {
+      "trials": 24,
+      "trials_with_a_difference_above_1e-12": 24,
+      "largest_difference": 0.8506508083520397
+     },
+     "ordered pairs": {
+      "trials": 132,
+      "trials_with_a_difference_above_1e-12": 120,
+      "largest_difference": 1.5363690530351453
+     }
+    },
+    "c_same_exposure_arm_minus_opposite_signed_turn_largest": 0.0
+   }
+  },
+  "VD": {
+   "mirror x": {
+    "mirror_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {"trials": 24, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "ordered pairs": {"trials": 132, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {
+      "trials": 24,
+      "trials_with_a_difference_above_1e-12": 24,
+      "largest_difference": 0.8506508083520397
+     },
+     "ordered pairs": {
+      "trials": 132,
+      "trials_with_a_difference_above_1e-12": 120,
+      "largest_difference": 1.5363690530351453
+     }
+    },
+    "c_same_exposure_arm_minus_opposite_signed_turn_largest": 0.0
+   },
+   "mirror y": {
+    "mirror_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {"trials": 24, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "ordered pairs": {"trials": 132, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0}
+    },
+    "same_exposure_arm": {
+     "idle": {"trials": 1, "trials_with_a_difference_above_1e-12": 0, "largest_difference": 0.0},
+     "single turns": {
+      "trials": 24,
+      "trials_with_a_difference_above_1e-12": 24,
+      "largest_difference": 0.8506508083520397
+     },
+     "ordered pairs": {
+      "trials": 132,
+      "trials_with_a_difference_above_1e-12": 120,
+      "largest_difference": 1.5363690530351453
+     }
+    },
+    "c_same_exposure_arm_minus_opposite_signed_turn_largest": 0.0
+   }
+  }
+ },
+ "control_proper_half_turn_largest_difference": {"DV": 0.0, "VD": 0.0},
+ "named_registered_values": {
+  "DV": {
+   "turn of exposure pi/6 at port 1, T[Z][Y]": -0.42532540417601983,
+   "turn of exposure -pi/6 at port 7, T[Z][Y]": -0.42532540417601983,
+   "turn of exposure pi/6 at port 7, T[Z][Y]": 0.42532540417601983
+  },
+  "VD": {
+   "turn of exposure pi/6 at port 1, T[Z][Y]": -0.42532540417601983,
+   "turn of exposure -pi/6 at port 7, T[Z][Y]": -0.42532540417601983,
+   "turn of exposure pi/6 at port 7, T[Z][Y]": 0.42532540417601983
+  }
+ }
+}

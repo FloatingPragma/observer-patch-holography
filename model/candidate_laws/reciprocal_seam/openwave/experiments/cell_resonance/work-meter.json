@@ -1,0 +1,75 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "run": "level202-r3000",
+ "seed": "2026120202",
+ "run_manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+ "inputs_sha256": {
+  "large-defect-collider/docs/LSS/work-meter.js": "bde42e85a4d059a0805d5ee1abc2ba0afe8f948928ee7dbac3a274465f8a6928",
+  "large-defect-collider/docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "large-defect-collider/docs/LSS/player-camera.js": "b6169af6a8444d9e5912bc463db11dfdb56d9e0455a6975ac9264bf344728404",
+  "large-defect-collider/docs/LSS/engine/lss.wasm": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "large-defect-collider/docs/LSS/data/player-electric/face.json": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4"
+ },
+ "donor": 1597149965,
+ "bank": 1597149962,
+ "herald": 1597149967,
+ "weight": {"rungs": 9, "spacing_in_bench_units": 0.5, "initial_rung": 2},
+ "seams_in_the_field_budget": 9,
+ "field_budget": "sum over the seams of E^2 / 18 in bench units, E in thirds of e (checked on every stage of every receipt)",
+ "provenance_stated_by_the_meter": {
+  "archived": "Observer addresses, native ports, and reciprocal birth and bank gateway receipts.",
+  "nativeReplay": "Heralded lower stock, booked exchange and inverse, and the paired seam readings on the fresh preparation.",
+  "commissioned": "Balanced or biased initial circulation, supplied addition energies and controller work, finite weight and work receiver.",
+  "calculated": "Field budget and work-register changes under the commissioned balance."
+ },
+ "native_donor_removal_energy_stated_by_the_meter": null,
+ "settings": [
+  {
+   "setting": "default: balanced circulation, supplied energies 2 and 1",
+   "circulation": -1.5,
+   "supplied_donor_energy": 2,
+   "supplied_bank_energy": 1,
+   "supplied_controller_work": 0,
+   "coupling_connected": true,
+   "stage_after_ready": "Forward transfer",
+   "field_budget_at_ready": "37/36",
+   "field_budget_after": "37/36",
+   "weight_rung_at_ready": 2,
+   "weight_rung_after": 4,
+   "rung_change_equals_twice_supplied_energies_less_budget_change": true,
+   "inverse_transfer_restores_the_rung": true
+  },
+  {
+   "setting": "equal supplied energies, circulation 0",
+   "circulation": 0,
+   "supplied_donor_energy": 1,
+   "supplied_bank_energy": 1,
+   "supplied_controller_work": 0,
+   "coupling_connected": true,
+   "stage_after_ready": "Forward transfer",
+   "field_budget_at_ready": "7/9",
+   "field_budget_after": "23/18",
+   "weight_rung_at_ready": 2,
+   "weight_rung_after": 1,
+   "rung_change_equals_twice_supplied_energies_less_budget_change": true,
+   "inverse_transfer_restores_the_rung": true
+  },
+  {
+   "setting": "equal supplied energies, circulation -3",
+   "circulation": -3,
+   "supplied_donor_energy": 1,
+   "supplied_bank_energy": 1,
+   "supplied_controller_work": 0,
+   "coupling_connected": true,
+   "stage_after_ready": "Forward transfer",
+   "field_budget_at_ready": "25/9",
+   "field_budget_after": "41/18",
+   "weight_rung_at_ready": 2,
+   "weight_rung_after": 3,
+   "rung_change_equals_twice_supplied_energies_less_budget_change": true,
+   "inverse_transfer_restores_the_rung": true
+  },
+  {"setting": "default, coupling disconnected", "circulation": -1.5, "supplied_donor_energy": 2, "supplied_bank_energy": 1, "supplied_controller_work": 0, "coupling_connected": false, "stage_after_ready": "Withheld", "field_budget_at_ready": "37/36", "field_budget_after": "37/36", "weight_rung_at_ready": 2, "weight_rung_after": 2}
+ ]
+}

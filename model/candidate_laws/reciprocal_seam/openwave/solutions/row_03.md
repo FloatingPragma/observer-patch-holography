@@ -94,7 +94,16 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
     43 and 43.618034 with weights 1/12, 1/4, 5/12, 1/4, spaced by the cell levels
     ([energy exchange, lines 346 to 349](../row_02/energy_exchange/README.md)); it projects on the eigenbasis of the
     same declared generator ([`project_spectrum`](../row_02/energy_exchange/vacancy_spectrum.py#L87)), so it is not
-    independent.
+    independent. The resonance on one cell ran on a commissioned battery
+    ([record](../experiments/cell_resonance/README.md)). The owner and the battery observer read the same six lines,
+    with one ratio 0.99993 between the battery's rung spacing and the owner's click rate. The construction supplies this
+    agreement: the rung of the battery is a rate on the owner's booked exposure, and a battery that runs 3 percent fast
+    moves the ratio to 0.971 and passes on the five held-out lines all the same. The battery is a second clock at the
+    same lines and prices no energy. As an independent calibration the weight step of `sec:mass` is stopped on the
+    registered work probe: its two energy models are constant on the one-load words of the cell, and a nonzero price is
+    the declared bias. The record that would make the calibration independent is the populations of the four port-zero
+    frames in a reference that a registered process of the law leaves, with (log population ratio) / (click line) one
+    positive constant on three independent gaps.
 11. **not yet shown.** The programmed scalar's chart and limit from the law's own records
     ([flagship line 2913](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2913)), so that the
     beat of links 4 to 6 and the tremble of link 8 belong to one excitation in one effective description.
@@ -110,35 +119,62 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
   release `20261203-electric-seams-v1` (SHA-256 `e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b`)
   does not carry the clock input digest; a reread on that release binds the clock to it.
 - **Booked exposures and fresh preparations** (link 2): declared by the construction.
-- **PR-157** (Partial): the plane-wave phase, with phase rate equal to energy. The resonance below would discharge that
-  identification for the cell's gaps on the observer's own clock.
+- **PR-157** (Partial): the plane-wave phase, with phase rate equal to energy. The resonance below discharges no part of
+  that identification for the cell's gaps: the rung of the battery is a rate on the owner's own booked exposure, so the
+  records of the owner and of the battery observer do not tell an energy reading of the gaps from a second clock at the
+  same lines.
 - **PR-156** (Open) and **PR-15** (Open): rest energy of a named excitation, and laboratory units (link 12).
 - **Programmed scalar** (link 8): proved on declared apparatus; from the law's own records not yet shown (link 11).
 - **Reunion of two alternatives of unequal proper duration**, another OPH reading of the row: it needs a translation
   branch, which no native operation supplies on the complete Level 1 and Level 2 spheres, and every tested reunion has
-  equal route clocks ([the exact test of the free-body premise](../premises/free_body/README.md)). The beat along the
-  observer's own clock does not need that route.
+  equal route clocks ([the exact test of the free-body premise](../premises/free_body/README.md)). The load difference
+  that travels before settlement was read at reunion on the complete Level 1 sphere: for a launched code stock with a
+  held reference the end owner reads at most 1/25, the value of an independent stock, and the launch owner reads 1, so
+  the law's own primary pass is stopped as that branch on this construction
+  ([one body or a relay](../experiments/one_body_or_relay/README.md)). The beat along the observer's own clock does
+  not need that route.
 - The register row `ow-03-de-broglie-clock` (Partial) lists PR-157 only.
 
 ## The experiment
 
-**Resonance on one cell (premise: the energy-rate identification of PR-157 for the cell's gaps).** Preparation: one
-load placed at port zero of one twelve-port cell under the registered one-cell generator; separately the fresh cosine
-and sine preparations of the clock. Observers: the cell owner O reads port-zero clicks at 33 exposures of its own hand
-with no battery and fits every line; the battery observer B holds a battery of rung spacing g on rung 0, coupled to the
-cell by a booked port-zero contact of fixed strength and exposure, and reads the rungs gained; a weight observer W
-calibrates B's rung in energy units by the weight step of `sec:mass`, with no reference to O's clock. Scan g from 0.40
-to 4.00 in steps of 0.01. Prediction: both O and B read the six level differences 0.618, Δ, 1.618, √5, 3 and
-(5 + √5)/2, and the three lines from the uniform level draw on the band populations ¼, 5/12 and ¼ of a port-zero
-load. Comparison: one constant ℏ = (battery line) / (click line), fixed on the line at 3, holds out the other five.
-Controls that can fail: a cell with two ports disconnected moves every line, and O's lines must move with B's; a hand
-pulsed once per journal version changes O's click record ([clock record](../../CLOCKS.md): at least 0.10261 against a
-99% halfwidth of 0.00583) and leaves B's lines; a common energy per unit of load moves no line, since both modes carry
-one load; a detuned battery stays on rung 0. Size: 12 ports times 3 rungs, 361 exact propagations, seconds; the
-[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) replays the observers' click and
-battery records. A battery scan of this kind on commissioned rails captured on every start at the two holding gaps,
-8 and 9, and at most four times on any detuned bank ([attachments](../row_03/local_clock_fringe/ATTACHMENTS.md)). The same battery serves row 02 (the work standard a
-vacuum-referenced weighing needs) and rows 30 and 31 (lines on one clock).
+**Resonance on one cell (premise: the energy-rate identification of PR-157 for the cell's gaps).** The test ran on a
+commissioned battery ([record](../experiments/cell_resonance/README.md)). Preparation: one load placed at port zero of
+one twelve-port cell under the registered one-cell generator; separately the fresh cosine and sine preparations of the
+clock. Observers: the cell owner O reads port-zero clicks at 33 consecutive pulses of its own hand with no battery and
+fits every line; the battery observer B holds a commissioned three-rung battery of rung spacing g on rung 0, coupled to
+the cell by a booked port-zero contact of fixed strength and exposure, and reads the rungs gained for g from 0.40 to
+4.00 in steps of 0.01; a weight observer W prices B's rung by the weight step of `sec:mass`, by the registered seam
+survey and by the populations of the port-zero frames. Readings: O and B both read the six level differences 0.618, Δ,
+1.618, √5, 3 and (5 + √5)/2. The ratio (battery line) / (click line), fixed on the line at 3, is 0.99993, and each of
+the five held-out battery lines lies within 0.0041 of the ratio times the click line on the scan grid, against a
+criterion of 0.01. With ports 1 and 2 disconnected both read nine lines, matched one to one by the same ratio, and three
+of the six lines persist on that pair. Three hand programs separate O's clock record by 0.1016 and move B's centres by
+at most 0.0011. A common energy per unit of load moves no line. A battery detuned by 0.20 or more from every line gains
+a rung with probability at most 0.00048, against 0.012 on the weakest line.
+
+Outcome: the records do not tell an energy reading of the gaps from a second clock at the same lines. The agreement is
+supplied by construction: B's rung is a rate on O's own booked exposure, so O and B read the level differences of one
+generator twice. A battery that runs 3 percent fast moves the ratio to 0.971 and passes on the five held-out lines all
+the same, and a planted battery whose rung label is not linear in its rate misses by 0.042. One mechanism is stopped: as
+an independent calibration of the rung, the weight step of `sec:mass` is stopped on the registered work probe, whose two
+energy models are constant on the one-load words of the cell, so that a nonzero price is the declared bias and a planted
+nonlinear price table passes the checks of the instrument. The seam survey reads the terms of the same generator with
+their declared weights. The collider's work meter prices its own rung through supplied energies and a declared field
+budget, and no registered operation couples it to the cell or to the battery.
+
+**Populations of the port-zero frames (link 10).** Record sought: a count that prices the gap with no exposure booked. W
+counts the populations of the four port-zero frames of the cell, and of B's rungs, in a reference that a registered
+process of the law leaves. Comparison: (log population ratio) / (click line) is one positive constant on three
+independent gaps, hence on all six lines (Lean
+[`slope_eq_beta`](../../../../../Lean/Thermodynamics/GibbsReferenceEnergyIdentification.lean#L296), with the Gibbs form
+and β as declared clauses). Controls that can fail: on a planted Gibbs reference at β = 1/2 the reader returns 1/2 on
+six lines, and on the port-zero load after an unread exposure it returns −0.795 to +0.827. The native preparations
+examined read no positive β, and the registered native two-station load records fit no contrast temperature
+([record](../row_02/NATIVE_ENTROPY_REFERENCE.md)), so a positive β on the port-zero frames is not yet shown. The
+reference needs a process with feedback on the modes of the hand, such as a repair or the memory refresh of the flagship
+([lines 1212 to 1216](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1212)). The other route
+is a recoil on a mass shell ([row 02](row_02.md)). The same record serves row 02, as the work standard that a
+vacuum-referenced weighing needs.
 
 ## The challenge
 
@@ -162,5 +198,8 @@ Proved: the click law 1/6 + cos(Δt)/(4√3) from the cell's exact levels, and, 
 return amplitude cos(nE) whose detection probability trembles at twice the rest frequency of the Klein–Gordon
 description on the instrument's own clock. Measured, on release `20261201-versioned-v3`: the beat on Levels 10, 13 and
 202, with the Level 10 rate predicting all 32 held-out Level 202 counts to a rate ratio between 0.999752 and 1.000186.
-Not yet shown: an independent energy reading of the same gap, by a resonance on one cell, the same tremble from the
-law's own records, and the gap identified with the rest energy that row 02 weighs.
+On one cell a commissioned battery gains rungs at the six lines that the owner reads on its own hand. The construction
+supplies that agreement, since the rung of the battery is a rate on the owner's booked exposure, and it prices no
+energy. Not yet shown: an independent energy reading of the same gap, whose deciding record is the populations of the
+port-zero frames in a reference that the law's own process leaves; the same tremble from the law's own records; and the
+gap identified with the rest energy that row 02 weighs.

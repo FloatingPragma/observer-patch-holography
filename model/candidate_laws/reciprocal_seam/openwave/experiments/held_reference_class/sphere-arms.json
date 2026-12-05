@@ -1,0 +1,760 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 2,
+ "electric_shot": 0,
+ "inputs": {
+  "run_manifest": "observations/level2/manifest.json",
+  "run_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "run_file": "runs/level2-seed2026120113.npz",
+  "run_file_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "rows_u8_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+  "electric_i8_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+ },
+ "code_sha256": {
+  "electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "coupled/electric_run.cpp": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "coupled/coupled_run.cpp": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1"
+ },
+ "helpers_sha256": {
+  "openwave/premises/fractional_endpoints/cut_census.py": "45f9c659889c42b2c1b50ef381e7979f98978cbaddd628d94114129e817fef1d",
+  "openwave/premises/fractional_endpoints/exact_recount.py": "bad5e630d75ea761b0d8a9177b5c22b0a6e749d094d546ba192c2f31a987a603",
+  "openwave/premises/fractional_endpoints/cut-census.json": "db567d8aca1d0c041ba4487424fe4ea25e30e5fe186dd25fd8d5ebe95723ddb9"
+ },
+ "owners": 320,
+ "enrolled_seams": 411,
+ "strict_births": 20,
+ "load_one_homes": 223,
+ "native_bookings": 55,
+ "data_half_readings_at_load_one_homes_thirds": {
+  "-3": 54,
+  "0": 44,
+  "1": 125
+ },
+ "components_of_enrolled_gateways": [
+  {
+   "owners": 317,
+   "members_if_small": null,
+   "preparation_loads_if_small": null,
+   "data_half_readings_thirds_if_small": null,
+   "total_of_stock_readings_thirds": -182,
+   "doubles": 48
+  },
+  {
+   "owners": 3,
+   "members_if_small": [112, 113, 115],
+   "preparation_loads_if_small": [1, 1, 0],
+   "data_half_readings_thirds_if_small": [1, 0, 0],
+   "total_of_stock_readings_thirds": 1,
+   "doubles": 0
+  }
+ ],
+ "shot0": {
+  "U_smallest": {
+   "arm": "U",
+   "placement": "smallest",
+   "component_totals_before_compensation_thirds": [
+    [317, -182],
+    [3, 1]
+   ],
+   "compensating_charges_thirds": {
+    "0": 182,
+    "112": -1
+   },
+   "compensating_charges_all_whole_units": false,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_at_preparation": 124,
+   "load_one_homes_with_fractional_cut_before_any_booking": 124,
+   "of_which_hold_a_compensating_charge": 0,
+   "load_one_homes_by_data_half_reading_and_cut_class": {
+    "data-3_class0": 54,
+    "data+0_class0": 44,
+    "data+1_class0": 1,
+    "data+1_class1": 124
+   },
+   "all_owner_cut_classes": {
+    "0": 195,
+    "1": 124,
+    "2": 1
+   },
+   "owner_cuts_digest": "b62ace3737778aef18c23b72e83663948f55cf8d4764e14e5972f0e3c99dfe69",
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 285,
+   "nested_cut_classes": {
+    "0": 184,
+    "1": 129,
+    "2": 156
+   },
+   "nested_digest": "5f7a37a0a271e6e5f9e13195c0eaa0b189acc102ea37ffeeac3442fa2675d6f8",
+   "native_bookings": {
+    "exchanges": 55,
+    "transfer_into_the_first_home_thirds": {
+     "-4": 9,
+     "-3": 9,
+     "-1": 4,
+     "0": 17,
+     "1": 10,
+     "3": 4,
+     "4": 2
+    },
+    "exchanges_with_a_fractional_home_cut_before": 37,
+    "exchanges_with_a_fractional_home_cut_during": 37,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 37,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 37,
+    "after_inverse_equals_before": 55,
+    "colour_stock_exchanged_with_neutral_stock": 14,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 14,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 0,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 14,
+    "first_colour_with_neutral": {
+     "homes": [14, 15],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [1, 0],
+      [0, 1],
+      [1, 0]
+     ]
+    }
+   },
+   "native_bookings_digest": "47c64a2a15295241bcfe9912dc154d3aa50ce0ff26c728a4811ab4ae04da7b51",
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "transfer_into_the_first_home_thirds": {
+     "-1": 68
+    },
+    "exchanges_with_a_fractional_home_cut_before": 67,
+    "exchanges_with_a_fractional_home_cut_during": 67,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 67,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 66,
+    "after_inverse_equals_before": 68,
+    "colour_stock_exchanged_with_neutral_stock": 68,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 1,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 66,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 1,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 66,
+    "first_colour_with_neutral": {
+     "homes": [9, 22],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [1, 0],
+      [0, 1],
+      [1, 0]
+     ]
+    },
+    "colour_homes_without_a_neutral_enrolled_neighbour": 57,
+    "neighbour_is_a_vacant_home": 30
+   },
+   "commissioned_exchanges_digest": "6a041204d7ed8f734c6d4de384ad9568e2f3545eb0b46dc766ae8555c17097e3",
+   "home_left_with_its_reference_alone": {
+    "exchanges_native_and_commissioned": 31,
+    "of_which_native": 1,
+    "of_which_commissioned": 30,
+    "cut_of_that_home_net_of_compensating_charge_thirds": {
+     "0": 31
+    }
+   }
+  },
+  "U_largest": {
+   "arm": "U",
+   "placement": "largest",
+   "component_totals_before_compensation_thirds": [
+    [317, -182],
+    [3, 1]
+   ],
+   "compensating_charges_thirds": {
+    "115": -1,
+    "319": 182
+   },
+   "compensating_charges_all_whole_units": false,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_at_preparation": 126,
+   "load_one_homes_with_fractional_cut_before_any_booking": 126,
+   "of_which_hold_a_compensating_charge": 1,
+   "load_one_homes_by_data_half_reading_and_cut_class": {
+    "data-3_class0": 54,
+    "data+0_class0": 43,
+    "data+0_class2": 1,
+    "data+1_class1": 125
+   },
+   "all_owner_cut_classes": {
+    "0": 193,
+    "1": 125,
+    "2": 2
+   },
+   "owner_cuts_digest": "490f9d64d14ce2386fbb078a8506d893fef086fe36a0d21f85661d82b80c2918",
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 297,
+   "nested_cut_classes": {
+    "0": 172,
+    "1": 143,
+    "2": 154
+   },
+   "nested_digest": "3b4155ae03c96cea12605ff3789339588813fc43c86912ab1b94a375ec241ea9",
+   "native_bookings": {
+    "exchanges": 55,
+    "transfer_into_the_first_home_thirds": {
+     "-4": 9,
+     "-3": 9,
+     "-1": 4,
+     "0": 17,
+     "1": 10,
+     "3": 4,
+     "4": 2
+    },
+    "exchanges_with_a_fractional_home_cut_before": 37,
+    "exchanges_with_a_fractional_home_cut_during": 36,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 37,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 36,
+    "after_inverse_equals_before": 55,
+    "colour_stock_exchanged_with_neutral_stock": 14,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 13,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 0,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 13,
+    "first_colour_with_neutral": {
+     "homes": [14, 15],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [1, 0],
+      [0, 1],
+      [1, 0]
+     ]
+    }
+   },
+   "native_bookings_digest": "fae1905f3f79a6c7fdf6af709e90e5b35f89160e1336245106b14dbc73441382",
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "transfer_into_the_first_home_thirds": {
+     "-1": 68
+    },
+    "exchanges_with_a_fractional_home_cut_before": 68,
+    "exchanges_with_a_fractional_home_cut_during": 65,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 68,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 65,
+    "after_inverse_equals_before": 68,
+    "colour_stock_exchanged_with_neutral_stock": 68,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 65,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 0,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 65,
+    "first_colour_with_neutral": {
+     "homes": [9, 22],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [1, 0],
+      [0, 1],
+      [1, 0]
+     ]
+    },
+    "colour_homes_without_a_neutral_enrolled_neighbour": 57,
+    "neighbour_is_a_vacant_home": 30
+   },
+   "commissioned_exchanges_digest": "ad037f9a8f92ebeef4d06f5722785161d6d0d64d6676a3144be68e479219b45e",
+   "home_left_with_its_reference_alone": {
+    "exchanges_native_and_commissioned": 31,
+    "of_which_native": 1,
+    "of_which_commissioned": 30,
+    "cut_of_that_home_net_of_compensating_charge_thirds": {
+     "0": 31
+    }
+   }
+  },
+  "C_smallest": {
+   "arm": "C",
+   "placement": "smallest",
+   "component_totals_before_compensation_thirds": [
+    [317, -144],
+    [3, 0]
+   ],
+   "compensating_charges_thirds": {
+    "0": 144
+   },
+   "compensating_charges_all_whole_units": true,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_at_preparation": 0,
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "of_which_hold_a_compensating_charge": 0,
+   "load_one_homes_by_data_half_reading_and_cut_class": {
+    "data-3_class0": 54,
+    "data+0_class0": 44,
+    "data+1_class0": 125
+   },
+   "all_owner_cut_classes": {
+    "0": 320
+   },
+   "owner_cuts_digest": "8ca9c6211856ac326110cb339244223022fffd882d98d14c98dd0d8076e80357",
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "nested_cut_classes": {
+    "0": 469
+   },
+   "nested_digest": "4dd6542265470938adf441cf309149891d47c479fb50670fe858fba9eb1e1d93",
+   "native_bookings": {
+    "exchanges": 55,
+    "transfer_into_the_first_home_thirds": {
+     "-4": 9,
+     "-3": 9,
+     "-1": 4,
+     "0": 17,
+     "1": 10,
+     "3": 4,
+     "4": 2
+    },
+    "exchanges_with_a_fractional_home_cut_before": 0,
+    "exchanges_with_a_fractional_home_cut_during": 25,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 0,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 0,
+    "after_inverse_equals_before": 55,
+    "colour_stock_exchanged_with_neutral_stock": 14,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 14,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 14,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 0,
+    "first_colour_with_neutral": {
+     "homes": [14, 15],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [0, 0],
+      [-1, 1],
+      [0, 0]
+     ]
+    }
+   },
+   "native_bookings_digest": "4158219bc14ff9ac50749d9f011220c8af5899ee0b945d5792e6d42936228f9b",
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "transfer_into_the_first_home_thirds": {
+     "-1": 68
+    },
+    "exchanges_with_a_fractional_home_cut_before": 0,
+    "exchanges_with_a_fractional_home_cut_during": 68,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 0,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 0,
+    "after_inverse_equals_before": 68,
+    "colour_stock_exchanged_with_neutral_stock": 68,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 67,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 68,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 0,
+    "first_colour_with_neutral": {
+     "homes": [9, 22],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [0, 0],
+      [-1, 1],
+      [0, 0]
+     ]
+    },
+    "colour_homes_without_a_neutral_enrolled_neighbour": 57,
+    "neighbour_is_a_vacant_home": 30
+   },
+   "commissioned_exchanges_digest": "cbf82dd058385df80455b1f4037f62cd690acf727d9964f586124c74950a53b7",
+   "home_left_with_its_reference_alone": {
+    "exchanges_native_and_commissioned": 31,
+    "of_which_native": 1,
+    "of_which_commissioned": 30,
+    "cut_of_that_home_net_of_compensating_charge_thirds": {
+     "-1": 31
+    }
+   }
+  },
+  "C_largest": {
+   "arm": "C",
+   "placement": "largest",
+   "component_totals_before_compensation_thirds": [
+    [317, -144],
+    [3, 0]
+   ],
+   "compensating_charges_thirds": {
+    "319": 144
+   },
+   "compensating_charges_all_whole_units": true,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_at_preparation": 0,
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "of_which_hold_a_compensating_charge": 0,
+   "load_one_homes_by_data_half_reading_and_cut_class": {
+    "data-3_class0": 54,
+    "data+0_class0": 44,
+    "data+1_class0": 125
+   },
+   "all_owner_cut_classes": {
+    "0": 320
+   },
+   "owner_cuts_digest": "eb6009f64ff89da37d0f4bb1e87204448aae9290a3b9891839aa4bfd2e84cf23",
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "nested_cut_classes": {
+    "0": 469
+   },
+   "nested_digest": "9fc46fcfa28be15b669b8c8d9d00e6808a6c103f673a245a253a4f0306729909",
+   "native_bookings": {
+    "exchanges": 55,
+    "transfer_into_the_first_home_thirds": {
+     "-4": 9,
+     "-3": 9,
+     "-1": 4,
+     "0": 17,
+     "1": 10,
+     "3": 4,
+     "4": 2
+    },
+    "exchanges_with_a_fractional_home_cut_before": 0,
+    "exchanges_with_a_fractional_home_cut_during": 25,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 0,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 0,
+    "after_inverse_equals_before": 55,
+    "colour_stock_exchanged_with_neutral_stock": 14,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 13,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 14,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 0,
+    "first_colour_with_neutral": {
+     "homes": [14, 15],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [0, 0],
+      [-1, 1],
+      [0, 0]
+     ]
+    }
+   },
+   "native_bookings_digest": "cafd9747b1003c00e010ccbdc095953fb21072f0a5f0dbc91ee00590f7c42661",
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "transfer_into_the_first_home_thirds": {
+     "-1": 68
+    },
+    "exchanges_with_a_fractional_home_cut_before": 0,
+    "exchanges_with_a_fractional_home_cut_during": 68,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 0,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 0,
+    "after_inverse_equals_before": 68,
+    "colour_stock_exchanged_with_neutral_stock": 68,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 66,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 68,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 0,
+    "first_colour_with_neutral": {
+     "homes": [9, 22],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [0, 0],
+      [-1, 1],
+      [0, 0]
+     ]
+    },
+    "colour_homes_without_a_neutral_enrolled_neighbour": 57,
+    "neighbour_is_a_vacant_home": 30
+   },
+   "commissioned_exchanges_digest": "6c16d85be49b7ad4e81592f9f16d2e9a850ba84f63d7538f4b0ff3c82626bf78",
+   "home_left_with_its_reference_alone": {
+    "exchanges_native_and_commissioned": 31,
+    "of_which_native": 1,
+    "of_which_commissioned": 30,
+    "cut_of_that_home_net_of_compensating_charge_thirds": {
+     "-1": 31
+    }
+   }
+  },
+  "C_home": {
+   "arm": "C",
+   "placement": "home",
+   "component_totals_before_compensation_thirds": [
+    [317, -144],
+    [3, 0]
+   ],
+   "compensating_charges_thirds": {
+    "at_each_double_home": 3,
+    "homes": 48
+   },
+   "compensating_charges_all_whole_units": true,
+   "load_one_homes": 223,
+   "load_one_homes_with_fractional_cut_at_preparation": 0,
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "of_which_hold_a_compensating_charge": 0,
+   "load_one_homes_by_data_half_reading_and_cut_class": {
+    "data-3_class0": 54,
+    "data+0_class0": 44,
+    "data+1_class0": 125
+   },
+   "all_owner_cut_classes": {
+    "0": 320
+   },
+   "owner_cuts_digest": "80ef208525230e2280862d824c6854cf677e24f0a61637772474b915e1c066a0",
+   "nested_cuts_around_strict_births": 469,
+   "nested_cuts_with_nonzero_class": 0,
+   "nested_cut_classes": {
+    "0": 469
+   },
+   "nested_digest": "60e1954248e9ad753d5aa1ebf1ef2fb917a202ac5d16af16a616a9b809a773c2",
+   "native_bookings": {
+    "exchanges": 55,
+    "transfer_into_the_first_home_thirds": {
+     "-4": 9,
+     "-3": 9,
+     "-1": 4,
+     "0": 17,
+     "1": 10,
+     "3": 4,
+     "4": 2
+    },
+    "exchanges_with_a_fractional_home_cut_before": 0,
+    "exchanges_with_a_fractional_home_cut_during": 25,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 0,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 0,
+    "after_inverse_equals_before": 55,
+    "colour_stock_exchanged_with_neutral_stock": 14,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 14,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 14,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 0,
+    "first_colour_with_neutral": {
+     "homes": [14, 15],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [0, 0],
+      [-1, 1],
+      [0, 0]
+     ]
+    }
+   },
+   "native_bookings_digest": "22ad3c2ff81c537a01e8f73e8cb51aa0fbbd9ed12d2edac76b2bcbd60eb7524c",
+   "commissioned_exchanges": {
+    "exchanges": 68,
+    "transfer_into_the_first_home_thirds": {
+     "-1": 68
+    },
+    "exchanges_with_a_fractional_home_cut_before": 0,
+    "exchanges_with_a_fractional_home_cut_during": 68,
+    "exchanges_with_a_fractional_home_cut_after_inverse": 0,
+    "pair_cuts_that_change": 0,
+    "pair_cuts_with_nonzero_class": 0,
+    "after_inverse_equals_before": 68,
+    "colour_stock_exchanged_with_neutral_stock": 68,
+    "of_these_colour_home_0_to_minus1_to_0_and_other_home_0_to_plus1_to_0": 68,
+    "of_these_colour_home_plus1_to_0_to_plus1_and_other_home_0_to_plus1_to_0": 0,
+    "of_these_classes_colour_home_0_2_0_and_other_home_0_1_0": 68,
+    "of_these_classes_colour_home_1_0_1_and_other_home_0_1_0": 0,
+    "first_colour_with_neutral": {
+     "homes": [9, 22],
+     "stock_charges_before_thirds": [1, 0],
+     "cuts_of_the_two_homes_before_during_after_thirds": [
+      [0, 0],
+      [-1, 1],
+      [0, 0]
+     ]
+    },
+    "colour_homes_without_a_neutral_enrolled_neighbour": 57,
+    "neighbour_is_a_vacant_home": 30
+   },
+   "commissioned_exchanges_digest": "3670f105849d229df8b20a7356a826e99d4eeb8df213b0d7433a831c68e5adfb",
+   "home_left_with_its_reference_alone": {
+    "exchanges_native_and_commissioned": 31,
+    "of_which_native": 1,
+    "of_which_commissioned": 30,
+    "cut_of_that_home_net_of_compensating_charge_thirds": {
+     "-1": 31
+    }
+   }
+  }
+ },
+ "changes_of_home_cuts_under_booked_exchanges": {
+  "exchanges": 123,
+  "equal_in_arm_U_and_arm_C": 123,
+  "equal_across_all_five_openings": 123
+ },
+ "archive_reference_R0": {
+  "nested_cuts": 469,
+  "nested_cuts_equal_to_arm_C_with_doubles_compensated_at_home": 469,
+  "owner_cuts": 320,
+  "owner_cuts_equal_to_arm_C_with_doubles_compensated_at_home": 320
+ },
+ "fractional_endpoints_cross_check": {
+  "cuts_digest_of_that_record": "3536c8c55e9ca342b45ac562df4aeef73fa7255c632fda5dfae2aff96f183dd6",
+  "this_run_cuts_digest": "3536c8c55e9ca342b45ac562df4aeef73fa7255c632fda5dfae2aff96f183dd6",
+  "equal": true
+ },
+ "control_planted_pair": {
+  "planted_plus_third_at": 161,
+  "planted_minus_third_at": 227,
+  "enrolled_hops_apart": 2,
+  "weakened_reader_one_facing_owner_left_out_owners_with_fractional_sum": 252,
+  "weakened_reader_finds_exactly_the_two_ends": false,
+  "owners_with_fractional_cut": [161, 227],
+  "owners_with_fractional_cut_without_the_plant": [],
+  "class_sequence_around_the_plus_end": [1, 1, 0, 0, 0, 0, 0, 0],
+  "class_sequence_around_the_minus_end": [2, 2, 0, 0, 0, 0, 0, 0],
+  "both_ends_found": true,
+  "planted_owners_preparation_load_and_data_half_reading_thirds": {
+   "161": [1, 1],
+   "227": [1, 1]
+  },
+  "compensating_charges_thirds_beside_the_plant": {
+   "0": 144
+  },
+  "compensating_charges_beside_the_plant_all_whole_units": true,
+  "read_as_constants_of_the_held_reference": "the plant is the same on all five levels of a home, so it equals the arm C declaration with the reference of home 161 shifted by +e/3 and that of home 227 by -e/3"
+ },
+ "control_colour_relabelled_as_charge_zero": {
+  "U": {
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings_with_a_fractional_home_cut_during": 0,
+   "commissioned_exchanges": 68,
+   "commissioned_exchanges_with_a_fractional_home_cut_during": 0,
+   "compensating_charges_all_whole_units": true
+  },
+  "C": {
+   "load_one_homes_with_fractional_cut_before_any_booking": 0,
+   "nested_cuts_with_nonzero_class": 0,
+   "native_bookings_with_a_fractional_home_cut_during": 0,
+   "commissioned_exchanges": 68,
+   "commissioned_exchanges_with_a_fractional_home_cut_during": 0,
+   "compensating_charges_all_whole_units": true
+  },
+  "data_half_readings_of_one_third_after_relabelling": 0
+ },
+ "rebuilt_cohort_against_registered_kernel": {
+  "1": {
+   "registered_electric_sha256": "66b631676cd2db8e7d21ec9f47c0338ff036607773665436ae5cd8ea5591ccb0",
+   "rebuilt_equals_registered": true
+  },
+  "63": {
+   "registered_electric_sha256": "debfd88ac747bd3ce46fa4ae444fd16e84649be5142d9a810fd7b97e83b80ee3",
+   "rebuilt_equals_registered": true
+  }
+ },
+ "shots_0_63": {
+  "shots": 64,
+  "load_one_homes_per_shot": 223,
+  "colour_readings_total": 8500,
+  "colour_readings_min_max": [117, 148],
+  "U": {
+   "homes_with_fractional_cut_before_total": 8502,
+   "of_which_hold_a_compensating_charge": 43,
+   "home_cuts_read": 14272,
+   "shots_whose_sphere_total_is_fractional": 44,
+   "shots_with_a_component_of_fractional_total": 61,
+   "shots_whose_compensating_charges_are_all_whole": 3,
+   "bookings_colour_with_neutral_total": 719,
+   "class_pattern_C_total": 0,
+   "class_pattern_U_total": 719,
+   "bookings_with_fractional_cut_during_total": 2527,
+   "bookings_read": 3520
+  },
+  "C": {
+   "homes_with_fractional_cut_before_total": 0,
+   "of_which_hold_a_compensating_charge": 0,
+   "home_cuts_read": 14272,
+   "shots_whose_sphere_total_is_fractional": 0,
+   "shots_with_a_component_of_fractional_total": 0,
+   "shots_whose_compensating_charges_are_all_whole": 64,
+   "bookings_colour_with_neutral_total": 719,
+   "class_pattern_C_total": 719,
+   "class_pattern_U_total": 0,
+   "bookings_with_fractional_cut_during_total": 1587,
+   "bookings_read": 3520
+  }
+ },
+ "shots_0_63_rows": {
+  "columns": [
+   "shot",
+   "colour_readings_of_the_data_half",
+   "U: homes_with_fractional_cut_before",
+   "U: of_which_hold_a_compensating_charge",
+   "U: sphere_total_class",
+   "U: components_with_fractional_total",
+   "U: compensating_charges_all_whole_units",
+   "U: bookings_colour_with_neutral",
+   "U: pattern_C",
+   "U: pattern_U",
+   "U: bookings_with_fractional_cut_during",
+   "C: homes_with_fractional_cut_before",
+   "C: of_which_hold_a_compensating_charge",
+   "C: sphere_total_class",
+   "C: components_with_fractional_total",
+   "C: compensating_charges_all_whole_units",
+   "C: bookings_colour_with_neutral",
+   "C: pattern_C",
+   "C: pattern_U",
+   "C: bookings_with_fractional_cut_during"
+  ],
+  "rows": [
+   [0, 125, 124, 0, 2, 2, 0, 14, 0, 14, 37, 0, 0, 0, 0, 1, 14, 14, 0, 25],
+   [1, 133, 133, 1, 1, 2, 0, 13, 0, 13, 41, 0, 0, 0, 0, 1, 13, 13, 0, 29],
+   [2, 130, 131, 1, 1, 1, 0, 12, 0, 12, 39, 0, 0, 0, 0, 1, 12, 12, 0, 24],
+   [3, 140, 140, 1, 2, 1, 0, 11, 0, 11, 38, 0, 0, 0, 0, 1, 11, 11, 0, 22],
+   [4, 118, 118, 0, 1, 1, 0, 16, 0, 16, 39, 0, 0, 0, 0, 1, 16, 16, 0, 30],
+   [5, 133, 133, 1, 1, 2, 0, 10, 0, 10, 39, 0, 0, 0, 0, 1, 10, 10, 0, 27],
+   [6, 145, 144, 0, 1, 1, 0, 9, 0, 9, 42, 0, 0, 0, 0, 1, 9, 9, 0, 23],
+   [7, 123, 123, 1, 0, 2, 0, 10, 0, 10, 36, 0, 0, 0, 0, 1, 10, 10, 0, 25],
+   [8, 121, 120, 0, 1, 1, 0, 7, 0, 7, 33, 0, 0, 0, 0, 1, 7, 7, 0, 18],
+   [9, 146, 147, 1, 2, 2, 0, 10, 0, 10, 41, 0, 0, 0, 0, 1, 10, 10, 0, 21],
+   [10, 143, 143, 0, 2, 1, 0, 12, 0, 12, 44, 0, 0, 0, 0, 1, 12, 12, 0, 23],
+   [11, 128, 127, 0, 2, 2, 0, 15, 0, 15, 40, 0, 0, 0, 0, 1, 15, 15, 0, 27],
+   [12, 127, 128, 1, 1, 1, 0, 10, 0, 10, 39, 0, 0, 0, 0, 1, 10, 10, 0, 25],
+   [13, 125, 124, 0, 2, 2, 0, 10, 0, 10, 39, 0, 0, 0, 0, 1, 10, 10, 0, 23],
+   [14, 134, 135, 1, 2, 2, 0, 9, 0, 9, 43, 0, 0, 0, 0, 1, 9, 9, 0, 26],
+   [15, 127, 126, 0, 1, 1, 0, 10, 0, 10, 38, 0, 0, 0, 0, 1, 10, 10, 0, 24],
+   [16, 129, 130, 1, 0, 2, 0, 9, 0, 9, 31, 0, 0, 0, 0, 1, 9, 9, 0, 13],
+   [17, 133, 133, 1, 1, 2, 0, 5, 0, 5, 39, 0, 0, 0, 0, 1, 5, 5, 0, 23],
+   [18, 148, 148, 1, 1, 2, 0, 10, 0, 10, 44, 0, 0, 0, 0, 1, 10, 10, 0, 23],
+   [19, 117, 117, 0, 0, 0, 1, 15, 0, 15, 37, 0, 0, 0, 0, 1, 15, 15, 0, 27],
+   [20, 136, 136, 1, 1, 2, 0, 10, 0, 10, 42, 0, 0, 0, 0, 1, 10, 10, 0, 26],
+   [21, 128, 128, 1, 2, 1, 0, 13, 0, 13, 43, 0, 0, 0, 0, 1, 13, 13, 0, 33],
+   [22, 123, 123, 0, 0, 0, 1, 6, 0, 6, 34, 0, 0, 0, 0, 1, 6, 6, 0, 24],
+   [23, 133, 132, 0, 1, 1, 0, 12, 0, 12, 42, 0, 0, 0, 0, 1, 12, 12, 0, 25],
+   [24, 136, 137, 1, 1, 1, 0, 9, 0, 9, 40, 0, 0, 0, 0, 1, 9, 9, 0, 24],
+   [25, 123, 122, 0, 0, 2, 0, 13, 0, 13, 38, 0, 0, 0, 0, 1, 13, 13, 0, 27],
+   [26, 146, 146, 1, 2, 1, 0, 12, 0, 12, 44, 0, 0, 0, 0, 1, 12, 12, 0, 25],
+   [27, 124, 123, 0, 1, 1, 0, 14, 0, 14, 39, 0, 0, 0, 0, 1, 14, 14, 0, 30],
+   [28, 135, 135, 1, 0, 2, 0, 10, 0, 10, 41, 0, 0, 0, 0, 1, 10, 10, 0, 21],
+   [29, 146, 146, 1, 2, 1, 0, 11, 0, 11, 37, 0, 0, 0, 0, 1, 11, 11, 0, 21],
+   [30, 137, 137, 1, 2, 1, 0, 14, 0, 14, 40, 0, 0, 0, 0, 1, 14, 14, 0, 25],
+   [31, 135, 135, 1, 0, 2, 0, 13, 0, 13, 39, 0, 0, 0, 0, 1, 13, 13, 0, 23],
+   [32, 139, 140, 1, 1, 1, 0, 13, 0, 13, 37, 0, 0, 0, 0, 1, 13, 13, 0, 24],
+   [33, 138, 139, 1, 0, 2, 0, 10, 0, 10, 40, 0, 0, 0, 0, 1, 10, 10, 0, 24],
+   [34, 120, 119, 0, 0, 2, 0, 3, 0, 3, 35, 0, 0, 0, 0, 1, 3, 3, 0, 20],
+   [35, 129, 129, 1, 0, 2, 0, 11, 0, 11, 39, 0, 0, 0, 0, 1, 11, 11, 0, 25],
+   [36, 124, 124, 1, 1, 2, 0, 14, 0, 14, 39, 0, 0, 0, 0, 1, 14, 14, 0, 26],
+   [37, 126, 127, 1, 0, 2, 0, 8, 0, 8, 33, 0, 0, 0, 0, 1, 8, 8, 0, 18],
+   [38, 138, 138, 0, 0, 0, 1, 9, 0, 9, 39, 0, 0, 0, 0, 1, 9, 9, 0, 25],
+   [39, 132, 133, 1, 0, 2, 0, 14, 0, 14, 44, 0, 0, 0, 0, 1, 14, 14, 0, 30],
+   [40, 133, 133, 1, 1, 2, 0, 16, 0, 16, 39, 0, 0, 0, 0, 1, 16, 16, 0, 27],
+   [41, 127, 127, 1, 1, 2, 0, 13, 0, 13, 37, 0, 0, 0, 0, 1, 13, 13, 0, 28],
+   [42, 128, 129, 1, 2, 2, 0, 13, 0, 13, 40, 0, 0, 0, 0, 1, 13, 13, 0, 28],
+   [43, 133, 132, 0, 1, 1, 0, 13, 0, 13, 40, 0, 0, 0, 0, 1, 13, 13, 0, 24],
+   [44, 139, 140, 1, 1, 1, 0, 10, 0, 10, 40, 0, 0, 0, 0, 1, 10, 10, 0, 26],
+   [45, 136, 136, 0, 1, 1, 0, 10, 0, 10, 34, 0, 0, 0, 0, 1, 10, 10, 0, 15],
+   [46, 140, 140, 1, 2, 1, 0, 11, 0, 11, 39, 0, 0, 0, 0, 1, 11, 11, 0, 23],
+   [47, 132, 132, 1, 0, 2, 0, 12, 0, 12, 42, 0, 0, 0, 0, 1, 12, 12, 0, 30],
+   [48, 136, 137, 1, 1, 1, 0, 14, 0, 14, 40, 0, 0, 0, 0, 1, 14, 14, 0, 24],
+   [49, 131, 132, 1, 2, 2, 0, 9, 0, 9, 37, 0, 0, 0, 0, 1, 9, 9, 0, 22],
+   [50, 147, 147, 1, 0, 2, 0, 11, 0, 11, 42, 0, 0, 0, 0, 1, 11, 11, 0, 21],
+   [51, 137, 137, 1, 2, 1, 0, 13, 0, 13, 45, 0, 0, 0, 0, 1, 13, 13, 0, 28],
+   [52, 139, 139, 1, 1, 2, 0, 14, 0, 14, 44, 0, 0, 0, 0, 1, 14, 14, 0, 30],
+   [53, 137, 136, 0, 2, 2, 0, 5, 0, 5, 43, 0, 0, 0, 0, 1, 5, 5, 0, 22],
+   [54, 140, 140, 1, 2, 1, 0, 11, 0, 11, 43, 0, 0, 0, 0, 1, 11, 11, 0, 29],
+   [55, 128, 129, 1, 2, 2, 0, 12, 0, 12, 37, 0, 0, 0, 0, 1, 12, 12, 0, 27],
+   [56, 138, 138, 1, 0, 2, 0, 13, 0, 13, 45, 0, 0, 0, 0, 1, 13, 13, 0, 29],
+   [57, 122, 122, 1, 2, 1, 0, 16, 0, 16, 40, 0, 0, 0, 0, 1, 16, 16, 0, 28],
+   [58, 140, 141, 1, 2, 2, 0, 6, 0, 6, 41, 0, 0, 0, 0, 1, 6, 6, 0, 21],
+   [59, 126, 125, 0, 0, 2, 0, 17, 0, 17, 42, 0, 0, 0, 0, 1, 17, 17, 0, 32],
+   [60, 132, 131, 0, 0, 2, 0, 10, 0, 10, 38, 0, 0, 0, 0, 1, 10, 10, 0, 24],
+   [61, 141, 142, 1, 0, 2, 0, 10, 0, 10, 36, 0, 0, 0, 0, 1, 10, 10, 0, 19],
+   [62, 127, 126, 0, 1, 1, 0, 11, 0, 11, 37, 0, 0, 0, 0, 1, 11, 11, 0, 25],
+   [63, 138, 138, 1, 0, 2, 0, 13, 0, 13, 42, 0, 0, 0, 0, 1, 13, 13, 0, 31]
+  ]
+ }
+}

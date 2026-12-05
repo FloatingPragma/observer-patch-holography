@@ -66,7 +66,11 @@ L203-207](../../../../../paper/recovering_observer_spacetime_and_einstein_dynami
    106.25 percent of flat fit every radial reading, [spacetime paper,
    L1271-1290](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1271)),
    and every statistic of the unmarked journal order is the same in all source arms ([shared birth diamond,
-   L11](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)).
+   L11](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)). On the cut of owners 1 and 25 of the complete Level 1
+   sphere the complete two-ended record of the rim, read sharply at both ends, has 16, 1 and 4 words at three interior
+   words, and four counts of the wiring are the same at all three ([edge
+   record](../experiments/edge_record/README.md)). The paper fixes no edge register: which record supplies `d_i` is
+   the declared convention of G4.
 4. **proved** Stationarity: [spacetime paper `thm:record-stationarity`,
    L229-245](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229);
    Lean
@@ -137,19 +141,30 @@ of Levels 6 to 8. None of the six gates is closed on the law's own matter.
 | G1: proper regions, clocks and rulers in common frames | PR-16 Open, PR-52 Partial, PR-160 Partial | One causal order under every schedule, embeddings in 2+1 and in 3+1, one clock unit from Level 10 to Level 202. Ranges along a dispersive added guide. Native journals give order and shells of handoffs ([flagship, L1727-1732](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1727)) | Clock and ruler: a reader compiles two rulers from the agreed order of the records, first receipts and read chains. Both are functions of that order and no independent measurement, and neither has a unit of time. On the registered spheres both miss a flat chart with two directions by 2.5 to 5.4 percent on average, and for 4 to 16 percent of the pairs the chain range exceeds a detour through a third station by more than one percent. An observer with its own row holds two ranges to each station and no bearing. The reader identifies no signal, has no calibrated clock and reads no limiting speed. The six-sided front of first receipts is a property of the wiring that stores the records |
 | G2: a regional entropy that measures the stress of the same material | PR-23 Partial, PR-24 Partial | Energy meters on six and twelve bonds. Equal entropy 1.255482 nats with work 1/32 and 3/32, so the work is no function of the entropy ([spacetime paper, L1256-1269](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1256)) | Area and stress: on one formed pair the mean of a declared bond generator and the regional entropy move in opposite directions under an unread sign randomization, and the registered work meter reads no difference. No observer weighs the half exchange unit of that generator. G2 is open ([row 19](row_19.md)) |
 | G3: conservation of that stress | PR-24 Partial | Every write conserves load. Both ends account for every unit in 25,600 records. Momentum flux is not yet shown | Not addressed |
-| G4: a saturated ceiling with a calibrated proper area at fixed proper volume | PR-26 Partial, PR-27 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: the coin reader's count of a region is 2 to the number of births whose seam crosses the rim. It has coefficient 1 against its own count by definition, which decides nothing about the area. None of four counts of the wiring and of the journals (carrier sides, enrolled rim seams, rim matching, shell count) gives one coefficient against the coin count at matched volume, and each is the same for every interior word of a region. That stops those four counts as the area with the coin count as the edge term. The coin register is a narrow register and no count of the whole recoverable boundary information |
+| G4: a saturated ceiling with a calibrated proper area at fixed proper volume | PR-26 Partial, PR-27 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: the coin reader's count of a region is 2 to the number of births whose seam crosses the rim. It has coefficient 1 against its own count by definition, which decides nothing about the area. None of four counts of the wiring and of the journals (carrier sides, enrolled rim seams, rim matching, shell count) gives one coefficient against the coin count at matched volume, and each is the same for every interior word of a region. That stops those four counts as the area with the coin count as the edge term. The coin register is a narrow register and no count of the whole recoverable boundary information. [Edge record](../experiments/edge_record/README.md): on the cut of owners 1 and 25 of the Level 1 sphere the complete two-ended record of the rim, read sharply at both ends, has four words per crossing birth, so its count is the square of the coin count: 16, 1 and 4 words at three interior words. The four counts are the same at all three. That stops a count of the wiring taken as the area on this cut for every edge record that varies over the interior words. The stop follows from the specification and is a diagnostic of the computation. Which record is the edge term is the declared convention of G4, and the records do not decide it |
 | G5: ten frames with controlled errors on shrinking balls | PR-27 Partial, PR-28 Partial | Matched Level 201 and 202 wiring. The home worldlines of the chart span one direction ([shell mass](../row_26/shell_mass/README.md)) | Not addressed |
 | G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch. No `η` is read, since the area of G4 is not yet shown | Not addressed |
 
 ## The experiment
 
-**A. The complete edge record of one region.** An exact computation that decides which records count as the edge term
-of G4. On the complete Level 1 sphere (80 owners, seed 2026120113), on the cut of owners 1 and 25 with partners 3 and
-66, the owners on both sides of the rim read the completion count of the complete two-ended record (signed collars,
-coins and flux) for two interior words. Comparison: the four wiring counts are the same for every interior word and
-the coin count is not, and the reading decides on which side the fuller count falls. Control that can fail: the coin
-count on this cut has to return 1, 2 and 4 words with probabilities 0.877926, 0.117546 and 0.004529 ([area and
-stress](../premises/area_and_stress/README.md)).
+**A. The complete edge record of one region.** This exact computation ran ([edge
+record](../experiments/edge_record/README.md)). On the complete Level 1 sphere (80 owners, seed 2026120113), on the
+cut of owners 1 and 25 with partners 3 and 66, the owners on both sides of the rim hold the complete two-ended record
+(signed collars, coins and flux). Read sharply at both ends on one copy, it has four words per birth whose seam
+crosses the rim: 16 words at the registered interior word, 1 at the word with every owner single and 4 at a word with
+one crossing birth. The four wiring counts and the volume are the same at all three, so the fuller count falls on the
+side of the coin count, whose square it is. One mechanism is stopped on this cut: a count of the wiring taken as the
+area, for every edge record that varies over the interior words. The stop follows from the specification, which draws
+offers and ballots independently of the home loads. It is a diagnostic of the computation and no finding about area or
+gravity. The computation does not decide which records count as the edge term. The paper fixes no edge register, and
+three bookings of the same shared facts give edge terms of 2k, k and 0 bits for k crossing births. The record carries
+a second candidate to this cut, the labels of the exposed stocks that the paper's Level 202 instance reads, counted
+under a declared alphabet with no exchange and no colour analyser run. With five labels per single that candidate
+orders the registered and the all-single word opposite to the seam record (4 against 25, where the seam record has 16
+against 1), and with one label per single the same way (4 against 1). On the registered word against the one-birth
+word both records order the same way, and over two words drawn from the ordinary preparation the orders are opposite
+with probability 0.141895 and the same with probability 0.072147. The control held: the coin count returns 1, 2 and 4
+words with probabilities 0.877926, 0.117546 and 0.004529 ([area and stress](../premises/area_and_stress/README.md)).
 
 **B. The rim area by an observer's ruler at matched volume.** It discharges G4 as `thm:record-stationarity` consumes
 it, bounds the error `e_s` of `thm:regional-einstein-bound` and reads `η`, hence `G_N = 1/(4η*)`. It serves rows 26,
@@ -164,7 +179,15 @@ it, bounds the error `e_s` of `thm:regional-einstein-bound` and reads `η`, henc
   record are not read on one preparation ([area and stress](../premises/area_and_stress/README.md)).
 - Comparison: at matched proper volume `|η(A_0 - A_±4) - 1 bit| ≤ e_0 + e_±4` (Lean
   [`PrimaryReferenceSelection.signed_sum_area_contrast`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/PrimaryReferenceSelection.lean#L113)),
-  with `η` and the length unit frozen beforehand on an ordinary preparation.
+  with `η` and the length unit frozen beforehand on an ordinary preparation. On the Level 1 cut the ruler reads the
+  rim area under the registered word `w_A` and the all-single word `w_B` of experiment A, with the edge record and its
+  booking fixed before the ruler is read. The candidates predict four values of `η(A(w_A) - A(w_B))`, each within `e_A
+  + e_B`: `ln 16` for the complete two-ended record with the inside ends' readings booked as edge, `ln 4` for the
+  booking of the registered coin reader, 0 with the inside readings booked as interior, and `-ln(25/4)` for the
+  exposed stocks under the alphabet with five labels per single, read through a commissioned exchange and colour
+  analyser (`ln 4` with one label per single) (Lean
+  [`ReciprocalSeam.EdgeRecord.area_contrast`](../experiments/edge_record/EdgeRecord.lean)). The labels of the exposed
+  stocks are read on this cut through the registered exchange.
 - Control that can fail: the ruler has to separate two planted flat arrangements of equal volume 25,280 and rim areas
   15,768.226 and 15,773.732 in chart units ([shared birth diamond,
   L35](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)). A ruler that follows the journal version returns equal
@@ -174,7 +197,12 @@ it, bounds the error `e_s` of `thm:regional-einstein-bound` and reads `η`, henc
 - Where and size: the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), 4 birth owners,
   14 stations, 30 events, 16 completions. The ruler is the open instrument: a narrowband delay on the observer's own
   two-fringe clock, with three lamps and one held station ([row
-  programme](../ROW_PROGRAM.md#ten-open-premises-behind-the-rows)).
+  programme](../ROW_PROGRAM.md#ten-open-premises-behind-the-rows)). The race of [row 21](row_21.md) ran a narrowband
+  two-way delay on hands under a declared calendar ([signal race](../experiments/signal_race/README.md)): it is one
+  function of the chain range on a control sphere with every gateway enrolled, where the regular wiring supplies that
+  roundness, and on no declared face chart of the registered enrollment. Its two-way protocol does not depend on the
+  zeros of the hands, an identity of the protocol, and assumes equal hand rates by the declared calendar. No source was
+  present.
 - What it settles: G4 on this region and no other gate. A count of rim records alone settles neither the stress nor
   the frames nor the coupling. With all six gates closed on one region the theorem gives the pull, and a direct
   reading of the pull is no further requirement.

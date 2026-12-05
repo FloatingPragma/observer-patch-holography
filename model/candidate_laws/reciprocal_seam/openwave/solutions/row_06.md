@@ -84,7 +84,13 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    ([flagship L1837-1839](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1837)). Lean
    [`InheritanceMatrix`, row 2](../../../../../Lean/QFT/InheritanceMatrix.lean#L43): the finite observer net carries
    no symmetry-group action. To be proved or measured: a lift of the overlap cocycle to SL(2,ℂ) that acts on this
-   excitation at fixed charge with type 2.
+   excitation at fixed charge with type 2. [Experiment E06](../experiments/sky_turn/README.md) stops one mechanism for
+   it on one cell and on the 43-unit chamber: the booked transport of the cell's stocks by a port map, with R's
+   analyzers fixed and the code held. A booked exchange has amplitude one by declaration, so every word acts on sharp
+   records as a permutation: the two orders of two perpendicular half-turns and the certificate word of the central
+   element read +1 with the field held, where a planted link sign registers through the same reader. A recharting that
+   acts on the code, a turn with compensating link phases and turns of R's decoded directions over several cells lie
+   outside the stopped mechanism.
 6. **proved, measured** *The sign that one cell carries is the weak one.* The full turn of the carrier's rotation
    cover acts on the code as diag(1,1,1,−1,−1) = e^{iπ·6Y}
    ([flagship L2202-2204](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2202)). Lean
@@ -112,7 +118,10 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    [fragment L106-108](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L106)). Neither is on record.
    The first consumes link 5. For the second, the registered exchange has unit amplitude, and the loop reader of
    [row 05](row_05.md) reads no phase on the tested face
-   ([exact test of that premise](../premises/seam_field_on_matter/README.md)).
+   ([exact test of that premise](../premises/seam_field_on_matter/README.md)). Reading (e) of
+   [experiment E06](../experiments/sky_turn/README.md) carries the charge once around each of the twenty faces by
+   booked exchanges: the loop phases sum to 0 under the field-held reader, a commissioned joint reader, and a planted
+   unit of face flux reads 2π through the same reader. With sharp flux words no loop phase is read.
 
 ## The premises
 
@@ -121,6 +130,9 @@ Register ids refer to the [register of observables and premises](../../../../../
 - **PR-47** spacetime Spin and fermion-chirality attachment: Open, derivable; `ow-06-angular-momentum` and
   `spin-statistics` are Open. The [exact test of this premise](../premises/spin_and_exchange/README.md) stops one
   mechanism on one cell; excitations over several cells and rotations of a larger region are outside its domain.
+  [Experiment E06](../experiments/sky_turn/README.md) stops a second mechanism on one cell and on the 43-unit chamber,
+  the booked transport of the stocks by a port map with the code held; a recharting that acts on the code, a turn with
+  compensating link phases and coherent records of the seam flux are outside its domain.
 - **M1** with PR-52 (Partial) and PR-164 (Open): R's directions as decoded space beyond one cell, and calibrated
   bearings ([flagship L2879-2885](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2879)).
 - **PR-59** exterior grammar behind the hypercharges: Demonstrated, declared.
@@ -128,8 +140,10 @@ Register ids refer to the [register of observables and premises](../../../../../
 
 ## The experiment
 
-**E06, link 5: the sky turn at fixed charge.** The exact test of the premise turned the stock inside one cell; this
-test turns the sky of the observer. It discharges the spin-doublet premise of `prop:defect-statistics` in the form
+**E06, link 5: the sky turn at fixed charge.** The exact test of the premise read the records of one cell under the
+declared rechartings and booked moves with the code charge reader. This test books a turn of the observer's sky as a
+transport of the cell's stocks, with the code held, and reads it on R's analyzers, path meter and seam register. It
+addresses the spin-doublet premise of `prop:defect-statistics` in the form
 the gauge paper asks for
 ([L500-503](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L500)):
 rotations identified on R's own directions, independent of the internal currents. It serves [row 05](row_05.md)
@@ -138,9 +152,11 @@ rotations identified on R's own directions, independent of the internal currents
 - **Preparation and observers.** Source 1431127786 on footprint 4293383343 releases the lower single to R = 1431127787
   with the partner reading upper; a parked copy is the phase reference. R holds its slow-band directions, a path
   meter and every two-outcome analyzer it can apply at fixed charge; the owners on R's closed cut read the charge.
-- **What turns.** R's chart of bearings (the labels of its twelve directions, the analyzer axis, the address word of
-  the turned arm), by a booked coordinate turn ([`compile_rotation`](../row_02/compact_lepton_tag.py#L170)). A
-  recharting is implemented internally (premise A2,
+- **What turns.** The stocks of R's cell, by a booked coordinate turn
+  ([`compile_rotation`](../row_02/compact_lepton_tag.py#L170)): the word of booked full exchanges moves the stock at
+  each of R's twelve ports to the port the map names and writes the moved charge on the flux of the 30 internal seams.
+  It is an active transport, the registered implementation of a coordinate turn. R's analyzers and the parked arm stay
+  fixed. A recharting is implemented internally (premise A2,
   [flagship L1976-1983](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1976); a declared
   intervention on this law, [recharting certificate](../../coupled/gauge/atomic-rechart.json)) and acts on the code.
   Here no pulse acts on the code; readers (c) check it.
@@ -148,22 +164,45 @@ rotations identified on R's own directions, independent of the internal currents
   (b) The path meter after k = 1 to 10 such turns. (c) Code charge and closed cut in every branch. (d) The phase of
   three analyzer filters around each of the twenty faces of R's sky, summed. (e) The loop phase of the charge itself,
   carried around each of the twenty faces with no applied field, summed: the loop reader of row 05.
-- **The premise holds if** (a) reads (5−√5)/8 and (5+√5)/8, (b) reads bright (1 + cos(36°k))/2, so 0 at k = 5 and 1
-  at k = 10, (c) reads −1 throughout and (d) reads 2π. By link 4, (a) with (c) gives the sign and the magnitude.
-  Reading (e) belongs to the literal clause alone: 2π if a seam field carries the half unit, 0 if the two-valued
-  record travels with the excitation.
+- **The premise holds if** (a) reads (5−√5)/8 and (5+√5)/8, the two orders of two perpendicular half-turns read dark
+  against each other on the path meter, (c) reads −1 throughout and (d) reads 2π with filters of rank one. The order
+  comparison is the record that the gauge paper names
+  ([L504-509](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L504)),
+  and it does not depend on the lift of a turn. Reading (b) does: a turn of 72° has two lifts, with fifth powers −1
+  and +1, so a record of type 2 reads 0 or 1 at k = 5. By link 4, (a) with (c) gives the sign and the magnitude only
+  for a record that all sixty turns map into itself. Reading (e) belongs to the literal clause alone: 2π if a seam
+  field carries the half unit, 0 if the two-valued record travels with the excitation.
 - **Controls that can fail.** A planted record of type 2 at fixed charge has to pass (a) to (d) (the exact test of
   the premise: ratio 2.618, full turn −1). The declared weak lift has to give 0.382 in (a) and to break (c): its code
   charge reads −e with probability (3−√5)/8 after the first turn. Address patterns have to read +1 in (b). A changed
   law that keeps alphabet, routing and symmetry and drops the candidate record has to lose the result.
 - **On record.** The weak-lift ratio, the +1 of the address patterns, and a calculated band with supplied projectors:
   π/10 per face and sum 2π in its geometric setting, 7π/10 and 7 × 2π in its weak setting, charge reader between 1/3
-  and 2/3 ([radial record](../row_02/defect_comparison/electron_decision/spin_measurement/radial.json)). Not yet
-  shown: a record for which (a) and (c) hold together.
-- **Where and size.** The exact census of subspaces at charge −e that the sky turns map into themselves, on one cell
-  and on the 43-unit chamber of the electron decision record (minutes); then the
-  [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) with 16,384 conditioned inputs per
-  bank.
+  and 2/3 ([radial record](../row_02/defect_comparison/electron_decision/spin_measurement/radial.json)). The order
+  comparison on file (2,846 bright, 0 dark at the free receiver,
+  [orbital record](../row_02/defect_comparison/electron_decision/spin_measurement/orbital.json)) was read on a source
+  without a flux register. With the registered electric exchange its two orders leave different flux words at 12 of 12
+  ports: it reads 1 with the field held, and with sharp flux words 1/2, which a bare spin-½ attachment reads as well.
+- **The exact part ran** ([record](../experiments/sky_turn/README.md)). One mechanism is stopped on one cell and on
+  the 43-unit chamber: the booked transport of the stocks with R's analyzers fixed and the code held. On 2,880 of
+  2,880 sharp records the address follows the port map with amplitude one, the code labels are unchanged on every
+  term, and the closed cut reads −e before and after every word. The two orders of two perpendicular half-turns agree
+  on 180 of 180 comparisons and the certificate word of the central element returns the address at 12 of 12 ports: +1
+  with the field held, the declared amplitude of the booked exchange. A planted link sign reads −1 on 104 of those 180
+  comparisons through the same reader, and a planted record of type 2 reads −1 on all 15 pairs. (a) and (c) hold
+  together on address doublets about one bearing, (5−√5)/8 and (5+√5)/8 exactly with the charge at −e on every term,
+  and they do not decide the premise: the order comparison reads +1 on every address pattern. As a diagnostic of the
+  address register with the field held, no two-level record is mapped into itself by all sixty turns. The sampled
+  rank-one address filters give even multiples of 2π in (d). From the registered arrival the series (b) reads 1 at
+  every k because the arrival port lies on the turn axis, and it decides nothing. Not yet shown: the order comparison
+  dark with (c) at −e. For the literal clause alone, reading (e) sums to 0 with the field held, where a planted unit
+  of face flux reads 2π through the same reader.
+- **Where and size.** The exact part, on one cell and on the 43-unit chamber of the electron decision record, ran in
+  seconds. The part on the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), with
+  16,384 conditioned inputs per bank, did not run. With the declared unit amplitude a repetition of the booked turn
+  there decides nothing. The reading to take there is R's matter reader, in phase and in quadrature, on the commutator
+  loop of the two perpendicular half-turns on file from the registered arrival: two readings of 1/2 exclude a link
+  phase of the seam register, and any other value names one.
 
 ## The challenge
 
@@ -197,9 +236,13 @@ sign on one cell is the weak one: every record with full turn −1 has a mean ch
 the identity weak centre = e^{iπ·6Y}, which marks weak doublets and no spin.
 
 **Literal clause.** Angular momentum carried by a field of the same excitation is not yet shown. It needs a derived
-field that supplies the ½, and none is on record.
+field that supplies the ½, and none is on record. The loop phases of the charge around the twenty faces of the
+receiver's cell sum to 0 with the registered exchange and the field held, where a planted unit of face flux reads 2π
+through the same reader.
 
 **Alternate explanation.** The ½ as the eigenvalue of a two-valued record under the rotations of the observer's own
 sky is not yet shown either: no two-level record at fixed charge −e that those rotations move is on record. It is the
-record that separates a lepton from a scalar doublet with the same charges. This account is tracked apart and counts
-as no result on the literal clause.
+record that separates a lepton from a scalar doublet with the same charges. One mechanism for it is stopped on one
+cell and on the 43-unit chamber: a turn booked as a transport of the cell's stocks, with the code held, returns +1 on
+the two orders of two perpendicular half-turns, the declared amplitude of the booked exchange. This account is tracked
+apart and counts as no result on the literal clause.
