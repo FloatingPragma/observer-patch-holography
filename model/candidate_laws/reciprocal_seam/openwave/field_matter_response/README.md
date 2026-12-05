@@ -8,7 +8,7 @@ At the recorded OpenWave head, M10 scores Interval Echo under the M10.4 pin. Thi
 
 This tests the first entry of the [ten-premise programme](../ROW_PROGRAM.md), motivated by PR-161 and PR-203 and relevant to rows 05, 08, 20, 21 and 31. The theorem below compares **complete records under a common field translation**. In particular it preserves the interference terms of retained references even when different histories carry different charge impulses.
 
-| Existing result | Hypotheses | Additional statement | Source attachment in this comparison |
+| Existing result | Hypotheses | Additional statement | Source attachment in the replay |
 | --- | --- | --- | --- |
 | [Electric specification](../../SPEC.md#electric-seams), [stationary repair](../row_05/README.md) and [sharp-menu census](../row_26/neutral_field_source/README.md) | Individual native shifts and fixed sharp histories | Equality of a complete joint material and reference law, including a sensitive phase reader | Strict birth, route exchanges and bypasses, local charge budgets, resolved stock and birth outcomes |
 | [Field differences](../row_26/neutral_field_source/SourceResponse.lean) and [stationary exterior](../row_26/stationary_source/StationarySource.lean) | Affine updates or an exterior relation with a prescribed readout | Equality of the environmental overlap test across different coherent histories | Common field schedule on all 20 faces, with potentially different matter impulses |
