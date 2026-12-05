@@ -1,0 +1,111 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "source_receipt_sha256": "f9142ade4a0876459548886da0a76161790d00840f957cdc761970c7cbb5d284",
+  "collider_wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "collider_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "whole_small_sphere": {
+    "on_exterior_seam": {
+      "birth": [
+        281,
+        283
+      ],
+      "exchange": [
+        283,
+        282
+      ],
+      "donors": [
+        286,
+        282,
+        287
+      ],
+      "states": 4,
+      "retained_matrix_evaluations": 21,
+      "matched_matrix_comparisons": 14,
+      "summed_nonzero_off_diagonal_entries": 14,
+      "seam_count": 20,
+      "registered_faces": 2,
+      "signed_switch_energy": "81/2",
+      "park_control_distinguished": true,
+      "phase_only_control_distinguished": true
+    },
+    "on_source_seam": {
+      "birth": [
+        56,
+        68
+      ],
+      "exchange": [
+        68,
+        71
+      ],
+      "donors": [
+        128,
+        71,
+        280
+      ],
+      "states": 4,
+      "retained_matrix_evaluations": 21,
+      "matched_matrix_comparisons": 14,
+      "summed_nonzero_off_diagonal_entries": 0,
+      "seam_count": 20,
+      "registered_faces": 2,
+      "signed_switch_energy": "81/2",
+      "park_control_distinguished": true,
+      "phase_only_control_distinguished": false
+    }
+  },
+  "level202": {
+    "on_exterior_seam": {
+      "birth": [
+        1597170321,
+        1597170332
+      ],
+      "exchange": [
+        1597170332,
+        1597170335
+      ],
+      "donors": [
+        1597170323,
+        1597170402,
+        1597170320
+      ],
+      "states": 4,
+      "retained_matrix_evaluations": 21,
+      "matched_matrix_comparisons": 14,
+      "summed_nonzero_off_diagonal_entries": 14,
+      "seam_count": 122,
+      "registered_faces": 24,
+      "signed_switch_energy": "8891200879487286420255338601/234716540769635693855190724",
+      "park_control_distinguished": true,
+      "phase_only_control_distinguished": true
+    },
+    "on_source_seam": {
+      "birth": [
+        1597170305,
+        1597170316
+      ],
+      "exchange": [
+        1597170316,
+        1597170310
+      ],
+      "donors": [
+        1597170307,
+        1597173314,
+        1597170306
+      ],
+      "states": 4,
+      "retained_matrix_evaluations": 21,
+      "matched_matrix_comparisons": 14,
+      "summed_nonzero_off_diagonal_entries": 0,
+      "seam_count": 122,
+      "registered_faces": 24,
+      "signed_switch_energy": "8891200879487286420255338601/234716540769635693855190724",
+      "park_control_distinguished": true,
+      "phase_only_control_distinguished": false
+    }
+  }
+}

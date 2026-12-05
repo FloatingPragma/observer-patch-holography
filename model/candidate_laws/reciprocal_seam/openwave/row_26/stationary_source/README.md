@@ -1,5 +1,7 @@
 # A stationary electric source and the limits of an exterior readout
 
+The invariance also holds for coherent matter probes whose readout does not include the stored source seams. The Collider term replay compares every retained interference entry on Level 2 and Level 202. An exact phase control distinguishes opposite probe phases even though the source switch is invisible. [Coherent replay and proof](COHERENT.md)
+
 Two observers compare electrical readings with the same material, the same launch and the same available faces. On Level 2 a stock taken around a nine-seam loop returns to its starting owner and adds **40½ field-energy units**. The complete reference and loaded ensembles give identical readings away from those nine seams. On Level 202, both archive cuts admit a compact, prepared stationary field contrast of **37.8805892858 field-energy units** around the six-owner guard experiment. Exterior signal readers again give identical traces. The theorem below explains why further measurements using this update and these observable records cannot recover the source's energy from outside it. The units are the quadratic electrical convention in squared charge-thirds. They have no supplied identification with active gravitational mass. [Reacquired exact records](receipt.json) · [Lean proofs](StationarySource.lean)
 
 ## Control the source, release all incident faces
