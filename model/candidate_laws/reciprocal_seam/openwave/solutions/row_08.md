@@ -119,8 +119,8 @@ across laws.
 weight of the field).**
 
 - Step 1 is a declaration and no run: one sentence that fixes the amplitude of a sharp word under the face step,
-  written independently of these rows. The candidate is exp(−i g (h/2)|E|²) with g > 0. It is an owner decision with its
-  own construction and evidence; every run implements one extension, so no run replaces it.
+  written independently of these rows. The candidate is exp(−i g (h/2)|E|²) with g > 0. It is a declared extension
+  with its own construction and evidence; every run implements one extension, so no run replaces it.
 - Step 2, the coefficient. On one face-free seam, two strict births on commissioned coherent copies with a second
   booked birth on the same seam and n face steps between them. Observers: the X readers of each pair at the two ends.
   The two births agree with probability 3/4 at unit weight and 1/2 + cos(g n h (3F + 9/2))/4 under the declared phase,

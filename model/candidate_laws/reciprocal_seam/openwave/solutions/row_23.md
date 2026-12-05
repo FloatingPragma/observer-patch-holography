@@ -119,8 +119,9 @@ collar area or a momentum, and the scale at which it changes is set by which sec
 The row asks for a coupling that changes with probe scale and starts to change at a core radius. In an OPH universe an
 observer reads a coupling as a ratio of records, such as colour-sector frequencies on a collar of calibrated area, and
 compares it at two resolutions. Proved: the edge-sector law that turns such frequencies into a coupling, under its
-declared hypotheses, and the one-loop slopes of the matter content, whose negative colour slope is asymptotic freedom.
-Declared: the paper's coupling chain, which gives α_s(m_Z) = 0.11834 against 0.1180(9). Not yet shown on Reciprocal
-Seam: a coupling read at two calibrated scales; its native colour pairs sit at the multiplicity value, and its electric
-charge on closed cuts equals the enclosed charge at every size. A reading of the row places the onset at the radius of
-a particle core. The solution does not adopt it: in ordinary field theory the onset is set by the lightest charged pair.
+declared hypotheses. Standard, with the one-loop formula imported: the slopes of the matter content, whose negative
+colour slope is asymptotic freedom. Declared: the paper's coupling chain, which gives α_s(m_Z) = 0.11834 against
+0.1180(9). Not yet shown on Reciprocal Seam: a coupling read at two calibrated scales; its native colour pairs sit at
+the multiplicity value, and its electric charge on closed cuts equals the enclosed charge at every size. A reading of
+the row places the onset at the radius of a particle core. The solution does not adopt it: in ordinary field theory the
+onset is set by the lightest charged pair.

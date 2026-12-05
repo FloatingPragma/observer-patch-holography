@@ -69,6 +69,7 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
    copy of the charge location; withholding one register at its first distinguishing tick gives ½. The detector sets
    span 1 to 493 links and 0 to 115 faces, and some registers first distinguish the alternatives at tick 31, so this
    recovery establishes no particle of chart-independent bounded radius ([persistence](../row_04/PERSISTENCE.md)).
+   The ticks are steps of the declared field chart and give no duration.
 9. **measured.** The readers see a changed service. With the quiet slot changed on the same contacts, full exchange
    moves 39 of the 74 tags intact and halfway exchange leaves 35 with a certain terminal owner, spreading the others
    over up to nine owners; every complete terminal read finds one load-one stock with −e. On Level 2 a rule that

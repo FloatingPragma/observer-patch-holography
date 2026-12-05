@@ -113,7 +113,7 @@ The same observation in an OPH universe:
   Register PR-19 (Partial).
 - **Neutral route spectators.** Declared. With the archived native spectator charges the receivers read (−2, 0) or
   (−1, −1) at births (1, 3) and (10, 11), and (−⅔, 0) or (⅓, −1) at (25, 66), each equal to its enclosed charge. The
-  whole-unit statement holds; the receiver table (−1, 0), (0, −1) belongs to the neutral route.
+  unit that moves is whole; the receiver table (−1, 0), (0, −1) belongs to the neutral route.
 - **A seam value that acts on the code** (link 6): not yet shown on the registered operations.
 - The register row `ow-01-charge-quantization` (Partial) lists PR-151, a premise of another candidate law.
 
@@ -139,14 +139,15 @@ face gives zero; a which-route record erases the fringe. One cell, exact; the
 
 ## The challenge
 
-**Literal clause:** the charge is to be topological. A reading of the row takes that as the winding of a field
+**Literal clause.** The charge is to be topological. A reading of the row takes that as the winding of a field
 configuration in space. Proved on a balanced preparation (link 8): the reading on a closed cut of seams does not change
 when the cut is deformed across neutral owners or when the field circulates, and every owner's own Gauss comparison
-stays balanced. Not yet shown: a topological invariant of the records that fixes the whole value of the reading.
+stays balanced. Not yet shown: that this invariance alone makes the reading whole.
 
-**Alternate explanation:** the integer comes from the gauge group of the matter code (its Z6 quotient makes every
-colour singlet whole) and from the owners' Gauss comparison, which fixes the gain. It accounts for the same whole-unit
-readings without a winding. It does not count towards the literal clause.
+**Alternate explanation.** The integer comes from the gauge group of the matter code (its Z6 quotient makes every
+colour singlet whole, given Q = T3 + Y) and from the owners' Gauss comparison, which fixes the gain. With the zero of
+charge per unit of load supplied as an input (link 6, open), it accounts for the same whole-unit readings without a
+winding. It does not count towards the literal clause.
 
 A reading of the row takes "excitation" as a lump that owns a charge. Read it as: a region whose closed cut reads
 nonzero; "two half-charged excitations" means two disjoint cuts that each read −½ on the same run.
@@ -154,16 +155,18 @@ nonzero; "two half-charged excitations" means two disjoint cuts that each read �
 ## Answer to OpenWave
 
 The row asks for a whole topological charge that no process splits into two halves. In the Reciprocal Seam universe,
-observers on two disjoint closed rims around a Level 202 release read (−1, 0) or (0, −1) with probability ½ each and
-zero cross moment, and every owner's comparison of its own seam sum with its own charge balances.
+observers on two disjoint closed rims around a Level 202 release read (−1, 0) or (0, −1) on the declared neutral
+route, with probability ½ each and zero cross moment, and every owner's comparison of its own seam sum with its own
+charge balances.
 
-**Literal clause:** the charge is to be topological. Proved: every closed cut reads its enclosed charge and keeps it
-under deformation. Not yet shown: a topological invariant of the records that fixes the whole value.
+**Literal clause.** The charge is to be topological. Proved on a balanced preparation: every closed cut reads its
+enclosed charge and keeps it under deformation across neutral owners. Not yet shown: that this invariance alone makes
+the reading whole.
 
-**Alternate explanation:** the whole unit comes from the gauge group of the matter code and from the owners' Gauss
+**Alternate explanation.** The whole unit comes from the gauge group of the matter code and from the owners' Gauss
 comparison. Proved: only gain one keeps those comparisons balanced on any finite graph, completed services move charge
-between regions only in whole units, and colour singlets of the gauge group carry whole charge. Measured: the same
-readers resolve two sharp halves when half the current is deposited, and the colour levels read one third of the weak
-unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of load as a record
-of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response of the code to a
-seam-link phase would read it. This explanation does not count towards the literal clause.
+between regions only in whole units, and colour singlets of the gauge group carry whole charge given Q = T3 + Y.
+Measured: the same readers resolve two sharp halves when half the current is deposited, and the colour levels read one
+third of the weak unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of
+load as a record of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response
+of the code to a seam-link phase would read it. This explanation does not count towards the literal clause.

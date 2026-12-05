@@ -136,7 +136,7 @@ conserved number, so the anchor has to sit on a reading that such a shift would 
 The row asks for a state that the dynamics selects, anchored at 511 keV, and a second quantity fixed by that anchor.
 In the Reciprocal Seam universe a native strict repair forms a charged weak stock, and every later ordinary contact
 keeps its charge reading at the same address: 577,724 births in the Level 202 core, with 546,053 later contacts
-reading zero current. Proved: later contacts restore the stock, and because every write conserves total load, a common
+reading zero current. Proved: later contacts restore the stock, and for writes that conserve total load a common
 energy per unit of load changes no native record. Measured: weighing on added apparatus adds, two charges reading
 1.9993 times one, on a compact mode that native births do not reach. Not yet shown: a recoil at two momenta on a
 translation branch of the selected excitation, which fixes the rest energy on a mass shell and lets the anchor predict

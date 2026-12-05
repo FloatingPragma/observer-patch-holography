@@ -96,8 +96,8 @@ preparer's journal order, and no duration enters.
 11. **open** The "string" clause: on balanced replicas a path of fractional readings joins the two owners after any
     number of source-free steps ([`endpoint_records_persist`](../row_12/StringEndpoint.lean#L162), hypotheses:
     balance, closed faces, exactly two fractional owners; 72 of 72 certificates, [row 12](../row_12/README.md)), but
-    the flux spreads: 49.36% to 85.28% of the squared field lies off the opening seam at dimensionless time one. A tube
-    and ordinary dressing give the same enclosing turns.
+    the flux spreads: 49.36% to 85.28% of the squared field lies off the opening seam after source-free steps that sum
+    to one unit of the step parameter, which is no duration. A tube and ordinary dressing give the same enclosing turns.
 
 With links 9 and 10 discharged, observers would record exactly the observation pair: thirds on readers that resolve
 single constituents (link 4) and whole units on every long-range closed cut (links 6 to 9), with separations held short
@@ -144,14 +144,14 @@ halfway between the endpoints read at three separations (number of seams carryin
 
 ## The challenge
 
-**Literal clause:** fractional charge is to come from a partial winding of a quark string. A reading of the row takes
+**Literal clause.** Fractional charge is to come from a partial winding of a quark string. A reading of the row takes
 that winding as a classical texture that turns by a fraction of π along a tube. OPH keeps one exact reading of "partial
 winding": the perimeter turn exp(2πiQ/e) around a closed cut equals the colour-centre phase of what it encloses
 ([`charge_class`](../row_12/ColourTurn.lean#L11)), so a cut turns by a third exactly when it encloses odd triality. Not
 yet shown: a localized string that carries the turn. The flux spreads, and a tube and ordinary dressing give the same
 enclosing turns (link 11).
 
-**Alternate explanation:** the third is the hypercharge content that anomaly cancellation fixes, and the ℤ₆ quotient
+**Alternate explanation.** The third is the hypercharge content that anomaly cancellation fixes, and the ℤ₆ quotient
 ties every third to colour, so colour-neutral states carry whole charges. In the Standard Model too, fractional charge
 is no winding. The QCD "string" is the flux tube of the confining phase; it accounts for the cost of separation
 (row 22), not for the third. The observation pair then says that cuts with a fractional turn occur only at short range.
@@ -164,12 +164,14 @@ is a pair of records: observers with readers that resolve single constituents re
 closed cuts record whole units. That pair is what deep inelastic scattering and the null fractional-charge searches
 report.
 
-**Literal clause:** fractional charge is to come from a partial winding of a quark string. Measured: a one-third
-perimeter turn at 21 homes selected by the native booking ballot. Not yet shown: a localized string rather than
-spreading flux.
+**Literal clause.** Fractional charge is to come from a partial winding of a quark string. OPH keeps one exact reading
+of "partial winding": a closed cut turns by a third exactly when it encloses odd triality. Not yet shown: a localized
+string rather than spreading flux.
 
-**Alternate explanation:** the thirds are hypercharge content tied to colour. Proved: the matter image, the
-hypercharges, integer charge for every colour singlet, and whole-unit transport between regions under the law's primary
-services (0 of 3,229 cuts change class on complete spheres). Measured: thirds on prepared fillings with Casimir 4/3. Not
-yet shown: the absolute balanced record of the release (whether a held reference carries the conjugate class) and the
-cost of separating colour to long range. This explanation does not count towards the literal clause.
+**Alternate explanation.** The thirds are hypercharge content tied to colour. Proved: the matter image, the
+hypercharges, integer charge for every colour singlet given the declared Q = T₃ + Y, and whole-unit transport between
+regions under the law's primary services (0 of 3,229 cuts change class on complete spheres). Measured: thirds on
+prepared fillings with Casimir 4/3, and a one-third perimeter turn at 21 homes selected by the native booking ballot
+([row 12 record](../row_12/README.md)).
+Not yet shown: the absolute balanced record of the release (whether a held reference carries the conjugate class) and
+the cost of separating colour to long range. This explanation does not count towards the literal clause.

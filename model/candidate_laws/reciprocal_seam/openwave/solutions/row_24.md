@@ -52,7 +52,7 @@ a charge −e double (load two) beside a vacancy turning into a −e single and 
    20 of 20 on Level 2 ([flux daughter](../row_09/FLUX_DAUGHTER.md)). **Measured.** The double carries the internal
    numbers of the weak singlet ([Standard Model candidates, line 12](../../particles/standard_model/README.md)), so this
    conversion changes the weak representation and needs a vacancy partner; whether the double is a heavier charged
-   lepton needs rest-energy and decay records that are not yet built.
+   lepton is not yet shown, and it needs rest-energy and decay records.
 4. **One neutral per charged product on ordinary operations.** Lean
    [`ReciprocalSeam.NeutralRelease.primary_sum`](../row_09/NeutralRelease.lean#L31) holds for every ε; at ε = 0 and
    ε = 1 it gives conservation of D = n_lower + n_double and U = n_upper + n_double on every primary branch, and

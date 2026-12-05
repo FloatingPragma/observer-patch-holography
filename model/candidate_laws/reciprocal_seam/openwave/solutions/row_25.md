@@ -117,7 +117,7 @@ A reading of the row takes "parity violation" as a property of a background spac
 reflects space. Wu's group reversed a field, and every parity test compares two apparatus arrangements that are mirror
 copies of each other. OPH makes that explicit: a mirror is a correspondence between two observer groups' settings, and
 parity violation is a difference in their counts. "Neutron" is likewise a composite that observers identify by records
-(neutral, three colours, a light-flavour record), not an object assumed to be there.
+(neutral, three colours, a light-flavour record).
 
 ## Answer to OpenWave
 

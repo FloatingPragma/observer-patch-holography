@@ -68,8 +68,8 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
    bookings on Level 13. A beacon's turns read on the central hand at period ratio 0.999975 (0.999103 to 1.000848);
    doubling only the central exposure gives 0.499981
    ([flagship lines 1422 to 1435](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1422)).
-   Nothing drives the beat during the exposure except the reader's own hand; the solution reads "internally
-   initiated" in this sense.
+   Nothing drives the beat during the exposure except the reader's own hand. The fresh preparation and the booked
+   exposure are declared (link 2).
 7. **proved,** on the declared Lorentz module.
    [`InternalClockRestFrequency.lean`](../../../../../Lean/Geometry/InternalClockRestFrequency.lean#L81):
    `hasDerivAt_restPhase` (the rest phase turns at the declared mass) and `internalClock_period_rigidity` (its periods
@@ -157,10 +157,10 @@ identification of the gap with a rest energy are links 10 to 12.
 
 The row asks for a self-starting, frequency-rigid oscillation at the rest energy divided by ℏ. In the Reciprocal Seam
 universe no excitation carries a clock; each observer reads, on its own hand, a beat at (5 − √5)/2 per unit of booked
-exposure between the two port-zero modes of its cell. Proved: the click law 1/6 + cos(Δt)/(4√3) from the cell's exact
-levels, and, on the programmed scalar instrument, a return amplitude cos(nE) whose detection probability trembles at
-twice the rest frequency of the Klein–Gordon description on the instrument's own clock. Measured, on release
-`20261201-versioned-v3`: the beat on Levels 10, 13 and 202, with the Level 10 rate predicting all 32 held-out Level 202
-counts to a rate ratio between 0.999752 and 1.000186. Not yet shown: an independent energy reading of the same gap, by
-a resonance on one cell, the same tremble from the law's own records, and the gap identified with the rest energy that
-row 02 weighs.
+exposure between the two port-zero modes of its cell. The fresh preparation and the booked exposure are declared.
+Proved: the click law 1/6 + cos(Δt)/(4√3) from the cell's exact levels, and, on the programmed scalar instrument, a
+return amplitude cos(nE) whose detection probability trembles at twice the rest frequency of the Klein–Gordon
+description on the instrument's own clock. Measured, on release `20261201-versioned-v3`: the beat on Levels 10, 13 and
+202, with the Level 10 rate predicting all 32 held-out Level 202 counts to a rate ratio between 0.999752 and 1.000186.
+Not yet shown: an independent energy reading of the same gap, by a resonance on one cell, the same tremble from the
+law's own records, and the gap identified with the rest energy that row 02 weighs.

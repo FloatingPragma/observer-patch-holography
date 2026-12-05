@@ -78,7 +78,7 @@ measured separation with a colour-specific slope, and a tension in GeV/fm from t
   sector at every separation, from a reader that sees only charge; the material meter separates pair sectors by 1 at
   contact and by 0 at separations 2 to 8 at pinned positions. A colour link of energy C₂/2 per seam would add −d
   between the antisymmetric and symmetric sectors; neither registered reader includes such a term, so this value is
-  computed, not read. A reader-level planted-link control is not yet built.
+  computed, not read. A reader-level planted-link control is not yet shown.
 - PR-35 (Open): the realized loop classes generate the ℤ₆ kernel (same-source loop-to-kernel identity).
 - Diagnostics of the computation, no link of the chain: 28 booked one-contact colour transfers on the radius-24 chart
   give field-budget infima of 1/2 (eight) and below 1/2 (twenty, 0.339736 to 0.5) under commissioned bookings and

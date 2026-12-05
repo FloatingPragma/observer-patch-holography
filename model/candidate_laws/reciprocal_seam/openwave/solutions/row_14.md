@@ -72,5 +72,6 @@ centre the composite's own records fix.
 The row asks for a heavier neutron and a positive-core, negative-shell neutron charge. In an OPH universe the
 requirement reads: observers read a positive equal-inventory decay release and signed charges on nested cuts about a
 centre fixed by the composite's own records. Proved: closed work differences are blind to a common energy per unit of
-load, so the ordering is offset-free when the inventories agree; Gauss on nested cuts. Not yet shown on Reciprocal Seam:
-identified nucleons, a rest-energy reference for unequal inventories, and a ruler for the shell radii.
+load, so the ordering is offset-free when the inventories agree; Gauss on nested cuts, given a balanced opening record.
+Not yet shown on Reciprocal Seam: identified nucleons, a rest-energy reference for unequal inventories, the balanced
+opening record, and a ruler for the shell radii.
