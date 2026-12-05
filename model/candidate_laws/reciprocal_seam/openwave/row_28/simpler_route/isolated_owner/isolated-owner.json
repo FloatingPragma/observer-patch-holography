@@ -1,0 +1,184 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "receiver_key": 1597151118,
+  "unreachable_origin_key": 1597171742,
+  "scope": "Sharp origin-tag renewal with fixed mutually enrolled gateways only",
+  "raw_chart_distance": 24,
+  "enrolled_degree_at_origin": 0,
+  "runs": {
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "receiver_to_origin_chart_path": [
+        1597151118,
+        1597151106,
+        1597151107,
+        1597151105,
+        1597150338,
+        1597150339,
+        1597150337,
+        1597150348,
+        1597150342,
+        1597171785,
+        1597171787,
+        1597171784,
+        1597171832,
+        1597171812,
+        1597171815,
+        1597171814,
+        1597171820,
+        1597171809,
+        1597171811,
+        1597171808,
+        1597171904,
+        1597171728,
+        1597171731,
+        1597171730,
+        1597171742
+      ],
+      "origin_row_sha256": "8a70cf5fd23bb7e835ac7e22868d401eec99769659a0bbbe1c2997c547edb825",
+      "edges": [
+        {
+          "slot": 0,
+          "peer_key": 1597171730,
+          "peer_slot": 2,
+          "endpoint_offers": [
+            0,
+            1
+          ],
+          "endpoint_decisions": [
+            3,
+            3
+          ],
+          "endpoint_booking_depths": [
+            0,
+            0
+          ],
+          "peer_row_sha256": "80142cd6dcec8d92fbaf2be9db3a551cbe0b6df63c4b852c68e9e45d9a720090"
+        },
+        {
+          "slot": 1,
+          "peer_key": 1597171743,
+          "peer_slot": 1,
+          "endpoint_offers": [
+            1,
+            0
+          ],
+          "endpoint_decisions": [
+            3,
+            3
+          ],
+          "endpoint_booking_depths": [
+            0,
+            0
+          ],
+          "peer_row_sha256": "a0deeaf139b7919280ae6f678775bee70e3a2122dbaecba1c9a90f4e5c272b8a"
+        },
+        {
+          "slot": 2,
+          "peer_key": 1597171737,
+          "peer_slot": 0,
+          "endpoint_offers": [
+            1,
+            0
+          ],
+          "endpoint_decisions": [
+            3,
+            3
+          ],
+          "endpoint_booking_depths": [
+            0,
+            0
+          ],
+          "peer_row_sha256": "3b7a77885574c93a75fcc264e27432e44bbd026449e0298c3ef1454cf2d8c1f9"
+        }
+      ]
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "receiver_to_origin_chart_path": [
+        1597151118,
+        1597151106,
+        1597151107,
+        1597151105,
+        1597150338,
+        1597150339,
+        1597150337,
+        1597150348,
+        1597150342,
+        1597171785,
+        1597171787,
+        1597171784,
+        1597171832,
+        1597171812,
+        1597171815,
+        1597171814,
+        1597171820,
+        1597171809,
+        1597171811,
+        1597171808,
+        1597171904,
+        1597171728,
+        1597171731,
+        1597171730,
+        1597171742
+      ],
+      "origin_row_sha256": "8a70cf5fd23bb7e835ac7e22868d401eec99769659a0bbbe1c2997c547edb825",
+      "edges": [
+        {
+          "slot": 0,
+          "peer_key": 1597171730,
+          "peer_slot": 2,
+          "endpoint_offers": [
+            0,
+            1
+          ],
+          "endpoint_decisions": [
+            3,
+            3
+          ],
+          "endpoint_booking_depths": [
+            0,
+            0
+          ],
+          "peer_row_sha256": "80142cd6dcec8d92fbaf2be9db3a551cbe0b6df63c4b852c68e9e45d9a720090"
+        },
+        {
+          "slot": 1,
+          "peer_key": 1597171743,
+          "peer_slot": 1,
+          "endpoint_offers": [
+            1,
+            0
+          ],
+          "endpoint_decisions": [
+            3,
+            3
+          ],
+          "endpoint_booking_depths": [
+            0,
+            0
+          ],
+          "peer_row_sha256": "a0deeaf139b7919280ae6f678775bee70e3a2122dbaecba1c9a90f4e5c272b8a"
+        },
+        {
+          "slot": 2,
+          "peer_key": 1597171737,
+          "peer_slot": 0,
+          "endpoint_offers": [
+            1,
+            0
+          ],
+          "endpoint_decisions": [
+            3,
+            3
+          ],
+          "endpoint_booking_depths": [
+            0,
+            0
+          ],
+          "peer_row_sha256": "3b7a77885574c93a75fcc264e27432e44bbd026449e0298c3ef1454cf2d8c1f9"
+        }
+      ]
+    }
+  }
+}
