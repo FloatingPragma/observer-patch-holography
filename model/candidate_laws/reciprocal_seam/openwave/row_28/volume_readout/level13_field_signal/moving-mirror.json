@@ -1,0 +1,673 @@
+{
+  "aperture": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+    "row_span_count": {
+      "electric.i8": 9,
+      "neighbors.u32": 9,
+      "reverse.u8": 9,
+      "rows.u8": 9
+    },
+    "sampled_owners": [
+      0,
+      2,
+      3,
+      67108864,
+      67108865,
+      67108867,
+      134217728,
+      201326592,
+      268435456
+    ],
+    "sample_sha256": "deb60c6e603c0fcfcfd822f91c029e6a11c8c1197e09b964329340cf22bfbfbf",
+    "both_named_seam_incident_face_tours": [
+      [
+        {
+          "owner": 0,
+          "slot": 2,
+          "peer": 67108864,
+          "peer_slot": 0,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 67108864,
+          "slot": 1,
+          "peer": 67108867,
+          "peer_slot": 2,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 67108867,
+          "slot": 0,
+          "peer": 67108865,
+          "peer_slot": 1,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 67108865,
+          "slot": 2,
+          "peer": 2,
+          "peer_slot": 0,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 2,
+          "slot": 1,
+          "peer": 3,
+          "peer_slot": 1,
+          "enrolled": false,
+          "primary_flux_changes_at_both_ends": [
+            -128,
+            -128
+          ]
+        },
+        {
+          "owner": 3,
+          "slot": 2,
+          "peer": 0,
+          "peer_slot": 1,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        }
+      ],
+      [
+        {
+          "owner": 67108864,
+          "slot": 0,
+          "peer": 0,
+          "peer_slot": 2,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 0,
+          "slot": 0,
+          "peer": 268435456,
+          "peer_slot": 2,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 268435456,
+          "slot": 0,
+          "peer": 201326592,
+          "peer_slot": 2,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 201326592,
+          "slot": 0,
+          "peer": 134217728,
+          "peer_slot": 2,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        },
+        {
+          "owner": 134217728,
+          "slot": 0,
+          "peer": 67108864,
+          "peer_slot": 2,
+          "enrolled": true,
+          "primary_flux_changes_at_both_ends": [
+            0,
+            0
+          ]
+        }
+      ]
+    ]
+  },
+  "named_analyzer_outward": [
+    0,
+    67108864
+  ],
+  "checked_face": [
+    67108864,
+    0,
+    268435456,
+    201326592,
+    134217728
+  ],
+  "read_ordinals_not_proper_time": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "arms": {
+    "charged": {
+      "matched_open_face_controls": {
+        "parked": {
+          "booked_motion_events": [],
+          "marker_owner_at_each_booked_read": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "named_seam_signed_pilot": [
+            "-1",
+            "-4/9",
+            "29/81",
+            "701/729",
+            "6764/6561",
+            "31151/59049",
+            "-142921/531441",
+            "-4381204/4782969",
+            "-45379051/43046721"
+          ],
+          "named_seam_raw_blank_plus_minus": [
+            [
+              "0",
+              "-1",
+              "1"
+            ],
+            [
+              "-2/3",
+              "-10/9",
+              "-2/9"
+            ],
+            [
+              "-44/27",
+              "-103/81",
+              "-161/81"
+            ],
+            [
+              "-572/243",
+              "-1015/729",
+              "-2417/729"
+            ],
+            [
+              "-5330/2187",
+              "-9226/6561",
+              "-22754/6561"
+            ],
+            [
+              "-36080/19683",
+              "-77089/59049",
+              "-139391/59049"
+            ],
+            [
+              "-155408/177147",
+              "-609145/531441",
+              "-323303/531441"
+            ],
+            [
+              "-160706/1594323",
+              "-4863322/4782969",
+              "3899086/4782969"
+            ],
+            [
+              "932932/14348907",
+              "-42580255/43046721",
+              "48177847/43046721"
+            ]
+          ]
+        },
+        "move_and_return": {
+          "booked_motion_events": [
+            1,
+            4
+          ],
+          "marker_owner_at_each_booked_read": [
+            0,
+            67108864,
+            67108864,
+            67108864,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "named_seam_signed_pilot": [
+            "-1",
+            "-4/9",
+            "29/81",
+            "701/729",
+            "6764/6561",
+            "31151/59049",
+            "-142921/531441",
+            "-4381204/4782969",
+            "-45379051/43046721"
+          ],
+          "named_seam_raw_blank_plus_minus": [
+            [
+              "0",
+              "-1",
+              "1"
+            ],
+            [
+              "2",
+              "14/9",
+              "22/9"
+            ],
+            [
+              "5/9",
+              "74/81",
+              "16/81"
+            ],
+            [
+              "-43/81",
+              "314/729",
+              "-1088/729"
+            ],
+            [
+              "-2422/729",
+              "-15034/6561",
+              "-28562/6561"
+            ],
+            [
+              "-12694/6561",
+              "-83095/59049",
+              "-145397/59049"
+            ],
+            [
+              "-8206/59049",
+              "-216775/531441",
+              "69067/531441"
+            ],
+            [
+              "567242/531441",
+              "723974/4782969",
+              "9486382/4782969"
+            ],
+            [
+              "4850186/4782969",
+              "-1727377/43046721",
+              "89030725/43046721"
+            ]
+          ]
+        },
+        "held_later_move_and_return": {
+          "booked_motion_events": [
+            2,
+            6
+          ],
+          "marker_owner_at_each_booked_read": [
+            0,
+            0,
+            67108864,
+            67108864,
+            67108864,
+            67108864,
+            0,
+            0,
+            0
+          ],
+          "named_seam_signed_pilot": [
+            "-1",
+            "-4/9",
+            "29/81",
+            "701/729",
+            "6764/6561",
+            "31151/59049",
+            "-142921/531441",
+            "-4381204/4782969",
+            "-45379051/43046721"
+          ],
+          "named_seam_raw_blank_plus_minus": [
+            [
+              "0",
+              "-1",
+              "1"
+            ],
+            [
+              "-2/3",
+              "-10/9",
+              "-2/9"
+            ],
+            [
+              "28/27",
+              "113/81",
+              "55/81"
+            ],
+            [
+              "-41/243",
+              "578/729",
+              "-824/729"
+            ],
+            [
+              "-1343/2187",
+              "2735/6561",
+              "-10793/6561"
+            ],
+            [
+              "-1016/19683",
+              "28103/59049",
+              "-34199/59049"
+            ],
+            [
+              "-258719/177147",
+              "-919078/531441",
+              "-633236/531441"
+            ],
+            [
+              "439036/1594323",
+              "-3064096/4782969",
+              "5698312/4782969"
+            ],
+            [
+              "17097769/14348907",
+              "5914256/43046721",
+              "96672358/43046721"
+            ]
+          ]
+        }
+      },
+      "signed_mixed_difference_nonzero_count": 0,
+      "signed_mixed_difference_entries_checked": 252,
+      "positive_changed_booking_control_at_read_one": {
+        "normal_active_face_signed_pilot": "-4/9",
+        "omit_face_from_outset_signed_pilot": "-1"
+      },
+      "single_signed_intensity_false_positive": {
+        "arm": "move_and_return",
+        "read": 1,
+        "parked_raw_signed_blank_plus_minus": [
+          "-2/3",
+          "-10/9",
+          "-2/9"
+        ],
+        "moved_raw_signed_blank_plus_minus": [
+          "2",
+          "14/9",
+          "22/9"
+        ],
+        "parked_plus_intensity_minus_blank": "64/81",
+        "moved_plus_intensity_minus_blank": "-128/81",
+        "common_symmetric_intensity_contrast": "16/81"
+      }
+    },
+    "neutral": {
+      "matched_open_face_controls": {
+        "parked": {
+          "booked_motion_events": [],
+          "marker_owner_at_each_booked_read": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "named_seam_signed_pilot": [
+            "-1",
+            "-4/9",
+            "29/81",
+            "701/729",
+            "6764/6561",
+            "31151/59049",
+            "-142921/531441",
+            "-4381204/4782969",
+            "-45379051/43046721"
+          ],
+          "named_seam_raw_blank_plus_minus": [
+            [
+              "0",
+              "-1",
+              "1"
+            ],
+            [
+              "0",
+              "-4/9",
+              "4/9"
+            ],
+            [
+              "0",
+              "29/81",
+              "-29/81"
+            ],
+            [
+              "0",
+              "701/729",
+              "-701/729"
+            ],
+            [
+              "0",
+              "6764/6561",
+              "-6764/6561"
+            ],
+            [
+              "0",
+              "31151/59049",
+              "-31151/59049"
+            ],
+            [
+              "0",
+              "-142921/531441",
+              "142921/531441"
+            ],
+            [
+              "0",
+              "-4381204/4782969",
+              "4381204/4782969"
+            ],
+            [
+              "0",
+              "-45379051/43046721",
+              "45379051/43046721"
+            ]
+          ]
+        },
+        "move_and_return": {
+          "booked_motion_events": [
+            1,
+            4
+          ],
+          "marker_owner_at_each_booked_read": [
+            0,
+            67108864,
+            67108864,
+            67108864,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "named_seam_signed_pilot": [
+            "-1",
+            "-4/9",
+            "29/81",
+            "701/729",
+            "6764/6561",
+            "31151/59049",
+            "-142921/531441",
+            "-4381204/4782969",
+            "-45379051/43046721"
+          ],
+          "named_seam_raw_blank_plus_minus": [
+            [
+              "0",
+              "-1",
+              "1"
+            ],
+            [
+              "0",
+              "-4/9",
+              "4/9"
+            ],
+            [
+              "0",
+              "29/81",
+              "-29/81"
+            ],
+            [
+              "0",
+              "701/729",
+              "-701/729"
+            ],
+            [
+              "0",
+              "6764/6561",
+              "-6764/6561"
+            ],
+            [
+              "0",
+              "31151/59049",
+              "-31151/59049"
+            ],
+            [
+              "0",
+              "-142921/531441",
+              "142921/531441"
+            ],
+            [
+              "0",
+              "-4381204/4782969",
+              "4381204/4782969"
+            ],
+            [
+              "0",
+              "-45379051/43046721",
+              "45379051/43046721"
+            ]
+          ]
+        },
+        "held_later_move_and_return": {
+          "booked_motion_events": [
+            2,
+            6
+          ],
+          "marker_owner_at_each_booked_read": [
+            0,
+            0,
+            67108864,
+            67108864,
+            67108864,
+            67108864,
+            0,
+            0,
+            0
+          ],
+          "named_seam_signed_pilot": [
+            "-1",
+            "-4/9",
+            "29/81",
+            "701/729",
+            "6764/6561",
+            "31151/59049",
+            "-142921/531441",
+            "-4381204/4782969",
+            "-45379051/43046721"
+          ],
+          "named_seam_raw_blank_plus_minus": [
+            [
+              "0",
+              "-1",
+              "1"
+            ],
+            [
+              "0",
+              "-4/9",
+              "4/9"
+            ],
+            [
+              "0",
+              "29/81",
+              "-29/81"
+            ],
+            [
+              "0",
+              "701/729",
+              "-701/729"
+            ],
+            [
+              "0",
+              "6764/6561",
+              "-6764/6561"
+            ],
+            [
+              "0",
+              "31151/59049",
+              "-31151/59049"
+            ],
+            [
+              "0",
+              "-142921/531441",
+              "142921/531441"
+            ],
+            [
+              "0",
+              "-4381204/4782969",
+              "4381204/4782969"
+            ],
+            [
+              "0",
+              "-45379051/43046721",
+              "45379051/43046721"
+            ]
+          ]
+        }
+      },
+      "signed_mixed_difference_nonzero_count": 0,
+      "signed_mixed_difference_entries_checked": 252,
+      "positive_changed_booking_control_at_read_one": {
+        "normal_active_face_signed_pilot": "-4/9",
+        "omit_face_from_outset_signed_pilot": "-1"
+      },
+      "single_signed_intensity_false_positive": null
+    }
+  },
+  "stable_emitter_analytic_control": {
+    "four_reference_inverse_frequencies": [
+      "11/15",
+      "37/50",
+      "1121/1500",
+      "3777/5000"
+    ],
+    "inferred_exp_H_delta_tau_from_first_three": "11/10",
+    "held_fourth_inverse_frequency": "3777/5000",
+    "flat_fixed_delay_counterfeit_inverse_emitted_frequencies": [
+      "11/15",
+      "37/50",
+      "1121/1500",
+      "3777/5000"
+    ]
+  }
+}

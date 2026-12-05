@@ -15,6 +15,12 @@ extract a native volume. A quiet tag also does not establish the
 reference stress needed for cosmology.
 [Level 13 trial](LEVEL13_TRIAL.md) · [Observer-relative vacuum audit](VACUUM.md)
 
+**The signed follow-up separates field receipt from relay service.**
+Reversed launches and a held signed read pass. Neither the archived
+chart nor its low-band rebooked control provides a qualified delay
+ruler, and booking moving stocks on the fixed circuit does not make
+a reflector. [Signed Level 13 follow-up and next test](level13_field_signal/README.md)
+
 ## What the observers would record
 
 - **Central time and range.** Observer 0 dates a prompt radial return from
