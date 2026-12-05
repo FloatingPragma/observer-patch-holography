@@ -1753,7 +1753,7 @@ Criterion · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents
 
 Criterion · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_listings.html) · [deriving_the_particle_zoo_from_observer_consistency.tex](../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [PROOF.md](../../code/defect_particle_classes/PROOF.md) · [physical_identification_registry.json](../../claims/physical_identification_registry.json) · [README.md](../experiments/interval_echo_defect_catalogue/particle_search/README.md) · [README.md](../experiments/mamenas_visser_defect_catalogue/particle_search/README.md)
 
-- **Reciprocal Seam · Open.** No species assignment is registered.
+- **Reciprocal Seam · Open.** No species assignment is registered. At the named Level 202 receiver, eight colour contrasts follow the source tag on a commissioned two-gateway route. The resident tag gives zero exact source contrast and eight directions under a separate resident modulation. The matched records identify stock transport on that route. [BOSONS.md](../candidate_laws/reciprocal_seam/particles/standard_model/BOSONS.md)
 - **Contrast memory · Open.** No species assignment is registered.
 - **Frame transport · Open.** The eight deviations of the registered load in the bands 3 and 5 act on the three levels as the eight colour directions. They are placed by the observer, removed by the registered write, and stay in their cell. [README.md](../candidate_laws/frame_transport/particle_search/README.md) · [results.json](../candidate_laws/frame_transport/particle_search/results.json)
 - **Interval Echo · Open.** No species assignment is registered.
@@ -1804,7 +1804,7 @@ Criterion · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents
 
 Criterion · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_listings.html) · [deriving_the_particle_zoo_from_observer_consistency.tex](../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [PROOF.md](../../code/defect_particle_classes/PROOF.md) · [physical_identification_registry.json](../../claims/physical_identification_registry.json) · [README.md](../experiments/interval_echo_defect_catalogue/particle_search/README.md) · [README.md](../experiments/mamenas_visser_defect_catalogue/particle_search/README.md)
 
-- **Reciprocal Seam · Open.** No species assignment is registered.
+- **Reciprocal Seam · Open.** No species assignment is registered. On the commissioned two-cell compact-mode receiver, every coherent local drive invariant under the port rotations leaves occupation zero. A uniform mixture of individual bond swaps gives 0.014455 at exposure eight. The receiver distinguishes these interventions without a radial resonance assignment. [BOSONS.md](../candidate_laws/reciprocal_seam/particles/standard_model/BOSONS.md)
 - **Contrast memory · Open.** No species assignment is registered.
 - **Frame transport · Open.** The block of contents with one −3 load has the labels of the Higgs doublet. It is a framed load under exclusion and takes −1 under a full turn of the cell. No scalar resonance and no selected weak direction was found. [README.md](../candidate_laws/frame_transport/particle_search/README.md) · [results.json](../candidate_laws/frame_transport/particle_search/results.json)
 - **Interval Echo · Open.** No species assignment is registered.
