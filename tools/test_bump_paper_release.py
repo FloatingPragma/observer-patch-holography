@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import pathlib
+from urllib.parse import urlsplit
 
 
 def _load():
@@ -47,3 +48,26 @@ def test_plan_release_url_rewrites_skips_archive(tmp_path: pathlib.Path) -> None
     )
     plan = module.plan_release_url_rewrites(tmp_path, "r2052", "r2053")
     assert plan == {live: 2}
+
+
+def test_root_citations_retag_only_the_exact_release(tmp_path: pathlib.Path) -> None:
+    module = _load()
+    base = "https://github.com/FloatingPragma/observer-patch-holography/tree/"
+    suffixes = ("", "?tab=readme", "#readme", "/model", "0", "-rc1", ".1")
+    before = [rf"\url{{{base}r2052{suffix}}}" for suffix in suffixes]
+    # Parse URL paths independently to identify the release segment.
+    expected = []
+    for citation in before:
+        url = citation.removeprefix(r"\url{").removesuffix("}")
+        parts = urlsplit(url)
+        segments = parts.path.split("/")
+        if segments[4] == "r2052":
+            segments[4] = "r2053"
+        updated = parts._replace(path="/".join(segments)).geturl()
+        expected.append(rf"\url{{{updated}}}")
+    live = tmp_path / "paper" / "live.tex"
+    live.parent.mkdir()
+    live.write_text("\n".join(before), encoding="utf-8")
+    assert module.plan_release_url_rewrites(tmp_path, "r2052", "r2053") == {live: 4}
+    module.retag_urls_only(tmp_path, "r2052", "r2053", dry_run=False)
+    assert live.read_text(encoding="utf-8").splitlines() == expected
