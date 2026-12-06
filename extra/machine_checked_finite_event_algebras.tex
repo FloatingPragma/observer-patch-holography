@@ -54,30 +54,24 @@ and CHSH Interoperability}}
 \end{center}
 
 \begin{abstract}
-This paper presents a Lean~4 library that proves the rules by which
-observers weigh outcomes, update states and reread finite records, for
-projection events on finite complex matrix algebras with every side
-condition stated. For a partition into
-orthogonal projectors, pinching onto their commutant is a unital, positive,
-trace-preserving idempotent with exactly that range, obeys the bimodule,
-Hilbert--Schmidt Pythagorean and trace-duality laws, and is the uniform
-average over independently signed block reflections. Averaging onto their
-commutative span keeps the Born weights, forms a tower with pinching and
-commutes with conditioning on a partition member. L\"uders conditioning is a
-total formula and a typed update whose fixed states are exactly those
-certain of the event, so a reread returns the record with probability one;
-among Kraus instruments with a projective effect, it alone leaves every
-certain state unchanged. A state-level Clauser--Horne--Shimony--Holt bound
-$2\sqrt2$ for projection events is attained exactly by a declared entangled
-witness, while record-diagonal states read in their own basis obey the
-classical bound $2$. Companion proofs give complete positivity and trace
-preservation of Kraus maps with arbitrary ancillas, and a countermodel shows
-that a matrix logarithm set to zero at zero cannot define support-aware
-relative entropy.
-Under the reciprocal seam law of the executable model of Observer Patch
-Holography, each observer's journal of immutable versions forms a commutative
-record algebra of this kind, and every reread of a sealed version returns its
-record.
+Observers weigh outcomes, update what they know and reread their records.
+We present a Lean~4 library that proves the rules for these steps on
+finite quantum systems, with every side condition stated. For a split
+into mutually exclusive outcomes, pinching, which erases the coherence
+between outcomes, is a positive, trace-preserving projection and equals
+the average over independent sign flips of the outcome blocks; averaging
+onto the commuting part keeps the Born weights. Among all updates with a
+sharp outcome, L\"uders conditioning alone leaves every state that is
+certain of the outcome unchanged, so a reread returns the same record
+with probability one. Bell correlations of projection events never exceed
+$2\sqrt2$, a declared entangled pair reaches that bound exactly, and
+records read in their own basis obey the classical bound $2$. Companion
+proofs cover Kraus maps with arbitrary ancillas, and a countermodel shows
+that a matrix logarithm set to zero at zero cannot define relative
+entropy on supports. In the executable model of Observer Patch
+Holography, each observer's journal of sealed versions forms a commuting
+record algebra of this kind, and every reread of a sealed version returns
+its record.
 \end{abstract}
 
 \noindent\textbf{Keywords:} formal verification, Lean~4, projective measurement,
