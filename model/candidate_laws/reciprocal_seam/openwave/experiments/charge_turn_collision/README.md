@@ -40,7 +40,13 @@ On the balanced six-edge face, hold the incoming stocks, link cuts, contact and 
 
 At zero magnetic word the full field budget is the sum of squared electric readings in thirds divided by 18. A current step of j thirds on a seam with input f changes that sum by j(f+j/2)/9. Thus the two local seam readings predict the full field change on the held preparations. The contact instrument goes from 32.5 to 0.5 exchange units even on the persisting outcome. Any calibration that attributes the entire clearing-branch field change to that one fixed material payment and a constant apparatus payment must predict the same value on all three inputs. Anchoring it at the central input misses the outer comparisons by one field unit in opposite directions. A complete account needs an independently read contribution that changes with the incident field. The existing nine-rung meter takes its controller work and material energies as inputs. [Play the circulation reversal](https://ldc.floatingpragma.ai/?experiment=row-8) · [Work-meter assumptions](https://ldc.floatingpragma.ai/instruments.html#work-meter)
 
-This absolute field change is a different reading from the outgoing wave energy on the separately studied three-face rank-49 aperture. There seven remote flux samples reconstruct 35/408 field units on a curl-free clearing launch. That wave observation and the same-event work test support Partial. [Remote receiver and held controls](../../row_08/RADIATIVE_READOUT.md)
+### A lower bound on the work that a single store must supply
+
+Prepare two copies with opposite offsets of magnitude $k$ on every ring edge. Both begin with the same electric energy because the original six signed readings sum to zero. The off-ring seams are identical. Observers record the same distribution of material and collar readings on both copies. On the donor seam the incoming reading is $3k-1/2$ thirds of a charge. The clearing outcome adds three thirds there and leaves every other seam unchanged. The field energy therefore changes by $k+1/3$. On the persisting outcome it stays fixed. Including both collar readings on each outcome, the ordinary strict repair gives a mean change of $k/2+1/6$. [Lean derivation](MeterBounds.lean)
+
+At the two held offsets of −5 and +5 the exact mean field changes are **−7/3 and +8/3 field units**. Suppose an apparatus starts with the same store reading on both copies, assigns the same energy to the same material and collar readings, and uses that one store for all remaining work. For the two energy balances to agree, the store’s final mean readings must differ by **5 field units**. A store whose calibrated range spans four field units cannot do this, even when the observer averages every outcome. More generally a store of width $W$ on this scale requires $W \ge k$ for every admitted $k\ge0$. A bound on the incident circulations restricts the conclusion to those inputs. This comparison uses a proposed four-unit range. The energy capacity and readout of an actual collision apparatus still require measurement. [Full set of five measured means](result.json) · [Playable work-store comparison](https://ldc.floatingpragma.ai/?experiment=row-8)
+
+On the separately studied three-face rank-49 aperture, seven remote flux samples reconstruct 35/408 field units on a curl-free clearing launch. The remote receiver weighs the outgoing wave, while the single-face work experiment compares total electric energy across the contact. That wave observation and the same-event work test support Partial. [Remote receiver and held controls](../../row_08/RADIATIVE_READOUT.md)
 
 ## Reproduce the independent comparison
 
@@ -51,3 +57,10 @@ From the research checkout, with its Python environment, NetworkX 3 and the orig
 ```
 
 The Python replay uses the research kernel, a direct linear solve, independent graph-cycle enumeration and rational directional evolution. The player uses the compiled Collider kernel, conjugate gradients, signed face boundaries and floating-point patch evolution. Both are checked against the same named measurements. The field-energy identity on the six-edge contact uses exact rational arithmetic in both implementations.
+
+The Lean check covers the linear gain implication for row 2 and the field change, native-weighted mean and single-store capacity implication for row 8. From the research checkout:
+
+```sh
+cd Lean
+lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/MeterBounds.lean
+```

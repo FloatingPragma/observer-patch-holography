@@ -172,21 +172,35 @@ def collision():
     sums = np.cumsum(supply)
     edge = [F(int(x))-F(int(sum(sums)),6) for x in sums]
     assert sum(edge) == 0
-    result = []
-    for k in (-1,0,1):
+    result, all_branches, materials, opening = [], {}, {}, {}
+    for k in (-1,0,1,-5,5):
         flux = -edge[3] + 3*k
+        assert flux == 3*k - F(1,2)
+        opening[k] = sum((f-3*k)**2 for f in edge)/18  # off-ring terms are fixed
         outcomes = {}
+        materials[k] = Counter()
         for t in repair_terms(6,0,flux):
             delta = (t.flux**2-flux**2)/18
             loss = material(6,0)-material(t.left,t.right)
+            probability = F(abs(t.amplitude)**2)
+            materials[k][(t.left,t.right,t.collar)] += probability
             p = outcomes.setdefault(str(t.left), {"field_change": str(delta), "contact_loss": str(loss), "probability": 0})
-            p["probability"] += F(abs(t.amplitude)**2)
+            assert p["field_change"] == str(delta) and p["contact_loss"] == str(loss) == "32"
+            p["probability"] += probability
+        assert len(materials[k]) == 4 and sum(materials[k].values()) == 1
         assert all(q["probability"] == F(1,2) for q in outcomes.values())
+        all_branches[k] = sum(q["probability"] * F(q["field_change"]) for q in outcomes.values())
         for q in outcomes.values():
             q["probability"] = str(q["probability"])
-        result.append(outcomes)
+        if abs(k) <= 1:
+            result.append(outcomes)
     assert [r["4"]["field_change"] for r in result] == ["-2/3","1/3","4/3"]
-    return result
+    assert all(all_branches[k] == F(1,6) + F(k,2) for k in all_branches)
+    assert opening[-5] == opening[5] and all(m == materials[0] for m in materials.values())
+    separation = all_branches[5] - all_branches[-5]
+    assert separation == 5 and separation > 4
+    return {"inner_trials": result, "mean_field_changes_including_all_branches":
+            {str(k): str(v) for k,v in all_branches.items()}, "required_store_span_at_five": str(separation)}
 
 
 def main():
@@ -206,7 +220,7 @@ def main():
     if args.verify:
         if encoded != (HERE/"result.json").read_text():
             raise ValueError("The three observer comparisons differ from the stored result")
-        print("Verified the pair meters, seven exact directional readings and twelve collision branches.")
+        print("Verified the pair meters, seven exact directional readings and all twenty collision branches.")
     else:
         print(encoded, end="")
 

@@ -12,44 +12,54 @@
     }
   ],
   "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
-  "collision": [
-    {
-      "4": {
-        "contact_loss": "32",
-        "field_change": "-2/3",
-        "probability": "1/2"
+  "collision": {
+    "inner_trials": [
+      {
+        "4": {
+          "contact_loss": "32",
+          "field_change": "-2/3",
+          "probability": "1/2"
+        },
+        "5": {
+          "contact_loss": "32",
+          "field_change": "0",
+          "probability": "1/2"
+        }
       },
-      "5": {
-        "contact_loss": "32",
-        "field_change": "0",
-        "probability": "1/2"
+      {
+        "4": {
+          "contact_loss": "32",
+          "field_change": "1/3",
+          "probability": "1/2"
+        },
+        "5": {
+          "contact_loss": "32",
+          "field_change": "0",
+          "probability": "1/2"
+        }
+      },
+      {
+        "4": {
+          "contact_loss": "32",
+          "field_change": "4/3",
+          "probability": "1/2"
+        },
+        "5": {
+          "contact_loss": "32",
+          "field_change": "0",
+          "probability": "1/2"
+        }
       }
+    ],
+    "mean_field_changes_including_all_branches": {
+      "-1": "-1/3",
+      "-5": "-7/3",
+      "0": "1/6",
+      "1": "2/3",
+      "5": "8/3"
     },
-    {
-      "4": {
-        "contact_loss": "32",
-        "field_change": "1/3",
-        "probability": "1/2"
-      },
-      "5": {
-        "contact_loss": "32",
-        "field_change": "0",
-        "probability": "1/2"
-      }
-    },
-    {
-      "4": {
-        "contact_loss": "32",
-        "field_change": "4/3",
-        "probability": "1/2"
-      },
-      "5": {
-        "contact_loss": "32",
-        "field_change": "0",
-        "probability": "1/2"
-      }
-    }
-  ],
+    "required_store_span_at_five": "5"
+  },
   "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
   "pair": {
     "anchored_second_and_pair_keV": [
