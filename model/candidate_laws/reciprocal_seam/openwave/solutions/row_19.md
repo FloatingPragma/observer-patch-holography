@@ -1,5 +1,7 @@
 # Row 19 · Dark matter
 
+**Can a correlation be weighed independently?** On the complete 80-owner sphere, a held change in the joint placement of two charges changes field energy by 0.02643748 at fixed individual stock distributions, neighbouring stock-pair distributions and mean flux. A separate ordinary voltage calibration accounts for the entire difference. The particle-free target requires a positive residual at the ordinary gravitational coupling. The two-clock dust comparison supplies a held motion and lensing control for that implication. [Measurements, proof and controls](../experiments/gravity_records/README.md)
+
 **Well-posed observation with a mechanism clause.** The requirement names a stable massive excitation as the
 dark-matter candidate. Official requirement ([OW-19](../../../../evaluation/openwave_criteria.json)): "Demonstrate a
 stable massive excitation with measured neutrality as a dark-matter candidate." [All rows](README.md)
@@ -32,14 +34,14 @@ records fixed and changes a joint record alone, which a third observer (observer
 
 **The mechanism, as the papers derive it** ([dark-sector paper,
 L84-92](../../../../../cosmology/oph_dark_matter_paper.tex#L84); [spacetime paper,
-L72-96](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L72);
+L72-96](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L72);
 [flagship `sec:einstein`, L2358-2372](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2358)).
 Observers draw the entropy `S` and the boundary area `A` of a region from one budget of screen records, `S + ηA ≤
 C(V)`, and the reference attains the ceiling. Entropy added at fixed proper volume lowers the boundary area, and that
 is curvature. The papers' candidate source of gravity without light is the part of the regional modular response that
 belongs to records which two observers share and neither reads alone, and which the calibrated electromagnetic channel
 omits ([spacetime paper,
-L693-698](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L693);
+L693-698](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L693);
 [dark-sector paper, L161-165](../../../../../cosmology/oph_dark_matter_paper.tex#L161)): "A particle species is
 unnecessary for this proposed source" ([dark-sector paper,
 L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
@@ -47,7 +49,7 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
 1. **measured** A record that two observers share and neither reads alone. Raising the agreement of two fair seam
    readings from 1/2 to 3/4 lowers the joint entropy at observer 13 by 0.130812 nats while every arrival record stays
    the same ([spacetime paper,
-   L1237-1254](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1237);
+   L1237-1254](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1237);
    [dark-sector paper, L355-378](../../../../../cosmology/oph_dark_matter_paper.tex#L355); the preparation weights are
    supplied). A single complete record reads no such fluctuation ([dark-sector paper `prop:fluctuation-record`,
    L382-404](../../../../../cosmology/oph_dark_matter_paper.tex#L382)). For one formed pair, [the exact test of this
@@ -56,12 +58,12 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
    against 1/2), while every reading that omits one member or the link is the same.
 2. **open (first open link)** That record is a stress that observers weigh, with its sign, its pressures and the
    ordinary normalization (gates G2 and G6 of the [spacetime paper premises,
-   L183-196](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L183);
+   L183-196](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L183);
    [dark-sector paper, L429-454](../../../../../cosmology/oph_dark_matter_paper.tex#L429); [flagship,
    L2703-2709](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2703); register PR-100,
    PR-134). A modular reading supplies the source "when its reference, proper-ball normalization, sign, pressure and
    refinement are those used in the theorem" ([spacetime paper,
-   L729-731](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L729)).
+   L729-731](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L729)).
    In the paper's convention strengthening a correlation has negative modular variation and weakening it positive
    ([dark-sector paper, L2426-2428](../../../../../cosmology/oph_dark_matter_paper.tex#L2426)). On record: agreement
    between two births reads zero material energy on every bond and zero or negative electric energy ([sphere transfer,
@@ -75,22 +77,22 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
    their definitions. The two stores that follow the joint record are a declared lift and a commissioned ledger, and
    their construction supplies their reading.
 3. **proved**, on **open** premises. Ordinary gravity: [spacetime paper `thm:record-stationarity`,
-   L229-245](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229),
+   L229-245](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229),
    [spacetime paper `thm:record-area-response`,
-   L262-279](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L262),
+   L262-279](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L262),
    [spacetime paper `thm:regional-einstein-bound`,
-   L327-365](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L327)
+   L327-365](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L327)
    (which is [flagship `thm:einstein`,
    L2448-2481](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2448)) and [spacetime paper
    `thm:record-einstein-limit`,
-   L367-390](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L367)
+   L367-390](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L367)
    give `G + Λg = 8π G_N T`, `G_N = 1/(4η*)` (Lean
    [`StationarityReadout.saturated_ceiling_on_fixed_volume_path`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L40),
    [`QuantitativeSmallBall.small_ball_tensor_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L175)).
    They consume the gates G1 to G6 on one region, and none of the six is closed on the law's own matter ([row
    26](row_26.md), [row 27](row_27.md)).
 4. **proved** A measured overlap stress enters at the ordinary coupling: [spacetime paper `thm:overlap-response`,
-   L700-723](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L700)
+   L700-723](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L700)
    ([dark-sector paper, L146-159](../../../../../cosmology/oph_dark_matter_paper.tex#L146)). With equal ordinary
    stress, `G[g_1] + Λg_1 - G[g_0] - Λg_0 = 8π G_N (T¹_ov - T⁰_ov)` within the summed residuals (Lean
    [`DarkSector.overlap_response_difference_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L149),
@@ -99,12 +101,12 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
    a hypothesis there ([dark-sector paper `pre:universal`,
    L175](../../../../../cosmology/oph_dark_matter_paper.tex#L175); register PR-134).
 5. **proved** Extra attraction: [spacetime paper `thm:record-newton-attraction`,
-   L637-667](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L637);
+   L637-667](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L637);
    Lean
    [`DarkSector.inward_acceleration_of_extra_mass`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean#L166).
    A positive enclosed active overlap mass, density plus three pressures, gives `Δa_r = -G_N ΔM_act/r²`. The sign of a
    modular charge alone does not give the pressures ([spacetime paper,
-   L674-675](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L674)).
+   L674-675](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L674)).
 6. **proved** equivalence, **open** coefficient. A finite stress `τ` needs a collar energy `E_ℓ = (8π²/15)ℓ⁴ τ +
    o(ℓ⁴)` on shrinking proper balls ([dark-sector paper `eq:tanom`,
    L220-247](../../../../../cosmology/oph_dark_matter_paper.tex#L220); Lean
@@ -125,9 +127,9 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
    L811-839](../../../../../cosmology/oph_dark_matter_paper.tex#L811)).
 9. **declared** Where the chain closes: on the clock-pair material a coincidence stock of 8/33 beside the ordinary 1/3
    is weighed first, and clocks and releases return the mass lengths 1/12 and 19/132 ([spacetime paper,
-   L448-450](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L448),
+   L448-450](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L448),
    [spacetime paper,
-   L679-682](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L679)).
+   L679-682](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L679)).
 
 ## The premises
 
@@ -181,12 +183,12 @@ not tell the two assignments apart ([record](../experiments/joint_record_payment
 record: an undriven work and momentum-flux reading of the formed and of the randomized pair on one surveyed region,
 with the work exchanged with the randomizing controller booked and one ordinary calibration fixed before the reading
 ([spacetime paper,
-L1296-1298](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1296)).
+L1296-1298](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1296)).
 Reversible strokes between two surveyed volumes give the pressures ([dark-sector paper,
 L440-447](../../../../../cosmology/oph_dark_matter_paper.tex#L440)). A momentum and traction ledger on a stationary
 complete source removes the pressures, and exterior clocks at `r < s` then read `⟨ΔΦ⟩_s - ⟨ΔΦ⟩_r = G_N ΔE(1/r - 1/s)`
 ([spacetime paper `par:static-clock-mass`,
-L1532-1558](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1532);
+L1532-1558](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1532);
 Lean
 [`StaticMassFlux.shell_average`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean#L38)).
 Control that can fail: the meter has to read the vacancy and double standard at its known value. Entropy and stress

@@ -1,0 +1,303 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "birth_records": {
+    "owners": [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365,
+      1597173370
+    ],
+    "manifests": {
+      "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+    },
+    "fine_words": 132,
+    "agreement_bins": [
+      72,
+      60
+    ],
+    "separate_bond_outcomes": 48,
+    "ranks_marginals_with_meters_with_agreement": [
+      15,
+      15,
+      16
+    ],
+    "tangent_dimension": 117,
+    "sharp_agreement_range": [
+      "1/11",
+      "1"
+    ],
+    "ordinary_agreement": "6/11",
+    "matched_symmetric_step": "5/22",
+    "entropy_loss_nats": [
+      0.118920032674,
+      0.118920032674
+    ],
+    "first_derivative": 0,
+    "second_derivative_along_this_witness": "-22/5"
+  },
+  "geometry": {
+    "order_receipt_sha256": "d961c56e0b4213af8222c11d8729d23c3d29c1a3a74b592af2a1c0e208abdae4",
+    "centre": 1597151118,
+    "events": 19,
+    "agreed_order_pairs": 171,
+    "timelike_pairs": 81,
+    "depths_occupied_in_nonplanar_chart": [
+      0,
+      40
+    ],
+    "transverse_control": [
+      {
+        "k": "-1/16",
+        "normal_tidal_curvature": "-1/8",
+        "radar_range": 1,
+        "received_over_emitted_frequency": "32/31"
+      },
+      {
+        "k": "0",
+        "normal_tidal_curvature": "0",
+        "radar_range": 1,
+        "received_over_emitted_frequency": "1"
+      },
+      {
+        "k": "1/16",
+        "normal_tidal_curvature": "1/8",
+        "radar_range": 1,
+        "received_over_emitted_frequency": "32/33"
+      }
+    ]
+  },
+  "exterior_clocks": {
+    "source_sha256": "7169a7ba0f3915eed044712c37106a2d733cff920f1493128862335a99b7499f",
+    "readings": {
+      "blank": {
+        "rate": 1.0,
+        "inferred_radius_ratio": 0.66666667,
+        "compactness": 0.0,
+        "inferred_emitter_radius": 8.0,
+        "mass_length": 0.0,
+        "mass_interval": [
+          -2.675e-05,
+          2.675e-05
+        ],
+        "compactness_interval": [
+          -3.35e-06,
+          3.35e-06
+        ]
+      },
+      "ordinary": {
+        "rate": 0.9964728506,
+        "inferred_radius_ratio": 0.6666668,
+        "compactness": 0.010416094,
+        "inferred_emitter_radius": 8.000012,
+        "mass_length": 0.08332888,
+        "mass_interval": [
+          0.08323272,
+          0.08343503
+        ],
+        "compactness_interval": [
+          0.01041378,
+          0.01041968
+        ]
+      },
+      "held": {
+        "rate": 0.9938364156,
+        "inferred_radius_ratio": 0.66666687,
+        "compactness": 0.017991576,
+        "inferred_emitter_radius": 8.000019,
+        "mass_length": 0.14393294,
+        "mass_interval": [
+          0.14377292,
+          0.14408777
+        ],
+        "compactness_interval": [
+          0.01798787,
+          0.01799459
+        ]
+      }
+    },
+    "held_free_releases": [
+      {
+        "probe_mass": 1,
+        "radius": 2,
+        "measured": -0.0359848485,
+        "forecast": [
+          -0.036028757,
+          -0.035941409
+        ]
+      },
+      {
+        "probe_mass": 1,
+        "radius": 4,
+        "measured": -0.0089962121,
+        "forecast": [
+          -0.00900719,
+          -0.008985352
+        ]
+      },
+      {
+        "probe_mass": 3,
+        "radius": 2,
+        "measured": -0.0359848485,
+        "forecast": [
+          -0.036028757,
+          -0.035941409
+        ]
+      },
+      {
+        "probe_mass": 3,
+        "radius": 4,
+        "measured": -0.0089962121,
+        "forecast": [
+          -0.00900719,
+          -0.008985352
+        ]
+      }
+    ],
+    "motion_and_light_receipt_sha256": "6c25855767edeb57d85e9896d2465b94cb80f4669f12a2d7f610a9825bda5cad",
+    "source_count_receipt_sha256": "3afd090552ff64aa0b8d2dffeb8786f70d6d8ac789208a094d28bb94798866b6",
+    "held_bending_radians": {
+      "ordinary_clock_and_counts": 0.080802295,
+      "measured": 0.080806504,
+      "half_overlap": 0.064139043
+    },
+    "held_to_ordinary": [
+      1.72317,
+      1.73115
+    ],
+    "ordinary_plus_half_overlap_ratio_rejected": "15/11",
+    "ordinary_plus_full_overlap_ratio": "19/11"
+  },
+  "seam_optics": {
+    "source_sha256": "031876f0fbf03c0c35f907522b3222fe52149ee6c5e878c064d12ccfae06c439",
+    "panels": {
+      "level2": {
+        "sender": 88,
+        "compared_branch_pairs": 64,
+        "receiver_heads": [
+          [
+            89,
+            91
+          ],
+          [
+            234,
+            235
+          ],
+          [
+            82,
+            94
+          ]
+        ],
+        "calibrated_update_ratios": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "delayed_launch_control_updates": 1
+      },
+      "level202": {
+        "sender": 1597173358,
+        "compared_branch_pairs": 64,
+        "receiver_heads": [
+          [
+            1597173346,
+            1597173441
+          ],
+          [
+            1597173345,
+            1597173347
+          ],
+          [
+            1597173445,
+            1597173447
+          ]
+        ],
+        "calibrated_update_ratios": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "delayed_launch_control_updates": 1
+      }
+    }
+  },
+  "neutral_source": {
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "owners": 80,
+    "enrolled_edges": 105,
+    "source_sites": [
+      [
+        0,
+        66
+      ],
+      [
+        1,
+        64
+      ]
+    ],
+    "fixed_colour_and_lower": [
+      47,
+      40
+    ],
+    "incremental_pulse": {
+      "launch_tour": [
+        47,
+        44,
+        48,
+        51,
+        49,
+        46
+      ],
+      "listening_seam": [
+        55,
+        52
+      ],
+      "faces": [
+        [
+          47,
+          44,
+          48,
+          51,
+          49,
+          46
+        ],
+        [
+          48,
+          51,
+          50,
+          53,
+          55,
+          52
+        ]
+      ],
+      "first_distinct_update": 1,
+      "sham_subtracted_flux_thirds": [
+        "0",
+        "1/9",
+        "5/27",
+        "55/729",
+        "-437/2187",
+        "-25640/59049",
+        "-23000/59049"
+      ],
+      "reversed_tour_reverses_every_mark": true,
+      "source_branches_compared": 4
+    },
+    "pairs_checked": 105,
+    "equal_mean_fluxes": 105,
+    "branch_energy": [
+      "24106013752084391233/35348338753923117294",
+      "70802778501764052161/123719185638730910529",
+      "152746433081555298289/247438371277461821058",
+      "69346594448933106269/123719185638730910529"
+    ],
+    "mean_energy_same": "307435285162456951169/494876742554923642116",
+    "mean_energy_opposite": "294351990085083402611/494876742554923642116",
+    "calibration_site": 56,
+    "voltage_change": "2180549179562258093/4582192060693737427",
+    "energy_difference": "2180549179562258093/82479457092487273686",
+    "after_ordinary_electric_subtraction": "0"
+  }
+}
