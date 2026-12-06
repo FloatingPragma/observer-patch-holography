@@ -1,6 +1,6 @@
 # Cosmology postdiction ledger
 
-Generated deterministically by `code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py`; the JSON artifact is `code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json` (sha256 `0f10ea47cd8be4e1bfde0905217b0681ee1fe79dca08a97823e511321c8dcb45`, rows digest `29922de4af5ea439010e37ddc0d586f32b6237f7a36fef540cfd70dc344816d0`).
+Generated deterministically by `code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py`; the JSON artifact is `code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json` (sha256 `20d0e4183584454bdf5e48a0435d54023090af365cdbf5e5ac4d80267c44f7e6`, rows digest `29922de4af5ea439010e37ddc0d586f32b6237f7a36fef540cfd70dc344816d0`).
 
 The [level-202 cosmological benchmark](../../../model/README.md#cosmological-carrier-and-calibrated-postdictions) reports the exact carrier inventory and the calibrated horizon, vacuum and clock postdictions.
 
