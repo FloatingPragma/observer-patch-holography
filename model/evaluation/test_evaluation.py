@@ -387,6 +387,18 @@ def test_readout_matches_the_original_measurement_and_scope_is_preserved():
     assert ev.criterion(result, 'unregistered') is None
 
 
+def test_openwave_tally_only_counts_assessed_openwave_rows():
+    result = {'requirements': [
+        {'id': 'sm-inventory', 'criteria': [{'id': 'SM-X', 'status': 'demonstrated'}]},
+        {'id': 'openwave', 'criteria': [
+            {'id': 'OW-01', 'status': 'partial'}, {'id': 'OW-02', 'status': 'open'},
+        ]},
+    ]}
+    assert ev.report.openwave_tally(result) == '0 D · 1 P · 1 O · 0 C'
+    assert ev.report.openwave_tally(result, {'SM-X', 'OW-01'}) == '0 D · 1 P · 0 O · 0 C (1 of 2 assessed)'
+    assert ev.report.openwave_tally(result, {'SM-X'}) == '0 of 2 assessed'
+
+
 def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     result = ev.evaluate('reciprocal_seam')
     directory = ev.INDEX.parent / 'reciprocal_seam'

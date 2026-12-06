@@ -478,7 +478,7 @@ def outputs(results):
     if BEGIN not in text or END not in text:
         fail('CANDIDATE.md has no generated table markers')
     head, rest = text.split(BEGIN, 1)
-    files[INDEX] = head + BEGIN + '\n' + report.candidate_table(results, INDEX.parent) + '\n' + END + rest.split(END, 1)[1]
+    files[INDEX] = head + BEGIN + '\n' + report.candidate_table(results, INDEX.parent, scopes) + '\n' + END + rest.split(END, 1)[1]
     return files
 
 

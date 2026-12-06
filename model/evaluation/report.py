@@ -85,13 +85,30 @@ def measured(result, directory):
     return f"{m['label']} **{number}**. [Data]({local_link(m['source'], directory)})"
 
 
-def candidate_table(results, directory):
-    lines = table('Candidate', 'Role', 'Scorecard', 'Example on its stated apparatus', 'Reason for its role')
+def openwave_tally(result, scope=None):
+    rows = next(g['criteria'] for g in result['requirements'] if g['id'] == 'openwave')
+    assessed = [row for row in rows if scope is None or row['id'] in scope]
+    if not assessed:
+        return f'0 of {len(rows)} assessed'
+    counts = {grade: sum(row['status'] == grade for row in assessed) for grade in STATUS}
+    summary = (f"{counts['demonstrated']} D · {counts['partial']} P · "
+               f"{counts['open']} O · {counts['counterexample']} C")
+    if len(assessed) < len(rows):
+        summary += f' ({len(assessed)} of {len(rows)} assessed)'
+    return summary
+
+
+def candidate_table(results, directory, scopes=None):
+    scopes = scopes or {}
+    lines = table('Candidate', 'Role', 'Scorecard', 'Local OpenWave (D/P/O/C)',
+                  'Example on its stated apparatus', 'Reason for its role')
     for r in results:
         folder = f"model/candidate_laws/{package_name(r['candidate'])}"
         name = f"[{short(r)}]({local_link(folder + '/README.md', directory)})"
         card = f"[Scorecard]({local_link(folder + '/SCORECARD.md', directory)})"
-        lines.append(table_row(name, r['role'], card, measured(r, directory), DECISIONS.get(r['candidate'], r['summary'])))
+        tally = openwave_tally(r, scopes.get(r['candidate']))
+        lines.append(table_row(name, r['role'], card, tally, measured(r, directory),
+                               DECISIONS.get(r['candidate'], r['summary'])))
     return '\n'.join(lines)
 
 
@@ -120,7 +137,7 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
         if selected[0] is None:
             lines.extend([measured(result, directory), ''])
     else:
-        lines = ['# Candidate law comparison', '', candidate_table(results, directory), '']
+        lines = ['# Candidate law comparison', '', candidate_table(results, directory, scopes), '']
     lines.extend([
              'Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.', '',
              '**Demonstrated** means the evidence meets the stated criterion on its declared domain. **Partial** identifies a measured or proved part and a remaining condition. **Open** means the available evidence leaves the question undecided. **Counterexample** identifies a tested construction or claim contradicted in its stated domain.', '',
