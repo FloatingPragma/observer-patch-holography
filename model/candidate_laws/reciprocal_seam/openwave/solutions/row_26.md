@@ -1,5 +1,7 @@
 # Row 26 · Newton limit
 
+**Static theorem.** Scalar radial composition and degree-minus-one scaling determine the inverse-radius potential. Positive stiffness and the same mass coupling for source and probe give inward inverse-square release. Clock readings at two separate radii verify the non-dyadic prediction on spherical dust. The directly tested Level 202 hop annuli violate the required scaling. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)
+
 **What can two clocks establish?** Two clock records and reciprocal light bearings recover the mass length without either surveyed radius on the spherical-dust construction. The ordinary clock mass and shared-source counts predict four separate releases and a held lensing angle. On Reciprocal Seam the matched-marginal entropy variation is stationary, and a transverse clock can distinguish effective continuums with identical causal records. The native ordinary source-to-geometry calibration is still open. [Measurements, proof and controls](../experiments/gravity_records/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-26](../../../../evaluation/openwave_criteria.json)):

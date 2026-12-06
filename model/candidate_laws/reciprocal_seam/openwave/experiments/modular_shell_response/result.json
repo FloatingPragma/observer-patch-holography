@@ -1,0 +1,1064 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "modular": {
+    "manifests": {
+      "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+    },
+    "owners": [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365,
+      1597173370
+    ],
+    "guard_owners": [
+      1597173357,
+      1597173370
+    ],
+    "reference_counts": [
+      [
+        1,
+        5,
+        0
+      ],
+      [
+        10,
+        100,
+        10
+      ],
+      [
+        0,
+        5,
+        1
+      ]
+    ],
+    "positive_counts": [
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        11,
+        98,
+        11
+      ],
+      [
+        0,
+        6,
+        0
+      ]
+    ],
+    "negative_counts": [
+      [
+        2,
+        4,
+        0
+      ],
+      [
+        9,
+        102,
+        9
+      ],
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "prepared_words": 132,
+    "electric_and_sign_classes": 36,
+    "material_outcomes": 48,
+    "compensator_candidates": [
+      1597170328,
+      1597173368,
+      1597170329,
+      1597173356,
+      1597173358,
+      1597173369,
+      1597173375,
+      1597170331,
+      1597170352,
+      1597173352,
+      1597173353,
+      1597173345
+    ],
+    "initial_squared_flux_range": [
+      21,
+      103
+    ],
+    "charge_in_units_log2": "1/66",
+    "fixed_material_cost_cross_ratios": [
+      {
+        "levels": [
+          0,
+          4
+        ],
+        "diagonal_energy_sum_histogram": {
+          "231/4": 4
+        },
+        "off_diagonal_energy_sum_histogram": {
+          "231/4": 2
+        }
+      },
+      {
+        "levels": [
+          6,
+          5
+        ],
+        "diagonal_energy_sum_histogram": {
+          "237/4": 4
+        },
+        "off_diagonal_energy_sum_histogram": {
+          "237/4": 2
+        }
+      }
+    ],
+    "late_primary_quiet_with_single_stock_surroundings": true,
+    "sharp_range_in_units_log2": [
+      "-1/22",
+      "1/66"
+    ],
+    "sign_conditioned_connected_charge": 0,
+    "sharp_field_and_collar_law_equal": true,
+    "touching_material_energy_contrast": 0,
+    "joined_contact": {
+      "transport": [
+        1597173349,
+        1597173370
+      ],
+      "interaction_seam": [
+        1597173349,
+        1597173357
+      ],
+      "load_squared_difference": "1/33",
+      "odd_probability_difference": "1/66",
+      "ordinary_cross_gaps": [
+        "17",
+        "17"
+      ],
+      "held_energy_difference": "17/66",
+      "other_eleven_bonds_unchanged": true,
+      "returned_difference": "0",
+      "material_energy_changes_join_then_return": [
+        "17/66",
+        "-17/66"
+      ],
+      "conditional_enclosed_energy_contrasts": {
+        "external_work": [
+          "0",
+          "17/66",
+          "0"
+        ],
+        "enclosed_work_store": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    }
+  },
+  "gravity": {
+    "native_hop_shells": {
+      "centre": 1597173357,
+      "observed_radii": "enrolled hops",
+      "shell_populations": [
+        1,
+        3,
+        6,
+        8,
+        10,
+        12,
+        15,
+        17,
+        16
+      ],
+      "effective_resistances": {
+        "1-2": "1/6",
+        "2-4": "6/29",
+        "4-8": "2022982377/6904313807",
+        "1-4": "40495/105603",
+        "1-3": "3/11",
+        "3-6": "15470/60603",
+        "2-6": "7008/19099",
+        "1-6": "189260988/350108065"
+      },
+      "first_dilation_ratio": "36/29",
+      "second_dilation_ratio": "19555496311/13808627614",
+      "splitting_at_two_difference": "20215/2041658"
+    },
+    "static_dust_clocks": {
+      "source_sha256": "e62a058f522b4ae601c3f49b5f5242b9a47546dad7b64328226dbb9416ee0c11",
+      "arms": [
+        {
+          "arm": "ordinary",
+          "source_mass": "1/3",
+          "G_before_clock": "1/4",
+          "secant_ratio_4_to_7_over_2_to_4": [
+            0.2857111512,
+            0.2857170779
+          ],
+          "held": [
+            {
+              "radius": 7,
+              "read": [
+                1.0649349802,
+                1.064935148
+              ],
+              "predicted": [
+                1.0649349576,
+                1.064935194
+              ],
+              "two_dimensional_control": [
+                1.0821523606,
+                1.0821526597
+              ]
+            },
+            {
+              "radius": 12,
+              "read": [
+                1.0757574729,
+                1.0757576421
+              ],
+              "predicted": [
+                1.0757574505,
+                1.0757577263
+              ],
+              "two_dimensional_control": [
+                1.1174981012,
+                1.117498529
+              ]
+            }
+          ]
+        },
+        {
+          "arm": "held",
+          "source_mass": "19/33",
+          "G_before_clock": "1/4",
+          "secant_ratio_4_to_7_over_2_to_4": [
+            0.2857128158,
+            0.2857161239
+          ],
+          "held": [
+            {
+              "radius": 7,
+              "read": [
+                1.1201010581,
+                1.1201012325
+              ],
+              "predicted": [
+                1.1201010006,
+                1.1201012436
+              ],
+              "two_dimensional_control": [
+                1.1519455942,
+                1.1519459016
+              ]
+            },
+            {
+              "radius": 12,
+              "read": [
+                1.1401179066,
+                1.1401180834
+              ],
+              "predicted": [
+                1.140117834,
+                1.1401181175
+              ],
+              "two_dimensional_control": [
+                1.217319608,
+                1.2173200476
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "astronomical_target": {
+    "galaxy": "NGC3198",
+    "table_sha256": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962",
+    "radii_kpc": [
+      20.05,
+      40.1
+    ],
+    "speeds_kms": [
+      154.0,
+      150.0
+    ],
+    "speed_error_kms": [
+      2.0,
+      2.0
+    ],
+    "G_times_enclosed_extra_mass_kpc_kms_squared": [
+      350535.976555,
+      727555.82568
+    ],
+    "enclosed_mass_ratio": 2.075552509132667,
+    "speed_only_range": [
+      1.9386232663879153,
+      2.2224450912958438
+    ],
+    "lensing_receipt_sha256": "a4e6bc74ec6fd736151a35180f20cd626615b4130a1b1d4de53ff52b52766bbd",
+    "frozen_rotation_scale_m_s2": 8.750402247718735e-11,
+    "lensing": {
+      "KiDS-bright": {
+        "bins": 7,
+        "below_observed_bins": 6,
+        "chisq": 71.0996
+      },
+      "GAMA": {
+        "bins": 7,
+        "below_observed_bins": 5,
+        "chisq": 16.6607
+      }
+    }
+  },
+  "independent_sources": {
+    "native_hop_census": {
+      "centre": 1597173349,
+      "cuts": [
+        3000,
+        7904
+      ],
+      "panels": [
+        {
+          "hops": 8,
+          "centres": 94,
+          "eligible": 2,
+          "both_births": 1
+        },
+        {
+          "hops": 16,
+          "centres": 337,
+          "eligible": 7,
+          "both_births": 1
+        },
+        {
+          "hops": 32,
+          "centres": 1427,
+          "eligible": 24,
+          "both_births": 1
+        }
+      ]
+    },
+    "manifest": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "eligible_placements": [
+      [
+        28,
+        31,
+        17,
+        2,
+        14,
+        22
+      ],
+      [
+        153,
+        155,
+        290,
+        291,
+        288,
+        158
+      ],
+      [
+        232,
+        235,
+        304,
+        307,
+        305,
+        164
+      ],
+      [
+        278,
+        279,
+        284,
+        273,
+        275,
+        197
+      ],
+      [
+        312,
+        80,
+        148,
+        36,
+        39,
+        315
+      ]
+    ],
+    "independent_incident_panels": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tested_pair": [
+      0,
+      1
+    ],
+    "disjoint_pairs": 10,
+    "measured_joined_energy_per_placement": [
+      "17/66",
+      "17/66",
+      "17/66",
+      "17/66",
+      "17/66"
+    ],
+    "two_independent_charge_in_log2": "1/33",
+    "two_independent_energy": "17/33",
+    "same_report_duplicated_charge_in_log2": "1/66"
+  },
+  "deep_outer_rings": {
+    "metadata_sha256": "86771a7f9f7af768ba7932dc57c6a9d81de16a287d98f4cd49bd2b4fb2a42c5c",
+    "eligible": 37,
+    "baryon_square_root_compatible": 22,
+    "linear_compatible": 14,
+    "compact_compatible": 0,
+    "median_mass_per_radius_ratio": 1.2936961382422034,
+    "galaxies": [
+      {
+        "name": "D564-8",
+        "radii_kpc": [
+          1.53,
+          3.07
+        ],
+        "radial_ratio": 2.0065359477124183,
+        "required_mass_ratio": 3.5292012046298136,
+        "speed_only_range": [
+          2.3339457241731014,
+          5.402386063012
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.795065371165373,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "D631-7",
+        "radii_kpc": [
+          3.59,
+          7.19
+        ],
+        "radial_ratio": 2.002785515320334,
+        "required_mass_ratio": 3.884215855760839,
+        "speed_only_range": [
+          3.0176381162879258,
+          4.96390192618288
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.1884999537751617,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "DDO154",
+        "radii_kpc": [
+          2.96,
+          5.92
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 2.47470223495746,
+        "speed_only_range": [
+          2.288516108127673,
+          2.6697721006077426
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.635099428485614,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "DDO161",
+        "radii_kpc": [
+          6.75,
+          13.37
+        ],
+        "radial_ratio": 1.9807407407407407,
+        "required_mass_ratio": 3.0963596725788496,
+        "speed_only_range": [
+          2.801054220812581,
+          3.4236592833005144
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.4998265069465537,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "DDO168",
+        "radii_kpc": [
+          2.06,
+          4.12
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 3.135727006994503,
+        "speed_only_range": [
+          2.528672567799056,
+          3.8573804455104677
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.8831008611492885,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "DDO170",
+        "radii_kpc": [
+          6.35,
+          12.33
+        ],
+        "radial_ratio": 1.941732283464567,
+        "required_mass_ratio": 2.645403364536171,
+        "speed_only_range": [
+          2.4232046475104094,
+          2.889506659131371
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.606679704650197,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "F574-1",
+        "radii_kpc": [
+          6.11,
+          12.6
+        ],
+        "radial_ratio": 2.062193126022913,
+        "required_mass_ratio": 2.397918475667105,
+        "speed_only_range": [
+          1.865387167502505,
+          3.0746411769099504
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.8147121802766097,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": true
+      },
+      {
+        "name": "KK98-251",
+        "radii_kpc": [
+          1.57,
+          3.13
+        ],
+        "radial_ratio": 1.9936305732484076,
+        "required_mass_ratio": 4.749573256341657,
+        "speed_only_range": [
+          3.0228654062844167,
+          7.802090285864167
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.3788525454439973,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "NGC0055",
+        "radii_kpc": [
+          6.75,
+          13.5
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 2.6405533932176075,
+        "speed_only_range": [
+          1.9647809432908585,
+          3.4972927787478625
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.8256163520356905,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "NGC0247",
+        "radii_kpc": [
+          7.53,
+          14.54
+        ],
+        "radial_ratio": 1.9309428950863214,
+        "required_mass_ratio": 3.1452468132259135,
+        "speed_only_range": [
+          2.023835393885412,
+          4.906302738127753
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.9039562653423654,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "NGC0289",
+        "radii_kpc": [
+          34.77,
+          71.12
+        ],
+        "radial_ratio": 2.0454414725337937,
+        "required_mass_ratio": 1.9650895232147836,
+        "speed_only_range": [
+          1.6036656498888828,
+          2.3911794568482607
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.19494007497328,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "NGC1003",
+        "radii_kpc": [
+          15.36,
+          30.24
+        ],
+        "radial_ratio": 1.96875,
+        "required_mass_ratio": 2.827823762315254,
+        "speed_only_range": [
+          2.616172966076344,
+          3.0586109851828986
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.616206938965299,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "NGC2915",
+        "radii_kpc": [
+          5.02,
+          10.04
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 2.3514945222435606,
+        "speed_only_range": [
+          1.6354897677150457,
+          3.412303639157407
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.817261139283287,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "NGC3109",
+        "radii_kpc": [
+          3.1,
+          6.45
+        ],
+        "radial_ratio": 2.0806451612903225,
+        "required_mass_ratio": 4.051341557248801,
+        "speed_only_range": [
+          3.0585404931710163,
+          5.447411944164179
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.483447116757184,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "NGC3198",
+        "radii_kpc": [
+          22.12,
+          44.08
+        ],
+        "radial_ratio": 1.9927667269439422,
+        "required_mass_ratio": 2.0461863296884615,
+        "speed_only_range": [
+          1.8796540395142107,
+          2.2259064950971075
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.376862089210554,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": true
+      },
+      {
+        "name": "NGC5585",
+        "radii_kpc": [
+          5.48,
+          10.96
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 2.571112055204608,
+        "speed_only_range": [
+          2.1488824889072666,
+          3.08724386046531
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.5907918658763465,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "NGC6503",
+        "radii_kpc": [
+          11.38,
+          23.5
+        ],
+        "radial_ratio": 2.0650263620386644,
+        "required_mass_ratio": 2.2529084287723062,
+        "speed_only_range": [
+          1.7775986975735945,
+          2.7900513849463215
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.2311888459929694,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC00128",
+        "radii_kpc": [
+          26.28,
+          53.75
+        ],
+        "radial_ratio": 2.045281582952816,
+        "required_mass_ratio": 2.0701978131474683,
+        "speed_only_range": [
+          1.8315805293347707,
+          2.3252560813723684
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.251539151927229,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC00191",
+        "radii_kpc": [
+          4.97,
+          9.98
+        ],
+        "radial_ratio": 2.0080482897384306,
+        "required_mass_ratio": 2.436278724074263,
+        "speed_only_range": [
+          2.271691310408344,
+          2.6134048264130985
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.045584678381703,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC00634",
+        "radii_kpc": [
+          9.01,
+          18.01
+        ],
+        "radial_ratio": 1.9988901220865705,
+        "required_mass_ratio": 2.585956431713883,
+        "speed_only_range": [
+          2.3567933133948853,
+          2.836207968405011
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.6584635829116263,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC00731",
+        "radii_kpc": [
+          5.45,
+          10.91
+        ],
+        "radial_ratio": 2.001834862385321,
+        "required_mass_ratio": 2.1938771292921597,
+        "speed_only_range": [
+          1.7757754815942401,
+          2.69550428404611
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 4.956476383033671,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC02259",
+        "radii_kpc": [
+          4.07,
+          8.14
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 2.4552552360727775,
+        "speed_only_range": [
+          2.168615696861938,
+          2.7731455977027712
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.793424004782655,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC03580",
+        "radii_kpc": [
+          13.58,
+          27.06
+        ],
+        "radial_ratio": 1.9926362297496318,
+        "required_mass_ratio": 2.855082734159978,
+        "speed_only_range": [
+          2.660164453832412,
+          3.0642045178172292
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.195642397549517,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC04278",
+        "radii_kpc": [
+          3.46,
+          6.69
+        ],
+        "radial_ratio": 1.9335260115606936,
+        "required_mass_ratio": 5.298897635947638,
+        "speed_only_range": [
+          3.3824363547495775,
+          8.154390463123404
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 5.487845480771626,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC05716",
+        "radii_kpc": [
+          6.2,
+          12.37
+        ],
+        "radial_ratio": 1.9951612903225806,
+        "required_mass_ratio": 2.380224727457561,
+        "speed_only_range": [
+          2.159552421600836,
+          2.618080832372808
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.134060206313545,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC05764",
+        "radii_kpc": [
+          1.81,
+          3.62
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 1.8255624001241957,
+        "speed_only_range": [
+          1.5591236184519937,
+          2.1147929601094337
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.3304130167159136,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC06818",
+        "radii_kpc": [
+          3.5,
+          6.98
+        ],
+        "radial_ratio": 1.9942857142857142,
+        "required_mass_ratio": 6.913572352531508,
+        "speed_only_range": [
+          4.219831506255401,
+          11.88625513499911
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.9185987522316217,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC06930",
+        "radii_kpc": [
+          8.72,
+          16.61
+        ],
+        "radial_ratio": 1.9048165137614679,
+        "required_mass_ratio": 2.22466012939802,
+        "speed_only_range": [
+          1.5966481857926438,
+          3.0756520840716086
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.5436876210010584,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC07089",
+        "radii_kpc": [
+          4.37,
+          9.16
+        ],
+        "radial_ratio": 2.0961098398169336,
+        "required_mass_ratio": 4.511546614484213,
+        "speed_only_range": [
+          2.77778696820993,
+          7.275010242988388
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.303339097306265,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC07399",
+        "radii_kpc": [
+          3.07,
+          6.13
+        ],
+        "radial_ratio": 1.996742671009772,
+        "required_mass_ratio": 2.745370486568327,
+        "speed_only_range": [
+          2.3201357537048937,
+          3.236086882974626
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.916421120887375,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC07524",
+        "radii_kpc": [
+          5.51,
+          10.69
+        ],
+        "radial_ratio": 1.94010889292196,
+        "required_mass_ratio": 2.1153265170255198,
+        "speed_only_range": [
+          1.637425079655621,
+          2.7550679464264665
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.804850766041956,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC07603",
+        "radii_kpc": [
+          2.05,
+          4.11
+        ],
+        "radial_ratio": 2.004878048780488,
+        "required_mass_ratio": 2.475674436165284,
+        "speed_only_range": [
+          1.98132019589476,
+          3.1020112351817266
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.3347556549551065,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC08490",
+        "radii_kpc": [
+          5.08,
+          10.15
+        ],
+        "radial_ratio": 1.9980314960629921,
+        "required_mass_ratio": 2.051258811181866,
+        "speed_only_range": [
+          1.644868520679796,
+          2.5603180824769796
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.3475974027186073,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC08837",
+        "radii_kpc": [
+          2.09,
+          4.2
+        ],
+        "radial_ratio": 2.0095693779904304,
+        "required_mass_ratio": 8.360153862115817,
+        "speed_only_range": [
+          5.012291741194632,
+          14.85027202959163
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.971121473572507,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC09133",
+        "radii_kpc": [
+          55.42,
+          108.31
+        ],
+        "radial_ratio": 1.9543486106098882,
+        "required_mass_ratio": 1.8972330086199143,
+        "speed_only_range": [
+          1.7835155713582511,
+          2.0163823757459607
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 2.095550699891155,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": true
+      },
+      {
+        "name": "UGC11820",
+        "radii_kpc": [
+          7.91,
+          15.82
+        ],
+        "radial_ratio": 2.0,
+        "required_mass_ratio": 3.122797709259805,
+        "speed_only_range": [
+          2.8692281932939796,
+          3.400243033846892
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 3.1744683714202537,
+        "baryon_square_root_compatible": true,
+        "linear_compatible": false
+      },
+      {
+        "name": "UGC12732",
+        "radii_kpc": [
+          7.68,
+          15.4
+        ],
+        "radial_ratio": 2.0052083333333335,
+        "required_mass_ratio": 2.784679695373708,
+        "speed_only_range": [
+          2.3318331996204957,
+          3.328177429520791
+        ],
+        "constant_compatible": false,
+        "baryon_square_root_ratio": 4.343435476051357,
+        "baryon_square_root_compatible": false,
+        "linear_compatible": false
+      }
+    ]
+  },
+  "projected_shell_control": [
+    {
+      "outer_count": 0,
+      "normalized_orbit": 1.0,
+      "normalized_light": 1.0
+    },
+    {
+      "outer_count": 4,
+      "normalized_orbit": 1.0,
+      "normalized_light": 1.8
+    }
+  ]
+}

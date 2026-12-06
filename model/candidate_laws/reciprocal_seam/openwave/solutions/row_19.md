@@ -1,5 +1,7 @@
 # Row 19 · Dark matter
 
+**Particle-free explanation — partial evidence.** A classically prepared joint guard record has positive modular charge ln(2)/66 at fixed individual and electric records. One booked exchange realizes a held contact-energy contrast of 17/66 at the separately determined ordinary gain. The return control removes that energy contrast. Five disjoint native placements give the same result. The enclosed-work control shows that the same joined readings admit an exactly compensating energy loss in a work store. The signed halo population, its active gravitational normalization and held lensing prediction are open. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)
+
 **Can a correlation be weighed independently?** On the complete 80-owner sphere, a held change in the joint placement of two charges changes field energy by 0.02643748 at fixed individual stock distributions, neighbouring stock-pair distributions and mean flux. A separate ordinary voltage calibration accounts for the entire difference. The particle-free target requires a positive residual at the ordinary gravitational coupling. The two-clock dust comparison supplies a held motion and lensing control for that implication. [Measurements, proof and controls](../experiments/gravity_records/README.md)
 
 **Well-posed observation with a mechanism clause.** The requirement names a stable massive excitation as the

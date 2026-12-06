@@ -34,21 +34,24 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def resident_spectrum(word, owners, bonds, schedule=SHARED, *, refinements=REFINEMENTS):
-    """Resolve the joint contrast and swap parity on every incident bond."""
+def resident_spectrum(word, owners, bonds, schedule=SHARED, *, refinements=REFINEMENTS, exchanges=()):
+    """Measure every incident bond after the primary book and any specified full exchanges."""
     sites = sorted({site for bond in bonds for site in bond})
     slots = [(sites.index(a), sites.index(b)) for a, b in bonds]
     # Each booked bond uses the outward reading of its first named endpoint.
-    primary = [bonds.index(bond) for bond in schedule]
+    operations = [(bonds.index(bond), False) for bond in schedule]
+    operations.extend((bonds.index(bond), True) for bond in exchanges)
     spectra = [Counter() for bond in bonds]
     for fine in product(*(refinements[level] for level in word)):
         stocks = dict(zip(owners, fine, strict=True))
         wave = {(tuple(stocks.get(site, 4) for site in sites), (0,) * len(bonds), ()): Q(1)}
-        for edge in primary:
+        for edge, exchange in operations:
             i, j = slots[edge]
             after = Counter()
             for (record, flux, collars), amplitude in wave.items():
-                for term in repair_terms(record[i], record[j], flux[edge]):
+                incoming = record[i], record[j], flux[edge]
+                terms = (swap_term(*incoming),) if exchange else repair_terms(*incoming)
+                for term in terms:
                     next_record = list(record)
                     next_record[i], next_record[j] = term.left, term.right
                     next_flux = list(flux)
