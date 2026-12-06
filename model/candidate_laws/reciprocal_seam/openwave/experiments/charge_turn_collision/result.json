@@ -1,0 +1,114 @@
+{
+  "births": [
+    {
+      "charged": 1597173462,
+      "partner": 1597173463,
+      "rank": 10
+    },
+    {
+      "charged": 1597173426,
+      "partner": 1597173381,
+      "rank": 3
+    }
+  ],
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "collision": [
+    {
+      "4": {
+        "contact_loss": "32",
+        "field_change": "-2/3",
+        "probability": "1/2"
+      },
+      "5": {
+        "contact_loss": "32",
+        "field_change": "0",
+        "probability": "1/2"
+      }
+    },
+    {
+      "4": {
+        "contact_loss": "32",
+        "field_change": "1/3",
+        "probability": "1/2"
+      },
+      "5": {
+        "contact_loss": "32",
+        "field_change": "0",
+        "probability": "1/2"
+      }
+    },
+    {
+      "4": {
+        "contact_loss": "32",
+        "field_change": "4/3",
+        "probability": "1/2"
+      },
+      "5": {
+        "contact_loss": "32",
+        "field_change": "0",
+        "probability": "1/2"
+      }
+    }
+  ],
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "pair": {
+    "anchored_second_and_pair_keV": [
+      529.191,
+      1259.019
+    ],
+    "electric_blank_first_second_pair_adjacent": [
+      0.0,
+      0.691895876,
+      0.716527134,
+      1.704716647,
+      2.419000575
+    ],
+    "gateway_distance": 10,
+    "material_blank_first_second_pair_adjacent": [
+      0.0,
+      25.5,
+      25.5,
+      51.0,
+      34.0
+    ]
+  },
+  "release": "20261203-electric-seams-v1",
+  "turn": {
+    "chart_faces": 79,
+    "controls": {
+      "axis": {
+        "opposite_mismatch": 0,
+        "stationary_profile": [
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          1
+        ]
+      },
+      "polar": {
+        "opposite_mismatch": 1,
+        "stationary_profile": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "opposed_shell_counts_differ": true,
+    "opposed_signed_mismatch_thirds": [
+      "3",
+      "8/3",
+      "20/9",
+      "473/243",
+      "4339/2187",
+      "14852/6561",
+      "151687/59049"
+    ],
+    "remote_control": 1597173270
+  }
+}

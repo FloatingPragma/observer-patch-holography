@@ -1,5 +1,7 @@
 # Exchange of two charge-identified weak singles
 
+On the asymmetric rank-10 patch, the six signed seam readings of a single birth disturbance failed the opposite-pair test at all seven sampled updates. The same receivers recognized a stationary opposite pair and distinguished a polar arrangement with the same stock inventory. [Directional comparison and exact readings](../experiments/charge_turn_collision/README.md#row-7--can-a-directional-reader-recognize-a-half-turn)
+
 OpenWave OW-07 asks for the minus sign of a full physical rotation or an
 exchange of two cores. In OPH the sign is relative to an observer's reference
 arm. It is measurable when both arms return compatible material, apparatus

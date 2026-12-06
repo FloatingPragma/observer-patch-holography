@@ -1,5 +1,7 @@
 # Row 8 · Can a pair of conjugate charge defects disappear into an outgoing field?
 
+The material contact drops by 32 exchange units on both sharp outcomes. Reversing the incoming circulation on the rank-10 face changes the clearing-branch field budget by −2/3, 1/3 or 4/3 field units. The local current predicts each field change. Closing the joint balance requires a separately measured contribution that responds to the incoming field. [Same-contact measurements and derivation](../experiments/charge_turn_collision/README.md#row-8--what-supplies-the-field-work-at-contact)
+
 **Two separated weak-stock defects can meet, clear both signed charge readings and produce a field pulse that a distant observer can weigh.** On the Level 202 preparation below, the joint probability per launch is **0.499985433**. On the clearing branch, seven readings at one remote seam recover **35/408** in the field's squared-charge energy unit. This establishes the primary event on the specified weak particle–hole reference. The full Reciprocal Seam row is **partial**. A common calibration between incident rest energy and emitted field energy, physical species identification and the positronium multiplicity measurement are separate comparisons. [OpenWave primary and follow-on](https://github.com/openwave-labs/openwave/blob/4daf45964667ed6e8e0ebf7dd6001c7aa7581166/MODELS.md#simplest-test-per-criterion)
 
 ## What meets at the source?
