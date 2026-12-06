@@ -7,6 +7,15 @@ preparation or law choice fixed independently of the persistence target." [All r
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
 [row 04](../row_04/README.md), [persistence](../row_04/PERSISTENCE.md), [charged single](../row_04/CHARGED_PROFILE.md).
 
+**Bounded sharp-persistence closeout.** The earlier quiet-return choice is now addressed without assuming
+identity of the complete quantum channel. Independently specified strict descent and the no-enabled-transaction
+fixed point apply to the native two-owner repair on its sharp load and signed-charge readings. The blind read of
+settled pointers on the existing LDC Row 9 camera agrees with all 414 complete strict births. The production
+archive computes both views from the same branch. Four fresh matched preparations implement the downstream load
+and electric-cut meters separately. This closes the sharp observer claim for the ordinary primary window. The
+coherent-pair identification, proper-time lifetime, prospective platform run and outgoing audit are separate.
+[Dated selection, proof and controls](../row_04/QUIET_SELECTOR.md)
+
 ## The observation
 
 Physicists see the same electron again and again. A charged track in a bubble chamber keeps one ionization density
@@ -82,12 +91,15 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
 11. **declared.** The quiet service restores the staged stocks ([specification](../../SPEC.md)). It decides the spatial
     profile: total charge, every load, the Gauss relation and unitarity hold under the full and halfway exchanges as
     well ([charged single](../row_04/CHARGED_PROFILE.md)).
-12. **open (first open link).** The criterion's clause "fixed independently of the persistence target" for that
-    choice: a requirement, fixed before persistence was the target, that makes the quiet service idempotent and
-    recoverable on the complete material channel, so that link 10 forces it. Idempotent repair on declared repair
-    records appears in an earlier construction and does not fix the complete channel
-    ([release certificate](../row_04/RELEASE_CERTIFICATE.md); [addressed reference](../row_04/address_reference/README.md)).
-13. **not yet shown.** Persistence on a named observer's calibrated clock: journal versions fix no duration
+12. **proved for the sharp measurement claim.** The independently specified October rule admits only conservative
+    strict squared-load descent. The November quotient rule fixes the material readings when no transaction is
+    enabled. The exact ternary descent census gives only `(0,2)` and `(2,0)` to `(1,1)`. The two stock endpoints
+    have separate load and signed-current pointers, so a change visible to either owner is not the same quotient
+    point. The native gateway service is one local repair on these readings. An ordinary service touching a born
+    single cannot descend and so fixes the sharp pair. [`QuietSelector.lean`](../row_04/QuietSelector.lean),
+    `descent_iff`, `fixed_if_single`, `charge_at_each_receipt`. Complete coherent restoration still needs the
+    distinct material-reference contract discussed in the [addressed reference](../row_04/address_reference/README.md).
+13. **not claimed.** Persistence on a named observer's calibrated clock: journal versions fix no duration
     ([`tick_declaration_not_forced`](../../../../../Lean/Thermodynamics/PhysicalCalibrationImport.lean#L543)), so a
     lifetime in proper time needs the hand of [row 03](row_03.md) coupled to the later contacts (PR-175).
 14. **standard.** In ordinary physics the electron's stability is a statement about its type: charge is conserved and
@@ -99,8 +111,10 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
 - **Quiet restoration** (links 2, 11). Declared in the first Reciprocal Seam specification. The joined design
   protected total load, charge, the collar's accepted fact and the service records, and an exchange of equal stocks
   preserves all of them ([addressed reference](../row_04/address_reference/README.md)).
-- **Idempotence and recoverability on the complete channel** (links 10, 12): not yet shown as requirements fixed
-  independently of persistence.
+- **Sharp repair projection** (link 12). The conservative strict descent and quotient fixed-point rules predate
+  this candidate. Ternary native loads and the binding of an ordinary gateway service to one material repair
+  transfer those rules to the separately readable sharp load and charge. This does not choose the full quantum
+  channel. Idempotence and recoverability on that channel are not yet fixed independently for the stronger claim.
 - **Zero-current receipts** (link 5). Measured on the native release by two readers. With local charge conservation
   and the measured load they fix the sharp charge location even for a quiet service that copies the location.
 - **Charge calibration.** Declared: the comparator assigns −1 and 0 to the two weak levels ([row 01](row_01.md)).
@@ -110,19 +124,19 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
 
 ## The experiment
 
-**The quiet slot against requirements that do not read persistence (premise: the independence clause, through
-`quiet_identity`).** Preparation: the 74 sharp tags of the radius-24 camera with the compensating references outside
-the contact menu, as in the [charged-single replay](../row_04/CHARGED_PROFILE.md), and the 49 ordered input columns of
-one contact with held references. The quiet slot runs in turn the native restoration, a full exchange, a halfway
-exchange and a block read that discards its answer. Observers: each owner reads its Gauss comparison and load; the two
-contact owners apply the service twice and compare with once (idempotence) and run the undo against their held
-references (recoverability: return 1, 1/25 or 169/625). Comparison: which requirement admits which service, recorded
-before the terminal owner of the tag is read. Prediction: the Gauss comparison, the totals and the protected list
-admit all four; idempotence excludes the two exchanges, recoverability excludes the block read, and only the native
-restoration passes both. Controls that can fail: each alternative must fail exactly the test predicted for it. Size:
-49 columns exact and 74 tags, seconds, in the RER replay and the
-[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider). The test discharges the clause when
-the dated sources of the two passing requirements precede the persistence target.
+**Measure the sharp tag on the existing Level 202 neutral-daughter camera.** First decode only the 10,210
+settled load and charge pairs and bind their digest. Then open the reciprocal birth and service receipts where both
+endpoints have complete neighbours in view. Select the `(1,−e)` owner by its birth current without using its
+settled pointer. At 250 of the 414 complete births the charged owner has a subsequent contact. Its independent
+terminal pointer matches the predicted tag in every case as a separate archive-column read. This is not a second
+acquisition of charge, since both columns use the same production branch. The named full-swap controls keep the same total load,
+charge and loss and change the pointer when the peer's incoming pair differs. They are outside the strict repair
+class. This archive comparison is retrospective, not the prospective platform run. [Exact columns, named readers,
+digests and replay](../row_04/QUIET_SELECTOR.md)
+
+The older [full reference return](../row_04/address_reference/README.md) and [phase comparison](../row_04/PERSISTENCE.md)
+test different observables. The charged-single conclusion requires neither complete addressed-reference return
+nor a pair-phase result.
 
 ## The challenge
 
@@ -135,12 +149,10 @@ profile depends on the quiet service; the native restoration keeps both.
 
 ## Answer to OpenWave
 
-The row asks that a released excitation persist in free evolution, with the decisive choice fixed independently of
-that target. In the Reciprocal Seam universe, observers who herald the charge at 37 Level 202 births read it at the
-same address on all 74 tags after the native release, the production core records 546,053 later contacts with zero
-current, and original partners read opposite Z signs in every comparison. Proved: later quiet contacts restore the
-stock and its correlations, the load and charge readings identify one stock line through every zero-current prefix,
-and an idempotent, recoverable service is the identity. Measured: the same readers detect full and halfway exchanges
-in the quiet slot, and joint detectors recover the pair's phase at six deliveries. Not yet shown: a requirement fixed
-before the persistence target that makes the quiet service idempotent and recoverable, and a lifetime on a calibrated
-observer clock.
+The native strict comparison makes a single identifiable by its two sharp readings `(1,−e)`. In free primary
+material repair the same owner reads those values again. The October strict-descent rule and November no-enabled
+fixed point force that result on the registered ternary, two-endpoint interface. The same measurements distinguish
+an inserted exchange. A separate retrospective Level 202 camera gives 414 matching birth-to-terminal comparisons,
+250 after at least one later ordinary contact. This is localized persistence on a finite native service window,
+not a calibrated lifetime, binding energy, or a claim about the coherent pair. The outgoing platform packet and
+prospective run remain outstanding.

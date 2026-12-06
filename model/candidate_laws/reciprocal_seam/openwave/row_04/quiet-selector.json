@@ -1,0 +1,440 @@
+{
+  "exact_selector": {
+    "changed_law_arms_at_charged_home": [
+      {
+        "changed_score": 0,
+        "full_exchange_current_thirds": 3,
+        "full_exchange_home": [
+          0,
+          0
+        ],
+        "native_home": [
+          1,
+          -3
+        ],
+        "peer": [
+          0,
+          0
+        ]
+      },
+      {
+        "changed_score": 0,
+        "full_exchange_current_thirds": 3,
+        "full_exchange_home": [
+          1,
+          0
+        ],
+        "native_home": [
+          1,
+          -3
+        ],
+        "peer": [
+          1,
+          0
+        ]
+      },
+      {
+        "changed_score": 0,
+        "full_exchange_current_thirds": 4,
+        "full_exchange_home": [
+          1,
+          1
+        ],
+        "native_home": [
+          1,
+          -3
+        ],
+        "peer": [
+          1,
+          1
+        ]
+      },
+      {
+        "changed_score": 0,
+        "full_exchange_current_thirds": 0,
+        "full_exchange_home": [
+          2,
+          -3
+        ],
+        "native_home": [
+          1,
+          -3
+        ],
+        "peer": [
+          2,
+          -3
+        ]
+      }
+    ],
+    "counts": {
+      "full exchanges that change a sharp reading without descent": 34,
+      "native columns including incoming flux": 147,
+      "no-descent input pairs": 47,
+      "strict input pairs": 2
+    }
+  },
+  "level202_observer_records": {
+    "blind_pointer_receipt_sha256": "f3186e7c00a2a66648eed85995ebc4afd29f5d83dd614b2ab70e20d18a1f2468",
+    "camera": "row9",
+    "camera_center": 1569394661,
+    "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+    "complete_history_receipt_sha256": "73780f2b6ccb0eb21c94aee9766e0e48660305946b18d9bc6dac677f9d2a9d8c",
+    "counts": {
+      "complete births confirmed by blind terminal pointers": 414,
+      "complete births with 0 later charged-owner contacts": 164,
+      "complete births with 1 later charged-owner contacts": 133,
+      "complete births with 2 later charged-owner contacts": 117,
+      "complete strict births": 414,
+      "fresh carrier at initially vacant endpoint": 205,
+      "fresh carrier at initially vacant endpoint with later contact": 126,
+      "later charged-owner quiet contacts": 367,
+      "later contacts whose moved branch is visible to the charged-owner meter": 304,
+      "strict seams excluded for incomplete later-appointment boundary": 12,
+      "strict seams with both endpoints visible": 426
+    },
+    "fresh_matched_observer_meters": {
+      "(0, 0)": {
+        "both_heralds": {
+          "full_exchange": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  -3
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ],
+          "native": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  -3
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ]
+        }
+      },
+      "(1, 0)": {
+        "both_heralds": {
+          "full_exchange": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  -3
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ],
+          "native": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  -3
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ]
+        }
+      },
+      "(1, 1)": {
+        "both_heralds": {
+          "full_exchange": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  -3
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ],
+          "native": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  -3
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ]
+        }
+      },
+      "(2, -3)": {
+        "both_heralds": {
+          "full_exchange": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  2,
+                  -3
+                ],
+                [
+                  1,
+                  -3
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  2,
+                  -3
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ],
+          "native": [
+            {
+              "birth_charge_thirds": -3,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  -3
+                ],
+                [
+                  2,
+                  -3
+                ]
+              ],
+              "weight": "1/2"
+            },
+            {
+              "birth_charge_thirds": 0,
+              "final_owner_and_peer": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  -3
+                ]
+              ],
+              "weight": "1/2"
+            }
+          ]
+        }
+      }
+    },
+    "named_control_opportunities": {
+      "(0, 0)": {
+        "birth_partner": 1569210447,
+        "birth_rank": 1,
+        "charged_owner": 1569210446,
+        "full_exchange_home_prediction": [
+          0,
+          0
+        ],
+        "peer": 1569210434,
+        "peer_reading": [
+          0,
+          0
+        ],
+        "quiet_home_prediction": [
+          1,
+          -3
+        ],
+        "quiet_rank": 7
+      },
+      "(1, 0)": {
+        "birth_partner": 1569210735,
+        "birth_rank": 6,
+        "charged_owner": 1569210734,
+        "full_exchange_home_prediction": [
+          1,
+          0
+        ],
+        "peer": 1569210729,
+        "peer_reading": [
+          1,
+          0
+        ],
+        "quiet_home_prediction": [
+          1,
+          -3
+        ],
+        "quiet_rank": 16
+      },
+      "(1, 1)": {
+        "birth_partner": 1569210432,
+        "birth_rank": 24,
+        "charged_owner": 1569390720,
+        "full_exchange_home_prediction": [
+          1,
+          1
+        ],
+        "peer": 1569390723,
+        "peer_reading": [
+          1,
+          1
+        ],
+        "quiet_home_prediction": [
+          1,
+          -3
+        ],
+        "quiet_rank": 25
+      },
+      "(2, -3)": {
+        "birth_partner": 1569210418,
+        "birth_rank": 9,
+        "charged_owner": 1569210373,
+        "full_exchange_home_prediction": [
+          2,
+          -3
+        ],
+        "peer": 1569210375,
+        "peer_reading": [
+          2,
+          -3
+        ],
+        "quiet_home_prediction": [
+          1,
+          -3
+        ],
+        "quiet_rank": 12
+      }
+    },
+    "native_file_sha256": {
+      "electric.i8": "af917ddc91d711831a19580d36d60439f8537f5575e9040bd96ee431cfb8e557",
+      "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317"
+    },
+    "pointer_count": 10210,
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "run_manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47"
+  }
+}

@@ -1,5 +1,7 @@
 # Can observers identify a freely released charged single without measuring pair phase?
 
+The later [strict-descent closeout](QUIET_SELECTOR.md) supplies an independently fixed rule for the sharp claim. This page preserves the earlier experiment and its original choice audit.
+
 **Yes on the current law.** A stock with measured load one and electric charge −e occupies exactly one line of the calibrated seven-label port. For this nomination, an installed single with the same two readings is another preparation of the same type. The native strict repair actually produces the tag. On each of the 37 authenticated Level 202 birth seams the charge herald has probability ½ at each end, and both outcomes enter the study. Every later native quiet service restores the sharp tag at its address. A quiet measurement that copies the charge location and leaves its result unread gives the same answer on each heralded preparation. The original composite has a distinct phase test. The physical identification used here needs neither that phase nor an electron mass assignment. [Native charge and repair columns](../../electric.py) · [Independent charge-and-load nomination](../row_02/electric_localization/README.md) · [Official particle-stability test](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L104)
 
 ## The experiment

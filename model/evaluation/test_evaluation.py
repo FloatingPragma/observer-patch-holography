@@ -403,6 +403,11 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     result = ev.evaluate('reciprocal_seam')
     directory = ev.INDEX.parent / 'reciprocal_seam'
     rendered = ev.report.scorecard([result], directory)
+    stability = ev.criterion(result, 'OW-04')
+    assert stability['status'] == 'demonstrated'
+    assert stability['full_credit']['source'].endswith('row_04/quiet-selector.json')
+    assert stability['filing']['resubmission'] == 'HOLD'
+    assert 'Interval Echo pin' in stability['filing']['official_status']
     for key in ('OW-02', 'OW-26', 'OW-27', 'OW-28'):
         case = ev.criterion(result, key)
         line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))

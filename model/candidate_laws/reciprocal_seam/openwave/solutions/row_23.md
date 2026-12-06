@@ -8,6 +8,8 @@ Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electri
 no Reciprocal Seam result for OW-23. The [exact test of the colour-endpoint premise](../premises/fractional_endpoints/README.md)
 read no coupling.
 
+Exactly three settled colour tags give 82, 55 and 12 admitted collars at 7, 12 and 19 owners on the complete Level 2 shot zero. Neither tested colour-sector weight yields a common heat parameter at any size. No centre retains the same triple at both extreme sizes. A calibrated running coupling remains open. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)
+
 ## The observation
 
 Electromagnetism: the fine-structure constant read at zero momentum transfer (electron g − 2, atom-recoil
@@ -94,8 +96,7 @@ service. Collars fixed before any colour read: scale A one contact (two owners s
 ring (seven owners), scale C nineteen owners, held out. Each collar's area is its owner count times the calibrated cell
 area, recorded first. Observers: the collar owners; a reader of total colour (singlet, octet, decuplet frequencies,
 [colour binding](../../particles/COLOUR_BINDING.md)) on fresh copies. Readings: p_R per collar. Comparisons: the
-log-gap ratio Δ₈/Δ₃ against 9/4 (tests EH-1); t and g²_ent = 2t/A at A and B; the prediction for C. Expected from the
-records of link 6: t near 0 at every collar, so no running on the native colour population. Controls that can fail: a
+log-gap ratio Δ₈/Δ₃ against 9/4 (tests EH-1); t and g²_ent = 2t/A at A and B; the prediction for C. This original singlet–fundamental comparison requires a preparation admitting both trialities. Three fundamental stocks instead admit singlet, octet and decuplet sectors. The revised test linked above checks their Casimir gaps before estimating a coupling. Controls that can fail: a
 planted Gibbs preparation of known t, for which the reader must return t and its area dependence; the electric
 enclosed-charge reading on the same collars, which must stay fixed; a changed law with a colour-weighting step at booked
 contacts, which must change t. Second arm: with the planted colour link of E22(b), read the Wilson-loop coupling at two

@@ -4,8 +4,10 @@
 "Demonstrate deuteron binding below the sum of the proton and neutron masses and measure its electric quadrupole."
 [All rows](README.md)
 
-Law: Reciprocal Seam ([specification](../../SPEC.md)). The official criteria hold no Reciprocal Seam result for OW-16.
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The local grade is Open.
 No OPH paper or Lean module mentions a deuteron.
+
+An independently oriented charged and neutral three-tag pair saves 931/144 exchange units on one joined contact. The matched all-red control saves 943/144 and the mixed contact cannot exceed both like contacts on this meter. The bound compound, separation threshold and aligned quadrupole remain open. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)
 
 ## The observation
 

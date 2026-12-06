@@ -4,8 +4,10 @@
 "Distinguish neutron and proton, obtain a heavier neutron and resolve the positive-core and negative-shell charge
 distribution." [All rows](README.md)
 
-Law: Reciprocal Seam ([specification](../../SPEC.md)). The official criteria hold no Reciprocal Seam result for OW-14.
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The current local grade is Partial for the signed charge profile on a tagged neutral candidate.
 The row waits for [row 13](row_13.md) (identified constituents).
+
+Two owners measure the same signed charge profile on the previously specified neutral three-tag colour singlet, before and after 58 booked transfers. Both the load and contact-energy centre prescriptions give a positive mean inner charge at all geometric aperture sensitivities and a signed second moment of −1/3 e in squared port ranges. The load rule averages its two equally minimizing centres. Independent physical neutron identification, a proper range scale and the neutron–proton rest-energy ordering are open. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)
 
 ## The observation
 
@@ -74,5 +76,4 @@ The row asks for a heavier neutron and a positive-core, negative-shell neutron c
 requirement reads: observers read a positive equal-inventory decay release and signed charges on nested cuts about a
 centre fixed by the composite's own records. Proved: closed work differences are blind to a common energy per unit of
 load, so the ordering is offset-free when the inventories agree; Gauss on nested cuts, given a balanced opening record.
-Not yet shown on Reciprocal Seam: identified nucleons, a rest-energy reference for unequal inventories, the balanced
-opening record, and a ruler for the shell radii.
+The balanced finite opening, port ranges and signed profile have now been measured on the tagged preparation. Identified physical nucleons, a rest-energy reference and the physical length calibration remain open.
