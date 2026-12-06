@@ -53,11 +53,12 @@ We connect this exact construction to conditional primordial source models.
 A specified collar release fixes a screen amplitude; a specified generator
 density fixes the tilt; physical dilation or complete radial cross-covariances
 can determine a three-dimensional spectrum. The source, stress, clock, radial observation and photon-transfer maps must
-therefore be supplied on the same physical process. On the reciprocal seam
-law, in a simulated level-202 region of 13.5 million observers, the
-registered detector draws reproduce every recorded weak-charge sign,
-including a patch-variance deficit, so a recorded patch covariance counts
-as a screen source only with a source-sensitive instrument. A reading from
+therefore be supplied on the same physical process. One calibrated
+temperature or polarization bandpower is fixed by the observers' covariance
+readouts exactly when its detector response lies in the span of their
+response rows, with an explicit error budget; on the reciprocal seam law a
+level-4 observer's journal joined to sharp charge records satisfies the
+exact load--charge identity that such a source readout needs. A reading from
 the opposite base face of a level-\(L\) screen reaches an observer's
 journal no earlier than version \(3\cdot2^L\), and the region records no
 radiation bath or recombination that a microwave sky could be compared
@@ -109,11 +110,18 @@ of histories, interventions and clock readouts, and the conservative
 Fibonacci-record family realizes a flat \(1+3\) causal-order, count-volume
 and count-clock limit for a specified population and read law, with
 ordering fraction of interior timelike intervals tending to
-\(1/10\)~\cite{ophEinstein}. Cosmology requires a common physical realization of
-those events and clocks with expanding geometry, conserved stress, a
-primordial source, a radial lift and photon transfer; smooth Einstein
-promotion requires same-family tensor-curvature convergence or the continuum
-small-ball/null-balance identification.
+\(1/10\)~\cite{ophEinstein}. The journals of the reciprocal seam law form
+an authenticated finite record log, so the causal precursor theorem places
+their order in a \(1+3\)-dimensional Lorentzian carrier~\cite{ophsynthesis};
+read as samples of volume, the longer intervals of observer 0's journal
+have comparable fractions \(0.2389\) and \(0.2202\), near the uniform
+\(2+1\) value \(8/35\)~\cite{ophatlas}. The Einstein tower of the synthesis
+paper turns entropy stationarity at fixed proper volume, measured by ten
+observers in relative motion, into \(G_{ab}+\Lambda g_{ab}=8\pi G_NT_{ab}\)
+with \(G_N=1/(4\eta_*)\), and on the declared clock-pair material the tower
+closes~\cite{ophsynthesis}. Cosmology runs on one physical realization of
+those events and clocks that carries the expanding geometry, the conserved
+stress, the primordial source, the radial lift and the photon transfer.
 
 The following finite construction realizes a supplied spatially flat
 expansion profile by weighting the same comoving read order. Its conformal
@@ -212,15 +220,23 @@ its spatial and temporal calibration.
 
 \subsection{Recorded screen covariances on the reciprocal seam law}
 
-The reciprocal seam law gives observers a recorded field across the
-screen: the weak component that third receivers read at booked
-encounters. The two weak $Z$ orders at an idle strict birth carry equal
-weight, and the electric seam supplies a matching signed record. To
-estimate correlations across patches, use distinct bookings, the certified
-core and a comparison with shuffled outcomes on the same enrolled addresses.
-A common charge marginal alone gives no spatial covariance. A recorded
-patch covariance counts as a screen source only with a source-sensitive
-instrument, a proper-volume calibration and a release clock.
+The reciprocal seam law gives observers recorded fields across the
+screen: the initial loads that journals carry, the weak component that
+third receivers read at booked encounters, and the signed electric seams.
+A common marginal alone gives no spatial covariance; correlations across
+patches come from distinct readings compared with shuffled outcomes on the
+same enrolled addresses. In six equal-angle chart sectors of observer 0's
+journal on the radius-7,904 slice, holding \(66{,}690{,}321\) origins, the
+root-mean-square variation of the mean initial load is \(0.0000925406\),
+against \(0.000146351\) for shuffled labels at fixed
+exposure~\cite{ophatlas}. A source readout also needs independent
+coefficients for load, charge and seam. On the complete 320-observer
+sphere a donor and a vacant neighbour corroborate one strict repair,
+\((2,0)\to(1,1)\); the donor's changes of load, charge and seam reading
+are \((-1,0,0)\) when the charge stays, \((-1,+3,+3)\) when it moves and
+\((-1,+3,8/3)\) after one declared face step, in units of \(e/3\), while a
+meter on the whole pair reads \((0,0)\): conserving total load and charge
+makes a pair meter blind to their additive coefficients.
 
 The same records fix the material relaxation from which a screen source
 would start. On the complete level-13 sphere \(383{,}479{,}781\) observers
@@ -231,6 +247,60 @@ most three primary comparisons, and every chain of primary material
 comparisons has at most two writer-to-reader links. Material correlations
 on this law therefore stay with neighbouring seams, and screen-wide common
 records of initial readings form through the journals.
+
+\subsection{Which bandpower the observers' records fix}
+\label{subsec:finite-bandpower}
+A detector comparison needs one band, not the whole radial spectrum. On a
+declared finite model of independent source bins with powers \(p_i>0\),
+let the observers' covariance readouts be \(y=Ap\) and one calibrated
+band be \(b\cdot p\); each TT, TE or EE band has its own row \(b\).
+
+\begin{theorem}[Finite bandpower certificate]
+\label{thm:finite-bandpower}
+Over all strictly positive bin powers with no fixed normalization, the
+readouts determine \(b\cdot p\) exactly when \(b=A^{\mathsf T}c\) for some
+coefficient vector \(c\), and the prediction is then \(c\cdot y\). If a
+readout-invisible direction \(v\) changes the band, the positive spectra
+\(1+\max(v,0)\) and \(1+\max(-v,0)\) give the same readouts and different
+bands. For readouts with coordinate errors at most \(\varepsilon_j\), a
+residual \(r=b-A^{\mathsf T}c\) with \(\max_i|r_i|\le\delta\) and certified
+total power \(\sum_ip_i\le M\), the prediction error is at most
+\(\sum_j|c_j|\varepsilon_j+\delta M\).
+\end{theorem}
+The Lean module \texttt{Screen.FiniteCmbBandpower} proves the three
+statements (\nolinkurl{positive_spectra_hide_direction},
+\nolinkurl{determines_iff_row_certificate},
+\nolinkurl{target_error_budget}) with the standard axioms~\cite{ophlean}.
+With correlated bins or species the same row-span test acts on the full
+symmetric source covariance whenever the positive cone of admitted
+covariances contains a relatively open set. Exact three-bin controls with
+strictly positive sources show its reach: the same two measured rows fix
+\(\mathrm{TT}=\mathrm{TE}=5\) and leave \(\mathrm{EE}=9\) or \(7\), or fix
+\(\mathrm{TT}=\mathrm{EE}=5\) and leave \(\mathrm{TE}=3\) or \(-1\), so
+agreement of both auto-powers is no polarization cross-check.
+
+On the reciprocal seam law the source side of the certificate is a joint
+observer record. Receiver 0 of the complete level-4 sphere names the
+origins it has heard and their first loads \(n_i\); at the same addresses
+the matched electric cohort reads the sharp charges \(q_{0i}\) and
+\(q_{1i}\) before and after primary repair and the signed flux \(F_{ij}\)
+at both ends of every completed seam. With weights \(w_i=n_i-1\), the
+reciprocal signs give the exact identity
+\[
+ \sum_iw_i(q_{1i}-q_{0i})=\sum_{i\to j}(w_i-w_j)F_{ij}
+\]
+over the \(6{,}789\) completed seams. Through journal version 47 the
+\(2{,}342\) named origins read \(-3\) in net charge and \(+363\) in the
+load-weighted sum, in units of \(e/3\); through the last productive version
+95 the \(5{,}113\) origins read \(0\) and \(+696\). The empirical covariance
+\(696/5113\) is accounted for exactly by the counted repairs, \(+6\) for each
+of the 116 complete nonzero transfers~\cite{ophatlas}. The journal version
+selects the addresses; it dates no charge change. The remaining link is the
+experiment that calibrates one detector band on this source: two
+perturbations of the journal-addressed loads and paired charges with a
+null and a charge-balanced rearranged control, read by named observers
+with independently calibrated stress and clock readings, followed by a
+row-span certificate for that band.
 
 \subsection{Exact Fourier control for the golden source population}
 The deterministic Cartesian population
@@ -350,17 +420,18 @@ An observer's journal records the first arrival of each initial reading
 together with its supplier. At version \(r\) it holds exactly the readings
 that originate within \(r\) enrolled gateways, so the arrival version of a
 reading counts its enrolled gateway distance~\cite{ophatlas}. Each origin
-appears once, and the journal of the central observer of the simulated
-level-202 region contains no repeated emission by any source, so it carries
-no crest-interval redshift. Constant, doubling and halving scale factors
-all fit every recorded first arrival when the initial distances of the
-sources are free. An added beacon clock supplies repeated identified
-emissions: seven turns of one beacon reach the central observer, and their
-period ratio \(0.99997528\), with simultaneous 99\% bounds
+appears once, and observer 0's journal on the radius-7,904 slice contains
+no repeated emission by any source, so it carries no crest-interval
+redshift; its growth as the square of the version recurs on a static
+network. Constant, doubling and halving scale factors all fit every
+recorded first arrival when the initial distances of the sources are free.
+An added hand instrument on the journal of the radius-3,000 core, whose
+hands count booked exposure, supplies repeated identified emissions: seven turns of one beacon reach observer 0, and
+their period ratio \(0.99997528\), with simultaneous 99\% bounds
 \([0.99910304,1.00084828]\), contains one, so flat and de Sitter
-geometries fit the same records~\cite{ophvacuum}. A distance--redshift
-diagram on this law requires a resolved beacon redshift on calibrated
-clocks and an independent range.
+geometries fit the same records~\cite{ophvacuum}. The remaining link for a
+distance--redshift diagram on this law is the experiment that resolves a
+beacon redshift on calibrated clocks against an independent range.
 
 \paragraph{A timing bound from the level alone.}
 Let each base vertex carry its edge distance to the nearest vertex of a
@@ -377,8 +448,8 @@ gateway, so a reading from the opposite base face reaches a journal no
 earlier than version \(3\cdot2^L\). Observer 0 on the complete level-13 sphere
 sealed at version \(49{,}152\), above \(3\cdot2^{13}=24{,}576\)~\cite{ophatlas}.
 At level 202 the bound is \(3\cdot2^{202}\simeq1.93\times10^{61}\) versions;
-the certified journal of the simulated central observer ends at version
-\(3{,}000\).
+observer 0's journal on the radius-7,904 slice is certified through version
+\(7{,}904\).
 
 The assignment $c=299\,792\,458\,{\rm m\,s^{-1}}$ preserves every
 echo under $(\tau,c\tau)\mapsto(b\tau,bc\tau)$ for $b>0$. An independent
@@ -453,13 +524,15 @@ cosmological comparison nor a falsification verdict.
 On the declared density branch, observers on the level-202 screen would
 record a Gaussian primordial sky with tilt \(0.96602\), zero running and no
 source isocurvature, in the lower \(0.612\) percent tail of the joint
-microwave and BAO posterior. Their own records fix less: the recorded weak
-patch covariances of the simulated region are local detector draws, and a
-journal reaches the far side of the screen only after \(3\cdot2^{202}\)
-versions. The count identities and finite Fourier response hold for the
-supplied population; screen covariance, amplitude and tilt depend on the
-specified precision and source law, and a physical sky needs the common
-state, metric, stress, radial and transfer identification.
+microwave and BAO posterior. Their own records supply the source side of
+that comparison: journals that carry every initial reading of an enrolled
+component, a load--charge identity exact on every completed seam, and a
+finite certificate that turns same-source covariance readouts into one
+calibrated band. A journal reaches the far side of the screen only after
+\(3\cdot2^{202}\) versions. The count identities and the finite Fourier
+response hold for the supplied population, and the physical sky follows
+once the common state, metric, stress, radial and transfer maps are
+identified on one process.
 
 \begin{thebibliography}{99}
 \setlength{\itemsep}{2pt}
@@ -482,10 +555,14 @@ Journals and What Observers Measure}.
 \bibitem{ophatlas}
 FloatingPragma (2026). \emph{The reciprocal seam law: observer records and
 replays}. Records \url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html},
-data register \url{https://floatingpragma.ai/experiments/lss202-data.html},
-the electric seam simulator and settled-record reader \url{https://ldc.floatingpragma.ai/} and
+data register \url{https://floatingpragma.ai/experiments/lss202-data.html} and
 model folder
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
+
+\bibitem{ophcollider}
+FloatingPragma (2026). \emph{The Large Defect Collider}, the simulator of the
+executable model. \url{https://github.com/muellerberndt/large-defect-collider}
+and \url{https://ldc.floatingpragma.ai/}.
 
 \bibitem{ophvacuum}
 B.~M\"uller, \emph{Observer Patch Holography Cosmological Vacuum and Structure Formation}.
@@ -496,8 +573,9 @@ B.~M\"uller et al., \emph{Observers Are All You Need}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/paper/observers_are_all_you_need.pdf}.
 
 \bibitem{ophpublicdata}
-FloatingPragma (2026). OPH predictions and public-data comparisons.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/docs/research/PUBLIC_DATA_PREDICTION_AUDIT.md}.
+FloatingPragma (2026). Cosmology postdiction ledger: conditional values
+against public measurements, with an independent verifier.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/postdiction_ledger}.
 
 \bibitem{act2025}
 T.~Louis et al. (2025). The Atacama Cosmology Telescope: DR6 power spectra,

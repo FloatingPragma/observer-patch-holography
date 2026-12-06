@@ -59,6 +59,9 @@ of the level-202 sphere containing 13.5 million observers, the central
 observer's first arrivals fit constant, doubling and halving scale factors
 alike, and an added beacon clock reads a period ratio whose interval
 contains one, so flat and de Sitter geometries fit the same records.
+A screen of fixed area gives \(w=-1\) exactly; the quadratic growth of the
+central journal in a slice of 93.7 million observers recurs on a static
+network, so it is reach and no expansion.
 Finite theorems state which clock and area readings would measure the
 horizon. For structure on this vacuum, a finite quotient, reference measure
 and action determine an observer ensemble, a reversible two-rail apparatus
@@ -70,91 +73,111 @@ scale-invariant primordial curvature spectrum.
 
 \input{../paper/tex_fragments/THEORY_CONTRAST_MEMORY_HYPOTHESIS.tex}
 
-\section{The vacuum of the level-202 screen}
+\section{The cosmological constant and expansion on the level-202 screen}
 \label{sec:screen-vacuum}
-Observers fix a vacuum by comparing records. They disable the excitation
-source, repeat a calibrated probe at specified clock intervals, and compare
-outcomes and correlations. A stationary field vacuum also needs evidence
+Astronomers infer a cosmological constant from three kinds of records:
+distant type Ia supernovae are fainter than a decelerating expansion
+allows, galaxy pair counts carry an acoustic ruler at each redshift, and
+the microwave sky fixes the angular scale of the acoustic peaks. A flat
+\(\Lambda\)CDM fit to these records needs a constant vacuum term. In OPH
+they are readings of named observers on their own clocks. Two freely
+falling observers compare the separation \(D\) they agree on at successive
+readings of their calibrated clocks; on the vacuum branch they read
+\(\ddot D/D=c^2\Lambda/3\). A central observer who describes the same
+history as a static patch ranges a stationary shell of beacons of area
+\(A_s\) and reads their lapse \(q=T_{\rm emit}/T_{\rm rec}\) from successive
+crests of one identified signal. No container stretches between these
+observers; what accelerates is the separation they agree on. For a
+specified set of observers the emergent universe is the causal history
+they agree on, and any shared time or geometry is reconstructed from
+their compared records. A stationary field vacuum also needs evidence
 that the reference occupies the lowest accessible energy for the chosen
 clock evolution; Section~\ref{sec:vacuum-claim-boundary} gives a finite
-example. For the cosmological vacuum the question is which records of an
-observer on the screen fix the vacuum curvature, the expansion and the
-horizon. A theorem turns the fixed size of the screen into predicted
-values once the screen is one de Sitter horizon. Measurements on complete
-spheres and in the simulated level-202 region then test which of the
-observer's own records read those values, and the values meet the
-astronomical data.
+example. This section derives the readings from the fixed size of the
+screen, compares them with the sky, reports what observers of the
+reciprocal seam law record, and ends with the remaining link of the chain
+on the model.
 
-\subsection{The screen and its predictions}
-Let the whole screen have \(C_{202}=20\cdot4^{202}\) cells of calibrated
-area \(P_\star\ell_P^2\). If its area \(A_{202}=C_{202}P_\star\ell_P^2\) is
-the area of one round de Sitter horizon, and \(H_\Lambda^2=c^2\Lambda/3\)
-on the expanding vacuum branch, then
-\[
- \Lambda\ell_P^2=\frac{12\pi}{C_{202}P_\star},\qquad
- (H_\Lambda\ell_P)^2=\frac{4\pi c^2}{C_{202}P_\star}.
-\]
-The Lean theorem
-\nolinkurl{ObservedSphere.level202_amplitudes_from_horizon_area} proves
-this step with the screen--horizon equality as an explicit hypothesis, and
-\nolinkurl{interval_identifies_level} proves that a vacuum-rate band lying
-strictly between the rates of levels 201 and 203 admits level 202
-alone~\cite{ophlean}. A screen of fixed size keeps its area, so the vacuum
-term has \(w=-1\). The cell-area calibration and the horizon
-identification are the premises of every value below; a smooth Einstein
-reading of them also needs the common-stress and small-ball premises of
-the spacetime paper~\cite{ophEinstein}.
+\subsection{From the fixed screen to \(\Lambda\) and the expansion}
+The chain runs through finite theorems of the synthesis and spacetime
+papers~\cite{ophsynthesis,ophEinstein}: the fixed screen and its area, the
+Einstein tower that makes a vacuum term act on observers' clocks and
+ranges, the horizon theorems that read that term from shells and causal
+diamonds, the fixed-screen law \(w=-1\) and the sign of the de Sitter time
+advance.
 
 \input{../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex}
 
-\paragraph{Planck comparison and the cell tick.}
-The predicted \(\Lambda\) lies \(1.68\) percent below Planck's central
-value \(1.0891\times10^{-52}\ {\rm m^{-2}}\). In the cell-energy convention,
-with one link of length \(\sqrt{P_\star}\,\ell_P\) per tick of
-\(\sqrt{P_\star}\,t_P\), the vacuum rate per tick is
-\(H_\Lambda\tau_{\rm tick}=\sqrt{\pi/5}\,2^{-202}\approx1.2332\times10^{-61}\),
-independent of \(P_\star\) and \(\ell_P\).
+\paragraph{Gravity from entropy stationarity.}
+Observers who survey a ball of fixed proper volume draw the entropy of its
+records and its boundary area from one budget of screen records. If the
+entropy \(S\) of their specified joint outcomes and the independently
+surveyed boundary area \(A\) obey \(S+\eta A\le C(V)\), with equality on the
+reference preparation, every admitted two-sided variation at fixed volume
+has \(\delta S+\eta\,\delta A=0\) (Lean
+\nolinkurl{StationarityReadout.saturated_ceiling_on_fixed_volume_path}).
+Ten observers in relative motion, each comparing the entropy response, the
+area deficit and the independently weighed stress of the same matter on
+balls of radius \(\ell\), then bound every component of
+\(G+\Lambda g-(2\pi/\eta)T\) by \(17/(8\eta C_\ell)\) times the sum of their
+reading errors, with \(C_\ell=4\pi\ell^4/15\) (Lean
+\nolinkurl{QuantitativeSmallBall.small_ball_tensor_bound}). Controlled
+refinement gives
+\[
+ G_{ab}+\Lambda g_{ab}=8\pi G_NT_{ab},\qquad G_N=\frac1{4\eta_*},
+\]
+in which \(\Lambda\) is the vacuum reference that the observers share; the
+contracted Bianchi identity and the conservation of stress make it
+constant on each connected component (Lean \nolinkurl{lambda_constant}),
+and one vacuum measurement fixes its value~\cite{ophsynthesis,ophEinstein}.
+On the declared clock-pair material the whole tower closes and returns
+\(G_N=1/4\) in its units as \(0.2500000000\) and \(0.2499999999\). The
+causal precursor theorem places the order of every authenticated finite
+record log, the journals of the reciprocal seam law among them, in a
+\(1+3\)-dimensional Lorentzian carrier, and on the golden source population
+record counts converge to four-volume, so that the fourth root of a count
+ratio reads a ratio of proper times~\cite{ophsynthesis}. The fixed screen
+supplies the vacuum measurement: with its area as the area of the
+observers' de Sitter horizon, \(\Lambda=12\pi/A_{202}\) (Lean
+\nolinkurl{ObservedSphere.level202_amplitudes_from_horizon_area}). Bounding
+the horizon entropy by the quarter area of the calibrated screen gives only
+\(\Lambda\ell_P^2\geq12\pi/(C_{202}P_\star)\), with equality exactly at
+saturation, so the value comes from the area itself.
 
-\subsection{What the central observer records about expansion}
-On the reciprocal seam law a receiver's journal records the first arrival
-of every initial reading that can reach it, together with its supplier.
-The Lean theorems \nolinkurl{ObserverReceiptShells.holds_iff_graph_ball}
-and \nolinkurl{new_receipt_iff_graph_shell} state that an origin is held
-at version \(k\) exactly when it lies within \(k\) enrolled gateways, and
-arrives new at version \(k\) exactly at that distance~\cite{ophlean}. On
-the complete 320-observer sphere, changing one origin's initial reading
-changed the journals of all \(100{,}498\) source--receiver pairs in its
-enrolled component and of none of the other \(1{,}902\). Observer 0 on the
-complete level-13 sphere received \(1{,}338{,}637{,}097\) remote origins
-and sealed at version \(49{,}152\). The central observer of the simulated
-level-202 region, a ball of
-\(13{,}504{,}501=1+3\cdot3000\cdot3001/2\) reporting observers, holds
-\(13{,}113{,}716\) origins through version \(3{,}000\); \(8{,}754\) of them
-arrive at that version, and version \(3{,}001\) is the first that could
-depend on observers outside the simulated region~\cite{ophatlas}.
+\paragraph{The vacuum term on the observers' clocks.}
+For freely falling comoving observers on the four-dimensional vacuum FLRW
+branch of this equation, with the screen as their horizon,
+\[
+  \frac{\ddot a}{a}=\frac{c^2\Lambda}{3}
+                    =\frac{4\pi c^2}{A_{\rm H}}>0 .
+\]
+Dots refer to the observers' proper time, and initial expansion selects
+the growing solution. On the spatially flat expanding branch
+\(H=c\sqrt{\Lambda/3}\) is constant; a comoving volume grows as
+\(e^{3H\tau}\) while the horizon radius \(c/H\) and its entropy stay
+constant, since the two observables refer to different regions. With
+separately measured stress, \(3\ddot a/a=\Lambda-4\pi G(\rho+3p)\) in units
+\(c=1\), so the sign of the acceleration also depends on the matter and
+pressure records. On the flat dust-plus-vacuum branch
+\(H_0=H_\Lambda/\sqrt{1-\Omega_m}\) (Lean \nolinkurl{present_clock_rate}),
+which gives the last rows of Table~\ref{tab:level202-constants}. A volume
+inference needs a comoving population with \(V\propto a^3\), for which
+\(\ddot V/V=3\ddot a/a+6H^2\); on the Einstein branch the residual
+\(4\Lambda=R+8\pi GT\) is constant across held regions with the same
+stress convention.
 
-These records give the exact accessible past of the observer. They leave
-the expansion history free. Each origin appears once. Granting one equal
-time unit per journal version, a constant, a doubling and a halving scale
-factor reproduce every recorded first arrival when the initial distances
-of the sources are free, across \(49{,}152\) versions on level 13 and
-\(3{,}001\) on level 202; static horizons of radius \(60{,}000\) and
-\(120{,}000\) units of light travel per version reproduce all \(13{,}113{,}716\) arrival versions as
-well. For any static horizon radius \(R\), a stationary emitter at areal
-radius \(r=R\tanh(ct/R)\) returns its first signal at time \(t\), since the
-radial null travel time on the static branch is
-\((R/c)\,\mathrm{artanh}(r/R)\). Every first arrival therefore has a
-placement on every branch. With a calibrated count of proper four-volume
-and an independent comoving clock, observers on supplied layered
-populations do separate decelerating, coasting and accelerating expansion,
-in all 24 interior estimates at two
-cadences.\footnote{\nolinkurl{model/experiments/observer_expansion_reconstruction/results.json}.}
-On this law the same separation needs repeated emissions from identified
-sources, read on the receiver's running clock.
+\paragraph{A fixed screen gives \(w=-1\).}
+The screen keeps its cell count, its cell area and its horizon
+identification along every observer's history, so \(\Lambda_{202}\) is
+constant and the vacuum term has \(w=-1\) exactly, \((w_0,w_a)=(-1,0)\) at
+every epoch. The \(w\) of a fluid description is the effective quantity of
+the continuity equation; consensus about identical fixed-volume records
+cannot select an unobserved strain derivative, since
+\(H_\alpha(V)=Q(V/V_0)^{-\alpha}\) gives \(p/\rho=\alpha\)~\cite{ophobservers}.
 
-\subsection{The beacon clock}
-The static de Sitter patch supplies the clock half of a horizon
-measurement. Normalize time by the central observer's proper clock. A
+\paragraph{The horizon read from one shell or two waists.}
+The static description of the same horizon has a readback from one clock
+and one area. Normalize time by the central observer's proper clock. A
 stationary beacon at areal radius \(r\) with proper period
 \(T_{\rm emit}\) delivers successive crests with period \(T_{\rm rec}\) on
 the central clock, and
@@ -168,274 +191,325 @@ is \(A_{\rm H}=A_s/(1-q^2)\); separate bounds on \(A_s\) and \(q\) enclose
 static horizon with a suitable lapse (Lean
 \nolinkurl{horizon_area_from_shell}, \nolinkurl{horizon_area_enclosure},
 \nolinkurl{fixed_screen_allows_larger_horizon}). The whole-screen
-identification predicts \(A_{\rm H}=A_{202}\), that is
-\(A_s/A_{202}+q^2=1\).
-
-An added beacon clock performs this comparison in the simulated level-202
-region. Its hands are cell clocks calibrated across levels: on level 10 the
-hand advanced \(0.11516563\) turns per booked \(\pi/6\) pulse, and this
-calibration, without refitting, predicted all 32 held-out clock counts of
-the level-202 region; a rate \(0.1\%\) slower failed 13 of them and one
-\(0.1\%\) faster failed nine, so the 202-to-10 rate ratio lies in
-\([0.99975254,1.00018563]\). A source hand passing a full turn labels its
-mark with the source address and turn number, and a receiver copies the
-mark only in a comparison that consumes that source's snapshot. One beacon
-delivered seven identified turns, written at its appointments 9, 18, 27,
-35, 44, 53 and 61, to the central observer at its appointments 10, 19, 28,
-36, 45, 54 and 62. Between the first and last marks the beacon hand
-advanced \(37.62578\) radians and the receiving hand \(37.62671\), a ratio
-\(q=0.99997528\) with simultaneous 99\% bounds
-\([0.99910304,1.00084828]\). Beacons on the two other gateways gave
-\(1.000062\) and \(1.000059\) with intervals of the same width, and 21 of
-21 identified challenges returned after two comparisons. Doubling only the
-receiving hand's exposure gave \(0.49998054\), so the detector resolves a
-change of hand rate~\cite{ophatlas}.
-
-The interval contains \(q=1\). For marks read one appointment after they
-are written, the phase ratio of these hands equals the ratio of their
-exposures per appointment, exactly one at equal duty on all 63 mark pairs
-of the three links; a resolved static shift needs a record whose
-proper-time dependence is independently established. Read as a proper
-redshift on the static branch, the interval gives only
-\(A_{\rm H}/A_s\gtrsim557.69\), with no upper bound. A flat geometry and
-two static de Sitter geometries with the same local snapshot rule
-reproduce the same 344 sharp readings and the same 84 direct and 46
-transverse relay returns through version 16, and the beacon interval
-covers both the flat lapse 1 and the de Sitter lapse \(0.9995116\) of the
-examples. Flat and de Sitter geometries fit the same records.
-
-\subsection{Horizon surveys}
-The same horizon has a readback from one clock and two proper areas. A
-causal diamond bounded by events on the central worldline at proper
-separation \(T\) has a maximal round waist of area
-\(A_D(T)=A_{\rm H}\tanh^2(cT/(2R))\), \(A_{\rm H}=4\pi R^2\).%
+identification predicts \(A_s/A_{202}+q^2=1\). If the beacon's prompt
+round trip lasts \(T\) on the central clock, then
+\(q=\operatorname{sech}(H_\Lambda T/2)\), so one clock comparison and one
+lapse measure the rate. A causal diamond bounded by events on the central
+worldline at proper separation \(T\) has a maximal round waist of area
+\(A_D(T)=A_{\rm H}\tanh^2(cT/(2R))\).%
 \footnote{T.~Jacobson and M.~R.~Visser, \emph{Gravitational Thermodynamics of
 Causal Diamonds in (A)dS}, \href{https://arxiv.org/abs/1812.01596}
 {arXiv:1812.01596}, sections 2 and 5.1.}
-With \(A_1=A_D(T)>0\) and \(A_2=A_D(2T)\), the hyperbolic double-angle
-identity gives \(A_2(1+A_1/A_{\rm H})^2=4A_1\), hence
+Two waists \(A_1=A_D(T)>0\) and \(A_2=A_D(2T)\) obey
+\(A_2(1+A_1/A_{\rm H})^2=4A_1\), hence
 \(A_{\rm H}=A_1/(2\sqrt{A_1/A_2}-1)\) (Lean
 \nolinkurl{deSitter_diamond_double_duration},
-\nolinkurl{horizon_area_from_diamond_pair}). A flat diamond has
-\(A_2=4A_1\). With \(T\) calibrated in seconds a common unknown gain on
-both areas cancels, and \(b=A_2/A_1\) gives
-\(R=cT/[2\,\mathrm{artanh}(\sqrt{2/\sqrt b-1})]\) in metres. The
-whole-screen identification predicts \(A_2=4A_1/(1+A_1/A_{202})^2\), a
-fractional departure from the flat ratio of at most \(2A_1/A_{\rm H}\). On a
-known static de Sitter control of radius \(2.5\), the first radial and
-transverse clock readings recover the supplied radius.
+\nolinkurl{horizon_area_from_diamond_pair}), against \(A_2=4A_1\) for a
+flat diamond. With \(T\) calibrated in seconds a common unknown gain on
+both areas cancels, and the whole-screen identification predicts
+\(A_2=4A_1/(1+A_1/A_{202})^2\). On a known static de Sitter control of
+radius \(2.5\), the first radial and transverse clock readings recover the
+supplied radius.
 
-Observers in the simulated level-202 region surveyed their shells with
-the readers that the law and its added instruments provide~\cite{ophatlas}.
-Counting origins as area, with one equal area per origin and equal time
-per version, the centre holds \(1{,}523{,}685\) origins through version
-\(1{,}024\) and \(6{,}107{,}011\) through \(2{,}048\); the doubled count
-exceeds fourfold growth at all seven tested doublings (six of seven on
-level 13), whereas any finite horizon requires \(A_2<4A_1\). Counting the
-reflectors that return a tagged echo at 2, 4, 8 and 16 pulses gives 3, 5,
-5 and 22; the recorded clock uncertainty bounds the last area ratio by
-\(4.14161\), below the observed \(22/5\). On an added transponder, a closed
-transverse trip returned after 6 pulses one way and 8 the other, beyond
-the \(0.243\)-pulse timestamp error, so the echo is no reciprocal distance
-ruler. Among \(2{,}438{,}364\) level-202 bookings and \(189{,}952\)
-level-13 bookings no three observers share three booked clock sides. In a
-survey of 344 observers all 424 mutually enrolled links join different
-receipt depths, so annuli one layer wide have zero cycle rank, and the
-port angle of \(116.57^\circ\) bounds a straight chord by \(3.343\) seams
-while a guided route between two reflectors measured \(4.06\) seams (99\%
-interval \(3.77\) to \(4.33\)). Radial ranging along an added guide fixes
-radius and volume and leaves area free: three smooth round geometries
-reproduce every radial reading and stationary clock rate with boundary
-areas \(93.75\%\), \(100\%\) and \(106.25\%\) of flat. In the level-202
-region three such metrics with equal enclosed volume leave all native
-counts, clocks and journals identical, while an added loop survey separates
-them in 432 of 432 comparisons.
-
-The horizon identification therefore rests on the calibrated cell area and
-the de Sitter branch. A resolved redshift of a stationary beacon on
-calibrated source and receiver clocks, together with an independently
-ranged arc of the same round shell, would measure it on the model; so
-would two waist areas at durations \(T\) and \(2T\) on one clock.
-
-\subsection{Acceleration and the cell clock}
-For freely falling comoving observers on a four-dimensional vacuum FLRW
-Einstein branch with the horizon identification,
-\[
-  \frac{\ddot a}{a}=\frac{c^2\Lambda}{3}
-                    =\frac{4\pi c^2}{A_{\rm H}}>0 .
-\]
-Dots refer to the observers' proper time, and initial expansion selects
-the growing solution. On the spatially flat expanding de Sitter branch
-\(H=c\sqrt{\Lambda/3}\) is constant; a comoving volume grows as
-\(e^{3H\tau}\) while the horizon radius \(c/H\) and its entropy stay
-constant, and the two observables refer to different regions. With
-separately measured stress, \(3\ddot a/a=\Lambda-4\pi G(\rho+3p)\) in units
-\(c=1\), so the sign also depends on the matter and pressure records. A
-volume inference needs a comoving population with \(V\propto a^3\), for
-which \(\ddot V/V=3\ddot a/a+6H^2\); on the Einstein branch the residual
-\(4\Lambda=R+8\pi GT\) must be constant across held regions with the same
-stress convention.
-
-The proper times in these equations are read on clock hands. Journal
-versions carry no phase sample: the \(6{,}143\) journal entries of
-observer 0 on level 10 hold no hand reading, and reassigning increasing durations to
-them leaves every click and journal field unchanged. One shared event
-fixes neither the rate nor the origin of a clock map (Lean
-\nolinkurl{Time.ClockComparison}), and no finite record forces the length of
-the declared tick (\nolinkurl{PhysicalCalibrationImport.tick_declaration_not_forced})~\cite{ophlean}.
-If one booked pulse lasts one Planck time, the cell hand runs at
-\(2.1362\times10^{42}\) Hz. The conversion to seconds needs one independent
-physical frequency recorded beside the hand; every ratio above, including
-the beacon ratio, is unchanged by a common seconds-per-pulse factor.
+\paragraph{The sign of the de Sitter time advance.}
+The fixed screen also fixes the sign of the horizon's response to an
+observer. A finite screen whose total budget is fixed holds at most a
+fixed generalized entropy, and an observer who takes a fraction \(f\) of
+that budget uniformly from every sector lowers the entropy maximum of the
+horizon by exactly \(\log(1-f)<0\): the undisturbed horizon is a one-sided
+boundary maximum along the transfer~\cite{ophdesitter}. When the budget is
+the horizon entropy \(A_{\rm H}/(4\ell_P^2)\) and the transferred share is
+the observer's mass \(m\), the drop is
+\(2\pi mc^2/(\hbar H_\Lambda)\simeq2.99\times10^{69}\) nats per kilogram at
+the level-202 vacuum rate, the fraction \(r_s/R\) of the horizon entropy,
+and its sign is that of a negative de Sitter shock, the time advance of
+the static-patch calculation of Chen, Stanford, Tang and Yang.%
+\footnote{Y.~Chen, D.~Stanford, H.~Tang and Z.~Yang, \emph{Negative shocks
+versus static patch holography},
+\href{https://arxiv.org/abs/2607.14042}{arXiv:2607.14042}.}
 
 \subsection{Comparison with astronomical records}
-\paragraph{Distances at fixed level 202.}
-For a flat late dust-plus-vacuum background,
-$(Hr_d/c)^2=A(1+z)^3+B$, where $B=\Lambda_{202}r_d^2/3$.
-At the CODATA length scale and the Planck drag ruler
-$147.09\pm0.26$ Mpc, fitting the total matter coefficient to the thirteen
-DESI DR2 distances and their covariance gives $\chi^2=21.466$ on
-nominally twelve degrees of freedom. At the adjacent levels the
-corresponding values are $6636.50$ and $867.96$. Independently
-transforming the released BAO+CMB flat-$\Lambda$CDM posterior rows
-gives $10^{122}\Lambda\ell_P^2=2.96770\pm0.03978$, placing the
-predicted amplitude $2.7973$ in the same units $4.28$ posterior standard
-deviations below the mean. These comparisons retain the horizon,
-drag-ruler and background assumptions.%
-\footnote{\href{https://arxiv.org/abs/2503.14738}{DESI DR2 distance likelihood};
-\href{https://arxiv.org/abs/1807.06209}{Planck drag calibration}.
-The level values are computed by \nolinkurl{model/cosmology.py}.}
-
-The physical vacuum amplitude is rigid at fixed level,
-$\Omega_\Lambda h^2=(H_\Lambda/100\ {\rm km\,s^{-1}\,Mpc^{-1}})^2=0.305449$.
-The measured $G$ and the pixel calibration fix it to about
-$2\times10^{-5}$, and adjacent levels differ by a factor of four.
-Planck 2018 gives $0.3107$ and the DESI DR2 BAO+CMB chains give $0.3240$.
-These two amplitudes share data with the band that pinned the level and
-test the cell area and horizon identification within the pinned level. On
-the flat dust-plus-vacuum branch $H_0=H_\Lambda/\sqrt{1-\Omega_m}$
-(Lean \nolinkurl{present_clock_rate}). The
-Planck matter fraction $0.3153\pm0.0073$ gives
-$H_0=66.79\pm0.36\ {\rm km\,s^{-1}\,Mpc^{-1}}$, \(1.2\) standard
-deviations below Planck's \(67.4\pm0.5\). The SH0ES distance-ladder value
-$73.04\pm1.04$~\cite{riess2022} lies \(6.0\) standard deviations above it
-and would need $\Omega_m=0.427$ and a comoving age of 11.7 Gyr. With the
-Pantheon+ supernova matter fraction $0.334\pm0.018$~\cite{brout2022} the
-same branch gives $H_0=67.7\pm0.9$. The Planck matter fraction, the
-distance-ladder rate and the supernova matter fraction played no part in
-pinning the level.
-
-\paragraph{Galaxy clocks and a repeat-spectrum test.}
-In a flat expanding Friedmann cosmology with conserved pressureless
-matter, constant vacuum density and negligible radiation,
-$H(z)^2=H_\Lambda^2+B(1+z)^3$. A single astronomical clock calibration
-$H_a=H(z_a)$ eliminates the matter coefficient $B$ and gives
+The predicted \(\Lambda=1.070823\times10^{-52}\ {\rm m^{-2}}\) lies \(1.68\)
+percent below Planck's central value \(1.0891\times10^{-52}\ {\rm m^{-2}}\). The physical vacuum amplitude
+is rigid at fixed level,
 \[
- H(z)^2=H_\Lambda^2+
- (H_a^2-H_\Lambda^2)\left(\frac{1+z}{1+z_a}\right)^3 .
+ \Omega_\Lambda h^2=\bigl(H_\Lambda/100\ {\rm km\,s^{-1}\,Mpc^{-1}}\bigr)^2=0.305449,
 \]
-Differential stellar ages and spectroscopic redshifts supply such a clock.
-Treating the lowest-redshift DESI DR1 chronometer bin as a point gives
-$H_a=88.48$ at $z_a=0.46$. The point forecasts at $z=0.67,0.83$ are
-$100.99,111.61$ in the same units. The corresponding measurements are
-$119.45,108.28$. Propagating the published three-bin covariance through
-the anchor gives observed-minus-predicted differences of $18.46\pm6.48$
-and $-3.33\pm10.95$ to first order. A separate fit of one matter
-coefficient to all three measurements at fixed $H_\Lambda$ gives
-$\chi^2=8.20$ for two degrees of freedom under a Gaussian likelihood
-with that covariance. The middle bin drives the tension. These galaxy
-clocks belong to the band that pinned the level, so the comparison checks
-consistency within the pinned level and assumes the Friedmann
-background.%
+fixed to about \(2\times10^{-5}\) by the measured \(G\) and the cell
+calibration, and adjacent levels differ by a factor of four. Planck 2018
+gives \(0.3107\) and the DESI DR2 BAO+CMB chains give \(0.3240\);
+transforming the released BAO+CMB flat-\(\Lambda\)CDM posterior rows gives
+\(10^{122}\Lambda\ell_P^2=2.96770\pm0.03978\) against the predicted
+\(2.79729\). These amplitudes share data with the band that pinned the
+level and test the cell area and the horizon identification within the
+pinned level. In the cell-energy convention, with one link of length
+\(\sqrt{P_\star}\,\ell_P\) per tick of \(\sqrt{P_\star}\,t_P\), the vacuum
+rate per tick is
+\(H_\Lambda\tau_{\rm tick}=\sqrt{\pi/5}\,2^{-202}\approx1.2332\times10^{-61}\),
+independent of \(P_\star\) and \(\ell_P\).
+
+\paragraph{Galaxy distances.}
+For a flat late dust-plus-vacuum background the radial and transverse
+acoustic distances follow from \(H(z)^2=H_\Lambda^2+B(1+z)^3\). The comparisons
+below use the thirteen DESI DR2 distances with their full covariance and
+differ in ruler and matter input. With the Planck
+matter fraction \(0.3153\) held fixed and DESI's fiducial sound ruler
+\(r_d=147.05\) Mpc, the level-202 rate gives \(\chi^2=66.01\) against
+\(29.23\) for Planck flat \(\Lambda\)CDM with the same ruler, and \(65.73\)
+against \(29.42\) with the improved Lyman-\(\alpha\) pair at \(z=2.33\). One
+free product \(H_0r_d\) moves both curves onto the same shape, since they
+share the matter fraction, and gives \(14.28\) (\(15.65\)); a flat
+matter-only history with a free ruler gives \(1{,}420.18\). With the Planck
+drag ruler \(147.09\pm0.26\) Mpc and the total matter coefficient fitted at
+fixed \(\Lambda_{202}\), \(\chi^2=21.466\) on nominally twelve degrees of
+freedom, against \(6{,}636.50\) and \(867.96\) at levels 201 and 203. Every
+comparison inserts the level-202 rate into the standard distance
+conversion with a borrowed ruler; the law supplies no sound ruler of its
+own, so none is a native prediction.%
+\footnote{\href{https://arxiv.org/abs/2503.14738}{DESI DR2 distance likelihood};
+\href{https://arxiv.org/abs/2607.27410}{improved DESI Lyman-\(\alpha\) distances};
+\href{https://arxiv.org/abs/1807.06209}{Planck drag calibration};
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/level202_screen}{distance
+calculation}.}
+
+\paragraph{The present rate.}
+The Planck matter fraction \(0.3153\pm0.0073\) gives
+\(H_0=66.79\pm0.36\) km\,s\(^{-1}\)\,Mpc\(^{-1}\). On the flat
+dust-plus-vacuum branch the distance-ladder rate
+\(73.04\pm1.04\)~\cite{riess2022} would need \(\Omega_m=0.427\) and a
+comoving age of 11.7 Gyr. With the Pantheon+ supernova matter fraction
+\(0.334\pm0.018\)~\cite{brout2022} the branch gives \(H_0=67.7\pm0.9\). The
+Planck matter fraction, the distance-ladder rate and the supernova matter
+fraction played no part in pinning the level.
+
+\paragraph{Galaxy clocks.}
+A single astronomical clock calibration \(H_a=H(z_a)\) eliminates the
+matter coefficient,
+\(H(z)^2=H_\Lambda^2+(H_a^2-H_\Lambda^2)[(1+z)/(1+z_a)]^3\). The
+lowest-redshift DESI DR1 chronometer bin, \(H_a=88.48\) at \(z_a=0.46\),
+forecasts \(100.99\) and \(111.61\) at \(z=0.67\) and \(0.83\) against the
+measured \(119.45\) and \(108.28\), with differences \(18.46\pm6.48\) and
+\(-3.33\pm10.95\) to first order. One matter coefficient fitted to all
+three bins gives \(\chi^2=8.20\) for two degrees of freedom; passing the
+Friedmann ages through the estimator's own bins and breakpoints gives
+\(\chi^2=6.46\) and a second value
+\(H_0=69.36\ {\rm km\,s^{-1}\,Mpc^{-1}}\). The middle bin
+drives the tension, and these clocks belong to the band that pinned the
+level.%
 \footnote{S.~I.~Loubser, \emph{Measuring the expansion history of the
 Universe with DESI cosmic chronometers}, equations 4--6 and their
 correlations, \href{https://arxiv.org/abs/2511.02730}{arXiv:2511.02730}.}
 
-The measured clocks fit slopes of a stellar-age indicator across finite
-redshift intervals. In Figure 5 of Loubser, 53 of 70 bin medians survive
-clipping. A continuous piecewise linear fit to the retained plotted
-medians recovers slopes $-0.462,-0.299,-0.301$ to their displayed
-precision. Passing the Friedmann ages through the same fixed bins and
-breakpoints accounts for the estimator's response to background
-evolution. The first bin sets $B$ by matching its reported reading
-of $88.48$. The assigned background gives $106.52$ and $125.96$ for
-the other two fitted slopes in rate units. Its instantaneous rates at the two median redshifts
-are $105.99$ and $117.55$. The observed-minus-predicted differences for
-the fitted slopes are $12.93\pm6.51$ and $-17.68\pm12.43$. These
-uncertainties propagate the first-bin calibration and its correlations
-with each comparison bin to first order.
-The three-bin Gaussian fit with one matter parameter gives $\chi^2=6.46$
-for two degrees of freedom. The reconstruction holds the published
-selection, common stellar calibration, clipping mask and covariance fixed.
-The retained-bin calibration of the matter coefficient gives a second
-value, $H_0=69.36\ {\rm km\,s^{-1}\,Mpc^{-1}}$, and a transition to
-acceleration at $z=0.515$.
+\paragraph{Acceleration without a model of its origin.}
+If the scale factor never accelerates through redshift
+$z_b$, then $u=(1+z)D_H/r_d$ cannot increase with $z$ there.
+In flat geometry $u$ is the slope of $D_M/r_d$ against $\log(1+z)$, so
+the lower-redshift distance integrals bound later radial slopes. Using all
+72 declared linear comparisons in the Gaussian DESI release gives a
+union-bound tail probability at most $0.001012$ for nonacceleration
+throughout the covered range. A weaker check is independent of curvature.
+Along a direct FLRW ray before its first conjugate point, the large
+transverse measurement at $z=2.33$ bounds the minimum radius of positive
+spatial curvature; the radial distance at $z=0.934$ then requires
+$D_V(0.295)/r_d\ge8.15195$ under continuous nonacceleration, above its
+simultaneous 95\% upper bound of $8.14448$. Independent of any calibrated
+ruler, every flat, homogeneous, pressureless zero-vacuum history obeys
+$D_M/D_H=2(1+z)(\sqrt{1+z}-1)$; the six anisotropic distance pairs give
+$\chi^2=406.99$ on six degrees of freedom for the corresponding linear
+contrasts, and adding another comoving pressureless stock preserves the
+ratio exactly. Locally the same distinction is measurable: in unit
+timelike contractions a missed comoving density contributes in proportion
+to the squared relative boost, whereas $\Lambda$ contributes an equal
+offset to each observer.
 
-An observer can also repeat a spectrum of the same comoving absorber
-after a proper-time interval $\Delta t_o$. For consecutive light flights,
-$dt_e/dt_o=1/(1+z)$, so $\dot z=(1+z)H_0-H(z)$. The resulting
-velocity-equivalent change $c\,\Delta z/(1+z)$ over ten Julian years
-is $+1.22\ {\rm cm/s}$ at $z=1$ and $-7.67\ {\rm cm/s}$ at $z=4$.
-Varying the clock anchor by its quoted total standard error gives ranges
-$[-0.61,+3.31]$ and $[-12.03,-2.66]\ {\rm cm/s}$, respectively.
-These forecasts assume cosmological propagation of identifiable spectral
-lines and a persistent comoving source. They are the astronomical
-counterpart of the repeated beacon emissions the simulated observer
-lacks.%
+\paragraph{Repeated spectra.}
+An observer can repeat a spectrum of the same comoving absorber after a
+proper-time interval \(\Delta t_o\). For consecutive light flights
+\(dt_e/dt_o=1/(1+z)\), so \(\dot z=(1+z)H_0-H(z)\). On the level-202
+branch with the Planck matter fraction, the velocity-equivalent change
+\(c\,\Delta z/(1+z)\) over ten Julian years at \(z=4\) is
+\(-5.46\ {\rm cm/s}\), against \(-5.51\ {\rm cm/s}\) for Planck flat
+\(\Lambda\)CDM. The forecasts assume cosmological propagation of
+identifiable spectral lines and a persistent comoving source. They are
+the astronomical counterpart of the repeated beacon emissions of
+Section~\ref{sec:rs-records}.%
 \footnote{A.~Loeb, \emph{Direct Measurement of Cosmological Parameters
 from the Cosmic Deceleration of Extragalactic Objects},
 \href{https://arxiv.org/abs/astro-ph/9802122}{arXiv:astro-ph/9802122}.}
 
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth]{../code/cosmology/level202_screen/runtime/level202_chronometer_windows.png}
-\caption{The amber galaxy clock fixes the matter contribution in the assumed
-flat Friedmann background. The two dark points are astronomical comparison
-bins. Diamonds give the rates from the background age curve passed through
-the fitted windows. The line gives its instantaneous expansion rate. Error bars show marginal uncertainties and the
-calculation uses their correlations. The shaded bands vary the galaxy-clock
-anchor by one total standard error at fixed screen assignment. The spectra
-in the right panel are forecasts.}
-\end{figure}
-
-\paragraph{Acceleration without a model of its origin.}
-If the scale factor never accelerates through redshift
-$z_b$, then $u=(1+z)D_H/r_d$ cannot increase with $z$ there.
-In flat geometry $u$ is the slope of $D_M/r_d$ against $\log(1+z)$.
-The lower-redshift distance integrals must consequently bound later
-radial slopes. Using all 72 declared linear comparisons in the
-Gaussian DESI release gives a union-bound tail probability at most
-$0.001012$ for nonacceleration throughout the covered range.
-There is a weaker curvature-independent check. Along a direct FLRW
-ray before its first conjugate point, the large transverse measurement
-at $z=2.33$ bounds the minimum radius of positive spatial curvature.
-With this bound the radial distance at $z=0.934$ requires
-$D_V(0.295)/r_d\ge8.15195$ under continuous nonacceleration,
-above its simultaneous 95\% upper bound of $8.14448$. The small
-margin uses the published Gaussian likelihood and a common comoving
-acoustic ruler. As a comparison independent of any calibrated ruler,
-every flat, homogeneous, pressureless zero-vacuum history obeys
-$D_M/D_H=2(1+z)(\sqrt{1+z}-1)$. All six anisotropic distance pairs
-give $\chi^2=406.99$ on six degrees of freedom for the corresponding
-linear contrasts with the released covariance. Adding another comoving
-pressureless stock preserves this ratio exactly. Locally the same
-distinction is measurable: in unit timelike contractions a missed comoving
-density contributes in proportion to the squared relative boost, whereas
-$\Lambda$ contributes an equal offset to each observer.
-
-\paragraph{A fixed screen gives a cosmological constant.}
-The screen keeps its size, its cell area and its horizon identification
-along the whole history, so \(\Lambda_{202}\) is constant and
-\((w_0,w_a)=(-1,0)\) at every epoch. The \(w\) of a fluid description is the
-effective quantity of the continuity equation; consensus about identical
-fixed-volume records cannot select an unobserved strain derivative, since
-\(H_\alpha(V)=Q(V/V_0)^{-\alpha}\) gives \(p/\rho=\alpha\)~\cite{ophobservers}.
+\paragraph{The equation of state.}
 The point \((-1,0)\) is shared with \(\Lambda\)CDM, so agreement with it is
 no distinctive support. The DESI DR2 fits that let \(w\) evolve place it
 \(2.6\) to \(3.9\) standard deviations from their means~\cite{ophcontracts};
 a confirmed evolving \(w\), such as the departure \(w_0\approx-0.75\) in
 those fits, would contradict the fixed screen together with its cell-area
 calibration and horizon identification.
+
+\subsection{What observers of the reciprocal seam law record}
+\label{sec:rs-records}
+The reciprocal seam law supplies the records on which this chain runs. A
+receiver's journal records the first arrival of every initial reading that
+can reach it, together with its supplier.
+The Lean theorems \nolinkurl{ObserverReceiptShells.holds_iff_graph_ball}
+and \nolinkurl{new_receipt_iff_graph_shell} state that an origin is held
+at version \(k\) exactly when it lies within \(k\) enrolled gateways, and
+arrives new at version \(k\) exactly at that distance~\cite{ophlean}.
+Observer 0 of the complete level-13 sphere sealed at version \(49{,}152\)
+with \(1{,}338{,}637{,}098\) origins. In the radius-7,904 slice of the
+level-202 sphere observer 0 holds 1, 4 and 9 origins at versions 0, 1 and
+2, \(22{,}768{,}107\) at version \(3{,}952\) and \(91{,}149{,}110\) at version
+\(7{,}904\); \(23{,}099\) of them arrive at that version, so the slice is not
+sealed, and independent breadth-first replays match every first
+receipt~\cite{ophatlas,ophcollider}. Observer 0's first home record is time
+zero for observer 0 only: it records the centre's view of the initialized
+network and dates no first repair, no simultaneous slice of other
+observers and no epoch of the cosmic time of \(\Lambda\)CDM's comoving
+clocks.
+
+\paragraph{Journal growth is reach.}
+Over the last doubling of the version the count grows with exponent
+\(2.0012\). Giving each origin an equal area on a round Euclidean ball turns
+this into an apparent volume growth by a factor \(8.0101\), and the hop disk
+\(1+3k(k+1)/2\) of the native chart predicts the apparent radius rate,
+\(0.000175375\) per version against \(0.000175498\) measured. A second
+calculation on the fixed enrolled network reproduces every origin's
+first-arrival version, load and supplying slot. The quadratic growth
+therefore appears on a static network: observer 0 learns more distant
+preparations as reports arrive, and no count of its records reads an
+expansion, an area or a volume. Granting one Planck time per version, the
+vacuum rate changes a comoving separation by a fraction
+\(7.63\times10^{-58}\) over all \(7{,}904\) versions. The records give the observer's exact accessible
+past and leave the expansion history free. On level 13 and on the
+radius-3,000 core of the same preparation, constant, doubling and halving
+scale factors reproduce every recorded first arrival when the initial
+distances of the sources are free, across \(49{,}152\) and \(3{,}001\)
+versions, and static horizons of radius \(60{,}000\) and \(120{,}000\) units
+of light travel per version reproduce all \(13{,}113{,}716\) arrival
+versions of that core. For any static horizon radius \(R\), a stationary
+emitter at areal radius \(r=R\tanh(ct/R)\) returns its first signal at
+time \(t\), so every first arrival has a placement on every branch, and no
+decoder of a finite prefix identifies the horizon (Lean
+\nolinkurl{DecoderPremiseGates.prefix_does_not_identify}). The journals
+form an authenticated finite log, so the causal precursor theorem places
+their order in a \(1+3\)-dimensional Lorentzian carrier, and observer 0's
+first 19 events embed exactly in flat \(3+1\) as well as in flat \(2+1\),
+excluding only \(1+1\). Read as samples of volume, longer intervals
+resemble \(2+1\): their comparable fractions, \(0.2389\) on productive
+comparisons and \(0.2202\) on all consultations, lie near the uniform
+\(2+1\) value \(8/35\) and far from the \(3+1\) value \(1/10\).
+
+\paragraph{The beacon clock.}
+An added hand instrument performs the static comparison on the journal of
+the radius-3,000 core. Its hands count booked exposure, and the law fixes
+no duration per journal version. The calibration of the hands across levels
+uses the material-only runs of the versioned release of the same
+preparation, which carries no electric seams~\cite{ophclocks}: on level 10
+the hand advanced
+\(0.11516563\) turns per booked \(\pi/6\) pulse, and this calibration,
+without refitting, predicted all 32 held-out clock counts of the level-202
+core; a rate \(0.1\%\) slower failed 13 of them and one \(0.1\%\) faster
+failed nine, so the 202-to-10 rate ratio lies in
+\([0.99975254,1.00018563]\). A source hand passing a full turn labels its
+mark with the source address and turn number, and a receiver copies the
+mark only in a comparison that consumes that source's snapshot. One beacon
+delivered seven identified turns, written at its appointments 9, 18, 27,
+35, 44, 53 and 61, to observer 0 at its appointments 10, 19, 28, 36, 45,
+54 and 62. Between the first and last marks the beacon hand advanced
+\(37.62578\) radians and the receiving hand \(37.62671\), a ratio
+\(q=0.99997528\) with simultaneous 99\% bounds
+\([0.99910304,1.00084828]\); doubling only the receiving hand's exposure
+gave \(0.49998054\), so the detector resolves a change of hand rate. The
+interval contains \(q=1\): for marks read one appointment after they are
+written, the phase ratio of these hands equals the ratio of their
+exposures per appointment. Read as a proper redshift on the static branch,
+the interval gives only \(A_{\rm H}/A_s\gtrsim557.69\), with no upper bound.
+A flat geometry and two static de Sitter geometries with the same local
+snapshot rule reproduce the same 344 sharp readings and the same 84 direct
+and 46 transverse relay returns through version 16, and the beacon interval
+covers both the flat lapse 1 and the de Sitter lapse \(0.9995116\) of the
+examples. Flat and de Sitter geometries fit the same records. On the
+electric release, seven repeated echoes from one neighbour bound the
+growth of a comoving separation over the run by \(1.171\) percent on level
+13 and \(1.195\) percent in the level-202 core (99\%), and both enclosures
+admit zero.
+
+\paragraph{Horizon surveys.}
+Observers in the level-202 slice surveyed their shells with the readers
+that the law and its added instruments provide~\cite{ophatlas}. Counting
+origins as area, with one equal area per origin and equal time per
+version, the centre holds \(1{,}523{,}685\) origins through version
+\(1{,}024\) and \(6{,}107{,}011\) through \(2{,}048\); the doubled count
+exceeds fourfold growth at all seven tested doublings (six of seven on
+level 13), whereas any finite horizon requires \(A_2<4A_1\). Read the same
+way, the level-13 counts at versions \(10{,}000\) and \(20{,}000\) fix a
+static de Sitter horizon that predicts \(1{,}791{,}087{,}693\) origins at
+\(40{,}000\); observer 0 recorded \(1{,}234{,}216{,}713\). Counting the
+reflectors that return a tagged echo at 2, 4, 8 and 16 pulses gives 3, 5,
+5 and 22; the recorded clock uncertainty bounds the last area ratio by
+\(4.14161\), below the observed \(22/5\). On an added transponder a closed
+transverse trip returned after 6 pulses one way and 8 the other, beyond the
+\(0.243\)-pulse timestamp error, so the echo is no reciprocal distance
+ruler, and a guided route between two reflectors measured \(4.06\) seams
+(99\% interval \(3.77\) to \(4.33\)) against the straight-chord bound
+\(3.343\) of the port angle \(116.57^\circ\). One owner of the slice, 24
+chart steps from observer 0, has none of its three gateways enrolled at
+both ends in the radius-3,000 and radius-7,904 productions, so its home
+reading reaches observer 0 under no schedule at the fixed enrollment. The
+whole screen is therefore not the set of owners whose readings observer 0
+can recover.
+
+\paragraph{Causal diamonds and the vacuum volume law.}
+On the complete spheres of levels 1 to 3, observer 3 reconstructs
+observer 0's causal intervals with the same event and supplier identities.
+The de Sitter prediction is frozen independently of the journals. With
+\(x=H_LT\), a causal diamond of duration \(T\) has the four-volume
+\((4\pi c^4/3H_L^4)[2\log\cosh(x/2)-\tanh^2(x/2)]\), whose flat limit is
+\(\pi(cT)^4/24\). With one Planck time per committed central record and
+\(T=2^Lt_P\), so that \(x\simeq0.6206791861\) on every level, the ratios
+are \(V(2T)/V(T)=13.4372\) and \(V(4T)/V(T)=124.3123\), against 16 and 256
+in flat spacetime. The shared credited interior counts at \(T\), \(2T\) and
+\(4T\) are 4, 13 and 60 on level 1, 14, 58 and 316 on level 2, and 55, 341
+and \(2{,}799\) on level 3, and no constant multiplier, even a separate one
+for every level, turns them into the de Sitter four-volumes. Counting
+every consultation instead gives exactly \(D+1-2d\) records from an owner
+at enrolled distance \(d\leq D/2\) in a diamond of \(D\) versions, a count
+of record identities with no metric in it. For the smallest matched
+diamond, the 15 events through record 4 on level 1, a planar and a
+genuinely nonplanar flat placement both preserve all 105 pair labels, 60
+timelike and 45 spacelike, in exact integer arithmetic; the interval is
+compatible with a \(3+1\) embedding and does not single one out. These
+limits stop a deterministic count-to-volume rule and leave de Sitter
+admissible as an effective geometry~\cite{ophatlas}.
+
+\paragraph{The cell clock.}
+The proper times in the equations above are read on clock hands. Journal
+versions carry no phase sample: the \(6{,}143\) journal entries of
+observer 0 on level 10 hold no hand reading, and reassigning increasing
+durations to them leaves every click and journal field unchanged. One
+shared event fixes neither the rate nor the origin of a clock map (Lean
+\nolinkurl{Time.ClockComparison}), and no finite record forces the length
+of the declared tick
+(\nolinkurl{PhysicalCalibrationImport.tick_declaration_not_forced})~\cite{ophlean}.
+If one booked pulse lasts one Planck time, the cell hand runs at
+\(2.1362\times10^{42}\) Hz. Every ratio above, including the beacon ratio,
+is unchanged by a common seconds-per-pulse factor.
+
+\paragraph{The remaining link.}
+Smaller spheres qualify the instrument. On complete spheres of levels
+8, 10 and 13, with proper durations in the ratio 1:4:32 at matched
+\(H_LT=0.9\) and level 13 held out, the identification predicts waist
+ratios \(W(2T)/W(T)=2.88251\) and \(W(4T)/W(T)=5.03622\) against 4 and 16
+for flat space. A late optical envelope
+\(0<H_{\min}\leq d\log a/d\tau\leq H_{\max}\) bounds the horizon radius by
+\(c/H_{\max}\leq R_{\rm H}\leq c/H_{\min}\) (Lean
+\nolinkurl{DecoderPremiseGates.optical_tail_budget}). At level 202 a beacon
+granted 100 Planck times of proper round-trip flight reads a lapse deficit
+of about \(1.17\times10^{-119}\), so the theorem, and no direct detection,
+carries the value of \(\Lambda\) to the observers' clocks. The remaining
+link is the experiment that identifies the calibrated screen area with the
+observers' horizon: a resolved stationary-beacon redshift on qualified
+clocks together with an independently ranged arc of the same round shell,
+or two waist areas at durations \(T\) and \(2T\) on one clock.
 
 
 \section{Matter and States on a Supplied Spatial Domain}
@@ -729,21 +803,19 @@ stationarity of a sampler or visually coherent trajectories establishes none
 of these physical identifications by itself.
 
 \section{What observers on the level-202 screen would find}
-If the screen of our Universe is one de Sitter horizon, its observers read
-a constant vacuum term with \(w=-1\), a vacuum acceleration
-\(\ddot a/a=3.20803\times10^{-36}\ {\rm s^{-2}}\) on their proper clocks,
-and, with the measured matter fraction, a present expansion rate of
-\(66.79\ {\rm km\,s^{-1}\,Mpc^{-1}}\) and a comoving age of \(13.918\) Gyr.
-The vacuum amplitude stands \(4.28\) posterior standard deviations below
-the standard BAO+CMB fit and the rate \(6.0\) standard deviations below
-the distance ladder. An observer's own first arrivals give its exact
-accessible past and fit every scale-factor history; its beacon clock reads
-a ratio that flat space also produces. Structure on this vacuum needs
-Euclidean source data, a clocked expanding geometry and a transfer to
-curvature on the same observer history. On the model, the measurement that
-decides the horizon premise is a resolved stationary-beacon redshift on
-calibrated clocks together with an independently ranged arc of the same
-round shell.
+If the screen of our Universe is their de Sitter horizon, observers read a
+constant vacuum term with \(w=-1\), a vacuum acceleration
+\(\ddot a/a=3.20803\times10^{-36}\ {\rm s^{-2}}\) of their agreed
+separations on their proper clocks, and, with the measured matter
+fraction, a present expansion rate of \(66.79\ {\rm km\,s^{-1}\,Mpc^{-1}}\)
+and a comoving age of \(13.918\) Gyr. An observer of mass \(m\) lowers the
+horizon entropy by \(2\pi mc^2/(\hbar H_\Lambda)\), the sign of the de
+Sitter time advance. An observer's own journal gives its exact accessible
+past: its growth is reach on a static network, it fits every
+scale-factor history, and its beacon clock reads a ratio that flat space
+also produces. Structure on this vacuum needs Euclidean source data, a
+clocked expanding geometry and a transfer to curvature on the same
+observer history.
 
 \begin{thebibliography}{99}
 \bibitem{ophcontracts}
@@ -772,13 +844,27 @@ Journals and What Observers Measure}.
 
 \bibitem{ophatlas}
 FloatingPragma (2026). \emph{The reciprocal seam law: observer records and
-replays}. Expansion and horizon records
-\url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html} and
-\url{https://floatingpragma.ai/experiments/reciprocal-seam-holography.html},
-data register \url{https://floatingpragma.ai/experiments/lss202-data.html},
-the electric seam simulator and settled-record reader \url{https://ldc.floatingpragma.ai/}
+replays}. Universe history, expansion and horizon records
+\url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html},
+data register \url{https://floatingpragma.ai/experiments/lss202-data.html}
 and model folder
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
+
+\bibitem{ophcollider}
+FloatingPragma (2026). \emph{The Large Defect Collider}, the simulator of the
+executable model. \url{https://github.com/muellerberndt/large-defect-collider}
+and \url{https://ldc.floatingpragma.ai/}.
+
+\bibitem{ophclocks}
+FloatingPragma (2026). \emph{The reciprocal seam law: cell clocks across
+levels}, measured on the release \texttt{20261201-versioned-v3} of the same
+preparation.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/clocks}.
+
+\bibitem{ophdesitter}
+B.~M\"uller, \emph{The de Sitter Time-Advance Sign from a Finite Screen with
+Fixed Capacity}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf}.
 
 \bibitem{ophlean}
 FloatingPragma (2026). Observer Patch Holography Lean formalization.

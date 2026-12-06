@@ -70,11 +70,11 @@ gives every observer the same public history, that raising one load by a unit
 changes exactly one settled load, that completed repairs move charge only in
 whole units, and that every repair keeps Gauss's law on the seams. We check
 the sharp load and journal statements on complete spheres of up to
-1,342,177,280 observers and in a simulated region of 13.5 million observers
+1,342,177,280 observers and in nested regions of up to 93,721,681 observers
 on the level-202 sphere, the screen of our Universe in the pinned design.
 There two closed boundaries read the enclosed charge and follow it when it
 leaves. A clock calibrated on the level-10 sphere predicts every clock count
-in that region. Ordinary quiet services preserve the opposite weak $Z$
+in the region of 13.5 million observers. Ordinary quiet services preserve the opposite weak $Z$
 readings of a formed pair, and a connected comparison of the two stocks and
 their seam reads opposite weak signs on all three aligned axes. The cell current has the Lie type of the Standard Model, and
 the code carries charges in thirds. A finite theorem fixes what a weighing
@@ -101,23 +101,29 @@ record as agreed facts, and which finite theorems do those measurements test?
 Three strands of evidence answer it. The first is a library of finite
 theorems, many of them machine-checked in Lean, that state what agreed records
 must satisfy under stated premises \cite{ophrepo}. The second is a set of
-complete simulations of the spheres of levels 1 to 13, up to
+complete simulations of the spheres of levels 1 to 4, 8, 10 and 13, up to
 $1{,}342{,}177{,}280$ observers. Every observer's records are available
 there, so a theorem's premises and its conclusion can both be read on a
 finished history. The third is the screen of our Universe. In the pinned
 design it is the level-202 sphere, with
 $20\cdot4^{202}\simeq8.2632\times10^{122}$ cells; its fixed size is part of
-premise A1 of the theory \cite{flagship}. A simulation of a region of that
-sphere containing $13.5$ million observers repeats the measurements of the
-complete spheres in the part of the region whose records are certified, and
-the size of the screen fixes the cosmological values that the same design
-predicts.
+premise A1 of the theory \cite{flagship}. Simulations of three nested
+regions of that sphere around one observer, the largest with
+$93{,}721{,}681$ reporting observers, repeat the measurements of the
+complete spheres where their records are certified, and the size of the
+screen fixes the cosmological values that the same design predicts.
 
 The sections braid the three strands. Each topic starts from a question that
 observers can answer with their records, states the theorem that answers it
 with its premises, reports the measurement on a complete sphere and the same
 measurement in the level-202 region, and says what the chain then
-establishes. The section closes with the one premise the chain needs next.
+establishes. The section closes with the remaining link, an experiment to
+run or a theorem to prove. The same records are the model's evidence on the
+31 empirical criteria of the OpenWave benchmark, an external test catalogue
+for executable models of physics \cite{pagesopenwave}. This paper presents
+that evidence by phenomenon as one argument with the finite theorems: the
+theorem first, then the records of the law that realize its premises, then
+the remaining link.
 
 \paragraph{Terms.}
 The model uses a small vocabulary, introduced here in plain words.
@@ -134,7 +140,7 @@ enrolled.
 single or a double.
 \item[Repair.] Across a mutually enrolled gateway, a double facing a vacancy
 becomes two singles. This is the strict write. Every other pair of loads is
-left as it was; this is the quiet branch.
+left unchanged; this is the quiet branch.
 \item[Weak pair and collar.] The two singles written by a strict write carry
 opposite weak $Z$ readings and a joint weak and electric correlation, the
 weak pair. A joint reader of both stocks and the flux of their seam reads the
@@ -151,6 +157,9 @@ reference.
 initial readings it has received. It forms version $r$ by comparing its
 version $r-1$ with its neighbours' versions $r-1$, and it seals the journal
 at the first comparison that adds nothing.
+\item[Observer 0.] The selected receiver of a run: native address $0$ on a
+complete sphere and the central receiver of the level-202 region. Its first
+home record is time zero for observer 0 alone.
 \item[Clock hand.] A material phase made of two spatial modes of one cell,
 read in matched cohorts of copies.
 \item[Native and added instruments.] A native reading uses only the law's own
@@ -176,19 +185,21 @@ record populations \cite{ophspacetime}. A law has to supply those premises
 with its own clocks and records. It does not have to build three dimensions
 inside its state.
 
-\paragraph{Data sets.}
+\paragraph{Data sets and simulator.}
 The complete spheres use the seed $2026120113$. The level-202 sphere is
-simulated around one central observer with the seed $2026120202$, and two data
-sets come from that preparation. The \emph{material census} covers the ball of
-$2{,}582$ gateway hops around the central observer, $10{,}003{,}960$ reporting
-observers, with every formed pair, face mark and booked detector reading
-archived. The \emph{certified region} extends the ball to $3{,}000$ hops,
-$13{,}504{,}501$ reporting observers, and certifies the central observer's
-journal to version $3{,}000$. Every level-202 count below names its data set.
-Experiments with added instruments run on fresh copies of archived
-preparations in the electric seam simulator and settled-record reader
-\cite{ldcsim}.
-The native primary load comparisons can be read independently of the electric face step. Terminal material panels require the charge-resolved readout and a genuine trace over the link.
+simulated around observer 0 with the seed $2026120202$ in three nested cuts
+of one preparation: the balls of $2{,}582$, $3{,}000$ and $7{,}904$ gateway
+hops, with $10{,}003{,}960$, $13{,}504{,}501$ and $93{,}721{,}681$ reporting
+observers. The cuts overlap, so their counts are never added, and every
+level-202 count below names its radius. Each run archives the material and
+electric records of every reporting observer and the journal of observer 0
+through the version its cut certifies \cite{lss202data}. Experiments with
+added instruments run on fresh copies of archived preparations. The Large
+Defect Collider, the simulator of the project, replays the native
+operations of the law and the recorded experiments
+\cite{ldcsource,ldcsim}. The primary load comparisons do not depend on the
+electric face step, and a terminal detector that reads only the stocks
+traces out the seam flux (Section~\ref{sec:electric}).
 
 \paragraph{What holds.}
 Every admissible order of service gives every observer the same public
@@ -196,9 +207,10 @@ history (Theorem~\ref{thm:consensus}), and observer 0 of the complete
 level-13 sphere seals its journal at the version registered before the run.
 Raising one load by a unit changes exactly one settled load
 (Theorem~\ref{thm:unit}). A clock calibrated on the level-10 sphere predicts
-all $32$ clock counts of the certified region, and a $0.1\%$ rate shift in
-either direction fails. The causal order of the central observer embeds in
-flat $2+1$ and $3+1$ dimensions and excludes $1+1$. Completed repairs move
+all $32$ clock counts of the radius-$3{,}000$ cut, and a $0.1\%$ rate shift
+in either direction fails. The causal order of observer 0 of the level-202
+region embeds in flat $2+1$ and $3+1$ dimensions and excludes $1+1$.
+Completed repairs move
 charge only in whole units, while the five-level code carries thirds. Every
 repair keeps Gauss's law on the seams, and closed cuts in the level-202 region
 read the enclosed unit and follow it out. Ordinary quiet contacts preserve a
@@ -209,19 +221,22 @@ only within two hops, and a boundary theorem bounds what any exterior panel
 of material records can
 learn of it. Every native write conserves total load, so native records
 cannot fix an energy per unit of load; a weighing needs a recoil or a
-vacuum-referenced preparation cost. The fixed screen gives
-$\Lambda=1.0708\times10^{-52}$~m$^{-2}$ and a vacuum rate of
-$55.27$~km\,s$^{-1}$\,Mpc$^{-1}$.
+vacuum-referenced preparation cost. Once the calibrated area of the fixed
+screen is identified with the horizon area of its observers, it gives
+$\Lambda=1.070823\times10^{-52}$~m$^{-2}$ and a vacuum rate of
+$55.26745$~km\,s$^{-1}$\,Mpc$^{-1}$.
 
 Section~\ref{sec:carrier} fixes the carrier and the screen,
 Section~\ref{sec:law} specifies the law and Section~\ref{sec:runs} describes
 the simulations. Sections~\ref{sec:identities} to~\ref{sec:mass} follow the
 braid through the exact identities of the repair, agreement, clocks, ranging
 and causal order, charge, formed pairs, source response, and mass.
-Section~\ref{sec:thermal} reports the thermal history and
-Section~\ref{sec:cosmology} the cosmology of the fixed screen.
-Sections~\ref{sec:controls} to~\ref{sec:predictions} collect the controls, the
-joins to the theorem library and the predictions on records.
+Section~\ref{sec:thermal} reports the thermal history,
+Section~\ref{sec:cosmology} the cosmology of the fixed screen and
+Section~\ref{sec:four-preparations} radiation, field pulses and matter waves
+on prepared apparatus. Sections~\ref{sec:controls}
+to~\ref{sec:predictions} collect the controls, the joins to the theorem
+library and the predictions on records.
 
 
 \section{The carrier and the screen}
@@ -272,7 +287,7 @@ $8$ & $1{,}310{,}720$ & $1{,}966{,}080$ & $15{,}728{,}640$ & complete sphere, on
 $10$ & $20{,}971{,}520$ & $31{,}457{,}280$ & $251{,}658{,}240$ & complete sphere, one complete journal, two sphere-wide comparisons \\
 $13$ & $1{,}342{,}177{,}280$ & $2{,}013{,}265{,}920$ & $16{,}106{,}127{,}360$ & complete sphere, one complete journal, two sphere-wide comparisons \\
 $15$ & $2.1475\times10^{10}$ & $3.2212\times10^{10}$ & $2.5770\times10^{11}$ & patch of $8{,}326$ observers, $901$ reporting \\
-$202$ & $8.2632\times10^{122}$ & $1.2395\times10^{123}$ & $9.9158\times10^{123}$ & material census of $10{,}003{,}960$ and certified region of $13{,}504{,}501$ reporting observers \\
+$202$ & $8.2632\times10^{122}$ & $1.2395\times10^{123}$ & $9.9158\times10^{123}$ & three nested cuts of $10{,}003{,}960$, $13{,}504{,}501$ and $93{,}721{,}681$ reporting observers \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -456,7 +471,11 @@ free evolution of the flux, $B'=B-hC^{\mathsf T}E$ followed by
 $E'=E+hCB'$. Since $DC=0$ for the outward divergence $D$, the step leaves
 $DE$ unchanged, and it runs backwards with $-h$ in reverse order. The chart
 and the step belong to the declared preparation, and a step counts no proper
-time.
+time. The charge table and the seam rule are supplied parts of the law. The
+specification fixes no phase that a coherent face step gives a superposition
+of field words; that phase would couple the field to the amplitudes of
+charged matter, it is a declaration outside the specification, and a result
+that uses it names it.
 
 \subsection{The booked terminal instrument}
 \label{sec:instrument}
@@ -558,24 +577,29 @@ the slot-order rule of the journal and its expandable storage; and the seeds.
 \section{The simulations}
 \label{sec:runs}
 
-Every simulation runs the law of Section~\ref{sec:law} without change. On
-each complete sphere the selected observer has native address $0$; in the
-level-202 region the selected observer is the central one, at native key
-offset $1{,}597{,}151{,}118$. Table~\ref{tab:histories} and
-Figure~\ref{fig:histories} give the selected observer's history on every
-level. The archives, their checksums and reader programs are public
-\cite{lss202data,rsmodel}.
+Every simulation runs the law of Section~\ref{sec:law} without change. The
+selected receiver of every run is observer 0: native address $0$ on each
+complete sphere, and on the level-202 sphere the central receiver at native
+key offset $1{,}597{,}151{,}118$. Its first home record is time zero for
+observer 0 alone. In the level-202 region that record reads a double and
+gives the centre's view of the initialized network; it timestamps no
+repair, defines no simultaneous slice for other observers and marks no
+beginning of the Universe, and it is unrelated to the cosmic time of the
+idealized comoving clocks of the standard cosmological model.
+Table~\ref{tab:histories} and Figure~\ref{fig:histories} give the history of
+observer 0 on every level. The archives, their checksums and reader
+programs are public \cite{lss202data,rsmodel}.
 
 \begin{table}[!htb]
 \centering
 \small
-\caption{The history of the selected observer. Origins include the observer's
-own home reading. ``Last arrivals'' counts the readings at the last productive
+\caption{The history of observer 0. Origins include the observer's own home
+reading. ``Last arrivals'' counts the readings at the last productive
 version, and ``Peak'' the largest number of readings at one version. On a
 complete sphere the seal certifies that every origin reachable along enrolled
-gateways has arrived. The level-202 entry is the certified region; its journal
-ends at version 3,000, and version 3,001 is the first that could depend on
-the buffer.}
+gateways has arrived. On the level-15 patch and the three level-202 cuts the
+journal ends at the last version that no observer outside the cut can
+affect, and no seal is certified.}
 \label{tab:histories}
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
@@ -588,7 +612,10 @@ level 4 & $5{,}113$ & $90$ & $95$ & $4$ & $96$ \\
 level 8 & $1{,}307{,}271$ & $1{,}372$ & $1{,}535$ & $1$ & $1{,}536$ \\
 level 10 & $20{,}916{,}303$ & $5{,}419$ & $6{,}143$ & $1$ & $6{,}144$ \\
 level 13 & $1{,}338{,}637{,}098$ & $42{,}911$ & $49{,}151$ & $1$ & $49{,}152$ \\
-level 202, certified region & $13{,}113{,}716$ & $8{,}800$ & $3{,}000$ & $8{,}754$ & none \\
+level 15, patch & $757$ & $69$ & $24$ & $69$ & none \\
+level 202, radius 2,582 & $9{,}710{,}871$ & $7{,}538$ & $2{,}582$ & $7{,}474$ & none \\
+level 202, radius 3,000 & $13{,}113{,}716$ & $8{,}800$ & $3{,}000$ & $8{,}754$ & none \\
+level 202, radius 7,904 & $91{,}149{,}110$ & $23{,}169$ & $7{,}904$ & $23{,}099$ & none \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -596,12 +623,12 @@ level 202, certified region & $13{,}113{,}716$ & $8{,}800$ & $3{,}000$ & $8{,}75
 \begin{figure}[!htb]
 \centering
 \input{tex_fragments/figures/FIG_RECIPROCAL_SEAM_HISTORIES.tex}
-\caption{Readings arriving at the selected observer per journal version, in
-$64$ bins. On the complete spheres of levels 8, 10 and 13 the arrivals rise
-while the enrolled shells grow, hold a plateau and fall to the last single
-reading before the seal. The central observer of the level-202 region is in
-the rising phase at its certified version 3,000, where $8{,}754$ readings
-arrive \cite{pageshistory}.}
+\caption{Readings arriving at observer 0 per journal version, in $64$ bins.
+On the complete spheres of levels 8, 10 and 13 the arrivals rise while the
+enrolled shells grow, hold a plateau and fall to the last single reading
+before the seal. Observer 0 of the level-202 region is in the rising phase
+at version 7,904 of the largest cut, where $23{,}099$ readings arrive
+\cite{pageshistory}.}
 \label{fig:histories}
 \end{figure}
 
@@ -625,10 +652,10 @@ carried a sharp load of two from observer $851{,}968$ across all $1{,}535$
 links of the most distant recorded route. On the level-10 sphere of
 $20{,}971{,}520$ observers, the enrolled graph has $44{,}864$ components;
 observer 0's component holds $20{,}916{,}303$ observers, and observer 0 seals
-at version $6{,}144$. The first two comparisons were executed across the
-whole level-10 sphere: the first was productive for $20{,}934{,}444$
-observers and sealed $37{,}076$ isolated ones, the second was productive for
-$20{,}921{,}047$ and sealed $13{,}397$.
+at version $6{,}144$. The first two comparisons run across the whole
+level-10 sphere: the first is productive for $20{,}934{,}444$ observers and
+seals $37{,}076$ isolated ones, the second is productive for $20{,}921{,}047$
+and seals $13{,}397$.
 
 \paragraph{The complete level-13 sphere.}
 On the sphere of $1{,}342{,}177{,}280$ observers, observer 0 holds
@@ -636,9 +663,12 @@ $1{,}338{,}637{,}098$ origins, its own included. Its peak is $42{,}911$
 readings at version $17{,}732$, its last productive comparison is version
 $49{,}151$, and it seals at version $49{,}152$, the value registered before
 the run for this seed and address. The first comparison across the whole
-sphere was productive for $1{,}339{,}794{,}685$ observers and the second for
+sphere is productive for $1{,}339{,}794{,}685$ observers and the second for
 $1{,}338{,}947{,}565$. Two direct dispatch orders reproduced all $49{,}151$
-hops of the selected farthest reading. The material records of this run equal
+hops of the selected farthest reading. At version $7{,}904$ this journal
+holds $75{,}956{,}708$ origins and receives $19{,}261$, where observer 0 of
+the largest level-202 cut holds $91{,}149{,}110$ and receives $23{,}099$.
+The material records of this run equal
 those of the archived level-13 material run on all $1{,}342{,}177{,}280$
 observers, so every detector measurement on that archive is a measurement on
 this preparation \cite{pageshistory,lss202data}.
@@ -646,96 +676,92 @@ this preparation \cite{pageshistory,lss202data}.
 \subsection{The level-202 region}
 \label{sec:level202-region}
 
-Choose one native observer of the level-202 sphere and generate its
-neighbourhood from the level-202 addresses and ordered gateways, without
-enumerating the rest of the sphere. The law runs on a ball of gateway hops
-around it, with $96$ further rings as a buffer that is simulated and kept out
-of the reported records. The seed and the native addresses fix the
-preparation, and the program runs the same material repair and booked
-readout as on the complete spheres (Figure~\ref{fig:level202}).
+Choose one native observer of the level-202 sphere, observer 0, and
+generate its neighbourhood from the level-202 addresses and ordered
+gateways, without enumerating the rest of the sphere. The law runs on a ball
+of gateway hops around it, with $96$ further rings as a buffer that is
+simulated and kept out of the reported records. The seed and the native
+addresses fix the preparation, and the program runs the same material
+repair, electric seams and booked readout as on the complete spheres
+(Figure~\ref{fig:level202}).
 
 \begin{figure}[!htb]
 \centering
-\def\OPHSliceCensus{}
+\def\OPHSliceNested{}
 \input{tex_fragments/figures/FIG_LEVEL202_SLICE.tex}
-\caption{The simulated region of the level-202 sphere. The certified region
-is the ball of $3{,}000$ gateway hops around the central observer $O$,
-$13{,}504{,}501$ reporting observers inside a buffer of $96$ simulated rings.
-The material census (dashed) is the ball of $2{,}582$ hops around the same
-observer, $10{,}003{,}960$ reporting observers. A hop counts one gateway of
-the carrier; the figure assigns no proper distance or volume, and it is not
-to scale.}
+\caption{The simulated region of the level-202 sphere: three nested cuts of
+one preparation around observer $O$, the balls of $2{,}582$, $3{,}000$ and
+$7{,}904$ gateway hops with $10{,}003{,}960$, $13{,}504{,}501$ and
+$93{,}721{,}681$ reporting observers, each simulated inside a buffer of $96$
+further rings (drawn for the largest cut). A hop counts one gateway of the
+carrier; the figure assigns no proper distance or volume, and it is not to
+scale.}
 \label{fig:level202}
 \end{figure}
 
-\paragraph{Two data sets.}
-The \emph{material census} is the ball of radius $2{,}582$:
-$10{,}003{,}960=1+3\cdot2582\cdot2583/2$ reporting observers inside
-$757{,}584$ buffer observers. It archives every material record of its core,
-with the formed pairs, the face marks and the booked detector readings, and
-two machines produced identical checksums for all ten of its shards. The
-\emph{certified region} reruns the material law and the journal on the ball
-of radius $3{,}000$: $13{,}504{,}501=1+3\cdot3000\cdot3001/2$ reporting
-observers, $14{,}382{,}469$ simulated in all. It holds the central journal
-through version $3{,}000$, $2{,}438{,}364$ terminal bookings and $528{,}330$
-complete repair footprints. The clock transfer, the ranging and beacon
-experiments, the defect census and most experiments with added instruments
-use the certified region; the census of face circulations and of material
-chains uses the material census.
+\paragraph{Three nested cuts.}
+One preparation runs on the balls of radius $2{,}582$, $3{,}000$ and
+$7{,}904$, with $10{,}003{,}960$, $13{,}504{,}501$ and
+$93{,}721{,}681=1+3\cdot7904\cdot7905/2$ reporting observers inside
+$757{,}584$, $877{,}968$ and $2{,}290{,}320$ buffer observers. Each cut
+archives the material and electric records of its reporting observers and
+the journal of observer 0 through the version its radius certifies. The cuts
+are apertures of one history: all $13{,}504{,}501$ material and electric
+records of the radius-$3{,}000$ cut agree with the radius-$7{,}904$ cut at
+their native addresses, and the larger journal restricted to version
+$3{,}000$ reproduces the digest of the smaller one \cite{rsSample7904}. The
+radius-$3{,}000$ cut also holds $2{,}438{,}364$ terminal bookings and the
+field chart of Section~\ref{sec:four-preparations}, and the radius-$7{,}904$ cut
+$16{,}915{,}901$ terminal acquisitions. The clock transfer, the beacons and
+most experiments with added instruments use the radius-$3{,}000$ cut.
 
 \paragraph{Certification.}
-For the material records, an audit follows every possible dependence on a
+For the material records, a check follows every possible dependence on a
 buffer gateway through bookings and terminal reads and finds no dependent
-reporting observer. For the journal, first arrivals are shortest paths on the
-enrolled graph (Theorem~\ref{thm:closure}), and the first enrolled path from
-the central observer into the buffer has length $3{,}001$. Every path used
-through version $3{,}000$ therefore stays inside the core, and every exterior
-completion that keeps the core records gives the same journal. Through version
-$3{,}000$ the central observer holds $13{,}113{,}716$ origins, $97.1\%$ of the
-core, and $8{,}754$ of them arrive at version $3{,}000$, against $9{,}000$
-observers at gateway distance $3{,}000$ in the honeycomb. No seal is
-certified. A journal run on the ball of radius $2{,}582$ gave $9{,}710{,}871$
-origins through version $2{,}582$, and every one of them matched the larger
-run in address, value, arrival version and supplying slot; two independent
-forward executions reproduced every handoff on the $3{,}000$-link route
-\cite{rs202prefix,pageshistory}.
+reporting observer; on the largest cut an independent comparison checked all
+$288{,}000{,}000$ oriented peer ends and the charge budgets of all
+$96{,}012{,}001$ simulated observers. For the journal, first arrivals are
+shortest paths on the enrolled graph (Theorem~\ref{thm:closure}), and the
+first enrolled path from observer 0 into the buffer of the cut of radius $r$
+has length $r+1$, so every exterior completion that keeps the core records
+gives the same journal through version $r$. Through version $7{,}904$
+observer 0 holds $91{,}149{,}110$ origins, $97.26\%$ of the largest core, and
+$23{,}099$ of them arrive at version $7{,}904$, against $23{,}712$ observers
+at gateway distance $7{,}904$ in the honeycomb; through version $3{,}000$ it
+holds $13{,}113{,}716$. No seal is certified. Independent breadth-first
+replays reproduce all $9{,}710{,}871$ first receipts of the radius-$2{,}582$
+journal and all $91{,}149{,}110$ of the radius-$7{,}904$ journal, and two
+independent forward executions reproduce every handoff on the
+$3{,}000$-link route \cite{rsSample202,pageshistory}.
 
 \paragraph{Scope.}
-The certified region holds $1.63\times10^{-116}$ of the cells of the
-level-202 sphere. With the equal cell area of Section~\ref{sec:level202} it
-covers about $5.75\times10^{-63}$~m$^{2}$ of the screen; the fraction says
-nothing about proper three-volume. The run starts from the specified
-preparation and follows the opening of the central observer's record
-history. Journal version zero is the observer's first home reading. Assigning
-one Planck time to every productive update would give
-$3{,}000\,t_P\simeq1.62\times10^{-40}$~s, a conditional scale that needs a
-pulse cadence and a proper-time calibration (Section~\ref{sec:clocks}).
-
-\paragraph{A level-15 patch.}
-A patch of $8{,}326$ observers of the level-15 sphere, with $901$ reporting
-observers, gives its centre $757$ origins through version $24$; the first
-reachable buffer observer is at version $25$, and two dispatch orders gave
-the same readings. At its level-10 ancestor every one of the $5{,}134$
-gateway assignments, the $109$ core records and the $92$ central journal
-readings agreed with the complete level-10 sphere \cite{rsmodel}.
+The largest cut holds $1.13\times10^{-115}$ of the cells of the level-202
+sphere. With the equal cell area of Section~\ref{sec:level202} it covers
+about $3.99\times10^{-62}$~m$^{2}$ of the screen; the fraction says nothing
+about proper three-volume. The runs start from the specified preparation and
+follow the opening of the record history of observer 0. Assigning one Planck
+time to every productive update of observer 0 would give
+$7{,}904\,t_P\simeq4.26\times10^{-40}$~s, a declared local convention and
+no timestamp of any contact; a duration needs a pulse cadence and a
+proper-time calibration (Section~\ref{sec:clocks}).
 
 \paragraph{Matched disks across levels.}
-On the level-10 and level-13 spheres, the disk of radius $256$ about native
-address $1{,}048{,}575$ has the same $98{,}689=1+3\cdot256\cdot257/2$
-addresses, the same three ordered neighbours at every address and the same
-preparation seed. All $48$ bytes of every native material record agree
-between the two disks, and the same observers read the same loads in the same
-order at their accepted contacts. At fixed wiring and seed the local records
-of the law are independent of the sphere level. The centre of the level-202
-region is a corner child of a level-201 triangle, and disks of radius eight
-about the two centres, $109$ observers and $144$ internal gateways each, agree
-on distances, cyclic orders and all $327$ gateway incidences after cyclic
-relabelling. Giving the level-202 receiver the slot priority of its level-201
-parent changes the recorded ingress for $16$ of the $85$ origins that arrive
-through version eight, while every origin and its arrival version stay the
-same \cite{pageswiring}. A comparison of observer records across levels
-therefore needs matched preparations and detector settings as well as matched
-wiring.
+A patch of $8{,}326$ observers of the level-15 sphere, $901$ of them
+reporting, agrees at its level-10 ancestor with the complete level-10 sphere
+in all $5{,}134$ gateway assignments, $109$ core records and $92$ central
+journal readings \cite{rsmodel}. On the level-10 and level-13 spheres the
+disk of radius $256$ about native address $1{,}048{,}575$ has the same
+$98{,}689$ addresses, ordered neighbours and preparation seed, and all $48$
+bytes of every native material record agree between the two disks: at fixed
+wiring and seed the local records of the law are independent of the sphere
+level. The centre of the level-202 region is a corner child of a level-201
+triangle, and disks of radius eight about the two centres agree on
+distances, cyclic orders and all $327$ gateway incidences after cyclic
+relabelling; giving the level-202 receiver the slot priority of its
+level-201 parent changes the recorded ingress of $16$ of the $85$ origins
+that arrive through version eight and no origin or arrival version
+\cite{pageswiring}. A comparison of observer records across levels therefore
+needs matched preparations and detector settings as well as matched wiring.
 
 
 \section{Exact identities of the repair}
@@ -769,8 +795,9 @@ the sealed inputs and the settled receipts.
 \end{proof}
 
 On the 320-observer sphere $65$ admissible orders reproduced all $15{,}360$
-bytes of the material records, and an independent rerun of the material
-census reproduced $1{,}585$ protected records \cite{rsmodel}.
+bytes of the material records, and an independent rerun of the level-202
+cut of radius $2{,}582$ reproduced $1{,}585$ protected records
+\cite{rsmodel}.
 
 \begin{proposition}[Conservation, descent and settlement]
 \label{prop:descent}
@@ -800,8 +827,8 @@ of one. A second service therefore meets no contrast two and is quiet.
 
 \begin{theorem}[Two-link depth]
 \label{thm:depth}
-Call a primary comparison a reader of an earlier one when it consumes a load
-that the earlier one wrote. Every chain of primary material comparisons in
+Call a primary comparison a reader of a preceding one when it consumes a
+load that the preceding one wrote. Every chain of primary material comparisons in
 which each comparison reads the previous one has the form preparation,
 strict write, later comparison, or a part of it, so it has at most two
 writer-to-reader links at every sphere level. On the full sphere of level
@@ -818,7 +845,7 @@ strict write is quiet. A chain of readers therefore ends at the first quiet
 reader, after at most two links. For the count, there are $N$ preparations
 and $E=3N/2$ joint seam opportunities, each with its two endpoint
 preparations in its past, which gives $2E=3N$ comparable pairs. Each
-endpoint read supplied by an earlier strict write adds that write and the
+endpoint read supplied by a preceding strict write adds that write and the
 preparation at its other endpoint to the reader's past, two further pairs per
 read. A strict write has at most four later readers on the trivalent sphere,
 and there are at most $N/2$ strict writes, so the number $R$ of such reads
@@ -826,11 +853,11 @@ satisfies $0\le R\le2N$ and the total $2E+2R$ lies between $3N$ and $7N$.
 \end{proof}
 
 The longest primary chain has two links on complete spheres of levels 2, 5
-and 8 in every tested preparation and in the level-202 material census, where
-an interior witness attains the bound. In the census $405{,}911$ of the
-$460{,}538$ strict writes supplied a later comparison, $38{,}392$ supplied all
+and 8 in every tested preparation and in the level-202 cut of radius
+$2{,}582$, where an interior witness attains the bound. In that cut
+$405{,}911$ of the $460{,}538$ strict writes supplied a later comparison, $38{,}392$ supplied all
 four adjacent readers, and at $12{,}344$ seams the observers compared
-material from two different earlier writes \cite{rsmodel}.
+material from two different preceding writes \cite{rsmodel}.
 
 How far can the effect of one unit of load travel? Two preparations that
 differ by one unit at one home are an elementary source contrast, and the
@@ -864,11 +891,7 @@ $105$ stayed at home, $45$ crossed one seam, eight crossed two and two
 crossed three; the two successive increments of one source settled at
 different homes for $45$ of the $80$ sources. A path of changed transfers
 visits each home at most once, since a home takes at most one strict service
-in a run \cite{rsmodel}. An earlier, separately commissioned load-intervention study gives a finite comparison
-on its archived carriers. Withholding each of its $576{,}998$ indexed strict writes in turn,
-against the unchanged schedule, leaves exactly two observers with a different
-settled load in $576{,}979$ histories and none in the other $19$; across both
-carriers all $621{,}942$ such interventions closed. The \href{https://github.com/muellerberndt/large-defect-collider/blob/65227738cf94125d9d795f996941efe260d80925/science/COLLIDER_RUN_LOG.md}{dated intervention register} identifies those preparations.
+in a run \cite{rsmodel}.
 
 These identities make the material repair a finite, local and
 load-conserving process: observers verify the batch, the descent, the depth
@@ -882,8 +905,11 @@ Sections~\ref{sec:charge} and~\ref{sec:pairs} measure.
 \label{sec:agreement}
 
 Do observers that compare only with their neighbours end with the same record
-of the initial readings, whatever order the comparisons take? The journal
-answers with three theorems.
+of the initial readings, whatever order the comparisons take? In OPH the
+agreed facts of a set of observers are the normal form that their accepted
+comparisons reach, and for a specified set of observers the emergent
+universe is the causal history they agree on \cite{ophconsensus,flagship}.
+The journal answers with three theorems.
 
 \begin{theorem}[Journal closure]
 \label{thm:closure}
@@ -941,7 +967,7 @@ replaces nothing.
 $\sum_i(e_i+1)$ minus the number of productive entries and seals committed so
 far decreases by one at every accepted commit.
 \emph{Local diamond}: two different enabled commits have different owners;
-each reads immutable earlier versions and writes a fresh slot of its owner,
+each reads immutable preceding versions and writes a fresh slot of its owner,
 so executing one leaves the other's inputs, chosen supplier and values
 unchanged, and both orders append the same entries; only one next version is
 enabled at an owner.
@@ -968,7 +994,7 @@ every journal unchanged, at every sphere level.
 
 \begin{proof}
 Version $0$ holds the home reading. By induction every later version is the
-union of earlier tagged readings, the lowest supplying slot and the seal
+union of preceding tagged readings, the lowest supplying slot and the seal
 decision, all functions of the enrolled graph and the initial readings. No
 terminal record is an input.
 \end{proof}
@@ -990,7 +1016,7 @@ in one comparison. For sufficiency replace each slot by $k$ copies; for any
 group of readings the union of their eligible slots holds enough copies by
 the inequality for that union, and Hall's marriage theorem
 \cite{hall1935} gives an assignment. Induction over versions realizes every
-transmission from a reading held one version earlier. The four numbers are
+transmission from a reading held at the preceding version. The four numbers are
 the largest values of $\lceil c(S)/|S|\rceil$ over all seven slot sets, all
 receivers and all versions of the four archives; at level 4, receiver 2165
 acquires $106$ readings at version $51$ through its slot 2 alone.
@@ -1009,91 +1035,73 @@ Theorem~\ref{thm:consensus} requires. Observer 0 of the level-13 sphere
 sealed at version $49{,}152$, the value registered before the run.
 
 \paragraph{In the level-202 region.}
-In the certified region the central observer's journal agrees through version
-$3{,}000$ with the shortest enrolled paths, two literal asynchronous runs on
-the ball of radius $2{,}582$ agree on all $194$ arriving values, versions and
-ports through version $12$, and one registered initial load reaches the central observer through $3{,}000$
-enrolled handoffs, each reproduced by two admissible dispatch orders. A
-reading therefore advances by at most one enrolled gateway per dependent
-update, the causal speed bound of the journal \cite{rs202prefix}.
+The journal of observer 0 agrees with the shortest enrolled paths through
+version $7{,}904$ of the largest cut. Two literal asynchronous runs on the
+cut of radius $2{,}582$ agree on all $194$ arriving values, versions and
+ports through version $12$, one registered initial load reaches observer 0
+through $3{,}000$ enrolled handoffs, each reproduced by two admissible
+dispatch orders, and the supplier route of the radius-$7{,}904$ journal has
+$7{,}904$ handoffs. A reading therefore advances by at most one enrolled
+gateway per dependent update, the causal speed bound of the journal
+\cite{rsSample202,rsSample7904}.
 
 \paragraph{The premise that makes the history unique.}
 Replacing the previous-version requirement by a lookup of whatever version a
-neighbour holds at the request, with the same sphere, enrollment, readings
-and slot rule, keeps the terminal catalogues and makes the journals depend on
-the order: observer 0's first comparison on the 320-observer sphere held four
-readings under ascending priority and $317$ under descending priority. This
-variant breaks the local diamond of Theorem~\ref{thm:consensus}. On a
-seven-observer continuation with an enrolled native six-cycle, an exhaustive
-enumeration visited $1{,}419$ reachable prefixes; all $6{,}964$ competing
-update pairs commuted with identical values, suppliers and writer versions,
-and the $122{,}060{,}266{,}651{,}867{,}408$ complete orders of the actors had
-one terminal journal. On $59$ prefixes every reading had arrived while a seal
-was pending, so the completeness of a journal includes its seals
+neighbour holds at the request keeps the terminal catalogues and makes the
+journals depend on the order: observer 0's first comparison on the
+320-observer sphere holds four readings under ascending priority and $317$
+under descending priority, since the variant breaks the local diamond of
+Theorem~\ref{thm:consensus}. On a seven-observer continuation with an
+enrolled native six-cycle, all $6{,}964$ competing update pairs of the
+$1{,}419$ reachable prefixes commute, and the
+$122{,}060{,}266{,}651{,}867{,}408$ complete orders of the actors have one
+terminal journal; on $59$ prefixes every reading has arrived while a seal is
+pending, so the completeness of a journal includes its seals
 \cite{rsmodel}.
 
 \paragraph{What reaches an individual history.}
-A fork shows a joint reading with two necessary inputs. On the 320-observer
-sphere observer 66's load travelled along the disjoint routes
-$66\to67\to64$ and $66\to1\to3$. At version two, observer 64 also held the
-reading of 51 and observer 3 that of 12, and neither arm held the other's
-exclusive reading. At version three, observer 0 recovered both through its
-enrolled gateways and could form their sum (Table~\ref{tab:fork}). A shared
-fact can also miss a history: a detector bit of station 52 changed from one
-to zero and station 55, which received a copy of the comparison, recorded the
-same change, while observer 13's material record and its journal of $317$
-entries were identical in the two runs. Changing the initial readings of
-observers 8 and 20 instead changed observer 13's entries at versions 3 and 4.
-Reversing the collar phase at all $24$ admitted sources flipped all $24$
+On the 320-observer sphere observer 66's load travelled along the disjoint
+routes $66\to67\to64$ and $66\to1\to3$, each arm also carrying a reading the
+other lacked, and at version three observer 0 recovered both through its
+enrolled gateways and could form their sum. A shared fact can miss a
+history: a changed detector bit at station 52, copied to station 55, left
+observer 13's material record and its journal of $317$ entries identical,
+and reversing the collar phase at all $24$ admitted sources flipped all $24$
 local reunion outcomes and left all $320$ journals byte-identical, as
-Proposition~\ref{prop:invariance} states. Across the sphere, changing a
-source's initial load changed the journal entry at all $100{,}498$ reachable
-source--receiver pairs and at none of the other $1{,}902$ pairs
-\cite{rsmodel,pagesforces}.
-
-\begin{table}[!htb]
-\centering
-\small
-\caption{A fork with two necessary inputs at reunion, read by observer 0 on
-the 320-observer sphere. Each preparation reruns the material repair with one sealed
-home load changed and ballots, enrollment and priorities kept.}
-\label{tab:fork}
-\begin{tabular}{@{}lccr@{}}
-\toprule
-Preparation & Reading of 66 at 64 and 3 & Readings of 51 and 12 at 0 & Sum at 0 \\
-\midrule
-registered & $0$, $0$ & $1$, $2$ & $3$ \\
-home load of 66 changed & $1$, $1$ & $1$, $2$ & $3$ \\
-home load of 51 changed & $0$, $0$ & $2$, $2$ & $4$ \\
-home load of 12 changed & $0$, $0$ & $1$, $0$ & $1$ \\
-\bottomrule
-\end{tabular}
-\end{table}
+Proposition~\ref{prop:invariance} states. Changing a source's initial load
+changed the journal entry at all $100{,}498$ reachable source--receiver
+pairs and at none of the other $1{,}902$ \cite{rsmodel,pagesforces}.
 
 \paragraph{Transport.}
 With one entry per gateway and per comparison, a local first-in first-out
-queue delivers every home reading to every reachable observer with its
-original load and changes first arrivals: $5{,}980$ of the $6{,}400$ readings
-on level 1 and $98{,}854$ of the $100{,}498$ on level 2 arrive later, by up to
-$69$ and $298$ comparisons. A bounded service that collects each reachable
-observer's three gateway disclosures then certifies completion locally
-\cite{rsmodel}.
+queue delivers every home reading to every reachable observer and delays
+$5{,}980$ of the $6{,}400$ first arrivals on level 1 and $98{,}854$ of the
+$100{,}498$ on level 2, by up to $69$ and $298$ comparisons; a bounded
+service that collects each reachable observer's three gateway disclosures
+then certifies completion locally \cite{rsmodel}.
 
 The chain establishes one public history per observer under every maximal
-schedule, checked on complete spheres to the seal and in the certified
-region to version $3{,}000$. Its storage grows with the enrolled component, a
-component of $n$ observers holding $n^{2}$ observer--origin memberships at
-closure; a fundamental realization of the journal needs a local capacity or
-compression construction.
+schedule, checked on complete spheres to the seal and in the level-202
+region to version $7{,}904$. A component of $n$ observers holds $n^{2}$
+observer--origin memberships at closure, and the remaining link to a
+fundamental realization of the journal is a theorem that bounds its storage
+by a local capacity or compression construction.
 
 
 \section{Clocks from level 10 to level 202}
 \label{sec:clocks}
 
 How does an observer tell how long something took, and do clocks in
-different places and on different spheres run at the same rate? A journal
-orders arrivals and says nothing about durations; the cell clock measures
-them.
+different places and on different spheres run at the same rate? In OPH time
+is no background parameter: an observer's clock is its own calibrated
+record, two clocks are compared on shared events, and any shared time is
+reconstructed from such comparisons on a stated domain \cite{ophobservers}.
+A journal orders arrivals and says nothing about durations; the cell clock
+measures them. In every reading below the hand counts booked exposure, and
+the law fixes no duration per journal version. The level-10 fits and their
+transfer to the radius-$3{,}000$ core use receipts of the archive release
+that precedes the electric seams \cite{rsclockunits}; the beacons are read on
+the radius-$3{,}000$ journal with an added hand instrument.
 
 \begin{proposition}[What times a journal]
 \label{prop:modular}
@@ -1124,14 +1132,13 @@ and $(0,1,8)$ agree on two events and disagree on the third. A rate therefore
 needs the hand.
 
 \paragraph{The cell clock on the complete spheres.}
-On the complete level-10 sphere every granted terminal appointment was read
+On the complete level-10 sphere every granted terminal appointment is read
 in matched cosine and sine cohorts at $33$ exposures, $3{,}785{,}140$
 observers per arm. The fitted frequencies are $1.381997$ outbound and
 $1.381940$ on the corrected round trip, with simultaneous 99\% enclosures
-$[1.381823,1.382175]$ and $[1.381837,1.382028]$; on the level-13 sphere the
-simultaneous 95\% band is $1.381955$--$1.381978$. All contain
+$[1.381823,1.382175]$ and $[1.381837,1.382028]$, both containing
 $\Delta=(5-\sqrt5)/2=1.381966$, the gap that the cell fixes. On the level-10
-sphere and in the certified region the fits for the two stock classes, held
+sphere and in the radius-$3{,}000$ cut the fits for the two stock classes, held
 reference and formed pair, and the two arms range from $1.381938$ to
 $1.382123$, and every one of the $244$ clock-quadrature counts is consistent
 with $\Delta$ at the simultaneous 99\% bound \cite{rsmodel}.
@@ -1141,70 +1148,77 @@ One booked pulse of $\pi/6$ advances the hand by $\Delta/12=0.115164$
 revolutions. On the level-10 sphere, $3{,}528{,}248$ outbound reference
 bookings give $0.11516563$ revolutions per pulse, with the joint 99\% count
 enclosure $[0.11515102,0.11518082]$. That calibration, with nothing
-refitted, predicts all $32$ clock-quadrature counts of the certified region
-at $2{,}438{,}364$ appointments, across both stock classes and both arms, and
+refitted, predicts all $32$ clock-quadrature counts of the radius-$3{,}000$
+cut at $2{,}438{,}364$ appointments, across both stock classes and both arms, and
 every count falls inside its simultaneous predictive bound. A target clock
 $0.1\%$ slower exceeds the bounds on $13$ counts, and one $0.1\%$ faster on
 nine. Inverting the counts gives a common ratio of level-202 to level-10
-hand frequency between $0.99975254$ and $1.00018563$ at joint 99\% coverage.
-The transfer also runs backwards: the frequency $1.382059$ per exposure
-fitted on $2{,}273{,}398$ bookings of the certified region predicts all eight
-held-out fractions of $12{,}831$ level-13 formed-pair bookings inside their
-99\% bounds \cite{rsclockunits,pagesholography}.
+hand frequency between $0.99975254$ and $1.00018563$ at joint 99\% coverage
+\cite{rsclockunits,pagesholography}.
 
 \paragraph{Beacons.}
-In the certified region an added clock experiment compares a distant beacon
-with the central hand. One beacon sends seven labelled turns, at
-appointments $9$ to $61$, and the central observer reads them at $10$ to
-$62$. The ratio of beacon period to central period is $0.999975$ (99\%:
-$0.999103$--$1.000848$). Doubling only the central exposure gives $0.499981$,
-or $0.999961$ after correction, so the comparison resolves a change of rate.
-Two other beacons give $1.000062$ and $1.000059$ with intervals of the same
-width \cite{pagesholography}.
+In the radius-$3{,}000$ cut an added clock experiment compares a distant
+beacon with the hand of observer 0. One beacon sends seven labelled turns,
+at appointments $9$ to $61$, and observer 0 reads them at $10$ to $62$. The
+ratio of beacon period to receiving period is $0.99997528$ (99\%:
+$0.999103$--$1.000848$). Doubling only the receiving exposure gives
+$0.499981$, or $0.999961$ after correction, so the comparison resolves a
+change of booked rate. Two other beacons give $1.000062$ and $1.000059$ with
+intervals of the same width \cite{pagesholography}. A common exposure per
+appointment and a delivery of one appointment imply a ratio of one by
+themselves, so the beacons check the booked hand and give no evidence of
+equal proper clock rates in the reconstructed geometry. A hand carried along the custody
+path of one report on the level-1 sphere reads the exposure it is given: an
+added service with the hand parked leaves the second booked tick unread
+(probability $0$ to $0.003913$), and the same service with the hand enabled
+reads it ($2.494829$ to $2.503406$ ticks, simultaneous 99\%)
+\cite{rsOpenwave}.
 
 \paragraph{Journals carry no hand sample.}
 Reassigning strictly increasing readout durations after the terminal
 appointment leaves every material click and every journal field unchanged,
-so the archive fixes no rate per journal update. A control shows how a
-coupling would appear. On the level-1 sphere observer 5 made $11$ productive
-updates and sealed at version $12$. Three hand programs on matched
-preparations, a parked hand, one $\pi/6$ pulse per committed version and one
-pulse per arriving reading, are distinguishable on the same arrivals: the
-smallest separation in click probability at the first update is $0.10261$,
-against a simultaneous 99\% half-width of $0.00583$ over all $36$ rates.
-Calling one pulse a tick fixes a local clock unit \cite{rsmodel}. A count
-readout needs no hand: with observer 5 at version $0$ as the lower tip, its
-upper tips at versions $1$, $2$, $3$, $4$, $6$ and $8$ bound intervals of the
-authenticated journal order with $2$, $6$, $10$, $19$, $42$ and $75$ events,
-and with version $2$ as the reference the version-8 readout is
-$(75/6)^{1/4}=1.88030$; a proper-time ratio from such counts requires the
-controlled count-volume limit of the spacetime paper on a family of
-calibrated intervals \cite{ophspacetime}.
+so the archive fixes no rate per journal update. On the level-1 sphere three
+hand programs on matched preparations, a parked hand, one $\pi/6$ pulse per
+committed version and one per arriving reading, are distinguishable on the
+same arrivals of observer 5, by at least $0.10261$ in click probability
+against a simultaneous 99\% half-width of $0.00583$, so calling one pulse a
+tick fixes a local clock unit \cite{rsmodel}. Counts give a second clock:
+the flagship's corollary on proper-time ratios from record counts reads
+$(|I|/|J|)^{1/4}$ on interior timelike diamonds of a calibrated family
+\cite{flagship}, and on observer 5's authenticated order the intervals to
+its versions $2$ and $8$ hold $6$ and $75$ events, a readout of
+$(75/6)^{1/4}=1.88030$ that is a proper-time ratio once the intervals belong
+to that family \cite{ophspacetime}.
 
 \paragraph{The absolute scale.}
 Part (c) of Proposition~\ref{prop:modular} has a concrete form on the
-level-2 records. Assigning $1$~ns and $0.299792458$~m, or $2$~ns and
-$0.599584916$~m, to each calibrated pulse and each gateway hop preserves every
-preparation, clock angle, click and version, and gives a hop-per-pulse signal
-the speed $c$ in both assignments; receiver 14's eight-hop receipt then spans
-$2.398339664$~m in $8$~ns or $4.796679328$~m in $16$~ns \cite{rsclockunits}.
-If one booked pulse lasts one Planck time, the hand runs at
-$2.1361594\times10^{42}$~Hz, with the 99\% count enclosure
-$[2.135888,2.136442]\times10^{42}$~Hz.
+level-2 records: assigning $1$~ns and $0.299792458$~m, or $2$~ns and
+$0.599584916$~m, to each calibrated pulse and gateway hop preserves every
+preparation, clock angle, click and version and gives a hop-per-pulse signal
+the speed $c$ in both assignments \cite{rsclockunits}. If one booked pulse
+lasts one Planck time, the hand runs at $2.1361594\times10^{42}$~Hz (99\%
+count enclosure $[2.135888,2.136442]\times10^{42}$~Hz).
 
-\paragraph{A birth comparison and a clock reading.}
-At a strict birth, a connected reader compares the weak labels with the
-compensating electric shift. A quiet primary contact is the identity on
-the released stocks and the electric link. Repeating these identities
-preserves the birth phase before any separately scheduled dynamics. A
-frequency requires distinct phases and a clocked interval between them
-\cite{rsmodel}.
+\paragraph{A second clock on the same lines.}
+In the effective description an excitation's rest phase is a global phase
+that no detector registers; what an observer can record of it is a beat
+between two alternatives on its own clock, the tremble at twice the rest
+frequency \cite{flagship}. On one cell an added battery gains rungs at the
+six level differences that the owner reads on its own hand, from
+$(\sqrt5-1)/2$ to $(5+\sqrt5)/2$; one ratio, $0.999933$ fixed on the line
+at $3$, holds out the other five lines within $0.0041$. The agreement is
+supplied by construction, since the battery rung is a rate on the owner's
+booked exposure: a battery running $3\%$ fast passes the same held lines at
+ratio $0.971$, while a planted nonlinear battery misses by $0.042$
+\cite{rsExperiments}. The battery is a second clock at the same lines and
+prices no energy. The remaining link for a rest beat is the experiment that
+reads the energy of the gap with no exposure booked.
 
 The chain establishes one clock unit, the booked pulse, that observers carry
-from the level-10 sphere to the level-202 region and back without
-refitting, at a precision that rejects a $0.1\%$ shift. A rate in seconds
-needs one independently identified physical frequency recorded beside the
-hand.
+from the level-10 sphere to the level-202 region without refitting, at a
+precision that rejects a $0.1\%$ shift. The remaining link
+for a rate in seconds is the experiment that records one independently
+identified physical frequency beside the hand.
 
 
 \section{Ranging, shells and causal order}
@@ -1220,7 +1234,7 @@ authenticated dependencies give a causal order.
 By Theorem~\ref{thm:closure} the readings that observer $O$ first holds at
 version $k$ come from origins at exactly $k$ enrolled gateways. On the
 complete 80-observer sphere the numbers of first receipts at versions $0$, $1$
-and $2$ were $1$, $3$ and $6$ for observer 7 and $1$, $2$ and $4$ for
+and $2$ are $1$, $3$ and $6$ for observer 7 and $1$, $2$ and $4$ for
 observer 64, so the two catalogues grow outward from different centres. A
 shell index counts handoffs. A proper radius from a clocked light signal needs
 in addition a propagation law and a clock calibration, and at one reception
@@ -1247,7 +1261,7 @@ and \path{distinct_points_exceed_prediction} in
 \path{Lean/Geometry/RadialModeReadout.lean}.
 
 On the level-1 sphere the first receipts and their suppliers selected the
-eight-seam path $7,5,2,24,27,25,66,67,64$ before any pulse was read. With
+eight-seam path $7,5,2,24,27,25,66,67,64$ before any pulse is read. With
 $524{,}288$ matched terminal draws per word, opposite native port pulses at
 sources 5 and 67 gave the one-hop receivers 7 and 64 click contrasts of
 $0.24506$ and $0.19003$ (simultaneous 99\% error bound $0.00239$), while the
@@ -1257,7 +1271,7 @@ advancing with $H=3I-A_{\rm path}$ at a common dwell $\pi/6$ with a signed
 reference detector at each end, then measured range. Local endpoint launches
 measured the gains; sampling times congruent to $0$ or $1$ modulo $4$
 supplied the first two coefficients and the other times the held third
-reading. Only after inference were the ranges compared with the recorded path
+reading. The ranges are compared with the recorded path only after inference
 (Table~\ref{tab:radial-guide}). The two independently inferred ranges sum to
 $8.041$ for source 5 and $7.977$ for source 67 on the eight-seam baseline.
 Cutting the middle seam gave a distant signal consistent with zero, and an
@@ -1291,8 +1305,8 @@ zero second frequency difference. Observers 7 and 64 measure $0.0821$ to
 $0.0838$ and $0.0821$ to $0.0837$ radians per tap (joint 99\%), while an
 equal-spacing control gives an interval of $\pm0.00077$ about zero
 \cite{pagesholography}. The third-mode identity needs an independent field
-reading: in the certified region three sine projections of each of $163$
-single arrivals at the central observer obey the identity to rounding, while
+reading: in the radius-$3{,}000$ cut three sine projections of each of $163$
+single arrivals at observer 0 obey the identity to rounding, while
 shifting the analysis epoch by one version moves every inferred fraction by
 $1/18$ with all arrivals fixed.
 
@@ -1317,17 +1331,17 @@ $\varepsilon\ge(2-\sqrt3)/(2+\sqrt3)$.
 \end{proof}
 
 An added gated echo meets exactly this configuration. About centre
-$573{,}049$ on level 13 and centre $1{,}431{,}127{,}786$ in the certified
-region, three stations sit at equal echo distance from the centre and at
+$573{,}049$ on level 13 and centre $1{,}431{,}127{,}786$ in the
+radius-$3{,}000$ cut, three stations sit at equal echo distance from the centre and at
 twice that distance from each other, and across six sets of four stations
 the $36$ two-way ranges need at least one range per set changed by $7.18\%$
 or more to fit one flat space. First returns over $1$, $2$ and $4$ gateways
 took $2$, $4$ and $8$ ticks, and the first two predict the third
 \cite{ldcsim}. Native records give no transverse ruler: among the
-$2{,}438{,}364$ bookings of the certified region and $189{,}952$ of a level-13
+$2{,}438{,}364$ bookings of the radius-$3{,}000$ cut and $189{,}952$ of a level-13
 shard no triangle has three booked sides, a closed transverse echo returned
 after six pulses one way and eight the reverse, and in a survey of $344$
-observers of the certified region all $424$ mutually enrolled links join
+observers of that cut all $424$ mutually enrolled links join
 different receipt depths, so annuli one layer wide have zero cycle rank
 \cite{pageshistory,pagesforces}.
 
@@ -1361,28 +1375,40 @@ $1.030776$.
 
 \subsection{Causal order}
 
-Each productive commit of a journal reads its own previous snapshot and cites
-for every reading it adds a gateway, the supplying observer and the supplier's
-previous version. These authenticated dependencies give a finite strict
-partial order at each observer, to which the finite causal-set theorem
-applies (\path{Lean/ObserverPatchHolography/Provenance/CausalInterval.lean}).
+The source-derived causal precursor theorem of the flagship builds a causal
+order with one time and three space directions from who read whose record:
+every authenticated finite event log, with the height of the longest chain
+of reads ending at each event, has an injective placement in a carrier with
+one time direction and the three directions of the rank-three response that
+sends every generated precedence into the future cone and makes distinct
+events of equal height spacelike (\path{finiteLog_has_separated_forwardCausalPlacement}
+in \path{Lean/Geometry/SourceDerivedSpacetimeCarrier.lean}) \cite{flagship}.
+The height is no operational clock. Each productive commit of a journal
+reads its own previous snapshot and cites for every reading it adds a
+gateway, the supplying observer and the supplier's previous version. These
+authenticated dependencies form such a log at each observer and satisfy the
+axioms of a finite causal set
+(\path{Lean/ObserverPatchHolography/Provenance/CausalInterval.lean}), so the
+theorem applies to every journal of the law.
 
-In the certified region the complete past of the central observer's sixteenth
-update holds $1{,}951$ preparation and commit events at $344$ observers, with
-$5{,}878$ direct dependencies: $1{,}607$ local preceding snapshots and
-$4{,}271$ peer snapshots that delivered readings
-(Table~\ref{tab:order}). The receiver at the central observer's gateway slot
-zero reconstructs $2{,}031$ events through its own version $16$; the two pasts
-share $1{,}811$ events, and all $5{,}433$ direct dependencies of the shared
-events agree in both reconstructions. For the central observer the load,
-ingress and version agree with the released journal for all $344$ archived
-entries through the tip \cite{rsmodel}.
+In the level-202 region the complete past of the sixteenth update of
+observer 0 holds $1{,}951$ preparation and commit events at $344$ observers,
+with $5{,}878$ direct dependencies: $1{,}607$ local preceding snapshots and
+$4{,}271$ peer snapshots that delivered readings (Table~\ref{tab:order}).
+The receiver at gateway slot zero of observer 0 reconstructs $2{,}031$
+events through its own version $16$; the two pasts share $1{,}811$ events,
+and all $5{,}433$ direct dependencies of the shared events agree in both
+reconstructions. Both pasts are parts of one canonical order, so this
+agreement checks the reader. For observer 0 the load, ingress and version
+agree with the released journal for all $344$ archived entries through the
+tip \cite{rsmodel}.
 
 \begin{table}[!htb]
 \centering
 \small
-\caption{The causal past of the central observer of the certified region.
-The interval runs from the central preparation to the tip, both included.}
+\caption{The causal past of observer 0 in the level-202 region. The
+interval runs from the preparation of observer 0 to the tip, both
+included.}
 \label{tab:order}
 \begin{tabular}{@{}rrrr@{}}
 \toprule
@@ -1397,8 +1423,9 @@ $16$ & $1{,}951$ & $455$ & $73{,}603$ \\
 
 \begin{proposition}[No flat line]
 \label{prop:oneplusone}
-The $19$-event interval between the central preparation and its version $4$
-has no order-preserving placement in flat $1+1$-dimensional Minkowski space.
+The $19$-event interval between the preparation of observer 0 of the
+level-202 region and its version $4$ has no order-preserving placement in
+flat $1+1$-dimensional Minkowski space.
 \end{proposition}
 
 \begin{proof}
@@ -1421,7 +1448,7 @@ neither range nor motion. Raising every event of one first-version neighbour
 to a common depth $h$ preserves all $171$ comparisons whenever $h^{2}<4311$,
 and at $h=40$ the four first-version stations span three dimensions and the
 range to that neighbour moves from $75$ to $85$ chart units. A placement in
-which the central observer approaches the plane of its landmarks, crosses it
+which observer 0 approaches the plane of its landmarks, crosses it
 at version two and recedes reproduces all $171$ comparisons as well as the
 placement at rest, with equal proper durations since $101^{2}-20^{2}=99^{2}$.
 A fifth landmark separates the two ranges only once its own position is
@@ -1433,34 +1460,73 @@ its versions $4$, $8$, $16$ and $32$ hold $15$, $62$ events on level 1; $16$,
 $60$, $318$ on level 2; $18$, $57$, $343$, $2{,}801$ on level 3; and $16$,
 $58$, $301$, $2{,}602$ on level 4. On level 4, $887{,}190$ of the unordered
 pairs of the $2{,}602$-event interval are comparable, an ordering fraction of
-$0.26218$; level 3 gives $0.26531$. The four-dimensional ordering-fraction
-proposition predicts $1/10$ for growing intervals on its calibrated family
-\cite{ophspacetime}. On the 320-observer sphere the $800$-event primary
-material orders of two controlled preparations embed exactly in flat $2+1$
-and $3+1$ dimensions with integer coordinates. A cell's ports admit no
-separable radial assignment: for one stock with a continuous generator
-$H=L/2+D$, $L$ the Laplacian of the seams and gateways and $D$ diagonal, the
-signed response from one cell's gateway profile to a neighbour's interior
-profile has the quadratic coefficient
-$-q''(0)=\langle v,(H-EI)^{2}u\rangle=m/(4\sqrt{27})$, with $m\in\{4,5\}$ the
-number of two-hop paths, where a product of two fixed radial profiles
-predicts zero; all $1{,}260$ directed gateways of the 20-, 80- and 320-cell
-spheres give a positive coefficient \cite{rsmodel}.
+$0.26218$; level 3 gives $0.26531$. In the level-202 region the past of
+version $48$ of observer 0 holds $48{,}836$ events on both the
+radius-$3{,}000$ and the radius-$7{,}904$ cut; its interval from version $0$
+has ordering fraction $0.238915$ with $11{,}691$ interior events, and the
+order that counts every consultation gives $0.220197$ on the
+$128$-version interval. The source-record causal and count limit of the
+flagship proves the ordering fraction $1/10$ on a calibrated family of
+records with three space directions, against $8/35$ in flat $2+1$
+dimensions \cite{flagship}; the journal order sits near the $2+1$ value, an
+order of records stored on a two-dimensional screen that fixes neither a
+duration nor a dimension \cite{rsCosmology}. On the 320-observer sphere the
+$800$-event primary material orders of two controlled preparations embed
+exactly in flat $2+1$ and $3+1$ dimensions with integer coordinates, and
+first arrivals of journal entries are blind to a gap, since a mass term
+leaves the support of a wave unchanged \cite{rsmodel}. The remaining link to
+three space directions is the experiment that reads three calibrated
+bearings in the 19-event interval: the nonplanar placement lifts one source
+by $28.07^\circ$ and predicts the angles $116.44^\circ$, $116.44^\circ$ and
+$119.38^\circ$, and bearings within $2^\circ$ of these exclude every planar
+arrangement.
 
-Read as a field on the observers, the indicator of the readings the central
-observer holds at versions $0$, $1$ and $2$ satisfies no uniform
-nearest-neighbour wave recurrence $\delta_t^{2}f=a\,\Delta f+b\,f$ on the
-enrolled graph: the centre fixes $b=0$, the one-hop shell $a=1/2$, and the
-two-hop shell requires $a=1$. An ideal first-detection reader cannot tell a
-gapped wave from a gapless one with the same signal speed, since a mass term
-leaves the support of a wave unchanged, so first arrivals of journal entries
-are blind to a gap \cite{rsmodel}.
+\subsection{Charts, rulers and signals}
+
+In OPH a frame is a family of observers who exchange signals and compare
+clocks, and a boost is the correspondence between the records of two such
+families. The records of a spherical screen are caps, their agreed order is
+containment, and the conformal maps of the sphere, which form the Lorentz
+group, preserve it; relativity follows for named observers once one
+identified signal with a round cone, a clock and a family in motion are read
+on the same events \cite{flagship,ophspacetime}.
+
+A reader places the agreed records of a complete sphere in a chart. On the
+spheres of levels 1 to 4 the consensus chart, a hyperboloid with two space
+directions and one time, keeps $90.1$, $92.5$, $96.5$ and $97.2\%$ of the
+agreed record pairs, against $81.4$ to $82.4\%$ for a chart without places,
+and its Lorentz maps order every pair as the chart does
+\cite{ldcsource}. A chart point is no observer, chart time is no clock and
+chart distance is no range. The two rulers that a reader compiles from first
+receipts and read chains fit a flat chart to $0.10$ to $0.21\%$ when every
+gateway is enrolled, and on the registered spheres of levels 6 to 8 they miss
+it by $2.5$ to $5.4\%$ on average; the front of first receipts has six
+sides, a property of the wiring that stores the records \cite{rsPremises}.
+
+A signal race on the level-6 sphere asks which identified signal is fastest
+in every bearing. With every gateway enrolled, a released field pulse at the
+envelope peak of a $16$-record carrier is one function of the chain range,
+with mean misfit $0.70\%$ over $300$ pairs, a roundness that the regular
+wiring supplies. On the registered enrollment no declared face chart gives
+one function of range, and the ring chart reaches $0$ of $24$ reflectors.
+Which channel returns first follows from the declared number of face steps
+per committed record \cite{rsExperiments}. On a periodic planar stencil with
+the declared face update, two freely evolving wave trains give a clock and a
+ruler whose coordinate map approaches a Lorentz boost, with an error that
+falls as the inverse square of the period; at period $512$ the held
+waveform at seven receivers is met within $0.01606$, against $0.89754$ for a
+common time. On the same stencil a sharp front runs $\sqrt6$ times faster
+than the long waves, and on the regular screen with one exchange per field
+step directed neutral tags reach squared speeds $3/4$ and $9/16$ against
+the long-wave value $1/2$ \cite{rsOpenwave}. The remaining link for
+covariance is the experiment that times one identified signal in every
+bearing on one observer's own clock and ruler and finds one limiting
+speed.
 
 The chain establishes observer-centred shells on the enrolled graph, range
-in one calibrated channel, an echo ruler that is no flat ruler, and a causal
-order that embeds in flat $2+1$ and $3+1$ dimensions and excludes $1+1$.
-Proper areas and transverse ranges need a great-circle or transverse survey
-on the same region.
+in one calibrated channel, an echo ruler that is no flat ruler, a causal
+order that embeds in flat $2+1$ and $3+1$ dimensions and excludes $1+1$, and
+a boost on a declared planar stencil.
 
 
 \section{Currents and charge}
@@ -1501,58 +1567,41 @@ stated map is onto it, and $\operatorname{diag}(z^{2}A,z^{-3}B)=I$ forces
 $A=z^{-2}I_3$ and $B=z^{3}I_2$ with $z^{6}=1$, six elements.
 \end{proof}
 
-By the finite gauge theorem, a faithful closed twelve-dimensional response
-with a positive trace form, on which the carrier rotations act by inner
-automorphisms, has this Lie type \cite{ophgauge}. The generator algebra
-satisfies these premises. To apply the theorem to observer records one
-must also check that the reader distinguishes the directions. For the
-booked held-code instrument the reference is retained and the electric
-link is discarded. A matrix entry $U_{ki}$ carries a flux shift
-$f=q_k-q_i$. Write $U_f$ for the entries with shift $f$. The 24-blade
-reader's interference with the identity arm has a factor
-$\overline{\operatorname{Tr}U_f}$, which vanishes for $f\ne0$. Its two
-transverse weak blades therefore have zero signed response. At the twelve signed port exposures the
-corrected $12\times24$ calibration matrix has numerical rank ten on each
-of the $120$ signed charts. On the uncorrected arm, $90$ charts give rank
-ten and $30$ give rank nine. Concatenating the $24$ distinct readout
-columns of every chart gives rank twelve on both arms. Charts expose
-different combinations of the port directions. Repeating a shot on one
-chart does not restore its null directions; preserving the chart label
-and combining distinct readings can distinguish all twelve ports. These
-are calibration ranks \cite{rsElectricReaders}. For the level-202
-radius-$3{,}000$ reporting core, the surveyed detector acquired
-$2{,}438{,}364$ bookings among $13{,}504{,}501$ observers. Of $346{,}505$
-held-code signed trials, $263{,}748$ used chart 30, the chart selected
-by enrollment before examining the signs. Each of its settings had at
-least $395$ trials. Conditional on those settings and independent Born
-draws, the simultaneous two-arm $95\%$ spectral error bound was
-$0.633630$. The largest corrected singular value was $0.634052$ and
-the largest raw value $0.301602$, giving rank lower bounds one and zero,
-respectively. At radius $7{,}904$ the same seed supplied
-$16{,}915{,}901$ terminal acquisitions among $93{,}721{,}681$ reporting
-owners. There were $2{,}412{,}415$ held signed trials, including
-$1{,}838{,}235$ on chart 30 with at least $3{,}034$ per setting.
-The simultaneous two-arm $95\%$ spectral error bound fell to $0.235773$,
-giving rank lower bounds five after correction and zero on the raw arm.
-These are bounds for the enrolled chart at each radius \cite{rsSample202,rsSample7904}.
-The separately settled whole level-13 sphere supplied $242{,}209{,}227$
-terminal acquisitions and $34{,}524{,}431$ held signed trials
-among $1{,}342{,}177{,}280$ observers. Chart 30 was most
-frequently enrolled, with $26{,}293{,}208$ trials and at least
-$45{,}010$ per setting. Its simultaneous two-arm
-$95\%$ spectral bound was $0.061986$. The data resolve
-at least $10$ directions after correction and
-$3$ on the raw arm at that chart \cite{rsSampleLevel13}.
-Across the whole federation the gauge theorem
-also consumes closed overlap histories with the same implementers; sphere
+By the gauge Lie-type forcing theorem of the flagship, a faithful closed
+twelve-dimensional response with a positive trace form, on which the
+carrier rotations act by inner automorphisms, has this Lie type
+\cite{flagship,ophgauge}. The generator algebra satisfies these premises,
+and a reader that distinguishes the twelve directions carries them to
+observer records. On the booked held-code instrument, which keeps the
+reference and discards the electric link, an entry $U_{ki}$ carries the flux
+shift $f=q_k-q_i$, and the interference of the $24$-blade reader with the
+identity arm has the factor $\overline{\operatorname{Tr}U_f}$, which vanishes
+for $f\ne0$; its two transverse weak blades have zero signed response. The
+corrected calibration has rank ten on each of the $120$ signed charts and
+the raw arm rank ten or nine. On an enrolled chart the null spaces of the
+two arms meet only at zero, so the two menus together have rank twelve, and
+the $24$ readout columns of all charts together have rank twelve on both
+arms \cite{rsElectricReaders}. From simulated counts on the most enrolled chart,
+the spectral test certifies at least one corrected direction in the
+radius-$3{,}000$ cut ($263{,}748$ of $346{,}505$ held signed trials;
+simultaneous two-arm $95\%$ bound $0.633630$ against the largest corrected
+singular value $0.634052$), at least five in the radius-$7{,}904$ cut
+($1{,}838{,}235$ trials, bound $0.235773$) and at least ten on the whole
+level-13 sphere ($26{,}293{,}208$ trials, bound $0.061986$)
+\cite{rsSample202,rsSample7904,rsSampleLevel13}; a projection test on the
+two most enrolled charts of the radius-$3{,}000$ cut certifies at least five
+\cite{rsElectricReaders}. Across the federation the gauge theorem also
+consumes closed overlap histories with the same implementers: sphere
 observers recorded $40$ signed chart words spanning $20$ proper maps, which
 generate all sixty after the local frames are identified, and five of twelve
 enrolled five-gateway circuits on level 13 decoded a nonidentity map with its
-signed lift. On the fresh radius-$7{,}904$ cut, $7{,}339{,}987$ of $46{,}843{,}056$ closed faces carry exactly one strict collar mark, hence a nonzero signed sum, and no
-booking uses that integer as a link phase. The electric seam flux is an
-abelian link field, and the native colour holonomy is trivial; the physical
-quotient of $S(U(3)\times U(2))$ is fixed by a same-source response to a
-seam-link phase.
+signed lift. In the radius-$7{,}904$ cut, $7{,}339{,}987$ of $46{,}843{,}056$
+closed faces carry exactly one strict collar mark, hence a nonzero signed
+sum, and no booking uses that integer as a link phase. The electric seam
+flux is an abelian link field and the native colour holonomy is trivial. The
+remaining link to the global group, a quotient of $S(U(3)\times U(2))$, is
+the experiment that reads a same-source response of the transported code to
+a seam-link phase.
 
 \subsection{Whole units at released sites}
 
@@ -1582,8 +1631,16 @@ all $49$ columns and the composition are the Lean modules
 \cite{rsmodel}.
 \end{proof}
 
-Observers test the theorem at a released site in the certified region. On
-fresh copies of the rank-13 strict repair of observers $1{,}430{,}275{,}750$
+The owners' Gauss comparison fixes the gain of the seam rule: on every
+finite owner graph only gain one keeps every owner's Gauss reading and makes
+every closed cut equal its enclosed material reading (standalone Lean file
+\texttt{SeamGain} of the law folder) \cite{rsPremises}. On the three strict
+births of the complete level-1 sphere, gain one gives whole units equal to
+the enclosed charge, gain one half gives halves, and gains zero and two give
+whole units that differ from the enclosed material reading.
+
+Observers test the theorem at a released site in the radius-$3{,}000$ cut.
+On fresh copies of the rank-13 strict repair of observers $1{,}430{,}275{,}750$
 and $1{,}430{,}275{,}929$, three separate receivers keep their registered
 single loads and are prepared together in an antisymmetric colour singlet,
 so each holds charge $+1/3$. The source and the three receivers read their
@@ -1604,38 +1661,67 @@ the upper component of repeated prepared-stock assays, simultaneous 95\%.
 An added four-pulse colour meter on the weak half gave zero dark readings in
 $2{,}098{,}705$ accepted trials, so the triplet weight is below $0.310\%$ in
 all $32$ preparations at simultaneous 95\%, against $3.57\%$ dark readings in
-a mixed triplet control \cite{pagesparticles}.
+a mixed triplet control \cite{pagesparticles}. The remaining link for the
+unit itself is the experiment that reads a response of the code to a
+seam-link phase, which fixes the zero of charge per unit of load as a record
+of the law.
 
 \subsection{Thirds on the code}
 
-The code itself carries thirds. On level 13 the three colour levels respond
+The finite matter image theorem of the flagship fixes the hypercharges of
+one generation, and the order-six kernel of the represented group ties every
+third to colour, so every colour singlet carries a whole charge once
+$Q=T_3+Y$ (\path{fractional_singlet_kernel_is_trivial} in
+\path{Lean/Screen/Z6Descent.lean}) \cite{flagship,ophgauge}. Fractional
+charge is then read at short range inside a composite whose enclosing cut
+reads a whole sum. The code itself carries thirds. On level 13 the three
+colour levels respond
 with $0.363$ ($0.309$--$0.419$), $0.353$ ($0.308$--$0.398$) and $0.333$
 ($0.301$--$0.366$) of the weak unit, simultaneous 95\% from $5{,}754{,}762$
 signed comparisons; each interval contains $1/3$ and excludes $0$, $1/2$ and
-$1$. Fresh readings on fixed bookings of the certified region give $0.339$ on
-a marked rim and $0.338$ on a quiet control, so the response belongs to the
-code and needs no local seam mark. Prepared fillings of the code with an
-added source reach the four fractional charges of the quark families. On
-level 13 an antisymmetric two-colour filling reads $+0.66200\pm0.02075$, the
-same with a lower weak level $-0.34221\pm0.03112$, one colour $+0.33287\pm0.01037$
-and one colour with a lower weak level $-0.66986\pm0.02075$ (simultaneous
-99\%); representatives in the certified region read $+0.66453$, $-0.33026$,
-$+0.33744$ and $-0.66266$ with the same radii. All four have the colour
-Casimir $4/3$, and a symmetric two-colour filling that passes the charge
-test is separated by its Casimir $10/3$. A fixed $\pi/6$ pulse changes the
-charge only when exactly one weak level is occupied: $561{,}881$ of
-$12{,}582{,}912$ trials on level 13 and $561{,}787$ of $12{,}582{,}912$ in the
-certified region, against the predicted twelve-port average $4.46582\%$, and
-none with zero or two weak levels. The pulse links the charges in the pairs
-$-1\leftrightarrow0$, $-\tfrac23\leftrightarrow\tfrac13$,
-$-\tfrac13\leftrightarrow\tfrac23$ and $0\leftrightarrow1$
-\cite{pagesparticles,rsfamilyslice}.
+$1$. Fresh readings on fixed bookings of the radius-$3{,}000$ cut give
+$0.339$ on a marked rim and $0.338$ on a quiet control, so the response
+belongs to the code and needs no local seam mark. Prepared fillings of the
+code with an added source reach the four fractional charges of the quark
+families: on level 13 an antisymmetric two-colour filling reads
+$+0.66200\pm0.02075$, the same with a lower weak level
+$-0.34221\pm0.03112$, one colour $+0.33287\pm0.01037$ and one colour with a
+lower weak level $-0.66986\pm0.02075$ (simultaneous 99\%). All four have
+the colour Casimir $4/3$, and a symmetric two-colour filling that passes the
+charge test is separated by its Casimir $10/3$. A fixed $\pi/6$ pulse
+changes the charge only when exactly one weak level is occupied:
+$561{,}881$ of $12{,}582{,}912$ trials on level 13 and $561{,}787$ of
+$12{,}582{,}912$ in the radius-$3{,}000$ cut, against the predicted
+twelve-port average $4.46582\%$, and none with zero or two weak levels. The
+pulse links the charges in the pairs $-1\leftrightarrow0$,
+$-\tfrac23\leftrightarrow\tfrac13$, $-\tfrac13\leftrightarrow\tfrac23$ and
+$0\leftrightarrow1$ \cite{pagesparticles,rsfamilyslice}.
+
+Native records carry thirds as well. In a window of $512$ initiating rows of
+the radius-$7{,}904$ cut the native ballot granted $65$ bookings between
+retained singles, and at all $21$ initially neutral homes that received a
+$+e/3$ stock the enclosing observers read a one-third turn on a complete
+perimeter \cite{rsOpenwave}. Ordinary service never changes the charge
+class of a closed cut on any finite graph (Theorem~\ref{thm:wholeunit}):
+$0$ of $30{,}016$ and $0$ of $176{,}640$ nested cuts change class over $64$
+shots on the complete level-2 and level-3 spheres, and only a booked
+exchange moves a colour stock \cite{rsPremises}. The class of a held reference belongs to the
+preparation: a balanced opening with uncharged held references, shared with
+the terminal cohort, changes the registered terminal law on $672$ of
+$2{,}304$ settings, while conjugate or constant-shifted references leave it
+unchanged \cite{rsExperiments}. A third read on an enclosing perimeter is
+the colour class of what the cut encloses and no record of a localized
+string. The remaining link is the experiment that reads a colour-sensitive
+separation energy at calibrated distance, which confines fractional cuts to
+short range on the law.
 
 \subsection{Gauss's law and closed cuts}
 \label{sec:gauss}
 
-Can observers on a closed boundary read the charge inside it? The electric
-seams of Section~\ref{sec:electric} answer with a finite theorem.
+Can observers on a closed boundary read the charge inside it? In OPH a
+charge is what closed cuts of observers read, and Gauss's law is the
+statement that interior seams cancel in reciprocal pairs. The electric seams
+of Section~\ref{sec:electric} realize it as a finite theorem.
 
 \begin{proposition}[Gauss's law on the seams]
 \label{prop:gauss}
@@ -1660,7 +1746,7 @@ budget identity for a common local current and a closed face boundary
 
 Observers read the proposition in the level-202 region. Fresh copies of the
 rank-10 formation of observers $1{,}597{,}173{,}462$ and $1{,}597{,}173{,}463$
-in the certified region run the strict write and six booked full swaps with
+in the radius-$3{,}000$ cut run the strict write and six booked full swaps with
 the electric seams, balanced by quiet neighbours and compensating reference
 charges; the summing observer checks the two oppositely oriented records of
 every seam against each other. Closed cuts of six and seven seams around the
@@ -1672,11 +1758,22 @@ closed circulation changes individual seam readings and leaves every sum
 fixed. With equal bookings at the two stops the
 paired readings have means $-\tfrac12$ and cross moment $0$, against $1/4$
 for two calibrated sharp halves with the same means, so the cuts separate a
-whole unit at one stop or the other from a split charge \cite{rsmodel}.
+whole unit at one stop or the other from a split charge \cite{rsmodel}. On
+a balanced release in the radius-$7{,}904$ cut, disjoint observers enclosing
+the two stops of a booked route read $(-1,0)$ or $(0,-1)$, each with
+probability one half and cross moment $0$, and a booking that deposits half
+the current makes both read $-\tfrac12$ with cross moment $\tfrac14$; all
+$590$ independent cycles of the radius-24 aperture read the signed winding
+of the enclosed stocks at both stops after $0$, $1$ and $3$ free face
+updates \cite{rsOpenwave}. On each of the $2{,}583$ nested cuts of the
+radius-$2{,}582$ journal the change of enclosed charge equals the
+independently summed signed flux across the enrolled boundary, and at the
+outermost cut both readers give $+45$ in units of $e/3$ \cite{pageshistory}.
 
 One cell shows the face step at work. The law's electric operations
 reproduce, on all thirty seams at eleven sampled steps of $h=1/3$, the exact
-inputs of local receivers that read the flux with a calibrated phase reader.
+inputs of local receivers that read the flux with a supplied phase reader,
+whose pointer phase is the seam value times a declared gain.
 Summed over the cut around the port holding the charge, the readings are
 $-0.99973$ before an addressed transfer and $+0.00004$ after it
 (simultaneous 99\% bound $0.03829$). A held seam that shares no port with the
@@ -1685,12 +1782,30 @@ placements at the third step by $-0.01232\pm0.00514$ against the exact
 $-1/81$, and by $-0.00067\pm0.00511$ with the face step disabled
 \cite{rsmodel}.
 
-On the archived load and journal interface, without the seam flux, two
-matched copies of the same formation with direct charge $0$ and $-1$ at the
-same station gave identical probabilities for every terminal and journal
-record, and a passive enclosure of shell ports and crossing-current meters
-read zero for a confined charge inside and outside \cite{rsmodel,ldcsim}.
-The seam flux is the record that carries the charge to the boundary.
+\subsection{Voltage and range}
+
+Coulomb's law is Gauss's law read on shells whose area grows as the square
+of the range: with a description of three space directions, equal flux per
+crossing on such shells gives the mean field $q/4\pi r^2$ and the potential
+difference $q(1/r-1/R)/4\pi$, and the local Maxwell selection theorem of the
+flagship fixes the form of the field law for a face-local,
+rotation-covariant quadratic seam action (\path{Lean/Screen/LocalFaceMaxwellAction.lean})
+\cite{flagship,ophgauge}. Two stations read a potential difference on a
+two-terminal meter, a declared weighting of signed seam readings that
+cancels a stationary circulation. On six catalogue preparations of the
+radius-$7{,}904$ cut the outward voltage agrees with $4{,}096$ loop-erased
+random paths per specimen, all six means within $0.2$ thirds at simultaneous
+99\%, and an immediate inverse restores the voltage. Hop counts are no
+radius for it: around the rank-49 unit, on an $894$-station component, every
+law $A+B/r$ in hop counts misses at least one of the held shell means at
+hops $9$, $13$ and $17$ by more than $0.01578186$ whole-charge units, while a
+planted layered graph with an exact $A+B/r$ passes the same test
+\cite{rsOpenwave}. On a regular reference lattice of two directions Gauss's
+law gives a potential that grows as the logarithm of the range; that
+logarithm is a property of the reference lattice and no fit to the measured
+voltages. The remaining link is the experiment that reads the voltage
+against a range from a description with three space directions, whose
+shells grow as the square of the range.
 
 \subsection{Face marks and the defect census}
 
@@ -1722,13 +1837,17 @@ $391{,}354$, $528{,}330$ and $3{,}668{,}264$ complete footprints
 (Table~\ref{tab:defects}). Within each cut, the signed face connections
 give $35$, $38$ and $68$ distinct patterns, respectively. The catalogue
 excludes $900$, $1{,}037$ and $2{,}590$ boundary-truncated components.
-Every complete footprint of the smallest cut was matched in the middle
-cut at the same native addresses. For each complete component, the marked
+Every complete footprint of the smallest cut recurs in the middle cut at
+the same native addresses. For each complete component, the marked
 seams lie inside its face union and cancel in pairs. Its signed collar sum
 on the outer contour is therefore zero. The third observer can compare a
 separate booked weak-axis reading. At radius $7{,}904$ both weak-$Z$
-outcomes occur in every observed footprint shape. The \href{https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r7904-defect-catalogue/discovery.json}{signed radius-7,904 catalogue} and \href{https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r7904-defect-catalogue/assays/lepton-triple.json}{signed face and receiver census}
-identify the preparations, the shapes and the recorded outcomes.
+outcomes occur in every observed footprint shape: a rule that assigns one
+weak sign to each shape class misreads at least $85{,}566$ of the
+$171{,}524$ booked readings, and all $12$ observed electric signatures carry
+both signs. The footprint shape fixes no weak component, and a particle name
+needs a discriminating comparison on the same excitation
+\cite{ldccatalogue,ldcsource}.
 
 \begin{table}[!htb]
 \centering
@@ -1752,14 +1871,13 @@ All footprints & $391{,}354$ & $528{,}330$ & $3{,}668{,}264$ & $85{,}776$ / $85{
 \end{tabular}
 \end{table}
 
-The chain establishes the Standard Model Lie type of the specified cell
-generators, whole-unit charge transport under the native repair at a
-released site, charges in thirds on the code, and Gauss's law on the seams:
+The chain establishes the Standard Model Lie type of the cell generators,
+whole-unit charge transport under the native repair, charges in thirds on
+the code and on native retained singles, and Gauss's law on the seams:
 closed cuts of a balanced level-202 preparation read the enclosed unit,
-follow it across the cut and separate it from a split charge. The cuts read
-one prepared source moved by booked swaps; showing that the law's own
-dynamics release only whole units needs a unit that the law selects in a
-free dynamical domain.
+follow it across the cut and separate it from a split charge. The remaining
+link to whole units released by the law's own dynamics is the experiment
+that reads a unit the law selects in a free dynamical domain.
 
 
 \section{Formed pairs}
@@ -1794,52 +1912,9 @@ both readers. This exact finite calculation is reproduced at both birth
 orientations \cite{rsmodel}.
 \end{proof}
 
-For the connected coding at birth the ideal three-axis table is
-orthogonal. The following conditional statement applies to an instrument
-that actually supplies that table. The material endpoint table has rank one.
-
-\begin{theorem}[Spin laws of the weak pair]
-\label{thm:spinlaws}
-Let $C$ be an orthogonal $3\times3$ correlation table of a pair read along
-three Cartesian axes at each end.
-\textup{(a)} Local instructions with shared randomness, independent of the
-two settings and without communication, reproduce $C$ exactly when $C$ is a
-signed permutation matrix.
-\textup{(b)} With one classical bit sent from one arm to the other, local
-instructions reproduce every table $C=-R$ with $R$ a rotation.
-\textup{(c)} The tables of local instructions without communication are cut out
-by the edge bounds and the oriented rectangle inequalities.
-\end{theorem}
-
-\begin{proof}
-(a) Absorb local coins into a shared instruction drawn before either setting.
-The responses at the two ends form sign vectors $x$ and $y$ in $\{\pm1\}^{3}$,
-and $C=E[xy^{\mathsf T}]$. Then
-$3=\Tr(C^{\mathsf T}C)=E[x^{\mathsf T}Cy]\le3$, and equality forces $x=Cy$ at
-every occupied instruction. Hence $E[yy^{\mathsf T}]=I$; grouping the eight
-values of $y$ in antipodal pairs, normalization and the three vanishing
-off-diagonal moments give probability $1/4$ to each cube diagonal, so $C$
-maps the cube's vertex set to itself and, mapping its shortest edges to edges,
-is a signed permutation. Conversely a signed permutation is reproduced by a
-uniform $y$ and $x=Cy$.
-(b) Write $C=-R$, take $a=R^{\mathsf T}e_i$ for active axis $i$ and $b=e_j$
-for held axis $j$, and share two independent uniform unit vectors. The active
-arm selects the vector $u$ with the larger $|a\cdot u|$, outputs
-$-\operatorname{sign}(a\cdot u)$ and sends its index; the held arm outputs
-$\operatorname{sign}(b\cdot u)$. The selected vector has density $2|a\cdot u|$,
-so the mean product is $-a\cdot b=C_{ij}$, and antipodal symmetry makes both
-margins fair; this is the choice protocol of Degorre, Laplante and Roland
-\cite{degorre2005}.
-(c) The local product tables form the cut polytope of the complete bipartite
-graph $K_{3,3}$ in sign coordinates. This graph has no $K_5$ minor and its
-chordless cycles are rectangles, so its edge bounds and oriented rectangle
-inequalities describe the polytope \cite{barahona1986}.
-\end{proof}
-
-A rectangle inequality is the Clauser--Horne--Shimony--Holt (CHSH)
-inequality of the two chosen axes at each end \cite{chsh1969}. For quantum
-records the finite theorems of the theory give the Born rule and the bound
-$2\sqrt2$ \cite{ophconsensus}.
+For quantum records the finite theorems of the theory give the Born rule and
+the bound $2\sqrt2$ on the Clauser--Horne--Shimony--Holt combination of two
+axes at each end \cite{ophconsensus,chsh1969}.
 
 \paragraph{The scope of the correlation comparison.}
 The calibrated connected test acts across the birth seam and distinguishes
@@ -1847,115 +1922,152 @@ both relative phases at fixed charges. An idle pair of stock-only analyzers
 measures the rank-one table of Proposition~\ref{prop:singlet}. A classical
 shared fair sign gives exactly the two opposite $Z$ labels. Local Born
 draws conditional on that sign reproduce the stock-only statistics for
-arbitrary local analyzer rotations. These readings give no two-wing
-entanglement witness. In the certified region, original partners of
-compensated idle bookings recorded opposite signs in $56$ of $98$ aligned
-$X$ comparisons, $59$ of $124$ aligned $Y$ comparisons and $119$ of $119$
-aligned $Z$ comparisons \cite{rsSample202}. A separated phase experiment
-would have to specify how both readers obtain or transport the compensating
-flux, and a Bell test also requires settings chosen independently of the
-preparation and local commitments before comparison.
+arbitrary local analyzer rotations, so these readings give no two-wing
+entanglement witness. Original partners of compensated idle bookings
+recorded opposite signs on aligned $X$, $Y$ and $Z$ axes in $5{,}843$ of
+$11{,}501$, $5{,}760$ of $11{,}463$ and $11{,}552$ of $11{,}552$ comparisons
+on the whole level-13 sphere, in $56$ of $98$, $59$ of $124$ and $119$ of
+$119$ in the radius-$3{,}000$ cut, and in $394$ of $765$, $411$ of $836$ and
+$784$ of $784$ in the radius-$7{,}904$ cut
+\cite{rsSampleLevel13,rsSample202,rsSample7904}. The remaining link to a
+two-wing test is the experiment in which both readers obtain the
+compensating flux and choose their settings independently of the
+preparation, with local commitments before comparison.
 
 \subsection{Persistence and location}
 
-Unit occupancy survives every later primary service
-(Proposition~\ref{prop:descent}). A single cannot fire the strict guard.
-The completed quiet map undoes its staging on the contacted stocks and
+In OPH a particle persists when the same observers read the same load and
+charge at the same address in later records and its partner reads the
+opposite sign; stability is a statement about type, a conserved charge with
+no lighter carrier, and no lump that resists spreading on the screen
+\cite{ophparticles}. Unit occupancy survives every later primary service
+(Proposition~\ref{prop:descent}). A single cannot fire the strict guard, and
+the completed quiet map undoes its staging on the contacted stocks and
 leaves the electric seam unchanged. With spectator records retained,
-composition of these identities preserves both the opposite $Z$ labels
-and the connected birth-phase reading, until a booked operation or a field
-step acts on the records in question (Lean module \texttt{WeakRelease} of
-the law folder, \path{quiet_with_reference} and \path{quiet_history}
-\cite{rsmodel}). A material $X$ or $Y$ reading gives opposite signs with
-probability one half.
+composition of these identities preserves both the opposite $Z$ labels and
+the connected birth-phase reading until a booked operation or a field step
+acts on the records in question (Lean module \texttt{WeakRelease} of the law
+folder, \path{quiet_with_reference} and \path{quiet_history}
+\cite{rsmodel}), and no native operation moves a settled single under any
+order of services (standalone Lean file \texttt{FreeBodyCensus},
+\path{services_keep_single}) \cite{rsPremises}. A material $X$ or $Y$ reading
+gives opposite signs with probability one half.
+
+The records of the electric release realize these statements. In the
+radius-$3{,}000$ cut two independent readers agree on $577{,}724$ strict
+births, and all $546{,}053$ later ordinary contacts at a born charged single
+record zero current; at $85{,}705$ of them a charged peer makes conservation
+alone force the reading. At the $37$ strict births of a radius-24 camera in
+the radius-$7{,}904$ cut, each birth heralds which of its two homes carries
+the charge $-e$, and all $74$ heralded tags read at their recorded address
+after native release; $24$ electric copies per birth find both possible
+addresses at all $37$ births, with a miss probability of at most
+$37/8{,}388{,}608$. The readers see a changed service: a full exchange in the
+quiet slot moves $39$ of the $74$ tags intact, and a halfway exchange
+spreads $39$ of them over up to nine homes. On $21$ level-202 pairs with
+four later contacts the singlet probability is at least $97.04\%$ at
+simultaneous 99\% (standalone Lean file \texttt{ReleaseCertificate})
+\cite{rsOpenwave}.
 
 The reciprocal primary receipts identify the birth gateway when both are
-available. A single stock has a fair $Z$ marginal. A third observer holding
-only individual weak signs on an unlabelled network therefore needs an
-identified preparation and a measured false-match rate before claiming to
-locate every birth. The ordinary journal and wiring alone identify $8$ of the
-$20$ formations of the level-2 sphere, and occupancy readers cannot tell a
-pair from two quiet singles: four ordinary readings from outside the pair
-match a quiet launch for $24{,}321$ of $75{,}088$ level-10 pairs
-\cite{pagesstability}. An addressed return comparison is a different test:
-two retained references recognize their original five-level stocks with
-probability one under quiet restoration; a full exchange of two
-independently referenced stocks gives $1/25$
-(Lean module \texttt{AddressReturn}, theorem
-\path{zero_rejection_forces_scalar} \cite{rsmodel}). The quiet branch is
-what keeps a pair at its birth seam. In an archived replay of the level-2
-sphere with a rule that exchanges the whole stocks at every contact between
-two singles, every preparation, booking and primary decision kept, $5$ of
-the $20$ formed pairs stay at their birth seams against $20$ of $20$ under
-the law, and $0$ of $9$ against $9$ of $9$ after further contacts at both
-ends.
+available. A single stock has a fair $Z$ marginal, so occupancy readers
+cannot tell a pair from two quiet singles: four ordinary readings from
+outside the pair match a quiet launch for $24{,}321$ of $75{,}088$ level-10
+pairs \cite{rsOpenwave}. An addressed return comparison is a different
+test: two retained references recognize their original five-level stocks
+with probability one under quiet restoration, and a full exchange of two
+independently referenced stocks gives $1/25$ (Lean module
+\texttt{AddressReturn}, theorem \path{zero_rejection_forces_scalar}
+\cite{rsmodel}). The quiet branch is what keeps a pair at its birth seam. In
+a replay of the level-2 sphere with a rule that exchanges the whole stocks
+at every contact between two singles, every preparation, booking and
+primary decision kept, $5$ of the $20$ formed pairs stay at their birth
+seams against $20$ of $20$ under the law, and $0$ of $9$ against $9$ of $9$
+after further contacts at both ends. The remaining link is a theorem that
+selects the quiet service, idempotent and recoverable on the complete
+material channel, from a requirement fixed independently of persistence.
 
 \subsection{Bound pairs}
 
-On an added exchange circuit built on archived wiring, every seam contributes
-the antisymmetric projector $(I-\mathrm{SWAP})/2$ with unit strength, which
-fixes the exchange unit of energy, and each port carries one weak stock. On six such circuits, two on level 13 and four in the certified
-region, an adjacent pair of charges at translation phase $\pi$ lies one
-exchange unit below two independent charges at the same total phase: the
-measured difference is $0.986$ ($0.857$--$1.180$) against the exact $1$, and
-$294{,}912$ of $294{,}912$ surveys find the two charges adjacent. A two-level
-weight attached to the circuit records the binding: two charges brought
-together from distance two change the weight in $147{,}456$ of $147{,}456$
-surveys and from distance three in none, the inverse release restores it in
-all $147{,}456$, and $1{,}944$ inactive controls show no change. A
-phase impulse moves the localized pair against the impulse in $36$ of $36$
-comparisons and a single charge with it in $36$ of $36$, while an incoherent
-mixture with the same mode probabilities and mean energy moves in none of
-$72$; the pair gains zero mean exchange energy at every tested impulse
-\cite{ldcsim}. Three colours on the same exchange carry exactly
-zero extra binding: every three-colour singlet energy is the sum of three
-one-stock orbital energies on any weighted graph, and $162$ of $162$ held
-spectral comparisons agree.
+On an added exchange circuit built on archived wiring, every seam
+contributes the antisymmetric projector $(I-\mathrm{SWAP})/2$ with unit
+strength, which fixes the exchange unit of energy, and each port carries one
+weak stock. On six such circuits, two on level 13 and four in the
+radius-$3{,}000$ cut, an adjacent pair of charges at translation phase $\pi$
+lies one exchange unit below two independent charges at the same total
+phase: the measured difference is $0.986$ ($0.857$--$1.180$) against the
+exact $1$, and $294{,}912$ of $294{,}912$ surveys find the two charges
+adjacent. Two charges brought together from distance two are captured in
+$147{,}456$ of $147{,}456$ surveys and from distance three in none, and the
+inverse release restores every one \cite{rsOpenwave}.
+Three colours on the same exchange carry exactly zero extra binding: every
+three-colour singlet energy is the sum of three one-stock orbital energies
+on any weighted graph, and $162$ of $162$ held spectral comparisons agree.
+Colour binding of three units therefore needs an interaction beyond seam
+exchange. On a commissioned three-cell chamber of the radius-$7{,}904$ cut,
+three antisymmetric colour pairs with one or two lower weak stocks have mean
+chamber energies of $101$ and $93.5$ exchange units, below their breakup
+floors of $120$ and $128$, and an all-red control at the same occupations
+weighs six units less and binds as well, so the binding on this meter is no
+colour binding \cite{rsOpenwave}. The remaining link is the experiment that
+reads colour-specific binding of a grouping that the composite's own records
+establish.
 
 \subsection{Spin on the weak half}
 
-The weak axes are no spatial spin axes. On level 13, $205$ pair readings on
-two $144^\circ$ spatial charts reject that assignment, and at receiver
-$573{,}051$ an added phase meter read positive in $65.6\%$ of partner-tagged
-repeats after a $72^\circ$ gateway turn, against $90.5\%$ for a spatial
-spin-$\tfrac12$ reference and $100\%$ for a scalar reference. In the
-certified region, with the partner tagging the lower branch, receivers read
-the upper branch in $11$ of $29$ fixed-frame comparisons and in $0$ of $24$
-separately prepared frame-corrected ones. On a charged component of the
-certified region, $2{,}846$ tagged detections were all bright where the
-spin-$\tfrac12$ sign predicts dark, and a reflection control gave $625$ of
-$625$ dark; this excludes a bare spin attachment on the surveyed turns
-\cite{pagesparticles}.
+In OPH angular momentum is the generator of the rotations of an observer's
+own sky acting on its records, and spin one half is a two-valued record at
+fixed charge on which a full turn acts by $-1$; with that record, the
+central action of the Gauss sector and antisymmetric occupations, every
+defect pattern is a fermion \cite{ophparticles}. The one-cell sign of the
+law is the weak centre: the full turn of the carrier's rotation cover acts on
+the code as $\operatorname{diag}(1,1,1,-1,-1)=e^{i\pi\cdot6Y}$, which marks
+weak doublets and is $+1$ on the charged singlet, and no central element is
+$-1$ on all five matter multiplets (\path{hCube_trivial_on_realized_weights}
+and \path{no_universal_fermion_minus_one} in \path{Lean/Screen/Z6Descent.lean})
+\cite{flagship}. On one cell no rotation-invariant record of a charge-$(-e)$
+stock reads $-1$ after a full turn under the declared rechartings and booked
+moves. A fixed analyzer turns $144^\circ$ per turn of $72^\circ$: the ratio
+of flip probabilities at two turns and at one reads $0.3848$ (joint 99\%:
+$0.364$ to $0.406$), the weak-lift value $(3-\sqrt5)/2=0.382$, against
+$(3+\sqrt5)/2=2.618$ for a spin doublet in the slow band, and address
+patterns at fixed charge read $+1$ after a full turn in $11{,}661$ bright and
+no dark clicks \cite{rsPremises}. A turn booked as a transport of one cell's
+stocks with the code held keeps the closed cut at $-e$ on all $2{,}880$
+sharp records, gives the same result in both orders of two perpendicular
+half-turns in $180$ of $180$ comparisons and returns $+1$ at all $12$ ports
+for the central word, while a planted link sign reads $-1$ in $104$ of the
+$180$ comparisons through the same reader (standalone Lean file
+\texttt{SkyTurn}) \cite{rsExperiments}. The weak axes are no spatial spin
+axes.
 
-Two independent strict births in the level-202 camera supply a distinct
-exchange test. Observers stage the charged lower singles on either side of
-junction $1{,}557{,}804{,}866$. One arm exchanges the singles through a
-vacant third branch. The other returns each to its original site using the
-same six directed bookings. With the field clock held, both arms restore
-every stock and give identical readings on all $1{,}148$ seams and $188$
-faces. The unit amplitudes of the swaps then give relative phase $+1$.
-On simulated replicas an added path meter returned all $8{,}192$ trials
-in the bright port and all $8{,}192$ in the dark port with a calibrated
-path minus. Carrying a distinguishable origin tag removes the fringe.
-
-On the adjacent hexagon an exchange also winds once around the face. The
-junction exchange and a winding of one single around a parked partner
-generate the two independent integer cycles after disjoint hops commute.
-A prepared field can therefore confound a test confined to the rim. On the
-unsigned field evolution a single coherent input gives dark probability
-$0.997592$ on five field-displacing route and clock comparisons and zero
-on the field-closed junction. These controls exclude the registered
-whole-stock exchange with electric dressing as the source of a fermionic
-sign on these preparations (law package \texttt{openwave/row\_07}).
+Two independent strict births supply an exchange test. Observers stage the
+charged lower singles on either side of junction $1{,}557{,}804{,}866$ of the
+radius-$7{,}904$ cut. One arm exchanges the singles through a vacant third
+branch; the other returns each to its original site with the same six
+directed bookings. With the field clock held, both arms restore every stock
+and give identical readings on all $1{,}148$ seams and $188$ faces, and the
+exchange reads $+1$: all $8{,}192$ simulated path-meter trials fall in the
+bright port, all $8{,}192$ fall in the dark port with a calibrated path
+minus, and a planted Jordan--Wigner hop sign reads $-1$ through the same
+replay and reader (standalone Lean file \texttt{ExchangeCoherence}). The
+$+1$ is the declared unit amplitude of the booked swap. On the adjacent
+hexagon an exchange also winds once around the face; the junction exchange
+and a winding of one single around a parked partner generate the two
+independent integer cycles, so a prepared field can confound a test confined
+to the rim: one field packet gives the dark probability $0.997592$ on five
+field-displacing comparisons and zero on the field-closed junction. These
+controls exclude whole-stock exchange with electric dressing as the source
+of a fermionic sign on these preparations \cite{rsOpenwave}. The remaining
+link is the experiment that reads a two-valued record at fixed charge $-e$
+that the observer's own rotations move.
 
 The chain establishes the joint weak and electric correlation of a formed
 pair at its seam, its preservation with the opposite $Z$ labels through
-every completed ordinary service, the quiet branch as the operation that
-keeps a pair at its birth seam, and, on the separately supplied exchange
-circuit, a bound adjacent pair one exchange unit below two free charges. A
-freely travelling particle needs the receiving observer to recover the joint
-phase from its own records and a measured association of a travelling
-reading with the pair that persists.
+every completed ordinary service, the same-address persistence of a
+released charged single, the quiet branch as the operation that keeps a pair
+at its birth seam, and, on separately supplied exchange circuits, a bound
+adjacent pair one exchange unit below two free charges.
 
 
 \section{Source response}
@@ -1969,62 +2081,46 @@ It also fixes what a gravitational response of the model would have to add.
 \paragraph{Pulses stay local.}
 A complete operation on one factor of a product leaves the reduced state of
 every other factor unchanged \cite{ophconsensus}, and the booked pulses act
-on the registers of one route. Both endpoints of a sharp booked exchange
-read the compensating electric change. An observer outside this route has
-the same immediate reduced material statistics under a completed local
-operation, before further field evolution or a relay. The archived runs
-measure this locality. On the complete spheres of levels 1 to 4 the native
-pulse search varied all $156$ non-idle words against idle at every booked
-station: of $4{,}219{,}644$ source settings, $121{,}090$ changed the booked
-receiving record, and none changed any material record two or more enrolled
-gateways away in $506{,}475{,}778$ remote comparisons. At one seam the pulse
-is clearly readable, raising the click rate at observer 7 by $12.01$
-percentage points ($\pm0.64$, 99\%) in $65{,}536$ paired trials, while
-observer 64, seven seams away, has identical journal and detector records
-with the pulse on or parked, and its best decision over $7{,}488$ active
-settings is right exactly half the time. In one booking of the certified
-region, switching the code charge from $0$ to $-1$ changed the immediate
-receiver's reading and no incoming detector record of any other of the
-$13{,}504{,}501$ observers; at $39$ pair births on complete spheres, both
+on the registers of one route, so an observer outside the route keeps its
+immediate reduced material statistics. On the complete spheres of levels 1
+to 4 the native pulse search varied all $156$ non-idle words against idle at
+every booked station: of $4{,}219{,}644$ source settings, $121{,}090$ changed
+the booked receiving record, and none changed any material record two or
+more enrolled gateways away in $506{,}475{,}778$ remote comparisons. At one
+seam the pulse raises the click rate at observer 7 by $12.01$ percentage
+points ($\pm0.64$, 99\%), while observer 64, seven seams away, keeps
+identical journal and detector records and decides right exactly half the
+time over $7{,}488$ active settings. In one booking of the radius-$3{,}000$
+cut, switching the code charge from $0$ to $-1$ changed the immediate
+receiver's reading and no incoming detector record of any other of its
+$13{,}504{,}501$ observers, and at $39$ pair births on complete spheres both
 endpoints changed and none of $26{,}352$ comparisons two or more gateways
-away. At observer 11 of the 320-observer sphere, forming a pair changed none
-of $191{,}520$ exterior probe comparisons, while reversing the probe's own
-port turn changed $3{,}616$ of $47{,}880$. In the material census, reversing
-the launch phase of a collar changed the local reunion frequency by $1.000$
-and the corrected receiver's by $-0.00037$ ($-0.00251$ to $+0.00176$, 95\%)
-\cite{pagesforces,rsmodel}. A prepared electric pulse on a source with four
-stock species is readable two gateways away, so the reach of a pulse belongs
-to the stocks it acts on \cite{pagesparticles}. Comparing a prepared pulse
-at two ranges also requires naming the propagated object, the receiving
-apparatus and the interval read on the receiver's clock.
+away \cite{pagesforces,rsmodel}. A prepared electric pulse on a source with
+four stock species is readable two gateways away, so the reach of a pulse
+belongs to the stocks it acts on \cite{pagesparticles}.
 
 \paragraph{Changed loads reach a few gateways.}
 A changed initial load is a different preparation, and it reaches further
-than a pulse. Changing one observer's initial load changed a later material
-reading four enrolled gateways away on level 13 and in the certified region,
-and every all-single control kept the difference at the source. On levels 1
-to 4, all $13{,}600$ one-site interventions gave $469$ remote
-station--intervention pairs with a changed incoming copy, at most four
-gateways away \cite{pagesforces}.
+than a pulse: it changed a later material reading four enrolled gateways
+away on level 13 and in the radius-$3{,}000$ cut, every all-single control
+kept the difference at the source, and on levels 1 to 4 all $13{,}600$
+one-site interventions gave $469$ remote station--intervention pairs with a
+changed incoming copy, at most four gateways away \cite{pagesforces}.
 
 \paragraph{A source switched on a complete sphere.}
-On the complete 80-observer sphere each station in turn was switched from a
+On the complete 80-observer sphere each station in turn is switched from a
 vacancy to a double, and a second cohort moved the same two units at fixed
 total load. Every observer receives the changed report through its journal.
-Among the transfers between other stations, $12$ change, seven outward
-transfers appearing and five inward ones vanishing, each within one or two
-enrolled hops of the source, and the reciprocal receipts verify inventory
-continuity at all $25{,}600$ observer records. Across receiver-defined
-regions, the net outward transfer changed at the source cut in $45$ of $80$
-interventions, on $10$ one-hop and $2$ two-hop cuts, and on none of the $658$
-cuts of three or more hops. In the archived material and clock records,
-third parties see nothing of the switch beyond the report: $32{,}900$ of $492{,}960$ compared reports passed through the
-switched source, all at the same version on the same route, and all $1{,}093$
-matched exterior clock comparisons were identical, while switching the clock
-exposure itself changed all $14$ control exposures and six readings and a
-different seed changed $4{,}439$ of $6{,}320$ routes. Redistributing a fixed
-total of load on the 320-observer sphere changed none of $8{,}288$ matched
-clock comparisons \cite{pagesforces}.
+Among the transfers between other stations, $12$ change, each within one or
+two enrolled hops of the source, and the reciprocal receipts verify
+inventory continuity at all $25{,}600$ observer records. The net outward
+transfer changed at the source cut in $45$ of $80$ interventions, on $10$
+one-hop and $2$ two-hop cuts, and on none of the $658$ cuts of three or more
+hops. Third parties see nothing of the switch beyond the report: all
+$1{,}093$ matched exterior clock comparisons are identical, while switching
+the clock exposure itself changed all $14$ control exposures, and
+redistributing a fixed total of load on the 320-observer sphere changed none
+of $8{,}288$ matched clock comparisons \cite{pagesforces}.
 
 \begin{theorem}[What a boundary panel can learn]
 \label{thm:boundary}
@@ -2071,7 +2167,16 @@ ingress slot stays the same across the $6{,}400$ and $100{,}498$ reachable
 observer--origin pairs. A ruler built from arrival records alone assigns the
 same area and volume to all four preparations; the entropy has its ceiling
 $\ln4$ at fair readings, and its derivative with respect to the agreement is
-$-\ln3$ at three quarters \cite{pagesforces}. Entropy and work are separate
+$-\ln3$ at three quarters \cite{pagesforces}. One joint reading of both
+members of a formed pair and their link separates the pair from its copy
+after an unread sign randomization of one member, with odd-exchange
+probability $1$ against $1/2$, while every reading that omits a member or the
+link is the same: at every strict birth of the complete level-1 and level-2
+spheres, $27$ of the $31$ subsets of the pair's five registers read the same
+in all arms, and the four that hold both stocks and the link differ
+\cite{rsPremises}. Stores that are functions of the sharp records read the
+formed and the reversed pair equal by definition, in $65{,}520$ of $65{,}520$
+sequences of one to four operations \cite{rsExperiments}. Entropy and work are separate
 readings on this register: a driven strict write pays $1/32$, $1/16$ and
 $3/32$ of a gap, the energy step of an added work meter, at agreements $1/4$, $1/2$ and $3/4$, while the joint entropy
 is $1.255482$, $1.386294$ and $1.255482$ nats, so no single-valued conversion
@@ -2082,26 +2187,66 @@ positive work (module \texttt{CyclicGapWork}), and three actuators with
 identical calibrations give $-3/32$, $0$ and $+3/32$ of a gap under one
 supplied squeeze \cite{rsmodel}.
 
-\paragraph{What a gravitational response needs.}
-The Einstein tower of the theory bounds every component of the Einstein
-residual from matched readings of proper geometry and clocks, regional
-modular response, independently measured stress and its conservation,
-fixed-volume stationarity, and universal coupling in ten timelike frames
-\cite{ophspacetime}. Two calibrated comparisons bound the difference of the
-geometric response by the summed errors $e_0+e_1$, and a larger enclosed
-active mass gives a strictly more inward acceleration at the same radius
-(\path{overlap_response_difference_bound} and
+\paragraph{Gravity from entropy stationarity.}
+In OPH gravity is the entropy balance of regions. When the entropy of a
+region's records and its boundary area draw on one budget at fixed proper
+volume and the reference attains the ceiling, every admitted variation has
+$\delta S+\eta\,\delta A=0$, so added entropy requires a smaller boundary
+around the same volume, which is curvature
+(\path{saturated_ceiling_on_fixed_volume_path} in
+\path{Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean})
+\cite{ophspacetime}. Ten timelike observers then determine every component
+of the Einstein residual from matched readings of proper geometry, regional
+modular response and independently weighed stress
+(\path{small_ball_tensor_bound} in
+\path{Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean}),
+and in the limit the Einstein equation holds with Newton's constant
+$G_N=1/(4\eta_*)$, set by the area calibration of ordinary matter and never
+fitted to a pull \cite{flagship,ophspacetime}. The tower closes on the
+declared clock-pair material, where shrinking balls supply entropy, area and
+stress and clocks and releases recover $G_N=1/4$ in its units as
+$0.2500000000$ and $0.2499999999$; the moving-observer curvature, the light
+bending and the radial clock ruler of the theory are read on declared
+constructions of this kind, such as spherical dust, and on no matter of the
+law \cite{ophspacetime}. A measured overlap stress gravitates at the same
+coupling without a new particle species: two preparations with equal
+ordinary stress differ in their Einstein response by $8\pi G_N$ times the
+difference of their overlap stresses, and a positive enclosed active overlap
+mass gives a released body the extra inward acceleration
+$G_N\Delta M_{\rm act}/r^{2}$ (\path{overlap_response_difference_bound} and
 \path{inward_acceleration_of_extra_mass} in
-\path{Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean}). The
-measurements of this section and of Section~\ref{sec:geometry} supply parts of
-those premises: inventory conservation on every observer record, an echo
-that is no reciprocal ruler, radial ranging that leaves the area free, an
-entropy that changes at fixed arrivals, and a material current confined to
-two hops, which excludes that current as a shell-independent gravitational
-flux. The overlap source of the dark-sector chain \cite{ophdarkmatter} needs the undriven stress
-of the surveyed region at the ordinary calibration; measuring that stress
-together with a proper boundary area on one source is the premise the chain
-needs next.
+\path{Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean})
+\cite{ophspacetime,ophdarkmatter}. This is the OPH account of the extra
+gravity that observers infer from motion and light: overlap records that two
+observers share and neither reads alone, at the ordinary coupling, with no
+dark particle. The deep galaxy law that follows fits $115$ held-out galaxies
+at $0.151$~dex, overshoots six dwarf galaxies and underpredicts six of seven
+KiDS lensing bins \cite{ophdarkmatter}.
+
+The records of this section and of Section~\ref{sec:geometry} realize parts
+of these premises on the law: one causal order under every schedule,
+inventory conservation on every observer record, an entropy that changes at
+fixed arrivals, a pair-and-link record that only a joint reading separates
+from a randomized copy, and a material current confined to two hops, which
+excludes that current as a shell-independent gravitational flux. Stored
+electric energy is invisible from outside: a closed tour on the complete
+level-2 sphere stores $81/2$ units of field energy and a prepared stationary
+contrast in the level-202 region $37.8805892858$, and every exterior
+electric reader and all $56$ retained interference entries of coherent
+probes return identical records with and without the source (standalone Lean
+files \texttt{StationarySource} and \texttt{CoherentExterior})
+\cite{rsOpenwave}, so exterior electric readers are no clocks of a source's
+gravity. A wiring count is no area: on one cut of the level-1 sphere the
+complete two-ended rim record holds $16$, $1$ and $4$ words at three interior
+words while four wiring counts stay fixed (standalone Lean file
+\texttt{EdgeRecord}), and which rim record is the edge term is a declared
+convention \cite{rsExperiments}. Three colour banks at the shared and the
+private guard of a six-owner source in the radius-$3{,}000$ cut predict
+$11.7342$ to $11.7650$ exchange units for the material energy on its twelve
+bonds, and a separately sampled bond meter reads $11.7513$
+\cite{rsOpenwave}. The remaining link is the experiment that weighs the
+measured overlap record as a positive stress at the ordinary coupling,
+together with a proper boundary area on the same source.
 
 
 \section{Mass and weighing}
@@ -2162,159 +2307,180 @@ reference whose energy cannot shift with the assayed load. The experiments
 below read each of these.
 
 \paragraph{Recoil.}
-The native records of the two charged candidates of the certified region hold
-no matched pair of momentum transfer and kinetic gain, and momentum alone
-leaves the rest energy free (Lean module \texttt{RecoilReadout} of the law
-folder). Added guides supply motion, and their readings test the mass shell
-directly. Four moving lines on one guide read $1.36550$--$1.36649$ where a
-common relativistic shell predicts $1.43205$--$1.44447$; on another guide the
-pairs of kinetic gain and fringe speed at four momentum bins satisfy
-$v^{2}(R+K)^{2}=c^{2}K(2R+K)$ for no nonnegative rest energy $R$ and no speed
-$c$, by an exact Bernstein certificate, while an analytic relativistic control
-passes the same test. Across $396$ settings of six exchange circuits the
-native branch fails the relativistic identity in $84$, while $1{,}188$ of
-$1{,}188$ relativistic reference preparations recover their masses. Contact
-work rises by about $6\%$ from one to three stocks on one guide while the
-guide inertia rises $1{,}154$-fold, and no linear relation with a
-positive slope fits both \cite{ldcsim}. On these guides the
-travelling branch is a cosine band with the inverse curvature $0.99709$ to
-$1.00294$ in ring units, which is no relativistic dispersion.
+A recoil needs a translation branch of the same excitation. No native
+operation moves a settled single or changes its constituent counts: on the
+complete level-1 and level-2 spheres $0$ of $164$ and $0$ of $671$ later
+contacts move one, while a changed law that exchanges at every quiet contact
+moves all $62$ and all $263$ (standalone Lean file \texttt{FreeBodyCensus},
+\path{services_keep_single}) \cite{rsPremises}. Where a launched load
+difference ends at another owner it travels as a relay: at all $21$ such
+code-stock launches of the level-1 sphere a reunion detector accepts the end
+owner's stock with probability at most $1/25$ and the launch owner's with
+probability $1$, and on level 2 all $74$ such launches are relays (standalone
+Lean file \texttt{RelayHop}) \cite{rsExperiments}. A momentum reading alone
+leaves every rest energy open (Lean module \texttt{RecoilReadout} of the law
+folder). Added exchange circuits supply motion: on six of them, with a
+commissioned material source, the travelling branch is a cosine band with
+inverse curvature $0.99709$ to $1.00294$ in ring units across $396$
+settings, and joint clock and current readings exclude a common
+relativistic shell, which $1{,}188$ of $1{,}188$ relativistic reference
+preparations pass \cite{rsOpenwave}.
 
 \paragraph{A chamber.}
-An added one-cell chamber weighs a charge confined to one observer against the
-empty chamber. At the observer $1{,}431{,}127{,}786$ of the certified region
-the excess reads $1.0001$ times the exact chamber value (99\%:
-$0.99927$--$1.00088$), and an independent seam count agrees. The reading
-belongs to the chamber and the stock together: restricting the cell to $18$
-of its $30$ seams moves the reference-subtracted excess to $0.496$ times
-its value with all $30$ open, while every gateway stays exactly dark
-\cite{ldcsim}. A chamber weighing therefore calibrates the chamber; an
-intrinsic rest energy needs a reading that survives a change of support.
+An added meter reads the squared seam-load differences and the odd-exchange
+clicks of an occupied region against a declared reference. A compact charged
+stock in a one-cell chamber exposes five occupied-vacant links and has
+exchange eigenvalue three, so it reads $5\cdot8+3=43$ exchange units, while a
+uniform zero-current guide stock exposes two links and reads $2\cdot8=16$;
+the change of support accounts exactly for the difference of $27$, and a
+neutral stock with the same compact orbital reads the same cost
+\cite{rsmodel}. A chamber weighing weighs the chamber and the stock
+together.
 
 \paragraph{Two copies.}
-On an added exchange apparatus, two independent formations of the certified
-region are each turned into a compact mode confined to one cell by one inward
-swap and a local selection. With the calibration set on the exact value of one held charge,
-the withheld joint reading of two held charges is $1.9993$ times one (99\%:
-$1.952$--$2.046$), and the blank reads zero. The selected mode stays in its
-cell: no click outside the cell in $43{,}753$ held trials, against $19{,}683$
-of $131{,}043$ for a partner-heralded native tag. In this homogeneous exchange apparatus a launch on a native
-gateway has zero projection on the separately selected compact mode. Once
-the charge is delivered to that chamber, the projector
-$P$ on the mode satisfies $P^{2}=P$ and $H_cP=3P$ for the cell generator
-$H_c$, and every exterior exchange commutes with it, so every later exchange
-keeps the weight zero \cite{rsmodel,ldcsim}. By Theorem~\ref{thm:mass} the
-ratio two holds for every anchored one-copy energy: the experiment tests
-composition once the one-copy energy is identified.
+On an added exchange apparatus, two independent formations of the
+radius-$3{,}000$ cut are each turned into a compact mode confined to one cell
+by one inward swap and a local selection, which converts an end with
+probability $1/6$. With the calibration set on the exact value of one held
+charge, the withheld joint reading of two held charges is $1.9993$ times one
+(99\%: $1.952$--$2.046$), and the blank reads zero. The selected mode stays
+in its cell: no click outside the cell in $43{,}753$ held trials, against
+$19{,}683$ of $131{,}043$ for a partner-heralded native tag. In this
+homogeneous apparatus a launch on a native gateway has zero projection on
+the compact mode. Once the charge is delivered to that chamber, the
+projector $P$ on the mode satisfies $P^{2}=P$ and $H_cP=3P$ for the cell
+generator $H_c$, and every exterior exchange commutes with it, so every later
+exchange keeps the weight zero \cite{rsOpenwave}. By
+Theorem~\ref{thm:mass} the ratio two holds for every anchored one-copy
+energy: the experiment tests composition on a mode that the apparatus
+selects and the law's births do not.
 
 The chain establishes the operational meaning of mass on observer records,
-the identifiability theorem that every load-conserving native record leaves
-an energy per unit of load free, and weighings as ratios on added apparatus:
-two copies at $1.9993$ times one, a chamber reading tied to its support, and a
-bound pair one exchange unit below two free charges
-(Section~\ref{sec:pairs}). Weighing a native excitation needs a recoil or a
-vacuum-referenced preparation cost on that same excitation.
+the identifiability theorem by which every load-conserving native record
+leaves an energy per unit of load free, and weighings as ratios on added
+apparatus: two copies at $1.9993$ times one, chamber readings tied to their
+support, and a bound pair one exchange unit below two free charges
+(Section~\ref{sec:pairs}). The remaining link is the experiment that weighs
+one native excitation by a recoil at two momenta on its own translation
+branch or by its preparation cost against an independently calibrated
+vacuum reference.
 
 
 \section{Thermal history}
 \label{sec:thermal}
 
-Observers record local relaxation through their own repeated readings. Among
-the observers with three accepted contacts in matched radius-256
-neighbourhoods, the share reading a vacancy or a double falls from $28.28\%$
-to $24.81\%$ to $21.66\%$ on level 13 ($67{,}034$ observers) and from
-$28.62\%$ to $25.11\%$ to $21.86\%$ in the certified region ($67{,}149$
-observers); the same-seed level-10 interior gives the level-13 sequence
-exactly. The selected observers performed no strict write in those three
-encounters: observer 0 of level 13 read vacant three times, and the central
-observer of the certified region read a double three times against three
-single partners \cite{pageshistory}.
+Observers record local relaxation through their own repeated readings. In a
+fixed cohort of observers with three accepted primary contacts, the share
+that reads its own vacancy or double just before each contact falls from
+$28.43\%$ to $24.92\%$ to $21.62\%$ in the disk of radius $96$ around
+observer 0 of level 13 ($7{,}974$ observers) and from $28.49\%$ to $25.01\%$
+to $21.88\%$ in the disk of radius $96$ around observer 0 of the level-202
+region ($9{,}388$ observers). All $13{,}969$ selected material and electric
+rows of that disk agree byte for byte across the three cuts, and every one of
+its $36{,}727$ enrolled endpoint comparisons ends with a noncomplementary
+pair \cite{rsCosmology}. Observer 0 of the level-202 region reads its own
+double against three single partners in quiet comparisons, with zero flux
+change.
 
 The complete level-13 sphere exhausts its direct equalization. Of
 $383{,}479{,}781$ initial extreme bookings, $57{,}481{,}380$ strict writes
 neutralized two each, which leaves $268{,}517{,}021$ terminal extremes,
-$20.0061\%$ of the bookings; by Proposition~\ref{prop:descent}(c) no served
-gateway is left with a double and a vacancy. Observer 0 receives its last
-report at version $49{,}151$ and seals, while observer 10 witnessed a vacancy
-and a double on separate enrolled contacts. The central observer of the
-certified region receives $8{,}754$ reports at version $3{,}000$. Each
-observer has at most three primary material comparisons, so enlarging the
-sphere cannot lengthen one observer's material series.
+$20.0061\%$ of the bookings, and $28{,}743{,}254$ of the strict seams
+register a nonzero charge transfer; by Proposition~\ref{prop:descent}(c) no
+served gateway is left with a double and a vacancy. Observer 0 receives its
+last report at version $49{,}151$ and seals, while observer 10 witnessed a
+vacancy and a double on separate enrolled contacts. Observer 0 of the
+level-202 region receives $23{,}099$ reports at version $7{,}904$ of the
+largest cut. Each observer has at most three primary material comparisons,
+so enlarging the sphere cannot lengthen one observer's material series.
 
 The composition of the reports reaching one observer shows no resolved
-change: a scan of $55$ possible breakpoints on level 13 and $61$ in the
-certified region gives adjusted probabilities $0.789$ and $1.000$ under the
-shuffled-label reference, while an injected step of $0.5$ percentage points
-is detected on both. In the four quarters of observer 0's level-13 journal the
-share of arriving origins with an initial vacancy or double is $28.5675\%$,
-$28.5735\%$, $28.5730\%$ and $28.5657\%$, and the entropy of that label stays
-near $1.149$ bits per origin, the entropy of the preparation law.
-Assigning a ground energy to a singlet and a gap to the three triplets
-defines a possible thermometer. Testing that assignment requires a specified
-energy-sensitive reader on the same pair and electric link. A material-only
-transverse coincidence is fair at a strict birth and cannot supply a
-singlet-temperature bound. A temperature of the material needs a clock-referenced
-collective response or a calibrated work measurement on the same patch.
+change. Split each receiver's productive versions into eight windows and
+compare the early number of vacant-or-double reports at the seven interior
+boundaries with a shuffle of initial labels within each receiving gateway:
+no run crosses even the individual $5\%$ threshold, the smallest
+scan-adjusted probability is $0.0863$ on level 10, level 13 gives $0.3036$
+and the three level-202 cuts give $0.7593$, $0.4117$ and $0.8428$, while a
+swap of $0.5\%$ of the first-half labels is detected on levels 8, 10 and 13
+and on every level-202 cut \cite{rsCosmology}. The arriving labels carry the
+entropy of the preparation law, $\log_27-\tfrac57\log_25=1.1488$ bits per
+origin: journal entropy is the entropy of the preparation draws and no
+horizon capacity. A material-only transverse coincidence is fair at a
+strict birth and supplies no singlet-temperature bound. The remaining link to a temperature of the
+material is the experiment that reads a clock-referenced collective response
+or a calibrated work measurement on the same patch.
 
 
 \section{The cosmology of the fixed screen}
 \label{sec:cosmology}
 
 What would observers on the screen of our Universe find, and which of their
-records decide it? The size of the screen fixes the vacuum values once the
-screen is identified with one de Sitter horizon (Section~\ref{sec:level202}),
-and a finite horizon theorem names the clock and area readings that test
-that identification.
+records decide it? In OPH the cosmological constant is the fixed area of the
+screen read as curvature. If the calibrated area
+$A=20\cdot4^{202}P_\star\ell_P^{2}$ is the proper area of the observers' de
+Sitter horizon, then $\Lambda=12\pi/A$, and freely falling observers record
+the relative acceleration $D''/D=c^{2}\Lambda/3$ of the separation they agree
+on, read on their own clocks (\path{level202_amplitudes_from_horizon_area} in
+\path{Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean})
+\cite{flagship,ophvacuum}. A screen of fixed size keeps its area at every
+epoch, so the vacuum term has $w=-1$ exactly. What accelerates is the
+separation that freely falling observers agree on, and no substrate
+stretches.
 
 \begin{table}[!htb]
 \centering
 \small
 \caption{Predictions of the pinned level-202 design. The horizon values
-assume that the whole screen realizes one calibrated de Sitter horizon; the
-last three entries add the flat dust-plus-vacuum branch with the matter fraction
-$\Omega_m=0.3153$ as an input.}
+assume that the calibrated screen area is the area of the observers' de
+Sitter horizon; the last three entries add the flat dust-plus-vacuum branch
+with the matter fraction $\Omega_m=0.3153$ as an input.}
 \label{tab:level202}
 \begin{tabular}{@{}L{5.9cm}L{7.6cm}@{}}
 \toprule
 Quantity & Value \\
 \midrule
 cells of the full sphere & $8.2632\times10^{122}$ \\
-screen area $A=20\cdot4^{202}P_\star\ell_P^{2}$ & $3.5206\times10^{53}$~m$^{2}$ \\
+screen area $A=20\cdot4^{202}P_\star\ell_P^{2}$ & $3.52057\times10^{53}$~m$^{2}$ \\
 horizon radius $R=\sqrt{A/(4\pi)}$ & $1.67379\times10^{26}$~m \\
-cosmological constant $\Lambda=12\pi/A$ & $1.0708\times10^{-52}$~m$^{-2}$ \\
-vacuum rate $H_\Lambda=c/R$ & $55.27$~km\,s$^{-1}$\,Mpc$^{-1}$ ($1.7911\times10^{-18}$~s$^{-1}$) \\
+cosmological constant $\Lambda=12\pi/A$ & $1.070823\times10^{-52}$~m$^{-2}$ \\
+vacuum rate $H_\Lambda=c/R$ & $55.26745$~km\,s$^{-1}$\,Mpc$^{-1}$ ($1.79110\times10^{-18}$~s$^{-1}$) \\
 relative acceleration $\ddot a/a=c^{2}\Lambda/3$ & $3.20803\times10^{-36}$~s$^{-2}$ \\
-horizon entropy $A/(4\ell_P^{2})$ & $4.8608\times10^{122}$ bits \\
+equation of state of the vacuum term & $w=-1$ \\
+horizon entropy $A/(4\ell_P^{2}\ln2)$ & $4.8608\times10^{122}$ bits \\
 vacuum energy density & $5.1565\times10^{-10}$~J\,m$^{-3}$ \\
 horizon temperature & $2.1774\times10^{-30}$~K \\
 vacuum e-folding and doubling times & $17.692$ and $12.263$~Gyr \\
 \midrule
-expansion rate today $H_0$ & $66.79$~km\,s$^{-1}$\,Mpc$^{-1}$ \\
-age at scale factor one & $13.918$~Gyr \\
+expansion rate today $H_0$ & $66.79\pm0.36$~km\,s$^{-1}$\,Mpc$^{-1}$ \\
+age at scale factor one & $13.9183$~Gyr \\
 redshift of the transition to acceleration & $0.632$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:level202} lists the values. On the freely falling vacuum branch
-the relative acceleration in proper time is $\ddot a/a=c^{2}\Lambda/3$, and an
-initially expanding congruence has the constant rate $H_\Lambda=c/R$
-\cite{ophvacuum}. Each refinement quadruples $A$, halves $H_\Lambda$ and
-divides $\Lambda$ by four at fixed calibration. The integer was pinned by one
-comparison: two radial baryon-acoustic-oscillation distances and stellar
-differential ages constrain the vacuum rate to $34.51$--$94.55$~km\,s$^{-1}$\,Mpc$^{-1}$
-at 99\% under the flat dust-plus-vacuum and tracer assumptions
+Table~\ref{tab:level202} lists the values. The relative uncertainty of
+$2.2\times10^{-5}$ in $A$ and $\Lambda$ comes from the Planck length alone.
+On the freely falling vacuum branch the relative acceleration in proper time
+is $\ddot a/a=c^{2}\Lambda/3$, and an initially expanding congruence has the
+constant rate $H_\Lambda=c/R$ \cite{ophvacuum}. Each refinement quadruples
+$A$, halves $H_\Lambda$ and divides $\Lambda$ by four at fixed calibration.
+The integer is pinned by one comparison: two radial
+baryon-acoustic-oscillation distances and stellar differential ages
+constrain the vacuum rate to $34.51$--$94.55$~km\,s$^{-1}$\,Mpc$^{-1}$ at
+99\% under the flat dust-plus-vacuum and tracer assumptions
 \cite{desidr2,loubser2025}, and levels 201, 202 and 203 give $110.53$,
-$55.27$ and $27.63$, so level 202 is the only admitted integer. Three values
-are in tension with standard fits. The vacuum amplitude lies $4.28$ posterior
-standard deviations below the mean of the flat baryon-acoustic-oscillation and
-cosmic-microwave-background fit of the Dark Energy Spectroscopic Instrument
-\cite{desidr2}, while the vacuum rate lies inside the broader band from
-distances and stellar ages. The constant $\Lambda$ lies $1.68\%$ below the
-value $1.0891\times10^{-52}$~m$^{-2}$ of the Planck fit \cite{planck2018}. With
-the matter fraction taken from Planck, $H_0=66.79$~km\,s$^{-1}$\,Mpc$^{-1}$ lies
-$1.2$ standard deviations below Planck's $67.4\pm0.5$ \cite{planck2018} and
-$6.0$ below the distance ladder's $73.04\pm1.04$ \cite{riess2022}.
+$55.27$ and $27.63$, so level 202 is the only admitted integer and those
+data are no test of it. The values are in tension with standard fits.
+$\Lambda\ell_P^{2}$ lies $4.28$ posterior standard deviations below the mean
+of the flat baryon-acoustic-oscillation and cosmic-microwave-background fit
+of the Dark Energy Spectroscopic Instrument, and with a fixed sound ruler
+its second data release of baryon-acoustic-oscillation distances gives
+$\chi^{2}=66.01$ against $29.23$ for flat $\Lambda$CDM with the Planck
+parameters \cite{desidr2}. With the matter fraction taken from Planck,
+$H_0=66.79$~km\,s$^{-1}$\,Mpc$^{-1}$ lies $1.2$ standard deviations below
+Planck's $67.4\pm0.5$ \cite{planck2018} and $6.0$ below the distance
+ladder's $73.04\pm1.04$ \cite{riess2022}, and $\Lambda$ lies $1.68\%$ below
+the value $1.0891\times10^{-52}$~m$^{-2}$ of the Planck fit.
 
 \paragraph{The horizon from clocks and areas.}
 On the static de Sitter branch, a shell of proper area $A_s$ whose static
@@ -2333,184 +2499,140 @@ Observers therefore read $\Lambda$ from a measured lapse on a surveyed shell or
 from two clocked diamonds with surveyed waists.
 
 \paragraph{What the level-202 region reads.}
-The beacon clocks of Section~\ref{sec:clocks} give a lapse interval that
-contains $q=1$, so they bound the horizon only from below,
-$A_H/A_s\gtrsim557.69$, and no booked clock link joins two stations of the
-same shell among $84$ echo stations. Three example geometries, flat and de
-Sitter of radius $2$ and $4$ in chart units, reproduce all $344$ readings of
-the central observer through version $16$ and the same $84$ direct and $46$
-transverse relay returns, and predict $A(2T)/A(T)=4.000$, $2.716$ and $3.560$;
-a surveyed waist at two durations separates them. Reading the number of
-received origins as the waist area of a central diamond, with one equal proper
-duration per version, gives more than four times as many origins at every
-doubling from version $16$ to $2{,}048$ in the certified region, by $29$ at
-the first doubling and $12{,}271$ at the last, so origin counts are no waist
-area. With free source distances a constant, a doubling or a halving scale
-factor reproduces every first arrival: $49{,}152$ distinct versions on level 13
-and $3{,}001$ in the certified region, where hypothetical horizon radii of
-$60{,}000$ and $120{,}000$ reproduce all $13{,}113{,}716$ arrival versions
-\cite{pageshistory,pagesforces}. Messages give no horizon repertoire either:
-observer 13 decodes all $243$ messages that five preparer pairs can write,
-and the disjoint seams it can access give fixed-load alphabets of $39.55$ and
-$156.00$ nats on the 80- and 320-observer spheres, above the whole-screen
-quarter-area values of $32.62$ and $130.48$ nats.
+The records of the level-202 region carry the cell count of the area route
+and leave the horizon identification to a measurement. The beacon hand
+ratio of Section~\ref{sec:clocks} has an interval that contains one; read as
+a proper redshift it would bound the horizon only from below,
+$A_H/A_s\gtrsim557.69$. Flat space and de Sitter spaces of radius $2$ and $4$
+in chart units reproduce all $344$ readings of observer 0 through version
+$16$ and the same $84$ direct and $46$ transverse relay returns, and predict
+$A(2T)/A(T)=4.000$, $2.716$ and $3.560$ for a surveyed waist. Counts read as
+areas violate the finite horizon bound $A(2T)<4A(T)$: the origins of
+observer 0 more than quadruple at every doubling of the version from $16$ to
+$2{,}048$ in the radius-$3{,}000$ cut, and an equal proper area per returning
+echo reflector gives the waist ratio $4.4$ against the $99\%$ bound $4.14161$
+\cite{pageshistory}. Journal growth is reach: from version $3{,}952$ to
+$7{,}904$ of the largest cut the origins grow from $22{,}768{,}107$ to
+$91{,}149{,}110$, a count exponent of $2.0012$, and a calculation on the
+fixed enrolled network reproduces every first arrival, as do a constant, a
+doubling and a halving scale factor with free source distances
+\cite{rsCosmology,pagesforces}. One owner of the region, $24$ chart steps
+from observer 0, has no enrolled gateway in either the radius-$3{,}000$ or
+the radius-$7{,}904$ cut, so its home report never reaches observer 0 and no
+census of sharp reach reads the whole screen \cite{rsOpenwave}. On a
+commissioned field flight, two stations time the interval between two
+oppositely signed marks with separately sampled material hands and resolve
+three frequencies on the same flight; at half source clock duty the duration
+ratio divided by the middle frequency ratio lies in $[0.99851,1.00141]$ at
+joint 99\%, and a receiver-duty switch confined to the interval between the
+marks changes the quotient \cite{rsOpenwave}.
 
 \paragraph{What observers on the screen would find.}
-Observers on the level-202 screen who identify its area with their
-cosmological horizon read $\Lambda=1.0708\times10^{-52}$~m$^{-2}$ and a vacuum
-rate of $55.27$~km\,s$^{-1}$\,Mpc$^{-1}$ from the cell count and the cell area
-alone. With a matter fraction of $0.3153$ they read an expansion rate today of
-$66.79$~km\,s$^{-1}$\,Mpc$^{-1}$, an age of $13.918$~Gyr at scale factor one and
-the onset of acceleration at redshift $0.632$. The horizon temperature
-$2.1774\times10^{-30}$~K and the doubling time belong to the de Sitter branch
-and measure neither the temperature of the simulated material nor the
-lifetime of an observer. The test of the design is a lapse on a surveyed
-shell, two clocked diamonds, or repeated proper ranges and redshifts of
-identified emitters read on a running clock.
+Observers on the level-202 screen who identify its calibrated area with their
+horizon read $\Lambda=1.070823\times10^{-52}$~m$^{-2}$ and a vacuum rate of
+$55.26745$~km\,s$^{-1}$\,Mpc$^{-1}$ from the cell count and the cell area
+alone. With a matter fraction of $0.3153$ they read an expansion rate today
+of $66.79$~km\,s$^{-1}$\,Mpc$^{-1}$, an age of $13.9183$~Gyr at scale factor
+one and the onset of acceleration at redshift $0.632$. The horizon
+temperature $2.1774\times10^{-30}$~K and the doubling time belong to the de
+Sitter branch and measure neither the temperature of the simulated material
+nor the lifetime of an observer. The remaining link is the experiment that
+reads a stationary beacon's lapse $q$ on calibrated clocks together with an
+independently surveyed area $A_s$ of the same shell and finds
+$A_s/A+q^{2}=1$, or reads two clocked diamonds with surveyed waists.
 
 
-\section{Calibrated measurements on Reciprocal Seam preparations}
+\section{Radiation, field pulses and matter waves}
 \label{sec:four-preparations}
 
-The following comparisons use the same seam law with specifically booked
-preparations. Each finite result belongs to the named source, receiver and
-calibration. The native service receipts, commissioned operations and simulated
-detector draws have separate provenance.
+The comparisons of this section use booked preparations of the law. Each
+result belongs to its named source, receiver and calibration, and native
+receipts, commissioned operations and simulated detector draws keep separate
+provenance.
 
-\paragraph{Charge clearing and outgoing radiation.}
-A moving negative weak-stock excess contacts a positive vacancy excess on an
-enrolled Level~202 rim. The strict contact clears both signed readings on half
-of the branches that reach it. Seven signed readings at one distant seam recover
-$35/408$ in native squared-field energy units for the curl-free clearing
-branch. A withheld contact supplies the quiet control. Reversing the
-circulation at equal input field energy can change the output, so the source
-switch, incoming field and scheduled operations all enter the comparison.
-The particle species, physical rest-energy balance and photon multiplicities
-remain to be established.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_08}{Records and controls for OpenWave 8}.
+\paragraph{Annihilation.}
+In OPH, as in quantum electrodynamics, nothing converts: matter and field
+exchange energy through one coupled bookkeeping, and annihilation names the
+comparison in which two conjugate charge readings clear together while
+receivers at a distance record the energy that the matter records lose; a
+photon is a count taken by a number-resolving receiver \cite{ophparticles}.
+The field side of that ledger is proved: along the Amp\`ere update driven by a
+hopping current the field energy moves by the work of the current in each
+step (\path{energy_balance} in \path{Lean/Screen/TemporalMaxwellEvolution.lean}
+and \path{hopping_work_energy} in
+\path{Lean/Geometry/PortChargeMinimalCoupling.lean}). On the law, the two
+endpoint owners of the rank-49 contact of the radius-$7{,}904$ cut fix a
+common reference, a weak upper single at the site of the double and a weak
+lower single at the vacancy, and read the relative charges $-e$ and $+e$.
+Among all $49^{2}$ ordered sharp assignments of input and reference, only
+the double with the vacancy and its spatial reverse carry opposite unit
+excesses and restore the full reference with positive probability in one
+ordinary service. One strict service clears both readings with probability
+$0.499985433$ per launch, as in $161$ of $302$ strict contacts on four
+complete spheres and $20$ of $37$ on a radius-24 camera. An owner that shares
+neither endpoint reads a remote seam seven times at ticks of the declared
+face chart and recovers $35/408$ native squared-field units on the clearing
+branch, with its first difference of $+e/729$ at the third tick; the branch
+that keeps both charges and a withheld contact send no wave energy. Three
+incoming circulations at equal field energy $77/72$ give outgoing energies
+$0$, $35/408$ and $35/102$ on identical matter records, and a commissioned
+material meter reads a decrease of $63/2$ exchange units at the contact
+\cite{rsOpenwave}. The remaining link is the experiment that joins the
+material meter and the remote wave energy in one calibrated ledger, which
+needs the declared phase of a coherent face step.
 
-\paragraph{Moving optical clocks.}
-Two freely evolving trains on the periodically repeated planar electric
-stencil give an optical clock and ruler. Their measured coordinate map
-approaches a Lorentz boost with an inverse-square period error bound.
-Seven receivers distinguish the held waveform prediction. A sharp front on
-the finite stencil can arrive ahead of the long-wave speed, and the transported
-material hand reads its enabled exposure rather than the free-motion
-reunion prediction. A common field and matter cone, reciprocal dynamics
-and independently timed material contraction remain open.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order}{Records and controls for OpenWave 21}.
+\paragraph{Released field pulses.}
+Maxwell's equations are the field law that Gauss's law and the local Maxwell
+selection theorem of the flagship fix for a gauge-invariant, face-local,
+rotation-covariant quadratic seam action; the seam update keeps the Gauss
+difference of every owner, and on a supplied domain with three space
+directions the continuum limit of the seam field has two transverse
+polarizations at one limiting speed (\path{sourced_maxwell_solvable_iff} in
+\path{Lean/Screen/SeamChargeContinuity.lean}) \cite{flagship,ophgauge,ophmicro}.
+On the law a charge booked around a closed circuit and returned releases a
+source-free pulse, which obeys $E(n+1)-2E(n)+E(n-1)=-h^{2}CC^{\mathsf T}E(n)$
+with $DE=0$ through six free steps on level-1 and level-202 charts, first
+reads $-1/9$ and $+1/81$, and reads zero with the curl removed. Three fixed
+seams of the radius-24 camera of the radius-$7{,}904$ cut identify all $206$
+signed launches and a parked control from $140$ updates. Two-contact
+readings of neutral stocks fix a range instrument whose operator predicts all
+$3{,}504$ held magnetic readings on two camera openings of $188$ and $396$
+faces. On the regular screen every divergence-free reading at nonzero
+momentum is one face mode (standalone Lean file \texttt{TangentMode}), with a
+longitudinal fraction of at most $0.00123\%$ over $74$ momenta: the screen
+carries one transverse channel per momentum, the electrodynamics of two
+space directions \cite{rsOpenwave}. On a radius-ten field chart of the
+radius-$3{,}000$ cut with $193$ seams, $27$ closed faces and step $1/3$, the
+two receiver seams first change at ticks $2$ and $3$, by $-3/81$ and
+$+3/729$ in units of $e/3$; over $3{,}000$ steps the facing observers read
+opposite signs at all $6{,}002$ paired readings, an independent seam-only
+recurrence reconstructs every pair, and with the curl removed both stay at
+zero \cite{pagesforces,lss202data}. The remaining link is the experiment
+that reads a second transverse response at one momentum and one limiting
+speed on a calibrated clock.
 
-\paragraph{Clock and spectrum on the same flight.}
-Two stations identify two oppositely signed marks on a commissioned Level~202
-field flight. They time the interval with separately sampled material hands
-and resolve three frequencies on the same flight. At half source clock duty,
-the duration ratio divided by the middle frequency ratio lies in
-$[0.99851,1.00141]$ at joint $99\%$ coverage in the declared sampling model.
-A receiver-duty switch applied only between the marks changes this quotient.
-The experiment checks the comparative readout on known wiring. The
-identification of the fixed screen with a physical horizon remains a
-premise for the corresponding cosmological inference.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_28/layer2_predictions/same_flight}{Records and controls for OpenWave 28}.
-
-\paragraph{Neutral matter dispersion.}
-A neutral stock on a periodic array of twelve-port cells with bonds held
-open during flight has seven conical band pairs. Independent winding,
-current and clock measurements predict held frequencies on the lowest pair.
-Its massive longitudinal Klein--Gordon limit is referenced to the valley,
-with the mass term set by transverse phase. On the authenticated sphere,
-actual port arrangements and missing enrollments change receiver readings.
-Ordinary settled service on the tested one-stock preparation gives the
-quiet control. A mass shell for freely released native matter needs
-its own propagation, distance and clock attachment.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_30}{Records and controls for OpenWave 30}.
-
-\paragraph{Which two-birth readings define the reference.}
-Three earlier contact histories share an owner. For independent native
-preparations conditional on both births, the facing signs agree with
-probability $6/11$ and the signed electric transfers have covariance
-$+e^2/44$. The archive supplies one outcome per history. Observer~0 keeps
-the shared owner's opening single in all three. Including this record in
-the conditional comparison gives agreement probability $1/2$.
-On the nearest history, the native distribution of distinct six-owner
-opening records gives entropy slope $\log(5)/6$ nats per unit increase in
-agreement along the specified fixed-marginal variation. A reader retaining
-only two signs gives $\log(5/6)$. A reader resolving every preparation slot
-would give zero. To test stationarity with the actual opening records,
-independently survey the proper region and compare its boundary at fixed
-proper volume. Relating the measured source to ordinary stress and a derived
-coupling is the remaining step toward the inverse-square result.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference}{Row 26 preparation and proof}.
-
-\paragraph{What an electric detector can mistake for a delay.}
-On the Level~202 circuit a one-sided energy threshold can fire at a
-different appointment under a source switch. A receiver comparing the
-forward, reversed and blank probe recovers the same arrival in both
-preparations and resolves a withheld appointment. A pilot reading can also
-choose a reflector and thereby change a remote return. Forcing the same
-reflector in both arms gives identical returns. A separate coherent
-material probe distinguishes a changed contact stock. Shifting the
-unread flux by a common amount preserves its complete stock distribution
-for the registered gates. The adaptive and coherent results hold under
-their respective transcript and gate hypotheses.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_27/source_response}{Row 27 controls and finite proofs}.
-
-\paragraph{A calibrated metric comparison on spherical dust.}
-Hold two beacons on the Interval Echo spherical-dust exterior at areal
-radii $8$ and $12$. On the held off-axis link the received-to-emitted
-frequency ratios are $0.9938361$ outward and $1.0062021$ inward. At equal
-radius the rate ratio is one, even while light bends by $0.08080650$ radians
-and the return uses $0.50946964$ extra units of proper time. The beacon
-clocks and an independently computed null quadrature support these
-comparisons on the supplied source-to-metric calibration. Applying them
-to a Reciprocal Seam electric source requires the corresponding stress,
-geometry and clock attachments.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/TWO_MARKS.md}{Named beacon clocks and optical controls}.
-
-\paragraph{Two detector menus for the signed current.}
-On the enrolled two-chart calibration, the raw and corrected responses each
-have exact rank ten after tracing unread seam flux. Their null spaces
-intersect only at zero, so the two menus together have rank twelve.
-The deposited simulated terminal counts certify at least five response
-directions at simultaneous $95\%$ confidence under the within-arm Born-draw
-model. The corrected single-chart control also certifies five.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md}{Exact response, shot records and bounds}.
-
-\paragraph{Forecast energy from a different reading.}
-Three colour banks at the shared guard, private guard and known-single
-control predict $11.7342$--$11.7650$ exchange units for the held twelve-bond
-source. A separately sampled bond meter reads $11.7513$ on the same
-preparation. The stated simulation sampling model gives joint coverage
-of at least $98\%$. The two guard marginals determine this energy on the
-declared twelve-opening class with its native refinements. At the ordinary joint guard
-distribution, birth-sign agreement can vary from $1/11$ to one. One more named report at each birth distinguishes the
-corresponding ambiguity.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_26/guard_reconstruction/README.md}{Guard comparisons and held meter reading}.
-
-\paragraph{Separate contact recoil from a mass reading.}
-Opening twelve source bonds and six ring bonds gives two equally dispersive
-probes opposite initial signed exchange impulses. Their mean signed exchange
-first changes by $1837 t^5/80$ in booked exposure $t$. A shared-guard
-switch and a randomized private-guard switch can add the same mean source
-energy, $33/2$ exchange units, while changing the first nonzero order of
-the vacancy response from two to six at the same mouth. After disconnection,
-a locally read contact gain predicts 144 held flight probabilities. A
-separately booked live repair also distinguishes continued charge custody
-from persistence of the original double. These are material exchange and
-charge records. A rest-energy inference needs either a calibrated vacuum
-comparison insensitive to the support or matched momentum and kinetic
-gain on a verified mass shell for that same identified excitation.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_26/material_equivalence/README.md}{Coupled recoil, disconnection and live repair}.
-
-\paragraph{Measure transfer and message separately.}
-On the measured seventeen-face aperture, seven post-launch updates fix all
-seventeen constant face gains. The nine birth-current pairs give the same
-pilot transfer with unit gains. Changing the curl step from $1/3$ to $1/2$
-gives gains $9/4$, and the recovered transfer predicts 725 held signed
-readings in each calibration. A booked, stock-restoring winding gives one
-outside receiver both source-current readings. The winding concerns what
-the source reports. An optical metric inference needs the same
-source's mapping to a calibrated bearing, elapsed time or clock ratio.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_27/optical_transfer/README.md}{Calibrated pilot and source decoder}.
+\paragraph{Matter waves.}
+A Klein--Gordon relation is what observers record as frequency against
+wavenumber on calibrated clocks and rulers. The flagship proves the flat
+$3+1$-dimensional limit of a programmed scalar instrument, and the mass shell
+$E^{2}-c^{2}|p|^{2}$ is one invariant of every family of moving observers
+(\path{fourMomentum_time_sq_eq_mass_sq_add_spatial} in
+\path{Lean/Geometry/MassShellKinematics.lean}) \cite{flagship}. On the law a
+neutral stock on a periodic array of twelve-port cells, built from a
+measured cell of the level-202 region with all thirty internal bonds and
+three mouths held open during flight, has seven pairs of conical bands and
+ten flat bands. Its full two-dimensional cone is gapless. A transverse
+winding $\eta$ that the preparation chooses gives the longitudinal relation
+$\omega^{2}=s^{2}k^{2}+3s^{2}\eta^{2}/4$, and the same held frequencies fit a
+massless wave in two directions, the reading in which momentum along a
+compact direction appears as a rest frequency. Winding, current and an
+independent clock predict the held frequencies, and packets move $-8.978$
+and $+8.984$ columns against $+0.001$ under ordinary service. On the
+complete level-1 sphere an exact reduction predicts the arrival probability
+$0.681742$ at a held receiver, and $358{,}054$ of $524{,}288$ launches arrive
+\cite{rsOpenwave}. The remaining link is the experiment that releases a
+native excitation and reads its dispersion on one observer's clock and
+ruler.
 
 \section{Controls and counterexamples}
 \label{sec:controls}
@@ -2519,7 +2641,7 @@ Every claim above has a control that keeps the alphabet, routing and
 preparation and changes one ingredient. Table~\ref{tab:controls} collects
 them with the explanation each one excludes \cite{rsmodel,pagessetups}.
 
-\begin{table}[!htb]
+\begin{table}[!htbp]
 \centering
 \footnotesize
 \caption{Controls and counterexamples on the law's records.}
@@ -2533,10 +2655,12 @@ whatever version a neighbour holds, in place of its previous version & same fina
 eight dispatch orders on 320 observers & one identical set of journals & a schedule-dependent public history \\
 one entry per gateway in a local queue & every reading arrives; $5{,}980$ and $98{,}854$ first arrivals delayed on levels 1 and 2 & first arrivals at one entry per gateway \\
 wiring distance in place of enrolled distance & $1{,}730$ of $3{,}396$ first arrivals & wiring alone fixing first arrivals \\
-level-10 calibration shifted by $\pm0.1\%$ & $13$ and $9$ of the $32$ counts of the certified region outside their bounds & a clock unit that differs between levels \\
+level-10 calibration shifted by $\pm0.1\%$ & $13$ and $9$ of the $32$ counts of the radius-$3{,}000$ cut outside their bounds & a clock unit that differs between levels \\
 three hand programs on one history & separated by $0.10261$ against $0.00583$ & a rate per journal update fixed by the archive \\
 three radial geometries with equal volume & every radial reading and clock identical; areas $93.75\%$, $100\%$, $106.25\%$ & an area read from radial ranging \\
 changed four-site interaction & thirds $(0,-1,-1,-1)$ against the native $(-3,0,0,0)$ & a charge reader blind to thirds \\
+half the deposited current on two disjoint rims & $(-\tfrac12,-\tfrac12)$ with cross moment $\tfrac14$, against $0$ & a cut pair blind to a split charge \\
+seam gain $\tfrac12$, $0$ or $2$ & halves, or whole units unequal to the enclosed reading & a seam rule other than gain one \\
 seam coupling disconnected & closed cuts read $0$ while the charge moves & a cut signal carried by the stock \\
 face step disabled on one cell & held seam difference $-0.00067\pm0.00511$ against $-0.01232\pm0.00514$ & a seam field reading without face evolution \\
 reversed relative phase at a strict birth & connected opposite probabilities $(0,0,1)$ & a joint reader insensitive to phase \\
@@ -2544,23 +2668,20 @@ electric link discarded in the same strict preparation & opposite probabilities 
 private stock references after a quiet contact or full exchange & home return probability $1$ or $1/25$ & identical custody records for restoration and exchange \\
 four ordinary readings from outside the pair & match a quiet launch for $24{,}321$ of $75{,}088$ pairs & an occupancy reader as a pair detector \\
 footprint shape as predictor & each of the four shapes gives both lower and upper weak-$Z$ readings on booked thirds (Table~\ref{tab:defects}) & a footprint shape that fixes the weak component \\
-spin-$\tfrac12$ and scalar phase references & $90.5\%$ and $100\%$, against $65.6\%$ & the weak axes as spatial spin axes \\
-a different seed at a switched source & $4{,}439$ of $6{,}320$ routes change, against none for the switch & an insensitive route comparison \\
+planted link sign on the sky turn; planted Jordan--Wigner hop sign at the junction & $-1$ in $104$ of $180$ comparisons; $-1$ through the same reader & turn and exchange readers blind to a sign \\
 weak-only and common quarter phases & $3/10$ and $1/2$ on analyzer $22$--$33$ & a detector blind to relative phase \\
 untreated native launches & zero weight on the weighed compact mode & a native population of that mode \\
-constant, doubling and halving scale factors & each fits every first arrival & an expansion history read from first arrivals \\
+fixed enrolled network; constant, doubling and halving scale factors & each reproduces every first arrival & an expansion history read from first arrivals \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Two controls are counterexamples to tempting readings. The variant journal
-that reads whatever version a neighbour holds reaches the same final
-catalogues and fails the local diamond of Theorem~\ref{thm:consensus}, so the
-previous-version rule is the premise that makes the public history unique.
-The phase-reversed birth control has exactly the same stock-only record
-probabilities and changes the connected readings
-(Proposition~\ref{prop:singlet}). A phase inference must identify which
-reader generated the compared records.
+Two controls are counterexamples to tempting readings: the journal that
+reads whatever version a neighbour holds reaches the same final catalogues
+and fails the local diamond of Theorem~\ref{thm:consensus}, and the
+phase-reversed birth has the same stock-only record probabilities and
+changed connected readings (Proposition~\ref{prop:singlet}), so a phase
+inference must name the reader that generated the compared records.
 
 \section{Where the records meet the finite theorems}
 \label{sec:joins}
@@ -2571,7 +2692,7 @@ the model where a record of the model has the form of its premise, and its
 conclusion is then a statement about the model's observers.
 Table~\ref{tab:joins} lists the joins of this paper.
 
-\begin{table}[!htb]
+\begin{table}[!htbp]
 \centering
 \footnotesize
 \caption{Theorems of the theory, the records of the law that supply their
@@ -2582,21 +2703,23 @@ premises, and what follows for the observers.}
 \toprule
 Theorem & Records that supply the premise & What follows \\
 \midrule
-rank-three slow band of the port Gram matrix \cite{ophmicro} & the cell clock on the uniform and slow modes & the slowest one-stock response has three directions; its gap reads $1.381966$ on levels 10 and 13 and level 202 \\
+rank-three slow band of the port Gram matrix \cite{ophmicro} & the cell clock on the uniform and slow modes & the slowest one-stock response has three directions; its gap reads $1.381966$ on level 10 and in the level-202 region \\
 characterization of the classical seam rule \cite{ophmicro} & strict write and quiet branch satisfy three of four requirements & each strict write lowers $\sum n^{2}$ by two; the law freezes binary configurations \\
 normal form of a finite quotient repair \cite{ophconsensus} & the journal and its four premises (Theorem~\ref{thm:consensus}) & one public history per observer under every maximal schedule \\
 commutative record algebra and certain reread \cite{ophconsensus} & reciprocal sharp receipts and immutable journal versions & Born weights on agreed records; detector outcomes stay with their stations \\
 locality of complete operations \cite{ophconsensus} & services with disjoint supports and route-local pulses & no pulse changes a record two or more gateways away \\
 affine clock comparison on shared events & journal versions and the material hand & versions order arrivals; the hand carries one unit from level 10 to level 202 \\
-finite causal sets & authenticated journal dependencies & a causal order per observer that embeds in $2+1$ and $3+1$ and excludes $1+1$ \\
-finite gauge theorem \cite{ophgauge} & twelve closed generators with a positive trace form and the sixty rotations & the cell current has the Standard Model Lie type and the group $S(U(3)\times U(2))$ \\
+source-derived causal precursor \cite{flagship}; finite causal sets & authenticated journal dependencies & a causal order per observer placed in one time and three space directions; the level-202 order embeds in $2+1$ and $3+1$ and excludes $1+1$ \\
+gauge Lie-type forcing \cite{flagship,ophgauge} & twelve closed generators with a positive trace form and the sixty rotations & the cell current has the Standard Model Lie type and the group $S(U(3)\times U(2))$ \\
 class rule of the defect classes \cite{ophparticles} & the dual module $V^{*}$ and measured charges $-1$, $0$, $\pm\tfrac13$, $\pm\tfrac23$ & the class rule applies with $k\mapsto-k$ \\
 whole-unit transport (Theorem~\ref{thm:wholeunit}) & residues of $3Q$ on all $49$ columns & native repair moves charge in whole units \\
+seam gain & every owner's Gauss comparison & gain one on every finite graph \\
 Gauss's law (Proposition~\ref{prop:gauss}); seam stability \cite{ophmicro} & flux updates; the face step at $h=1/3$ & closed cuts read enclosed charge; $h^{2}(3+\sqrt5)<4$ \\
+local Maxwell selection \cite{flagship} & the seam update and released pulses & the Maxwell recurrence; one transverse channel per momentum on the screen \\
 quiet history of the weak pair & quiet restoration of the stocks and their seam at zero current & the opposite $Z$ labels and connected birth phase persist \\
 mass shell and identifiability (Theorem~\ref{thm:mass}) & load-conserving native operations & weighing needs a recoil or a vacuum-referenced preparation cost \\
-Einstein tower \cite{ophspacetime} & causal order, cell clock, inventory conservation, entropy at fixed arrivals & proper area, regional modular response and stress have to be measured on one source \\
-dark-sector overlap source \cite{ophdarkmatter} & oriented collars, isolated dipoles, resting correlations doing no work & extra attraction needs the undriven stress at the ordinary calibration \\
+entropy stationarity and the Einstein residual \cite{flagship,ophspacetime} & causal order, cell clock, inventory conservation, entropy at fixed arrivals & the Einstein equation with $G_N=1/(4\eta_*)$ once proper area, modular response and stress are read on one source \\
+overlap response \cite{ophspacetime,ophdarkmatter} & a pair-and-link record that only a joint reading separates from a randomized copy & extra gravity at the ordinary coupling without a new particle, once that record is weighed as a stress \\
 horizon from shells and diamonds & beacon lapse interval and clocked relay returns & a lapse below one or two surveyed waists fixes $A_H$ and $\Lambda$ \\
 smooth effective fields \cite{flagship,ophspacetime} & orders that embed in $2+1$ and $3+1$; a journal that fails the wave recurrence & a field description has to predict held-out readings on an observer's own clock \\
 \bottomrule
@@ -2633,7 +2756,7 @@ A changed terminal detector outcome & every journal unchanged & a changed journa
 Primary material chains & at most two writer-to-reader links at every level & a chain of three links \\
 One unit added at one home & exactly one settled home differs, by one unit & two differing homes, or none \\
 Cell clock in matched cohorts & frequency $(5-\sqrt5)/2=1.381966$ per unit of booked exposure on every level & a fitted band that excludes $1.381966$ \\
-Causal interval to version 4 of the central observer & no order-preserving placement in $1+1$ dimensions & such a placement \\
+Causal interval to version 4 of observer 0 of the level-202 region & no order-preserving placement in $1+1$ dimensions & such a placement \\
 Signed port pulses at chart zero, held code with the electric link discarded & two transverse weak blades have zero contrast, calibrated matrix rank ten & a resolved transverse contrast on this instrument \\
 Completed primary services on a region & charge changes by whole units & a sharp third-unit excess \\
 Closed cut around a balanced preparation & outward flux sum equal to the enclosed charge & any other sum \\
@@ -2654,66 +2777,64 @@ Addressed transport with $k$ entries per gateway & first arrivals reproduced exa
 The material repair is local: a primary chain has at most two links, a unit
 of load settles within a few seams of its source, and the records of a disk
 of radius $256$ do not depend on the sphere level at fixed wiring and seed. A
-material record has $48$ bytes, an electric record $8$ bytes, and each seam holds one flux value. The
-journals need record storage that grows
-with the enrolled component, and reproducing the recorded first arrivals with
-addressed transport needs $13$, $28$, $56$ and $106$ entries per directed
-gateway and comparison on levels 1 to 4 (Theorem~\ref{thm:capacity}). The
-declared design choices are listed in Section~\ref{sec:supplied}; the Born
-sampling of the booked terminal instrument is supplied by its detector table,
-and the count weights of the commutative record algebra are measured. The
-port-ancestry map between the levels of the federation does not preserve seam
-adjacency \cite{ophmicro}, so a refinement is tested by agreement of the
-distributions of admissible observer records between levels, as the matched
-disks and the clock transfer test it. The model is not required to contain
-three dimensions in its state.
+material record has $48$ bytes, an electric record $8$ bytes and each seam
+one flux value; the journals need storage that grows with the enrolled
+component, and addressed transport of the recorded first arrivals needs
+$13$, $28$, $56$ and $106$ entries per directed gateway and comparison on
+levels 1 to 4 (Theorem~\ref{thm:capacity}). The design choices are listed in
+Section~\ref{sec:supplied}. The port-ancestry map between the levels of the
+federation does not preserve seam adjacency \cite{ophmicro}, so a refinement
+is tested by agreement of the distributions of admissible observer records
+between levels, as the matched disks and the clock transfer test it. The
+model is not required to contain three dimensions in its state.
 
 
 \section{Conclusion}
 \label{sec:conclusion}
 
-The reciprocal seam law is a finite specification with every part stated: a
-sphere of icosahedral cells with one observer each, sharp home loads, a
-material repair that turns a double and a vacancy into two singles with joint
-weak and electric correlations and an oriented collar, an oriented electric
-flux on every seam, booked comparisons with a complete outcome set, a cell
-clock and an observer journal. Its central properties are theorems. One
-sealed batch gives one set of receipts under every order; every native
-operation conserves the total load; the repair settles in two
-writer-to-reader links, and one added unit settles at exactly one home; every
-journal holds the readings within its version number of gateways, and every
-maximal schedule gives every observer one public history; detector outcomes
-stay with their stations; the cell current has the Lie type
-$\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$; completed repairs
-move charge in whole units and keep Gauss's law on the seams; and no native
-record fixes an energy per unit of load.
+The reciprocal seam law is a finite specification with every part stated,
+and its central properties are theorems: one sealed batch gives one set of
+receipts under every order; every native operation conserves the total load;
+the repair settles in two writer-to-reader links, and one added unit settles
+at exactly one home; every maximal schedule gives every observer one public
+history; detector outcomes stay with their stations; the cell current has
+the Lie type $\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$;
+completed repairs move charge in whole units and keep Gauss's law on the
+seams; and no native record fixes an energy per unit of load.
 
 Observers read those structures on complete spheres of up to
-$1{,}342{,}177{,}280$ observers and in a simulated region of $13.5$ million
-observers on the level-202 sphere. Observer 0 of the level-13 sphere seals at
-the version registered before the run, and the central observer of the
-level-202 region holds $13{,}113{,}716$ origins at its certified version
-$3{,}000$. A clock calibrated on level 10 predicts every clock count of the
-level-202 region, and beacons there run at the central rate within $0.1\%$.
-The central causal order embeds in flat $2+1$ and $3+1$ dimensions and
-excludes $1+1$. The twelve declared current generators close, the native
-repair moves a whole unit at a released site while the code carries thirds,
-and closed cuts of a balanced preparation read the enclosed unit and follow
-it out. Formed pairs keep their opposite $Z$ readings through ordinary quiet
-service, a connected comparison with their seam reads the three singlet
-signs at birth, and a switched source changes material transfers only within
-two hops. Weighing reads as ratios: two separately prepared charges weigh
-$1.9993$ times one.
+$1{,}342{,}177{,}280$ observers and in three nested cuts of the level-202
+sphere with up to $93{,}721{,}681$ reporting observers. Observer 0 of the
+level-13 sphere seals at the version registered before the run, and observer
+0 of the level-202 region holds $91{,}149{,}110$ origins at version
+$7{,}904$ of the largest cut and receives $23{,}099$ more at that version. A
+clock calibrated on level 10 predicts every clock count of the
+radius-$3{,}000$ cut. The causal order of observer 0 is a finite causal set
+that the causal precursor theorem places in one time and three space
+directions; it embeds in flat $2+1$ and $3+1$ dimensions and excludes $1+1$.
+The twelve declared current generators close, the native repair moves a
+whole unit at a released site while the code and native retained singles
+carry thirds, and closed cuts of a balanced preparation read the enclosed
+unit and follow it out. Formed pairs keep their opposite $Z$ readings
+through ordinary quiet service, released charged singles stay at their
+recorded addresses, a connected comparison with their seam reads the three
+singlet signs at birth, and a switched source changes material transfers
+only within two hops. Weighing reads as ratios: two separately prepared
+charges weigh $1.9993$ times one.
 
-Observers on the screen of our Universe, with its area identified with their
-horizon, would find a cosmological constant of
-$1.0708\times10^{-52}$~m$^{-2}$, a vacuum rate of
-$55.27$~km\,s$^{-1}$\,Mpc$^{-1}$ and, with the measured matter fraction, an
+Gravity follows from entropy stationarity through the Einstein tower, which
+closes on a declared clock-pair material, and a measured overlap stress
+gravitates at the ordinary coupling with no new particle; on the law a joint
+pair-and-link record separates a formed pair from its randomized copy at
+fixed single records. Observers on the screen of our Universe, with its
+calibrated area identified with their horizon, would find a cosmological
+constant of $1.070823\times10^{-52}$~m$^{-2}$, a vacuum rate of
+$55.26745$~km\,s$^{-1}$\,Mpc$^{-1}$ and, with the measured matter fraction, an
 expansion rate today of $66.79$~km\,s$^{-1}$\,Mpc$^{-1}$ and an age of
-$13.918$~Gyr. The records that decide these values are a lapse on a surveyed
-shell or two clocked diamonds, and the records that decide the particle
-content are a recoil, a spatial rotation and a free flight on one released
-excitation.
+$13.9183$~Gyr. The remaining links are experiments: a lapse on a surveyed
+shell for the horizon, the weighing of the overlap record as a stress for
+the extra gravity, and a recoil, a spatial rotation and a free flight on one
+released excitation for the particle content.
 
 
 \section{Reproducibility}
@@ -2746,13 +2867,23 @@ python3 -B -m model.candidate_laws.reciprocal_seam.runs.read_selected \
   "$law/runs/level202-r3000/level202-central.json" --version 3000 --limit 3
 \end{verbatim}
 \end{small}
-The journals of levels 8, 10 and 13, both level-202 data sets and the
+The journals of levels 8, 10 and 13, the three level-202 cuts and the
 level-15 patch, with their checksums and reader programs, are in the public
-data register \cite{lss202data}. The public simulator of the level-202
-region runs the material operations of the law and reads the reciprocal
-electric records of the settled runs \cite{ldcsim}. In the complete level-1
-through level-4 runs at seed $2026120113$ and sharp shot zero, this
-reader checked all $6{,}800$ observers and $20{,}400$ gateway ends against
+data register \cite{lss202data}. The Large Defect Collider is the simulator
+of the project \cite{ldcsource,ldcsim}. It implements the native material
+and electric operations of the law, and a source comparison checks them
+against the research implementation for every ordered stock pair at three
+initial fluxes. Its player replays recorded experiments in two panes, the
+screen substrate and the view of the selected observer, including the causal
+set of an observer's records. Its headless readers settle any complete
+sphere of level 1 to 13 and any region of the level-202 chart from the seed,
+equal to the archive on every gateway word, service rank and home load, and
+its causal-set tools rebuild the order of an observer's records, an order
+that carries no clock and no dimension. Its saved experiments and data files
+carry SHA-256 digests, and the command \texttt{node tools/test.mjs} runs
+every check. In the complete level-1 through level-4 runs at seed
+$2026120113$ and sharp shot zero, its electric reader checked all
+$6{,}800$ observers and $20{,}400$ gateway ends against
 their reciprocal copies. It found $322$ nonzero primary changes,
 $17{,}630$ reported zeros and $2{,}448$ abstentions, together with
 $2{,}394$ booked endpoint readings. These counts are endpoint records;
@@ -2764,7 +2895,11 @@ apparatus. Transferring it to a settled electric history requires the
 same preparation, link update and receiver comparison
 \cite{lss202data,rsElectricReaders}. Exact identities must hold exactly, floating values are
 compared within declared tolerances, and sampled readings use fixed seeds.
-The proofs given in the text do not depend on the computations. For the
+The proofs given in the text do not depend on the computations. Lean files
+of the law folder are standalone checks: each is checked by the command its
+folder guide gives, of the form
+\texttt{(cd Lean \&\& lake env lean ../model/\dots/File.lean)}, outside the
+built library. For the
 radial measurement of Section~\ref{sec:geometry} the following commands check
 the Lean implications and reproduce the numerical comparisons.
 \begin{small}
@@ -2796,7 +2931,7 @@ The model documents, executable sources and computed results supporting this
 study are available in the public OPH repository \cite{ophrepo}, the run
 archives in the public data register \cite{lss202data}, and the
 experiments with added instruments and the reader of the electric records in
-the public simulator of the level-202 region \cite{ldcsim}.
+the Large Defect Collider \cite{ldcsource,ldcsim}.
 
 \noindent\textbf{Corresponding author.}
 Correspondence should be addressed to Bernhard Mueller,
@@ -2808,9 +2943,8 @@ Correspondence should be addressed to Bernhard Mueller,
 \setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
 
 \bibitem{rsSample202}
-Pragma Research (2026). Certified region of the level-202 sphere, radius
-3,000. Signed held-code detector and original-partner idle counts: the count
-bins and a summary bound to the digest of the production material records.
+Pragma Research (2026). Level 202, radius 3,000. Central journal, boundary
+check, signed detector counts and idle outcomes.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2077/model/candidate_laws/reciprocal_seam/runs/level202-r3000}
 
 \bibitem{rsSampleLevel13}
@@ -2819,8 +2953,9 @@ and original-partner idle outcomes from the electric settlement.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2077/model/candidate_laws/reciprocal_seam/runs/level13-signed-detector}
 
 \bibitem{rsSample7904}
-Pragma Research (2026). Level 202, radius 7,904. Signed held-code
-detector census and original-partner idle outcomes on the 93,721,681-owner core.
+Pragma Research (2026). Level 202, radius 7,904. Central journal and
+supplier route, nesting check against radius 3,000, signed detector census
+and idle outcomes on the 93,721,681-owner core.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2077/model/candidate_laws/reciprocal_seam/runs/level202-r7904}
 
 \bibitem{rsElectricReaders}
@@ -2828,14 +2963,11 @@ Pragma Research (2026). Electric comparisons on complete spheres and in the
 level-202 region.
 Charge-shift trace, signed chart calibrations, reciprocal shot records,
 connected birth readout and the sampled-count method.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md}
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2077/model/candidate_laws/reciprocal_seam/coupled}
 
 \bibitem{ophrepo}
 FloatingPragma (2026). \emph{Observer Patch Holography}: papers, Lean library,
-executable model, receipts and claim registries. Public repository; model
-documents, receipts, papers and the basis document are cited at the release
-tag of this paper, and frozen custody records at their registration
-revisions.
+executable model, receipts and claim registries. Public repository.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2077/}
 
 \bibitem{rsmodel}
@@ -2843,15 +2975,31 @@ FloatingPragma (2026). \emph{The reciprocal seam law}: specification,
 executable, runs, Lean modules, receipts and replay programs.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}
 
-\bibitem{rs202prefix}
-FloatingPragma (2026). Boundary audit, nested core comparison and central
-journal of the certified level-202 region. Run receipt.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/model/candidate_laws/reciprocal_seam/runs/level202-r3000/level202-central.json}
+\bibitem{rsPremises}
+FloatingPragma (2026). Exact premise tests of the reciprocal seam law, with
+controls and standalone Lean checks.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/premises}
+
+\bibitem{rsExperiments}
+FloatingPragma (2026). Minimal experiments on the reciprocal seam law, with
+their controls and independent recomputations.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/experiments}
+
+\bibitem{rsOpenwave}
+FloatingPragma (2026). Records of the reciprocal seam law by empirical
+criterion: preparations, readers, controls, receipts and finite proofs.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave}
+
+\bibitem{rsCosmology}
+FloatingPragma (2026). Cosmology measurements on the electric archive:
+arrivals, settled histories, causal order and journal growth.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/cosmology}
 
 \bibitem{rsclockunits}
 FloatingPragma (2026). Clock readings, the transfer from level 10 to level
-202 and the conditions for an SI scale.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/clocks/UNITS.md}
+202 and the conditions for an SI scale, read on the archive release
+20261201-versioned-v3.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/clocks}
 
 \bibitem{lss202data}
 FloatingPragma (2026). \emph{Observer Patch Holography simulation data}: run
@@ -2859,16 +3007,26 @@ archives, downloads, programming interface and checksums.
 \url{https://floatingpragma.ai/experiments/lss202-data.html}
 
 \bibitem{ldcsim}
-FloatingPragma (2026). Public simulator of the level-202 region: material
-operations of the reciprocal seam law, the reader of its settled electric
-records, and replays and data of the experiments with added instruments on
-archived preparations.
+Pragma Research (2026). \emph{Large Defect Collider}: player, experimental
+journal, instruments, excitation catalogue and Standard Model table. Public
+site.
 \url{https://ldc.floatingpragma.ai/}
+
+\bibitem{ldcsource}
+Pragma Research (2026). \emph{Large Defect Collider}: source, engine,
+headless readers, causal-set tools and saved experiments; the reciprocal seam
+law at revision 161baf82, archive release 20261203-electric-seams-v1.
+\url{https://github.com/muellerberndt/large-defect-collider}
+
+\bibitem{ldccatalogue}
+Pragma Research (2026). \emph{Large Defect Collider}: excitation catalogue
+of the three level-202 cuts, by formation, native station and measurement.
+\url{https://ldc.floatingpragma.ai/catalogue.html}
 
 \bibitem{rsfamilyslice}
 FloatingPragma (2026). Electric and colour readings of prepared fillings on
-registered port charts, with the generating code. Data in the law folder.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/particles/standard_model/quark-channels.json}
+registered port charts, with the generating code.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model}
 
 \bibitem{pagesoverview}
 FloatingPragma (2026). \emph{Observer Patch Holography simulation: the
@@ -2900,15 +3058,10 @@ FloatingPragma (2026). \emph{Experimental setups}: run coverage, preparations
 and controls. Public experiment pages.
 \url{https://floatingpragma.ai/experiments/reciprocal-seam-experiments.html}
 
-\bibitem{pagesstability}
-FloatingPragma (2026). Outside readers of formed pairs and quiet singles.
-Public experiment data.
-\url{https://floatingpragma.ai/experiments/data/reciprocal-seam-v3-outside-readers.json}
-
-\bibitem{pagesdefects}
-FloatingPragma (2026). \emph{Defect census}: footprints by receiver group and
-shape. Public experiment pages.
-\url{https://floatingpragma.ai/experiments/reciprocal-seam-defects.html}
+\bibitem{pagesopenwave}
+FloatingPragma (2026). \emph{The reciprocal seam law and the OpenWave
+benchmark}: evidence on the 31 empirical criteria. Public experiment pages.
+\url{https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html}
 
 \bibitem{pageswiring}
 FloatingPragma (2026). Wiring of the level-201 and level-202 centres. Public
@@ -2995,16 +3148,6 @@ galaxy ages. Preprint arXiv:2511.02730. \url{https://arxiv.org/abs/2511.02730}
 Hall, P. (1935). On representatives of subsets. \emph{Journal of the London
 Mathematical Society} \textbf{s1-10}, 26--30.
 \url{https://doi.org/10.1112/jlms/s1-10.37.26}
-
-\bibitem{degorre2005}
-Degorre, J., Laplante, S., and Roland, J. (2005). Simulating quantum
-correlations as a distributed sampling problem. \emph{Physical Review A}
-\textbf{72}, 062314. \url{https://arxiv.org/abs/quant-ph/0507120}
-
-\bibitem{barahona1986}
-Barahona, F., and Mahjoub, A.\,R. (1986). On the cut polytope.
-\emph{Mathematical Programming} \textbf{36}, 157--173.
-\url{https://doi.org/10.1007/BF02592023}
 
 \bibitem{chsh1969}
 J.~F. Clauser, M.~A. Horne, A.~Shimony and R.~A. Holt,

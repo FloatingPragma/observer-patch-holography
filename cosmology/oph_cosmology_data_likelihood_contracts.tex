@@ -95,13 +95,20 @@ A measured quantity that selects the formula, normalization or applicability
 range is an input to that comparison. Simulated records enter on the same
 terms: a run of the executable model is bound by its law, seed, observed
 region, observer, reader and input digest in a public run
-register~\cite{ophatlas}. The central observer of the simulated level-202
-region holds \(13{,}113{,}716\) first arrivals that constant, doubling and
-halving scale factors all fit, and its beacon clock reads a period ratio
-whose 99\% interval \([0.99910304,1.00084828]\) contains one; the region
-holds no calibrated isotopes, recombination signature or radiation
-bath~\cite{ophvacuum}. Its records therefore supply no observable that a
-cosmological likelihood can use without the conditional screen values. For example, conserved modular
+register~\cite{ophatlas,ophcollider}. Observer 0 of the radius-7,904 slice
+of the level-202 sphere holds \(91{,}149{,}110\) first arrivals through
+version \(7{,}904\), and their growth as the square of the version recurs on
+a static network; on the radius-3,000 core constant, doubling and halving
+scale factors fit every first arrival, and a beacon read on that core's
+journal with an added hand instrument, whose hands count booked exposure,
+gives a period ratio whose 99\% interval \([0.99910304,1.00084828]\)
+contains one. The
+slice holds no calibrated isotopes, recombination signature or radiation
+bath~\cite{ophvacuum}, so its records enter a cosmological likelihood
+through the conditional screen values. One calibrated band needs no full
+radial inversion: the finite bandpower certificate determines it from
+same-source covariance readouts exactly when its detector row lies in
+their span~\cite{ophcmb}. For example, conserved modular
 charge in a comoving volume gives \(\rho_A\propto a^{-3}\), and with a
 separate no-exchange continuity law gives a pressureless background. It
 does not fix abundance, perturbations, lensing or nonlinear growth.
@@ -181,13 +188,25 @@ the measured sky requires the instrument windows, covariance and nuisance
 model. The peak measurements and marginal errors are from the
 \href{https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/}{Planck public release}.
 
+\paragraph{Fixed templates on the Planck spectra.}
+The same transfer with the conditional tilt \(0.9660214956\) and with
+\(0.9649\) gives fixed joint scores \(445.19490\) and \(445.05949\) on the
+155 binned Planck 2018 values each of TT, TE and EE between \(\ell=100\)
+and \(1494\). Under any linear combination of these 465 bins with their
+published covariance the two templates differ by at most \(0.30\) noise
+standard deviations, so the Planck spectra do not separate them. In the TE
+band \(120\le\ell\le170\) the measurement \(-44.733\pm1.311\
+\mu\mathrm{K}^2\) compares with \(-44.241\) and \(-44.163\) for the two
+templates. These are sensitivity diagnostics of fixed curves with borrowed
+transfer~\cite{ophatlas}.
+
 \section{Comparisons with measured cosmological parameters}
 \label{sec:ledger}
 
 Table~\ref{tab:ledger} compares each model quantity with the cited
 measurement. The signed difference is the model value minus the measured
-central value, divided by the quoted standard deviation. All measurements in
-the table were available when the comparisons were specified. The accompanying
+central value, divided by the quoted standard deviation. Every measurement
+in the table is seen data for its comparison. The accompanying
 calculation and independent verifier use the same inputs and conventions.
 
 \clearpage
@@ -288,19 +307,25 @@ Inferring the source's screen work requires a physical pressure and volume
 comparison on that source~\cite{ophobservers}.
 
 The pinned level-202 design predicts
-\(\Lambda\ell_P^2=2.7972892117\times10^{-122}\) with the stated physical
-horizon identification and per-cell area. The band of the vacuum rate
-from BAO distances and stellar ages admits only level 202 on the integer
-grid, which is how the integer was pinned. With the Planck drag ruler,
-fitting one total matter coefficient to the thirteen DESI DR2 distances gives
-\(\chi^2=21.466\) on nominally twelve degrees of freedom. The transformed
-standard BAO+CMB posterior places the same amplitude \(4.28\) posterior
-standard deviations below its mean. With the Planck matter fraction
-\(0.3153\) as input, the predicted \(H_0=66.79\ \mathrm{km\,s^{-1}\,Mpc^{-1}}\)
-lies \(1.2\) standard deviations below the Planck value \(67.4\pm0.5\) and
-\(6.0\) below the distance-ladder value \(73.04\pm1.04\). The level, area,
-ruler and matter ancestry enter the retrospective
-comparison~\cite{ophvacuum}.
+\(\Lambda\ell_P^2=2.7972892117\times10^{-122}\) from the area of the screen
+as the observers' horizon and the calibrated cell area. The band of the
+vacuum rate from BAO distances and stellar ages admits only level 202 on
+the integer grid; it pinned the integer, so those data are no test of it.
+Three comparisons with the thirteen DESI DR2 BAO readings use their full
+covariance and differ in ruler and matter input. With the Planck matter
+fraction \(0.3153\) fixed and DESI's fiducial ruler \(r_d=147.05\) Mpc, the
+level-202 rate gives \(\chi^2=66.01\) against \(29.23\) for Planck flat
+\(\Lambda\)CDM with the same ruler, and \(65.73\) against \(29.42\) with the
+improved Lyman-\(\alpha\) pair at \(z=2.33\). One free product \(H_0r_d\)
+gives both shapes \(14.28\) (\(15.65\)), and fitting the matter share and
+\(H_0r_d\) together gives \(10.27\) (\(12.69\)) for flat \(\Lambda\)CDM.
+With the Planck drag ruler \(147.09\pm0.26\) Mpc and one fitted total matter
+coefficient, the level-202 background gives \(\chi^2=21.466\) on nominally
+twelve degrees of freedom. Fitting one ruler scale to the eleven
+lower-redshift entries and predicting the two at \(z=2.33\) gives the same
+held score \(3.88\) for both curves. Each comparison inserts the level-202
+rate into the standard distance conversion with a borrowed ruler, and the
+level, area, ruler and matter ancestry enter it~\cite{ophvacuum}.
 
 \section{No-Data-Use Boundary}
 
@@ -314,31 +339,35 @@ data-use classification.
 
 \section{Theorem scope}
 
-Observers on the level-202 screen would find, under its horizon
-identification, a constant vacuum term \(4.28\) posterior standard
-deviations below the standard BAO+CMB amplitude and a present rate
-\(6.0\) standard deviations below the distance ladder, with the tilt and
-the zero-running, zero-tensor and zero-isocurvature values of the table.
-The screen-spectrum and radial-lift mathematics are conditional theorems.
-One-shell inversion is nonunique; physical source dilation and radial
-cross-covariance tomography are two established sufficient uniqueness routes.
-A radial lift needs a radial observation algebra as an added premise.
-Finite source instantiation, repair-charge cosmological source, Boltzmann
-bridge, and joint likelihood are not supplied. All cosmological
-data products are diagnostic. No cosmological result carries an OPH
-falsification verdict.
+Observers whose horizon is the level-202 screen would find a constant
+vacuum term with \(w=-1\), the amplitude and present rate of
+Table~\ref{tab:ledger}, and the tilt and the zero-running, zero-tensor and
+zero-isocurvature values of the same table. The screen-spectrum and
+radial-lift theorems hold on their stated hypotheses: one-shell inversion
+is nonunique, physical source dilation and radial cross-covariance
+tomography each give a unique lift, and one calibrated band follows from
+same-source covariance readouts by a row-span certificate. The comparisons
+of this paper are diagnostics and carry no falsification verdict. The
+remaining link is the source-derived joint likelihood: one finite source
+whose stress, Boltzmann transfer and radial observation map run on the
+same process, compared with the data under the contracts above.
 
 \begin{thebibliography}{99}
 
 \bibitem{rsElectricReaders}
-Pragma Research (2026). Electric comparisons in the sphere and slice.
-Charge-shift trace, signed chart calibrations, reciprocal shot records,
-connected birth readout and the sampled-count method.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md}
+FloatingPragma (2026). \emph{The reciprocal seam law: electric comparisons
+in the sphere and slice}. Charge-shift trace, signed chart calibrations,
+reciprocal shot records and the connected birth readout.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/coupled}.
 
 \bibitem{ophvacuum}
-B.~Mueller, \emph{Observer Patch Holography: Cosmological Vacuum and Structure Formation},
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}{research paper}.
+B.~M\"uller, \emph{Observer Patch Holography Cosmological Vacuum and Structure Formation}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
+
+\bibitem{ophcmb}
+B.~M\"uller, \emph{Finite-Source Cosmology from Observer Patch Holography:
+Source, Transfer, and Likelihood Boundaries}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/cosmology/oph_cosmology_finite_source_cmb_program.pdf}.
 \bibitem{ophEinstein}
 B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein
 Dynamics from Overlap Consistency}.
@@ -350,8 +379,9 @@ likelihoods and \(\Lambda\)CDM parameters. arXiv:2503.14452.
 \url{https://arxiv.org/abs/2503.14452}.
 
 \bibitem{ophpublicdata}
-FloatingPragma (2026). OPH predictions and public-data comparisons.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/docs/research/PUBLIC_DATA_PREDICTION_AUDIT.md}.
+FloatingPragma (2026). Cosmology postdiction ledger: conditional values
+against public measurements, with an independent verifier.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/postdiction_ledger}.
 
 \bibitem{ophladder}
 FloatingPragma (2026). Frozen prediction register.
@@ -371,10 +401,14 @@ Journals and What Observers Measure}.
 FloatingPragma (2026). \emph{The reciprocal seam law: observer records and
 replays}. Records \url{https://floatingpragma.ai/experiments/reciprocal-seam-particles.html}
 and \url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html},
-public run register \url{https://floatingpragma.ai/experiments/lss202-data.html},
-the electric seam simulator and settled-record reader \url{https://ldc.floatingpragma.ai/} and
+public run register \url{https://floatingpragma.ai/experiments/lss202-data.html} and
 model folder
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
+
+\bibitem{ophcollider}
+FloatingPragma (2026). \emph{The Large Defect Collider}, the simulator of the
+executable model. \url{https://github.com/muellerberndt/large-defect-collider}
+and \url{https://ldc.floatingpragma.ai/}.
 
 \bibitem{ophsynthesis}
 B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, B.~Cassie, P.~Nguyen, J.~Kim,

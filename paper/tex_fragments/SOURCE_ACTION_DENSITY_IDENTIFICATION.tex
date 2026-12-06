@@ -38,109 +38,47 @@ root-relative weights change by factors in $[r^{-d},r^d]$. Normalizing
 their sum gives factors in $[r^{-2d},r^{2d}]$. This bounds the tree
 estimate; noisy cycle disagreement is a model-consistency test.
 
-On the authenticated $q=5$ scalar family, the independent certificate
-recovers all $64$ normalized weights from the directed operator alone,
-checks its $144$ undirected edges, and compares the result with the
-separately reconstructed golden dual-cell quadrature. The tree has depth
-$9$ and $81$ remaining cycle edges. The parent mass vector is used for
-this comparison, not by the reconstruction algorithm. Operator and
-action selection are supplied inputs.
+On the authenticated $q=5$ scalar family the independent certificate
+recovers all $64$ normalized weights from the directed operator alone and
+checks its $144$ undirected edges against the separately reconstructed
+golden dual-cell quadrature (tree depth $9$, $81$ cycle edges).
 
-\paragraph{A production control on the same finite family.}
-Two preparations, with amplitude multipliers $1/2$ and $1$ relative to
-the retained source, give $2{,}944$ independently replayed field writes
-with the same response operator and field ancestry and initial energies
-differing by a factor of four. Local observer records read the actual
-writer, immutable version and value at the same site.
-
-For an interior field-ancestry interval $I$, let
-$v_e=\tau m_{i(e)}$, where $\tau=\sqrt5/35$ is the retained action tick.
-Declare a production multiplier $r>0$ and an integer exposure budget
-$K$. The finite local production rule
-\[
- n_e=\lfloor Krv_e\rfloor,\qquad
- \widehat V_r(I)=\frac{1}{Kr}\sum_{e\in I}n_e
-\]
-has the exact deterministic enclosure
+\paragraph{A production control on the same family.}
+Two preparations with amplitude multipliers $1/2$ and $1$ give $2{,}944$
+independently replayed field writes with the same response operator and
+field ancestry. For an interior field-ancestry interval $I$ put
+$v_e=\tau m_{i(e)}$, with retained action tick $\tau=\sqrt5/35$. A declared
+production multiplier $r>0$ and integer exposure budget $K$ give
+$n_e=\lfloor Krv_e\rfloor$ and $\widehat V_r(I)=\sum_{e\in I}n_e/(Kr)$, with the
+exact enclosure
 \begin{equation}
  0\le \sum_{e\in I}v_e-\widehat V_r(I)
  <\frac{|I|}{Kr}.
  \label{eq:source-calibrated-production-error}
 \end{equation}
-The proof sums $0\le Krv_e-n_e<1$. Four controls cross the two source
-strengths with $r=1,2$ at $K=4096$. All $324$ local observer records are
-replayed. Changing $r$ changes raw density while the field order and
-action measure stay fixed; dividing by the declared production law
-recovers the same finite measure within
-\eqref{eq:source-calibrated-production-error}. Neither that production
-law nor the identification of $\tau m_i$ with physical four-volume is
-derived by this test. No Poisson reference or old causal count-clock
-theorem is substituted for the actual field ancestry.
+Four controls cross the two source strengths with $r=1,2$ at $K=4096$, and all
+$324$ local observer records are replayed: changing $r$ changes raw density
+while field order and action measure stay fixed, and dividing by the declared
+production law recovers the same finite measure within
+\eqref{eq:source-calibrated-production-error}. Neither that law nor the
+identification of $\tau m_i$ with physical four-volume is derived.
 
 \paragraph{What a specified conformal action adds.}
-Consider the separate control metric
-\[
- g=u(x)\,(-dt^2+dx^2+dy^2+dz^2),\qquad u>0,
-\]
-and the canonical massive scalar action in these coordinates. Its kinetic weight scales as $u$,
-whereas its metric four-volume scales as $u^2$. In the finite control,
-$M_i(u)=u_iM_i(1)$, each undirected gradient coefficient is multiplied
-by $(u_i+u_j)/2$, the Dirichlet boundary coefficient by its interior
-$u_i$, and the unit-mass potential coefficient by $u_i^2$.
-These terms define one symmetric quadratic action and reproduce the
-original operator at $u=1$.
-
-Reciprocity determines the relative profile $u_i/u_j$ after division by
-the reference weights. The full operator supplies more: at an interior
-site with all six neighbours and the specified unit mass potential,
-\[
- \sum_j A(u)_{ij}=u_i.
-\]
-Gradient terms cancel in this row sum. It calibrates the common profile
-factor; all eight interior sites provide independent consistency checks.
-Thus no additional value of $u$ is imported into this reconstruction.
-The unit scalar mass and the conformal action class are essential
-inputs. The controls $u=1$ and $u=1+x/2$ recover both profiles exactly
-while retaining the same nonzero support and hence the same layered
-support order. Their normalized kinetic and four-volume measures differ
-for the nonconstant profile.
-
-For an identified affine control $u=a+bx$, its specified continuum
-metric has scalar curvature
-\[
- R=-6\Omega^{-3}\Box\Omega
-   =\frac{3b^2}{2u^3},\qquad \Omega=\sqrt u,
-\]
-with signature $(-+++)$ and the displayed curvature convention.
-The nonzero control curvature is obtained through the supplied action
-and metric dictionary, not from an unweighted ordering statistic. No
-law makes either profile respond to the simulated source strength.
-
-\paragraph{Scalar readouts do not determine tensor response.}
-The same finite action also permits a direct comparison of directional
-responses. Write its potential as $V=G_x+G_y+G_z+V_m$, including every
-interior and Dirichlet edge, and consider the retained neighbouring
-configurations $q_-,q$. Their discrete action contribution is
-\[
- L_d=T_d-\tau V,\qquad
- T_d=\frac{(q-q_-)^TM(q-q_-)}{2\tau}.
-\]
-The potential uses the right endpoint $q$. Summing these contributions gives the recorded centred update through
-the discrete Euler--Lagrange equation. At fixed configurations, a stretch
-of coordinate axis $k$ by $s$ changes the contribution to
-\[
- L_d(s)=sT_d-\tau\{s(V-G_k)+G_k/s\},\qquad
- \left.\frac{dL_d}{d\log s}\right|_{s=1}
- =T_d-\tau(V-2G_k).
-\]
-An $x/y$ permutation commutes with the complete cubic source operator.
-It preserves $T_d$, $V$, the action measure and the isotropic sum of
-these derivatives, but interchanges unequal directional responses.
-The certificate uses the two retained configurations and independently
-reassembles the stretched-grid action at $s=2$ and $s=1/2$; two thirds
-of their difference equals the displayed derivative exactly. Kinetic
-variation is included. These are finite action responses, with no
-identification of a physical stress source or gravitational coupling.
+For the control metric $g=u(x)(-dt^2+dx^2+dy^2+dz^2)$ with the canonical
+massive scalar action, the kinetic weight scales as $u$ and the metric
+four-volume as $u^2$. Reciprocity determines the relative profile $u_i/u_j$,
+and at an interior site with all six neighbours and unit mass potential the
+row sum $\sum_jA(u)_{ij}=u_i$ calibrates the common factor, so the controls
+$u=1$ and $u=1+x/2$ are recovered exactly with the same support order. For
+an affine profile $u=a+bx$ the metric has scalar curvature
+$R=-6\Omega^{-3}\Box\Omega=3b^2/(2u^3)$, $\Omega=\sqrt u$; that curvature
+comes through the supplied action and metric dictionary, and no law makes
+the profile respond to the source strength. Directional responses are
+separate data as well: stretching coordinate axis $k$ of the discrete action
+$L_d=T_d-\tau V$ by $s$ gives
+$dL_d/d\log s|_{s=1}=T_d-\tau(V-2G_k)$, and an $x/y$ permutation that commutes
+with the cubic source operator preserves the action measure and the isotropic
+sum while interchanging unequal directional responses.
 
 The connectedness and normalization theorem, common-scale ambiguities,
 finite production-error bound and conformal calibration algebra are

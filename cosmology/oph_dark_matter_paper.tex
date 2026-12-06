@@ -54,7 +54,9 @@ law, two observers' combined inventory keeps its mean while its variance
 halves when only the correlation of its sources changes, and a third
 observer's joint entropy falls by 0.130812 nats at fixed arrival records;
 in archived runs the correlations survive later contacts in a simulated
-level-202 region.
+level-202 region. Only a joint reading of both members and their link
+tells a formed pair from its copy with one member's sign randomized by an
+unread command.
 The resting stress of such records on a surveyed region is the premise that
 carries them to extra attraction. Scale covariance and quadrature
 composition characterize a spherical deep profile with flat rotation
@@ -70,37 +72,80 @@ spatial distribution and abundance the overlap hypothesis must predict.
 \tableofcontents
 \clearpage
 
-\section{Overlap records in the same Einstein balance}
+\section{Extra gravity from overlap records}
 \label{sec:dark-record-einstein}
 
-OPH proposes that observers infer an additional gravitational contribution
-when their shared records contain stress beyond that assigned to ordinary
-matter. The proposed carrier is the correlation retained on an overlap.
-An individual station can have the same local frequencies and occupations
-in two preparations while a comparison of their records distinguishes them.
-The source is specified by that joint measurement and its ordinary-material
-calibration. A particle species is unnecessary for this proposed source.
+Astronomers infer unseen mass from three kinds of record. A distant
+receiver reads the Doppler lines of gas on both sides of a disk and finds
+orbital speeds that stay flat where the luminous mass predicts a fall. A
+survey receiver reads the shapes of galaxies behind a lens and finds more
+shear than the luminous mass produces. Two static clocks at surveyed areal
+radii $r<s$ compare the spacing of their ticks. Each observer compares the
+reading with the response of the luminous inventory at the coupling $G_N$
+calibrated on ordinary matter. Orbits and shear record more gravity than
+that inventory accounts for. A particle that carries the excess is one
+hypothesis about its source.
 
-The mechanism is the same as ordinary gravity in the companion spacetime
-paper \cite{ophEinstein}. Observers compare a region at fixed reconstructed
-proper volume. A saturated regional bound on bulk entropy plus boundary
-entropy requires their signed changes to cancel. If the measured bulk
-entropy increases, the boundary area must decrease within the error budget.
-Changing the area changes the reconstructed curvature. Ten moving observers
-can then determine the entire curvature--stress relation from the same
-regional comparisons. The argument concerns what the observers measure,
-compare and preserve as shared facts.
+In OPH, fields, particles and spacetime are effective descriptions that
+observers reconstruct from their records, and gravity is the entropy
+balance of regions~\cite{ophsynthesis}. OPH proposes that the excess comes
+from records that two observers share and neither reads alone: the
+correlation retained on their overlap. An individual station can have the
+same local frequencies and occupations in two preparations while a
+comparison of their records distinguishes them. The photon count that
+inventories stars and gas can omit such a record, which the regional
+entropy balance counts. A particle species is unnecessary for this
+proposed source. The account weighs the overlap record at the coupling of
+ordinary matter; it detects no particle and excludes none.
+
+The chain is the finite theorem tower that gives ordinary gravity in the
+flagship and spacetime papers~\cite{ophsynthesis,ophEinstein}; each step
+below is proved, and its finite statements are checked in Lean. Who read
+whose record is a partial order. The flagship's causal precursor theorem
+places every finite such order in a four-dimensional Lorentzian carrier
+with every ancestry relation inside the future cone, and its continuum
+composition turns a refinement family that carries the continuum
+certificate into an effective four-dimensional Lorentzian manifold. On it
+observers
+survey a region at fixed proper volume $V$. Let $S$ be the entropy of
+their specified joint outcomes, $A$ the independently surveyed boundary
+area and $\eta$ the ordinary area calibration. If $S+\eta A\le C(V)$ and
+the reference attains equality, every admitted variation obeys
+$\delta S+\eta\,\delta A=0$ (Lean
+\nolinkurl{StationarityReadout.saturated_ceiling_on_fixed_volume_path}).
+Added entropy then requires a smaller boundary around the same proper
+volume, and the reconstructed geometry curves. Observers moving in ten
+timelike directions compare that area deficit with the stress weighed from
+the work and momentum records of the same material, and the flagship's
+theorem that ten timelike measurements determine the Einstein residual
+(Section~\ref{sec:finite-implication}) turns their readings into the
+Einstein equation with $G_N=1/(4\eta_*)$. An overlap stress identified in
+the same balance enters at the same coupling, without an additional
+particle species (Section~\ref{sec:overlap-must-gravitate}). A positive
+enclosed active overlap mass $\Delta M$ then gives a released probe the
+extra inward acceleration $G_N\Delta M/r^2$. Outside a compact stationary
+source of extra energy $\Delta E$, two static proper clocks that respond
+to the source read
+$\langle\Delta\Phi\rangle_s-\langle\Delta\Phi\rangle_r=G_N\Delta E(1/r-1/s)$
+(Lean \nolinkurl{StaticMassFlux.shell_average}), and passing light bends
+in the same metric. Orbits and light weigh radial pressure differently
+(Appendix~\ref{sec:lensing}). Scale covariance and quadrature composition
+of the source fix its spread through a galaxy: flat rotation curves and
+the fourth-power baryonic mass law (Section~\ref{sec:deep}).
 
 The paper asks one question in those terms: can a correlation that two
 observers establish by comparing records, and that neither reads alone,
-make clocks and orbits record extra attraction? Finite theorems carry a
-measured regional stress to geometry and an inward pull; simulations of
-the executable model measure such a correlation
-(Section~\ref{sec:seam-overlap-records}); a declared clock-pair material
-closes the chain on one construction; astronomical records fix how much
-source is required (Section~\ref{sec:dark-astronomy-tests}).
+make clocks, orbits and light record extra attraction?
+Sections~\ref{sec:generic} to~\ref{sec:deep} give the finite theorems that
+carry a measured regional stress to geometry, to an inward pull and to a
+galaxy profile. Section~\ref{sec:dark-source-evidence} closes the chain on
+a declared clock-pair material and reports what the reciprocal seam law
+records. Section~\ref{sec:dark-astronomy-tests} compares the profile with
+rotation, lensing and expansion records, and
+Section~\ref{sec:dark-inference-completion} states the complete inference.
 
 \subsection{The finite implication used here}
+\label{sec:finite-implication}
 
 Use signature $(-,+,+,+)$ and natural units in the local equations. Let
 $s_u,a_u$ denote bulk-entropy and proper-area changes relative to one vacuum,
@@ -123,27 +168,31 @@ Their exact tensor inverse gives
  \|G+\Lambda g-(2\pi/\eta)T\|_{\max}
  \le \frac{255}{32\pi\eta\ell^4}(e_b+\eta e_a+e_s).
 \]
-This is Theorem~3.1 of the gravity paper. Its Corollary~3.2 takes the
-same-family limit with errors $o(\ell^4)$, compatible clocks and tensors,
-and convergent proper geometry. The result is
+This is the flagship theorem \emph{Ten timelike measurements determine
+the Einstein residual}~\cite{ophsynthesis}, the ten-comparison bound of the
+spacetime paper. Its refinement corollary takes the same-family limit with
+errors $o(\ell^4)$, compatible clocks and tensors, and convergent proper
+geometry. The result is
 \begin{equation}
  G_{ab}+\Lambda g_{ab}=8\pi G_NT_{ab},\qquad G_N=1/(4\eta_*).
  \label{eq:einstein}
 \end{equation}
 The Lean module \texttt{QuantitativeSmallBall} proves the finite inverse,
-residual bound and controlled limit. Matter conservation and the geometric
+the residual bound (\nolinkurl{small_ball_tensor_bound}) and the
+controlled limit. Matter conservation and the geometric
 Bianchi identity fix one constant $\Lambda$ on a connected region.
 
-The physical statements giving $s_u$, $a_u$ and $T_{uu}$ must concern the
-same prepared records, proper balls, reference and refinement. Saturation
-and the physical identification of boundary entropy are source premises.
-A measured precursor closes such a premise when it is exactly the quantity
-in the theorem, even if its direct gravitational effect is below local
-instrument sensitivity. Single-reference first variations yield the
-linearized equation; finite contrasts or integrated families support the
-nonlinear conclusion.
+The three bounds concern the same prepared records, proper balls,
+reference and refinement; saturation of the regional bound and the
+boundary entropy $\eta a_u$ enter as measured inputs. A measurement
+establishes such an input when it is exactly the quantity in the theorem,
+even if the resulting gravitational effect lies below local instrument
+sensitivity. Single-reference first variations yield the linearized
+equation; finite contrasts or integrated families give the nonlinear
+conclusion.
 
 \subsection{Why an identified overlap source must gravitate}
+\label{sec:overlap-must-gravitate}
 
 Suppose two preparations share $G_N$, $\Lambda$ and ordinary stress, with
 $T^j=T^{\rm ord}+T^j_{\rm ov}$. Subtracting their complete equations gives
@@ -151,12 +200,15 @@ $T^j=T^{\rm ord}+T^j_{\rm ov}$. Subtracting their complete equations gives
  G[g_1]+\Lambda g_1-G[g_0]-\Lambda g_0
  =8\pi G_N(T^1_{\rm ov}-T^0_{\rm ov}).
 \]
-Finite errors add under the same subtraction. This is Theorem~6.1 of the
-gravity paper. Once the measured overlap records supply this stress, their
-geometric response is required at the coupling fixed on ordinary matter.
-Omitting a nonzero contribution leaves a measurable Einstein residual.
-The static cold-source consequence is additional inward acceleration,
-under the active-stress and boundary conditions of its Proposition~5.1.
+Finite errors add under the same subtraction. This is the overlap-response
+theorem of the spacetime paper, checked in Lean as
+\nolinkurl{DarkSector.overlap_response_difference_bound}. Once the
+measured overlap records supply this stress, their geometric response is
+required at the coupling fixed on ordinary matter. Omitting a nonzero
+contribution leaves a measurable Einstein residual. The static cold-source
+consequence is additional inward acceleration under the active-stress and
+boundary conditions of the attraction proposition of that paper (Lean
+\nolinkurl{DarkSector.inward_acceleration_of_extra_mass}).
 
 The term ``non-luminous'' means that the calibrated electromagnetic channel
 omits the contribution. Material probes can detect the correlations carrying
@@ -191,8 +243,8 @@ For cold matter this follows from nonnegative calibrated charges.
 \begin{proof}
 Insert the finite-sum decomposition in the response law and cancel
 $8\pi G$ for the equivalence. For the sign, apply the radial Poisson
-integral to the full active source, including pressure, as in
-Proposition~5.1 of the gravity paper \cite{ophEinstein}.
+integral to the full active source, including pressure, as in the
+attraction proposition of the spacetime paper~\cite{ophEinstein}.
 \end{proof}
 The charges $q_i$ here are contributions converted to stress by the
 regional kernel and ordinary calibration. The raw modular reading is in
@@ -312,146 +364,131 @@ The ordinary and overlap terms partition the same regional modular
 variation; counting the measured overlap variation in both terms would
 overestimate the source.
 
-\section{Overlap records and a declared clock-pair material}
+\section{The deep-regime profile under source hypotheses}
+\label{sec:deep}
+
+Around a baryonic mass \(M_b\), the proposed collar-count interpretation
+assigns a number of settled cuts proportional to the enclosing radius
+\(r\). The precise deep-regime characterization uses the following two
+premises, each independently falsifiable.
+
+\begin{premise}[Deep-regime scale covariance]
+\label{pre:cov}
+In the deep regime the enclosed anomalous mass is degree-one homogeneous in
+the radius: \(M_A(M_b,\lambda r)=\lambda\,M_A(M_b,r)\) for every
+\(\lambda>0\). This models a sparsely recorded deep region by assigning linear growth
+of calibrated overlap mass across nested radial cuts at fixed source amplitude.
+\end{premise}
+
+\begin{premise}[Quadrature composition]
+\label{pre:quad}
+The anomalous amplitudes of independent baryonic sources compose in
+quadrature:
+\(M_A(m_1+m_2,r)^2=M_A(m_1,r)^2+M_A(m_2,r)^2\). This premise identifies the gravitating anomalous amplitude with the
+standard deviation of independent source contributions. That identification
+with active stress requires its own material and geometric measurement.
+\end{premise}
+
+\begin{theorem}[Profile characterization]
+\label{thm:char}
+Let \(M_A(M_b,r)\) be nonnegative, monotone in the source, somewhere
+nonzero, and satisfy Premises~\ref{pre:cov} and \ref{pre:quad}. Then there
+is a unique constant \(a_0>0\) with
+\begin{equation}
+M_A(r)=r\sqrt{\frac{M_ba_0}{G}},
+\qquad
+\rho_A(r)=\frac{1}{4\pi r^2}\sqrt{\frac{M_ba_0}{G}}.
+\label{eq:profile}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Scale covariance factorizes \(M_A(M_b,r)=r\,f(M_b)\). Quadrature
+composition makes \(f^2\) additive on positive sources, monotonicity makes
+it monotone, and a function additive and monotone on the positive reals is
+linear: \(f^2=\lambda M_b\) with \(\lambda>0\) by nondegeneracy. Setting
+\(a_0=\lambda G\) gives \eqref{eq:profile}; uniqueness follows by
+evaluating at \(M_b=r=1\). Each premise is load-bearing: an additive law
+\(M_A\propto rM_b\) satisfies everything except quadrature composition, and
+an \(r^2\) law everything except scale covariance. Lean checks the
+characterization as \nolinkurl{DeepProfileClosure.deepProfile_characterization}.
+\end{proof}
+
+\begin{corollary}[Linear enclosed mass]
+\label{pre:linear}
+The deep-regime density is the shell derivative of the enclosed mass,
+\(M_A'(r)=4\pi r^2\rho_A(r)\), with \(M_A\) linear in \(r\) and the
+coefficient \(\sqrt{M_ba_0/G}\) forced by
+Theorem~\ref{thm:char}.
+\end{corollary}
+
+Deep-limit scale invariance is the known symmetry of the modified-dynamics
+limit~\cite{milgrom2009}, and square-root mass laws appear in
+entropic-gravity proposals~\cite{verlinde2016}. The resulting law is the
+deep limit of modified Newtonian dynamics, \(a_A=\sqrt{a_ba_0}\), with its
+baryonic Tully--Fisher corollary; the characterization adds that the two
+premises force it jointly, and it reads the square root as the variance
+additivity of independent collar defects under source composition. It does
+not fix \(a_0\).
+
+Premise~\ref{pre:quad} itself follows from a more primitive per-cut model.
+Suppose the \(nr\) nested cuts within radius \(r\) each carry anomalous
+amplitude \(\sqrt{V(M_b)}\), the standard deviation of the collar defect
+sourced by the baryons, with the variances of independent sources adding
+and the variance monotone in the source. Then the variance function is
+forced linear, \(V(M_b)=cM_b\) with a unique \(c>0\), quadrature
+composition is a theorem rather than a premise, the induced law satisfies
+Theorem~\ref{thm:char}, and its constant is exactly
+\begin{equation}
+a_0=G\,n^2c .
+\label{eq:dictionary}
+\end{equation}
+The dictionary is exact but determines only the product \(n^2c\): two
+models with different cut densities and equal \(n^2c\) induce the same
+enclosed-mass law, machine-checked. The magnitude question is therefore
+the value of the collar density and of the per-cut variance constant;
+neither is derived here.
+
+One sufficient realization of both premises rests one level deeper. Variance
+additivity follows from probabilistic independence: for atomic defect
+contributions with finite second moments, pairwise independence, and a
+common per-atom variance on one probability space, the variance of the
+compound defect of every finite atom family is the sum of the per-atom
+variances, so disjoint-union composition is additive and \(V(m)=cm\) on
+the modeled masses. Independence is stronger than necessary; pairwise zero
+covariance and other dependent but uncorrelated constructions are viable.
+An exact linear-asymptotic cut count follows from one rigid geometry: a
+cut family with a positive first cut, consecutive gaps of at least \(s\),
+and every length-\(s\) interval meeting a cut is exactly the arithmetic
+progression with spacing \(s\), its count obeys
+\(r/s-1\le N(r)\le r/s+1\), and the counted enclosed mass deviates from
+the linear law by at most one per-cut amplitude at every radius, with
+\(n=1/s\). A perfectly correlated pair and a one-cut family show only that
+the conclusions do not follow after deleting every decorrelation or density
+condition. They do not make independence or exact spacing necessary.
+Irregular or ergodic cut families with asymptotic density and sublinear count
+error are possible. The exact \(nr\) per-cut law is the continuum or
+mean extension; the discrete count above differs from it by a bounded error.
+
+
+The per-cut construction supplies the composition algebra once its source
+amplitude is identified. A variance measurement and its normalization as
+active gravitational stress are independent physical premises.
+Section~\ref{sec:dark-source-evidence} gives the overlap records on which
+such a measurement starts.
+
+\section{Where the chain closes and what the reciprocal seam law records}
 \label{sec:dark-source-evidence}
 
 Section~\ref{sec:dark-record-einstein} asks a construction for two things:
-an overlap quantity that observers measure, and a material on which that
-quantity enters the Einstein balance at the ordinary coupling. The
-reciprocal seam law, the law of the executable model~\cite{ophmodel},
-supplies the first. A declared clock-pair material supplies both on one
-construction, so the complete chain closes there.
-
-\subsection{Overlap records of the reciprocal seam law}
-\label{sec:seam-overlap-records}
-
-The executable model runs the reciprocal seam law on a fixed sphere of
-\(20\cdot4^L\) triangular cells, one observer per cell, each joined to
-three neighbours through gateways. Each observer starts with a load of
-\(0\), \(1\) or \(2\) units. When a double meets a vacancy across an
-enrolled gateway, the strict write repairs them into two singles, a weak
-pair, and shifts the electric flux of their seam by the charge that crossed
-it. The weak $Z$ labels of the pair are opposite, and its relative phase is
-accessible by a connected comparison of both stocks and their compensating
-electric seam. The
-measurements below are made on complete simulated spheres and repeated in
-a simulation of a region of the level-202 sphere containing 13.5 million
-observers.\footnote{\url{https://floatingpragma.ai/experiments/lss202-data.html};
-the electric seam simulator and settled-record reader is
-\url{https://ldc.floatingpragma.ai/}.}
-
-\paragraph{A correlation that neither observer reads alone.}
-An idle local weak meter reads a fair sign at either endpoint. Two
-material $Z$ readers together see opposite signs. The electric link tags
-the two branches, so the material $X$ and $Y$ opposite probabilities
-are each one half. A connected reader includes the shift between the two
-flux labels when it exchanges the weak orders. It gives opposite signs
-on all three axes at the birth seam and $(0,0,1)$ under phase reversal.
-Quiet contacts preserve this comparison before any separately scheduled
-field or transport step~\cite{rsElectricReaders}. Connecting a measured overlap
-record to gravity would require a theorem relating that same record to
-regional stress at the ordinary gravitational coupling.
-
-\paragraph{The overlap meter: the variance halves at fixed mean.}
-On the complete 80-observer sphere, observer 13's journal identifies the
-orientations of seams 0--16 and 1--25, and each orientation alone reads
-either way with equal frequency. The experimenter prepares two portfolios
-of the four orientation words 00, 01, 10, 11, with weights
-\((4,4,4,4)/16\) and \((6,2,2,6)/16\); only the agreement of the two
-orientations changes. At observers 3 and 66 a strict service, confirmed by
-both ends of its seam, delivers one unit of stock. Each of the two receives
-a unit with probability \(1/2\) in both portfolios, so every additive
-reading \(f(X)+g(Y)\) has the same mean in both. Both receive a unit with
-probability \(1/4\) in the independent portfolio and \(1/8\) in the
-correlated one: their combined inventory keeps its mean of one unit while
-its variance halves from \(1/2\) to \(1/4\). Observer 13's joint entropy of
-the two seam readings falls by \(0.130812\) nats from the ceiling
-\(\ln4\), while every origin, arrival version and ingress slot stays the
-same for all 6,400 observer--origin pairs, and for all 100,498 reachable
-pairs in the same test on the 320-observer sphere; a ruler built from the
-arrival records assigns the same area and volume to every preparation. A modular reading of the
-pair needs a reference frozen before the test. With a faithful reference
-\(p_*\) and score \(K(x,y)=-\log[p_*(x,y)/p_{*X}(x)p_{*Y}(y)]\), any fixed
-reading \(W\) changes by \((W_{00}-W_{01}-W_{10}+W_{11})/8\) between the
-portfolios; the score changes by \(-\log(3)/4=-0.274653\) nats on the
-three-quarters reference and by exactly zero on the independent
-one~\cite{ophatlas}.
-
-A single complete record cannot read such a correlation by itself.
-
-\begin{proposition}[Which record can measure a fluctuation?]
-\label{prop:fluctuation-record}
-Let a fair material tag label two conditional score means $\mu-a$ and
-$\mu+a$, with $a>0$. Exchange the labels in a second preparation and mix
-the two preparations equally in a third. Every fixed measurement on one
-complete tag and word has a mean that differs from their between-tag
-standard deviation by at least $a/2$ on one of the three preparations.
-Two conditionally independent writes under one retained tag measure
-the corresponding variance through their centred score product.
-\end{proposition}
-\begin{proof}
-The middle state is the midpoint of the other two, including the tag.
-Linearity of outcome probabilities makes its mean the midpoint of the
-two endpoint means. The three target amplitudes in endpoint, midpoint,
-endpoint order are $a,0,a$. If all discrepancies are at most $e$, the
-middle mean is both at least $a-e$ and at most $e$. Hence $e\ge a/2$,
-attained by the constant $a/2$. For writes $Q_1,Q_2$ with the same
-conditional law and independent noise given $T$,
-\[
- \mathbb E[(Q_1-\mu)(Q_2-\mu)]
- =\mathbb E[(\mathbb E[Q_1\mid T]-\mu)^2].
-\]
-\end{proof}
-
-\paragraph{Correlation, work and resting readings.}
-A driven strict write at seam 1--3, the only one of 105 always-enrolled
-wires that changes, costs more on the correlated portfolio: its mean rises
-from \(1/16\) to \(3/32\) of a work gap. Ordinary product inputs predict
-the whole signal. The word with both stocks single mixes four ordinary weak
-product inputs that cost a gap with probabilities \(0,1/2,1/2,0\), and
-\((3/8-1/4)\cdot1/4=1/32\). At agreement probabilities \(1/4\), \(1/2\) and
-\(3/4\) the joint entropy is \(1.255482\), \(1.386294\) and \(1.255482\)
-nats while the driven work is \(1/32\), \(1/16\) and \(3/32\) gap, so no
-single-valued function of the entropy predicts the work. Resting readings weigh nothing on the tested meters.
-Each of the three single swaps that move a stock off seam 1--3 leaves the
-weight in place under both energy assignments, while a double-and-vacancy
-control moves it by half a gap. Three trial actuators that pass the same
-vacuum, single and singlet calibrations give portfolio contrasts of
-\(-3/32\), \(0\) and \(+3/32\) gap under one supplied squeeze, so those
-calibrations allow every sign of a resting pressure. A region of 16
-stations enclosing both source seams has zero strict stock crossings in all
-four histories. In the simulated level-202 region the same separation holds
-on two archived formations: randomizing one member's sign with an unread
-command raises the joint transverse record entropy from one bit to two,
-while the local work meter spends one gap with probability \(1/4\) in both
-arms~\cite{ophatlas}.
-
-\paragraph{From the measured correlation to extra attraction.}
-The subtraction of Section~\ref{sec:dark-record-einstein} turns a
-calibrated change of overlap stress into a geometric change at
-\(\kappa=8\pi G_N\), and a larger enclosed active mass gives a strictly
-more inward acceleration at the same measured radius (Lean
-\nolinkurl{DarkSector.overlap_response_difference_bound} and
-\nolinkurl{inward_acceleration_of_extra_mass}~\cite{ophlean}). The records
-above establish the first link on the model: an overlap correlation that
-single-station readings miss, with an entropy change at fixed arrival
-geometry. The premise that closes next is the resting stress
-of the same correlated preparations on a surveyed region at the ordinary
-calibration. On the 16-station region it is read by reversible strokes
-between two surveyed proper volumes \(V_-<V_+\): word \(i\) has mean
-pressure
-\(\bar P_i=[W_i(V_+\!\to V_-)-W_i(V_-\!\to V_+)]/[2(V_+-V_-)]\), the
-correlation contributes \((\bar P_{00}-\bar P_{01}-\bar P_{10}+\bar
-P_{11})/8\), and an independent survey of the proper boundary area replaces
-the arrival ruler, since three round geometries with \(93.75\%\),
-\(100\%\) and \(106.25\%\) of the flat area reproduce every radial reading.
-Enclosing the source and its supports in one compact stationary
-preparation removes the unknown integrated pressure: angle-averaged
-exterior clock shifts at radii \(r<s\) then obey
-\(\langle\Delta\Phi\rangle_s-\langle\Delta\Phi\rangle_r
-=G_N\Delta E(1/r-1/s)\). With these premises established, the theorems
-give the extra clock and orbit response at the ordinary coupling even
-where it lies below local instrument sensitivity.
+an overlap quantity that observers measure, and a weighing that enters it
+into the Einstein balance at the ordinary coupling. A declared clock-pair
+material supplies both, so the complete chain closes there. Two quantum
+fields in a semiclassical box show the same for a correlation alone: at
+identical single-field records, radar and rim areas read the change of
+the Einstein tensor that the measured covariance predicts
+(Appendix~\ref{sec:solar}). The reciprocal seam law, the law of the
+executable model~\cite{ophmodel}, supplies the overlap record.
 
 \subsection{A declared clock-pair material}
 \label{sec:clock-pair-material}
@@ -463,8 +500,9 @@ one-endpoint signs and a source-dependent joint law. Their regional
 entropy equals $2\pi C_\ell T_{uu}+O(\ell^5)$ throughout a regular interior
 in bounded moving frames. The measured proper area gives
 $-C_\ell G_{uu}+O(\ell^6)$, and the stationarity error is $O(\ell^5)$.
-Theorem~4.1 of the gravity paper therefore discharges its matched-regional
-premises on that construction. Its shell force, optical rule and
+The clock-pair realization theorem of the spacetime paper therefore
+discharges the matched-regional premises of the ten-comparison bound on
+that construction. Its shell force, optical rule and
 mass-dependent clock-pair exposure specify the material law. Survey
 apparatus and reservoir work are external to this regional source algebra.
 
@@ -557,128 +595,202 @@ of this material is a joint frequency assigned mass by its declared action.
 Equating it with the anomalous modular charge of a galaxy requires a
 separate energy and occupation measurement.
 
-\section{The deep-regime profile under source hypotheses}
-\label{sec:deep}
+\subsection{Overlap records of the reciprocal seam law}
+\label{sec:seam-overlap-records}
 
-Around a baryonic mass \(M_b\), the proposed collar-count interpretation
-assigns a number of settled cuts proportional to the enclosing radius
-\(r\). The precise deep-regime characterization uses the following two
-premises, each independently falsifiable.
+The executable model runs the reciprocal seam law on a fixed sphere of
+\(20\cdot4^L\) triangular cells, one observer per cell, each joined to
+three neighbours through gateways. Each observer starts with a load of
+\(0\), \(1\) or \(2\) units. When a double meets a vacancy across an
+enrolled gateway, the strict write repairs them into two singles, a weak
+pair, and shifts the electric flux of their seam by the charge that crossed
+it. The measurements below are made on the complete spheres of levels 1
+and 2, with 80 and 320 observers, and on the radius-3,000 core of a
+simulated level-202 slice around its central observer~0, with 13,504,501
+reporting observers. The simulator is the Large Defect
+Collider~\cite{ldc}; records, replays and proofs are
+public~\cite{ophatlas,rsPairTest}.
 
-\begin{premise}[Deep-regime scale covariance]
-\label{pre:cov}
-In the deep regime the enclosed anomalous mass is degree-one homogeneous in
-the radius: \(M_A(M_b,\lambda r)=\lambda\,M_A(M_b,r)\) for every
-\(\lambda>0\). This models a sparsely recorded deep region by assigning linear growth
-of calibrated overlap mass across nested radial cuts at fixed source amplitude.
-\end{premise}
+\paragraph{A formed pair and its randomized copy.}
+Compare a pair as the strict write leaves it with a copy in which a fair
+command, which no observer reads, reverses the weak sign of one member.
+The loads and every sharp charge and flux record of the members and their
+seam agree in the two preparations, and two material readers on a
+transverse weak axis with the link unread see opposite signs with
+probability \(1/2\) in both. One joint reading of both members and their
+link returns the odd outcome of the registered exchange with probability
+\(1\) on the formed pair, \(1/2\) on the copy and \(0\) after a known
+reversal. On every strict birth of the complete level-1 and level-2
+spheres, 3 and 20 pairs, 27 of the 31 subsets of the pair's five registers
+(two stocks, seam flux, coin and collar) read the same in all three
+preparations; the four subsets that hold both stocks and the link differ.
+With an exchange that transports no flux, the joint reading returns
+\(1/2\) in every preparation. The law thus writes a record that two
+observers share and neither reads alone, and the link carries
+it~\cite{rsPairTest}.
 
-\begin{premise}[Quadrature composition]
-\label{pre:quad}
-The anomalous amplitudes of independent baryonic sources compose in
-quadrature:
-\(M_A(m_1+m_2,r)^2=M_A(m_1,r)^2+M_A(m_2,r)^2\). This premise identifies the gravitating anomalous amplitude with the
-standard deviation of independent source contributions. That identification
-with active stress requires its own material and geometric measurement.
-\end{premise}
+\paragraph{The overlap meter: the variance halves at fixed mean.}
+On the complete 80-observer sphere, observer 13's journal identifies the
+orientations of seams 0--16 and 1--25, and each orientation alone reads
+either way with equal frequency. The experimenter prepares two portfolios
+of the four orientation words 00, 01, 10, 11, with weights
+\((4,4,4,4)/16\) and \((6,2,2,6)/16\); only the agreement of the two
+orientations changes. At observers 3 and 66 a strict service, confirmed by
+both ends of its seam, delivers one unit of stock. Each of the two receives
+a unit with probability \(1/2\) in both portfolios, so every additive
+reading \(f(X)+g(Y)\) has the same mean in both. Both receive a unit with
+probability \(1/4\) in the independent portfolio and \(1/8\) in the
+correlated one: their combined inventory keeps its mean of one unit while
+its variance halves from \(1/2\) to \(1/4\). Observer 13's joint entropy of
+the two seam readings falls by \(0.130812\) nats from the ceiling
+\(\ln4\), while every origin, arrival version and ingress slot stays the
+same for all 6,400 observer--origin pairs, and for all 100,498 reachable
+pairs in the same test on the 320-observer sphere; a ruler built from the
+arrival records assigns the same area and volume to every preparation. A modular reading of the
+pair needs a reference frozen before the test. With a faithful reference
+\(p_*\) and score \(K(x,y)=-\log[p_*(x,y)/p_{*X}(x)p_{*Y}(y)]\), any fixed
+reading \(W\) changes by \((W_{00}-W_{01}-W_{10}+W_{11})/8\) between the
+portfolios; the score changes by \(-\log(3)/4=-0.274653\) nats on the
+three-quarters reference and by exactly zero on the independent
+one~\cite{ophatlas}.
 
-\begin{theorem}[Profile characterization]
-\label{thm:char}
-Let \(M_A(M_b,r)\) be nonnegative, monotone in the source, somewhere
-nonzero, and satisfy Premises~\ref{pre:cov} and \ref{pre:quad}. Then there
-is a unique constant \(a_0>0\) with
-\begin{equation}
-M_A(r)=r\sqrt{\frac{M_ba_0}{G}},
-\qquad
-\rho_A(r)=\frac{1}{4\pi r^2}\sqrt{\frac{M_ba_0}{G}}.
-\label{eq:profile}
-\end{equation}
-\end{theorem}
+A single complete record cannot read such a correlation by itself.
 
+\begin{proposition}[Which record can measure a fluctuation?]
+\label{prop:fluctuation-record}
+Let a fair material tag label two conditional score means $\mu-a$ and
+$\mu+a$, with $a>0$. Exchange the labels in a second preparation and mix
+the two preparations equally in a third. Every fixed measurement on one
+complete tag and word has a mean that differs from their between-tag
+standard deviation by at least $a/2$ on one of the three preparations.
+Two conditionally independent writes under one retained tag measure
+the corresponding variance through their centred score product.
+\end{proposition}
 \begin{proof}
-Scale covariance factorizes \(M_A(M_b,r)=r\,f(M_b)\). Quadrature
-composition makes \(f^2\) additive on positive sources, monotonicity makes
-it monotone, and a function additive and monotone on the positive reals is
-linear: \(f^2=\lambda M_b\) with \(\lambda>0\) by nondegeneracy. Setting
-\(a_0=\lambda G\) gives \eqref{eq:profile}; uniqueness follows by
-evaluating at \(M_b=r=1\). Each premise is load-bearing: an additive law
-\(M_A\propto rM_b\) satisfies everything except quadrature composition, and
-an \(r^2\) law everything except scale covariance.
+The middle state is the midpoint of the other two, including the tag.
+Linearity of outcome probabilities makes its mean the midpoint of the
+two endpoint means. The three target amplitudes in endpoint, midpoint,
+endpoint order are $a,0,a$. If all discrepancies are at most $e$, the
+middle mean is both at least $a-e$ and at most $e$. Hence $e\ge a/2$,
+attained by the constant $a/2$. For writes $Q_1,Q_2$ with the same
+conditional law and independent noise given $T$,
+\[
+ \mathbb E[(Q_1-\mu)(Q_2-\mu)]
+ =\mathbb E[(\mathbb E[Q_1\mid T]-\mu)^2].
+\]
 \end{proof}
 
-\begin{corollary}[Linear enclosed mass]
-\label{pre:linear}
-The deep-regime density is the shell derivative of the enclosed mass,
-\(M_A'(r)=4\pi r^2\rho_A(r)\), with \(M_A\) linear in \(r\) and the
-coefficient \(\sqrt{M_ba_0/G}\) forced by
-Theorem~\ref{thm:char}.
-\end{corollary}
+\paragraph{Correlations the repair writes by itself.}
+The portfolio weights above are prepared. The law's own repair also
+correlates births. Over 262,144 consecutive native seeds of the complete
+level-1 sphere, two facing birth signs whose pairs share an earlier owner
+agree in 707 of 1,307 cases (predicted \(6/11\)), signs born at both
+pairs' first contacts in 2,765 of 5,476 (predicted \(1/2\)), and signs
+joined by an earlier direct contact in all 1,198. Each sign alone stays
+fair, and on three level-202 contact histories the shared owner gives
+\(6/11\). Observer~0, who holds the common owners' opening reports, reads
+the agreement as \(1/2\): the correlation belongs to the comparison a
+reader keeps~\cite{rsPairTest}.
 
-Deep-limit scale invariance is the known symmetry of the modified-dynamics
-limit~\cite{milgrom2009}, and square-root mass laws appear in
-entropic-gravity proposals~\cite{verlinde2016}. The resulting law is the
-deep limit of modified Newtonian dynamics, \(a_A=\sqrt{a_ba_0}\), with its
-baryonic Tully--Fisher corollary; the characterization adds that the two
-premises force it jointly, and it reads the square root as the variance
-additivity of independent collar defects under source composition. It does
-not fix \(a_0\).
+\paragraph{The same record on the level-202 slice.}
+On the radius-3,000 core two native births leave two disjoint strict
+seams, and six neighbouring owners balance their charge. Weighting the
+four sign words of four exact native preparations on the archived wiring
+\((4,4,4,4)/16\) or \((6,2,2,6)/16\) keeps each sign fair, raises the
+agreement from \(1/2\) to \(3/4\) and lowers the joint entropy by the same
+\(0.130812\) nats. All four arms leave the same material, electric and
+magnetic readings at release and through a quiet sweep and a face step,
+while a control that adds a known charge circulation along the rim moves
+the first magnetic reading by \(-2\) chart units. Mix a fraction \(f\) of agreeing
+pairs with independent ones and hold the mixture fixed as the reference
+while the joint component varies. At \(f=1\) the joint score changes by
+\(-\log(3)/4\) nats. At \(f=1/4\) a reader who keeps the label of the
+preparation measures \(-0.068663\) nats and one who discards it
+\(-0.015707\) nats, the two slopes of
+Appendix~\ref{par:collar-index-variation} with \(J=1/4\). A commissioned
+decoder at observer~0 that receives tagged copies along the archived
+routes tells the two preparations apart once it holds both receipts of
+both births~\cite{rsPairTest}.
 
-Premise~\ref{pre:quad} itself follows from a more primitive per-cut model.
-Suppose the \(nr\) nested cuts within radius \(r\) each carry anomalous
-amplitude \(\sqrt{V(M_b)}\), the standard deviation of the collar defect
-sourced by the baryons, with the variances of independent sources adding
-and the variance monotone in the source. Then the variance function is
-forced linear, \(V(M_b)=cM_b\) with a unique \(c>0\), quadrature
-composition is a theorem rather than a premise, the induced law satisfies
-Theorem~\ref{thm:char}, and its constant is exactly
-\begin{equation}
-a_0=G\,n^2c .
-\label{eq:dictionary}
-\end{equation}
-The dictionary is exact but determines only the product \(n^2c\): two
-models with different cut densities and equal \(n^2c\) induce the same
-enclosed-mass law, machine-checked. The magnitude question is therefore
-the value of the collar density and of the per-cut variance constant;
-neither is derived here.
+\paragraph{What the tested work and energy stores read.}
+On the 80-observer sphere a driven strict write at seam 1--3, the only
+one of 105 always-enrolled wires that changes, costs more on the
+correlated portfolio: its mean rises from \(1/16\) to \(3/32\) of a work
+gap. Ordinary weak product inputs, which the word with both stocks single
+mixes, predict the whole signal. At
+agreement probabilities \(1/4\), \(1/2\) and \(3/4\) the joint entropy is
+\(1.255482\), \(1.386294\) and \(1.255482\) nats while the driven work is
+\(1/32\), \(1/16\) and \(3/32\) gap. Equal entropy comes with different
+work, so no single-valued function of the entropy predicts the work. The
+undriven site and bond assignments of the work meter read no contrast.
+Three trial actuators that pass the same vacuum,
+single and singlet calibrations give portfolio contrasts of \(-3/32\),
+\(0\) and \(+3/32\) gap under one supplied squeeze, so those calibrations
+allow every sign of a resting pressure~\cite{ophatlas}.
 
-One sufficient realization of both premises rests one level deeper. Variance
-additivity follows from probabilistic independence: for atomic defect
-contributions with finite second moments, pairwise independence, and a
-common per-atom variance on one probability space, the variance of the
-compound defect of every finite atom family is the sum of the per-atom
-variances, so disjoint-union composition is additive and \(V(m)=cm\) on
-the modeled masses. Independence is stronger than necessary; pairwise zero
-covariance and other dependent but uncorrelated constructions are viable.
-An exact linear-asymptotic cut count follows from one rigid geometry: a
-cut family with a positive first cut, consecutive gaps of at least \(s\),
-and every length-\(s\) interval meeting a cut is exactly the arithmetic
-progression with spacing \(s\), its count obeys
-\(r/s-1\le N(r)\le r/s+1\), and the counted enclosed mass deviates from
-the linear law by at most one per-cut amplitude at every radius, with
-\(n=1/s\). A perfectly correlated pair and a one-cut family show only that
-the conclusions do not follow after deleting every decorrelation or density
-condition. They do not make independence or exact spacing necessary.
-Irregular or ergodic cut families with asymptotic density and sublinear count
-error are possible. The exact \(nr\) per-cut law is the continuum or
-mean extension; the discrete count above differs from it by a bounded error.
+On the formed pair the registered work meter reads the same in the
+formed, randomized and reversed preparations. A declared bond generator
+\(H=(I-S)/2+8(n_a-n_b)^2\) reads \(1\), \(1/2\) and \(0\) on the pair's
+seam, while the regional entropy of the pair's five registers reads \(0\),
+\(1\) and \(0\) bits. With that generator as energy the unread
+randomization lowers the energy, so generator and entropy move in
+opposite directions. Under booked exchanges, quiet repairs, face steps and
+single port pulses, every store that is a function of the sharp records
+reads the formed and the reversed pair equal, on 82 of 82 outside
+exchanges, 65,520 of 65,520 sequences of one to four operations and 96 of
+96 pulses, as the definitions of those stores require. The two stores
+that follow the joint record, a declared lift of the strict write and a
+commissioned ledger whose Hamiltonian is the generator's exchange term,
+read it by construction. The records therefore do not tell the two energy
+assignments apart. Electric storage adds no positive term on these
+preparations. With the routed starting field, changing only the agreement
+of two births at fixed individual odds changes the material energy and the
+mean electric energy by exactly zero. With the least-energy starting field
+it changes the electric energy by \(-0.652176\) in the 317-owner component
+of the level-2 sphere, and by an amount certified between \(-0.02597\) and
+\(-0.00127\) on a 328-owner neighbourhood of the level-202 slice. These
+nulls locate where a weighing has to attach and exclude no overlap
+stress~\cite{rsPairTest}.
 
-
-The per-cut construction supplies the composition algebra once its source
-amplitude is identified. A variance measurement and its normalization as
-active gravitational stress are independent physical premises.
-Section~\ref{sec:dark-source-evidence} gives the overlap records on which
-such a measurement starts.
+\paragraph{From the measured correlation to extra attraction.}
+The overlap-response theorem and the attraction proposition of
+Section~\ref{sec:overlap-must-gravitate}~\cite{ophlean} take as input the
+resting stress of the same correlated preparations on a surveyed region at
+the ordinary calibration.
+On the 80-observer sphere a region of 16 stations encloses both source
+seams, and no strict stock crosses its boundary in any of the four
+histories. There reversible strokes between two surveyed proper volumes
+\(V_-<V_+\) give word \(i\) the mean pressure
+\(\bar P_i=[W_i(V_+\!\to V_-)-W_i(V_-\!\to V_+)]/[2(V_+-V_-)]\), the
+correlation contributes \((\bar P_{00}-\bar P_{01}-\bar P_{10}+\bar
+P_{11})/8\), and an independent survey of the proper boundary area replaces
+the arrival ruler, since three round geometries with \(93.75\%\),
+\(100\%\) and \(106.25\%\) of the flat area reproduce every radial reading.
+A meter whose input is only the final sharp records reads the
+preparations equal. Enclosing the source and its supports in one compact
+stationary preparation removes the unknown integrated pressure, and the
+exterior clock relation of Section~\ref{sec:dark-record-einstein} applies
+to proper clocks that respond to the weighed source. The law's own
+exterior readers do not respond to a stored electric source. Outside a
+closed tour that stores \(81/2\) field units on the level-2 sphere, 402
+electric and 68 magnetic pointers read the loaded and the empty copy
+alike; around that tour and around a prepared stationary field on the
+level-202 slice, 56 exact comparisons of coherent probes keep every
+retained entry. Those readers therefore cannot serve as the clocks. With
+the weighing and the clocks on one region and
+one ordinary calibration, the theorems give the extra clock and orbit
+response at the ordinary coupling even where it lies below local
+instrument sensitivity.
 
 \section{Predictions and constraints from astronomical records}
 \label{sec:dark-astronomy-tests}
 
-The Einstein implication fixes the coupling after ordinary calibration.
-The measured overlap process must additionally determine how much source
-appears at each reconstructed position. The deep-profile characterization
-in Theorem~\ref{thm:char} predicts a shape under its scale and composition
-premises. Its constant $a_0$, inner matching mass, outer extent and pressure
-law require independent source measurements. The field equations then
-predict the clock, orbit and lensing records through the same metric.
+The Einstein implication fixes the coupling after ordinary calibration,
+and the overlap process determines how much source appears at each
+reconstructed position. Theorem~\ref{thm:char} fixes the deep shape; its
+constant $a_0$, inner matching mass, outer extent and pressure law come
+from source measurements, and the field equations then predict the clock,
+orbit and lensing records through the same metric.
 
 For a weak spherical source, write its exterior mass length as $m(r)$
 and its lapse as $g_{tt}=-e^{2\Phi}$. The radial Einstein equation gives
@@ -693,26 +805,54 @@ across a common annulus obey a parameter-free relation even with unknown
 compact inner mass. Appendix~\ref{sec:lensing} gives the stress derivation,
 the boundary conditions and the survey comparisons.
 
+\subsection{Rotation and lensing against the deep profile}
+\label{sec:rotation-lensing-tensions}
+
+Fitted on rotation curves, the deep profile of Theorem~\ref{thm:char}
+transfers between galaxies as well as the empirical radial-acceleration
+relation. In five retrospective folds that hold out whole galaxies, on 960
+radii of 115 SPARC galaxies, both give an equal-galaxy root-mean-square error in total
+acceleration of \(0.151\) dex; their paired difference is \(-0.00046\) dex
+with fixed-prediction galaxy-bootstrap interval \([-0.00203,+0.00117]\). A
+training-fitted multiplier on baryonic gravity gives \(0.175\) dex and
+baryons alone \(0.693\) dex. The scale \(a_0\) is fitted, and the speeds do
+not identify what carries the excess. Transferred unchanged, the profile
+fails in two places. With \(a_0=7.603\times10^{-11}\,\mathrm{m\,s^{-2}}\)
+frozen on 74 training galaxies, it predicts limiting speeds of
+\(58.0\)--\(69.3\,\mathrm{km\,s^{-1}}\) for six gas-rich ultra-diffuse
+dwarf galaxies whose measured speeds are
+\(19\)--\(37\,\mathrm{km\,s^{-1}}\), too fast by a median factor of
+\(2.27\). With \(a_0=8.7504\times10^{-11}\,\mathrm{m\,s^{-2}}\) frozen on
+deep SPARC rotation, its compact spherical projection gives
+\(\chi^2=71.1\) and \(16.7\) on seven KiDS-bright and seven GAMA shear
+bins, against \(739.7\) and \(58.0\) for baryons alone, and lies below six
+of the seven KiDS-bright measurements. Rotation and lensing thus both
+record gravity beyond the luminous inventory, and the universal profile
+assigns too much of it to slowly rotating dwarfs and too little to the
+outer lensing bins. Appendix~\ref{sec:rotation-data} gives the selections,
+covariances and controls.
+
 \subsection{The amount and radial reach of the source}
 
 The declared clock-pair material of Section~\ref{sec:clock-pair-material}
-has coincidence-to-ordinary mass ratio $M_c/M_o=8/11$. Transferring its
-total factor $19/11$ to the catalogue gas, stellar-disk and bulge templates
-fails in 40 of 136 SPARC galaxies when each speed can vary by five quoted
-errors. Allowing arbitrary nonnegative multipliers of all three templates
+has coincidence-to-ordinary mass ratio $M_c/M_o=8/11$ in the realized
+source-counted stock of its sphere. Applying that stock's total factor
+$19/11$ to the catalogue gas, stellar-disk and bulge templates at every
+measured tracer radius fails in 40 of 136 SPARC galaxies when each speed
+can vary by five quoted errors. Allowing arbitrary nonnegative multipliers of all three templates
 in each galaxy leaves 23 exclusions, and an additional allowance of 5 km/s
 at each ring leaves seven. With a further independent allowance of 10 km/s
 per ring, NGC 1003 is excluded: both visible templates fall between 14.49
 and 26.08 kpc while the measured speed rises from $97.20\pm1.30$ to
-$110.00\pm2.40$ km/s. At the original five-error widths it requires at
+$110.00\pm2.40$ km/s. At the five-error widths it requires at
 least $34.51\%$ of the outer radial acceleration beyond those templates;
 the extra 10 km/s allowance lowers the bound to $2.36\%$. The interval
 certificates use 1,288 outer rings and the stated catalogue geometry and
 tracer assumptions.%
 \footnote{\href{https://doi.org/10.3847/0004-6256/152/6/157}{F.~Lelli,
 S.~S.~McGaugh and J.~M.~Schombert, SPARC mass models and rotation curves}.
-The full sample and certificates replay in
-\nolinkurl{code/cosmology/rar_deep_regime/finite_halo/tracer_shapes.py}.}
+The full sample and certificates replay in the galaxy comparison
+code~\cite{ophrar}.}
 
 An annular spherical term with $v_A^2=H+C/r$, $H\ge0$ and nonnegative
 enclosed mass removes many shape conflicts. It fails in two galaxies at
@@ -788,8 +928,8 @@ density envelope and the stellar calibration.%
 \href{https://arxiv.org/abs/2503.14738}{DESI DR2 distance analysis}
 and \href{https://arxiv.org/abs/2511.02730}{Loubser, Eqs.~4--6}.
 The generation, confidence bounds,
-certificate and controls are in
-\nolinkurl{code/cosmology/curved_joint_budget/}. The Lean declaration
+certificate and controls are in the cosmology code~\cite{ophcosmocode}.
+The Lean declaration
 \texttt{free\_ruler\_contrast\_exclusion} proves the contrast step.}
 \end{proof}
 
@@ -797,16 +937,10 @@ The transverse measurements decide the cap test. With the same errors
 and \(f=0.331\) rounded, an admitted model gives \(Q=23.517\) on the
 six radial coordinates and \(Q=551.70\) on all thirteen. A separate
 example with \(f=5.549\) rounded gives \(Q=10.777\) on all thirteen
-and passes the three age bands. This second abundance illustrates
-compatibility. Predicting it from OPH records is a separate physical
-claim.
-
-These are tests of a source law against measured astronomical records.
-The physical cold stress and its relation to baryons are explicit hypotheses.
-Appendix~\ref{sec:cosmo} gives the separate density, transport and growth
-comparisons. All quoted observations retain their stated uncertainty and
-calibration. A different overlap law must predict its joint distribution
-and stress before these same observations can test it independently.
+and passes the three age bands; this abundance is compatible with the
+records, and predicting it from OPH records is a separate physical claim.
+Appendix~\ref{sec:cosmo} gives the density, transport and growth
+comparisons.
 
 \section{The complete inference and what observers would find}
 \label{sec:dark-inference-completion}
@@ -825,18 +959,25 @@ The finite logic is
 \]
 The declared clock-pair material supplies the whole implication on one
 construction. On the reciprocal seam law the first line is measured on
-complete spheres, with the pair correlations surviving later contacts in
-archived runs of the simulated level-202 region. The second line, the resting stress of the
-correlated preparations on a surveyed region at the ordinary calibration,
-is the premise that closes next. If observers on the screen of our
-Universe measure that stress with a positive enclosed active mass, the
-theorems predict an extra inward acceleration \(G_N\Delta M/r^2\) in their
-clock and orbit records at the ordinary coupling. The astronomical records
-of Section~\ref{sec:dark-astronomy-tests} state how much source those
-records must then supply: at least \(1.278\) extra cold units per baryon on
-the flat expansion branch under the stated density bounds, and in 23 of 136
-galaxies a radial distribution that no nonnegative rescaling of the visible
-templates reproduces within five quoted speed errors.
+complete spheres and on the level-202 slice: a third observer's joint
+entropy falls by \(0.130812\) nats with every single record unchanged, and
+only a joint reading of both members and their link tells a formed pair
+from its randomized copy. If observers on the screen of our Universe weigh
+such records as a positive enclosed active mass \(\Delta M\), the theorems
+predict an extra inward acceleration \(G_N\Delta M/r^2\) in their orbit
+records, an extra potential difference between their static clocks and
+extra bending of their light, all at the ordinary coupling and without an
+additional particle species. The astronomical records of
+Section~\ref{sec:dark-astronomy-tests} state how much source those records
+must then supply: at least \(1.278\) extra cold units per baryon on the
+flat expansion branch under the stated density bounds, in 23 of 136
+galaxies a radial distribution that no nonnegative rescaling of the
+visible templates reproduces within five quoted speed errors, and less
+than the universal deep profile assigns in slowly rotating dwarfs and more
+in the outer lensing bins. The remaining link is the experiment that
+weighs the shared record of a formed pair against its randomized copy as
+a positive resting stress, with its pressures, on one surveyed region of
+the law at the ordinary coupling.
 \appendix
 
 \section{Collar sources and local constraints}
@@ -880,10 +1021,10 @@ density \(\rho_A\) of its neighbourhood.
 \end{premise}
 
 A conditional saturation theorem supports limiting suppression in the
-compact-source part of this premise. The collar-recovery claim of the
-spacetime paper~\cite{ophEinstein} bounds the
-defect on its conditional mixing branch by an exponential envelope, which we
-write in the local record density \(\rho\) as
+compact-source part of this premise. Controlled Markov replacement confines
+the finite modular defect to the collar~\cite{ophEinstein}. Take as a
+hypothesis that the defect obeys an exponential mixing envelope in the
+local record density \(\rho\),
 \begin{equation}
 \eta_\delta\le\kappa\,B\,
 \exp\!\Bigl(-\frac{\delta\rho^{1/3}-r_0}{\zeta}\Bigr),
@@ -926,9 +1067,8 @@ never forces a nonzero defect: that the galactic-scale settled cuts carry an
 order-one defect is a premise, not a consequence. And an explicit sparsely
 recorded instance sits at the bound with an order-one defect and strictly
 positive stress, so the same hypotheses that screen dense regions admit a
-nonzero dark source on sparse cuts. What is not established is that physical
-collars satisfy \eqref{eq:envelope}: the envelope is the conditional mixing
-branch of the collar-recovery claim, taken here as a hypothesis.
+nonzero dark source on sparse cuts. That physical collars satisfy
+\eqref{eq:envelope} is a hypothesis of this appendix.
 
 In the erasure example at the start of this section, randomizing the
 predictor leaves the same minimum error. A saturated record recovers
@@ -968,30 +1108,14 @@ anomalous mass enclosed within ten astronomical units is
 in the formalization. The Solar System constrains the premise of
 Section~\ref{sec:solar} and nothing else in the construction.
 
-\paragraph{Independent curvature and collar measurements.}
-A controlled test of the geometric excess uses a six-mode quantum scalar
-with a declared semiclassical ADM coupling. Withhold the two $z$ modes
-from the ordinary field detector. At one fixed time, compare a ground
-and a $z$-excited source on geodesic rest-frame balls with common
-proper volume $4\pi\ell^3/3$. Measure the area at that volume, convert
-its deficit to $G_{uu}$, difference the two preparations, and subtract
-the measured changes in the other modes using a coupling calibrated
-on separate states. At $\ell=0.1$ the inferred excess density is
-$0.00674881$ in box units. The independent reserved meter reads
-$0.00674591$. A $y$ excitation gives a small negative reserved change,
-$-0.00005782$, and the independent geometric procedure gives
-$-0.00005481$. This tests the inference of a withheld source when all
-modes gravitate universally. The omitted modes are ordinary scalar
-matter in this experiment. The collar operator and its proper-radius
-scaling are additional identifications in Eq.~\eqref{eq:tanom}.
-
-A second box experiment tests how a correlation can carry gravitational
-energy while all individual field records agree. Two real fields $A,B$ have
-an interaction density $\lambda\langle AB\rangle$. Prepare opposite
-cross-field covariances at identical single-field reduced states and
-initial scale factors. A flat-box frequency splitting measures $\lambda$.
-The gravity coefficient comes from the earlier one-field calibration. In
-box units the individual quadratures predict a change of $0.00000020$ in
+\paragraph{A correlation that carries gravitational energy.}
+A semiclassical box experiment tests how a correlation can carry
+gravitational energy while all individual field records agree. Two real
+fields $A,B$ have an interaction density $\lambda\langle AB\rangle$.
+Prepare opposite cross-field covariances at identical single-field
+reduced states and initial scale factors. A flat-box frequency splitting
+measures $\lambda$, and a separate one-field calibration fixes the gravity
+coefficient. In box units the individual quadratures predict a change of $0.00000020$ in
 $G_{uu}$. Including the independently measured covariance gives
 $0.00296540$. Radar gives $0.00296837$ and the rim areas at common proper
 volume with $\ell=0.1$ give $0.00296947$. Removing the interaction makes
@@ -1031,7 +1155,9 @@ v^4=GM_b\,a_0 .
 \begin{proof}[Proofs]
 \(GM_A/r^2=G\sqrt{M_ba_0/G}/r=\sqrt{GM_ba_0}/r\), and
 \(\sqrt{GM_ba_0}/r=\sqrt{(GM_b/r^2)a_0}\) for \(r>0\). Multiplying by \(r\)
-removes the radius; squaring gives \eqref{eq:btfr}.
+removes the radius; squaring gives \eqref{eq:btfr}. Lean checks both as
+\nolinkurl{DarkSector.deep_radial_acceleration} and
+\nolinkurl{baryonic_tully_fisher}.
 \end{proof}
 
 The effect of orbital radius has a separate explanation. Compare two
@@ -1066,8 +1192,8 @@ density gives an aperture mass and circular speed. The SPARC scale fixes
 the dimensional gain. Allocating the cosmic cold-to-baryon mass ratio to
 this galaxy fixes $\mu=0.0058661\,{\rm kpc}^{-1}$ before comparing the
 velocities. These are additional astrophysical assumptions. Five disk
-scale lengths set the inner radius of the test. The outer rise and warp
-were known when the target was chosen.
+scale lengths set the inner radius of the test. The published outer rise
+and warp entered the choice of target.
 
 The finite-range prediction is within one published uncertainty on eight
 of nine outer rings in the reduction of Corbelli et al.\ and zero of 27 in
@@ -1076,7 +1202,7 @@ $275.1\pm4.8$ km/s. Baryons alone give 131.1 km/s, the transported
 source gives 209.6 km/s and infinite survival gives 226.9 km/s.
 At 36.5 kpc Corbelli et al.\ give $240.1\pm38.2$ km/s against 211.6 km/s.
 
-A subsequent shape test eliminates the overall conversion from squared
+A shape test eliminates the overall conversion from squared
 source amplitude to mass. From 28.17 to 38.09 kpc the nominal Chemin
 velocities require the enclosed excess mass to grow by a factor of 2.727.
 Across all tested baryon variations and two favorable quoted errors this
@@ -1231,7 +1357,7 @@ the isolated lens apertures under the stated optical and baryonic
 assumptions. They leave the far exterior of the dwarf, distributed or
 environment-dependent collar sources and different pressure laws
 undetermined. The public archive, metric solver and projection checks
-are bound in \path{code/cosmology/rar_deep_regime/finite_halo}.
+are in the galaxy comparison code~\cite{ophrar}.
 
 \paragraph{Exterior orbits of early-type galaxies.}
 The 16 rotating early-type galaxies of den Heijer et al. and Lelli et al.
@@ -1363,29 +1489,23 @@ published empirical interpolation
 g_{\rm obs}=\frac{g_{\rm bar}}
  {1-\exp[-\sqrt{g_{\rm bar}/a_0}]}
 \]
-to a committed CDS/VizieR snapshot whose provenance, catalogue description,
-and two table files are pinned by SHA-256. The catalogue cuts reproduce the
-published 153-galaxy parent selection. The strict point cuts retain 2696
-points in 147 contributing galaxies, three more than the published 2693-point
-census. These counts are distinct from the preceding 2700-point, 149-galaxy
-deep-law diagnostic: that diagnostic uses the inclusive cut
-\(dV/V\le0.1\), whereas this full-RAR replay uses the strict cut
-\(dV/V<0.1\) and starts from the 153-galaxy parent set. With disk and bulge
-mass-to-light values 0.5 and 0.7, the unweighted
-point-level log-residual fit gives
+to a committed CDS/VizieR snapshot pinned by SHA-256. The catalogue cuts
+reproduce the published 153-galaxy parent selection, and the strict point
+cut \(dV/V<0.1\) retains 2696 points in 147 galaxies. With disk and bulge
+mass-to-light values 0.5 and 0.7, the unweighted point-level log-residual
+fit gives
 \[
 a_0=(1.1613\mathbin{\pm}0.0802)\times10^{-10}\,\mathrm{m\,s^{-2}},
 \qquad \sigma_{\log_{10}g}=0.1327\ \mathrm{dex},
 \]
 where the width is the standard deviation of a galaxy bootstrap. Equal total
 weight per contributing galaxy shifts \(a_0\) by \(-9.58\%\); weighting only
-by inverse fractional velocity variance shifts it by \(+15.49\%\). These are
-estimator-sensitivity controls, not calibrated likelihood alternatives. The
-interpolation and acceleration scale were known before this replay, no OPH
+by inverse fractional velocity variance shifts it by \(+15.49\%\). The
+interpolation and acceleration scale are published inputs, no OPH
 source value enters the fit, and distance, inclination, gas, stellar
-population, intrinsic scatter, and correlation uncertainties are not jointly
-marginalized. The result certifies public-data custody and arithmetic, not
-independent evidence for OPH~\cite{mls2016,ophrar}.
+population, intrinsic scatter and correlation uncertainties are not jointly
+marginalized. The result certifies public-data custody and arithmetic and
+is no independent evidence for OPH~\cite{mls2016,ophrar}.
 
 \paragraph{How large a source do the outer orbits require?}
 In SPARC we selected quality 1 or 2, inclination at least \(30^\circ\),
@@ -1403,8 +1523,8 @@ exact rational inconsistency certificate. The retrospective held
 galaxy subset gives a separate contradiction. Stellar light alone
 therefore fails this proposed identification with the source. To
 predict those accelerations from overlap records requires the physical
-record-to-stress map. See \texttt{outer\_requirement.json} and
-\texttt{shared\_outer\_order.json}.
+record-to-stress map. The requirement and ordering certificates are in
+the galaxy comparison code~\cite{ophrar}.
 
 \paragraph{Does fainter starlight predict more apparent gravity within a galaxy?}
 We selected one pair of annuli per galaxy before reading their orbital speeds,
@@ -1425,19 +1545,19 @@ The eight lower ratios contradict the monotone brightness prescription
 at the adopted baryonic forces. Keeping these annuli and the gas force
 fixed, five conflicts persist for all disk and bulge mass-to-light ratios
 in $[0.4,0.6]$ and $[0.56,0.84]$, respectively, shared between the two
-annuli. Seven persist when the revised forces must also satisfy the
-original 10\% match. UGC~06667 remains deep, matched and discrepant
-throughout both mass ranges. Every fainter annulus was also farther
+annuli. Seven persist when the changed forces must also satisfy the
+selection's 10\% match. UGC~06667 stays deep, matched and discrepant
+throughout both mass ranges. Every fainter annulus is also farther
 from its galaxy centre. The comparison cannot distinguish these two
 local properties or assign a population significance to the speed boxes.
 Measuring how frequently the galactic matter retains physical records
 would test the proposed source more directly. The full retrospective
-selection and its wider acceleration control are deposited in
-\path{code/cosmology/rar_deep_regime/brightness_pairs/}.
+selection and its wider acceleration control are deposited with the
+galaxy comparison code~\cite{ophrar}.
 
 \paragraph{Can the gas normalization account for the lower orbital ratios?}
 Five of the seven discrepant pairs admit no common gas multiplier while
-their baryonic forces remain matched within 10\%. At the two original
+their baryonic forces stay matched within 10\%. At the two selected
 radii in UGC~06667 the lower orbital inequality requires a multiplier
 at most 0.319, allowing disk mass-to-light ratios from 0.4 to 0.6.
 The optically thin catalogue mass at its adopted distance then permits
@@ -1450,11 +1570,11 @@ total gas mass alone cannot account for this shape discrepancy with
 the catalogue radial profile. At the measured inclination of
 $89^\circ$, radial redistribution and projection remain relevant.
 
-Ten of the 70 original pairs also have independent ALFALFA total
+Ten of the 70 selected pairs also have independent ALFALFA total
 hydrogen masses tabulated at the SPARC distances~\cite{yasinflux}.
 Transferring their central mass ratios to the gas force at both
-original radii gives shape overlap in all ten at the nominal stellar
-masses. Requiring the revised forces to meet both original cuts,
+selected radii gives shape overlap in all ten at the nominal stellar
+masses. Requiring the changed forces to meet both selection cuts,
 allowing the stellar calibration range, printed mass rounding and 10\%
 error on each hydrogen mass, gives eight overlaps. UGC~12732 lies
 below the shape interval and UGC~05750 falls outside the selection.
@@ -1496,22 +1616,13 @@ reduces the worst-ring lower bound to $5.49$ speed errors. The limiting
 ring is NGC~0024 at $11.27$ kpc, measured at $110.0\pm2.83$ km/s.
 The most favourable speeds in the wider geometry boxes are $92.30$ km/s
 for the compact profile and $94.47$ km/s for the local-force prescription.
-The any-hit saturation of the balanced material comparison only suppresses a positive
-source in its joint scaling limit. If it multiplies that same
-gravitating source at fixed calibration, $v^2=v_b^2+\alpha v_A^2$
-is increasing in $0\le\alpha\le1$. Even its upper endpoint reaches
-only $92.30$ km/s in the compact transfer. Saturation alone therefore
-cannot remove this held deficit within the stated geometry bounds.
-The local-force prescription admits shared per-galaxy nuisance parameters that cover all
-150 other rings within tolerance. These parameters use the exterior
-speeds in their selection. The original outer H\,I velocity is
-$109.7\pm2.0$ km/s. Its fitted inclination is $64\pm3$ degrees, whereas
-inner H$\alpha$ kinematics give $75\pm3$ degrees
-\cite{chemin24,dicaire24}. A stellar distance estimate gives
-$7.67\pm0.32$ Mpc~\cite{schombert20}. Holding $a_0$ fixed, a distance
-of $8.31$ Mpc, inclination of $78$ degrees and disk mass-to-light ratio
-of $0.6$ put the outer ring within tolerance. The central stellar
-distance and inner inclination with a ratio of $0.5$ give $91.57$ km/s.
+The local-force prescription admits shared per-galaxy nuisance parameters,
+selected with the exterior speeds, that cover all 150 other rings within
+tolerance. The published outer H\,I velocity of NGC~0024 is
+$109.7\pm2.0$ km/s at a fitted inclination of $64\pm3$ degrees, against
+$75\pm3$ degrees from inner H$\alpha$ kinematics
+\cite{chemin24,dicaire24}, and a stellar distance estimate gives
+$7.67\pm0.32$ Mpc~\cite{schombert20}.
 
 Using the TRGB distances and H$\alpha$ inclinations for every
 catalogue match (six distances and two inclinations) admits one
@@ -1526,7 +1637,7 @@ prediction made before selecting these inputs. The speed tolerance is a simultan
 marginal-error reference. The geometry boxes are sensitivity choices.
 This comparison constrains extrapolation of the compact profile to finite
 galactic radii. The source strength and the galaxy parameters in the feasible
-solution were selected with the velocities in view. None independently
+solution are selected with the velocities in view. None independently
 measures a collar charge~\cite{ophrar,sparc2016}.
 
 \paragraph{Four exterior rings of NGC 2685.}
@@ -1545,7 +1656,7 @@ With nominal masses and distance, agreement within twice each assigned
 error requires a sharp halo edge at or beyond $29.26\,\mathrm{kpc}$.
 There is no upper limit from these data. The force estimate uses the compact
 baryonic monopole approximation. The columns and inclination sensitivities
-are in \path{code/cosmology/rar_deep_regime/warped_outer_rings/}.
+are in the galaxy comparison code~\cite{ophrar}.
 
 \paragraph{External gas-rich ultra-diffuse galaxies.}
 Fix $a_0=7.603\times10^{-11}\,\mathrm{m\,s^{-2}}$ at the value
@@ -1559,13 +1670,13 @@ is $2.27$. Even at the lower endpoint of the training bootstrap range,
 decreasing each log mass and increasing each speed by twice its
 corresponding quoted uncertainty leaves all six measured speeds
 below prediction. These input ranges have no joint confidence
-assignment. The sample was published for its unusually slow rotation
-and constrains transfer to these galaxies. Comparing the limiting
+assignment. The sample is defined by its unusually slow rotation and
+constrains transfer to these galaxies. Comparing the limiting
 law with measurements at approximately $8$--$18$~kpc assumes the
 deep exterior profile holds at those finite radii.
 
 In AGC~114905 deep optical imaging gives an inclination of
-$31\pm2$ degrees, and the updated stars-and-gas mass is
+$31\pm2$ degrees, and the stars-and-gas mass of that study is
 $(1.47\pm0.14)\times10^9\,M_\odot$~\cite{mancera2024}.
 Using the local radial force of the observed disc, the transferred
 law gives $v_{\rm circ}^2=v_{\rm bar}^2+\sqrt{R v_{\rm bar}^2 a_0}$.
@@ -1642,18 +1753,6 @@ The matched construction changes radius, subtraction, sample and combination
 together; it does not isolate one cause for the discrepancy. It is consistent
 with one fitted constant on seen data, not a physical likelihood verdict.
 
-\paragraph{Galaxies held out of calibration.}
-Five folds assigned by galaxy name keep every radius of one galaxy in a
-single fold. On 115 galaxies and 960 radii, the conditional deep profile
-gave a root-mean-square error in total acceleration of 0.151 dex, with
-equal weight per galaxy. A training-fitted multiplier on baryonic
-gravity gave 0.175 dex, and baryons alone gave 0.693 dex. The empirical
-radial acceleration relation also gave 0.151 dex. The paired difference
-between the conditional and empirical laws was $-0.00046$ dex with a
-fixed-prediction galaxy-bootstrap interval $[-0.00203,+0.00117]$.
-These retrospective splits test transfer across galaxies. Neither
-catalogue measures the modular charge independently.
-
 \paragraph{Finite collar spacing against resolved rotation and lensing.}
 \label{par:empirical-cut-spacing}
 The arithmetic-progression construction predicts an individual enclosed
@@ -1679,10 +1778,10 @@ density gain over the smooth profile is $0.470$ nats per galaxy
 A smooth comparison allowing additional inner-ring scatter proportional
 to inverse radius reduces that difference to $0.052$ nats with interval
 $[-0.481,0.735]$. The score improves in four of the five held folds. The bootstrap
-resamples held galaxies at fixed predictions and therefore does not
-propagate new training fits or a fresh choice of spacing. The
-small-radius scatter comparison was chosen after examining the spacing
-fit. These retrospective comparisons condition on the catalogue disk
+resamples held galaxies at fixed predictions and therefore propagates
+neither refitted training nor a refreshed choice of spacing. The
+small-radius scatter comparison is chosen with the spacing fit in
+view. These retrospective comparisons condition on the catalogue disk
 force and model the speed uncertainties. The spacing has no independent
 measurement in the source.
 
@@ -1692,8 +1791,8 @@ the reported speed is $26.94\pm1.83$ km/s. At fixed fitted scale and
 baryonic force the one-cut bound requires $s\geq8.77$ kpc even to reach
 the upper two-error speed with the deterministic mean. With the fitted common scatter, ring scatter
 and plotted measurement error, the conditional lower-tail probability
-for this single outer speed is $0.00036$. The comparison was motivated
-by the published slow rotation. This probability has no sample-selection
+for this single outer speed is $0.00036$. The published slow rotation
+selects this comparison. This probability has no sample-selection
 or population significance attached to it.
 
 The gas distribution itself tests the exterior assumption. At the
@@ -1767,8 +1866,8 @@ identical to the smooth one. At the rotation-fitted normalization the
 six bins wholly above the published isolation threshold give $\chi^2=44.37$ for KiDS-bright and $17.07$
 for GAMA with their separate published covariances, bin-centre
 evaluation and zero slip. The exact phase mixture, comparison fits and
-input assumptions are in the \texttt{cut\_spacing} study of the
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/rar_deep_regime}{galaxy data comparison}.
+input assumptions are in the cut-spacing study of the galaxy comparison
+code~\cite{ophrar}.
 
 \paragraph{An independent weak-lensing observable.}
 Transfer the primary SPARC radial fit
@@ -1858,46 +1957,21 @@ projection applies, the lens excess per unit orbital excess is
 $q=(2+w_r)/[2(1+w_r)]$. Assigning the entire red-stack bin-centre
 value $q=1.413\pm0.080$ to this mechanism would require
 $w_r\simeq-0.452$ and at least $0.226\,m_A(r_0)$ in the transition.
-This cost assumes smooth matching without a surface layer. Neither the
-pressure nor its outer transition was measured in these galaxies.
-The source and both covariance calculations are in
-\path{code/cosmology/rar_deep_regime/pressure_transfer/}.
-
-The three-guide material experiment gives a microscopic check on a
-different step in the proposed explanation. A change of the joint
-corner probabilities toward equal weights raises the entropy of the three-guide records
-at fixed one- and two-guide marginals. Its leading occupation response
-is an octupole. The total outward current has exactly zero derivative
-at every enclosing radius. Thus a change visible only in joint records
-can carry an angular signal without adding any monopole to the
-transport measured by these observers. Obtaining a galaxy-scale source
-requires an independent positive active stress and its gravitational
-coupling on the same physical regions. Local record density in the
-source enters this proposal. Distance from the telescope enters the
-observation, and provides no such coupling.
+This cost assumes smooth matching without a surface layer. These
+galaxies have no measurement of the pressure or its outer transition.
+The source and both covariance calculations are in the galaxy comparison
+code~\cite{ophrar}.
 
 \paragraph{Covariance and nuisance sensitivity.}
 A separate penalized Gaussian objective profiles disk mass-to-light,
-distance and inclination, and scans an equal-correlation family
-\(\rho\in\{0,0.2,0.4,0.6\}\). A log-normal mass-to-light prior centered
-at \(0.5\) is a penalty rather than an auxiliary-data likelihood.
-The fixed catalogue-frame mean is
-\(v_{\rm model}\sin i/\sin i_{\rm cat}\). Transforming observations and
-errors by \(s(i)=\sin i_{\rm cat}/\sin i\) also requires the density
-Jacobian \(s(i)^n\), which cancels the Gaussian factor \(s(i)^{-n}\).
-
-On the \(f=0.1\) subset the optimum shifts from \(0.804\) to
-\(0.582\times10^{-10}\,\mathrm{m\,s^{-2}}\), or \(0.140\) dex,
-as \(\rho\) increases from zero to \(0.6\). The data quadratic form per
-nominal fixed-nuisance degree of freedom lies between \(3.6\) and \(16.4\);
-the family has no intrinsic scatter and understates observed variation.
-Its threshold sets are uncalibrated sensitivity contours, not confidence
-intervals. The paired comparison contains zero at every scanned setting,
-but channel-B nuisances are held at full-sample estimates while channel A
-is refitted, so it is only partially paired. Independent replay and synthetic
-controls verify the subtraction, fixed observation frame, covariance algebra
-and component enumeration~\cite{ophrar}. A physical test requires a
-calibrated covariance and intrinsic-scatter likelihood.
+distance and inclination and scans an equal-correlation family
+\(\rho\in\{0,0.2,0.4,0.6\}\). On the \(f=0.1\) subset the optimum shifts
+from \(0.804\) to \(0.582\times10^{-10}\,\mathrm{m\,s^{-2}}\), or \(0.140\)
+dex, as \(\rho\) increases from zero to \(0.6\), and the partially paired
+comparison of the two channels contains zero at every scanned setting. The
+family has no intrinsic scatter, its threshold sets are uncalibrated
+sensitivity contours, and a physical test requires a calibrated covariance
+and intrinsic-scatter likelihood~\cite{ophrar}.
 
 \paragraph{Shear from stationary transport of records.}
 An independent lensing shape prediction follows on the stationary,
@@ -2205,17 +2279,6 @@ bracket this profile. Seven predictions stay below their observed lower endpoint
 even after the centering allowance. Nominal Chabrier gives
 $205.0\,{\rm km\,s^{-1}}$ centrally and falls below all 11 bins.
 
-Stronger radial anisotropy illustrates the ambiguity of two speeds.
-An Osipkov--Merritt tracer with $a=0.4$ arcsec, the upper Chabrier
-force and a spherical exterior shell of $8\times10^{10}\,M_\odot$
-gives $287.3\,{\rm km\,s^{-1}}$ for Keck and $241.2\,{\rm km\,s^{-1}}$
-at the outer MUSE bin center. In the held central MUSE aperture its
-predicted speed exceeds $290\,{\rm km\,s^{-1}}$ throughout the footprint;
-the observed upper bar rounds out to 282. This Jeans moment construction
-shows how the third aperture discriminates between orbital explanations.
-The \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/rar_deep_regime/double_ring_pressure/resolved_kinematics/slit_anisotropy}{two-instrument calculation}
-gives the projection bounds and the uncombined observational errors.
-
 \paragraph{The stress required by the two sightlines.}
 Let $L$ be the optical contrast above the upper bound on the truncated
 orbital contrast, in surface-density units. Write
@@ -2274,7 +2337,7 @@ in Section~3 of Clowe et al.~\cite{clowe2006}, the nearest allowed
 point is the western plasma centre, $36.61$ arcsec away, or $162$ kpc
 at their plate scale. Their bootstrap places the peak about eight
 standard deviations from its plasma centre. The distance to the
-allowed segment is a central-value comparison. A later free-form
+allowed segment is a central-value comparison. A free-form
 reconstruction using the James Webb Space Telescope finds a western
 mass-peak to gas-core offset of about $150$ kpc~\cite{cha2025}.
 Thus even overlapping spherical profiles centred on the gas miss the
@@ -2297,8 +2360,8 @@ have to move at least $96.25$ kpc at the published scale. This bound
 uses the nominal peak positions. Including position uncertainties
 requires a combined allowance for centres and peaks. A prediction of
 projected collar stress from the merger history could be tested against
-both displacements. The proof and coordinate reconstruction are in
-\path{code/cosmology/rar_deep_regime/merger_peak/}.
+both displacements. The proof and coordinate reconstruction are in the
+galaxy comparison code~\cite{ophrar}.
 
 \section{Cosmological Scaling}
 \label{sec:cosmo}
@@ -2338,8 +2401,8 @@ constant exponent for the whole fitted dark component.
 Allowing eight independent equation-of-state bins tests a different
 departure. With vanishing sound speed and viscosity, the gain in
 $2\log L_{\max}$ relative to cold dark matter is 11.09 for Planck
-spectra and 8.70 after adding CMB lensing and baryon acoustic
-oscillations (Appendix C, Table IV of Ili\'c et al.~\cite{ilicGDM}).
+spectra and 8.70 with CMB lensing and baryon acoustic oscillations
+added (Appendix C, Table IV of Ili\'c et al.~\cite{ilicGDM}).
 Allowing the sound speed and viscosity to vary in the same nine
 bins on both sides gives gains of 10.56 and 8.25, respectively, from
 the published likelihood maxima.
@@ -2358,15 +2421,23 @@ spectra). An account in which all anomalous stress first appears in
 settled galaxies would miss this early source in the assumed
 cosmological dynamics. An early population of gravitating overlaps,
 or an independently demonstrated alteration of the predicted
-microwave observables, would address that requirement.
+microwave observables, would address that requirement. The requirement
+is large. With every other input of the Planck fit held, setting the cold
+coefficient to zero in the standard transfer moves matter--radiation
+equality from $z\simeq3403$ to $534$ and raises the temperature covariance
+score from $152.86$ to $56{,}224.03$ over 155 bins; that control is no
+OPH model. A measured source with the same background density, pressure,
+momentum, spatial stress and perturbations as cold matter gives the same
+spectra through the same transfer equations, a conditional equivalence
+and no native prediction of the microwave sky~\cite{ophatlas}.
 One of the eight individual bins, at $3161\lesssim z\lesssim9999$,
 has a marginal 95\% interval $[0.0005,0.0162]$ for $w$ with
 primary spectra and baryon acoustic oscillations. Primary spectra
 alone give $[-0.0003,0.0157]$ for the same bin. These overlapping
 data combinations estimate the same bin. A significance for the
 whole history requires the joint sampling law. The published likelihood
-maxima and marginal intervals are reproduced in
-\path{code/cosmology/cold_dilution/}.
+maxima and marginal intervals are reproduced in the cosmology
+code~\cite{ophcosmocode}.
 
 \paragraph{The same homogeneous charge with different structure growth.}
 Even granting that both baryons and the anomalous source behave as
@@ -2439,7 +2510,10 @@ The fixed level-202 screen supplies a separate dimensional scale,
  =c^2\sqrt{\frac{4\pi}{A_{202}}}.
  \label{eq:horizon-scale}
 \end{equation}
-At the level-202 amplitude this is
+The screen has \(20\cdot4^{202}\) cells of calibrated area
+\(P_*\ell_P^2\), so \(A_{202}=3.52057\times10^{53}\,\mathrm{m^2}\) on the
+branch where it is the observers' de Sitter horizon. Then
+\(\Lambda=12\pi/A_{202}=1.070823\times10^{-52}\,\mathrm{m^{-2}}\) and
 \(a_{\rm dS}=cH_\Lambda=5.3696\times10^{-10}\,\mathrm{m\,s^{-2}}\). The
 full-RAR calibration gives \(a_0/a_{\rm dS}=0.216\pm0.015\), ranging from
 \(0.178\) to \(0.270\) as disk mass-to-light varies from \(0.6\) to \(0.4\);
@@ -2480,11 +2554,31 @@ fail on that domain.
 
 \begin{thebibliography}{99}
 
-\bibitem{rsElectricReaders}
-Pragma Research (2026). Electric comparisons in the sphere and slice.
-Charge-shift trace, signed chart calibrations, reciprocal shot records,
-connected birth readout and the sampled-count method.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md}
+\bibitem{ldc}
+Pragma Research (2026). \emph{The Large Defect Collider}, the simulator
+of the executable model: replays, settled-record readers and collider
+pages. \url{https://github.com/muellerberndt/large-defect-collider} and
+\url{https://ldc.floatingpragma.ai/}.
+
+\bibitem{rsPairTest}
+Pragma Research (2026). \emph{Shared records and extra gravity on the
+reciprocal seam law}: the formed-pair test, the two-collar source on the
+level-202 slice, the registered stores and the electric controls.
+Experiment pages \url{https://floatingpragma.ai/experiments/reciprocal-seam-gravity.html}
+and \href{https://floatingpragma.ai/experiments/reciprocal-seam-row-19.html}{shared-record comparison};
+records, replays and finite proofs in the law's folder:
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/premises/area_and_stress}{formed-pair test},
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_19}{two-collar source and work stores},
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/experiments/joint_record_payment}{registered stores},
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_26/causal_stationarity/guard_reference}{native correlations},
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_26/guard_reconstruction}{electric controls}
+and \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_26/stationary_source}{stationary source}.
+
+\bibitem{ophcosmocode}
+B. Mueller,
+\emph{Cosmology comparisons of OPH: acoustic-distance budget and
+dilution tests}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2077/code/cosmology}
 
 \bibitem{koppHistory}
 M. Kopp, C. Skordis, D. B. Thomas and S. Ili\'c,
@@ -2719,12 +2813,13 @@ Journals and What Observers Measure}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2077/paper/executable_observer_construction.pdf}.
 
 \bibitem{ophatlas}
-FloatingPragma (2026). \emph{The reciprocal seam law: observer records and
+Pragma Research (2026). \emph{The reciprocal seam law: observer records and
 replays}. Pair, entropy and work records
 \url{https://floatingpragma.ai/experiments/reciprocal-seam-particles.html}
 and \url{https://floatingpragma.ai/experiments/reciprocal-seam-forces.html},
-data register \url{https://floatingpragma.ai/experiments/lss202-data.html},
-the electric seam simulator and settled-record reader \url{https://ldc.floatingpragma.ai/}
+early-universe comparison
+\url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html},
+data register \url{https://floatingpragma.ai/experiments/lss202-data.html}
 and model folder
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
 

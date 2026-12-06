@@ -134,42 +134,23 @@ by continuity. Duhamel integration gives the two trajectory bounds.
 Cauchy--Schwarz and nearest-cell quadrature for $bu$ give the detector bound.
 \end{proof}
 
-The same cell argument gives $\|L\|_v\le960/\epsilon^2$, using twice the
-largest weighted degree. \texttt{MetricKernelEnergy} formalizes the finite
-positive-energy and mass-weighted degree inequalities; the geometric,
-integral and continuum arguments above are analytic proofs. A local
-discrete-action time integrator with a strict Courant bound may consume
-this operator and add its own time and initialization errors.
-
-Smooth compact initial data admit the reference until their speed-$c$
-domain of influence reaches the window boundary. Local energy flux for the
-Klein--Gordon equation gives that speed; the nonnegative mass term changes
-energy density but not the characteristic cone. Applied to a smooth local
+The same cell argument gives $\|L\|_v\le960/\epsilon^2$; the Lean module
+\nolinkurl{MetricKernelEnergy} formalizes the finite positive-energy and
+degree inequalities, and the geometric and continuum arguments are analytic.
+Smooth compact initial data admit the reference until their speed-$c$ domain
+of influence reaches the window boundary, and the nonnegative mass term
+leaves the characteristic cone unchanged; applied to a smooth local
 preparation difference, the detector estimate bounds the finite response
-outside that cone. A nonzero continuum signal is resolvable when its lower
-bound exceeds the approximation and detector errors. Instantaneous small
-tails of the finite graph are not identified with detectable superluminal
-signals. This is an interior effective limit, not a theorem about arbitrary
-boundary conditions or exact microscopic order reflection.
-
-The canonical variables $Q_i=\sqrt{v_i}q_i$ and
-$P_i=p_i/\sqrt{v_i}$, $p_i=v_i\dot q_i$, give the oscillator Hamiltonian
-$\frac12(|P|^2+Q^T\widetilde A Q)$, where
-$\widetilde A=M^{1/2}(c^2L+m^2I)M^{-1/2}\ge0$ and
-$M=\operatorname{diag}(v_i)$. Supplied canonical quantization on
-$L^2(\mathbb R^{|S|},dQ)$ gives the same field readouts as multiplication
-operators. For $m>0$ every mode has a Gaussian vacuum; at $m=0$ zero
-modes remain free particles unless a separate restriction is declared.
-This finite Hilbert construction is not an interacting quantum continuum
-or a derivation of the Standard Model.
-
-Coarsening, the volume prescription, radial force law, inertia, action
-coefficients and accessible observer variables remain added assumptions.
-The kernel graph may have growing degree. Algebraic source words alone
-do not implement its couplings as accepted primitive repairs or calibrate
-their duration. The construction supplies one conditional scalar effective
-world on the response carrier; its selection and physical interpretation
-remain separate obligations.
+outside that cone, so instantaneous small tails of the finite graph are no
+detectable superluminal signals. The canonical variables
+$Q_i=\sqrt{v_i}q_i$, $P_i=v_i\dot q_i/\sqrt{v_i}$ give an oscillator
+Hamiltonian whose supplied canonical quantization reproduces the field
+readouts; this finite construction is no interacting quantum continuum.
+Coarsening, the volume prescription, inertia, action coefficients and the
+accessible observer variables are added assumptions, and algebraic source
+words do not implement the kernel couplings as accepted primitive repairs.
+The construction supplies one conditional scalar effective world on the
+response carrier.
 
 \begin{proposition}[Controlled boost comparison for scalar detectors]
 \label{prop:source-metric-boost-detectors}
@@ -226,13 +207,8 @@ $\mathcal D(f^\Lambda;u^\Lambda)=\mathcal D(f;u)$.
 The two approximation bounds and the triangle inequality prove the claim.
 \end{proof}
 
-The transformed preparations are supplied through the continuum reference
-on the transformed Cauchy surface; this comparison does not construct a
-boost map from one finite history or its initial data. The same estimate
-applies to smooth local preparation differences by linearity. Spacetime
-smearing is essential to the displayed comparison: a fixed-time detector
-instead transforms to a tilted hypersurface with its transformed measure.
-The result controls detector values for one common declared action, not
-exact finite-graph support, native source selection, or boosts of arbitrary
-finite records. Time integration and preparation errors, if present in an
-execution, require their own bounds.
+The transformed preparations are supplied through the continuum reference on
+the transformed Cauchy surface, so the comparison constructs no boost map
+from one finite history. Spacetime smearing is essential to it: a fixed-time
+detector transforms to a tilted hypersurface with its transformed measure.
+The result controls detector values for one common declared action.

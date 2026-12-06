@@ -185,11 +185,12 @@ simulations match this prediction. Eight dispatch orders on the
 320-observer sphere return one journal with 7,540 productive updates and 320
 seals. On the complete level-13 sphere of 1,342,177,280 observers, observer 0
 holds 1,338,637,098 origins, its own included, and seals at version 49,152,
-the value registered before the run. In a simulation of a region of the
-level-202 sphere containing 13.5 million observers, the central journal is
-certified through version 3,000 with 13,113,716 origins, and each of the
-9,710,871 origins of a shorter certified run through version 2,582 recurs
-with the same value, version and supplier slot \citep{ophSimulationData}. The
+one more than the 49,151 handoffs of its longest supplying route. In the
+slice of the level-202 sphere of radius 7,904 around observer 0, with
+93,721,681 reporting observers, observer 0's journal holds 91,149,110 origins
+through version 7,904, 23,099 of them arriving at that version, and
+independent breadth-first replays reproduce every first receipt
+\citep{ophSimulationData}. The
 local diamond carries this uniqueness. Comparing against whatever version a
 neighbour holds at the request keeps the final catalogues but makes the
 journals schedule-dependent, with 4 or 317 readings in observer 0's first
@@ -2617,7 +2618,7 @@ observation alone, so two observers of one component who compare sealed
 journals find the same home readings, whatever order the comparisons ran in.
 The complete journals of every observer on the spheres of levels 1 to 4,
 observer 0's sealed journal on the level-13 sphere and the certified central
-prefix of the level-202 region all have this form. A version counts enrolled
+prefix of the level-202 slice all have this form. A version counts enrolled
 gateways between an origin and its reader. Elapsed time is a separate reading
 of a cell clock, which the normal-form calculus does not supply.
 

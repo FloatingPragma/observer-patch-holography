@@ -12,12 +12,12 @@ and tracer assumptions, the 99 percent interval for the vacuum rate is
 \(34.508\)--\(94.555\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\). Levels 201, 202
 and 203 give \(110.535,\ 55.26745,\ 27.63372\) in those units.
 The rate halves on each step, so 202 is the unique admitted integer on
-that branch.%
+that branch; these data selected the level and are no test of it.%
 \footnote{\href{https://arxiv.org/abs/1807.06209}{Planck 2018 parameters};
 \href{https://arxiv.org/abs/2503.14738}{DESI DR2 radial and transverse distances};
 \href{https://arxiv.org/abs/2511.02730}{DESI galaxy chronometers}.
-The executable calculation \texttt{python -m model cosmology} reproduces the
-interval and the level values.}
+The \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model}{executable
+model} reproduces the interval and the level values.}
 
 \paragraph{Horizon and clock predictions.}
 Each cell carries the calibrated area \(P_\star\ell_P^2\). Its factor is
@@ -47,7 +47,8 @@ and \(H_\Lambda\) and \(2.2\times10^{-5}\) for \(A_{202}\) and
 \(\Lambda_{202}\); these exclude the horizon identification and any error in
 \(P_\star\). The published flat DESI BAO+CMB fit lies
 \(4.28\) posterior standard deviations above the predicted vacuum amplitude
-under the standard redshift and clock interpretation.
+under the standard redshift and clock interpretation. A fixed screen gives
+the equation of state \(w=-1\) exactly.
 
 \begin{table}[htbp]
 \centering\small
@@ -96,5 +97,6 @@ on this radiation-free branch. This \(H_0\) lies 1.2 standard deviations
 below the Planck 2018 value \(67.4\pm0.5\) and 6.0 below the Cepheid and
 supernova distance ladder value \(73.04\pm1.04\). The age uses matter and
 clock identifications as well as the screen. The displayed digits are
-rounded evaluations with the stated inputs. The executable calculation is
-\texttt{python -m model cosmology}.
+rounded evaluations with the stated inputs, and the
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model}{executable
+model} evaluates every entry.

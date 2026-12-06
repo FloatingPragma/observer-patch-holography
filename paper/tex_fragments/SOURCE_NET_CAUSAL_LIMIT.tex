@@ -50,13 +50,10 @@ chain reaches every layer, proving the height statement.
 \end{proof}
 
 The path construction and outer displacement bound hold in arbitrary real
-normed spaces; \path{Lean/Geometry/SourceNetCausalCone.lean} formalizes them.
-The partial order, its equality with the reflexive transitive closure of the
-reads, the graph-distance characterization, and the width and height
-statements are formalized in \path{Lean/Geometry/SourceNetLayeredOrder.lean}.
-The volume estimates below concern the three-dimensional Euclidean repair
-carrier. The vertical weighted bound and its family limit are formalized
-below; the separate general moving-tip finite estimate is analytic.
+normed spaces (Lean module \nolinkurl{Geometry.SourceNetCausalCone}); the
+partial order, its equality with the reflexive transitive closure of the
+reads, the graph-distance characterization and the width and height
+statements are in \nolinkurl{Geometry.SourceNetLayeredOrder}.
 
 For model time $\tau=k\Delta$, the two radii in
 \eqref{eq:source-net-cone-sandwich} are
@@ -141,19 +138,13 @@ this reference sum. Summing the spatial errors over $K+1$ layers proves
 \eqref{eq:source-net-volume-error}.
 \end{proof}
 
-The complete finite estimate, with almost-everywhere cell coverage,
-disjointness and assignment, is formalized by
-\path{SourceNetVolumeError.weighted_alexandrov_error} in
-\path{Lean/Geometry/SourceNetVolumeError.lean}.
-The zero-hop endpoint cases and all $K+1$ layers are included.
-The general limit for varying, possibly unequal cell masses is proved by
-\path{SourceNetVolumeError.weighted_alexandrov_tendsto}: it assumes
-$a_n,H_n,h_n/a_n\to0$, $K_n(a_n/c)\to T$ and the eventual interior buffer,
-and derives convergence of the actual weighted generated intervals.
-\path{Lean/Geometry/GoldenSourceVolumeLimit.lean} instantiates the bound
-with the actual golden sites and equal cell masses, proves its exact raw
-count interpretation, and derives the aligned weighted-volume limit as
-$K_n\Delta_n\to T$, under the stated interior buffer.
+The complete finite estimate is
+\nolinkurl{SourceNetVolumeError.weighted_alexandrov_error}, and the limit for
+varying, possibly unequal cell masses under $a_n,H_n,h_n/a_n\to0$,
+$K_n(a_n/c)\to T$ and an eventual interior buffer is
+\nolinkurl{weighted_alexandrov_tendsto}; the module
+\nolinkurl{Geometry.GoldenSourceVolumeLimit} instantiates both on the golden
+sites with equal cell masses.
 
 \begin{proposition}[Interior diamonds with moving tips]
 \label{cor:source-net-general-diamond}
@@ -294,29 +285,15 @@ for vertical tips it also follows directly from
 its elementary ball-section integral.
 \end{proof}
 
-The spatial arithmetic, partition and quadrature statements are formalized
-in \path{Lean/Geometry/GoldenSourceAssignment.lean}; normalized event-count
-convergence on fixed measurable continuity sets for the declared time grid,
-with final-layer discrepancy at most $L^3\Delta_q$, in
-\path{Lean/Geometry/GoldenSourceCountLimit.lean}. Causal-frontier and
-pairwise null-separation nullity are proved by Fubini in
-\path{Lean/Geometry/SourceCausalBoundary.lean}, and eventual order agreement
-is derived from actual covering paths in
-\path{Lean/Geometry/SourceNetOrderLimit.lean}. Count convergence for moving
-generated intervals is proved in
-\path{Lean/Geometry/GoldenSourceCausalLimit.lean}; its reference volume is
-restricted to the supplied time and spatial window, and an uncut diamond
-requires the containment hypothesis. Strict generated-pair convergence to
-the geometric product measure with the $N_q(N_q-1)$ normalization is proved
-in \path{Lean/Geometry/GoldenSourcePairLimit.lean}, the explicit vertical
-volume error and the aligned weighted count-volume limit in
-\path{Lean/Geometry/GoldenSourceVolumeLimit.lean}, and the uncut interval
-volume together with the ordering-fraction limit of
-Proposition~\ref{cor:source-record-ordering-fraction}, with the window
-containment hypothesis explicit, in
-\path{Lean/Geometry/FlatDiamondNormalization.lean}. The moving-tip finite
-error estimate \eqref{eq:source-net-general-volume-error} is an analytic
-estimate.
+The spatial arithmetic, partition and quadrature, the count convergence on
+continuity sets, the null causal frontiers, the eventual order agreement, the
+count convergence on moving generated intervals and the strict-pair limit are
+formalized in the Lean modules \nolinkurl{Geometry.GoldenSourceAssignment},
+\nolinkurl{GoldenSourceCountLimit}, \nolinkurl{SourceCausalBoundary},
+\nolinkurl{SourceNetOrderLimit}, \nolinkurl{GoldenSourceCausalLimit} and
+\nolinkurl{GoldenSourcePairLimit}; the reference volume is restricted to the
+supplied window, and the moving-tip estimate
+\eqref{eq:source-net-general-volume-error} is analytic.
 
 \begin{proposition}[The four-dimensional ordering fraction]
 \label{cor:source-record-ordering-fraction}
@@ -351,60 +328,28 @@ the ratio. This is an interval statistic; the same value is not asserted
 for a whole spatial box times a time window.
 \end{proof}
 
-The strict-pair count converges to the geometric double-indicator measure,
-with the $N_q(N_q-1)$ normalization retained. The product endpoint
-clipping is bounded by $L^6\Delta_q(2T+\Delta_q)$ in
-\path{Lean/Geometry/SourceCountTransport.lean}, and the pair limit is proved
-in \path{Lean/Geometry/GoldenSourcePairLimit.lean}.
-
-The spherical-section, Lorentz-volume and pair-integral modules derive the
-geometric measure by Fubini and radial integration. Their explicit Lorentz
-boost has determinant one and preserves the causal relation.
-The normalization theorem in
-\path{Lean/Geometry/FlatDiamondNormalization.lean} gives the $1/10$ limit
-for supplied $c>0$ and timelike limiting tips whose diamond lies in
-$[0,T]\times[0,L)^3$. Measure equality retains the null final-time boundary.
-These theorems select no population, read law, physical clock or physical
-measure, and they do not count additional instrument or routing operations.
-
-A sharper finite covering constant is available without changing this
-construction. Sort the one-dimensional orbit as
-$0=\eta_0<\cdots<\eta_{q-1}<1$ and put
-\[
- r_q=\max\left\{\frac12\max_{i<q-1}(\eta_{i+1}-\eta_i),
-                     1-\eta_{q-1}\right\},\qquad
- h_q=\sqrt3 Lr_q.
-\]
-The product population has exactly this covering radius in the closed
-cube. The path condition $2h_q<a_q$ is the exact quadratic-field inequality
-$12qr_q^2<1$. This sharper $h_q$ concerns paths; the assignment estimate
-$H_q$ in the count proof is separate.
-
-The source-word section has coefficients growing at most linearly in $q$;
-the finite implementation records their actual primitive lengths.
-Counting one distinguished event per site and layer is part of the stated
-law. Intermediate seam-word operations, read instructions and bookkeeping
-records are not silently included in the same density. The spatial
-populations are nested along increasing Fibonacci cutoffs. Their changing
-layer duration and edge radius do not make the spacetime histories induced
-prefixes; regulator convergence uses the common metric carrier and controlled
-cell assignments.
+The pair limit retains the $N_q(N_q-1)$ normalization and the product
+endpoint clipping $L^6\Delta_q(2T+\Delta_q)$
+(\nolinkurl{Geometry.SourceCountTransport}), and
+\nolinkurl{Geometry.FlatDiamondNormalization} gives the $1/10$ limit for
+timelike limiting tips whose diamond lies in $[0,T]\times[0,L)^3$. These
+theorems select no population, read law, physical clock or physical measure,
+and they count no additional instrument or routing operations. Counting one
+distinguished event per site and layer is part of the stated law. The
+sharper covering radius $h_q=\sqrt3Lr_q$, with $r_q$ the largest half gap of
+the sorted one-dimensional orbit or its end gap, makes the path condition
+$2h_q<a_q$ the exact inequality $12qr_q^2<1$; the assignment estimate $H_q$ of
+the count proof is separate.
 
 \paragraph{Source populations and physical interpretation.}
-The finite-word source construction supplies arbitrarily fine metric nets
-in bounded convex windows with nonempty interior in the rank-three
-completion. A maximal separated
+The finite-word source construction supplies arbitrarily fine metric nets in
+bounded convex windows of the rank-three completion, and a maximal separated
 subset retains a controlled fill distance and three-dimensional packing
-bounds. These statements supply the spatial hypotheses of
-Proposition~\ref{prop:source-net-causal-path} under a specified resolution
-and population rule. Three-dimensional packing bounds alone do not supply
-equal-volume sampling. The count conclusion requires a partition satisfying
-\eqref{eq:source-net-cell-assignment} and, for unweighted counts, equal
-cell masses or a separate counting approximation.
-
-The construction gives a causal approximation on source-metric points
-without inserting a Cartesian spatial table. The complete neighbour read
-law, repeated population, cell measure, and model duration are supplied,
-and an implementation by accepted observer repairs must realize these inputs
-with its actual records and operation costs. Agreement with a field action
-and a physical clock is an additional common-model condition.
+bounds; these supply the spatial hypotheses of
+Proposition~\ref{prop:source-net-causal-path}. The count conclusion also
+requires a partition satisfying \eqref{eq:source-net-cell-assignment} and, for
+unweighted counts, equal cell masses. The construction gives a causal
+approximation on source-metric points without a Cartesian spatial table. The
+complete neighbour read law, repeated population, cell measure and model
+duration are supplied, and an implementation by accepted observer repairs
+must realize them with its actual records and operation costs.

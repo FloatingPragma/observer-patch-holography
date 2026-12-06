@@ -1,7 +1,9 @@
 % Shared schematic of the simulated level-202 region, not to scale. Used by the flagship and by
-% paper/executable_observer_construction.tex, which define their own captions. A paper that defines
-% \OPHSliceCensus before the input also gets the dashed ball of 2,582 hops (the material census,
-% 10,003,960 reporting observers) inside the certified core of 3,000 hops.
+% paper/executable_observer_construction.tex, which define their own captions. Without options the
+% solid core is the cut of 3,000 gateway hops (13,504,501 reporting observers) inside its buffer of
+% 96 rings. A paper that defines \OPHSliceNested before the input gets the three nested cuts of one
+% preparation instead: the solid core is the cut of 7,904 hops (93,721,681 reporting observers), and
+% the dashed and dotted hexagons are the cuts of 3,000 and 2,582 hops, drawn larger than to scale.
 \begin{tikzpicture}[x=1cm,y=1cm]
 \node[font=\small\bfseries] at (1.65,4.17) {Full level-202 screen};
 \node[font=\small\bfseries] at (7.70,4.17) {Simulated region};
@@ -40,18 +42,23 @@
   \end{scope}
   \draw[ophdeclared!85!black,line width=0.65pt] \sliceOuter;
   \draw[ophnative,line width=0.9pt] \sliceCore;
-  \ifdefined\OPHSliceCensus
+  \ifdefined\OPHSliceNested
     \draw[ophnative!80!black,line width=0.6pt,dash pattern=on 2.2pt off 1.6pt]
-      (0:1.618)--(60:1.618)--(120:1.618)--(180:1.618)--(240:1.618)--(300:1.618)--cycle;
-    \draw[ophgrey,line width=0.45pt] (-0.35,-1.401)--(-0.35,-2.48);
-    \node[anchor=north,align=center,font=\scriptsize,text=black!85] at (-0.35,-2.48)
-      {Material census (dashed)\\2,582 gateway hops};
+      (0:0.98)--(60:0.98)--(120:0.98)--(180:0.98)--(240:0.98)--(300:0.98)--cycle;
+    \draw[ophnative!80!black,line width=0.7pt,dash pattern=on 0.7pt off 1.3pt]
+      (0:0.64)--(60:0.64)--(120:0.64)--(180:0.64)--(240:0.64)--(300:0.64)--cycle;
+    \node[anchor=north,align=center,font=\scriptsize,text=black!85] at (0,-2.16)
+      {Dashed: 3,000 gateway hops\quad Dotted: 2,582 gateway hops};
   \fi
   \draw[oph arrow=ophnative,line width=1pt] (-1.44,0.90)--(-1.11,0.78)--(-0.99,0.49)--(-0.64,0.40)--(-0.48,0.17)--(-0.12,0.05);
   \fill[ophnative] (0,0) circle (0.085);
-  \node[oph label, text=ophnative!80!black, fill=ophnative!11, inner sep=1.2pt, anchor=north west] at (0.03,-0.04) {observer $O$};
+  \node[oph label, text=ophnative!80!black, fill=ophnative!11, inner sep=1.2pt, anchor=north west] at (0.03,-0.04) {observer 0};
   \draw[ophnative,line width=0.6pt] (1.47,0.71)--(2.30,1.17)--(2.72,1.17);
-  \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,1.17) {Certified core\\3,000 gateway hops};
+  \ifdefined\OPHSliceNested
+    \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,1.17) {Largest cut\\7,904 gateway hops};
+  \else
+    \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,1.17) {Certified core\\3,000 gateway hops};
+  \fi
   \draw[ophdeclared!85!black,line width=0.6pt] (1.93,-0.62)--(2.32,-0.94)--(2.72,-0.94);
   \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,-0.94) {Simulated buffer\\96 additional rings};
 \end{scope}
