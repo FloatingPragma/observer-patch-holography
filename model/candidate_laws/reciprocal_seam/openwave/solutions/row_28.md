@@ -12,6 +12,12 @@ cited record keeps its own input digest. Row record: [row 28](../row_28/README.m
 for our universe and is not derived here. The row asks for a value (links 1 to 5), its gaps (the open links and the
 premises) and a test that can fail (the experiment).
 
+**Current closeout: Open.** The latest papers and Collider replays leave the round vacuum branch and the same-observer
+screen-to-horizon attachment unestablished. On a fixed Level 202 three-face aperture, a new exact continuation test
+certifies separation of five specified launch words at each of two local seam observers in every six-update window.
+It does not attach that reader or its native update steps to calibrated optical reception.
+[Closeout](../row_28/CLOSEOUT_20261206.md) · [Proof and held native windows](../row_28/field_continuation/README.md)
+
 ## The observation
 
 Astronomers read three kinds of record. Photometers and spectrographs give the peak brightness of Type Ia supernovae
@@ -47,8 +53,9 @@ further observer. It reads directions, spectra and source pairs on its accessibl
    [`ObservedSphere.level202_amplitudes_from_horizon_area`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L32)
    ([Level 202 fragment, L26-29](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L26); [vacuum
    paper, L89-106](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L89); register PR-207,
-   with the capacity form PR-105). It consumes a shell area and a clock lapse on one shell, or two waist areas on one
-   clock.
+   with the capacity form PR-105). The antecedent is equality of proper areas on that same horizon. On the round
+   vacuum branch, a separately qualified shell area and clock lapse on one shell, or two waist areas on one clock,
+   can test that equality.
    [`ObservedSphere.fixed_screen_allows_larger_horizon`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L118)
    proves that a screen of fixed area is an interior shell of any larger static horizon with a suitable lapse, so the
    identification needs its own record.

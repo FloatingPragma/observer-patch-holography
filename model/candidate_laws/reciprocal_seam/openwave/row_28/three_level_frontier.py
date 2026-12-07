@@ -32,7 +32,7 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def whole_sphere_frontiers(archive, level):
+def whole_sphere_frontiers(archive, level, *, multiples=(1, 2, 3)):
     run = f"level{level}"
     prefix = archive / run
     raw = (prefix / "manifest.json").read_bytes()
@@ -45,7 +45,9 @@ def whole_sphere_frontiers(archive, level):
     receipt = (prefix / Path(manifest["receipt"]).name).read_bytes()
     require(digest(receipt) == manifest["files"][manifest["receipt"]]["sha256"], "Bad observer receipt")
     require(int(json.loads(receipt)["observer_native_address"]) == HOME, "Wrong receiving observer")
-    times = [CLOCK_STRETCH[level] * i for i in (1, 2, 3)]
+    require(multiples and all(type(i) is int and i > 0 for i in multiples)
+            and tuple(sorted(set(multiples))) == tuple(multiples), "Invalid echo windows")
+    times = [CLOCK_STRETCH[level] * i for i in multiples]
     with ExitStack() as stack:
         widths = {"neighbors.u32": 12, "reverse.u8": 3, "rows.u8": 48, "ports.u8": 3}
         arrays = {}

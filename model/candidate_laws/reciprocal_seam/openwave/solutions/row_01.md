@@ -5,7 +5,7 @@ requirement ([OW-01](../../../../evaluation/openwave_criteria.json)): "Exhibit a
 and exclude division of one unit between two half-charged excitations." [All rows](README.md)
 
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
-[row 01](../row_01/README.md).
+[row 01](../row_01/README.md). **Structural closeout: Partial.** [Exact census, alternative charge assignments, and finite implications](../row_01/topology_closeout/README.md).
 
 ## The observation
 
@@ -64,9 +64,10 @@ The same observation in an OPH universe:
    The choice decides the reading: a shift of ½ e per unit of load (t = 3/2 in thirds) gives the forbidden pair (½, −½)
    or (−½, ½) ([the exact test of this premise](../premises/choice_ledgers/README.md)). The comparator's calibration,
    with the upper weak level set to 0, and the gauge paper's one-Higgs branch supply t = 0 as inputs. What would have
-   to be proved: the law's electric seam couples to a generator of the integrated group on the code. The record that
-   decides it is a same-source response of the code to a seam-link phase
-   ([specification line 37](../../SPEC.md); [flagship line 2889](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2889)).
+   to be proved: the law's electric seam couples to a generator of the integrated group on the code. A physical
+   seam-link phase read against an independent reference across unequal loads could test both that coupling and
+   the offset. An equal-load loop cannot test the latter. [Specification](../../SPEC.md) ·
+   [Finite offset implications](../row_01/topology_closeout/ChargeAttachment.lean)
 7. **proved.** The seam gain. The Lean module of [the exact test of this premise](../premises/choice_ledgers/README.md)
    proves `gauss_write`, `endpoints_preserved_iff`, `all_owners_preserved_iff`, `gauss_cut` and `cuts_agree_iff` on
    every finite owner graph: for a write that moves charge q across one seam and shifts it by g·q, only g = 1 keeps
@@ -119,23 +120,22 @@ The same observation in an OPH universe:
 
 ## The experiment
 
-**Step 1, exact census on one cell (whether the law supplies the record of link 6).** Preparation: the registered cell
-with the electric seam rule; each of the five codes and the vacancy at port 0 with a held reference; seam values set
-by booked transfers elsewhere in the cell. Reading: for every registered operation (strict write, quiet service,
-booked exchange and inverse, port pulse, face step), whether any code amplitude depends on a seam value. The face step
-takes no material argument ([the exact test of the free-body premise](../premises/free_body/README.md)). Control that
-can fail: a planted coupling exp(iθQ) on one seam must be flagged. Size: exact, seconds.
+**Completed exact census and circuit comparison.** Collider and Python agree on all 459 exact branch records across
+the 147 ordered input-and-operation columns for repair, full exchange and withholding at three sharp incident words.
+None changes its matter amplitude or collar when the incoming word changes. The registered sharp face step acts on
+electric and magnetic words with no material argument. An inverse circuit of native exchanges returns all material
+and electric words with amplitude \(+1\); a planted sign in the separate recombiner makes it dark. Without the inverse,
+a commissioned coherent circulation reference and controlled read do give phase kickback from the native translations.
+That experiment reads the prescribed differences, and `equal_load_transfer_blind` and `strict_branch_spacing_blind`
+prove precisely why the two available relative comparisons do not fix the offset. The sharp kernel does not prepare
+an independent compact field phase. [Results and controls](../row_01/topology_closeout/README.md)
 
-**Step 2, Aharonov–Bohm loop on one cell (premise: Q = T3 + Y of `thm:charge-quantization`, with its zero).** One
-load-one stock with a held reference at port 0 makes a closed route of three booked exchanges around one face whose
-circulation is set to θ. The link-phase response comes from the law if Step 1 finds one; otherwise it is a declared
-extension, a construction of its own, and the run calibrates the detector without discharging the premise. The home
-owner reads the reunion fringe against the held reference at two settings; a rim observer reads the circulation.
-Prediction for Q = T3 + Y: fringe slopes ⅓, ⅓, ⅓, 0, −1 in θ for the five codes, 0 for the vacancy (the zero by
-load). Controls that can fail: t = 3/2 adds ½ to every code; Q = Y gives −½ on both weak levels; a route around no
-face gives zero; a which-route record erases the fringe. One cell, exact; the
-[Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) records the fringes. Rows 05, 20 and
-31 need the same record, a field value that changes a matter record, so one instrument serves four rows.
+**Smallest remaining deciding comparison.** An independently referenced absolute current across unequal loads would
+fix \(t\) in the stated family. For example, compare a booked upper single’s transfer into a vacancy against a parked
+reference, with the field reader calibrated independently of the stock table. It would read zero in the registered
+assignment and a half unit in the offset control. Separately establish the compact seam character and its coupling to
+the same records, or an equivalent genuine topological selector. An interferometer that already takes the absolute
+charge table as its programmed phase is not that comparison. [Formal scope](../row_01/topology_closeout/ChargeAttachment.lean)
 
 ## The challenge
 

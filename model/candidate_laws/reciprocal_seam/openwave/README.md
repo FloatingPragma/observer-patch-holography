@@ -6,6 +6,12 @@ This directory holds OpenWave research and readiness reviews for Reciprocal Seam
 
 The [row programme](ROW_PROGRAM.md) maps each of the 31 criteria to the measured premise and a deciding comparison on Reciprocal Seam, the candidate for the repin effort.
 
+## Three-row closeout · 6 December 2026
+
+[OW-04 stability](row_04/QUIET_SELECTOR.md) is demonstrated locally for the charged single on the native primary-service window. The independently specified strict-descent selector fixes the decisive choice on the addressed sharp readings. A blind comparison of columns in a separate existing Level 202 camera matches all 414 complete birth histories, including 250 with a later contact. It is an archive consistency check, not an independent acquisition. [OW-01 charge](row_01/topology_closeout/README.md) remains partial. The whole-unit release holds, but Gauss and the same contour topology alone permit a half-split alternative. [OW-28 Λ](row_28/CLOSEOUT_20261206.md) remains open. The new two-receiver field continuation test decides a native readout, not the proper horizon area of observer 0.
+
+The [earlier 31-row audit](AUDIT_20261206.md) records the prior grades. The [current local scorecard](../SCORECARD.md) records the new scoped result. No upstream award, filing or pin changed. The local stability result does not meet the owner's two-row repin threshold on its own.
+
 The [law design study](law_design/README.md) gives the local form of a charge-preserving repair, proves the restrictions on producing colour, and compares three ways a receiving observer could see a transported colour. Its [31 acceptance tests](law_design/ROW_TESTS.md) trace the shared design choices to the measurements each row requires.
 
 ## Parallel experiments on mass and gravity
