@@ -10,7 +10,7 @@ Observer 0 is 1597151118 and the beacon is 1597151106. Two releases of the same 
 
 A full native material exchange opens the outgoing electric mark. The beacon reads its signed seam changes against a matched parked reference and exchanges its local stock when it first detects the incoming mark. Observer 0 detects the reply against the independently calibrated outgoing tail. On the repeated train, each reader subtracts the tails of its own previous marks and bookings. Only the sender receives its launch schedule. Gauss readings are balanced in the preparations.
 
-| Recorded comparison | Shared-face mouths | Opposite end mouths |
+| Recorded quantity | Shared-face mouths | Opposite end mouths |
 |---|---:|---:|
 | Private peer of observer 0 | 1597151113 | 1597151119 |
 | Private peer of the beacon | 1597150785 | 1597151107 |
