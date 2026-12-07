@@ -1,5 +1,9 @@
 # Row 26 · Newton limit
 
+**Stationary source preparation.** Exchange parity on a held pair resolves stationary material differences of 0 and −1, with mean −½. A fully compensating work store can bring the enclosed energy change to zero. Applying this result to the original three tour arms requires a common, independently weighed enclosure and an ordinary gravitational normalization. [Branch readings and support test](../row_26/mass_gravity/stress/PARK.md) · [Clock, source and release results](../row_26/mass_gravity/README.md)
+
+Two observed zero means and one ordinary calibration determine all three relative gravitational weights on these preparations. Two static controls give the same squared clock ratios and fall-speed forecasts but different balanced weights. The two bearings of an oblique ray discriminate between them. [Observed quantities and theorem](../row_26/mass_gravity/TWO_NULLS.md)
+
 [Matched source, clock and release experiments](../row_26/mass_gravity/README.md) now give a zero-work control with opposite sector shifts of 8/17, a four-reading clock test without a fitted mass scale, and a crossing speed forecast from two clocks. The forecast succeeds on the spherical-dust control. The two registered native clock preparations do not share a common rate response to the source.
 
 **Static theorem.** Scalar radial composition and degree-minus-one scaling determine the inverse-radius potential. Positive stiffness and the same mass coupling for source and probe give inward inverse-square release. Clock readings at two separate radii verify the non-dyadic prediction on spherical dust. The directly tested Level 202 hop annuli violate the required scaling. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)

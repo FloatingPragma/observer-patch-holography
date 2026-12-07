@@ -1,5 +1,7 @@
 # OW-27 draft · Compare light and clocks on one measured geometry
 
+A spherical control with a different station placement reproduces the four period ratios and radial fall-speed forecasts. The oblique ray distinguishes the placements before comparing the two inferred zero-work mass means. [Two nulls and an angular comparison](../../row_26/mass_gravity/TWO_NULLS.md)
+
 ## 7 December 2026 · Can the same clock comparison predict a separate signal?
 
 Two stationary observers on one static geometry compare the intervals between identified pulses. On the separate spherical-dust construction, their squared interval ratios obey the four-preparation prediction. Three source readings predict a fourth, and reversing one source increment misses that prediction. The result uses the fixture's supplied exterior and the receiver pairs' fixed, distinct areal radii. At the native Level 202 reservoirs, a material hand can distinguish a local source change, yet two transitions give incompatible rate rescalings. The three enrolled tours share a final source, so each weighing must retain its own initial blank. [Clock comparison, interval bounds and finite theorem](../../row_26/mass_gravity/clock/README.md)

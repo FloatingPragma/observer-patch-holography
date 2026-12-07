@@ -1,0 +1,1089 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "preparation_sha256": "188dde7d18a526841930233a12b2dbe365e958ec61564c894677d8b9fa7bfb4d",
+  "original_arms_sha256": "031876f0fbf03c0c35f907522b3222fe52149ee6c5e878c064d12ccfae06c439",
+  "panels": {
+    "level2": {
+      "all_live_upper_single_control": {
+        "radii": [
+          1,
+          2,
+          3
+        ],
+        "dimensions_by_center": {
+          "304": [
+            0,
+            0,
+            0
+          ],
+          "82": [
+            0,
+            0,
+            0
+          ],
+          "94": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "guard": 304,
+      "reservoir": 94,
+      "gates": [
+        [
+          82,
+          94
+        ],
+        [
+          89,
+          94
+        ],
+        [
+          94,
+          95
+        ],
+        [
+          88,
+          304
+        ],
+        [
+          232,
+          304
+        ],
+        [
+          304,
+          307
+        ]
+      ],
+      "controls": {
+        "dimer": [
+          82,
+          94
+        ],
+        "parked_bonds": [
+          [
+            82,
+            83
+          ],
+          [
+            82,
+            313
+          ],
+          [
+            88,
+            91
+          ],
+          [
+            88,
+            304
+          ],
+          [
+            89,
+            91
+          ],
+          [
+            89,
+            94
+          ],
+          [
+            90,
+            91
+          ],
+          [
+            94,
+            95
+          ],
+          [
+            164,
+            232
+          ],
+          [
+            165,
+            167
+          ],
+          [
+            166,
+            167
+          ],
+          [
+            166,
+            233
+          ],
+          [
+            172,
+            175
+          ],
+          [
+            173,
+            175
+          ],
+          [
+            232,
+            235
+          ],
+          [
+            232,
+            304
+          ],
+          [
+            234,
+            235
+          ],
+          [
+            234,
+            305
+          ],
+          [
+            246,
+            247
+          ],
+          [
+            246,
+            252
+          ],
+          [
+            304,
+            307
+          ],
+          [
+            305,
+            307
+          ],
+          [
+            305,
+            316
+          ],
+          [
+            306,
+            307
+          ]
+        ],
+        "exchange_change_by_gate": [
+          "-1/2",
+          "-1/2",
+          "-1/2",
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        "minimum_sum_escape_coefficients_at_fixed_work": {
+          "-3/2": "3/4",
+          "-5/4": "1",
+          "-1": "1/2",
+          "-3/4": "3/4",
+          "-1/2": "1/4",
+          "-1/4": "1/2",
+          "0": "0",
+          "1/4": "1/4",
+          "1/2": "1/4",
+          "3/4": "1/2",
+          "1": "3/4"
+        },
+        "binary_gate_counts": [
+          {
+            "work": "-3/2",
+            "sum_escape": "3/4",
+            "configurations": 1
+          },
+          {
+            "work": "-5/4",
+            "sum_escape": "1",
+            "configurations": 2
+          },
+          {
+            "work": "-1",
+            "sum_escape": "1/2",
+            "configurations": 3
+          },
+          {
+            "work": "-1",
+            "sum_escape": "1",
+            "configurations": 1
+          },
+          {
+            "work": "-1",
+            "sum_escape": "5/4",
+            "configurations": 1
+          },
+          {
+            "work": "-3/4",
+            "sum_escape": "3/4",
+            "configurations": 6
+          },
+          {
+            "work": "-3/4",
+            "sum_escape": "5/4",
+            "configurations": 2
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "1/4",
+            "configurations": 3
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "3/4",
+            "configurations": 3
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "1",
+            "configurations": 3
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "3/2",
+            "configurations": 1
+          },
+          {
+            "work": "-1/4",
+            "sum_escape": "1/2",
+            "configurations": 6
+          },
+          {
+            "work": "-1/4",
+            "sum_escape": "1",
+            "configurations": 6
+          },
+          {
+            "work": "0",
+            "sum_escape": "0",
+            "configurations": 1
+          },
+          {
+            "work": "0",
+            "sum_escape": "1/2",
+            "configurations": 3
+          },
+          {
+            "work": "0",
+            "sum_escape": "3/4",
+            "configurations": 3
+          },
+          {
+            "work": "0",
+            "sum_escape": "5/4",
+            "configurations": 3
+          },
+          {
+            "work": "1/4",
+            "sum_escape": "1/4",
+            "configurations": 2
+          },
+          {
+            "work": "1/4",
+            "sum_escape": "3/4",
+            "configurations": 6
+          },
+          {
+            "work": "1/2",
+            "sum_escape": "1/4",
+            "configurations": 1
+          },
+          {
+            "work": "1/2",
+            "sum_escape": "1/2",
+            "configurations": 1
+          },
+          {
+            "work": "1/2",
+            "sum_escape": "1",
+            "configurations": 3
+          },
+          {
+            "work": "3/4",
+            "sum_escape": "1/2",
+            "configurations": 2
+          },
+          {
+            "work": "1",
+            "sum_escape": "3/4",
+            "configurations": 1
+          }
+        ]
+      },
+      "signs": {
+        "00": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "72": "1/8",
+                "73": "1/8",
+                "153/2": "1/8",
+                "155/2": "1/8",
+                "171/2": "1/8",
+                "173/2": "1/8",
+                "90": "1/8",
+                "91": "1/8"
+              },
+              {
+                "72": "1/4",
+                "153/2": "1/4",
+                "171/2": "1/4",
+                "90": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "365/4",
+            "363/4"
+          ],
+          "all_live_variances": [
+            "823/16",
+            "855/16"
+          ],
+          "all_live_variance_change": "2"
+        },
+        "01": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "129/2": "1/8",
+                "131/2": "1/8",
+                "69": "1/4",
+                "70": "1/4",
+                "147/2": "1/8",
+                "149/2": "1/8"
+              },
+              {
+                "129/2": "1/4",
+                "69": "1/2",
+                "147/2": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "317/4",
+            "315/4"
+          ],
+          "all_live_variances": [
+            "211/16",
+            "243/16"
+          ],
+          "all_live_variance_change": "2"
+        },
+        "10": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "72": "1/8",
+                "73": "1/8",
+                "153/2": "1/8",
+                "155/2": "1/8",
+                "171/2": "1/8",
+                "173/2": "1/8",
+                "90": "1/8",
+                "91": "1/8"
+              },
+              {
+                "72": "1/4",
+                "153/2": "1/4",
+                "171/2": "1/4",
+                "90": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "365/4",
+            "363/4"
+          ],
+          "all_live_variances": [
+            "823/16",
+            "855/16"
+          ],
+          "all_live_variance_change": "2"
+        },
+        "11": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "129/2": "1/8",
+                "131/2": "1/8",
+                "69": "1/4",
+                "70": "1/4",
+                "147/2": "1/8",
+                "149/2": "1/8"
+              },
+              {
+                "129/2": "1/4",
+                "69": "1/2",
+                "147/2": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "317/4",
+            "315/4"
+          ],
+          "all_live_variances": [
+            "211/16",
+            "243/16"
+          ],
+          "all_live_variance_change": "2"
+        }
+      }
+    },
+    "level202-r3000": {
+      "all_live_upper_single_control": {
+        "radii": [
+          1,
+          2,
+          3
+        ],
+        "dimensions_by_center": {
+          "1597173357": [
+            0,
+            0,
+            0
+          ],
+          "1597173372": [
+            0,
+            0,
+            0
+          ],
+          "1597173375": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "guard": 1597173357,
+      "reservoir": 1597173375,
+      "gates": [
+        [
+          1597173372,
+          1597173375
+        ],
+        [
+          1597173373,
+          1597173375
+        ],
+        [
+          1597173374,
+          1597173375
+        ],
+        [
+          1597173349,
+          1597173357
+        ],
+        [
+          1597173354,
+          1597173357
+        ],
+        [
+          1597173357,
+          1597173359
+        ]
+      ],
+      "controls": {
+        "dimer": [
+          1597173372,
+          1597173375
+        ],
+        "parked_bonds": [
+          [
+            1597170328,
+            1597170331
+          ],
+          [
+            1597170328,
+            1597170352
+          ],
+          [
+            1597170328,
+            1597173348
+          ],
+          [
+            1597170329,
+            1597170331
+          ],
+          [
+            1597170329,
+            1597173350
+          ],
+          [
+            1597173322,
+            1597173369
+          ],
+          [
+            1597173345,
+            1597173356
+          ],
+          [
+            1597173346,
+            1597173358
+          ],
+          [
+            1597173348,
+            1597173351
+          ],
+          [
+            1597173348,
+            1597173368
+          ],
+          [
+            1597173349,
+            1597173351
+          ],
+          [
+            1597173349,
+            1597173357
+          ],
+          [
+            1597173349,
+            1597173370
+          ],
+          [
+            1597173350,
+            1597173351
+          ],
+          [
+            1597173353,
+            1597173358
+          ],
+          [
+            1597173354,
+            1597173355
+          ],
+          [
+            1597173354,
+            1597173357
+          ],
+          [
+            1597173354,
+            1597173365
+          ],
+          [
+            1597173356,
+            1597173359
+          ],
+          [
+            1597173357,
+            1597173359
+          ],
+          [
+            1597173358,
+            1597173359
+          ],
+          [
+            1597173361,
+            1597173372
+          ],
+          [
+            1597173365,
+            1597173373
+          ],
+          [
+            1597173366,
+            1597173372
+          ],
+          [
+            1597173369,
+            1597173371
+          ],
+          [
+            1597173369,
+            1597173374
+          ],
+          [
+            1597173373,
+            1597173375
+          ],
+          [
+            1597173374,
+            1597173375
+          ]
+        ],
+        "exchange_change_by_gate": [
+          "-1/2",
+          "-1/2",
+          "-1/2",
+          "1/4",
+          "1/4",
+          "1/2"
+        ],
+        "minimum_sum_escape_coefficients_at_fixed_work": {
+          "-3/2": "3/4",
+          "-5/4": "1",
+          "-1": "1/2",
+          "-3/4": "3/4",
+          "-1/2": "1/4",
+          "-1/4": "1/2",
+          "0": "0",
+          "1/4": "1/4",
+          "1/2": "1/4",
+          "3/4": "1/2",
+          "1": "3/4"
+        },
+        "binary_gate_counts": [
+          {
+            "work": "-3/2",
+            "sum_escape": "3/4",
+            "configurations": 1
+          },
+          {
+            "work": "-5/4",
+            "sum_escape": "1",
+            "configurations": 2
+          },
+          {
+            "work": "-1",
+            "sum_escape": "1/2",
+            "configurations": 3
+          },
+          {
+            "work": "-1",
+            "sum_escape": "1",
+            "configurations": 1
+          },
+          {
+            "work": "-1",
+            "sum_escape": "5/4",
+            "configurations": 1
+          },
+          {
+            "work": "-3/4",
+            "sum_escape": "3/4",
+            "configurations": 6
+          },
+          {
+            "work": "-3/4",
+            "sum_escape": "5/4",
+            "configurations": 2
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "1/4",
+            "configurations": 3
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "3/4",
+            "configurations": 3
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "1",
+            "configurations": 3
+          },
+          {
+            "work": "-1/2",
+            "sum_escape": "3/2",
+            "configurations": 1
+          },
+          {
+            "work": "-1/4",
+            "sum_escape": "1/2",
+            "configurations": 6
+          },
+          {
+            "work": "-1/4",
+            "sum_escape": "1",
+            "configurations": 6
+          },
+          {
+            "work": "0",
+            "sum_escape": "0",
+            "configurations": 1
+          },
+          {
+            "work": "0",
+            "sum_escape": "1/2",
+            "configurations": 3
+          },
+          {
+            "work": "0",
+            "sum_escape": "3/4",
+            "configurations": 3
+          },
+          {
+            "work": "0",
+            "sum_escape": "5/4",
+            "configurations": 3
+          },
+          {
+            "work": "1/4",
+            "sum_escape": "1/4",
+            "configurations": 2
+          },
+          {
+            "work": "1/4",
+            "sum_escape": "3/4",
+            "configurations": 6
+          },
+          {
+            "work": "1/2",
+            "sum_escape": "1/4",
+            "configurations": 1
+          },
+          {
+            "work": "1/2",
+            "sum_escape": "1/2",
+            "configurations": 1
+          },
+          {
+            "work": "1/2",
+            "sum_escape": "1",
+            "configurations": 3
+          },
+          {
+            "work": "3/4",
+            "sum_escape": "1/2",
+            "configurations": 2
+          },
+          {
+            "work": "1",
+            "sum_escape": "3/4",
+            "configurations": 1
+          }
+        ]
+      },
+      "signs": {
+        "00": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "67/2": "1/8",
+                "69/2": "1/8",
+                "35": "1/8",
+                "36": "1/8",
+                "38": "1/8",
+                "39": "1/8",
+                "79/2": "1/8",
+                "81/2": "1/8"
+              },
+              {
+                "67/2": "1/4",
+                "35": "1/4",
+                "38": "1/4",
+                "79/2": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "195/4",
+            "193/4"
+          ],
+          "all_live_variances": [
+            "167/16",
+            "151/16"
+          ],
+          "all_live_variance_change": "-1"
+        },
+        "01": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "69/2": "1/8",
+                "71/2": "1/8",
+                "39": "1/4",
+                "40": "1/4",
+                "87/2": "1/8",
+                "89/2": "1/8"
+              },
+              {
+                "69/2": "1/4",
+                "39": "1/2",
+                "87/2": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "205/4",
+            "203/4"
+          ],
+          "all_live_variances": [
+            "227/16",
+            "223/16"
+          ],
+          "all_live_variance_change": "-1/4"
+        },
+        "10": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "67/2": "1/8",
+                "69/2": "1/8",
+                "35": "1/8",
+                "36": "1/8",
+                "38": "1/8",
+                "39": "1/8",
+                "79/2": "1/8",
+                "81/2": "1/8"
+              },
+              {
+                "67/2": "1/4",
+                "35": "1/4",
+                "38": "1/4",
+                "79/2": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "195/4",
+            "193/4"
+          ],
+          "all_live_variances": [
+            "167/16",
+            "151/16"
+          ],
+          "all_live_variance_change": "-1"
+        },
+        "11": {
+          "stationary_dimer": {
+            "conditional_energy_differences": {
+              "0": [
+                "0"
+              ],
+              "1": [
+                "-1"
+              ]
+            },
+            "energy_spectra": [
+              {
+                "69/2": "1/8",
+                "71/2": "1/8",
+                "39": "1/4",
+                "40": "1/4",
+                "87/2": "1/8",
+                "89/2": "1/8"
+              },
+              {
+                "69/2": "1/4",
+                "39": "1/2",
+                "87/2": "1/4"
+              }
+            ],
+            "parity_probabilities": [
+              {
+                "0": "1/2",
+                "1": "1/2"
+              },
+              {
+                "0": "1"
+              }
+            ],
+            "energy_change": "-1/2",
+            "ideal_tagged_store": {
+              "credits": [
+                0,
+                1
+              ],
+              "probability_each": "1/2",
+              "enclosed_change": 0,
+              "equal_energy_transitions": 32
+            }
+          },
+          "all_live_means": [
+            "205/4",
+            "203/4"
+          ],
+          "all_live_variances": [
+            "227/16",
+            "223/16"
+          ],
+          "all_live_variance_change": "-1/4"
+        }
+      }
+    },
+    "level202-r7904": {
+      "identical_to": "level202-r3000"
+    }
+  }
+}

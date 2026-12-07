@@ -1,5 +1,7 @@
 # OW-19 draft · Test extra gravity without assuming a dark particle
 
+The two energy-balanced mixtures now give an independent test of gravitational weighting across the three calibrated preparations. A reciprocal optical bearing separates source assignments that predict the same radial clock ratios and drop speeds. Predicting a positive, normalized halo contribution from overlap remains a separate test. [Two nulls and an angular comparison](../../row_26/mass_gravity/TWO_NULLS.md)
+
 ## 7 December 2026 · What would weigh an overlap contribution?
 
 A paired guard comparison already measures connected modular charge $\ln(2)/66$ and a joined-contact energy difference of $17/66$ exchange units. In a separate ordinary-source calibration, three reservoir tours leave one common final guard and change the complete measured material energy by +16½, +8 and −½ relative to **their own blanks**. Two mixtures of the three tours have zero mean work. Each shifts 8/17 from exchange energy to load energy, while their vacancy-location entropy changes differ. This separates the reading of a material correlation from identifying its contribution to conserved active mass. The ordinary reservoir preparations calibrate the test; they do not measure the source population in a galaxy. [Guard charge, source additivity and sky targets](../../experiments/modular_shell_response/README.md) · [Complete material and support calculation](../../row_26/mass_gravity/stress/README.md)

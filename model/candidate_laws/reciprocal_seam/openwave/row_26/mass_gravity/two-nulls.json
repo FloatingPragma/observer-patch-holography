@@ -1,0 +1,268 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_sha256": {
+    "clock/result.json": "0561eae8c1fcf95bf775ea2a327a35f7c858b0c8607ef44d1d1a64010b4349c0",
+    "stress/result.json": "bfa679a33d54bdf555c119b8c21375e477caed57ccf30f536d5b9791026e3307"
+  },
+  "work": [
+    "33/2",
+    "8",
+    "-1/2"
+  ],
+  "mixtures": [
+    [
+      "0",
+      "1/17",
+      "16/17"
+    ],
+    [
+      "1/34",
+      "0",
+      "33/34"
+    ]
+  ],
+  "squared_period_ratios": [
+    "11/10",
+    "47/46",
+    "125/118",
+    "161/146"
+  ],
+  "cross_ratio": "-32",
+  "same_drop_speed_squared": [
+    "1/11",
+    "1/47",
+    "7/125",
+    "15/161"
+  ],
+  "positive": {
+    "inner_radius": 6,
+    "outer_radius": "12",
+    "final_and_starting_mass_lengths": [
+      "1/2",
+      "1/8",
+      "7/22",
+      "45/88"
+    ],
+    "radial_clock_records": [
+      {
+        "emitted": 100000000,
+        "received": [
+          870344816,
+          975225701
+        ],
+        "round_trip": 1239397076
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          714846777,
+          815927889
+        ],
+        "round_trip": 1209714331
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          800709431,
+          903632802
+        ],
+        "round_trip": 1224924549
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          874577038,
+          979588453
+        ],
+        "round_trip": 1240304677
+      }
+    ],
+    "forward": {
+      "radii": [
+        6,
+        12.0
+      ],
+      "emitted_bins": [
+        524288,
+        1835008
+      ],
+      "received_bins": [
+        20284427,
+        21659121
+      ],
+      "frequency_ratio_interval": [
+        0.953461647,
+        0.953464549
+      ],
+      "covector_ratios": [
+        0.9534625892,
+        0.9534625892
+      ],
+      "receiver_bearing_radians": 0.4523787277
+    },
+    "reverse": {
+      "radii": [
+        12.0,
+        6
+      ],
+      "emitted_bins": [
+        786432,
+        2621440
+      ],
+      "received_bins": [
+        16177053,
+        17926665
+      ],
+      "frequency_ratio_interval": [
+        1.04880734,
+        1.048809732
+      ],
+      "covector_ratios": [
+        1.0488088482,
+        1.0488088482
+      ],
+      "receiver_bearing_radians": 0.9854645925
+    },
+    "recovered_radius_ratio": [
+      0.4999999659,
+      0.5000000323
+    ],
+    "mass_differences_over_inner_radius": [
+      "1/16",
+      "1/33",
+      "-1/528"
+    ],
+    "balanced_means_exact": [
+      "0",
+      "0"
+    ],
+    "balanced_mean_intervals": [
+      [
+        -1.748e-07,
+        1.779e-07
+      ],
+      [
+        -1.747e-07,
+        1.779e-07
+      ]
+    ]
+  },
+  "alternative": {
+    "inner_radius": 6,
+    "outer_radius": "8",
+    "final_and_starting_mass_lengths": [
+      "6/7",
+      "6/25",
+      "42/73",
+      "90/103"
+    ],
+    "radial_clock_records": [
+      {
+        "emitted": 100000000,
+        "received": [
+          352443150,
+          457324034
+        ],
+        "round_trip": 449040284
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          262995259,
+          364076371
+        ],
+        "round_trip": 412136568
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          312054640,
+          414978012
+        ],
+        "round_trip": 431047367
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          354908669,
+          459920084
+        ],
+        "round_trip": 450171529
+      }
+    ],
+    "forward": {
+      "radii": [
+        6,
+        8.0
+      ],
+      "emitted_bins": [
+        524288,
+        1835008
+      ],
+      "received_bins": [
+        15728131,
+        17102826
+      ],
+      "frequency_ratio_interval": [
+        0.953460953,
+        0.953463856
+      ],
+      "covector_ratios": [
+        0.9534625892,
+        0.9534625892
+      ],
+      "receiver_bearing_radians": 0.7492085886
+    },
+    "reverse": {
+      "radii": [
+        8.0,
+        6
+      ],
+      "emitted_bins": [
+        786432,
+        2621440
+      ],
+      "received_bins": [
+        13901038,
+        15650650
+      ],
+      "frequency_ratio_interval": [
+        1.04880734,
+        1.048809732
+      ],
+      "covector_ratios": [
+        1.0488088482,
+        1.0488088482
+      ],
+      "receiver_bearing_radians": 1.0467861833
+    },
+    "recovered_radius_ratio": [
+      0.7499999641,
+      0.7500000476
+    ],
+    "mass_differences_over_inner_radius": [
+      "18/175",
+      "24/511",
+      "-2/721"
+    ],
+    "balanced_means_exact": [
+      "8/52633",
+      "6/18025"
+    ],
+    "balanced_mean_intervals": [
+      [
+        0.0001516255,
+        0.000152325
+      ],
+      [
+        0.0003325025,
+        0.0003332017
+      ]
+    ]
+  }
+}

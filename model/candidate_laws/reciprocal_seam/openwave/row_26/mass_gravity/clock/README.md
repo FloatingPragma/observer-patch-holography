@@ -37,6 +37,7 @@ A synthetic positive control used the existing [spherical-dust timing apparatus]
 
 On Reciprocal Seam the existing electric hands have unresolved differences, and the new material hands resolve changes of their own transition frequencies. Establishing a common supported clock comparison sensitive to the complete stationary source remains the physical premise. The six-site vacancy spreads on release. Stabilizing it with work-accounted supports, or bounding the time-averaged stresses and exterior changes, is essential to this static interpretation. A theorem closing that premise could supply the exterior reading without a direct local pull measurement.
 
+A remote two-site vacancy counter now identifies the starting reservoir outside all three source contact sets. A separately calibrated exchange-phase reference times the comparison. Two other reporter preparations give different readings even when the first hand is matched. [Remote clock and sharp coincidence experiment](remote.md)
 ## Replay
 
 From the research root with the release mounted, run

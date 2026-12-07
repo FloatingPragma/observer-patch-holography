@@ -1,5 +1,7 @@
 # Row 19 · Dark matter
 
+The two energy-balanced mixtures now give an independent test of gravitational weighting across the three calibrated preparations. A reciprocal optical bearing separates source assignments that predict the same radial clock ratios and drop speeds. Predicting a positive, normalized halo contribution from overlap remains a separate test. [Observed quantities and theorem](../row_26/mass_gravity/TWO_NULLS.md)
+
 [Compensated source control](../row_26/mass_gravity/stress/README.md). On the three reservoir arms, two preparations give zero mean material work with equal and opposite load and exchange contributions. They distinguish equal active weighting from an additional sector response if the enclosing region and gravity reader are calibrated.
 
 **Particle-free explanation — partial evidence.** A classically prepared joint guard record has positive modular charge ln(2)/66 at fixed individual and electric records. One booked exchange realizes a held contact-energy contrast of 17/66 at the separately determined ordinary gain. The return control removes that energy contrast. Five disjoint native placements give the same result. The enclosed-work control shows that the same joined readings admit an exactly compensating energy loss in a work store. The signed halo population, its active gravitational normalization and held lensing prediction are open. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)

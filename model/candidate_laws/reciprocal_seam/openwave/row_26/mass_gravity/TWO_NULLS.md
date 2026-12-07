@@ -1,0 +1,23 @@
+# When do three energy measurements predict three gravitational weights?
+
+Let the observers infer one signed mass difference per preparation, from its own start to the common finish, in the same units. Call these readings $d_1,d_2,d_3$. The complete material-work meters give $33/2,8,-1/2$. The controller labels each run, so the observer can reconstruct its individual gravitational mass change before averaging.
+
+The first mixture uses preparations 2 and 3 with probabilities $1/17$ and $16/17$. The second uses 1 and 3 with probabilities $1/34$ and $33/34$. Their material work vanishes exactly. If their **separately measured mean gravitational mass changes** also vanish, then $d_2+16d_3=0$ and $d_1+33d_3=0$. An ordinary calibration $d_2=8g$ therefore gives $d_1=33g/2$ and $d_3=-g/2$. This establishes the energy-to-weight conversion on all three preparations even when the response to other material could be nonlinear. With the single ordinary calibration, one null alone leaves one independent combination undetermined. The new stationary parity preparation on the third arm changes its aperture. To use the two mixture predictions there, all arms must first be weighed in a matched stationary enclosure. The two tests use the same three starting preparations and common finish. They require a matched enclosure, including supports, and a comparison whose units agree across arms. [Native source weights](stress/result.json) · [Finite proof](WeighThree.lean)
+
+The result has an exact uncertainty budget. Write $A=(d_2+16d_3)/17$ and $B=(d_1+33d_3)/34$ for the measured means. Then $d_3+d_2/16=17A/16$ and $d_1-33d_2/16=34B-561A/16$. Insert joint bounds for $A,B,d_2$ in these identities. Small residuals need sufficiently small error bars to resolve the sign.
+
+## Two stationary geometries with the same clock ratios
+
+Two named observers at fixed areal radii $a<b$ on static Schwarzschild exteriors read the squared period ratio $x=(N_B/N_A)^2$. With $q=a/b$ the measured compactness is $u=GM/(c^2a)=(x-1)/[2(x-q)]$. Maintaining a common inner radius across the preparations makes differences in $u$ proportional to differences in mass length. Absolute mass also requires length units and the ordinary gravitational normalization. Reciprocal oblique signals measure $q=\sin\theta_B/(\sqrt{x}\sin\theta_A)$, with bearings measured relative to the local radial directions. The angles are required at only one preparation **if** fixed geometry across the four station placements is independently established. [Two-station optical identities](../../experiments/gravity_records/TwoBeacon.lean)
+
+Take the measured ordering and the four exact squared ratios $11/10,47/46,125/118,161/146$ for the finish and the three starts. They give a cross-ratio of $-32$. For a test tag released from rest by outer B, they also fix the predicted passage speed at inner A through $v^2/c^2=1-1/x$. Both control geometries give identical exact answers to these two protocols. Here the fall speeds are inferred from the clocks. The separate [two-probe release experiment](release/README.md) propagated the tags independently on its own fixtures. Absolute travel times and oblique bearings remain available to distinguish the arrangements.
+
+| Reading from the spherical controls | First arrangement | Second arrangement |
+| --- | ---: | ---: |
+| Recovered radius ratio from the final ray | 0.5000000 | 0.7500000 |
+| First balanced mean, in compactness units | 0 | $8/52633$ |
+| Second balanced mean, in compactness units | 0 | $6/18025$ |
+
+We propagated two independent radial marks for every preparation in each arrangement and a reciprocal pair of off-axis pulse trains on its finish. The inverse used the local period gaps and receiver bearings. The bounds include the registered two-bin clock tolerance and a $10^{-8}$ radian bearing allowance for the numerically integrated trajectories. Both zero means lie inside the inferred intervals in the first arrangement. Both lower endpoints exceed $0.00015$ in the second. Thus a successful clock cross-ratio and a successful fall comparison can coexist with unequal gravitational weighting. The extra bearing observation resolves this explicit ambiguity on the stated spherical branch. It gives a check on the external weighing instrument even when the strength $G$ is unknown. [Timestamp and bearing records](two-nulls.json) · [Replay against both constructions](two_nulls.py)
+
+The native booked electric marks agree across the three source switches. They cannot supply these unequal exterior clock readings. A same-law implication from complete supported stress to the distant observations could also provide the needed mass differences.

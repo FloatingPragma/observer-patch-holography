@@ -9,6 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[5]
 OW = Path("model/candidate_laws/reciprocal_seam/openwave")
 REPOSITORY = "https://github.com/FloatingPragma/observer-patch-holography"
+MASS_GRAVITY = "model.candidate_laws.reciprocal_seam.openwave.row_26.mass_gravity"
 PAPER = "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
 
 
@@ -39,11 +40,19 @@ def compile_row(row, commit, output):
         f"Source and dependencies: {REPOSITORY}/tree/{commit}\n"
         f"Gravity paper: {REPOSITORY}/blob/{commit}/{PAPER}\n"
         f"Browsable packet: {REPOSITORY}/blob/{commit}/{name}\n"
-        "To rerun, check out that commit and follow the commands in the linked "
-        "experiment records. The full slice and Collider runtime have separate "
-        "download instructions in the source checkout. To verify the files "
-        "included here, extract the archive and run LC_ALL=C shasum -a 256 -c SHA256SUMS "
-        "from the extraction directory.\n"
+        "From the extraction directory, verify the archive contents with\n"
+        "  LC_ALL=C shasum -a 256 -c SHA256SUMS\n\n"
+        "Run the following independent comparisons with a Python environment containing "
+        "the packages in model/requirements.txt. Both use the included finite evidence.\n"
+        f"  python -B -m {MASS_GRAVITY}.two_nulls\n"
+        f"  python -B -m {MASS_GRAVITY}.release.native_passage\n\n"
+        "With the archived Level 2 and both Level 202 cuts available, set "
+        "OPH_OBSERVATIONS to the release's observations directory and run\n"
+        f'  python -B -m {MASS_GRAVITY}.clock.remote --archive "$OPH_OBSERVATIONS"\n'
+        f'  python -B -m {MASS_GRAVITY}.stress.park --archive "$OPH_OBSERVATIONS"\n'
+        "Archive acquisition instructions are in model/candidate_laws/reciprocal_seam/RUNS.md. "
+        "The linked source checkout supplies the full Lean project, Collider runtime "
+        "and prerequisites for the other historical experiments.\n"
     ).encode()
     files["SHA256SUMS"] = "".join(
         f"{sha256(data).hexdigest()}  {name}\n" for name, data in sorted(files.items())

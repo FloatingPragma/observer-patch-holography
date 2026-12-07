@@ -1,5 +1,7 @@
 # Row 27 · Local metric effects
 
+A spherical control with a different station placement reproduces the four period ratios and radial fall-speed forecasts. The oblique ray distinguishes the placements before comparing the two inferred zero-work mass means. [Observed quantities and theorem](../row_26/mass_gravity/TWO_NULLS.md)
+
 [Independent rate and moving-echo comparison](../row_26/mass_gravity/README.md). A commissioned native matter hand resolves the reservoir vacancy in one quadrature, while a second preparation retains its slope. On a separate spherical-dust exterior, two stationary clock records predict the speed a receiving observer measures with a moving echo.
 
 **Well-posed on observer records.** Official requirement ([OW-27](../../../../evaluation/openwave_criteria.json)):

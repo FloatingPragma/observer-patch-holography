@@ -1,0 +1,1165 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "source_readings_sha256": "057bf8aba01105f24e0ecc7b9d6c65164b4bcf9468a74ab3aa71d51e8d8fee33",
+  "ring": [
+    1597173359,
+    1597173356,
+    1597173345,
+    1597173347,
+    1597173346,
+    1597173358
+  ],
+  "guard": 1597173357,
+  "faces": [
+    [
+      1597173359,
+      1597173356,
+      1597173345,
+      1597173347,
+      1597173346,
+      1597173358
+    ],
+    [
+      1597173353,
+      1597173355,
+      1597173354,
+      1597173357,
+      1597173359,
+      1597173358
+    ]
+  ],
+  "oriented_edges": [
+    [
+      1597170322,
+      1597173345
+    ],
+    [
+      1597173345,
+      1597173347
+    ],
+    [
+      1597173345,
+      1597173356
+    ],
+    [
+      1597173346,
+      1597173347
+    ],
+    [
+      1597173346,
+      1597173358
+    ],
+    [
+      1597173353,
+      1597173355
+    ],
+    [
+      1597173353,
+      1597173358
+    ],
+    [
+      1597173354,
+      1597173355
+    ],
+    [
+      1597173354,
+      1597173357
+    ],
+    [
+      1597173356,
+      1597173359
+    ],
+    [
+      1597173357,
+      1597173359
+    ],
+    [
+      1597173358,
+      1597173359
+    ]
+  ],
+  "installations": [
+    [
+      1597173345,
+      1597170322,
+      [
+        1597173345,
+        1597173347
+      ]
+    ],
+    [
+      1597173359,
+      1597173356,
+      [
+        1597173357,
+        1597173359
+      ]
+    ]
+  ],
+  "archived_field": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "material_exposure_per_field_update": "1/2",
+  "phase_pairs": [
+    {
+      "A": [
+        "1",
+        "1"
+      ],
+      "B": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "A": [
+        "1",
+        "4/9"
+      ],
+      "B": [
+        "1",
+        "4/9"
+      ]
+    },
+    {
+      "A": [
+        "4/9",
+        "-29/81"
+      ],
+      "B": [
+        "4/9",
+        "-29/81"
+      ]
+    },
+    {
+      "A": [
+        "-29/81",
+        "-701/729"
+      ],
+      "B": [
+        "-29/81",
+        "-701/729"
+      ]
+    },
+    {
+      "A": [
+        "-701/729",
+        "-6764/6561"
+      ],
+      "B": [
+        "-701/729",
+        "-6764/6561"
+      ]
+    },
+    {
+      "A": [
+        "-6764/6561",
+        "-31151/59049"
+      ],
+      "B": [
+        "-6764/6561",
+        "-31151/59049"
+      ]
+    },
+    {
+      "A": [
+        "-31151/59049",
+        "142921/531441"
+      ],
+      "B": [
+        "-31151/59049",
+        "142921/531441"
+      ]
+    },
+    {
+      "A": [
+        "142921/531441",
+        "4381204/4782969"
+      ],
+      "B": [
+        "142921/531441",
+        "4381204/4782969"
+      ]
+    },
+    {
+      "A": [
+        "4381204/4782969",
+        "45379051/43046721"
+      ],
+      "B": [
+        "4381204/4782969",
+        "45379051/43046721"
+      ]
+    }
+  ],
+  "conditional_field_returns": [
+    {
+      "B_emission": 1,
+      "A_first_mark": 2,
+      "A_amplitude": "1/3"
+    },
+    {
+      "B_emission": 2,
+      "A_first_mark": 3,
+      "A_amplitude": "1/3"
+    },
+    {
+      "B_emission": 3,
+      "A_first_mark": 4,
+      "A_amplitude": "1/3"
+    },
+    {
+      "B_emission": 4,
+      "A_first_mark": 5,
+      "A_amplitude": "1/3"
+    },
+    {
+      "B_emission": 5,
+      "A_first_mark": 6,
+      "A_amplitude": "1/3"
+    },
+    {
+      "B_emission": 6,
+      "A_first_mark": 7,
+      "A_amplitude": "1/3"
+    },
+    {
+      "B_emission": 7,
+      "A_first_mark": 8,
+      "A_amplitude": "1/3"
+    }
+  ],
+  "native_trials": [
+    {
+      "tag": 0,
+      "medium": 4,
+      "initial_guard": 4,
+      "launched": false,
+      "local_flow": null,
+      "tag_count": 0,
+      "guarded_two_hop_H_squared": null,
+      "bare_one_hop_probability_coefficient": "0",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.0
+            ],
+            [
+              2,
+              0.0
+            ],
+            [
+              3,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.0
+            ],
+            [
+              2,
+              0.0
+            ],
+            [
+              3,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        }
+      ]
+    },
+    {
+      "tag": 0,
+      "medium": 4,
+      "initial_guard": 4,
+      "launched": true,
+      "local_flow": {
+        "same_B_probability_opposite_current_controls": [
+          [
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0,
+            -0.5
+          ]
+        ],
+        "fresh_free_flight": [
+          {
+            "B_phase": 1,
+            "pass_with_guard": 0.000319996548,
+            "B_after_quarter": 0.03100702041,
+            "B_after_three_quarters": 0.028759484569,
+            "inward_bond_current_per_material_exposure": 0.001123767921
+          },
+          {
+            "B_phase": 2,
+            "pass_with_guard": 0.000562450103,
+            "B_after_quarter": 0.107524371215,
+            "B_after_three_quarters": 0.103017913319,
+            "inward_bond_current_per_material_exposure": 0.002253228948
+          },
+          {
+            "B_phase": 4,
+            "pass_with_guard": 0.001349489975,
+            "B_after_quarter": 0.248893262303,
+            "B_after_three_quarters": 0.247159454047,
+            "inward_bond_current_per_material_exposure": 0.000866904128
+          },
+          {
+            "B_phase": 6,
+            "pass_with_guard": 0.00024695386,
+            "B_after_quarter": 0.207093715456,
+            "B_after_three_quarters": 0.211162657725,
+            "inward_bond_current_per_material_exposure": -0.002034471134
+          }
+        ]
+      },
+      "tag_count": 1,
+      "guarded_two_hop_H_squared": "1/4",
+      "bare_one_hop_probability_coefficient": "0",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.000319996548
+            ],
+            [
+              2,
+              0.001252192871
+            ],
+            [
+              3,
+              0.002433357515
+            ],
+            [
+              4,
+              0.003003130472
+            ],
+            [
+              5,
+              0.002541542584
+            ],
+            [
+              6,
+              0.001365423394
+            ]
+          ],
+          "no_hit_through_last": 0.989084356615
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.000562450103
+            ],
+            [
+              4,
+              0.002809298179
+            ],
+            [
+              6,
+              0.002076819236
+            ]
+          ],
+          "no_hit_through_last": 0.994551432482
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.000319996548
+            ],
+            [
+              2,
+              0.001252192871
+            ],
+            [
+              3,
+              0.002433357515
+            ],
+            [
+              4,
+              0.003003130472
+            ],
+            [
+              5,
+              0.002541542584
+            ],
+            [
+              6,
+              0.001365423394
+            ]
+          ],
+          "no_hit_through_last": 0.989084356615
+        }
+      ]
+    },
+    {
+      "tag": 0,
+      "medium": 4,
+      "initial_guard": 0,
+      "launched": false,
+      "local_flow": null,
+      "tag_count": 1,
+      "guarded_two_hop_H_squared": null,
+      "bare_one_hop_probability_coefficient": "1/4",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.0
+            ],
+            [
+              2,
+              0.0
+            ],
+            [
+              3,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.002804078909
+            ],
+            [
+              2,
+              0.002796878878
+            ],
+            [
+              3,
+              0.00278952182
+            ],
+            [
+              4,
+              0.002781991664
+            ],
+            [
+              5,
+              0.002774320263
+            ],
+            [
+              6,
+              0.002766563049
+            ]
+          ],
+          "no_hit_through_last": 0.983286645418
+        }
+      ]
+    },
+    {
+      "tag": 0,
+      "medium": 4,
+      "initial_guard": 0,
+      "launched": true,
+      "local_flow": {
+        "same_B_probability_opposite_current_controls": [
+          [
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0,
+            -0.5
+          ]
+        ],
+        "fresh_free_flight": [
+          {
+            "B_phase": 1,
+            "pass_with_guard": 0.000318522755,
+            "B_after_quarter": 0.030272907131,
+            "B_after_three_quarters": 0.028062854541,
+            "inward_bond_current_per_material_exposure": 0.001105026295
+          },
+          {
+            "B_phase": 2,
+            "pass_with_guard": 0.000510606336,
+            "B_after_quarter": 0.098043857357,
+            "B_after_three_quarters": 0.09410940429,
+            "inward_bond_current_per_material_exposure": 0.001967226534
+          },
+          {
+            "B_phase": 4,
+            "pass_with_guard": 0.000866995469,
+            "B_after_quarter": 0.161592459623,
+            "B_after_three_quarters": 0.161321242266,
+            "inward_bond_current_per_material_exposure": 0.000135608678
+          },
+          {
+            "B_phase": 6,
+            "pass_with_guard": 2.6343696e-05,
+            "B_after_quarter": 0.04272362749,
+            "B_after_three_quarters": 0.045422395917,
+            "inward_bond_current_per_material_exposure": -0.001349384213
+          }
+        ]
+      },
+      "tag_count": 2,
+      "guarded_two_hop_H_squared": "1/4",
+      "bare_one_hop_probability_coefficient": "1/4",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.000318522755
+            ],
+            [
+              2,
+              0.001224222998
+            ],
+            [
+              3,
+              0.002306567026
+            ],
+            [
+              4,
+              0.002734198573
+            ],
+            [
+              5,
+              0.002190567283
+            ],
+            [
+              6,
+              0.001080673573
+            ]
+          ],
+          "no_hit_through_last": 0.99014524779
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.000510606336
+            ],
+            [
+              4,
+              0.002278825612
+            ],
+            [
+              6,
+              0.001352613453
+            ]
+          ],
+          "no_hit_through_last": 0.995857954599
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.004009057888
+            ],
+            [
+              2,
+              0.011185727774
+            ],
+            [
+              3,
+              0.021330555643
+            ],
+            [
+              4,
+              0.029393605068
+            ],
+            [
+              5,
+              0.032416245021
+            ],
+            [
+              6,
+              0.030771450103
+            ]
+          ],
+          "no_hit_through_last": 0.870893358503
+        }
+      ]
+    },
+    {
+      "tag": 4,
+      "medium": 0,
+      "initial_guard": 4,
+      "launched": false,
+      "local_flow": null,
+      "tag_count": 1,
+      "guarded_two_hop_H_squared": null,
+      "bare_one_hop_probability_coefficient": "1/4",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.0
+            ],
+            [
+              2,
+              0.0
+            ],
+            [
+              3,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.002804078909
+            ],
+            [
+              2,
+              0.002796878878
+            ],
+            [
+              3,
+              0.00278952182
+            ],
+            [
+              4,
+              0.002781991664
+            ],
+            [
+              5,
+              0.002774320263
+            ],
+            [
+              6,
+              0.002766563049
+            ]
+          ],
+          "no_hit_through_last": 0.983286645418
+        }
+      ]
+    },
+    {
+      "tag": 4,
+      "medium": 0,
+      "initial_guard": 4,
+      "launched": true,
+      "local_flow": {
+        "same_B_probability_opposite_current_controls": [
+          [
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0,
+            -0.5
+          ]
+        ],
+        "fresh_free_flight": [
+          {
+            "B_phase": 1,
+            "pass_with_guard": 0.000318522755,
+            "B_after_quarter": 0.030272907131,
+            "B_after_three_quarters": 0.028062854541,
+            "inward_bond_current_per_material_exposure": 0.001105026295
+          },
+          {
+            "B_phase": 2,
+            "pass_with_guard": 0.000510606336,
+            "B_after_quarter": 0.098043857357,
+            "B_after_three_quarters": 0.09410940429,
+            "inward_bond_current_per_material_exposure": 0.001967226534
+          },
+          {
+            "B_phase": 4,
+            "pass_with_guard": 0.000866995469,
+            "B_after_quarter": 0.161592459623,
+            "B_after_three_quarters": 0.161321242266,
+            "inward_bond_current_per_material_exposure": 0.000135608678
+          },
+          {
+            "B_phase": 6,
+            "pass_with_guard": 2.6343696e-05,
+            "B_after_quarter": 0.04272362749,
+            "B_after_three_quarters": 0.045422395917,
+            "inward_bond_current_per_material_exposure": -0.001349384213
+          }
+        ]
+      },
+      "tag_count": 2,
+      "guarded_two_hop_H_squared": "1/4",
+      "bare_one_hop_probability_coefficient": "1/4",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.000318522755
+            ],
+            [
+              2,
+              0.001224222998
+            ],
+            [
+              3,
+              0.002306567026
+            ],
+            [
+              4,
+              0.002734198573
+            ],
+            [
+              5,
+              0.002190567283
+            ],
+            [
+              6,
+              0.001080673573
+            ]
+          ],
+          "no_hit_through_last": 0.99014524779
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.000510606336
+            ],
+            [
+              4,
+              0.002278825612
+            ],
+            [
+              6,
+              0.001352613453
+            ]
+          ],
+          "no_hit_through_last": 0.995857954599
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.004009057888
+            ],
+            [
+              2,
+              0.011185727774
+            ],
+            [
+              3,
+              0.021330555643
+            ],
+            [
+              4,
+              0.029393605068
+            ],
+            [
+              5,
+              0.032416245021
+            ],
+            [
+              6,
+              0.030771450103
+            ]
+          ],
+          "no_hit_through_last": 0.870893358503
+        }
+      ]
+    },
+    {
+      "tag": 4,
+      "medium": 0,
+      "initial_guard": 0,
+      "launched": false,
+      "local_flow": null,
+      "tag_count": 0,
+      "guarded_two_hop_H_squared": null,
+      "bare_one_hop_probability_coefficient": "0",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.0
+            ],
+            [
+              2,
+              0.0
+            ],
+            [
+              3,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.0
+            ],
+            [
+              2,
+              0.0
+            ],
+            [
+              3,
+              0.0
+            ],
+            [
+              4,
+              0.0
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
+              6,
+              0.0
+            ]
+          ],
+          "no_hit_through_last": 1.0
+        }
+      ]
+    },
+    {
+      "tag": 4,
+      "medium": 0,
+      "initial_guard": 0,
+      "launched": true,
+      "local_flow": {
+        "same_B_probability_opposite_current_controls": [
+          [
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0,
+            -0.5
+          ]
+        ],
+        "fresh_free_flight": [
+          {
+            "B_phase": 1,
+            "pass_with_guard": 0.000319996548,
+            "B_after_quarter": 0.03100702041,
+            "B_after_three_quarters": 0.028759484569,
+            "inward_bond_current_per_material_exposure": 0.001123767921
+          },
+          {
+            "B_phase": 2,
+            "pass_with_guard": 0.000562450103,
+            "B_after_quarter": 0.107524371215,
+            "B_after_three_quarters": 0.103017913319,
+            "inward_bond_current_per_material_exposure": 0.002253228948
+          },
+          {
+            "B_phase": 4,
+            "pass_with_guard": 0.001349489975,
+            "B_after_quarter": 0.248893262303,
+            "B_after_three_quarters": 0.247159454047,
+            "inward_bond_current_per_material_exposure": 0.000866904128
+          },
+          {
+            "B_phase": 6,
+            "pass_with_guard": 0.00024695386,
+            "B_after_quarter": 0.207093715456,
+            "B_after_three_quarters": 0.211162657725,
+            "inward_bond_current_per_material_exposure": -0.002034471134
+          }
+        ]
+      },
+      "tag_count": 1,
+      "guarded_two_hop_H_squared": "1/4",
+      "bare_one_hop_probability_coefficient": "0",
+      "trials": [
+        {
+          "inspect_every": 1,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              1,
+              0.000319996548
+            ],
+            [
+              2,
+              0.001252192871
+            ],
+            [
+              3,
+              0.002433357515
+            ],
+            [
+              4,
+              0.003003130472
+            ],
+            [
+              5,
+              0.002541542584
+            ],
+            [
+              6,
+              0.001365423394
+            ]
+          ],
+          "no_hit_through_last": 0.989084356615
+        },
+        {
+          "inspect_every": 2,
+          "guard_required": true,
+          "first_accepted": [
+            [
+              2,
+              0.000562450103
+            ],
+            [
+              4,
+              0.002809298179
+            ],
+            [
+              6,
+              0.002076819236
+            ]
+          ],
+          "no_hit_through_last": 0.994551432482
+        },
+        {
+          "inspect_every": 1,
+          "guard_required": false,
+          "first_accepted": [
+            [
+              1,
+              0.000319996548
+            ],
+            [
+              2,
+              0.001252192871
+            ],
+            [
+              3,
+              0.002433357515
+            ],
+            [
+              4,
+              0.003003130472
+            ],
+            [
+              5,
+              0.002541542584
+            ],
+            [
+              6,
+              0.001365423394
+            ]
+          ],
+          "no_hit_through_last": 0.989084356615
+        }
+      ]
+    }
+  ]
+}

@@ -33,6 +33,10 @@ We separately reconstruct the signed guide current from the six measured winding
 
 These stationary clock intervals and winding readings do not include a tag released from rest at A and identified by prompt moving reflections at B. A winding is measured over the guide and the packet covers two prepared sites. The native clock–fall ratio $z\gamma_B$ consequently remains unmeasured. The new exact endpoint identity reduces the required native test to one stationary unequal-rate exchange and one identified coasting passage with a calibrated local speed. A second probe of separately measured inertia tests universality. Match the source preparation and the support work throughout, reverse the source switch, and include a change of local contact or coupling that the detector can distinguish. Predicting these records from an independently established common matter-and-light branch would also close the passive link on its proved domain.
 
+## Native stock transfer on the receiver’s field clock
+
+A fresh Level 202 release test closes the local identification of a net stock transfer. A alone launches one neutral tag. Receiver B confirms a local hit only when neighbouring guard G also retains its opening stock. This comparison rejects every no-launch arm by conservation, including a blank that gives a **1.6713%** false-arrival probability if B acts alone. B dates the acceptance with its local electric hand and sends an acknowledgment that A can detect. Opposite quarter-turn analyzers on fresh freely propagating copies also resolve a positive current into B through one guide link. The first-arrival distribution changes with inspection cadence; light-relative passage speed and an unequal gravitational clock ratio remain open. [Experiment, timing controls and proof](NATIVE_PASSAGE.md)
+
 ## Replay
 
 The release is `20261203-electric-seams-v1`. The two Level 202 manifest hashes, the hashes of both input files, the raw clock bins, winding outcomes used in the contrasts and each control are specified by the [receipt](receipt.json), the [native acquisition](../../source_force/readings.json) and the [calculation](replay.py). From the research root:

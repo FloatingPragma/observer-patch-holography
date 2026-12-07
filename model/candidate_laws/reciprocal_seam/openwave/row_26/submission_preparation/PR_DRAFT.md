@@ -1,5 +1,9 @@
 # OW-26 draft · Derive the inward pull and its strength from observer records
 
+**Stationary source preparation.** Exchange parity on a held pair resolves stationary material differences of 0 and −1, with mean −½. A fully compensating work store can bring the enclosed energy change to zero. Applying this result to the original three tour arms requires a common, independently weighed enclosure and an ordinary gravitational normalization. [Branch readings and support test](../mass_gravity/stress/PARK.md) · [Clock, source and release results](../mass_gravity/README.md)
+
+Two observed zero means and one ordinary calibration determine all three relative gravitational weights on these preparations. Two static controls give the same squared clock ratios and fall-speed forecasts but different balanced weights. The two bearings of an oblique ray discriminate between them. [Two nulls and an angular comparison](../../row_26/mass_gravity/TWO_NULLS.md)
+
 ## 7 December 2026 · Status of the static shell theorem
 
 **The conditional static derivation is proved. OW-26 is open on Reciprocal Seam.** The official row asks for an attractive inverse-square force between masses in the gravitoelectromagnetic limit. OpenWave credits the strength separately when the mechanism determines it. M4 has partial credit for a model-specific gradient law and attractive sign. M10's published entry describes Interval Echo. [Exact criterion](https://github.com/openwave-labs/openwave/blob/8cae586823180873e1b22099b3c0cb3d71058a59/MODELS.md#L130) · [M4 comparison](https://github.com/openwave-labs/openwave/blob/8cae586823180873e1b22099b3c0cb3d71058a59/MODELS.md#L282) · [M10 entry](https://github.com/openwave-labs/openwave/blob/8cae586823180873e1b22099b3c0cb3d71058a59/MODELS.md#L462)

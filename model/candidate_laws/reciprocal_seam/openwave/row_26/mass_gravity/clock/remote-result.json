@@ -1,0 +1,724 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_receipt_sha256": {
+    "joint-exterior.json": "031876f0fbf03c0c35f907522b3222fe52149ee6c5e878c064d12ccfae06c439",
+    "sphere-transfer.json": "188dde7d18a526841930233a12b2dbe365e958ec61564c894677d8b9fa7bfb4d"
+  },
+  "native": {
+    "level2": {
+      "reference_pair": [
+        216,
+        219
+      ],
+      "reference_booking_rank": 2,
+      "joint_pair": {
+        "nodes": [
+          237,
+          229,
+          310,
+          316,
+          319,
+          231,
+          228
+        ],
+        "booked_edges": [
+          [
+            237,
+            229
+          ],
+          [
+            229,
+            310
+          ],
+          [
+            310,
+            316
+          ],
+          [
+            316,
+            319
+          ],
+          [
+            229,
+            231
+          ],
+          [
+            231,
+            228
+          ]
+        ],
+        "native_service_ranks": [
+          28,
+          17,
+          10,
+          4,
+          27,
+          12
+        ],
+        "initial_full_source_energy_relative_to_first": [
+          "0",
+          "17/2",
+          "17"
+        ],
+        "sharp_hand_slope": "1",
+        "symmetric_hand_slope": "17/2",
+        "cubic_in_sharp_hand": [
+          "-37/48",
+          "-1/16"
+        ],
+        "cubic_difference_first_minus_second": "-17/24",
+        "finite_comparison": {
+          "first_hand_reading": [
+            "778891823/50000000000",
+            "15577836461/1000000000000"
+          ],
+          "other_arm_equal_mark_exposure": [
+            "1562499803/100000000000",
+            "15624998031/1000000000000"
+          ],
+          "symmetric_hand_difference_at_equal_mark": [
+            "-67449/25000000000",
+            "-2697959/1000000000000"
+          ],
+          "uniform_first_hand_slope_lower_bound": "9/10",
+          "exposure_domain": "0..1/32"
+        },
+        "disconnected_edge": [
+          229,
+          231
+        ],
+        "exact_reflection_null": {
+          "nodes": [
+            237,
+            229,
+            310,
+            316,
+            319,
+            311,
+            309
+          ],
+          "permutation": [
+            4,
+            3,
+            2,
+            1,
+            0,
+            5,
+            6
+          ],
+          "booked_edges": [
+            [
+              237,
+              229
+            ],
+            [
+              229,
+              310
+            ],
+            [
+              310,
+              316
+            ],
+            [
+              316,
+              319
+            ],
+            [
+              310,
+              311
+            ],
+            [
+              311,
+              309
+            ]
+          ]
+        }
+      },
+      "separate_three_stations": [
+        {
+          "path": [
+            237,
+            229,
+            231,
+            228
+          ],
+          "service_ranks": [
+            28,
+            27,
+            12
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "-17/24",
+            "0",
+            "0"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        },
+        {
+          "path": [
+            319,
+            316,
+            310,
+            311
+          ],
+          "service_ranks": [
+            4,
+            10,
+            6
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "0",
+            "-17/24",
+            "0"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        },
+        {
+          "path": [
+            94,
+            82,
+            83,
+            81
+          ],
+          "service_ranks": [
+            14,
+            31,
+            27
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "0",
+            "0",
+            "-17/24"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        }
+      ]
+    },
+    "3000": {
+      "reference_pair": [
+        1597173363,
+        1597173360
+      ],
+      "reference_booking_rank": 23,
+      "joint_pair": {
+        "nodes": [
+          1597173335,
+          1597173332,
+          1597173364,
+          1597173352,
+          1597173367,
+          1597173366
+        ],
+        "booked_edges": [
+          [
+            1597173335,
+            1597173332
+          ],
+          [
+            1597173332,
+            1597173364
+          ],
+          [
+            1597173364,
+            1597173352
+          ],
+          [
+            1597173364,
+            1597173367
+          ],
+          [
+            1597173367,
+            1597173366
+          ]
+        ],
+        "native_service_ranks": [
+          35,
+          31,
+          29,
+          17,
+          13
+        ],
+        "initial_full_source_energy_relative_to_first": [
+          "0",
+          "17/2",
+          "17"
+        ],
+        "sharp_hand_slope": "1",
+        "symmetric_hand_slope": "17/2",
+        "cubic_in_sharp_hand": [
+          "-1/16",
+          "-37/48"
+        ],
+        "cubic_difference_first_minus_second": "17/24",
+        "finite_comparison": {
+          "first_hand_reading": [
+            "3894459603/250000000000",
+            "15577838413/1000000000000"
+          ],
+          "other_arm_equal_mark_exposure": [
+            "15625001969/1000000000000",
+            "1562500197/100000000000"
+          ],
+          "symmetric_hand_difference_at_equal_mark": [
+            "2697951/1000000000000",
+            "2697953/1000000000000"
+          ],
+          "uniform_first_hand_slope_lower_bound": "9/10",
+          "exposure_domain": "0..1/32"
+        },
+        "disconnected_edge": [
+          1597173364,
+          1597173367
+        ]
+      },
+      "separate_three_stations": [
+        {
+          "path": [
+            1597173335,
+            1597173332,
+            1597173364,
+            1597173367,
+            1597173366
+          ],
+          "service_ranks": [
+            35,
+            31,
+            17,
+            13
+          ],
+          "first_distinguishing_order": 5,
+          "coefficient_relative_to_full": "-17/1920",
+          "coefficient_by_source_relative_to_full": [
+            "-17/1920",
+            "0",
+            "0"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "1947229539/125000000000",
+              "15577836313/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1/64",
+              "15625000001/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-9/1000000000000",
+              "-1/125000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 6,
+            "first_coefficient": "1/2304",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "5546517/100000000000000",
+              "55465171/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        },
+        {
+          "path": [
+            1597173352,
+            1597173355,
+            1597173353,
+            1597173446
+          ],
+          "service_ranks": [
+            30,
+            28,
+            12
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "0",
+            "-17/24",
+            "0"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        },
+        {
+          "path": [
+            1597173375,
+            1597173372,
+            1597173361,
+            1597173338
+          ],
+          "service_ranks": [
+            1,
+            14,
+            20
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "0",
+            "0",
+            "-17/24"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        }
+      ]
+    },
+    "7904": {
+      "reference_pair": [
+        1597173363,
+        1597173360
+      ],
+      "reference_booking_rank": 23,
+      "joint_pair": {
+        "nodes": [
+          1597173335,
+          1597173332,
+          1597173364,
+          1597173352,
+          1597173367,
+          1597173366
+        ],
+        "booked_edges": [
+          [
+            1597173335,
+            1597173332
+          ],
+          [
+            1597173332,
+            1597173364
+          ],
+          [
+            1597173364,
+            1597173352
+          ],
+          [
+            1597173364,
+            1597173367
+          ],
+          [
+            1597173367,
+            1597173366
+          ]
+        ],
+        "native_service_ranks": [
+          35,
+          31,
+          29,
+          17,
+          13
+        ],
+        "initial_full_source_energy_relative_to_first": [
+          "0",
+          "17/2",
+          "17"
+        ],
+        "sharp_hand_slope": "1",
+        "symmetric_hand_slope": "17/2",
+        "cubic_in_sharp_hand": [
+          "-1/16",
+          "-37/48"
+        ],
+        "cubic_difference_first_minus_second": "17/24",
+        "finite_comparison": {
+          "first_hand_reading": [
+            "3894459603/250000000000",
+            "15577838413/1000000000000"
+          ],
+          "other_arm_equal_mark_exposure": [
+            "15625001969/1000000000000",
+            "1562500197/100000000000"
+          ],
+          "symmetric_hand_difference_at_equal_mark": [
+            "2697951/1000000000000",
+            "2697953/1000000000000"
+          ],
+          "uniform_first_hand_slope_lower_bound": "9/10",
+          "exposure_domain": "0..1/32"
+        },
+        "disconnected_edge": [
+          1597173364,
+          1597173367
+        ]
+      },
+      "separate_three_stations": [
+        {
+          "path": [
+            1597173335,
+            1597173332,
+            1597173364,
+            1597173367,
+            1597173366
+          ],
+          "service_ranks": [
+            35,
+            31,
+            17,
+            13
+          ],
+          "first_distinguishing_order": 5,
+          "coefficient_relative_to_full": "-17/1920",
+          "coefficient_by_source_relative_to_full": [
+            "-17/1920",
+            "0",
+            "0"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "1947229539/125000000000",
+              "15577836313/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1/64",
+              "15625000001/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-9/1000000000000",
+              "-1/125000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 6,
+            "first_coefficient": "1/2304",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "5546517/100000000000000",
+              "55465171/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        },
+        {
+          "path": [
+            1597173352,
+            1597173355,
+            1597173353,
+            1597173446
+          ],
+          "service_ranks": [
+            30,
+            28,
+            12
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "0",
+            "-17/24",
+            "0"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        },
+        {
+          "path": [
+            1597173375,
+            1597173372,
+            1597173361,
+            1597173338
+          ],
+          "service_ranks": [
+            1,
+            14,
+            20
+          ],
+          "first_distinguishing_order": 3,
+          "coefficient_relative_to_full": "-17/24",
+          "coefficient_by_source_relative_to_full": [
+            "0",
+            "0",
+            "-17/24"
+          ],
+          "finite_vacant_minus_single": {
+            "first_hand_reading": [
+              "3894459429/250000000000",
+              "15577837717/1000000000000"
+            ],
+            "other_arm_equal_mark_exposure": [
+              "1953125177/125000000000",
+              "15625001417/1000000000000"
+            ],
+            "symmetric_hand_difference_at_equal_mark": [
+              "-135663/50000000000",
+              "-2713259/1000000000000"
+            ],
+            "uniform_first_hand_slope_lower_bound": "9/10",
+            "exposure_domain": "0..1/32"
+          },
+          "sharp_two_vacancy_coincidence": {
+            "first_probability_order": 4,
+            "first_coefficient": "1/64",
+            "completed_reference_phase_radians": "1/4",
+            "probability_bounds": [
+              "343748133/12500000000000",
+              "27499850641/1000000000000000"
+            ],
+            "other_sources_probability": "0 (at every exposure in the one-vacancy booking)"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1641,7 +1641,10 @@
     "Lean/Thermodynamics/CapFirstLaw.lean",
     "Lean/Geometry/InternalEnergyInertia.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/SourceWeighing.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/SourceWeighing.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ParkedDimer.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/WeighThree.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/GuardedPassage.lean"
    ],
    "model": [
     "code/matched_einstein_limit/record_masses/guide.json",
@@ -1719,7 +1722,12 @@
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/hemisphere_source.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/result.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/result.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/TWO_NULLS.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/two-nulls.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/park.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/remote-result.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/native-passage.json"
    ],
    "papers": [
     "flagship/from_observer_consensus_to_standard_physics.pdf",
@@ -7885,7 +7893,9 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/DecoderPremiseGates.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/SourceWeighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/ClockMass.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ParkedDimer.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/WeighThree.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7956,7 +7966,12 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/result.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/result.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/TWO_NULLS.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/two-nulls.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/park.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/remote-result.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/native-passage.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -7980,7 +7995,9 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/AdaptiveOpticalReadout.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/CoherentFluxTranslation.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/ClockMass.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/GuardedPassage.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/WeighThree.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8068,7 +8085,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/optical_transfer/tomography.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/optical_transfer/source-decoding.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/result.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/clock/remote-result.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/native-passage.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/two-nulls.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -9302,7 +9322,8 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/RegisterSurface.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/Composition.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/SphericalDust.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/SourceWeighing.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/SourceWeighing.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ParkedDimer.lean"
    ],
    "model": [
     "model/experiments/interval_echo_null_balance/README.md",
@@ -9310,7 +9331,8 @@
     "code/matched_einstein_limit/source_implication/modular_orbit/weyl_balls/PROOF.md",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/body.py",
     "model/candidate_laws/interval_echo_published_records/spherical_dust/PROOF.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/result.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/result.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/park.json"
    ],
    "papers": [],
    "statement": "The symmetric stress of the propagating matter satisfies the weak Ward conservation identity on the reconstructed chart independently of the Einstein equation. Modular translation measurements give one way to test this identity.",
@@ -12931,13 +12953,15 @@
     "Lean/Geometry/MassShellKinematics.lean",
     "Lean/Geometry/RestFiberShellTransport.lean",
     "Lean/Geometry/CommonWorldIslandBridge.lean",
-    "Lean/Geometry/CommonWorldJointAction.lean"
+    "Lean/Geometry/CommonWorldJointAction.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/GuardedPassage.lean"
    ],
    "model": [
     "model/experiments/material_inertia/README.md",
     "model/candidate_laws/interval_echo/EVALUATION.json",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/moving_pair/recoil/README.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/receipt.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/native-passage.json"
    ],
    "papers": [],
    "statement": "A free body is represented by one positive mass parameter times a future unit-timelike frame of the Hermitian Lorentz module, and one further unit-timelike frame is the observer whose rest space carries the spatial readout. The physical reading takes the mass parameter as the rest energy of one model excitation, the same parameter as its inertia, and the frames as the motion of that excitation and of a model observer.",

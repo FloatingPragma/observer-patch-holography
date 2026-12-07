@@ -37,6 +37,21 @@ theorem common_clock_rate {a b k : ℝ} (h : k ≠ 0) :
   · simp [hb]
   · field_simp
 
+/-- Two reporters driven by a common change of elapsed parameter agree when their
+first, injective reporter is matched. No continuity of the proposed time map is needed. -/
+theorem matched_hand {T A B : Type*} (first : T → A) (second : T → B)
+    (faithful : Function.Injective first) {u v : T} (registered : first u = first v) :
+    second u = second v := congrArg second (faithful registered)
+
+/-- If one vacancy is conserved in a booked chamber then no preparation or
+timing of its exchanges can produce two distinct vacancy marks inside it. -/
+theorem one_vacancy_null {T : Type*} {vacant : T → Prop}
+    (single : ∀ a b, vacant a → vacant b → a = b) {v w : T} (different : v ≠ w) :
+    ¬ (vacant v ∧ vacant w) :=
+  fun marks => different (single v w marks.1 marks.2)
+
+assert_no_sorry matched_hand
+assert_no_sorry one_vacancy_null
 assert_no_sorry difference
 assert_no_sorry four_point
 assert_no_sorry reservoir_cross
