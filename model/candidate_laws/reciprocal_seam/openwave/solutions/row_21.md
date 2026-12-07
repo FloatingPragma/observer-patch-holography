@@ -1,5 +1,7 @@
 # Row 21 · Lorentz covariance
 
+Two future-oriented frame descriptions of a supplied nonplanar Level 202 interval preserve all 81 causal comparisons and reverse the coordinate-time order of two spacelike first updates. This tests the coordinate representation of the 19 events. Native boost and matter-clock calibration require independent measurements. [Frame and order checks](../row_28/comoving_echo/shared_order/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-21](../../../../evaluation/openwave_criteria.json)):
 "Establish Lorentz covariance without a preferred inertial frame, including contraction of boosted states and an
 operational signal-speed bound." [All rows](README.md)

@@ -1,5 +1,7 @@
 # Row 27 · Local metric effects
 
+Changing the order of two equally timed source-contact settings reverses the correlation of initial exchange parity with final vacancy side. Three reference clocks agree within their intervals and both electric directions keep the same radar range. [Three time references, two signals and a free guide](../row_26/mass_gravity/common_geometry/README.md)
+
 Intact and rebooked material contacts all return the commissioned electric signal at two sender-clock landmarks in either direction. A registered extra wait moves the raw return to three. Continuous exchanges can add four independent agreed signs at this fixed resolved range. [Continuously evolving field, signal controls and clocks](../row_26/mass_gravity/stress/strain/shared_range.md)
 
 A spherical control with a different station placement reproduces the four period ratios and radial fall-speed forecasts. The oblique ray distinguishes the placements before comparing the two inferred zero-work mass means. [Observed quantities and theorem](../row_26/mass_gravity/TWO_NULLS.md)

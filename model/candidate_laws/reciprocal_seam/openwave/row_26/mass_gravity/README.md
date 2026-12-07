@@ -1,5 +1,7 @@
 # How can observers weigh a source and measure its gravity independently?
 
+The independently clocked −8 source shift predicts a −16 source–probe contact energy. A separate guide calibration then predicts all twelve held probabilities of a released vacancy. Removing the source-facing contact decouples the moving probe from the source. Exterior free fall and a common proper metric remain open. [Matched source, local clocks, signals and released matter](common_geometry/README.md)
+
 Two observer clocks and an independent spectrum resolve the stationary pair. Removing one neighbouring material contact at either end shifts the oscillation frequency to $\sqrt{65}$ by detuning the endpoints. Symmetric removal preserves the one-unit gap and changes the guard-minus-reference work from −½ to +7½. All four settings return the signal at two sender landmarks. The energy response to proper strain remains undetermined. [Joint measurements](stress/strain/README.md)
 
 On the electric Reciprocal Seam law, three reversible preparations reach the same guard from three different reservoirs. The guard gains 25 material work units each time. Compared with their own starting preparations, the three complete material budgets change by **+16½, +8 and −½**. A comparison of final readings alone loses this difference. These are new preparations replayed on the archived service books. The three studies use the complete Level 2 sphere or the two agreeing Level 202 cuts named in each receipt.

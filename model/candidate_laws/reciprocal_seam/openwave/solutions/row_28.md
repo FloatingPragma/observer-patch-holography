@@ -1,5 +1,7 @@
 # Row 28 · Cosmological constant
 
+Four Level 202 reporters reconstruct one acyclic credited order on 379 covered events. The 185 events common to all four carry the same predecessors. A finite theorem gives uniqueness on these covered histories for a fixed event identity and past-complete dependency rule. Counting all consultations gives a different causal relation. The physical signal and proper-clock identifications remain open. [Shared causal order and clock interpretations](../row_28/comoving_echo/shared_order/README.md)
+
 Observer 0 and the beacon whose snapshot it consulted share 89 distinct origin reports at the first launch and 5,119 at the seventh on Level 202. A fixed-density, shape-preserving spatial interpretation would require the separation to grow by a factor of 3.860. On the constant-rate vacuum branch, seven clocked returns allow a scale ratio at most 1.012 at simultaneous 99% confidence if the same beacon is freely comoving and its signals follow prompt null paths. Both admissible clock and propagation assignments and the decoded spatial information need independent qualification. [A spatial-volume implication and matched readouts](../row_28/comoving_echo/volume_bridge/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-28](../../../../evaluation/openwave_criteria.json)):

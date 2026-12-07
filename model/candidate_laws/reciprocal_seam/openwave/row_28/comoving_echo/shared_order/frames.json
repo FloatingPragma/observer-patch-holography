@@ -1,0 +1,28 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "native_order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "central_owner_offset": 1597151118,
+  "beacon_owner_offset": 1597151106,
+  "events": 19,
+  "frames": [
+    {
+      "velocity": "-3/5",
+      "ordered_pairs": 81,
+      "spacelike_pairs": 90,
+      "home_preparation_to_beacon_first_update": "725/4",
+      "home_first_update_to_beacon_first_update": "225/4"
+    },
+    {
+      "velocity": "3/5",
+      "ordered_pairs": 81,
+      "spacelike_pairs": 90,
+      "home_preparation_to_beacon_first_update": "275/4",
+      "home_first_update_to_beacon_first_update": "-225/4"
+    }
+  ],
+  "scope": "Coordinate descriptions of a supplied nonplanar placement of the recorded order. No native velocity or clock calibration is inferred."
+}

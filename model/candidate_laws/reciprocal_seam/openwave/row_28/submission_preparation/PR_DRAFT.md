@@ -1,5 +1,7 @@
 # OW-28 draft · Recover the vacuum amplitude from the Level 202 observer's horizon
 
+Four Level 202 reporters reconstruct one acyclic credited order on 379 covered events. The 185 events common to all four carry the same predecessors. A finite theorem gives uniqueness on these covered histories for a fixed event identity and past-complete dependency rule. Counting all consultations gives a different causal relation. The physical signal and proper-clock identifications remain open. [Shared causal order and clock interpretations](../../row_28/comoving_echo/shared_order/README.md)
+
 **HOLD · Research draft only.** Include this gravity-related cosmology row separately. OpenWave asks for a mechanism-derived, unfitted cosmological constant, with explicit gaps and a falsifier. The official M10 cell is 🚧. Level 202 is a specified OPH input for this universe, not a number claimed to emerge in this test. [Official test](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#L132) · [Current cell](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#L464) · [Pin and common audit](../../gravity_submissions/README.md)
 
 ## Draft result and exact scope

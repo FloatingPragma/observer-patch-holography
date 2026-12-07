@@ -1,5 +1,7 @@
 # The causal past of two Level 202 observers
 
+Four Level 202 reporters reconstruct one acyclic credited order on 379 covered events. The 185 events common to all four carry the same predecessors. A finite theorem gives uniqueness on these covered histories for a fixed event identity and past-complete dependency rule. Counting all consultations gives a different causal relation. The physical signal and proper-clock identifications remain open. [Past-complete gluing, two frame descriptions and an independent clock test](../../openwave/row_28/comoving_echo/shared_order/README.md)
+
 The [minimal causal-reading comparison](CAUSAL_READING.md) checks the exact (3+1) chart on both electric cuts and identifies the first direct dependence that separates productive ancestry from all consultations.
 
 Observer 0's first 16 productive updates incorporated 343 other observers' original readings and retained its own. Reproducing each supplying observer's preceding journal exposes the record dependencies behind those 344 origin facts. The complete past of observer 0's sixteenth update contains 1,951 preparation and commit events at the same 344 observers. Its 5,878 direct dependencies comprise 1,607 local preceding snapshots and 4,271 peer snapshots that delivered new readings. [Audit receipt](observer-past.json)

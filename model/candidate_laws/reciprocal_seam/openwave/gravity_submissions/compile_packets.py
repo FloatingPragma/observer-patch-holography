@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[5]
 OW = Path("model/candidate_laws/reciprocal_seam/openwave")
 REPOSITORY = "https://github.com/FloatingPragma/observer-patch-holography"
 MASS_GRAVITY = "model.candidate_laws.reciprocal_seam.openwave.row_26.mass_gravity"
+SHARED_ORDER = "model.candidate_laws.reciprocal_seam.openwave.row_28.comoving_echo.shared_order"
 PAPER = "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
 
 
@@ -46,7 +47,13 @@ def compile_row(row, commit, output):
         "the packages in model/requirements.txt. These use the included finite evidence.\n"
         f"  python -B -m {MASS_GRAVITY}.two_nulls\n"
         f"  python -B -m {MASS_GRAVITY}.release.native_passage\n"
-        f"  python -B -m {MASS_GRAVITY}.stress.strain.comparison\n\n"
+        f"  python -B -m {MASS_GRAVITY}.stress.strain.comparison\n"
+        f"  python -B -m {MASS_GRAVITY}.common_geometry.clock.measure\n"
+        f"  python -B -m {MASS_GRAVITY}.common_geometry.matter.probe\n"
+        f"  python -B -m {MASS_GRAVITY}.common_geometry.forecast\n"
+        f"  python -B -m {MASS_GRAVITY}.common_geometry.conformal\n"
+        f"  python -B -m {SHARED_ORDER}.measure\n"
+        f"  python -B -m {SHARED_ORDER}.frames\n\n"
         "With the archived Level 2 and both Level 202 cuts available, set "
         "OPH_OBSERVATIONS to the release's observations directory and run\n"
         f'  python -B -m {MASS_GRAVITY}.clock.remote --archive "$OPH_OBSERVATIONS"\n'

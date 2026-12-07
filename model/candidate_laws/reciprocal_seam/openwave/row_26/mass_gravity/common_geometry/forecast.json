@@ -1,0 +1,320 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "source_sha256": {
+    "source": "47bd8f276ede67508a0bd5d1353c3f79fc9855e743c9a1cfd15ab4dfe66227d7",
+    "rail": "dce0d589ea822994d962ffd0ffe20e7a5290c13b37e94f9a468d4f3e8df25ca6",
+    "clock": "d4dab092a64e1cd88a6143604b6b1bc38e9b63fb017ce06223df3581fcb5bff2"
+  },
+  "seed": 2026120731,
+  "reference_shots_per_basis": 16777216,
+  "panels": {
+    "level2": {
+      "source_dimer": [
+        82,
+        94
+      ],
+      "rail": [
+        83,
+        81
+      ],
+      "guard_clock_owner": 94,
+      "reference_bank": {
+        "start": [
+          8388372,
+          16777216,
+          8390914
+        ],
+        "port": [
+          [
+            [
+              5134251,
+              3426687
+            ],
+            [
+              4668141,
+              4330625
+            ]
+          ],
+          [
+            [
+              4684687,
+              4314173
+            ],
+            [
+              2312126,
+              5167693
+            ]
+          ]
+        ],
+        "stock": [
+          13891632,
+          2097561,
+          7699553
+        ]
+      },
+      "reference_clock_and_stock_fit": {
+        "local_duration": [
+          0.2970109,
+          0.3030482
+        ],
+        "frequency": [
+          7.9690544,
+          8.158288
+        ],
+        "exchange": [
+          0.94463,
+          1.0608184
+        ],
+        "detuning": [
+          -8.1915618,
+          -7.8143535
+        ]
+      },
+      "source_detuning": 0,
+      "exchange_source": 1,
+      "exchange_probe": 1,
+      "probe_baseline_detuning": -8,
+      "contact_change_at_source": -8,
+      "predicted_joint_contact": -16,
+      "held": [
+        {
+          "local_hand_time": [
+            0.2468531911289073,
+            0.2528903356762626
+          ],
+          "expected_lower_upper": [
+            0.005427419,
+            0.0055880505
+          ],
+          "observed_lower_upper": [
+            0.005410730838775635,
+            0.005598545074462891
+          ],
+          "tolerance": 0.0019909065
+        },
+        {
+          "local_hand_time": [
+            0.49706074321058547,
+            0.5030978877579408
+          ],
+          "expected_lower_upper": [
+            0.0075743282,
+            0.0052013493
+          ],
+          "observed_lower_upper": [
+            0.0075601935386657715,
+            0.005198180675506592
+          ],
+          "tolerance": 0.0019909065
+        }
+      ]
+    },
+    "level202-r3000": {
+      "source_dimer": [
+        1597173372,
+        1597173375
+      ],
+      "rail": [
+        1597173361,
+        1597173338
+      ],
+      "guard_clock_owner": 1597173375,
+      "reference_bank": {
+        "start": [
+          8391074,
+          16777216,
+          8388161
+        ],
+        "port": [
+          [
+            [
+              5132958,
+              3424821
+            ],
+            [
+              4668378,
+              4335081
+            ]
+          ],
+          [
+            [
+              4681423,
+              4311380
+            ],
+            [
+              2307502,
+              5170239
+            ]
+          ]
+        ],
+        "stock": [
+          8391004,
+          16403242,
+          5909789
+        ]
+      },
+      "reference_clock_and_stock_fit": {
+        "local_duration": [
+          0.2970936,
+          0.3031308
+        ],
+        "frequency": [
+          0.9760856,
+          1.0233409
+        ],
+        "exchange": [
+          0.9505088,
+          1.0510043
+        ],
+        "detuning": [
+          -0.0124636,
+          0.010454
+        ]
+      },
+      "source_detuning": 0,
+      "exchange_source": 1,
+      "exchange_probe": 1,
+      "probe_baseline_detuning": 0,
+      "contact_change_at_source": -8,
+      "predicted_joint_contact": -16,
+      "held": [
+        {
+          "local_hand_time": [
+            0.24720934715405524,
+            0.25324649170141056
+          ],
+          "expected_lower_upper": [
+            0.0091940717,
+            0.009580953
+          ],
+          "observed_lower_upper": [
+            0.009203553199768066,
+            0.009560167789459229
+          ],
+          "tolerance": 0.0019909065
+        },
+        {
+          "local_hand_time": [
+            0.49659369790119673,
+            0.502630842448552
+          ],
+          "expected_lower_upper": [
+            0.0295173431,
+            0.0334893673
+          ],
+          "observed_lower_upper": [
+            0.029621005058288574,
+            0.033580124378204346
+          ],
+          "tolerance": 0.0019909065
+        }
+      ]
+    },
+    "level202-r7904": {
+      "source_dimer": [
+        1597173372,
+        1597173375
+      ],
+      "rail": [
+        1597173361,
+        1597173338
+      ],
+      "guard_clock_owner": 1597173375,
+      "reference_bank": {
+        "start": [
+          8390433,
+          16777216,
+          8389725
+        ],
+        "port": [
+          [
+            [
+              5133940,
+              3426286
+            ],
+            [
+              4668988,
+              4333816
+            ]
+          ],
+          [
+            [
+              4684512,
+              4314377
+            ],
+            [
+              2310832,
+              5167684
+            ]
+          ]
+        ],
+        "stock": [
+          8390861,
+          16401179,
+          5912233
+        ]
+      },
+      "reference_clock_and_stock_fit": {
+        "local_duration": [
+          0.2969356,
+          0.3029729
+        ],
+        "frequency": [
+          0.9759281,
+          1.0231794
+        ],
+        "exchange": [
+          0.9503604,
+          1.050833
+        ],
+        "detuning": [
+          -0.0124003,
+          0.0105091
+        ]
+      },
+      "source_detuning": 0,
+      "exchange_source": 1,
+      "exchange_probe": 1,
+      "probe_baseline_detuning": 0,
+      "contact_change_at_source": -8,
+      "predicted_joint_contact": -16,
+      "held": [
+        {
+          "local_hand_time": [
+            0.24686903928358248,
+            0.2529061838309378
+          ],
+          "expected_lower_upper": [
+            0.0091783292,
+            0.0095626913
+          ],
+          "observed_lower_upper": [
+            0.009133219718933105,
+            0.009562313556671143
+          ],
+          "tolerance": 0.0019909065
+        },
+        {
+          "local_hand_time": [
+            0.49669503800896103,
+            0.5027321825563164
+          ],
+          "expected_lower_upper": [
+            0.0295303375,
+            0.0335034409
+          ],
+          "observed_lower_upper": [
+            0.029587507247924805,
+            0.033544063568115234
+          ],
+          "tolerance": 0.0019909065
+        }
+      ]
+    }
+  }
+}

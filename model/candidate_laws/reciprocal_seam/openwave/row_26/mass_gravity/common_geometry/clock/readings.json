@@ -1,0 +1,2723 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_sha256": {
+    "ranging.json": "49eb71c40a53fb5c455cc17f77cbb7250e9ea266111c6662749d20c44bceb484",
+    "ruler.json": "87ce44dfca03033682105c72f3503af16d31f9549fc3fd110a04926406a6ef23",
+    "spectroscopy.json": "47bd8f276ede67508a0bd5d1353c3f79fc9855e743c9a1cfd15ab4dfe66227d7"
+  },
+  "measured_preparation_sha256": "d4467139c9c6d3588b752655f2d06f742339b2758b38a9c8bfba8256326d24be",
+  "seed": 2026120747,
+  "shots_per_port_or_held_probability": 8388608,
+  "shots_per_joint_parity_location": 131072,
+  "simultaneous_coverage": 0.99,
+  "declared_clock_dwell": "\u03c0/8",
+  "exact_halfturn_dwell": "\u03c0/\u221a65",
+  "exact_halfturn_correlations_first_minus_reversed": [
+    "2016/4225",
+    "-2016/4225"
+  ],
+  "panels": {
+    "level2": {
+      "owners": [
+        82,
+        94
+      ],
+      "withdraw_left_then_right_contact": [
+        [
+          82,
+          83
+        ],
+        [
+          89,
+          94
+        ]
+      ],
+      "generator_detuning_and_exchange": {
+        "intact": [
+          "0",
+          "1"
+        ],
+        "left": [
+          "-8",
+          "1"
+        ],
+        "right": [
+          "8",
+          "1"
+        ],
+        "symmetric": [
+          "0",
+          "1"
+        ]
+      },
+      "matched_orders": {
+        "left_right": {
+          "source": {
+            "ordered_settings": [
+              "left",
+              "right"
+            ],
+            "parity_then_position_counts": [
+              48629,
+              17015,
+              17057,
+              48371
+            ],
+            "expected_tagged_location": 0.477090726587,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              0.4668347,
+              0.4933704
+            ],
+            "minimum_signed_correlation_from_independent_clock_boxes": 0.36331
+          },
+          "material_clocks": {
+            "held_clock": [
+              315,
+              312
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2607570,
+                  1399734
+                ],
+                [
+                  2607744,
+                  1400326
+                ],
+                [
+                  8388608,
+                  4192386
+                ]
+              ],
+              [
+                [
+                  2436401,
+                  2024199
+                ],
+                [
+                  1579695,
+                  2596012
+                ],
+                [
+                  8069620,
+                  5802226
+                ]
+              ],
+              [
+                [
+                  1962093,
+                  2468781
+                ],
+                [
+                  240885,
+                  1754984
+                ],
+                [
+                  7159427,
+                  7160041
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3799114,
+                    0.4034286
+                  ],
+                  [
+                    0.3875753,
+                    0.3965581
+                  ],
+                  [
+                    0.389063,
+                    0.3984448
+                  ]
+                ],
+                "common": [
+                  0.389063,
+                  0.3965581
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3814101,
+                    0.4049272
+                  ],
+                  [
+                    0.3885673,
+                    0.3975501
+                  ],
+                  [
+                    0.3875141,
+                    0.396896
+                  ]
+                ],
+                "common": [
+                  0.3885673,
+                  0.396896
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "2/9",
+              "reply_at_sender": "2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-2/9",
+              "reply_at_sender": "-2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "right_left": {
+          "source": {
+            "ordered_settings": [
+              "right",
+              "left"
+            ],
+            "parity_then_position_counts": [
+              17096,
+              48613,
+              48193,
+              17170
+            ],
+            "expected_tagged_location": -0.477090726587,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.4904102,
+              -0.4638745
+            ],
+            "minimum_signed_correlation_from_independent_clock_boxes": 0.35914
+          },
+          "material_clocks": {
+            "held_clock": [
+              315,
+              312
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2609229,
+                  1397335
+                ],
+                [
+                  2609656,
+                  1397958
+                ],
+                [
+                  8388608,
+                  4194402
+                ]
+              ],
+              [
+                [
+                  2433938,
+                  2022041
+                ],
+                [
+                  1579168,
+                  2593217
+                ],
+                [
+                  8070409,
+                  5799093
+                ]
+              ],
+              [
+                [
+                  1963518,
+                  2468841
+                ],
+                [
+                  241311,
+                  1757964
+                ],
+                [
+                  7157837,
+                  7160782
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3810013,
+                    0.4045185
+                  ],
+                  [
+                    0.3881397,
+                    0.3971225
+                  ],
+                  [
+                    0.3878204,
+                    0.3972023
+                  ]
+                ],
+                "common": [
+                  0.3881397,
+                  0.3971225
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3810181,
+                    0.4045353
+                  ],
+                  [
+                    0.3878656,
+                    0.3968485
+                  ],
+                  [
+                    0.3886691,
+                    0.398051
+                  ]
+                ],
+                "common": [
+                  0.3886691,
+                  0.3968485
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "2/9",
+              "reply_at_sender": "2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-2/9",
+              "reply_at_sender": "-2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "intact_symmetric": {
+          "source": {
+            "ordered_settings": [
+              "intact",
+              "symmetric"
+            ],
+            "parity_then_position_counts": [
+              32629,
+              32671,
+              32927,
+              32845
+            ],
+            "expected_tagged_location": 0.0,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0142139,
+              0.0123218
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              315,
+              312
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2607940,
+                  1398548
+                ],
+                [
+                  2610693,
+                  1397061
+                ],
+                [
+                  8388608,
+                  4194308
+                ]
+              ],
+              [
+                [
+                  2434950,
+                  2023862
+                ],
+                [
+                  1578332,
+                  2594318
+                ],
+                [
+                  8070321,
+                  5799507
+                ]
+              ],
+              [
+                [
+                  1963639,
+                  2466933
+                ],
+                [
+                  240781,
+                  1754517
+                ],
+                [
+                  7161282,
+                  7158809
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3808964,
+                    0.4044135
+                  ],
+                  [
+                    0.3885706,
+                    0.3975534
+                  ],
+                  [
+                    0.387942,
+                    0.3973239
+                  ]
+                ],
+                "common": [
+                  0.3885706,
+                  0.3973239
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3798009,
+                    0.4033181
+                  ],
+                  [
+                    0.3884263,
+                    0.3974091
+                  ],
+                  [
+                    0.3876564,
+                    0.3970382
+                  ]
+                ],
+                "common": [
+                  0.3884263,
+                  0.3970382
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "2/9",
+              "reply_at_sender": "2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-2/9",
+              "reply_at_sender": "-2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "symmetric_intact": {
+          "source": {
+            "ordered_settings": [
+              "symmetric",
+              "intact"
+            ],
+            "parity_then_position_counts": [
+              33076,
+              32798,
+              32324,
+              32874
+            ],
+            "expected_tagged_location": 0.0,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0069507,
+              0.019585
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              315,
+              312
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2608484,
+                  1396659
+                ],
+                [
+                  2608099,
+                  1396242
+                ],
+                [
+                  8388608,
+                  4195187
+                ]
+              ],
+              [
+                [
+                  2434660,
+                  2024893
+                ],
+                [
+                  1577534,
+                  2595028
+                ],
+                [
+                  8069219,
+                  5799771
+                ]
+              ],
+              [
+                [
+                  1964820,
+                  2469174
+                ],
+                [
+                  241491,
+                  1755191
+                ],
+                [
+                  7159666,
+                  7161630
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3826426,
+                    0.4061597
+                  ],
+                  [
+                    0.3889626,
+                    0.3979454
+                  ],
+                  [
+                    0.3878912,
+                    0.397273
+                  ]
+                ],
+                "common": [
+                  0.3889626,
+                  0.397273
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3791866,
+                    0.4027038
+                  ],
+                  [
+                    0.3880271,
+                    0.3970099
+                  ],
+                  [
+                    0.3882457,
+                    0.3976275
+                  ]
+                ],
+                "common": [
+                  0.3882457,
+                  0.3970099
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "2/9",
+              "reply_at_sender": "2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-2/9",
+              "reply_at_sender": "-2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "left_left": {
+          "source": {
+            "ordered_settings": [
+              "left",
+              "left"
+            ],
+            "parity_then_position_counts": [
+              32879,
+              32758,
+              32789,
+              32646
+            ],
+            "expected_tagged_location": 0.000147104746,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0134357,
+              0.0131
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              315,
+              312
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2608074,
+                  1397045
+                ],
+                [
+                  2610548,
+                  1398297
+                ],
+                [
+                  8388608,
+                  4194487
+                ]
+              ],
+              [
+                [
+                  2433904,
+                  2023914
+                ],
+                [
+                  1578345,
+                  2595649
+                ],
+                [
+                  8069871,
+                  5800614
+                ]
+              ],
+              [
+                [
+                  1963072,
+                  2467586
+                ],
+                [
+                  241061,
+                  1758200
+                ],
+                [
+                  7159872,
+                  7160761
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.382145,
+                    0.4056622
+                  ],
+                  [
+                    0.3883312,
+                    0.397314
+                  ],
+                  [
+                    0.3881842,
+                    0.3975661
+                  ]
+                ],
+                "common": [
+                  0.3883312,
+                  0.397314
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3799337,
+                    0.4034508
+                  ],
+                  [
+                    0.3875623,
+                    0.3965451
+                  ],
+                  [
+                    0.3879383,
+                    0.3973202
+                  ]
+                ],
+                "common": [
+                  0.3879383,
+                  0.3965451
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "2/9",
+              "reply_at_sender": "2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-2/9",
+              "reply_at_sender": "-2/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        }
+      },
+      "extra_field_turnaround_control": [
+        {
+          "first_at_receiver": "2/9",
+          "reply_at_sender": "2/9",
+          "emission": [
+            "1",
+            "1"
+          ],
+          "receiver_mark": [
+            "1",
+            "2/9"
+          ],
+          "receiver_reply": [
+            "2/9",
+            "-59/81"
+          ],
+          "return_mark": [
+            "-29/81",
+            "-701/729"
+          ],
+          "raw_radar_range": "3/2",
+          "corrected_radar_range": "1"
+        },
+        {
+          "first_at_receiver": "-2/9",
+          "reply_at_sender": "-2/9",
+          "emission": [
+            "1",
+            "1"
+          ],
+          "receiver_mark": [
+            "1",
+            "4/9"
+          ],
+          "receiver_reply": [
+            "4/9",
+            "-29/81"
+          ],
+          "return_mark": [
+            "-59/81",
+            "-811/729"
+          ],
+          "raw_radar_range": "3/2",
+          "corrected_radar_range": "1"
+        }
+      ]
+    },
+    "level202-r3000": {
+      "owners": [
+        1597173372,
+        1597173375
+      ],
+      "withdraw_left_then_right_contact": [
+        [
+          1597173361,
+          1597173372
+        ],
+        [
+          1597173373,
+          1597173375
+        ]
+      ],
+      "generator_detuning_and_exchange": {
+        "intact": [
+          "0",
+          "1"
+        ],
+        "left": [
+          "-8",
+          "1"
+        ],
+        "right": [
+          "8",
+          "1"
+        ],
+        "symmetric": [
+          "0",
+          "1"
+        ]
+      },
+      "matched_orders": {
+        "left_right": {
+          "source": {
+            "ordered_settings": [
+              "left",
+              "right"
+            ],
+            "parity_then_position_counts": [
+              48332,
+              17065,
+              17032,
+              48643
+            ],
+            "expected_tagged_location": 0.477090726587,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              0.4664532,
+              0.4929889
+            ],
+            "minimum_signed_correlation_from_independent_clock_boxes": 0.35463
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2609446,
+                  1397859
+                ],
+                [
+                  2608730,
+                  1397585
+                ],
+                [
+                  8388608,
+                  4194117
+                ]
+              ],
+              [
+                [
+                  2437219,
+                  2022804
+                ],
+                [
+                  1577307,
+                  2594241
+                ],
+                [
+                  8069336,
+                  5800832
+                ]
+              ],
+              [
+                [
+                  1963076,
+                  2469180
+                ],
+                [
+                  241154,
+                  1755837
+                ],
+                [
+                  7160318,
+                  7161103
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3800679,
+                    0.4035851
+                  ],
+                  [
+                    0.3886804,
+                    0.3976632
+                  ],
+                  [
+                    0.3883693,
+                    0.3977511
+                  ]
+                ],
+                "common": [
+                  0.3886804,
+                  0.3976632
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3819666,
+                    0.4054837
+                  ],
+                  [
+                    0.3878843,
+                    0.3968671
+                  ],
+                  [
+                    0.3878239,
+                    0.3972058
+                  ]
+                ],
+                "common": [
+                  0.3878843,
+                  0.3968671
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "right_left": {
+          "source": {
+            "ordered_settings": [
+              "right",
+              "left"
+            ],
+            "parity_then_position_counts": [
+              17156,
+              48547,
+              48365,
+              17004
+            ],
+            "expected_tagged_location": -0.477090726587,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.4920276,
+              -0.4654919
+            ],
+            "minimum_signed_correlation_from_independent_clock_boxes": 0.36073
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2606432,
+                  1397146
+                ],
+                [
+                  2609191,
+                  1399806
+                ],
+                [
+                  8388608,
+                  4196746
+                ]
+              ],
+              [
+                [
+                  2433256,
+                  2023085
+                ],
+                [
+                  1579799,
+                  2594633
+                ],
+                [
+                  8068799,
+                  5800465
+                ]
+              ],
+              [
+                [
+                  1964226,
+                  2466791
+                ],
+                [
+                  241578,
+                  1756847
+                ],
+                [
+                  7160123,
+                  7160695
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3818613,
+                    0.4053785
+                  ],
+                  [
+                    0.3876239,
+                    0.3966067
+                  ],
+                  [
+                    0.3877107,
+                    0.3970925
+                  ]
+                ],
+                "common": [
+                  0.3877107,
+                  0.3966067
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.379325,
+                    0.4028422
+                  ],
+                  [
+                    0.388185,
+                    0.3971678
+                  ],
+                  [
+                    0.3878198,
+                    0.3972017
+                  ]
+                ],
+                "common": [
+                  0.388185,
+                  0.3971678
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "intact_symmetric": {
+          "source": {
+            "ordered_settings": [
+              "intact",
+              "symmetric"
+            ],
+            "parity_then_position_counts": [
+              32927,
+              32961,
+              32584,
+              32600
+            ],
+            "expected_tagged_location": 0.0,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0134052,
+              0.0131305
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2608701,
+                  1398607
+                ],
+                [
+                  2606309,
+                  1397908
+                ],
+                [
+                  8388608,
+                  4195554
+                ]
+              ],
+              [
+                [
+                  2432849,
+                  2019818
+                ],
+                [
+                  1580469,
+                  2595002
+                ],
+                [
+                  8068516,
+                  5801661
+                ]
+              ],
+              [
+                [
+                  1963640,
+                  2470504
+                ],
+                [
+                  241327,
+                  1755595
+                ],
+                [
+                  7159546,
+                  7160736
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3794366,
+                    0.4029537
+                  ],
+                  [
+                    0.3879186,
+                    0.3969014
+                  ],
+                  [
+                    0.3882841,
+                    0.397666
+                  ]
+                ],
+                "common": [
+                  0.3882841,
+                  0.3969014
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3822219,
+                    0.405739
+                  ],
+                  [
+                    0.3886136,
+                    0.3975964
+                  ],
+                  [
+                    0.3876348,
+                    0.3970167
+                  ]
+                ],
+                "common": [
+                  0.3886136,
+                  0.3970167
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "symmetric_intact": {
+          "source": {
+            "ordered_settings": [
+              "symmetric",
+              "intact"
+            ],
+            "parity_then_position_counts": [
+              32740,
+              32732,
+              32677,
+              32923
+            ],
+            "expected_tagged_location": 0.0,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.01133,
+              0.0152057
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2608131,
+                  1399692
+                ],
+                [
+                  2608207,
+                  1398485
+                ],
+                [
+                  8388608,
+                  4193883
+                ]
+              ],
+              [
+                [
+                  2435016,
+                  2023022
+                ],
+                [
+                  1578599,
+                  2597003
+                ],
+                [
+                  8069281,
+                  5799553
+                ]
+              ],
+              [
+                [
+                  1962530,
+                  2468412
+                ],
+                [
+                  241757,
+                  1756214
+                ],
+                [
+                  7159336,
+                  7159143
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.379762,
+                    0.4032792
+                  ],
+                  [
+                    0.3882769,
+                    0.3972597
+                  ],
+                  [
+                    0.3881484,
+                    0.3975303
+                  ]
+                ],
+                "common": [
+                  0.3882769,
+                  0.3972597
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.381251,
+                    0.4047681
+                  ],
+                  [
+                    0.3879594,
+                    0.3969422
+                  ],
+                  [
+                    0.3879357,
+                    0.3973176
+                  ]
+                ],
+                "common": [
+                  0.3879594,
+                  0.3969422
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "left_left": {
+          "source": {
+            "ordered_settings": [
+              "left",
+              "left"
+            ],
+            "parity_then_position_counts": [
+              32516,
+              32725,
+              32810,
+              33021
+            ],
+            "expected_tagged_location": 0.000147104746,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0132526,
+              0.0132831
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2607993,
+                  1398445
+                ],
+                [
+                  2607819,
+                  1395841
+                ],
+                [
+                  8388608,
+                  4196261
+                ]
+              ],
+              [
+                [
+                  2434799,
+                  2022479
+                ],
+                [
+                  1580425,
+                  2595076
+                ],
+                [
+                  8070533,
+                  5797441
+                ]
+              ],
+              [
+                [
+                  1963166,
+                  2471851
+                ],
+                [
+                  241094,
+                  1757288
+                ],
+                [
+                  7159983,
+                  7161943
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3802966,
+                    0.4038138
+                  ],
+                  [
+                    0.3884033,
+                    0.3973861
+                  ],
+                  [
+                    0.387002,
+                    0.3963839
+                  ]
+                ],
+                "common": [
+                  0.3884033,
+                  0.3963839
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3820833,
+                    0.4056004
+                  ],
+                  [
+                    0.3882477,
+                    0.3972306
+                  ],
+                  [
+                    0.388878,
+                    0.3982599
+                  ]
+                ],
+                "common": [
+                  0.388878,
+                  0.3972306
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        }
+      },
+      "extra_field_turnaround_control": [
+        {
+          "first_at_receiver": "1/9",
+          "reply_at_sender": "1/9",
+          "emission": [
+            "1",
+            "1"
+          ],
+          "receiver_mark": [
+            "1",
+            "2/9"
+          ],
+          "receiver_reply": [
+            "2/9",
+            "-59/81"
+          ],
+          "return_mark": [
+            "-29/81",
+            "-701/729"
+          ],
+          "raw_radar_range": "3/2",
+          "corrected_radar_range": "1"
+        },
+        {
+          "first_at_receiver": "-1/9",
+          "reply_at_sender": "-1/9",
+          "emission": [
+            "1",
+            "1"
+          ],
+          "receiver_mark": [
+            "1",
+            "4/9"
+          ],
+          "receiver_reply": [
+            "4/9",
+            "-29/81"
+          ],
+          "return_mark": [
+            "-59/81",
+            "-811/729"
+          ],
+          "raw_radar_range": "3/2",
+          "corrected_radar_range": "1"
+        }
+      ]
+    },
+    "level202-r7904": {
+      "owners": [
+        1597173372,
+        1597173375
+      ],
+      "withdraw_left_then_right_contact": [
+        [
+          1597173361,
+          1597173372
+        ],
+        [
+          1597173373,
+          1597173375
+        ]
+      ],
+      "generator_detuning_and_exchange": {
+        "intact": [
+          "0",
+          "1"
+        ],
+        "left": [
+          "-8",
+          "1"
+        ],
+        "right": [
+          "8",
+          "1"
+        ],
+        "symmetric": [
+          "0",
+          "1"
+        ]
+      },
+      "matched_orders": {
+        "left_right": {
+          "source": {
+            "ordered_settings": [
+              "left",
+              "right"
+            ],
+            "parity_then_position_counts": [
+              48284,
+              17144,
+              17252,
+              48392
+            ],
+            "expected_tagged_location": 0.477090726587,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              0.4618908,
+              0.4884266
+            ],
+            "minimum_signed_correlation_from_independent_clock_boxes": 0.35927
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2607411,
+                  1397737
+                ],
+                [
+                  2607902,
+                  1398759
+                ],
+                [
+                  8388608,
+                  4191304
+                ]
+              ],
+              [
+                [
+                  2437148,
+                  2023568
+                ],
+                [
+                  1580702,
+                  2596459
+                ],
+                [
+                  8069027,
+                  5799872
+                ]
+              ],
+              [
+                [
+                  1960739,
+                  2469317
+                ],
+                [
+                  241604,
+                  1755433
+                ],
+                [
+                  7159705,
+                  7159666
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3805537,
+                    0.4040708
+                  ],
+                  [
+                    0.3877216,
+                    0.3967044
+                  ],
+                  [
+                    0.3888567,
+                    0.3982386
+                  ]
+                ],
+                "common": [
+                  0.3888567,
+                  0.3967044
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3828285,
+                    0.4063456
+                  ],
+                  [
+                    0.3886327,
+                    0.3976155
+                  ],
+                  [
+                    0.3878683,
+                    0.3972501
+                  ]
+                ],
+                "common": [
+                  0.3886327,
+                  0.3972501
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "right_left": {
+          "source": {
+            "ordered_settings": [
+              "right",
+              "left"
+            ],
+            "parity_then_position_counts": [
+              17179,
+              48404,
+              48322,
+              17167
+            ],
+            "expected_tagged_location": -0.477090726587,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.4891895,
+              -0.4626538
+            ],
+            "minimum_signed_correlation_from_independent_clock_boxes": 0.35823
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2610886,
+                  1397173
+                ],
+                [
+                  2608523,
+                  1399056
+                ],
+                [
+                  8388608,
+                  4195771
+                ]
+              ],
+              [
+                [
+                  2434939,
+                  2024010
+                ],
+                [
+                  1578151,
+                  2594870
+                ],
+                [
+                  8067893,
+                  5801117
+                ]
+              ],
+              [
+                [
+                  1963858,
+                  2468446
+                ],
+                [
+                  240136,
+                  1756656
+                ],
+                [
+                  7159470,
+                  7162509
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3817965,
+                    0.4053136
+                  ],
+                  [
+                    0.3881752,
+                    0.397158
+                  ],
+                  [
+                    0.3881695,
+                    0.3975513
+                  ]
+                ],
+                "common": [
+                  0.3881752,
+                  0.397158
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3800291,
+                    0.4035462
+                  ],
+                  [
+                    0.3879438,
+                    0.3969266
+                  ],
+                  [
+                    0.3880092,
+                    0.3973911
+                  ]
+                ],
+                "common": [
+                  0.3880092,
+                  0.3969266
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "intact_symmetric": {
+          "source": {
+            "ordered_settings": [
+              "intact",
+              "symmetric"
+            ],
+            "parity_then_position_counts": [
+              32831,
+              32747,
+              32716,
+              32778
+            ],
+            "expected_tagged_location": 0.0,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.012154,
+              0.0143818
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2609227,
+                  1395853
+                ],
+                [
+                  2609183,
+                  1398688
+                ],
+                [
+                  8388608,
+                  4195317
+                ]
+              ],
+              [
+                [
+                  2435797,
+                  2023582
+                ],
+                [
+                  1579373,
+                  2595456
+                ],
+                [
+                  8069727,
+                  5800555
+                ]
+              ],
+              [
+                [
+                  1961192,
+                  2469446
+                ],
+                [
+                  241705,
+                  1754835
+                ],
+                [
+                  7160431,
+                  7159234
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3821023,
+                    0.4056194
+                  ],
+                  [
+                    0.3880034,
+                    0.3969862
+                  ],
+                  [
+                    0.3879865,
+                    0.3973683
+                  ]
+                ],
+                "common": [
+                  0.3880034,
+                  0.3969862
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3822013,
+                    0.4057184
+                  ],
+                  [
+                    0.388491,
+                    0.3974738
+                  ],
+                  [
+                    0.3875865,
+                    0.3969684
+                  ]
+                ],
+                "common": [
+                  0.388491,
+                  0.3969684
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "symmetric_intact": {
+          "source": {
+            "ordered_settings": [
+              "symmetric",
+              "intact"
+            ],
+            "parity_then_position_counts": [
+              32713,
+              32554,
+              32792,
+              33013
+            ],
+            "expected_tagged_location": 0.0,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0103687,
+              0.016167
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2609386,
+                  1399448
+                ],
+                [
+                  2608142,
+                  1398399
+                ],
+                [
+                  8388608,
+                  4194379
+                ]
+              ],
+              [
+                [
+                  2436005,
+                  2021838
+                ],
+                [
+                  1578853,
+                  2594718
+                ],
+                [
+                  8069420,
+                  5798703
+                ]
+              ],
+              [
+                [
+                  1962171,
+                  2467938
+                ],
+                [
+                  241672,
+                  1755217
+                ],
+                [
+                  7161171,
+                  7161064
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3789977,
+                    0.4025149
+                  ],
+                  [
+                    0.3881615,
+                    0.3971443
+                  ],
+                  [
+                    0.3878302,
+                    0.3972121
+                  ]
+                ],
+                "common": [
+                  0.3881615,
+                  0.3971443
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3822197,
+                    0.4057369
+                  ],
+                  [
+                    0.3883177,
+                    0.3973005
+                  ],
+                  [
+                    0.3881502,
+                    0.397532
+                  ]
+                ],
+                "common": [
+                  0.3883177,
+                  0.3973005
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        },
+        "left_left": {
+          "source": {
+            "ordered_settings": [
+              "left",
+              "left"
+            ],
+            "parity_then_position_counts": [
+              32891,
+              33070,
+              32422,
+              32689
+            ],
+            "expected_tagged_location": 0.000147104746,
+            "expected_untagged_left_probability": "1/2",
+            "measured_tagged_location": [
+              -0.0125965,
+              0.0139393
+            ]
+          },
+          "material_clocks": {
+            "held_clock": [
+              1597173339,
+              1597173337
+            ],
+            "frequencies": [
+              "(5\u2212\u221a5)/2",
+              "(5+\u221a5)/2",
+              "1"
+            ],
+            "counts_at_start_switch_finish": [
+              [
+                [
+                  2609127,
+                  1396793
+                ],
+                [
+                  2609885,
+                  1397568
+                ],
+                [
+                  8388608,
+                  4192969
+                ]
+              ],
+              [
+                [
+                  2435467,
+                  2022913
+                ],
+                [
+                  1578882,
+                  2594060
+                ],
+                [
+                  8068576,
+                  5799692
+                ]
+              ],
+              [
+                [
+                  1963432,
+                  2468002
+                ],
+                [
+                  241986,
+                  1754738
+                ],
+                [
+                  7160802,
+                  7158890
+                ]
+              ]
+            ],
+            "elapsed_per_leg": [
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3813001,
+                    0.4048173
+                  ],
+                  [
+                    0.3883221,
+                    0.3973049
+                  ],
+                  [
+                    0.3884613,
+                    0.3978431
+                  ]
+                ],
+                "common": [
+                  0.3884613,
+                  0.3973049
+                ]
+              },
+              {
+                "by_slow_fast_held": [
+                  [
+                    0.3808544,
+                    0.4043716
+                  ],
+                  [
+                    0.3884301,
+                    0.3974129
+                  ],
+                  [
+                    0.387551,
+                    0.3969328
+                  ]
+                ],
+                "common": [
+                  0.3884301,
+                  0.3969328
+                ]
+              }
+            ]
+          },
+          "optical_emission_to_return": [
+            {
+              "first_at_receiver": "1/9",
+              "reply_at_sender": "1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "2/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "2/9"
+              ],
+              "return_mark": [
+                "4/9",
+                "-29/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            },
+            {
+              "first_at_receiver": "-1/9",
+              "reply_at_sender": "-1/9",
+              "emission": [
+                "1",
+                "1"
+              ],
+              "receiver_mark": [
+                "1",
+                "4/9"
+              ],
+              "receiver_reply": [
+                "1",
+                "4/9"
+              ],
+              "return_mark": [
+                "2/9",
+                "-59/81"
+              ],
+              "raw_radar_range": "1",
+              "corrected_radar_range": "1"
+            }
+          ]
+        }
+      },
+      "extra_field_turnaround_control": [
+        {
+          "first_at_receiver": "1/9",
+          "reply_at_sender": "1/9",
+          "emission": [
+            "1",
+            "1"
+          ],
+          "receiver_mark": [
+            "1",
+            "2/9"
+          ],
+          "receiver_reply": [
+            "2/9",
+            "-59/81"
+          ],
+          "return_mark": [
+            "-29/81",
+            "-701/729"
+          ],
+          "raw_radar_range": "3/2",
+          "corrected_radar_range": "1"
+        },
+        {
+          "first_at_receiver": "-1/9",
+          "reply_at_sender": "-1/9",
+          "emission": [
+            "1",
+            "1"
+          ],
+          "receiver_mark": [
+            "1",
+            "4/9"
+          ],
+          "receiver_reply": [
+            "4/9",
+            "-29/81"
+          ],
+          "return_mark": [
+            "-59/81",
+            "-811/729"
+          ],
+          "raw_radar_range": "3/2",
+          "corrected_radar_range": "1"
+        }
+      ]
+    }
+  }
+}

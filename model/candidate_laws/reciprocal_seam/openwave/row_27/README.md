@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+Changing the order of two equally timed source-contact settings reverses the correlation of initial exchange parity with final vacancy side. Three reference clocks agree within their intervals and both electric directions keep the same radar range. [Three time references, two signals and a free guide](../row_26/mass_gravity/common_geometry/README.md)
+
 Five exterior stations identify the gain of each of the 17 enrolled faces from
 eight appointments. All nine birth-current pairs give the same propagation
 readings. A source-local relay lets an outside observer recover both currents

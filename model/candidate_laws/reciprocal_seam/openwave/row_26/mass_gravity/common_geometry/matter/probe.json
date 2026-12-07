@@ -1,0 +1,1411 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "source_receipt_sha256": "d4467139c9c6d3588b752655f2d06f742339b2758b38a9c8bfba8256326d24be",
+  "seed": 26074028,
+  "shots": 16777216,
+  "joint_coverage": 0.99,
+  "panels": {
+    "level2": {
+      "apparatus": {
+        "dimer": [
+          82,
+          94
+        ],
+        "guard": 304,
+        "rail_from_inner_to_outer": [
+          83,
+          81
+        ],
+        "private_holds": [
+          [
+            26,
+            81
+          ],
+          [
+            81,
+            92
+          ]
+        ],
+        "withdrawn_contacts": [
+          [
+            82,
+            83
+          ],
+          [
+            89,
+            94
+          ]
+        ],
+        "distinct_fine_openings": 64,
+        "twice_generator": {
+          "intact": [
+            [
+              [
+                -48,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -16,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -17,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "left": [
+            [
+              [
+                -48,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                -16,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -32,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -33,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "right": [
+            [
+              [
+                -32,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                16,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -16,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                15
+              ]
+            ]
+          ],
+          "symmetric": [
+            [
+              [
+                -32,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -32,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -17,
+                -1
+              ],
+              [
+                -1,
+                15
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_owner": 94,
+      "clock_counts": [
+        [
+          [
+            [
+              5131240,
+              3423031
+            ],
+            [
+              4667358,
+              4335229
+            ]
+          ],
+          [
+            [
+              4781237,
+              4179296
+            ],
+            [
+              2744007,
+              5216864
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              5134123,
+              3425302
+            ],
+            [
+              4666653,
+              4333040
+            ]
+          ],
+          [
+            [
+              4195387,
+              4772396
+            ],
+            [
+              862903,
+              4249170
+            ]
+          ]
+        ]
+      ],
+      "local_duration_intervals": [
+        [
+          0.2468531911289073,
+          0.2528903356762626
+        ],
+        [
+          0.49706074321058547,
+          0.5030978877579408
+        ]
+      ],
+      "settings": {
+        "intact": {
+          "matched_guard_minus_mean_blank_at_launch": "-1/2",
+          "mixed_load": -16,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "-256/45"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 90777,
+                "upper": 93928,
+                "left": 1312,
+                "right": 183925,
+                "guard": 184527
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.005427419,
+                "upper": 0.0055880505,
+                "left": 7.80477e-05,
+                "right": 0.0109374218,
+                "guard": 0.0109947311
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.00130246,
+                0.000926831
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 126839,
+                "upper": 87211,
+                "left": 7221,
+                "right": 207307,
+                "guard": 210933
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0075743282,
+                "upper": 0.0052013493,
+                "left": 0.0004240771,
+                "right": 0.0123516004,
+                "guard": 0.0125328885
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.001247367,
+                0.003476659
+              ]
+            }
+          ]
+        },
+        "left": {
+          "matched_guard_minus_mean_blank_at_launch": "7/2",
+          "mixed_load": 0,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 53679,
+                "upper": 53589,
+                "left": 53580,
+                "right": 53681,
+                "guard": 53691
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0032087197,
+                "upper": 0.0032087197,
+                "left": 0.0032087197,
+                "right": 0.0032087197,
+                "guard": 0.0032087197
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001109281,
+                0.00112001
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 38107,
+                "upper": 37931,
+                "left": 37866,
+                "right": 38132,
+                "guard": 37700
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0022610509,
+                "upper": 0.0022610509,
+                "left": 0.0022610509,
+                "right": 0.0022610509,
+                "guard": 0.0022610509
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001104155,
+                0.001125136
+              ]
+            }
+          ]
+        },
+        "right": {
+          "matched_guard_minus_mean_blank_at_launch": "7/2",
+          "mixed_load": -16,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "64/9"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 184342,
+                "upper": 1299,
+                "left": 1236,
+                "right": 183924,
+                "guard": 184860
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0109352526,
+                "upper": 7.90547e-05,
+                "left": 7.50054e-05,
+                "right": 0.0109393019,
+                "guard": 0.0109947311
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.009795567,
+                0.012024859
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 214278,
+                "upper": 2538,
+                "left": 2639,
+                "right": 213253,
+                "guard": 210197
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0127511631,
+                "upper": 0.0001483088,
+                "left": 0.0001587656,
+                "right": 0.0127407063,
+                "guard": 0.0125328885
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.011506042,
+                0.013735333
+              ]
+            }
+          ]
+        },
+        "symmetric": {
+          "matched_guard_minus_mean_blank_at_launch": "15/2",
+          "mixed_load": 0,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 53544,
+                "upper": 54023,
+                "left": 54025,
+                "right": 54011,
+                "guard": 53405
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0032087197,
+                "upper": 0.0032087197,
+                "left": 0.0032087197,
+                "right": 0.0032087197,
+                "guard": 0.0032087197
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001143196,
+                0.001086095
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 37873,
+                "upper": 37664,
+                "left": 37596,
+                "right": 37857,
+                "guard": 37870
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0022610509,
+                "upper": 0.0022610509,
+                "left": 0.0022610509,
+                "right": 0.0022610509,
+                "guard": 0.0022610509
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001102188,
+                0.001127103
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "level202-r3000": {
+      "apparatus": {
+        "dimer": [
+          1597173372,
+          1597173375
+        ],
+        "guard": 1597173357,
+        "rail_from_inner_to_outer": [
+          1597173361,
+          1597173338
+        ],
+        "private_holds": [
+          [
+            1597173338,
+            1597173339
+          ],
+          [
+            1597173338,
+            1597173341
+          ],
+          [
+            1597173361,
+            1597173363
+          ]
+        ],
+        "withdrawn_contacts": [
+          [
+            1597173361,
+            1597173372
+          ],
+          [
+            1597173373,
+            1597173375
+          ]
+        ],
+        "distinct_fine_openings": 64,
+        "twice_generator": {
+          "intact": [
+            [
+              [
+                -32,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "left": [
+            [
+              [
+                -32,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                -16,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -16,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -17,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "right": [
+            [
+              [
+                -16,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                16,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                -1
+              ],
+              [
+                -1,
+                15
+              ]
+            ]
+          ],
+          "symmetric": [
+            [
+              [
+                -16,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -16,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                15
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_owner": 1597173375,
+      "clock_counts": [
+        [
+          [
+            [
+              5136038,
+              3423224
+            ],
+            [
+              4668745,
+              4332368
+            ]
+          ],
+          [
+            [
+              4787124,
+              4180472
+            ],
+            [
+              2743942,
+              5218472
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              5135211,
+              3424042
+            ],
+            [
+              4668315,
+              4334983
+            ]
+          ],
+          [
+            [
+              4194919,
+              4770602
+            ],
+            [
+              861114,
+              4255079
+            ]
+          ]
+        ]
+      ],
+      "local_duration_intervals": [
+        [
+          0.24720934715405524,
+          0.25324649170141056
+        ],
+        [
+          0.49659369790119673,
+          0.502630842448552
+        ]
+      ],
+      "settings": {
+        "intact": {
+          "matched_guard_minus_mean_blank_at_launch": "-1/2",
+          "mixed_load": -16,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "-128/45"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 154410,
+                "upper": 160393,
+                "left": 55096,
+                "right": 259360,
+                "guard": 261586
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0091940717,
+                "upper": 0.009580953,
+                "left": 0.0032601074,
+                "right": 0.0155149174,
+                "guard": 0.0155719958
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.00147126,
+                0.000758031
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 496958,
+                "upper": 563381,
+                "left": 53219,
+                "right": 1005968,
+                "guard": 1024423
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0295173431,
+                "upper": 0.0334893673,
+                "left": 0.0031742901,
+                "right": 0.0598324203,
+                "guard": 0.0611158082
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.005073765,
+                -0.002844474
+              ]
+            }
+          ]
+        },
+        "left": {
+          "matched_guard_minus_mean_blank_at_launch": "7/2",
+          "mixed_load": 0,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 184706,
+                "upper": 184874,
+                "left": 184748,
+                "right": 185083,
+                "guard": 185426
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0110146662,
+                "upper": 0.0110146662,
+                "left": 0.0110146662,
+                "right": 0.0110146662,
+                "guard": 0.0110146662
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001124659,
+                0.001104632
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 210524,
+                "upper": 209855,
+                "left": 210131,
+                "right": 210534,
+                "guard": 209123
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0125553651,
+                "upper": 0.0125553651,
+                "left": 0.0125553651,
+                "right": 0.0125553651,
+                "guard": 0.0125553651
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.00107477,
+                0.001154521
+              ]
+            }
+          ]
+        },
+        "right": {
+          "matched_guard_minus_mean_blank_at_launch": "7/2",
+          "mixed_load": -16,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "32/9"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 260471,
+                "upper": 55049,
+                "left": 54582,
+                "right": 258718,
+                "guard": 260890
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0155016563,
+                "upper": 0.0032734014,
+                "left": 0.0032620613,
+                "right": 0.0155129963,
+                "guard": 0.0155719958
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.01112946,
+                0.013358751
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 1013054,
+                "upper": 41377,
+                "left": 48636,
+                "right": 1005817,
+                "guard": 1026503
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0603736861,
+                "upper": 0.0024439843,
+                "left": 0.0028882296,
+                "right": 0.0599294408,
+                "guard": 0.0611158082
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.056801817,
+                0.059031108
+              ]
+            }
+          ]
+        },
+        "symmetric": {
+          "matched_guard_minus_mean_blank_at_launch": "15/2",
+          "mixed_load": 0,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 185536,
+                "upper": 184821,
+                "left": 184203,
+                "right": 184350,
+                "guard": 184993
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0110146662,
+                "upper": 0.0110146662,
+                "left": 0.0110146662,
+                "right": 0.0110146662,
+                "guard": 0.0110146662
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001072028,
+                0.001157263
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 210332,
+                "upper": 209880,
+                "left": 210669,
+                "right": 210108,
+                "guard": 210889
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0125553651,
+                "upper": 0.0125553651,
+                "left": 0.0125553651,
+                "right": 0.0125553651,
+                "guard": 0.0125553651
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001087704,
+                0.001141587
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "level202-r7904": {
+      "apparatus": {
+        "dimer": [
+          1597173372,
+          1597173375
+        ],
+        "guard": 1597173357,
+        "rail_from_inner_to_outer": [
+          1597173361,
+          1597173338
+        ],
+        "private_holds": [
+          [
+            1597173338,
+            1597173339
+          ],
+          [
+            1597173338,
+            1597173341
+          ],
+          [
+            1597173361,
+            1597173363
+          ]
+        ],
+        "withdrawn_contacts": [
+          [
+            1597173361,
+            1597173372
+          ],
+          [
+            1597173373,
+            1597173375
+          ]
+        ],
+        "distinct_fine_openings": 64,
+        "twice_generator": {
+          "intact": [
+            [
+              [
+                -32,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "left": [
+            [
+              [
+                -32,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                -16,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -16,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -17,
+                -1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "right": [
+            [
+              [
+                -16,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                16,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                -1
+              ],
+              [
+                -1,
+                15
+              ]
+            ]
+          ],
+          "symmetric": [
+            [
+              [
+                -16,
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                -16,
+                -1
+              ],
+              [
+                0,
+                -1,
+                -1,
+                0
+              ]
+            ],
+            [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                15
+              ]
+            ]
+          ]
+        }
+      },
+      "clock_owner": 1597173375,
+      "clock_counts": [
+        [
+          [
+            [
+              5134047,
+              3424615
+            ],
+            [
+              4664623,
+              4331799
+            ]
+          ],
+          [
+            [
+              4787544,
+              4178103
+            ],
+            [
+              2744759,
+              5217903
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              5137702,
+              3422843
+            ],
+            [
+              4667048,
+              4335593
+            ]
+          ],
+          [
+            [
+              4197482,
+              4769933
+            ],
+            [
+              861886,
+              4251789
+            ]
+          ]
+        ]
+      ],
+      "local_duration_intervals": [
+        [
+          0.24686903928358248,
+          0.2529061838309378
+        ],
+        [
+          0.49669503800896103,
+          0.5027321825563164
+        ]
+      ],
+      "settings": {
+        "intact": {
+          "matched_guard_minus_mean_blank_at_launch": "-1/2",
+          "mixed_load": -16,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "-128/45"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 153230,
+                "upper": 160429,
+                "left": 54818,
+                "right": 261005,
+                "guard": 260741
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0091783292,
+                "upper": 0.0095626913,
+                "left": 0.0032678085,
+                "right": 0.015473212,
+                "guard": 0.0155298895
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.00154374,
+                0.000685552
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 496396,
+                "upper": 562776,
+                "left": 53301,
+                "right": 1004245,
+                "guard": 1026150
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0295303375,
+                "upper": 0.0335034409,
+                "left": 0.0031780788,
+                "right": 0.0598556995,
+                "guard": 0.0611400858
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.005071202,
+                -0.002841911
+              ]
+            }
+          ]
+        },
+        "left": {
+          "matched_guard_minus_mean_blank_at_launch": "7/2",
+          "mixed_load": 0,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 185499,
+                "upper": 185221,
+                "left": 184064,
+                "right": 183950,
+                "guard": 184841
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0109956187,
+                "upper": 0.0109956187,
+                "left": 0.0109956187,
+                "right": 0.0109956187,
+                "guard": 0.0109956187
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001098076,
+                0.001131216
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 210764,
+                "upper": 209651,
+                "left": 210547,
+                "right": 209837,
+                "guard": 210425
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0125504939,
+                "upper": 0.0125504939,
+                "left": 0.0125504939,
+                "right": 0.0125504939,
+                "guard": 0.0125504939
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001048306,
+                0.001180986
+              ]
+            }
+          ]
+        },
+        "right": {
+          "matched_guard_minus_mean_blank_at_launch": "7/2",
+          "mixed_load": -16,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "32/9"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 260113,
+                "upper": 55217,
+                "left": 54724,
+                "right": 259975,
+                "guard": 260653
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0154599056,
+                "upper": 0.0032811501,
+                "left": 0.0032697481,
+                "right": 0.0154713076,
+                "guard": 0.0155298895
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.011098108,
+                0.013327399
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 1015187,
+                "upper": 41205,
+                "left": 48678,
+                "right": 1007801,
+                "guard": 1024476
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0603975233,
+                "upper": 0.0024469539,
+                "left": 0.0028914876,
+                "right": 0.0599529895,
+                "guard": 0.0611400858
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                0.056939205,
+                0.059168497
+              ]
+            }
+          ]
+        },
+        "symmetric": {
+          "matched_guard_minus_mean_blank_at_launch": "15/2",
+          "mixed_load": 0,
+          "parity_difference_coefficients_through_six": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "appointments": [
+            {
+              "observed_inner": {
+                "lower": 184171,
+                "upper": 184416,
+                "left": 184816,
+                "right": 185163,
+                "guard": 184275
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0109956187,
+                "upper": 0.0109956187,
+                "left": 0.0109956187,
+                "right": 0.0109956187,
+                "guard": 0.0109956187
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001129249,
+                0.001100043
+              ]
+            },
+            {
+              "observed_inner": {
+                "lower": 210371,
+                "upper": 209729,
+                "left": 209776,
+                "right": 210307,
+                "guard": 210206
+              },
+              "forecast_at_decoded_midpoint": {
+                "lower": 0.0125504939,
+                "upper": 0.0125504939,
+                "left": 0.0125504939,
+                "right": 0.0125504939,
+                "guard": 0.0125504939
+              },
+              "forecast_plus_count_halfwidth": 0.002066609,
+              "measured_lower_minus_upper": [
+                -0.001076379,
+                0.001152912
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

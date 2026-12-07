@@ -1,0 +1,43 @@
+{
+  "domain": "Supplied positive static conformal metrics on 0 ≤ x ≤ 1, c=1. No native source amplitude assigned.",
+  "arms": {
+    "flat": {
+      "metric_factor": "1",
+      "clock_rates_A_mid_B": [
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_AB_radar_round_trip": "2",
+      "released_range_second_derivative_B": "0"
+    },
+    "quadratic": {
+      "metric_factor": "-x*(1 - x) + 1",
+      "clock_rates_A_mid_B": [
+        "1",
+        "sqrt(3)/2",
+        "1"
+      ],
+      "stationary_AB_radar_round_trip": "2",
+      "released_range_second_derivative_B": "-1/2"
+    },
+    "cubic": {
+      "metric_factor": "-x*(1 - x) + x*(x - 1)*(x - 1/2) + 1",
+      "clock_rates_A_mid_B": [
+        "1",
+        "sqrt(3)/2",
+        "1"
+      ],
+      "stationary_AB_radar_round_trip": "2",
+      "released_range_second_derivative_B": "-1/4"
+    }
+  },
+  "same_launch_test": {
+    "midpoint_inferred_quadratic_strength": "1",
+    "B_emits": "-3/4 + pi/3",
+    "quadratic_reflection": "pi/3",
+    "B_receives_quadratic": "3/4 + pi/3",
+    "B_receives_flat": "pi/3 + 5/4",
+    "quadratic_minus_flat_round_trip": "-1/2"
+  }
+}

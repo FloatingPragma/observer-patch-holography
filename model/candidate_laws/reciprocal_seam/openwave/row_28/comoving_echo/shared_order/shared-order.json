@@ -1,0 +1,315 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "sampled_rows": 110,
+  "material_sample_sha256": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09",
+  "independently_compared_credited_order_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "witness_directed_pairs": [
+    [
+      1597151117,
+      1,
+      1597151115,
+      3
+    ],
+    [
+      1597151117,
+      2,
+      1597151115,
+      5
+    ],
+    [
+      1597151115,
+      0,
+      1597151117,
+      2
+    ],
+    [
+      1597151115,
+      4,
+      1597151117,
+      5
+    ]
+  ],
+  "four_gate_deletion_controls": [
+    {
+      "omitted_gate": 1,
+      "gain_A": 1,
+      "gain_B": 1,
+      "origin_A": 0,
+      "origin_B": 1,
+      "distance": 3,
+      "signed": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "omitted_gate": 2,
+      "gain_A": 1,
+      "gain_B": 1,
+      "origin_A": 0,
+      "origin_B": -1,
+      "distance": 1,
+      "signed": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "omitted_gate": 3,
+      "gain_A": 1,
+      "gain_B": 3,
+      "origin_A": 0,
+      "origin_B": -6,
+      "distance": 6,
+      "signed": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "omitted_gate": 4,
+      "gain_A": 1,
+      "gain_B": 3,
+      "origin_A": 0,
+      "origin_B": -1,
+      "distance": 1,
+      "signed": [
+        1,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "experiments": {
+    "two_station": {
+      "tips": [
+        [
+          1597151115,
+          5
+        ],
+        [
+          1597151117,
+          5
+        ]
+      ],
+      "credited": {
+        "local_events": [
+          94,
+          71
+        ],
+        "intersection": 65,
+        "union": 100,
+        "common_direct_edges": 127,
+        "union_direct_edges": 217,
+        "union_strict_comparisons": 991,
+        "compared_predecessor_sets": true,
+        "all_edges_raise_local_version_by_one": true,
+        "union_pairs_first_decided_between_views": 174,
+        "four_relations_on_union": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "witness_events_in_total_intersection": 3,
+        "two_writer_pairs_first_decided_between_views": 8,
+        "two_writer_events": [
+          8,
+          10
+        ],
+        "two_writer_common": 6,
+        "two_writer_merged_pairs": 66,
+        "same_affine_chart_local_failures": [
+          0,
+          0
+        ],
+        "same_affine_chart_union_failures": [
+          [
+            [
+              1597151115,
+              4
+            ],
+            [
+              1597151117,
+              2
+            ],
+            0,
+            -1
+          ],
+          [
+            [
+              1597151115,
+              5
+            ],
+            [
+              1597151117,
+              2
+            ],
+            0,
+            -1
+          ],
+          [
+            [
+              1597151115,
+              5
+            ],
+            [
+              1597151117,
+              3
+            ],
+            0,
+            -1
+          ]
+        ],
+        "stationary_control_times": {
+          "1597151115": [
+            3,
+            7,
+            11,
+            15,
+            19,
+            21
+          ],
+          "1597151117": [
+            0,
+            4,
+            14,
+            18,
+            22,
+            26
+          ]
+        },
+        "stationary_control_distance": 9
+      },
+      "all_consultations": {
+        "local_events": [
+          96,
+          71
+        ],
+        "intersection": 67,
+        "union": 100,
+        "common_direct_edges": 135,
+        "union_direct_edges": 219,
+        "union_strict_comparisons": 1000,
+        "compared_predecessor_sets": true,
+        "all_edges_raise_local_version_by_one": true,
+        "union_pairs_first_decided_between_views": 116,
+        "four_relations_on_union": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "witness_events_in_total_intersection": 4,
+        "two_writer_pairs_first_decided_between_views": 4,
+        "two_writer_events": [
+          10,
+          10
+        ],
+        "two_writer_common": 8,
+        "two_writer_merged_pairs": 66,
+        "same_affine_chart_local_failures": [
+          0,
+          0
+        ],
+        "same_affine_chart_union_failures": [],
+        "stationary_control_times": {
+          "1597151115": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "1597151117": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "stationary_control_distance": 3
+      }
+    },
+    "four_later": {
+      "tips": [
+        [
+          1597151118,
+          8
+        ],
+        [
+          1597151106,
+          8
+        ],
+        [
+          1597151119,
+          8
+        ],
+        [
+          1597151113,
+          8
+        ]
+      ],
+      "credited": {
+        "local_events": [
+          271,
+          289,
+          239,
+          307
+        ],
+        "intersection": 185,
+        "union": 379,
+        "common_direct_edges": 441,
+        "union_direct_edges": 976,
+        "union_strict_comparisons": 10131,
+        "compared_predecessor_sets": true,
+        "all_edges_raise_local_version_by_one": true,
+        "union_pairs_first_decided_between_views": 5125,
+        "four_relations_on_union": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "witness_events_in_total_intersection": 7
+      },
+      "all_consultations": {
+        "local_events": [
+          271,
+          290,
+          239,
+          307
+        ],
+        "intersection": 185,
+        "union": 380,
+        "common_direct_edges": 443,
+        "union_direct_edges": 983,
+        "union_strict_comparisons": 10175,
+        "compared_predecessor_sets": true,
+        "all_edges_raise_local_version_by_one": true,
+        "union_pairs_first_decided_between_views": 5215,
+        "four_relations_on_union": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "witness_events_in_total_intersection": 7
+      }
+    }
+  }
+}
