@@ -10,7 +10,7 @@ At launch release the guide exchange and leave the gains fixed. Keep the swap ac
 
 On fresh copies of each arm, each pair independently reads which endpoint has its vacancy and whether its own exchange parity is even. The facing source and guide owners also compare their two local stocks on a separate copy. Unequal stocks cost eight material units on their single contact. The stocks, parity settings and weight were fixed before the read. Each of the 60 binary banks uses a simulated binomial draw representing 2³² trials. The table gives simultaneous 99% material-count intervals from Hoeffding’s inequality. The earlier clock calibration has its own uncertainty.
 
-| Cut | Upper minus lower guide, excluding contact | Guide, including contact | Source predicted from guide and contact | Source measured separately |
+| Cut | Upper minus lower guide, excluding contact | Guide, including contact | Source predicted from guide and contact | Source read separately |
 |---|---:|---:|---:|---:|
 | Level 202 radius 3,000 | 0.0026208 to 0.0038113 | 0.0254880 to 0.0277367 | 0.9722633 to 0.9745120 | 0.9725866 to 0.9737771 |
 | Level 202 radius 7,904 | 0.0026728 to 0.0038633 | 0.0254685 to 0.0277172 | 0.9722828 to 0.9745315 | 0.9726341 to 0.9738247 |
