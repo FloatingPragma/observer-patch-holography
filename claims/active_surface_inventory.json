@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4788,
+  "surface_count": 4793,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -16696,6 +16696,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -16906,6 +16911,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -17042,6 +17052,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/beacon_observation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/carrier_ruler/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -17251,6 +17266,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/local_spectrum/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/prepared_messages.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -17267,6 +17287,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/reachable/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/reciprocal_frequency/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

@@ -1,0 +1,83 @@
+{
+  "calibration": {
+    "level1": {
+      "corner_pair_distances": {
+        "2": 30,
+        "4": 30,
+        "6": 6
+      },
+      "fivefold_sites": 12,
+      "inferred_level_given_family": 1,
+      "minimum_primitive_edges": 2,
+      "owners": 80,
+      "primal_sites": 42
+    },
+    "level2": {
+      "corner_pair_distances": {
+        "12": 6,
+        "4": 30,
+        "8": 30
+      },
+      "fivefold_sites": 12,
+      "inferred_level_given_family": 2,
+      "minimum_primitive_edges": 4,
+      "owners": 320,
+      "primal_sites": 162
+    },
+    "level3": {
+      "corner_pair_distances": {
+        "16": 30,
+        "24": 6,
+        "8": 30
+      },
+      "fivefold_sites": 12,
+      "inferred_level_given_family": 3,
+      "minimum_primitive_edges": 8,
+      "owners": 1280,
+      "primal_sites": 642
+    }
+  },
+  "central_receiver": 1597151118,
+  "cut_bounds": {
+    "level202-r2582": {
+      "local_chart_sha256": "268975996608670c76956804229a6aa8399e01ccce94ac15be65b25684d13349",
+      "maximum_distinct_primal_vertices_witnessed": 32284632,
+      "owners_including_buffer": 10761544
+    },
+    "level202-r3000": {
+      "local_chart_sha256": "268975996608670c76956804229a6aa8399e01ccce94ac15be65b25684d13349",
+      "maximum_distinct_primal_vertices_witnessed": 43147407,
+      "owners_including_buffer": 14382469
+    },
+    "level202-r7904": {
+      "local_chart_sha256": "268975996608670c76956804229a6aa8399e01ccce94ac15be65b25684d13349",
+      "maximum_distinct_primal_vertices_witnessed": 288036003,
+      "owners_including_buffer": 96012001
+    }
+  },
+  "local_chart_results": {
+    "268975996608670c76956804229a6aa8399e01ccce94ac15be65b25684d13349": {
+      "complete_reader": "incomplete chart",
+      "depth_in_dual_hops": 6,
+      "fully_circled_site_valences": {
+        "6": 18
+      },
+      "identical_rooted_rotation_chart": {
+        "archive": "level3",
+        "includes_fringe_names": true,
+        "owner": 4,
+        "radius": 6
+      },
+      "sampled_owners": 64
+    }
+  },
+  "manifest_sha256": {
+    "level1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r2582": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "level3": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135"
+  },
+  "release": "20261203-electric-seams-v1"
+}

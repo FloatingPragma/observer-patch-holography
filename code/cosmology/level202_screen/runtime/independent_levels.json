@@ -1,0 +1,119 @@
+{
+  "conditional_Lambda_m2": 1.070822794922836e-52,
+  "conditional_vacuum_rate": 55.26744968982199,
+  "omega_m_supernovae": 0.334,
+  "omega_m_sigma": 0.018,
+  "adopted_branch": "flat dust plus constant vacuum",
+  "predicted_H0_at_supernova_shape": {
+    "201": 135.44479045930333,
+    "202": 67.72239522965167,
+    "203": 33.861197614825834
+  },
+  "H0_at_L202_shape_97_5": [
+    65.7598646064977,
+    69.8718192662784
+  ],
+  "lens_release": "d7f38db341f68be1df0d9ac1fc528c45113f94cf",
+  "lens_quantile_probabilities": [
+    0.025,
+    0.5,
+    0.975
+  ],
+  "lens_chains": {
+    "ULambdaCDM1": {
+      "dataset": "TDCOSMO",
+      "sha256": "96f96ca0c1eb2ad8b7fd1bba0f7ea7c945179c3e553d03322eeee0a8ec632af3",
+      "draws": 500000,
+      "h0_16_50_84": [
+        69.30625965684794,
+        73.73600566934958,
+        78.44622625286468
+      ],
+      "H_vacuum_quantiles": [
+        48.642750454217634,
+        64.4910158034632,
+        78.72708809290543
+      ]
+    },
+    "LambdaCDM1a": {
+      "dataset": "TDCOSMO + Pantheon+",
+      "sha256": "c46bf18d72b03835c1c1cc9bc5b38a752e3e3185d5beaf3833fe750e6c6ef161",
+      "draws": 500000,
+      "h0_16_50_84": [
+        68.30425450102933,
+        71.63720749510438,
+        75.5313780781816
+      ],
+      "H_vacuum_quantiles": [
+        52.94890812228722,
+        58.583167120670794,
+        65.471649194409
+      ]
+    },
+    "LambdaCDM1b": {
+      "dataset": "TDCOSMO + Pantheon+ + SLACS",
+      "sha256": "5a04e219bbabfc8d16b3448731a35d592d4bd132e30ddf75fb8dde6659ab2acd",
+      "draws": 500000,
+      "h0_16_50_84": [
+        70.78903162006037,
+        74.12682010042991,
+        77.71630441187719
+      ],
+      "H_vacuum_quantiles": [
+        55.148267918392406,
+        60.514353377577955,
+        66.3634696750349
+      ]
+    }
+  },
+  "admitted_by_lens_interval": {
+    "ULambdaCDM1": [
+      202
+    ],
+    "LambdaCDM1a": [
+      202
+    ],
+    "LambdaCDM1b": [
+      202
+    ]
+  },
+  "gaussian_summary_checks": {
+    "maser": {
+      "h0": 73.9,
+      "uncertainty": 3.0,
+      "vacuum_interval": [
+        53.134936711488095,
+        67.76009038627444
+      ],
+      "compatible_levels": [
+        202
+      ],
+      "matter_required_at_central_H0": 0.4406933637019993
+    },
+    "local_distance_network": {
+      "h0": 73.5,
+      "uncertainty": 0.81,
+      "vacuum_interval": [
+        56.70122143224512,
+        63.29845161970537
+      ],
+      "compatible_levels": [],
+      "matter_required_at_central_H0": 0.43458910727622657
+    }
+  },
+  "siren_and_SN_reported_68pct_marginal_rectangle": [
+    52.565486015065055,
+    62.52444513948124
+  ],
+  "siren_rectangle_levels": [
+    202
+  ],
+  "matter_required_at_local_network_centre": 0.43458910727622657,
+  "references": {
+    "lensing": "https://arxiv.org/abs/2506.03023",
+    "supernovae": "https://arxiv.org/abs/2202.04077",
+    "maser": "https://arxiv.org/abs/2001.09213",
+    "siren": "https://doi.org/10.1038/s41550-019-0820-1",
+    "local_distance_network": "https://arxiv.org/abs/2510.23823"
+  }
+}

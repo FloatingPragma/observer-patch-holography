@@ -99,3 +99,17 @@ def test_ruler_free_window_contains_an_independent_age_integral():
         ages = [-quad(dt, SUB_Z[0], z)[0] for z in SUB_Z]
         response = np.mean(-1 / ((1 + Z) * slopes(ages)))
         assert lower <= response <= upper
+
+
+def test_frozen_integer_and_geometric_calibration():
+    import json
+    from independent_levels import OUTPUT, census, run
+
+    raw = json.loads(OUTPUT.read_text())
+    results = run(raw["lens_chains"])
+    h = results["conditional_vacuum_rate"]
+    assert census((h / 2, 2 * h), h) == [201, 202, 203]
+    assert census((1.1 * h, 1.2 * h), h) == []
+    assert all(v == [202] for v in results["admitted_by_lens_interval"].values())
+    assert results["gaussian_summary_checks"]["local_distance_network"]["compatible_levels"] == []
+    assert results["matter_required_at_local_network_centre"] == pytest.approx(0.4345891)

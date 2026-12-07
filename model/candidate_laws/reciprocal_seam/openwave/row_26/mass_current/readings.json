@@ -1,0 +1,523 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "inputs_sha256": {
+    "row_26/source_force/readings.json": "057bf8aba01105f24e0ecc7b9d6c65164b4bcf9468a74ab3aa71d51e8d8fee33",
+    "row_26/material_equivalence/recoil.json": "81c30692105d01c55a80a65359839ba571d1343e8dbe4cfaf770ad5c371c3e91"
+  },
+  "ring": [
+    1597173359,
+    1597173356,
+    1597173345,
+    1597173347,
+    1597173346,
+    1597173358
+  ],
+  "clock_owners": [
+    1597173359,
+    1597173356
+  ],
+  "local_time_interval": [
+    0.062499904342,
+    0.062500143228
+  ],
+  "shots_per_analyzer": 536870912,
+  "seed": 26072739,
+  "analyzer_coverage_at_least": 0.995,
+  "stock_tree_leaves": 8,
+  "two_owner_cells": [
+    [
+      1597173359,
+      1597173356
+    ],
+    [
+      1597173345,
+      1597173347
+    ],
+    [
+      1597173346,
+      1597173358
+    ]
+  ],
+  "all_cell_unions_verified": 8,
+  "cut_sample_sha256": "6d1625f7f9d9e3c0cbd049957efe1ec0d8430632e16b51c15cce28dcee75c3a8",
+  "three_nested_boundaries": {
+    "enrolled_crossings": [
+      5,
+      8,
+      11
+    ],
+    "crossing_seams": [
+      [
+        [
+          1597173345,
+          1597170322
+        ],
+        [
+          1597173346,
+          1597173441
+        ],
+        [
+          1597173347,
+          1597173344
+        ],
+        [
+          1597173358,
+          1597173353
+        ],
+        [
+          1597173359,
+          1597173357
+        ]
+      ],
+      [
+        [
+          1597170322,
+          1597170323
+        ],
+        [
+          1597170322,
+          1597170334
+        ],
+        [
+          1597173344,
+          1597173440
+        ],
+        [
+          1597173353,
+          1597173355
+        ],
+        [
+          1597173353,
+          1597173446
+        ],
+        [
+          1597173357,
+          1597173349
+        ],
+        [
+          1597173357,
+          1597173354
+        ],
+        [
+          1597173441,
+          1597173452
+        ]
+      ],
+      [
+        [
+          1597170323,
+          1597170320
+        ],
+        [
+          1597170323,
+          1597170321
+        ],
+        [
+          1597170334,
+          1597170335
+        ],
+        [
+          1597173349,
+          1597173351
+        ],
+        [
+          1597173349,
+          1597173370
+        ],
+        [
+          1597173354,
+          1597173365
+        ],
+        [
+          1597173355,
+          1597173352
+        ],
+        [
+          1597173440,
+          1597173264
+        ],
+        [
+          1597173440,
+          1597173443
+        ],
+        [
+          1597173446,
+          1597173447
+        ],
+        [
+          1597173452,
+          1597173455
+        ]
+      ]
+    ],
+    "charged_control_route": [
+      1597173345,
+      1597170322,
+      1597170323,
+      1597170320
+    ],
+    "charged_flux": [
+      -1,
+      -1,
+      -1
+    ],
+    "charge_stopped_after_first_crossing": [
+      -1,
+      0,
+      0
+    ],
+    "neutral_flux": [
+      0,
+      0,
+      0
+    ]
+  },
+  "readings": [
+    {
+      "mode": 0,
+      "energy": 16.0,
+      "energy_from_counts": [
+        15.999437,
+        16.000611
+      ],
+      "material_probability_current": [
+        -0.000118,
+        7.9e-05
+      ],
+      "predicted_energy_current": [
+        -0.001889,
+        0.001265
+      ],
+      "measured_energy_current": [
+        -0.001815,
+        0.001609
+      ],
+      "exact_current": 0.0,
+      "phase_counts": {
+        "source_weight_bond_45": [
+          178952633,
+          0,
+          357918279
+        ],
+        "source_speed_bond_34": [
+          89462326,
+          89483136,
+          357925450
+        ],
+        "held_01": [
+          89480964,
+          89492294,
+          357897654
+        ],
+        "held_12": [
+          89474421,
+          89477192,
+          357919299
+        ],
+        "held_02_after_swap": [
+          89471663,
+          89490828,
+          357908421
+        ]
+      },
+      "ordered_stock_joint_counts": [
+        89227306,
+        89215913,
+        358427693
+      ],
+      "stock_forecast_at_hand_midpoint": [
+        0.166178967568,
+        0.166178967568
+      ]
+    },
+    {
+      "mode": 1,
+      "energy": 16.5,
+      "energy_from_counts": [
+        16.499484,
+        16.500659
+      ],
+      "material_probability_current": [
+        0.144246,
+        0.144443
+      ],
+      "predicted_energy_current": [
+        2.379984,
+        2.383405
+      ],
+      "measured_energy_current": [
+        2.379743,
+        2.383166
+      ],
+      "exact_current": 2.381569860407,
+      "phase_counts": {
+        "source_weight_bond_45": [
+          134214530,
+          44748810,
+          357907572
+        ],
+        "source_speed_bond_34": [
+          166975447,
+          11986771,
+          357908694
+        ],
+        "held_01": [
+          166965602,
+          11985165,
+          357920145
+        ],
+        "held_12": [
+          166952971,
+          11985817,
+          357932124
+        ],
+        "held_02_after_swap": [
+          166962427,
+          11987964,
+          357920521
+        ]
+      },
+      "ordered_stock_joint_counts": [
+        84652319,
+        94312759,
+        357905834
+      ],
+      "stock_forecast_at_hand_midpoint": [
+        0.157654318713,
+        0.175678908734
+      ]
+    },
+    {
+      "mode": 2,
+      "energy": 17.5,
+      "energy_from_counts": [
+        17.499282,
+        17.500457
+      ],
+      "material_probability_current": [
+        0.144238,
+        0.144435
+      ],
+      "predicted_energy_current": [
+        2.524061,
+        2.527679
+      ],
+      "measured_energy_current": [
+        2.524296,
+        2.527719
+      ],
+      "exact_current": 2.525907427705,
+      "phase_counts": {
+        "source_weight_bond_45": [
+          44737244,
+          134192405,
+          357941263
+        ],
+        "source_speed_bond_34": [
+          166967676,
+          11987606,
+          357915630
+        ],
+        "held_01": [
+          166981301,
+          11989642,
+          357899969
+        ],
+        "held_12": [
+          166968548,
+          11985019,
+          357917345
+        ],
+        "held_02_after_swap": [
+          11987449,
+          166969397,
+          357914066
+        ]
+      },
+      "ordered_stock_joint_counts": [
+        84647840,
+        94330790,
+        357892282
+      ],
+      "stock_forecast_at_hand_midpoint": [
+        0.157654318713,
+        0.175678908734
+      ]
+    },
+    {
+      "mode": 3,
+      "energy": 18.0,
+      "energy_from_counts": [
+        17.999342,
+        18.000516
+      ],
+      "material_probability_current": [
+        -8.4e-05,
+        0.000113
+      ],
+      "predicted_energy_current": [
+        -0.001513,
+        0.002035
+      ],
+      "measured_energy_current": [
+        -0.001654,
+        0.00177
+      ],
+      "exact_current": 0.0,
+      "phase_counts": {
+        "source_weight_bond_45": [
+          0,
+          178944226,
+          357926686
+        ],
+        "source_speed_bond_34": [
+          89485510,
+          89470201,
+          357915201
+        ],
+        "held_01": [
+          89473271,
+          89482378,
+          357915263
+        ],
+        "held_12": [
+          89495901,
+          89480787,
+          357894224
+        ],
+        "held_02_after_swap": [
+          89471536,
+          89493774,
+          357905602
+        ]
+      },
+      "ordered_stock_joint_counts": [
+        89191471,
+        89223387,
+        358456054
+      ],
+      "stock_forecast_at_hand_midpoint": [
+        0.166178967568,
+        0.166178967568
+      ]
+    },
+    {
+      "mode": -1,
+      "energy": 16.5,
+      "energy_from_counts": [
+        16.499267,
+        16.500442
+      ],
+      "material_probability_current": [
+        -0.144431,
+        -0.144235
+      ],
+      "predicted_energy_current": [
+        -2.383176,
+        -2.379771
+      ],
+      "measured_energy_current": [
+        -2.38323,
+        -2.379807
+      ],
+      "exact_current": -2.381569860407,
+      "phase_counts": {
+        "source_weight_bond_45": [
+          134242256,
+          44737749,
+          357890907
+        ],
+        "source_speed_bond_34": [
+          11985068,
+          166961429,
+          357924415
+        ],
+        "held_01": [
+          11982801,
+          166961498,
+          357926613
+        ],
+        "held_12": [
+          11985133,
+          166962915,
+          357922864
+        ],
+        "held_02_after_swap": [
+          11989273,
+          166977033,
+          357904606
+        ]
+      },
+      "ordered_stock_joint_counts": [
+        94317610,
+        84636135,
+        357917167
+      ],
+      "stock_forecast_at_hand_midpoint": [
+        0.175678908734,
+        0.157654318713
+      ]
+    },
+    {
+      "mode": -2,
+      "energy": 17.5,
+      "energy_from_counts": [
+        17.499456,
+        17.500631
+      ],
+      "material_probability_current": [
+        -0.144451,
+        -0.144254
+      ],
+      "predicted_energy_current": [
+        -2.527984,
+        -2.524366
+      ],
+      "measured_energy_current": [
+        -2.527504,
+        -2.52408
+      ],
+      "exact_current": -2.525907427705,
+      "phase_counts": {
+        "source_weight_bond_45": [
+          44737930,
+          134224177,
+          357908805
+        ],
+        "source_speed_bond_34": [
+          11982315,
+          166979750,
+          357908847
+        ],
+        "held_01": [
+          11986497,
+          166961699,
+          357922716
+        ],
+        "held_12": [
+          11993738,
+          166966673,
+          357910501
+        ],
+        "held_02_after_swap": [
+          166961424,
+          11982690,
+          357926798
+        ]
+      },
+      "ordered_stock_joint_counts": [
+        94320053,
+        84647437,
+        357903422
+      ],
+      "stock_forecast_at_hand_midpoint": [
+        0.175678908734,
+        0.157654318713
+      ]
+    }
+  ]
+}
