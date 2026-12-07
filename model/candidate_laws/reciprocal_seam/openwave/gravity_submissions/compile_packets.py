@@ -48,8 +48,6 @@ def compile_row(row, commit, output):
         f"  python -B -m {MASS_GRAVITY}.two_nulls\n"
         f"  python -B -m {MASS_GRAVITY}.release.native_passage\n"
         f"  python -B -m {MASS_GRAVITY}.stress.strain.comparison\n"
-        f"  python -B -m {MASS_GRAVITY}.common_geometry.clock.measure\n"
-        f"  python -B -m {MASS_GRAVITY}.common_geometry.matter.probe\n"
         f"  python -B -m {MASS_GRAVITY}.common_geometry.forecast\n"
         f"  python -B -m {MASS_GRAVITY}.common_geometry.conformal\n"
         f"  python -B -m {SHARED_ORDER}.measure\n"
@@ -57,9 +55,15 @@ def compile_row(row, commit, output):
         f"  python -B -m {SHARED_ORDER}.embedding.thickening\n"
         f"  python -B -m {SHARED_ORDER}.einstein_domain.measure\n"
         f"  python -B -m {SHARED_ORDER}.calibration.measure\n"
-        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.shell_mass.observer_metric.measure\n\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.shell_mass.observer_metric.measure\n"
+        f"  python -B -m {MASS_GRAVITY}.release.charged_reader.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.marked_front.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.two_light_arrivals.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.free_radar.measure\n\n"
         "With the archived Level 2 and both Level 202 cuts available, set "
         "OPH_OBSERVATIONS to the release's observations directory and run\n"
+        f'  python -B -m {MASS_GRAVITY}.common_geometry.clock.measure --archive "$OPH_OBSERVATIONS"\n'
+        f'  python -B -m {MASS_GRAVITY}.common_geometry.matter.probe --archive "$OPH_OBSERVATIONS"\n'
         f'  python -B -m {MASS_GRAVITY}.clock.remote --archive "$OPH_OBSERVATIONS"\n'
         f'  python -B -m {MASS_GRAVITY}.stress.park --archive "$OPH_OBSERVATIONS"\n'
         "The following compare material work, reciprocal phase clocks, stock routes "

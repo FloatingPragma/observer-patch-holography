@@ -1,0 +1,92 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "material_sha256": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09",
+  "mark_events": [
+    [
+      [
+        1597151118,
+        0
+      ],
+      [
+        1597151106,
+        1
+      ]
+    ],
+    [
+      [
+        1597151118,
+        7
+      ],
+      [
+        1597151106,
+        8
+      ]
+    ]
+  ],
+  "observer_tips": [
+    [
+      1597151118,
+      8
+    ],
+    [
+      1597151106,
+      8
+    ],
+    [
+      1597151119,
+      8
+    ],
+    [
+      1597151113,
+      8
+    ]
+  ],
+  "causal_types": {
+    "timelike": 10129,
+    "first_null": 2,
+    "spacelike": 61500
+  },
+  "minimum_timelike_slack_lower_bound": "11969/212400",
+  "minimum_spacelike_slack_bound": "3/4",
+  "fitted_clock_intervals": 32,
+  "proper_time_budget": "23938/13725",
+  "radial_examples": [
+    {
+      "mass": "0",
+      "euclidean_radial_length_bounds": [
+        "9/8",
+        "9/8"
+      ],
+      "supported_outer_over_inner_rate_bounds": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "mass": "1/2",
+      "euclidean_radial_length_bounds": [
+        "260096/238521",
+        "2809080/2571353"
+      ],
+      "supported_outer_over_inner_rate_bounds": [
+        "31825977/31809593",
+        "14525320493/14517829613"
+      ]
+    },
+    {
+      "mass": "1",
+      "euclidean_radial_length_bounds": [
+        "290304/274625",
+        "38726/36501"
+      ],
+      "supported_outer_over_inner_rate_bounds": [
+        "18449665/18431233",
+        "154505975/154351071"
+      ]
+    }
+  ]
+}

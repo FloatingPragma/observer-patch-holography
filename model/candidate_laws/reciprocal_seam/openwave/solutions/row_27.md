@@ -1,5 +1,7 @@
 # Row 27 · Local metric effects
 
+Two identified journal deliveries and two independently launched electric marks reach the same neighbour at matched appointments. The calibrated pulse-spacing ratio includes unity. Even assigning both marked event pairs as first null arrivals admits flat and curved vacuum domains on all 379 events and all 32 elapsed clock intervals. A source-dependent geometric shift remains unresolved. [Two signed marks](../row_27/marked_front/README.md) · [Two first light arrivals in a common spacetime](../row_27/two_light_arrivals/README.md)
+
 On the 98-event source chart an isotropic-fluid theorem predicts the third stationary clock contrast from the other two with coefficient −0.918795. The common-rate counts satisfy the comparison and four imposed 25-ppm clock gains fail. The two marks’ stationary positions and the physical proper-rate calibration remain open. [Observer metric](../row_26/shell_mass/observer_metric/README.md) · [Calibration](../row_28/comoving_echo/shared_order/calibration/README.md)
 
 Changing the order of two equally timed source-contact settings reverses the correlation of initial exchange parity with final vacancy side. Three reference clocks agree within their intervals and both electric directions keep the same radar range. [Three time references, two signals and a free guide](../row_26/mass_gravity/common_geometry/README.md)

@@ -1,5 +1,7 @@
 # Row 28 · Cosmological constant
 
+With the first and fourth radar returns fixing the target orbit, the seventh Level 202 duration excludes a trial rate of 0.01 per single-duty phase radian on a prompt free-radial de Sitter interpretation. A velocity-independent upper bound excludes rates of 0.00865 or greater in these units. A constant flat range fits all seven. A physical vacuum inference requires proper-clock, light-path, free-motion and stress calibration. [Free radial motion from three radar returns](../row_28/free_radar/README.md)
+
 On 379 native events one smooth vacuum Einstein domain reproduces all 71,631 credited pair comparisons and all 32 calibrated elapsed readings of the four reporters. Accelerated trajectories in a flat metric fit these readings too. Six direct brackets calibrate the four hands and 56 held comparisons pass. Freely comoving ranges and a calibrated vacuum scale remain open. [Einstein domain](../row_28/comoving_echo/shared_order/einstein_domain/README.md) · [Calibration](../row_28/comoving_echo/shared_order/calibration/README.md)
 
 Four Level 202 reporters reconstruct one acyclic credited order on 379 covered events. The 185 events common to all four carry the same predecessors. A finite theorem gives uniqueness on these covered histories for a fixed event identity and past-complete dependency rule. Counting all consultations gives a different causal relation. The physical signal and proper-clock identifications remain open. [Shared causal order and clock interpretations](../row_28/comoving_echo/shared_order/README.md)

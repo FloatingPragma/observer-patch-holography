@@ -1,0 +1,1973 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "input_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "simultaneous_confidence": 0.99,
+  "simultaneous_hand_frequency_count": 780,
+  "inherited_angular_bound": 0.008271853552610203,
+  "baseline_echoes": [
+    1,
+    4
+  ],
+  "primary_held_echo": 7,
+  "comparison_rates_per_single_duty_radian": [
+    "0",
+    "0.01",
+    "0.02",
+    "0.04"
+  ],
+  "material": {
+    "level13": {
+      "receiver": "0",
+      "reflector": "268435456",
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "launch_accept_return_versions": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": [
+        {
+          "duty": 1,
+          "flat_common_duration_witness": 1.448,
+          "free_radial_excluded_tail": {
+            "all_rates_at_or_above_excluded": 0.01147,
+            "minimum_midpoint_gap_lower": 18.796358657333826,
+            "minimum_middle_range": 0.7154424655085578,
+            "maximum_end_range": 0.731991028510465
+          },
+          "overlapping_individual_duration_intervals": [
+            1.4328336462683406,
+            1.462616142373126
+          ],
+          "trials": {
+            "0": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.419100840008796,
+                  1.4751792228526768
+                ],
+                "observed_duration": [
+                  1.4311880655733207,
+                  1.464280065573321
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4077909137400921,
+                  1.4867979596081191
+                ],
+                "observed_duration": [
+                  1.4328336462683406,
+                  1.4659256462683412
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.3864264642704753,
+                  1.5087457520530003
+                ],
+                "observed_duration": [
+                  1.4328229664216097,
+                  1.46591496642161
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.3751135578537395,
+                  1.5203675503275587
+                ],
+                "observed_duration": [
+                  1.4295241423731258,
+                  1.462616142373126
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.3650572897176587,
+                  1.5306983985965328
+                ],
+                "observed_duration": [
+                  1.4308900570209298,
+                  1.46398205702093
+                ],
+                "separated": false
+              }
+            ],
+            "0.01": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4147287479978177,
+                  1.4681243976291025
+                ],
+                "observed_duration": [
+                  1.4311880655733207,
+                  1.464280065573321
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4055218250509396,
+                  1.4783479623808802
+                ],
+                "observed_duration": [
+                  1.4328336462683406,
+                  1.4659256462683412
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.404369035636471,
+                  1.5148870989714633
+                ],
+                "observed_duration": [
+                  1.4328229664216097,
+                  1.46591496642161
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.4123687951183816,
+                  1.54352997370457
+                ],
+                "observed_duration": [
+                  1.4295241423731258,
+                  1.462616142373126
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.4245230287071435,
+                  1.5745264840980695
+                ],
+                "observed_duration": [
+                  1.4308900570209298,
+                  1.46398205702093
+                ],
+                "separated": false
+              }
+            ],
+            "0.02": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.3989545587751897,
+                  1.449775531133293
+                ],
+                "observed_duration": [
+                  1.4311880655733207,
+                  1.464280065573321
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.392138647186584,
+                  1.4595280729009965
+                ],
+                "observed_duration": [
+                  1.4328336462683406,
+                  1.4659256462683412
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4441835905833618,
+                  1.5465245030253285
+                ],
+                "observed_duration": [
+                  1.4328229664216097,
+                  1.46591496642161
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.5072569471215265,
+                  1.630671610753041
+                ],
+                "observed_duration": [
+                  1.4295241423731258,
+                  1.462616142373126
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.5851575114072438,
+                  1.729202866175223
+                ],
+                "observed_duration": [
+                  1.4308900570209298,
+                  1.46398205702093
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.3369143614702264,
+                  1.3827488710272897
+                ],
+                "observed_duration": [
+                  1.4311880655733207,
+                  1.464280065573321
+                ],
+                "separated": true
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.3353889552813967,
+                  1.393606219023504
+                ],
+                "observed_duration": [
+                  1.4328336462683406,
+                  1.4659256462683412
+                ],
+                "separated": true
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.5902970177625655,
+                  1.6848475488348964
+                ],
+                "observed_duration": [
+                  1.4328229664216097,
+                  1.46591496642161
+                ],
+                "separated": true
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.8840970251289215,
+                  2.0078726821336668
+                ],
+                "observed_duration": [
+                  1.4295241423731258,
+                  1.462616142373126
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  2.261463009245036,
+                  2.419730905370968
+                ],
+                "observed_duration": [
+                  1.4308900570209298,
+                  1.46398205702093
+                ],
+                "separated": true
+              }
+            ]
+          },
+          "seventh_all_radial_bearings": {
+            "0": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.3650572897176587,
+                  1.5306983985965328
+                ],
+                "separated": false
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.5307360227438525,
+                  -1.365096809749992
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.482411116005903,
+                  4.68464953406274
+                ],
+                "separated": true
+              }
+            ],
+            "0.01": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.4245230287071435,
+                  1.5745264840980695
+                ],
+                "separated": false
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.5693300323925767,
+                  -1.417745964975629
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.557943893006815,
+                  4.741456774034624
+                ],
+                "separated": true
+              }
+            ],
+            "0.02": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.5851575114072438,
+                  1.729202866175223
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.7032912523994912,
+                  -1.5571233583662103
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.764718996624847,
+                  4.942789436829233
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  2.261463009245036,
+                  2.419730905370968
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -2.2570361894719593,
+                  -2.098007568400298
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  5.6615659580075155,
+                  5.865822022279671
+                ],
+                "separated": true
+              }
+            ]
+          }
+        },
+        {
+          "duty": 2,
+          "flat_common_duration_witness": 1.448,
+          "free_radial_excluded_tail": {
+            "all_rates_at_or_above_excluded": 0.00805,
+            "minimum_midpoint_gap_lower": 18.804612520590066,
+            "minimum_middle_range": 0.7198111513128274,
+            "maximum_end_range": 0.7280134597637425
+          },
+          "overlapping_individual_duration_intervals": [
+            1.4396223026256547,
+            1.455161068186785
+          ],
+          "trials": {
+            "0": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4335987442283107,
+                  1.4616181835665991
+                ],
+                "observed_duration": [
+                  1.4395403512906646,
+                  1.4560863512906652
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4280202057215314,
+                  1.4675008607801392
+                ],
+                "observed_duration": [
+                  1.4395263208395572,
+                  1.4560723208395576
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4174831095721323,
+                  1.4786124333433874
+                ],
+                "observed_duration": [
+                  1.4387017493147796,
+                  1.4552477493147802
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.4119054057139706,
+                  1.4844942304037476
+                ],
+                "observed_duration": [
+                  1.4386150681867846,
+                  1.455161068186785
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.4069477260873948,
+                  1.4897221998684826
+                ],
+                "observed_duration": [
+                  1.4394809195274847,
+                  1.456026919527485
+                ],
+                "separated": false
+              }
+            ],
+            "0.01": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4284987524717996,
+                  1.4551966287760423
+                ],
+                "observed_duration": [
+                  1.4395403512906646,
+                  1.4560863512906652
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4241334035866362,
+                  1.4605482189092958
+                ],
+                "observed_duration": [
+                  1.4395263208395572,
+                  1.4560723208395576
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4323812336250552,
+                  1.487644022906671
+                ],
+                "observed_duration": [
+                  1.4387017493147796,
+                  1.4552477493147802
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.4455278567871104,
+                  1.511109795405575
+                ],
+                "observed_duration": [
+                  1.4386150681867846,
+                  1.455161068186785
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.462376873885541,
+                  1.5373768256530231
+                ],
+                "observed_duration": [
+                  1.4394809195274847,
+                  1.456026919527485
+                ],
+                "separated": true
+              }
+            ],
+            "0.02": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4120768980019807,
+                  1.4374876709398812
+                ],
+                "observed_duration": [
+                  1.4395403512906646,
+                  1.4560863512906652
+                ],
+                "separated": true
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.409389201442911,
+                  1.443085753210235
+                ],
+                "observed_duration": [
+                  1.4395263208395572,
+                  1.4560723208395576
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4701763515292527,
+                  1.521350971569724
+                ],
+                "observed_duration": [
+                  1.4387017493147796,
+                  1.4552477493147802
+                ],
+                "separated": true
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.5385076667063458,
+                  1.6002169874846683
+                ],
+                "observed_duration": [
+                  1.4386150681867846,
+                  1.455161068186785
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.621541166836146,
+                  1.693562493817428
+                ],
+                "observed_duration": [
+                  1.4394809195274847,
+                  1.456026919527485
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.348771328460981,
+                  1.3716892174663018
+                ],
+                "observed_duration": [
+                  1.4395403512906646,
+                  1.4560863512906652
+                ],
+                "separated": true
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.3503323226814588,
+                  1.3794430070023744
+                ],
+                "observed_duration": [
+                  1.4395263208395572,
+                  1.4560723208395576
+                ],
+                "separated": true
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.6144310369057302,
+                  1.661712254975089
+                ],
+                "observed_duration": [
+                  1.4387017493147796,
+                  1.4552477493147802
+                ],
+                "separated": true
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.9155427105572844,
+                  1.9774345648368021
+                ],
+                "observed_duration": [
+                  1.4386150681867846,
+                  1.455161068186785
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  2.301459927320952,
+                  2.380592761018088
+                ],
+                "observed_duration": [
+                  1.4394809195274847,
+                  1.456026919527485
+                ],
+                "separated": true
+              }
+            ]
+          },
+          "seventh_all_radial_bearings": {
+            "0": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.4069477260873948,
+                  1.4897221998684826
+                ],
+                "separated": false
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.4897061006367447,
+                  -1.4069326069322028
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.534151771916249,
+                  4.635274321953289
+                ],
+                "separated": true
+              }
+            ],
+            "0.01": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.462376873885541,
+                  1.5373768256530231
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.5317421894526355,
+                  -1.4559517358878262
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.605021341445299,
+                  4.696781412193872
+                ],
+                "separated": true
+              }
+            ],
+            "0.02": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.621541166836146,
+                  1.693562493817428
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.6670329909419859,
+                  -1.593950309066583
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.810462508427196,
+                  4.899501766056785
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  2.301459927320952,
+                  2.380592761018088
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -2.217476210769423,
+                  -2.137964037364535
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  5.71394889739265,
+                  5.816082744227895
+                ],
+                "separated": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "level202-r3000": {
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "reflector": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "launch_accept_return_versions": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": [
+        {
+          "duty": 1,
+          "flat_common_duration_witness": 1.448,
+          "free_radial_excluded_tail": {
+            "all_rates_at_or_above_excluded": 0.01126,
+            "minimum_midpoint_gap_lower": 18.795831375243008,
+            "minimum_middle_range": 0.7159346561755213,
+            "maximum_end_range": 0.731884145852005
+          },
+          "overlapping_individual_duration_intervals": [
+            1.4332763791329606,
+            1.4630932082185322
+          ],
+          "trials": {
+            "0": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4191966400311125,
+                  1.475275725919906
+                ],
+                "observed_duration": [
+                  1.4316168232773696,
+                  1.4647088232773702
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4083550255821857,
+                  1.4873694546671323
+                ],
+                "observed_duration": [
+                  1.4300012082185316,
+                  1.4630932082185322
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.3878837852084902,
+                  1.5102049492666705
+                ],
+                "observed_duration": [
+                  1.4318131115535178,
+                  1.464905111553518
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.3770468685701158,
+                  1.5222934376461643
+                ],
+                "observed_duration": [
+                  1.4332763791329606,
+                  1.4663683791329611
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.3674113589628112,
+                  1.533041766696324
+                ],
+                "observed_duration": [
+                  1.4306762917040097,
+                  1.46376829170401
+                ],
+                "separated": false
+              }
+            ],
+            "0.01": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.414818179618651,
+                  1.4682188860292682
+                ],
+                "observed_duration": [
+                  1.4316168232773696,
+                  1.4647088232773702
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4060797431303407,
+                  1.4789179107125074
+                ],
+                "observed_duration": [
+                  1.4300012082185316,
+                  1.4630932082185322
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4058295684936302,
+                  1.5163577696130726
+                ],
+                "observed_duration": [
+                  1.4318131115535178,
+                  1.464905111553518
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.4143123388499172,
+                  1.5454769412271856
+                ],
+                "observed_duration": [
+                  1.4332763791329606,
+                  1.4663683791329611
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.4269037690220423,
+                  1.576909134001672
+                ],
+                "observed_duration": [
+                  1.4306762917040097,
+                  1.46376829170401
+                ],
+                "separated": false
+              }
+            ],
+            "0.02": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.3990368531028974,
+                  1.4498620664696533
+                ],
+                "observed_duration": [
+                  1.4316168232773696,
+                  1.4647088232773702
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.3926919493662648,
+                  1.4600917437591725
+                ],
+                "observed_duration": [
+                  1.4300012082185316,
+                  1.4630932082185322
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4456747936921193,
+                  1.54802563547713
+                ],
+                "observed_duration": [
+                  1.4318131115535178,
+                  1.464905111553518
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.5092577210939073,
+                  1.6326763751681823
+                ],
+                "observed_duration": [
+                  1.4332763791329606,
+                  1.4663683791329611
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.5876503365595775,
+                  1.7316988988135331
+                ],
+                "observed_duration": [
+                  1.4306762917040097,
+                  1.46376829170401
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.3369698181586676,
+                  1.3828071584073054
+                ],
+                "observed_duration": [
+                  1.4316168232773696,
+                  1.4647088232773702
+                ],
+                "separated": true
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.335922776354484,
+                  1.3941484749060542
+                ],
+                "observed_duration": [
+                  1.4300012082185316,
+                  1.4630932082185322
+                ],
+                "separated": true
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.591910603392476,
+                  1.6864744597340526
+                ],
+                "observed_duration": [
+                  1.4318131115535178,
+                  1.464905111553518
+                ],
+                "separated": true
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.8863394821021906,
+                  2.0101243215683176
+                ],
+                "observed_duration": [
+                  1.4332763791329606,
+                  1.4663683791329611
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  2.2644547044814143,
+                  2.4227352723534787
+                ],
+                "observed_duration": [
+                  1.4306762917040097,
+                  1.46376829170401
+                ],
+                "separated": true
+              }
+            ]
+          },
+          "seventh_all_radial_bearings": {
+            "0": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.3674113589628112,
+                  1.533041766696324
+                ],
+                "separated": false
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.5329712492359109,
+                  -1.3673489169311914
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.483465183837258,
+                  4.685690856996394
+                ],
+                "separated": true
+              }
+            ],
+            "0.01": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.4269037690220423,
+                  1.576909134001672
+                ],
+                "separated": false
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.5715856796447443,
+                  -1.4200080896951326
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.559029522867665,
+                  4.7425300138335
+                ],
+                "separated": true
+              }
+            ],
+            "0.02": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.5876503365595775,
+                  1.7316988988135331
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.705603029497727,
+                  -1.5594384725349002
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.765902883007166,
+                  4.94396187610014
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  2.2644547044814143,
+                  2.4227352723534787
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -2.2595453082641828,
+                  -2.100512433064676
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  5.663205363865124,
+                  5.867455574830645
+                ],
+                "separated": true
+              }
+            ]
+          }
+        },
+        {
+          "duty": 2,
+          "flat_common_duration_witness": 1.448,
+          "free_radial_excluded_tail": {
+            "all_rates_at_or_above_excluded": 0.00865,
+            "minimum_midpoint_gap_lower": 18.80497172617956,
+            "minimum_middle_range": 0.7188702980699948,
+            "maximum_end_range": 0.72832535226785
+          },
+          "overlapping_individual_duration_intervals": [
+            1.4401047045356996,
+            1.45428659613999
+          ],
+          "trials": {
+            "0": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4331279510584198,
+                  1.46114751541603
+                ],
+                "observed_duration": [
+                  1.4398761604509978,
+                  1.4564221604509981
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.42680205623855,
+                  1.4662815956810105
+                ],
+                "observed_duration": [
+                  1.4393354599194648,
+                  1.4558814599194652
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4148534641027775,
+                  1.4759790428920967
+                ],
+                "observed_duration": [
+                  1.4391777344733647,
+                  1.4557237344733651
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.4085280341228652,
+                  1.4811127458941413
+                ],
+                "observed_duration": [
+                  1.4390823241192747,
+                  1.4556283241192751
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.4029054414534459,
+                  1.4856760279094252
+                ],
+                "observed_duration": [
+                  1.4401047045356996,
+                  1.4566507045357
+                ],
+                "separated": false
+              }
+            ],
+            "0.01": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4280341491533295,
+                  1.4547279958400987
+                ],
+                "observed_duration": [
+                  1.4398761604509978,
+                  1.4564221604509981
+                ],
+                "separated": false
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.42292286371488,
+                  1.459331171030092
+                ],
+                "observed_duration": [
+                  1.4393354599194648,
+                  1.4558814599194652
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.4297409915063497,
+                  1.4849920937996168
+                ],
+                "observed_duration": [
+                  1.4391777344733647,
+                  1.4557237344733651
+                ],
+                "separated": false
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.4421150407580596,
+                  1.5076832903927586
+                ],
+                "observed_duration": [
+                  1.4390823241192747,
+                  1.4556283241192751
+                ],
+                "separated": false
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.458265813356344,
+                  1.533250712803611
+                ],
+                "observed_duration": [
+                  1.4401047045356996,
+                  1.4566507045357
+                ],
+                "separated": true
+              }
+            ],
+            "0.02": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.4116206484004152,
+                  1.4370274100251224
+                ],
+                "observed_duration": [
+                  1.4398761604509978,
+                  1.4564221604509981
+                ],
+                "separated": true
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.4081885020831464,
+                  1.4418785317876743
+                ],
+                "observed_duration": [
+                  1.4393354599194648,
+                  1.4558814599194652
+                ],
+                "separated": false
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.467485807191544,
+                  1.5186479742270869
+                ],
+                "observed_duration": [
+                  1.4391777344733647,
+                  1.4557237344733651
+                ],
+                "separated": true
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.5349648319908569,
+                  1.596658757117724
+                ],
+                "observed_duration": [
+                  1.4390823241192747,
+                  1.4556283241192751
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  1.6171923449660301,
+                  1.6891957794829184
+                ],
+                "observed_duration": [
+                  1.4401047045356996,
+                  1.4566507045357
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "echo": 2,
+                "forecast_duration": [
+                  1.3483464270996708,
+                  1.371260382165732
+                ],
+                "observed_duration": [
+                  1.4398761604509978,
+                  1.4564221604509981
+                ],
+                "separated": true
+              },
+              {
+                "echo": 3,
+                "forecast_duration": [
+                  1.3491696879207773,
+                  1.378273611799747
+                ],
+                "observed_duration": [
+                  1.4393354599194648,
+                  1.4558814599194652
+                ],
+                "separated": true
+              },
+              {
+                "echo": 5,
+                "forecast_duration": [
+                  1.6115346128148975,
+                  1.658799633286067
+                ],
+                "observed_duration": [
+                  1.4391777344733647,
+                  1.4557237344733651
+                ],
+                "separated": true
+              },
+              {
+                "echo": 6,
+                "forecast_duration": [
+                  1.911438951243612,
+                  1.9733071418116648
+                ],
+                "observed_duration": [
+                  1.4390823241192747,
+                  1.4556283241192751
+                ],
+                "separated": true
+              },
+              {
+                "echo": 7,
+                "forecast_duration": [
+                  2.2960299510134443,
+                  2.3751301185141536
+                ],
+                "observed_duration": [
+                  1.4401047045356996,
+                  1.4566507045357
+                ],
+                "separated": true
+              }
+            ]
+          },
+          "seventh_all_radial_bearings": {
+            "0": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.4029054414534459,
+                  1.4856760279094252
+                ],
+                "separated": false
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.4858283622773134,
+                  -1.4030538563655157
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.53020228820015,
+                  4.631310631565387
+                ],
+                "separated": true
+              }
+            ],
+            "0.01": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.458265813356344,
+                  1.533250712803611
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.5278163773717186,
+                  -1.4520346236161215
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.600972806229741,
+                  4.692717560451498
+                ],
+                "separated": true
+              }
+            ],
+            "0.02": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  1.6171923449660301,
+                  1.6891957794829184
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -1.6629688185074725,
+                  -1.589899246016231
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  4.806104748949695,
+                  4.895124978210827
+                ],
+                "separated": true
+              }
+            ],
+            "0.04": [
+              {
+                "signs": [
+                  1,
+                  1,
+                  1
+                ],
+                "forecast_duration": [
+                  2.2960299510134443,
+                  2.3751301185141536
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  1,
+                  -1
+                ],
+                "forecast_duration": [
+                  -2.212890475308076,
+                  -2.1334041043795224
+                ],
+                "separated": true
+              },
+              {
+                "signs": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "forecast_duration": [
+                  5.708136345029938,
+                  5.810230831866785
+                ],
+                "separated": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "native_one_contact_reply_delay": {
+    "source_sha256": "77805624b44e945bc0f02c0026df42f4589ac76b61487a6ea19b7b43430889de",
+    "receiver_offset": 1597151118,
+    "source_offset": 1597151106,
+    "receipts": [
+      {
+        "launch": 9,
+        "heard": 10,
+        "ordinary_return": 11,
+        "deferred_post": 11,
+        "deferred_return": 12,
+        "remote_wait": [
+          0.7067523579613848,
+          0.739844357961385
+        ],
+        "extra_central_duration": [
+          0.7148126322524019,
+          0.731358632252402
+        ]
+      },
+      {
+        "launch": 18,
+        "heard": 19,
+        "ordinary_return": 20,
+        "deferred_post": 20,
+        "deferred_return": 21,
+        "remote_wait": [
+          0.7073588803524269,
+          0.740450880352427
+        ],
+        "extra_central_duration": [
+          0.7154192444571823,
+          0.7319652444571826
+        ]
+      },
+      {
+        "launch": 27,
+        "heard": 28,
+        "ordinary_return": 29,
+        "deferred_post": 29,
+        "deferred_return": 30,
+        "remote_wait": [
+          0.7063828515877638,
+          0.739474851587764
+        ],
+        "extra_central_duration": [
+          0.7154220631870868,
+          0.7319680631870871
+        ]
+      },
+      {
+        "launch": 35,
+        "heard": 36,
+        "ordinary_return": 37,
+        "deferred_post": 37,
+        "deferred_return": 38,
+        "remote_wait": [
+          0.7098296292239148,
+          0.742921629223915
+        ],
+        "extra_central_duration": [
+          0.7160587723982799,
+          0.73260477239828
+        ]
+      },
+      {
+        "launch": 44,
+        "heard": 45,
+        "ordinary_return": 46,
+        "deferred_post": 46,
+        "deferred_return": 47,
+        "remote_wait": [
+          0.7061757862542298,
+          0.7392677862542301
+        ],
+        "extra_central_duration": [
+          0.7151807378807449,
+          0.731726737880745
+        ]
+      },
+      {
+        "launch": 53,
+        "heard": 54,
+        "ordinary_return": 55,
+        "deferred_post": 55,
+        "deferred_return": 56,
+        "remote_wait": [
+          0.7064771087796259,
+          0.739569108779626
+        ],
+        "extra_central_duration": [
+          0.7167385204438999,
+          0.7332845204439
+        ]
+      },
+      {
+        "launch": 61,
+        "heard": 62,
+        "ordinary_return": 63,
+        "deferred_post": 63,
+        "deferred_return": 64,
+        "remote_wait": [
+          0.7064664725430339,
+          0.7395584725430341
+        ],
+        "extra_central_duration": [
+          0.7148481548067749,
+          0.731394154806775
+        ]
+      }
+    ]
+  },
+  "exact_reference_controls": {
+    "exponential_launches": [
+      "1",
+      "4/3",
+      "16/9"
+    ],
+    "exponential_returns": [
+      "9/7",
+      "7/4",
+      "137/56"
+    ],
+    "free_held_return": "137/56",
+    "crossing_probe": {
+      "exponential_launches": [
+        "1",
+        "3/2",
+        "2"
+      ],
+      "exponential_returns": [
+        "10/9",
+        "20/13",
+        "7/3"
+      ],
+      "signed_sides": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    "flat_inertial_held_return": "343/144",
+    "supported_instantaneous_returns": [
+      "9/7",
+      "12/7",
+      "16/7"
+    ],
+    "extra_wait_central_clock_units": [
+      0.0,
+      0.02061928720273561,
+      0.06795066190850775
+    ],
+    "finite_arm": {
+      "dimensionless_Y": [
+        "3/4",
+        "9/8",
+        "33/16"
+      ],
+      "radar_lengths_in_c_over_H": [
+        0.6931471805599453,
+        0.9670596312833237,
+        1.471241966846313
+      ],
+      "third_from_uncorrected_short_arm": 1.7245018976483637,
+      "short_arm_forecast_error": 0.25325993080205067
+    }
+  },
+  "screen_scale_planning": [
+    {
+      "level": 1,
+      "assumed_proper_Planck_ticks": 1,
+      "H_times_step": 0.3103395930448248,
+      "fractional_second_difference_of_Y": 0.09708612747064334
+    },
+    {
+      "level": 2,
+      "assumed_proper_Planck_ticks": 2,
+      "H_times_step": 0.3103395930448248,
+      "fractional_second_difference_of_Y": 0.09708612747064334
+    },
+    {
+      "level": 202,
+      "assumed_proper_Planck_ticks": 1,
+      "H_times_step": 9.65624014421577e-62,
+      "fractional_second_difference_of_Y": 9.324297372276418e-123
+    },
+    {
+      "level": 202,
+      "assumed_proper_Planck_ticks": 100,
+      "H_times_step": 9.65624014421577e-60,
+      "fractional_second_difference_of_Y": 9.324297372276419e-119
+    }
+  ]
+}
