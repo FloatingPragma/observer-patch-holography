@@ -1,0 +1,222 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "inputs_sha256": {
+    "chart98.json": "35ac1ab933201479c722dae17a9a730d83f5b9630f3cc9729ff50507df3be482",
+    "shell_readings": "6afddd21bfa500452a63ad0fcee331a1dcaf0b09593bd41bb823db52482b4b35",
+    "receipt.json": "6d5ca5faf435f271158a1093055c5d931cd4264c4f4ac48cd34d83821bc36c43",
+    "material.json": "ccd3d836f78b0f9bc7ad0977b0c7b5f3a0c5dc2b22b5ed176c9ad96ac824fddc",
+    "central_material": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09"
+  },
+  "order_and_domain": {
+    "source_chart_owners": [
+      1597173348,
+      1597173349,
+      1597173350,
+      1597173351,
+      1597173354,
+      1597173355,
+      1597173356,
+      1597173357,
+      1597173358,
+      1597173359,
+      1597173365,
+      1597173370,
+      1597173371,
+      1597173373,
+      1597173375
+    ],
+    "complete_versions_0_to_8": 135,
+    "extra_consulted_comparisons_135": 1,
+    "first_extra": [
+      [
+        1597173355,
+        6
+      ],
+      [
+        1597173358,
+        8
+      ]
+    ],
+    "extra_consulted_comparisons_98": 0,
+    "central_tips": [
+      [
+        1597151118,
+        8
+      ],
+      [
+        1597151106,
+        8
+      ],
+      [
+        1597151119,
+        8
+      ],
+      [
+        1597151113,
+        8
+      ]
+    ],
+    "central_events": 379,
+    "central_owners": 110,
+    "common_owner_ids": [],
+    "common_event_ids": []
+  },
+  "stationary_clock_hypothesis": {
+    "owners": [
+      1597173349,
+      1597173354,
+      1597173357
+    ],
+    "radius": 114,
+    "center": [
+      -41,
+      -11,
+      45
+    ],
+    "squared_radius_over_R2": [
+      0.5347992900892582,
+      0.7687016211911357,
+      0.31989097183748855
+    ],
+    "version_1_squared_radius_over_R2": [
+      0.14319471968297937,
+      0.6360198375654048,
+      0.36798304647583874
+    ],
+    "k": 1.8664691149272098e-07,
+    "common_spatial_scale": 1.000000111988142,
+    "sectional_curvature": 5.7447482206293106e-11,
+    "held_weight": -0.9187951878976574,
+    "candidates": {
+      "1": {
+        "near_minus_sender_ppb": 87.3142567079714,
+        "held_minus_sender_ppb": -80.22391889814487,
+        "pressure_over_density_center_and_boundary": [
+          0.3333333333333333,
+          0.3333328356085148
+        ],
+        "timelike": 2299,
+        "spacelike": 2454,
+        "minimum_global_cone_slacks_chart_units": [
+          0.170148333174453,
+          0.6591863933381538
+        ]
+      },
+      "1.5": {
+        "near_minus_sender_ppb": 130.97137198857737,
+        "held_minus_sender_ppb": -120.3358663354589,
+        "pressure_over_density_center_and_boundary": [
+          0.6666666666666666,
+          0.666665733432806
+        ],
+        "timelike": 2299,
+        "spacelike": 2454,
+        "minimum_global_cone_slacks_chart_units": [
+          0.170148333174453,
+          0.6591227415627363
+        ]
+      }
+    },
+    "held_separation_ppb": 40.11194743731403
+  },
+  "simulated_qualified_clock_tests": {
+    "reference": {
+      "near": [
+        0.9999971766,
+        1.0000029022
+      ],
+      "predicted_held": [
+        0.9999973334726056,
+        1.0000025941263335
+      ],
+      "observed_held": [
+        0.9999971421,
+        1.0000028676
+      ],
+      "overlap": true
+    },
+    "emitter_only": {
+      "near": [
+        0.9999718193,
+        0.9999775446
+      ],
+      "predicted_held": [
+        1.0000206319134624,
+        1.0000258922915515
+      ],
+      "observed_held": [
+        0.9999719305,
+        0.9999776558
+      ],
+      "overlap": false
+    },
+    "one_receiver_only": {
+      "near": [
+        1.0000221621,
+        1.0000278877
+      ],
+      "predicted_held": [
+        0.9999743769154386,
+        0.9999796375691662
+      ],
+      "observed_held": [
+        0.9999969029,
+        1.0000026284
+      ],
+      "overlap": false
+    },
+    "one_receiver_slow": {
+      "near": [
+        0.9999721347,
+        0.9999778601
+      ],
+      "predicted_held": [
+        1.0000203420335805,
+        1.0000256025035492
+      ],
+      "observed_held": [
+        0.999997322,
+        1.0000030475
+      ],
+      "overlap": false
+    },
+    "both_receivers": {
+      "near": [
+        1.000022195,
+        1.0000279206
+      ],
+      "predicted_held": [
+        0.9999743466870767,
+        0.9999796073408047
+      ],
+      "observed_held": [
+        1.0000223693,
+        1.0000280949
+      ],
+      "overlap": false
+    }
+  },
+  "terminal_outer_and_corrected_pulses": [
+    [
+      98,
+      182
+    ],
+    [
+      98,
+      182
+    ],
+    [
+      98,
+      182
+    ]
+  ],
+  "native_hand_uses_signed_mark_seam": [
+    false,
+    true,
+    true
+  ]
+}

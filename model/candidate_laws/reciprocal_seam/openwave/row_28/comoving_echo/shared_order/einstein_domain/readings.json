@@ -1,0 +1,130 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "material_sha256": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09",
+  "observer_tips": [
+    [
+      1597151118,
+      8
+    ],
+    [
+      1597151106,
+      8
+    ],
+    [
+      1597151119,
+      8
+    ],
+    [
+      1597151113,
+      8
+    ]
+  ],
+  "local_events": [
+    271,
+    289,
+    239,
+    307
+  ],
+  "union_events": 379,
+  "witnessed_pairs": {
+    "timelike": 10131,
+    "spacelike": 61500
+  },
+  "optical_index_upper_bound": "226981/212400",
+  "time_per_rank": "9/8",
+  "uniform_tube_error": "1/4",
+  "certified_margin_bounds": {
+    "spacelike": "3/4",
+    "timelike": "11969/212400"
+  },
+  "exterior_shortcut_control": {
+    "guaranteed_extra_timelike_pairs": 29465,
+    "first_witness": [
+      [
+        1597150336,
+        0
+      ],
+      [
+        1597150345,
+        2
+      ]
+    ],
+    "vertex_ball_diameter_upper_bound": 2
+  },
+  "stationary_reference_sites": {
+    "isotropic_radii": [
+      32,
+      33
+    ],
+    "marked_edge_events": [
+      [
+        1597151118,
+        0
+      ],
+      [
+        1597151106,
+        1
+      ]
+    ]
+  },
+  "metric_controls": [
+    {
+      "mass_length": "0",
+      "inner_elapsed_over_outer_elapsed": "1",
+      "release_reaches_inner": false,
+      "inner_passage_speed_squared": null,
+      "tidal_invariant_is_positive": false
+    },
+    {
+      "mass_length": "1/2",
+      "inner_elapsed_over_outer_elapsed": "16891/16899",
+      "release_reaches_inner": true,
+      "inner_passage_speed_squared": "270320/285576201",
+      "tidal_invariant_is_positive": true
+    },
+    {
+      "mass_length": "1",
+      "inner_elapsed_over_outer_elapsed": "4221/4225",
+      "release_reaches_inner": true,
+      "inner_passage_speed_squared": "33784/17850625",
+      "tidal_invariant_is_positive": true
+    }
+  ],
+  "clock_worldline_existence": {
+    "scale_in_calibrated_phase_units": 32,
+    "uniform_proper_time_budget": "23938/13725",
+    "calibration_sha256": "0635432599ad931b888e7fc594c5de123cd35fc403c19b72a630c16ebd0d1989",
+    "observed_stamps": 36,
+    "elapsed_intervals": 32,
+    "readers": [
+      {
+        "owner": 1597151118,
+        "minimum_increment": 1.4464437372258372,
+        "maximum_increment": 1.4482120012351274,
+        "increment_phase_box_radius": 0.016417096168592018
+      },
+      {
+        "owner": 1597151106,
+        "minimum_increment": 1.4417937721044494,
+        "maximum_increment": 1.4515152093755481,
+        "increment_phase_box_radius": 0.03284272646923531
+      },
+      {
+        "owner": 1597151119,
+        "minimum_increment": 1.4423375954313697,
+        "maximum_increment": 1.4520195378127074,
+        "increment_phase_box_radius": 0.032826293473052194
+      },
+      {
+        "owner": 1597151113,
+        "minimum_increment": 1.441988185669106,
+        "maximum_increment": 1.4523260661036719,
+        "increment_phase_box_radius": 0.032825132129919374
+      }
+    ]
+  }
+}

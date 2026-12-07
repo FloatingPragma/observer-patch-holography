@@ -53,7 +53,11 @@ def compile_row(row, commit, output):
         f"  python -B -m {MASS_GRAVITY}.common_geometry.forecast\n"
         f"  python -B -m {MASS_GRAVITY}.common_geometry.conformal\n"
         f"  python -B -m {SHARED_ORDER}.measure\n"
-        f"  python -B -m {SHARED_ORDER}.frames\n\n"
+        f"  python -B -m {SHARED_ORDER}.frames\n"
+        f"  python -B -m {SHARED_ORDER}.embedding.thickening\n"
+        f"  python -B -m {SHARED_ORDER}.einstein_domain.measure\n"
+        f"  python -B -m {SHARED_ORDER}.calibration.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.shell_mass.observer_metric.measure\n\n"
         "With the archived Level 2 and both Level 202 cuts available, set "
         "OPH_OBSERVATIONS to the release's observations directory and run\n"
         f'  python -B -m {MASS_GRAVITY}.clock.remote --archive "$OPH_OBSERVATIONS"\n'

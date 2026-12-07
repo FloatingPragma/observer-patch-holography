@@ -1,0 +1,1840 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "inputs_sha256": {
+    "material-neighbours.json": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09",
+    "beacon-clock-audit.json": "77805624b44e945bc0f02c0026df42f4589ac76b61487a6ea19b7b43430889de"
+  },
+  "clock_source": "Reciprocal Seam v3 Level 202 radius-3000 certified core",
+  "native_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+  "reference_station": 1597151118,
+  "leaf_stations": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "last_local_version": 8,
+  "copies_per_quadrature": 8388608,
+  "joint_99_percent_native_phase_error": 0.008208548084296009,
+  "gains": {
+    "1597151118": 1.0,
+    "1597151106": 2.0005198320070514,
+    "1597151119": 1.9995188635035863,
+    "1597151113": 1.9994481236406474
+  },
+  "offsets": {
+    "1597151118": 0.0001504821745667103,
+    "1597151106": -0.002997558093799313,
+    "1597151119": 0.003346502444375954,
+    "1597151113": 0.004506105989489084
+  },
+  "training": [
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "out": {
+        "origin": 1597151118,
+        "load": 2,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 2
+      }
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        6,
+        7,
+        7,
+        8
+      ],
+      "out": {
+        "origin": 1597150789,
+        "load": 1,
+        "matching_origins": 7
+      },
+      "back": {
+        "origin": 1597150342,
+        "load": 0,
+        "matching_origins": 13
+      }
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "out": {
+        "origin": 1597151118,
+        "load": 2,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597151117,
+        "load": 2,
+        "matching_origins": 1
+      }
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        6,
+        7,
+        7,
+        8
+      ],
+      "out": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 8
+      },
+      "back": {
+        "origin": 1597151111,
+        "load": 1,
+        "matching_origins": 7
+      }
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "out": {
+        "origin": 1597151118,
+        "load": 2,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150790,
+        "load": 2,
+        "matching_origins": 2
+      }
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        6,
+        7,
+        7,
+        8
+      ],
+      "out": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "back": {
+        "origin": 1597150809,
+        "load": 2,
+        "matching_origins": 3
+      }
+    }
+  ],
+  "held_checks": [
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "out": {
+        "origin": 1597151113,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "midpoint_residual": 0.005338320369747684,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": 0.005338320369747684,
+      "half_span": 1.4472939707271508,
+      "wait_corrected_range": 1.4472939707271508
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "out": {
+        "origin": 1597151115,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.006479008582974011,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": 0.006479008582974011,
+      "half_span": 1.4478495112690137,
+      "wait_corrected_range": 1.4478495112690137
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "out": {
+        "origin": 1597151112,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "midpoint_residual": 0.0035646049534561186,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": 0.0035646049534561186,
+      "half_span": 1.4475608166226146,
+      "wait_corrected_range": 1.4475608166226146
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "out": {
+        "origin": 1597150788,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 8
+      },
+      "midpoint_residual": -0.0006833823432925712,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.0006833823432925712,
+      "half_span": 1.4467373317696528,
+      "wait_corrected_range": 1.4467373317696528
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151106,
+      "versions": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "out": {
+        "origin": 1597150791,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "back": {
+        "origin": 1597150347,
+        "load": 2,
+        "matching_origins": 10
+      },
+      "midpoint_residual": 0.0010438374525918448,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": 0.0010438374525918448,
+      "half_span": 1.4473278692304823,
+      "wait_corrected_range": 1.4473278692304823
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "out": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597151114,
+        "load": 0,
+        "matching_origins": 1
+      },
+      "midpoint_residual": -0.004887445338510155,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": -0.004887445338510155,
+      "half_span": 1.4472939707271508,
+      "wait_corrected_range": 1.4472939707271508
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "out": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597151161,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "midpoint_residual": 0.0003101256200181979,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.0003101256200181979,
+      "half_span": 1.4478495112690137,
+      "wait_corrected_range": 1.4478495112690137
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "out": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "back": {
+        "origin": 1597151163,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.0017887170717436618,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": -0.0017887170717436618,
+      "half_span": 1.4475608166226146,
+      "wait_corrected_range": 1.4475608166226146
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "out": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597151154,
+        "load": 0,
+        "matching_origins": 4
+      },
+      "midpoint_residual": -0.002017247950130141,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": -0.002017247950130141,
+      "half_span": 1.4467373317696528,
+      "wait_corrected_range": 1.4467373317696528
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151119,
+      "versions": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "out": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "back": {
+        "origin": 1597151109,
+        "load": 0,
+        "matching_origins": 6
+      },
+      "midpoint_residual": 0.0010056970547385191,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.0010056970547385191,
+      "half_span": 1.4473278692304823,
+      "wait_corrected_range": 1.4473278692304823
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "out": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597151112,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "midpoint_residual": -0.005193973629474602,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": -0.005193973629474602,
+      "half_span": 1.4472939707271508,
+      "wait_corrected_range": 1.4472939707271508
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "out": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150788,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "midpoint_residual": -0.0037381416766004705,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": -0.0037381416766004705,
+      "half_span": 1.4478495112690137,
+      "wait_corrected_range": 1.4478495112690137
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "out": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150791,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.005585359144402169,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": -0.005585359144402169,
+      "half_span": 1.4475608166226146,
+      "wait_corrected_range": 1.4475608166226146
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "out": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150789,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "midpoint_residual": -0.0011439770099963553,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": -0.0011439770099963553,
+      "half_span": 1.4467373317696528,
+      "wait_corrected_range": 1.4467373317696528
+    },
+    {
+      "from": 1597151118,
+      "turn": 1597151113,
+      "versions": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "out": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150811,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "midpoint_residual": -0.0021039305875785175,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": -0.0021039305875785175,
+      "half_span": 1.4473278692304823,
+      "wait_corrected_range": 1.4473278692304823
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "out": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597151113,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.003557104499914976,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.003557104499914976,
+      "half_span": 1.445512754857318,
+      "wait_corrected_range": 1.445512754857318
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "out": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597151115,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.0027236224545208465,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.0027236224545208465,
+      "half_span": 1.4440941251405606,
+      "wait_corrected_range": 1.4440941251405606
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "out": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "back": {
+        "origin": 1597151112,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.004318039713870014,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.004318039713870014,
+      "half_span": 1.4483142513830285,
+      "wait_corrected_range": 1.4483142513830285
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "out": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150788,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.003453902869520853,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.003453902869520853,
+      "half_span": 1.450874616982467,
+      "wait_corrected_range": 1.450874616982467
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "out": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "back": {
+        "origin": 1597150791,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "midpoint_residual": -0.002420694899091025,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.002420694899091025,
+      "half_span": 1.4487047266769804,
+      "wait_corrected_range": 1.4487047266769804
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "out": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 8
+      },
+      "back": {
+        "origin": 1597150789,
+        "load": 1,
+        "matching_origins": 7
+      },
+      "midpoint_residual": 0.0009073239189234528,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": 0.0009073239189234528,
+      "half_span": 1.4469612733452837,
+      "wait_corrected_range": 1.4469612733452837
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151118,
+      "versions": [
+        6,
+        7,
+        7,
+        8
+      ],
+      "out": {
+        "origin": 1597150347,
+        "load": 2,
+        "matching_origins": 10
+      },
+      "back": {
+        "origin": 1597150811,
+        "load": 0,
+        "matching_origins": 8
+      },
+      "midpoint_residual": -0.003450512739213707,
+      "phase_box_bound": 0.024629911318913664,
+      "uncorrected_arrival_residual": -0.003450512739213707,
+      "half_span": 1.4449211939438609,
+      "wait_corrected_range": 1.4449211939438609
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151119,
+      "versions": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "out": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597151114,
+        "load": 0,
+        "matching_origins": 1
+      },
+      "midpoint_residual": -0.0074242691825472384,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": -0.0074242691825472384,
+      "half_span": 2.8938270062403464,
+      "wait_corrected_range": 2.8938270062403464
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151119,
+      "versions": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "out": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597151161,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "midpoint_residual": 0.0006116088789509533,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": 0.0006116088789509533,
+      "half_span": 2.8949687421230275,
+      "wait_corrected_range": 2.8949687421230275
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151119,
+      "versions": [
+        2,
+        4,
+        4,
+        6
+      ],
+      "out": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "back": {
+        "origin": 1597151163,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.004962846731247694,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": -0.004962846731247694,
+      "half_span": 2.8970189780600086,
+      "wait_corrected_range": 2.8970189780600086
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151119,
+      "versions": [
+        3,
+        5,
+        5,
+        7
+      ],
+      "out": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597151154,
+        "load": 0,
+        "matching_origins": 4
+      },
+      "midpoint_residual": -0.005247209244020112,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": -0.005247209244020112,
+      "half_span": 2.8978358903277504,
+      "wait_corrected_range": 2.8978358903277504
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151119,
+      "versions": [
+        4,
+        6,
+        6,
+        8
+      ],
+      "out": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "back": {
+        "origin": 1597151109,
+        "load": 0,
+        "matching_origins": 6
+      },
+      "midpoint_residual": -0.0038216731309734797,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": -0.0038216731309734797,
+      "half_span": 2.893625920620841,
+      "wait_corrected_range": 2.893625920620841
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151113,
+      "versions": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "out": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597151112,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "midpoint_residual": -0.007730797473511686,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": -0.007730797473511686,
+      "half_span": 2.8938270062403464,
+      "wait_corrected_range": 2.8938270062403464
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151113,
+      "versions": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "out": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150788,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "midpoint_residual": -0.003436658417667715,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": -0.003436658417667715,
+      "half_span": 2.8949687421230275,
+      "wait_corrected_range": 2.8949687421230275
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151113,
+      "versions": [
+        2,
+        4,
+        4,
+        6
+      ],
+      "out": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150791,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.008759488803906201,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": -0.008759488803906201,
+      "half_span": 2.8970189780600086,
+      "wait_corrected_range": 2.8970189780600086
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151113,
+      "versions": [
+        3,
+        5,
+        5,
+        7
+      ],
+      "out": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150789,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "midpoint_residual": -0.004373938303886327,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": -0.004373938303886327,
+      "half_span": 2.8978358903277504,
+      "wait_corrected_range": 2.8978358903277504
+    },
+    {
+      "from": 1597151106,
+      "turn": 1597151113,
+      "versions": [
+        4,
+        6,
+        6,
+        8
+      ],
+      "out": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150811,
+        "load": 0,
+        "matching_origins": 2
+      },
+      "midpoint_residual": -0.006931300773290516,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": -0.006931300773290516,
+      "half_span": 2.893625920620841,
+      "wait_corrected_range": 2.893625920620841
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "out": {
+        "origin": 1597151119,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": 0.0034958512726843693,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.0034958512726843693,
+      "half_span": 1.4486855647929768,
+      "wait_corrected_range": 1.4486855647929768
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "out": {
+        "origin": 1597151117,
+        "load": 2,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.000360819026957504,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.000360819026957504,
+      "half_span": 1.4471785666220387,
+      "wait_corrected_range": 1.4471785666220387
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "out": {
+        "origin": 1597151114,
+        "load": 0,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "midpoint_residual": 0.0034715041528592394,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.0034715041528592394,
+      "half_span": 1.4458780295414992,
+      "wait_corrected_range": 1.4458780295414992
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "out": {
+        "origin": 1597151161,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.00029747141537495025,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.00029747141537495025,
+      "half_span": 1.448457108304407,
+      "wait_corrected_range": 1.448457108304407
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "out": {
+        "origin": 1597151163,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "midpoint_residual": 0.00027503631243686044,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.00027503631243686044,
+      "half_span": 1.4460471358633071,
+      "wait_corrected_range": 1.4460471358633071
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "out": {
+        "origin": 1597151154,
+        "load": 0,
+        "matching_origins": 4
+      },
+      "back": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 8
+      },
+      "midpoint_residual": 0.0015742567223426818,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": 0.0015742567223426818,
+      "half_span": 1.4462943405418651,
+      "wait_corrected_range": 1.4462943405418651
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151118,
+      "versions": [
+        6,
+        7,
+        7,
+        8
+      ],
+      "out": {
+        "origin": 1597151109,
+        "load": 0,
+        "matching_origins": 6
+      },
+      "back": {
+        "origin": 1597150347,
+        "load": 2,
+        "matching_origins": 10
+      },
+      "midpoint_residual": -0.0008484717387826635,
+      "phase_box_bound": 0.024621694820822104,
+      "uncorrected_arrival_residual": -0.0008484717387826635,
+      "half_span": 1.4474850945464373,
+      "wait_corrected_range": 1.4474850945464373
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151106,
+      "versions": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "out": {
+        "origin": 1597151119,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 4
+      },
+      "midpoint_residual": 0.00741823045678025,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": 0.00741823045678025,
+      "half_span": 2.894563594334476,
+      "wait_corrected_range": 2.894563594334476
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151106,
+      "versions": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "out": {
+        "origin": 1597151117,
+        "load": 2,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.007447424645325107,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": 0.007447424645325107,
+      "half_span": 2.895635674926446,
+      "wait_corrected_range": 2.895635674926446
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151106,
+      "versions": [
+        2,
+        4,
+        4,
+        6
+      ],
+      "out": {
+        "origin": 1597151114,
+        "load": 0,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "midpoint_residual": 0.0055224283470076685,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": 0.0055224283470076685,
+      "half_span": 2.891925165404807,
+      "wait_corrected_range": 2.891925165404807
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151106,
+      "versions": [
+        3,
+        5,
+        5,
+        7
+      ],
+      "out": {
+        "origin": 1597151161,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 8
+      },
+      "midpoint_residual": -0.0008289021557059684,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": -0.0008289021557059684,
+      "half_span": 2.894751448846272,
+      "wait_corrected_range": 2.894751448846272
+    },
+    {
+      "from": 1597151119,
+      "turn": 1597151106,
+      "versions": [
+        4,
+        6,
+        6,
+        8
+      ],
+      "out": {
+        "origin": 1597151163,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150347,
+        "load": 2,
+        "matching_origins": 10
+      },
+      "midpoint_residual": 0.0014760990809836727,
+      "phase_box_bound": 0.032834509971143754,
+      "uncorrected_arrival_residual": 0.0014760990809836727,
+      "half_span": 2.8935322304097446,
+      "wait_corrected_range": 2.8935322304097446
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "out": {
+        "origin": 1597151113,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597151106,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "midpoint_residual": 0.005330818470236753,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.005330818470236753,
+      "half_span": 1.4471571258863887,
+      "wait_corrected_range": 1.4471571258863887
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "out": {
+        "origin": 1597150790,
+        "load": 2,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150785,
+        "load": 2,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.002384952675266394,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.002384952675266394,
+      "half_span": 1.449202700270348,
+      "wait_corrected_range": 1.449202700270348
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "out": {
+        "origin": 1597151112,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.0055230893346704946,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.0055230893346704946,
+      "half_span": 1.4476230864323463,
+      "wait_corrected_range": 1.4476230864323463
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        3,
+        4,
+        4,
+        5
+      ],
+      "out": {
+        "origin": 1597150788,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 2
+      },
+      "midpoint_residual": 0.0018849695936182798,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.0018849695936182798,
+      "half_span": 1.4459963391860309,
+      "wait_corrected_range": 1.4459963391860309
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "out": {
+        "origin": 1597150791,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.003728171169924188,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.003728171169924188,
+      "half_span": 1.4457036286481368,
+      "wait_corrected_range": 1.4457036286481368
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "out": {
+        "origin": 1597150789,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "midpoint_residual": 0.0011376212522744567,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.0011376212522744567,
+      "half_span": 1.4467309760119318,
+      "wait_corrected_range": 1.4467309760119318
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151118,
+      "versions": [
+        6,
+        7,
+        7,
+        8
+      ],
+      "out": {
+        "origin": 1597150811,
+        "load": 0,
+        "matching_origins": 3
+      },
+      "back": {
+        "origin": 1597150347,
+        "load": 2,
+        "matching_origins": 6
+      },
+      "midpoint_residual": 0.0019209274080616012,
+      "phase_box_bound": 0.024621114149255694,
+      "uncorrected_arrival_residual": 0.0019209274080616012,
+      "half_span": 1.447144866050967,
+      "wait_corrected_range": 1.447144866050967
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151106,
+      "versions": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "out": {
+        "origin": 1597151113,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150787,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.010998254545179886,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": 0.010998254545179886,
+      "half_span": 2.894780212318735,
+      "wait_corrected_range": 2.894780212318735
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151106,
+      "versions": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "out": {
+        "origin": 1597151115,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150338,
+        "load": 0,
+        "matching_origins": 2
+      },
+      "midpoint_residual": 0.00701078917525777,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": 0.00701078917525777,
+      "half_span": 2.895199039456379,
+      "wait_corrected_range": 2.895199039456379
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151106,
+      "versions": [
+        2,
+        4,
+        4,
+        6
+      ],
+      "out": {
+        "origin": 1597151112,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150339,
+        "load": 1,
+        "matching_origins": 3
+      },
+      "midpoint_residual": 0.0072305063136486325,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": 0.0072305063136486325,
+      "half_span": 2.8933267150804833,
+      "wait_corrected_range": 2.8933267150804833
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151106,
+      "versions": [
+        3,
+        5,
+        5,
+        7
+      ],
+      "out": {
+        "origin": 1597150788,
+        "load": 1,
+        "matching_origins": 1
+      },
+      "back": {
+        "origin": 1597150336,
+        "load": 1,
+        "matching_origins": 5
+      },
+      "midpoint_residual": 0.001195231492604698,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": 0.001195231492604698,
+      "half_span": 2.8927273151979627,
+      "wait_corrected_range": 2.8927273151979627
+    },
+    {
+      "from": 1597151113,
+      "turn": 1597151106,
+      "versions": [
+        4,
+        6,
+        6,
+        8
+      ],
+      "out": {
+        "origin": 1597150791,
+        "load": 1,
+        "matching_origins": 2
+      },
+      "back": {
+        "origin": 1597150347,
+        "load": 2,
+        "matching_origins": 6
+      },
+      "midpoint_residual": 0.004589005443000005,
+      "phase_box_bound": 0.03283392929957734,
+      "uncorrected_arrival_residual": 0.004589005443000005,
+      "half_span": 2.8928484946991038,
+      "wait_corrected_range": 2.8928484946991038
+    }
+  ],
+  "unavailable_brackets": [
+    [
+      1597151119,
+      1597151113,
+      0
+    ],
+    [
+      1597151119,
+      1597151113,
+      1
+    ],
+    [
+      1597151119,
+      1597151113,
+      2
+    ],
+    [
+      1597151119,
+      1597151113,
+      3
+    ],
+    [
+      1597151119,
+      1597151113,
+      4
+    ],
+    [
+      1597151113,
+      1597151119,
+      0
+    ],
+    [
+      1597151113,
+      1597151119,
+      1
+    ],
+    [
+      1597151113,
+      1597151119,
+      2
+    ],
+    [
+      1597151113,
+      1597151119,
+      3
+    ],
+    [
+      1597151113,
+      1597151119,
+      4
+    ]
+  ],
+  "comparison_loops": [
+    {
+      "loop": [
+        1597151118,
+        1597151106,
+        1597151119,
+        1597151118
+      ],
+      "chord_gain": 0.9998778092005531,
+      "chord_offset": 0.0014413129932155933,
+      "closure_gain": 0.999377516137565,
+      "bound": 0.032834509971143754,
+      "checks": [
+        {
+          "root_local_version": 3,
+          "root_mark": 4.341485006459177,
+          "predicted_leaf_phase": 2.172852782779594,
+          "closure_residual": 0.006521622769257718
+        },
+        {
+          "root_local_version": 4,
+          "root_mark": 5.788804627419044,
+          "predicted_leaf_phase": 2.8962361497749907,
+          "closure_residual": 0.005620689661423484
+        },
+        {
+          "root_local_version": 5,
+          "root_mark": 7.2360718494978435,
+          "predicted_leaf_phase": 3.6195933273382375,
+          "closure_residual": 0.004719789171049982
+        }
+      ]
+    },
+    {
+      "loop": [
+        1597151118,
+        1597151106,
+        1597151113,
+        1597151118
+      ],
+      "chord_gain": 1.0003977849396122,
+      "chord_offset": 0.000313574649985382,
+      "closure_gain": 0.999861856897961,
+      "bound": 0.03283392929957734,
+      "checks": [
+        {
+          "root_local_version": 3,
+          "root_mark": 4.341485006459177,
+          "predicted_leaf_phase": 2.172854263700372,
+          "closure_residual": 0.007530480030601083
+        },
+        {
+          "root_local_version": 4,
+          "root_mark": 5.788804627419044,
+          "predicted_leaf_phase": 2.8966138184633294,
+          "closure_residual": 0.007330542808520413
+        },
+        {
+          "root_local_version": 5,
+          "root_mark": 7.2360718494978435,
+          "predicted_leaf_phase": 3.620347170174603,
+          "closure_residual": 0.007130612824983729
+        }
+      ]
+    }
+  ],
+  "range_composition": [
+    {
+      "to": 1597151119,
+      "start": 0,
+      "two_hop": 2.8938270062403464,
+      "two_spokes": [
+        1.445512754857318,
+        1.4472939707271508
+      ],
+      "difference": 0.00102028065587767,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151119,
+      "start": 1,
+      "two_hop": 2.8949687421230275,
+      "two_spokes": [
+        1.4440941251405606,
+        1.4478495112690137
+      ],
+      "difference": 0.003025105713453158,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151119,
+      "start": 2,
+      "two_hop": 2.8970189780600086,
+      "two_spokes": [
+        1.4483142513830285,
+        1.4475608166226146
+      ],
+      "difference": 0.0011439100543655378,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151119,
+      "start": 3,
+      "two_hop": 2.8978358903277504,
+      "two_spokes": [
+        1.450874616982467,
+        1.4467373317696528
+      ],
+      "difference": 0.00022394157563065953,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151119,
+      "start": 4,
+      "two_hop": 2.893625920620841,
+      "two_spokes": [
+        1.4487047266769804,
+        1.4473278692304823
+      ],
+      "difference": -0.00240667528662164,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151113,
+      "start": 0,
+      "two_hop": 2.8938270062403464,
+      "two_spokes": [
+        1.445512754857318,
+        1.4472939707271508
+      ],
+      "difference": 0.00102028065587767,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151113,
+      "start": 1,
+      "two_hop": 2.8949687421230275,
+      "two_spokes": [
+        1.4440941251405606,
+        1.4478495112690137
+      ],
+      "difference": 0.003025105713453158,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151113,
+      "start": 2,
+      "two_hop": 2.8970189780600086,
+      "two_spokes": [
+        1.4483142513830285,
+        1.4475608166226146
+      ],
+      "difference": 0.0011439100543655378,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151113,
+      "start": 3,
+      "two_hop": 2.8978358903277504,
+      "two_spokes": [
+        1.450874616982467,
+        1.4467373317696528
+      ],
+      "difference": 0.00022394157563065953,
+      "bound": 0.04105127455353132
+    },
+    {
+      "to": 1597151113,
+      "start": 4,
+      "two_hop": 2.893625920620841,
+      "two_spokes": [
+        1.4487047266769804,
+        1.4473278692304823
+      ],
+      "difference": -0.00240667528662164,
+      "bound": 0.04105127455353132
+    }
+  ],
+  "one_commit_turnaround": {
+    "from": 1597151106,
+    "turn": 1597151119,
+    "versions": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "out": {
+      "origin": 1597151106,
+      "load": 1,
+      "matching_origins": 1
+    },
+    "back": {
+      "origin": 1597151161,
+      "load": 1,
+      "matching_origins": 1
+    },
+    "midpoint_residual": -0.0028354622104584948,
+    "phase_box_bound": 0.032834509971143754,
+    "uncorrected_arrival_residual": 0.7183333355052266,
+    "half_span": 3.6195846109281207,
+    "wait_corrected_range": 2.898415813212436
+  },
+  "unannounced_reference_hand_change": {
+    "loop": [
+      1597151118,
+      1597151106,
+      1597151119,
+      1597151118
+    ],
+    "normal_cycle": {
+      "root_local_version": 4,
+      "root_mark": 5.788804627419044,
+      "predicted_leaf_phase": 2.8962361497749907,
+      "closure_residual": 0.005620689661423484
+    },
+    "closing_edge_single_pulse_gain": 0.9997616999661841,
+    "closing_edge_single_pulse_offset": 0.0010865150205308094,
+    "substituted_loop_residual": -2.8921721357959527,
+    "double_duty_bound": 0.032834509971143754
+  },
+  "simultaneous_linear_stamp_witness": {
+    "slope_interval": [
+      1.445266159953415,
+      1.4493704339955629
+    ],
+    "slope": 1.4473182969744889,
+    "offset": -0.0005196353746015347,
+    "smallest_interior_margin": 0.007627582879459638
+  }
+}

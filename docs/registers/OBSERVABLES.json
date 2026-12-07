@@ -658,7 +658,7 @@
    "name": "Causal order",
    "category": "Spacetime",
    "status": "Conditional",
-   "what": "Events are partially ordered by cause and effect, and every observer agrees which events can influence which others.",
+   "what": "Events are partially ordered by cause and effect, and every observer agrees which events can influence which others. On 379 credited Level 202 events four calibrated clock series and the entire order admit common flat and curved vacuum descriptions on restricted domains.",
    "why": "In OPH records are produced in an order all observers share; that order has to become the causal structure of spacetime.",
    "premises": [
     "PR-81",
@@ -690,7 +690,9 @@
     "model/experiments/interval_echo_consensus/transaction_component/Component.lean",
     "model/experiments/interval_echo_consensus/versioned_dispatch/cone_order/ArbitraryClock.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/GluedOrder.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/AffineStations.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/AffineStations.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/embedding/RankDistance.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/calibration/AffineClockGluing.lean"
    ],
    "model": [
     "model/experiments/interval_echo_consensus/versioned_dispatch/README.md",
@@ -698,7 +700,11 @@
     "model/experiments/interval_echo_consensus/versioned_dispatch/cone_order/README.md",
     "model/experiments/interval_echo_consensus/versioned_dispatch/cone_order/parity_log/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/shared-order.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/frames.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/frames.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/einstein_domain/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/einstein_domain/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/calibration/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/embedding/thickening.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -7903,7 +7909,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/strain/SourceStrain.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/strain/StrainRuler.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/Contact.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/matter/FreeProbe.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/matter/FreeProbe.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/ThreeClocks.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7983,7 +7990,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/strain/comparison.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/strain/source-work.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/forecast.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/matter/probe.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/matter/probe.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/readings.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -8010,7 +8018,9 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/GuardedPassage.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/WeighThree.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/clock/Order.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/clock/Order.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/ThreeClocks.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/calibration/AffineClockGluing.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8105,7 +8115,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/strain/ranging.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/stress/strain/shared_range.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/clock/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/conformal.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/conformal.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/calibration/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/einstein_domain/readings.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -8157,7 +8170,11 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/volume_bridge/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/volume_bridge/overlap.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/consensus-range.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/shared-order.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/shared-order.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/einstein_domain/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/einstein_domain/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/calibration/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/embedding/thickening.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",

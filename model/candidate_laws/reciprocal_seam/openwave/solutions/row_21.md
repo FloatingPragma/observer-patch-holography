@@ -1,5 +1,7 @@
 # Row 21 · Lorentz covariance
 
+The 379-event four-observer union has smooth 2+1 and 3+1 order embeddings. A spacelike antichain excludes an ultrastatic complete spatial line or circle even after positive conformal rescaling. This bounds dimension within those constructions. [Embedding](../row_28/comoving_echo/shared_order/embedding/README.md)
+
 Two future-oriented frame descriptions of a supplied nonplanar Level 202 interval preserve all 81 causal comparisons and reverse the coordinate-time order of two spacelike first updates. This tests the coordinate representation of the 19 events. Native boost and matter-clock calibration require independent measurements. [Frame and order checks](../row_28/comoving_echo/shared_order/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-21](../../../../evaluation/openwave_criteria.json)):

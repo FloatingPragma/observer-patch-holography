@@ -1,0 +1,767 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "material_sample_sha256": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09",
+  "credited_archive_uncompressed_sha256": "1966b05902bb43d740bb258b0766fc413c6451ceaf22f7c1743e982a71971649",
+  "observer_tips": [
+    [
+      1597151118,
+      8
+    ],
+    [
+      1597151106,
+      8
+    ],
+    [
+      1597151119,
+      8
+    ],
+    [
+      1597151113,
+      8
+    ]
+  ],
+  "chamber_dimensions_spatial": [
+    2,
+    3
+  ],
+  "native_direct_edges": 976,
+  "connected_graph_cycle_rank": 598,
+  "rank_span": [
+    0,
+    8
+  ],
+  "common_chart": {
+    "time_per_rank": "9/8",
+    "cylinder_length": 1,
+    "maximum_core_to_port": "1/32",
+    "distance_factor_bounds": [
+      "1",
+      "17/16"
+    ]
+  },
+  "included_dimension_obstruction": {
+    "source_sha256": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+    "shared_events": 19,
+    "distinct_pairs": 171,
+    "timelike": 81,
+    "spacelike": 90,
+    "antichain": [
+      [
+        1597151106,
+        1
+      ],
+      [
+        1597151113,
+        1
+      ],
+      [
+        1597151118,
+        1
+      ],
+      [
+        1597151119,
+        1
+      ]
+    ],
+    "demanded_neighbour_pairs": [
+      [
+        [
+          1597151106,
+          1
+        ],
+        [
+          1597151118,
+          1
+        ]
+      ],
+      [
+        [
+          1597151113,
+          1
+        ],
+        [
+          1597151118,
+          1
+        ]
+      ],
+      [
+        [
+          1597151118,
+          1
+        ],
+        [
+          1597151119,
+          1
+        ]
+      ]
+    ],
+    "linear_permutations_checked": 24,
+    "required_pairs": 3,
+    "maximum_realised_even_with_wraparound": 2
+  },
+  "full_credited_union": {
+    "events": 379,
+    "pairs": 71631,
+    "timelike": 10131,
+    "spacelike": 61500,
+    "cross_view_pairs": 5125,
+    "certified_margins": {
+      "timelike": {
+        "sixteenths": 1,
+        "events": [
+          [
+            1597150336,
+            0
+          ],
+          [
+            1597150336,
+            1
+          ]
+        ],
+        "graph_distance": 1,
+        "rank_gap": 1
+      },
+      "spacelike": {
+        "sixteenths": 16,
+        "events": [
+          [
+            1597150342,
+            0
+          ],
+          [
+            1597151113,
+            8
+          ]
+        ],
+        "graph_distance": 10,
+        "rank_gap": 8
+      }
+    },
+    "causal_comparisons_added": [],
+    "causal_comparisons_lost": []
+  },
+  "local_restrictions": [
+    {
+      "events": 271,
+      "pairs": 36585,
+      "timelike": 5910,
+      "spacelike": 30675,
+      "cross_view_pairs": 0,
+      "certified_margins": {
+        "timelike": {
+          "sixteenths": 1,
+          "events": [
+            [
+              1597150336,
+              0
+            ],
+            [
+              1597150336,
+              1
+            ]
+          ],
+          "graph_distance": 1,
+          "rank_gap": 1
+        },
+        "spacelike": {
+          "sixteenths": 18,
+          "events": [
+            [
+              1597150342,
+              0
+            ],
+            [
+              1597151113,
+              7
+            ]
+          ],
+          "graph_distance": 9,
+          "rank_gap": 7
+        }
+      },
+      "causal_comparisons_added": [],
+      "causal_comparisons_lost": []
+    },
+    {
+      "events": 289,
+      "pairs": 41616,
+      "timelike": 6447,
+      "spacelike": 35169,
+      "cross_view_pairs": 0,
+      "certified_margins": {
+        "timelike": {
+          "sixteenths": 1,
+          "events": [
+            [
+              1597150336,
+              0
+            ],
+            [
+              1597150336,
+              1
+            ]
+          ],
+          "graph_distance": 1,
+          "rank_gap": 1
+        },
+        "spacelike": {
+          "sixteenths": 18,
+          "events": [
+            [
+              1597150342,
+              0
+            ],
+            [
+              1597150785,
+              7
+            ]
+          ],
+          "graph_distance": 9,
+          "rank_gap": 7
+        }
+      },
+      "causal_comparisons_added": [],
+      "causal_comparisons_lost": []
+    },
+    {
+      "events": 239,
+      "pairs": 28441,
+      "timelike": 4718,
+      "spacelike": 23723,
+      "cross_view_pairs": 0,
+      "certified_margins": {
+        "timelike": {
+          "sixteenths": 1,
+          "events": [
+            [
+              1597150336,
+              0
+            ],
+            [
+              1597150336,
+              1
+            ]
+          ],
+          "graph_distance": 1,
+          "rank_gap": 1
+        },
+        "spacelike": {
+          "sixteenths": 18,
+          "events": [
+            [
+              1597150336,
+              0
+            ],
+            [
+              1597151117,
+              7
+            ]
+          ],
+          "graph_distance": 9,
+          "rank_gap": 7
+        }
+      },
+      "causal_comparisons_added": [],
+      "causal_comparisons_lost": []
+    },
+    {
+      "events": 307,
+      "pairs": 46971,
+      "timelike": 6588,
+      "spacelike": 40383,
+      "cross_view_pairs": 0,
+      "certified_margins": {
+        "timelike": {
+          "sixteenths": 1,
+          "events": [
+            [
+              1597150336,
+              0
+            ],
+            [
+              1597150336,
+              1
+            ]
+          ],
+          "graph_distance": 1,
+          "rank_gap": 1
+        },
+        "spacelike": {
+          "sixteenths": 18,
+          "events": [
+            [
+              1597150336,
+              0
+            ],
+            [
+              1597150790,
+              7
+            ]
+          ],
+          "graph_distance": 9,
+          "rank_gap": 7
+        }
+      },
+      "causal_comparisons_added": [],
+      "causal_comparisons_lost": []
+    }
+  ],
+  "common_intersection": {
+    "events": 185,
+    "pairs": 17020,
+    "timelike": 3157,
+    "spacelike": 13863,
+    "cross_view_pairs": 0,
+    "certified_margins": {
+      "timelike": {
+        "sixteenths": 1,
+        "events": [
+          [
+            1597150336,
+            0
+          ],
+          [
+            1597150336,
+            1
+          ]
+        ],
+        "graph_distance": 1,
+        "rank_gap": 1
+      },
+      "spacelike": {
+        "sixteenths": 20,
+        "events": [
+          [
+            1597150336,
+            0
+          ],
+          [
+            1597151113,
+            6
+          ]
+        ],
+        "graph_distance": 8,
+        "rank_gap": 6
+      }
+    },
+    "causal_comparisons_added": [],
+    "causal_comparisons_lost": []
+  },
+  "all_consultations_own_order": {
+    "events": 380,
+    "pairs": 72010,
+    "timelike": 10175,
+    "spacelike": 61835,
+    "cross_view_pairs": 5215,
+    "certified_margins": {
+      "timelike": {
+        "sixteenths": 1,
+        "events": [
+          [
+            1597150336,
+            0
+          ],
+          [
+            1597150336,
+            1
+          ]
+        ],
+        "graph_distance": 1,
+        "rank_gap": 1
+      },
+      "spacelike": {
+        "sixteenths": 16,
+        "events": [
+          [
+            1597150342,
+            0
+          ],
+          [
+            1597151113,
+            8
+          ]
+        ],
+        "graph_distance": 10,
+        "rank_gap": 8
+      }
+    },
+    "causal_comparisons_added": [],
+    "causal_comparisons_lost": []
+  },
+  "all_consultations_geometry_on_same_credited_events": {
+    "events": 379,
+    "pairs": 71631,
+    "timelike": 10164,
+    "spacelike": 61467,
+    "cross_view_pairs": 5125,
+    "certified_margins": {
+      "timelike": {
+        "sixteenths": 1,
+        "events": [
+          [
+            1597150336,
+            0
+          ],
+          [
+            1597150336,
+            1
+          ]
+        ],
+        "graph_distance": 1,
+        "rank_gap": 1
+      },
+      "spacelike": {
+        "sixteenths": 16,
+        "events": [
+          [
+            1597150342,
+            0
+          ],
+          [
+            1597151113,
+            8
+          ]
+        ],
+        "graph_distance": 10,
+        "rank_gap": 8
+      }
+    },
+    "causal_comparisons_added": [
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151112,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151112,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151112,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151114,
+          3
+        ]
+      ],
+      [
+        [
+          1597151119,
+          1
+        ],
+        [
+          1597151114,
+          3
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151114,
+          4
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151114,
+          4
+        ]
+      ],
+      [
+        [
+          1597151119,
+          1
+        ],
+        [
+          1597151114,
+          4
+        ]
+      ],
+      [
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151114,
+          4
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151114,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151114,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          4
+        ],
+        [
+          1597151114,
+          5
+        ]
+      ],
+      [
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151114,
+          5
+        ]
+      ],
+      [
+        [
+          1597151119,
+          3
+        ],
+        [
+          1597151114,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          4
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          5
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ],
+      [
+        [
+          1597151119,
+          3
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ],
+      [
+        [
+          1597151119,
+          4
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151115,
+          4
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151115,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151115,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151115,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          4
+        ],
+        [
+          1597151115,
+          6
+        ]
+      ],
+      [
+        [
+          1597151117,
+          4
+        ],
+        [
+          1597151115,
+          7
+        ]
+      ],
+      [
+        [
+          1597151117,
+          5
+        ],
+        [
+          1597151115,
+          7
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151161,
+          4
+        ]
+      ],
+      [
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151161,
+          5
+        ]
+      ],
+      [
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151161,
+          5
+        ]
+      ],
+      [
+        [
+          1597151119,
+          1
+        ],
+        [
+          1597151161,
+          4
+        ]
+      ],
+      [
+        [
+          1597151119,
+          1
+        ],
+        [
+          1597151161,
+          5
+        ]
+      ],
+      [
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151161,
+          5
+        ]
+      ]
+    ],
+    "causal_comparisons_lost": []
+  }
+}

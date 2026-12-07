@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+On a separate 98-event source chart two regular isotropic Einstein fluids fit all causal pairs and the same area. They predict third-clock shifts differing by 40 parts per billion. The existing simulated hands cannot distinguish the two, and the coupling from independently measured source to exterior gravity remains open. [Observer metric](shell_mass/observer_metric/README.md)
+
 The independently clocked −8 source shift predicts a −16 source–probe contact energy. A separate guide calibration then predicts all twelve held probabilities of a released vacancy. Removing the source-facing contact decouples the moving probe from the source. Exterior free fall and a common proper metric remain open. [Calibrated material predictions](../row_26/mass_gravity/common_geometry/README.md)
 
 Two observer clocks and an independent spectrum resolve the stationary pair. Removing one neighbouring material contact at either end shifts the oscillation frequency to $\sqrt{65}$ by detuning the endpoints. Symmetric removal preserves the one-unit gap and changes the guard-minus-reference work from −½ to +7½. All four settings return the signal at two sender landmarks. The energy response to proper strain remains undetermined. [Read the gap, work and two-ended range](mass_gravity/stress/strain/README.md)

@@ -1,5 +1,7 @@
 # The causal past of two Level 202 observers
 
+On 379 native events one smooth vacuum Einstein domain reproduces all 71,631 credited pair comparisons and all 32 calibrated elapsed readings of the four reporters. Accelerated trajectories in a flat metric fit these readings too. Six direct brackets calibrate the four hands and 56 held comparisons pass. [Full construction and clock comparison](../../openwave/row_28/comoving_echo/shared_order/einstein_domain/README.md)
+
 Four Level 202 reporters reconstruct one acyclic credited order on 379 covered events. The 185 events common to all four carry the same predecessors. A finite theorem gives uniqueness on these covered histories for a fixed event identity and past-complete dependency rule. Counting all consultations gives a different causal relation. The physical signal and proper-clock identifications remain open. [Past-complete gluing, two frame descriptions and an independent clock test](../../openwave/row_28/comoving_echo/shared_order/README.md)
 
 The [minimal causal-reading comparison](CAUSAL_READING.md) checks the exact (3+1) chart on both electric cuts and identifies the first direct dependence that separates productive ancestry from all consultations.

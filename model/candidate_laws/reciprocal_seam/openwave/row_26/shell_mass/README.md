@@ -1,5 +1,7 @@
 # Can the six owners’ curved region be read as four-dimensional spacetime?
 
+On the 98-event source chart an isotropic-fluid theorem predicts the third stationary clock contrast from the other two with coefficient −0.918795. The common-rate counts satisfy the comparison and four imposed 25-ppm clock gains fail. The two marks’ stationary positions and the physical proper-rate calibration remain open. [Three-clock measurement and theorem](observer_metric/README.md)
+
 A single contracting rim does give a positive lower bound on exterior mass when no inner shell encloses more added mass than the exterior. The two registered controls distinguish added mass from inward redistribution. The same six-owner energy meter resolves three positive increments and nine zeros. [Proof, source and limits of the identification](POSITIVE_SOURCE.md)
 
 **Yes on a specified finite history.** Fifteen stations supply 98 named events. A smooth three-space, one-time description reproduces **all 4,753 causal comparisons** and encloses exactly the six source owners at the sampled events. In that description, increasing birth-sign agreement from 6/11 to 25/44 gives the holographic boundary-area decrease at the same proper volume. This is an existence proof under the supplied area assignment. A comparison of two smooth descriptions shows why those observations still leave part of the Einstein equation undetermined. [Exact coordinates](chart98.json) · [Native events, areas and predictions](readings.json) · [Finite tensor and shell checks](ShellMass.lean)
