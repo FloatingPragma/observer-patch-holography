@@ -3,9 +3,12 @@
 
 from __future__ import annotations
 
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -13,6 +16,20 @@ import check_axiom_consistency as guard  # noqa: E402
 
 
 class AxiomConsistencyGuardTests(unittest.TestCase):
+    def test_ignored_local_notes_stay_out_of_public_inventory(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            (root / ".gitignore").write_text("scratch/\n")
+            (root / "scratch").mkdir()
+            (root / "scratch/notes.md").write_text("local investigation")
+            (root / "new.md").write_text("new evidence")
+            (root / "scratch/tracked.md").write_text("published evidence")
+            subprocess.run(["git", "add", "-f", "scratch/tracked.md"], cwd=root, check=True)
+            with patch.object(guard, "ROOT", root), patch.object(guard, "ACTIVE_GLOBS", ["**/*.md"]):
+                files = {path.relative_to(root).as_posix() for _, path in guard.active_surface_paths()}
+            self.assertEqual(files, {"new.md", "scratch/tracked.md"})
+
     def test_registry_declares_exactly_three_axioms(self) -> None:
         errors: list[str] = []
         registry = guard.registry_checks(errors)

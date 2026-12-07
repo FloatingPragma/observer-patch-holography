@@ -4,8 +4,7 @@ namespace OPH.ReciprocalSeam.OpticalTriangle
 
 /-- The spatial conformal factor divided by the fitted proper lapse supplies
 the optical length scale on the stated static fluid branch. -/
-theorem optical_factor (C k p u : ℝ) (spatial : 1+k*u ≠ 0)
-    (lapse : 1+p*u ≠ 0) :
+theorem optical_factor (C k p u : ℝ) (spatial : 1+k*u ≠ 0) :
     (C/(1+k*u)) / ((1+p*u)/(1+k*u)) = C/(1+p*u) := by
   field_simp
 

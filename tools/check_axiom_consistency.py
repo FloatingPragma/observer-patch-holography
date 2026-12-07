@@ -23,6 +23,8 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -284,13 +286,28 @@ def scan_text(rel: str, text: str, errors: list[str]) -> None:
                 )
 
 
-def scan_surfaces(errors: list[str]) -> None:
-    seen: set[Path] = set()
+def active_surface_paths():
+    """Visit tracked and publishable new sources, respecting checkout-local ignores."""
+    visible = None
+    if (ROOT / ".git").exists():
+        names = subprocess.check_output(
+            ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+            cwd=ROOT,
+        )
+        visible = {ROOT / os.fsdecode(name) for name in names.split(b"\0") if name}
+    seen = set()
     for glob in ACTIVE_GLOBS:
         for path in sorted(ROOT.glob(glob), key=_sort_key):
-            if not path.is_file() or path in seen or path_allowed(path):
+            if path in seen or (visible is not None and path not in visible):
                 continue
-            seen.add(path)
+            if path.is_file():
+                seen.add(path)
+                yield glob, path
+
+
+def scan_surfaces(errors: list[str]) -> None:
+    for _, path in active_surface_paths():
+        if not path_allowed(path):
             text = path.read_text(encoding="utf-8", errors="replace")
             scan_text(path.relative_to(ROOT).as_posix(), text, errors)
 
@@ -360,20 +377,14 @@ def pdf_checks(errors: list[str]) -> None:
 
 
 def inventory_payload() -> dict:
-    rows = []
-    seen: set[Path] = set()
-    for glob in ACTIVE_GLOBS:
-        for path in sorted(ROOT.glob(glob), key=_sort_key):
-            if not path.is_file() or path in seen:
-                continue
-            seen.add(path)
-            rows.append(
-                {
-                    "path": path.relative_to(ROOT).as_posix(),
-                    "glob": glob,
-                    "allowlisted": path_allowed(path),
-                }
-            )
+    rows = [
+        {
+            "path": path.relative_to(ROOT).as_posix(),
+            "glob": glob,
+            "allowlisted": path_allowed(path),
+        }
+        for glob, path in active_surface_paths()
+    ]
     return {
         "schema": "oph.active_surface_inventory.v1",
         "generator": "tools/check_axiom_consistency.py --inventory",
