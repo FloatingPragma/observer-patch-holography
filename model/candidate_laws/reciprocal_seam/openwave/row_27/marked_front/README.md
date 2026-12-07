@@ -8,7 +8,7 @@ Observer 0 (O, offset 1597151118) and neighbour A (1597151106) identify two repo
 
 **Electrical marks.** Use all 14 complete enrolled faces in that table. On charged, Gauss-balanced local preparations, book an exchange across 1597151118–1597151113, then exchange the same two stocks back at appointment 7 while the field continues evolving. The comparison with the first exchange withheld isolates the first mark. Withholding only the second exchange preserves the history of the first and isolates the second. A reads its own disjoint seam to 1597150785. The common receiver face, neighbouring source seam and both native curl updates are explicit in the replay. One booked update per local record is an instrument setting. The electric data are fresh marked preparations on these named seams, distinct from the historical origin reports and their payloads.
 
-| Comparison | A’s reading |
+| Preparation | A’s reading |
 |---|---|
 | First mark, ordinary and switched nearby source | Zero at launch, +1/9 at 1, +19/81 at 2 |
 | Second mark on the evolving field, both sources | Zero through 7, −1/9 at 8, −19/81 at 9 |
