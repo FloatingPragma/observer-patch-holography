@@ -1,0 +1,382 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "inputs_sha256": {
+    "openwave/row_26/shell_mass/chart98.json": "35ac1ab933201479c722dae17a9a730d83f5b9630f3cc9729ff50507df3be482",
+    "openwave/row_26/shell_mass/readings.json": "6afddd21bfa500452a63ad0fcee331a1dcaf0b09593bd41bb823db52482b4b35",
+    "openwave/row_26/paired_clock_chart/receipt.json": "6d5ca5faf435f271158a1093055c5d931cd4264c4f4ac48cd34d83821bc36c43",
+    "openwave/row_26/shell_mass/observer_metric/material.json": "ccd3d836f78b0f9bc7ad0977b0c7b5f3a0c5dc2b22b5ed176c9ad96ac824fddc",
+    "openwave/row_26/guard_reconstruction/sphere-transfer.json": "188dde7d18a526841930233a12b2dbe365e958ec61564c894677d8b9fa7bfb4d",
+    "openwave/row_27/optical_transfer/face-probe.json": "db9912bee53dd4d17b81ff2d8eaf99d8da0ecd8fb9bf0a3a06ef137ab0fc497a"
+  },
+  "held_metric_prediction": {
+    "near_clock_allowed_by_nonnegative_DEC": [
+      1.0000000436571326,
+      1.0000001746284786
+    ],
+    "native_near_panel_compatible": {
+      "reference": true,
+      "emitter_only": false,
+      "one_receiver_only": false,
+      "one_receiver_slow": false,
+      "both_receivers": false
+    },
+    "source_coordinates_centered": [
+      [
+        37.47,
+        21.256999999999998,
+        71.375
+      ],
+      [
+        13.596,
+        93.843,
+        -31.602
+      ],
+      [
+        53.843,
+        -3.9139999999999997,
+        -35.255
+      ]
+    ],
+    "stereographic_k": 1.8664691149272098e-07,
+    "reference_radius": 114,
+    "scale": 1.000000111988142,
+    "charts": {
+      "1": {
+        "near_rate": 1.000000087314257,
+        "recovered_optical_parameter": 5.599407348679773e-07,
+        "held_over_near_radar": 0.8638948106699775,
+        "bearing_between_rays_rad": 0.9060497118273569,
+        "two_sender_round_trips": [
+          256.4602107983122,
+          221.55464525199045
+        ]
+      },
+      "1.5": {
+        "near_rate": 1.0000001309713722,
+        "recovered_optical_parameter": 7.46587646651736e-07,
+        "held_over_near_radar": 0.8638948382280751,
+        "bearing_between_rays_rad": 0.9060498163498377,
+        "two_sender_round_trips": [
+          256.4602152940637,
+          221.55465620340246
+        ]
+      }
+    },
+    "all_nonnegative_DEC_radar_bounds": [
+      0.8638915031420632,
+      0.8638979528613384
+    ],
+    "source_clock_half_error_needed_for_range_exclusion": 0.29208046916887553,
+    "named_scope": "Stationary version-zero sites and common direct null flights"
+  },
+  "measured": {
+    "source_meter": {
+      "source_work_at_receipt_after_reply_and_return": [
+        [
+          0,
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          1,
+          "8",
+          "8",
+          "8"
+        ]
+      ],
+      "loop_traversal": [
+        1597173349,
+        1597173351,
+        1597173348,
+        1597170328,
+        1597170352,
+        1597170308,
+        1597173320,
+        1597173323,
+        1597173322,
+        1597173369,
+        1597173371,
+        1597173370
+      ],
+      "spare_contact": [
+        1597170328,
+        1597170331
+      ],
+      "swaps_per_winding": 26,
+      "energy_of_winding_by_polarity_and_source": [
+        [
+          -1,
+          "3/2",
+          "3/2"
+        ],
+        [
+          -1,
+          "5/2",
+          "5/2"
+        ],
+        [
+          1,
+          "19/2",
+          "19/2"
+        ],
+        [
+          1,
+          "21/2",
+          "21/2"
+        ]
+      ],
+      "work_difference_after_either_stock_restoring_winding": [
+        "8"
+      ],
+      "measured_oriented_winding_current": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "distinct_unstaged_charge_patterns": 4,
+      "guard_work_after_actual_launch": [
+        "31/4"
+      ],
+      "matched_inputs": 64,
+      "staged_contacts": [
+        [
+          1597173370,
+          1597173371
+        ],
+        [
+          1597173371,
+          1597173369
+        ],
+        [
+          1597173370,
+          1597173371
+        ],
+        [
+          1597173355,
+          1597173353
+        ],
+        [
+          1597173353,
+          1597173358
+        ],
+        [
+          1597173355,
+          1597173353
+        ],
+        [
+          1597173359,
+          1597173356
+        ]
+      ],
+      "intact_charge_steps": {
+        "(0, 0, 0)": 16,
+        "(0, 3, 0)": 16,
+        "(3, 0, 0)": 16,
+        "(3, 3, 0)": 16
+      },
+      "prepared_charge_steps": {
+        "(1, 1, 1)": 16,
+        "(1, 4, 1)": 16,
+        "(4, 1, 1)": 16,
+        "(4, 4, 1)": 16
+      },
+      "closures_ready_before": 0,
+      "closures_ready_after": 64,
+      "guard_work_after_pilot_installation": [
+        "8"
+      ],
+      "installation_work_in_each_matched_source_pair": [
+        [
+          "-3",
+          "-3"
+        ]
+      ],
+      "distinct_source_fields_and_actual_gate_stocks": 16
+    },
+    "booked_faces": 29,
+    "one_way_interrogation": 2,
+    "one_way_return": [
+      2,
+      2
+    ],
+    "sender_phase_marks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "hand_face": [
+      1597173349,
+      1597173357,
+      1597173354,
+      1597173365,
+      1597173373,
+      1597173370
+    ],
+    "nonloading_winding_traces": {
+      "-1": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "8/9",
+          "0",
+          "0"
+        ],
+        [
+          "58/81",
+          "-1/81",
+          "1/81"
+        ],
+        [
+          "136/243",
+          "-35/729",
+          "35/729"
+        ],
+        [
+          "3230/6561",
+          "-662/6561",
+          "662/6561"
+        ]
+      ],
+      "1": [
+        [
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-8/9",
+          "0",
+          "0"
+        ],
+        [
+          "-58/81",
+          "1/81",
+          "-1/81"
+        ],
+        [
+          "-136/243",
+          "35/729",
+          "-35/729"
+        ],
+        [
+          "-3230/6561",
+          "662/6561",
+          "-662/6561"
+        ]
+      ]
+    },
+    "stock_restoring_replies": [
+      {
+        "loop": [
+          1597173354,
+          1597173355,
+          1597173352,
+          1597173364,
+          1597173367,
+          1597173366,
+          1597173372,
+          1597173375,
+          1597173373,
+          1597173365
+        ],
+        "first_per_unit_oriented_flux": "-2/9",
+        "sender_landmark": 3
+      },
+      {
+        "loop": [
+          1597173357,
+          1597173354,
+          1597173355,
+          1597173353,
+          1597173358,
+          1597173359
+        ],
+        "first_per_unit_oriented_flux": "1/9",
+        "sender_landmark": 3
+      }
+    ],
+    "raw_first_sender_vectors_per_unit_tag": [
+      [
+        "1/81",
+        "0",
+        "-1/81"
+      ],
+      [
+        "-1/81",
+        "0",
+        "1/81"
+      ]
+    ],
+    "sender_seams_by_native_slot": [
+      [
+        1597173349,
+        1597173357
+      ],
+      [
+        1597173349,
+        1597173351
+      ],
+      [
+        1597173349,
+        1597173370
+      ]
+    ],
+    "retarded_far_reply": 5,
+    "prompt_radar_ratio": "1",
+    "tested_front_groups": {
+      "(1, 0, 4)": 16,
+      "(2, 0, 4)": 16,
+      "(2, 1, 5)": 16
+    },
+    "first_moment_distinguishing_near_plus_held_on_sender_ports": null,
+    "opened_seam": [
+      1597173350,
+      1597173356
+    ],
+    "opened_face": [
+      1597173349,
+      1597173351,
+      1597173350,
+      1597173356,
+      1597173359,
+      1597173357
+    ],
+    "first_earliest_vectors_with_added_face": [
+      [
+        2,
+        [
+          "0",
+          "1/81",
+          "-1/81"
+        ]
+      ],
+      [
+        1,
+        [
+          "-1/9",
+          "1/9",
+          "0"
+        ]
+      ]
+    ],
+    "opened_vector_rank": 2,
+    "checked_moments": 29
+  }
+}

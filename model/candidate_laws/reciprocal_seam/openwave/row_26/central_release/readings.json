@@ -1,0 +1,399 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "material_sha256": "532668ad0f4f470739c2c1f88b947037bb4d4b67a08c64a90ab2c4db2122dc09",
+  "source": [
+    1597150796,
+    1597150790
+  ],
+  "released_rail_outer_inner": [
+    1597151118,
+    1597151106
+  ],
+  "source_seam_flux_reference_switched": [
+    "1",
+    "0"
+  ],
+  "source_switch_work": "-1/2",
+  "source_to_oriented_rail_flux_before_after": [
+    "0",
+    "-1/9"
+  ],
+  "optics_face_count": 14,
+  "clock_and_release": {
+    "owner": 1597151106,
+    "observed": {
+      "reference": [
+        {
+          "quadratures": [
+            [
+              [
+                164324198,
+                109586856
+              ],
+              [
+                149368956,
+                138647850
+              ]
+            ],
+            [
+              [
+                159751565,
+                122152514
+              ],
+              [
+                121860677,
+                159887424
+              ]
+            ]
+          ],
+          "interval": [
+            0.1245131,
+            0.1255226
+          ]
+        },
+        {
+          "quadratures": [
+            [
+              [
+                164314953,
+                109605183
+              ],
+              [
+                149394795,
+                138671175
+              ]
+            ],
+            [
+              [
+                142589302,
+                145902026
+              ],
+              [
+                48065163,
+                154973508
+              ]
+            ]
+          ],
+          "interval": [
+            0.3994937,
+            0.400503
+          ]
+        }
+      ],
+      "switched": [
+        {
+          "quadratures": [
+            [
+              [
+                164312956,
+                109586176
+              ],
+              [
+                149401541,
+                138647420
+              ]
+            ],
+            [
+              [
+                159741775,
+                122136185
+              ],
+              [
+                121864811,
+                159872515
+              ]
+            ]
+          ],
+          "interval": [
+            0.1245524,
+            0.1255618
+          ]
+        },
+        {
+          "quadratures": [
+            [
+              [
+                164302881,
+                109601089
+              ],
+              [
+                149368270,
+                138655935
+              ]
+            ],
+            [
+              [
+                142592652,
+                145883329
+              ],
+              [
+                48063215,
+                154982462
+              ]
+            ]
+          ],
+          "interval": [
+            0.3994644,
+            0.4004738
+          ]
+        }
+      ]
+    }
+  },
+  "shots_per_bank": 536870912,
+  "joint_scalar_frequency_count": 56,
+  "joint_conditional_coverage": 0.99,
+  "panels": {
+    "red": {
+      "tag": 1,
+      "charge_thirds": 1,
+      "arms": {
+        "reference": {
+          "probe_detuning": "17/18",
+          "bare_exchange": "1",
+          "rail_flux_before": "0",
+          "rail_flux_after": "4/9",
+          "standing_Y_positive": 299970715,
+          "phase_Z_positive": 235048105,
+          "detuning_over_exchange": [
+            0.9416177,
+            0.9474453
+          ],
+          "calibrated_exchange": [
+            0.9913673,
+            1.008313
+          ],
+          "held_sharp_release": {
+            "inner_hits": 20942034,
+            "predicted": [
+              0.0380334,
+              0.0399614
+            ],
+            "observed": [
+              0.0389143,
+              0.0391008
+            ]
+          }
+        },
+        "switched": {
+          "probe_detuning": "5/6",
+          "bare_exchange": "1",
+          "rail_flux_before": "0",
+          "rail_flux_after": "1/3",
+          "standing_Y_positive": 296283316,
+          "phase_Z_positive": 235042947,
+          "detuning_over_exchange": [
+            0.8312118,
+            0.8367071
+          ],
+          "calibrated_exchange": [
+            0.9909077,
+            1.0074183
+          ],
+          "held_sharp_release": {
+            "inner_hits": 20996138,
+            "predicted": [
+              0.038107,
+              0.0399777
+            ],
+            "observed": [
+              0.0390151,
+              0.0392016
+            ]
+          }
+        }
+      },
+      "contrast": [
+        -0.1162336,
+        -0.1049105
+      ],
+      "common_sensor_control": {
+        "auxiliary": 1597150785,
+        "readers": [
+          299555821,
+          233127989
+        ],
+        "Y_interval": [
+          0.1235451,
+          0.1239179
+        ]
+      }
+    },
+    "lower": {
+      "tag": 5,
+      "charge_thirds": -3,
+      "arms": {
+        "reference": {
+          "probe_detuning": "19/6",
+          "bare_exchange": "1",
+          "rail_flux_before": "0",
+          "rail_flux_after": "4/9",
+          "standing_Y_positive": 371655204,
+          "phase_Z_positive": 235842419,
+          "detuning_over_exchange": [
+            3.1605402,
+            3.1733322
+          ],
+          "calibrated_exchange": [
+            0.9902671,
+            1.009168
+          ],
+          "held_sharp_release": {
+            "inner_hits": 18502067,
+            "predicted": [
+              0.0335826,
+              0.0353026
+            ],
+            "observed": [
+              0.0343696,
+              0.034556
+            ]
+          }
+        },
+        "switched": {
+          "probe_detuning": "7/2",
+          "bare_exchange": "1",
+          "rail_flux_before": "0",
+          "rail_flux_after": "1/3",
+          "standing_Y_positive": 381876822,
+          "phase_Z_positive": 236004062,
+          "detuning_over_exchange": [
+            3.4909597,
+            3.5048366
+          ],
+          "calibrated_exchange": [
+            0.9908092,
+            1.0098146
+          ],
+          "held_sharp_release": {
+            "inner_hits": 17936023,
+            "predicted": [
+              0.0326285,
+              0.0342498
+            ],
+            "observed": [
+              0.0333152,
+              0.0335017
+            ]
+          }
+        }
+      },
+      "contrast": [
+        0.3176274,
+        0.3442965
+      ],
+      "common_sensor_control": {
+        "auxiliary": 1597150785,
+        "readers": [
+          299551224,
+          233139189
+        ],
+        "Y_interval": [
+          0.1235156,
+          0.1238885
+        ]
+      }
+    },
+    "vacancy": {
+      "tag": 0,
+      "charge_thirds": 0,
+      "arms": {
+        "reference": {
+          "probe_detuning": "0",
+          "bare_exchange": "1",
+          "rail_flux_before": "0",
+          "rail_flux_after": "4/9",
+          "standing_Y_positive": 268434829,
+          "phase_Z_positive": 234975181,
+          "detuning_over_exchange": [
+            -0.0015162,
+            0.0014787
+          ],
+          "calibrated_exchange": [
+            0.9941343,
+            1.0052138
+          ],
+          "held_sharp_release": {
+            "inner_hits": 21189212,
+            "predicted": [
+              0.0389164,
+              0.0399757
+            ],
+            "observed": [
+              0.0393747,
+              0.0395612
+            ]
+          }
+        },
+        "switched": {
+          "probe_detuning": "0",
+          "bare_exchange": "1",
+          "rail_flux_before": "0",
+          "rail_flux_after": "1/3",
+          "standing_Y_positive": 268434192,
+          "phase_Z_positive": 234982204,
+          "detuning_over_exchange": [
+            -0.0015356,
+            0.0014599
+          ],
+          "calibrated_exchange": [
+            0.9936139,
+            1.004685
+          ],
+          "held_sharp_release": {
+            "inner_hits": 21193196,
+            "predicted": [
+              0.0388706,
+              0.0399285
+            ],
+            "observed": [
+              0.0393822,
+              0.0395686
+            ]
+          }
+        }
+      },
+      "contrast": [
+        -0.0030143,
+        0.0029762
+      ],
+      "common_sensor_control": {
+        "auxiliary": 1597150785,
+        "readers": [
+          299568893,
+          233149977
+        ],
+        "Y_interval": [
+          0.1235285,
+          0.1239013
+        ]
+      }
+    }
+  },
+  "charged_common_intercept": [
+    -0.0077684,
+    0.0073913
+  ],
+  "held_neutral_intercept": [
+    -0.0030143,
+    0.0029762
+  ],
+  "neutral_prediction_using_only_charged_contrasts_and_neutral_reference": {
+    "detuning_over_exchange": [
+      -0.0092846,
+      0.00887
+    ],
+    "arrival": [
+      0.0389075,
+      0.0399733
+    ],
+    "held_arrival": [
+      0.0393822,
+      0.0395686
+    ]
+  }
+}

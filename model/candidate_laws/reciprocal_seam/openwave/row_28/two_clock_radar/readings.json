@@ -1,0 +1,2196 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "clock_receipt_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "joint_coverage": 0.99,
+  "rate_grid": 1e-05,
+  "register": {
+    "level13": {
+      "receiver": "0",
+      "beacon": "268435456",
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "native_launch_read_return": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": {
+        "1": {
+          "matched_proper_gains": {
+            "midpoint_calibrated_gain": [
+              1,
+              1
+            ],
+            "first_last": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.07363,
+              "maximum_proper_time": [
+                37.60993938584696,
+                37.60993938584697
+              ],
+              "observed_beacon_interval": [
+                37.60994274802431,
+                37.64303474802432
+              ]
+            },
+            "tightest_pair": {
+              "echoes": [
+                1,
+                6
+              ],
+              "first_excluded_grid_rate": 0.07045,
+              "maximum_proper_time": [
+                31.823576723681228,
+                31.823576723681235
+              ],
+              "observed_beacon_interval": [
+                31.82357701237569,
+                31.856669012375697
+              ]
+            },
+            "all_pairs": [
+              {
+                "echoes": [
+                  1,
+                  2
+                ],
+                "first_excluded_grid_rate": 0.14265,
+                "maximum_proper_time": [
+                  6.496119469877174,
+                  6.496119469877176
+                ],
+                "observed_beacon_interval": [
+                  6.496121688310114,
+                  6.529213688310117
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.10604,
+                "maximum_proper_time": [
+                  13.00775334246605,
+                  13.007753342466053
+                ],
+                "observed_beacon_interval": [
+                  13.0077586746389,
+                  13.040850674638904
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.09155,
+                "maximum_proper_time": [
+                  18.796070890694068,
+                  18.796070890694075
+                ],
+                "observed_beacon_interval": [
+                  18.79607596754884,
+                  18.829167967548848
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.08176,
+                "maximum_proper_time": [
+                  25.308333243382236,
+                  25.308333243382243
+                ],
+                "observed_beacon_interval": [
+                  25.308337087753873,
+                  25.34142908775388
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.07045,
+                "maximum_proper_time": [
+                  31.823576723681228,
+                  31.823576723681235
+                ],
+                "observed_beacon_interval": [
+                  31.82357701237569,
+                  31.856669012375697
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.07363,
+                "maximum_proper_time": [
+                  37.60993938584696,
+                  37.60993938584697
+                ],
+                "observed_beacon_interval": [
+                  37.60994274802431,
+                  37.64303474802432
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.14634,
+                "maximum_proper_time": [
+                  6.495090467732348,
+                  6.49509046773235
+                ],
+                "observed_beacon_interval": [
+                  6.495090986328786,
+                  6.528182986328788
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.11038,
+                "maximum_proper_time": [
+                  12.283405613049457,
+                  12.28340561304946
+                ],
+                "observed_beacon_interval": [
+                  12.283408279238726,
+                  12.31650027923873
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.09247,
+                "maximum_proper_time": [
+                  18.795668493268042,
+                  18.79566849326805
+                ],
+                "observed_beacon_interval": [
+                  18.79566939944376,
+                  18.828761399443767
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.07744,
+                "maximum_proper_time": [
+                  25.310907885339667,
+                  25.310907885339674
+                ],
+                "observed_beacon_interval": [
+                  25.310909324065573,
+                  25.34400132406558
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.07884,
+                "maximum_proper_time": [
+                  31.097272146536092,
+                  31.0972721465361
+                ],
+                "observed_beacon_interval": [
+                  31.097275059714196,
+                  31.130367059714203
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.15283,
+                "maximum_proper_time": [
+                  5.771768083276015,
+                  5.771768083276017
+                ],
+                "observed_beacon_interval": [
+                  5.771771292909941,
+                  5.804863292909943
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.10833,
+                "maximum_proper_time": [
+                  12.284032362409361,
+                  12.284032362409365
+                ],
+                "observed_beacon_interval": [
+                  12.284032413114975,
+                  12.317124413114978
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.08515,
+                "maximum_proper_time": [
+                  18.79927020299878,
+                  18.799270202998787
+                ],
+                "observed_beacon_interval": [
+                  18.799272337736788,
+                  18.832364337736795
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.08356,
+                "maximum_proper_time": [
+                  24.5856320718876,
+                  24.585632071887606
+                ],
+                "observed_beacon_interval": [
+                  24.58563807338541,
+                  24.618730073385418
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.14399,
+                "maximum_proper_time": [
+                  6.495713197932624,
+                  6.495713197932626
+                ],
+                "observed_beacon_interval": [
+                  6.495715120205034,
+                  6.528807120205036
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.09915,
+                "maximum_proper_time": [
+                  13.010954459246955,
+                  13.010954459246959
+                ],
+                "observed_beacon_interval": [
+                  13.010955044826847,
+                  13.04404704482685
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.09208,
+                "maximum_proper_time": [
+                  18.797319032734325,
+                  18.797319032734332
+                ],
+                "observed_beacon_interval": [
+                  18.79732078047547,
+                  18.830412780475477
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.13604,
+                "maximum_proper_time": [
+                  6.498693722416174,
+                  6.498693722416176
+                ],
+                "observed_beacon_interval": [
+                  6.498693924621814,
+                  6.531785924621816
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.10978,
+                "maximum_proper_time": [
+                  12.285054414946618,
+                  12.285054414946622
+                ],
+                "observed_beacon_interval": [
+                  12.285059660270436,
+                  12.31815166027044
+                ]
+              },
+              {
+                "echoes": [
+                  6,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.16278,
+                "maximum_proper_time": [
+                  5.769816716841385,
+                  5.769816716841387
+                ],
+                "observed_beacon_interval": [
+                  5.769819735648623,
+                  5.802911735648625
+                ]
+              }
+            ],
+            "uniform_geodesic_family": {
+              "all_rates_inclusive": [
+                "0",
+                "0.003"
+              ],
+              "named_reflections": 7,
+              "raw_clock_stamps": 21,
+              "smallest_proved_interior_margin": 0.006161015822473342
+            },
+            "without_independent_gain": {
+              "compatible_rate_domain": "every nonnegative H in the constant-curvature comparison",
+              "actual_raw_stamps": 21,
+              "unsurveyed_remote_proper_gain": "2/3",
+              "radial_coordinate_speed_over_c": "24/25",
+              "adjacent_controls": [
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                }
+              ]
+            },
+            "joint_free_motion_witnesses": [
+              {
+                "rate_per_single_duty_radian": 0.0,
+                "smallest_interior_stamp_margin": 0.0065898715151690955,
+                "verified_all_pairs": 21
+              },
+              {
+                "rate_per_single_duty_radian": 0.003,
+                "smallest_interior_stamp_margin": 0.0061610166912544105,
+                "verified_all_pairs": 21
+              }
+            ]
+          }
+        },
+        "2": {
+          "matched_proper_gains": {
+            "midpoint_calibrated_gain": [
+              1,
+              1
+            ],
+            "first_last": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.05808,
+              "maximum_proper_time": [
+                37.60993875830541,
+                37.609938758305425
+              ],
+              "observed_beacon_interval": [
+                37.60994274802431,
+                37.64303474802432
+              ]
+            },
+            "tightest_pair": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.05808,
+              "maximum_proper_time": [
+                37.60993875830541,
+                37.609938758305425
+              ],
+              "observed_beacon_interval": [
+                37.60994274802431,
+                37.64303474802432
+              ]
+            },
+            "all_pairs": [
+              {
+                "echoes": [
+                  1,
+                  2
+                ],
+                "first_excluded_grid_rate": 0.12121,
+                "maximum_proper_time": [
+                  6.496119731119096,
+                  6.496119731119098
+                ],
+                "observed_beacon_interval": [
+                  6.496121688310114,
+                  6.529213688310117
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.09022,
+                "maximum_proper_time": [
+                  13.007756714777228,
+                  13.007756714777232
+                ],
+                "observed_beacon_interval": [
+                  13.0077586746389,
+                  13.040850674638904
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.07719,
+                "maximum_proper_time": [
+                  18.79607416316369,
+                  18.7960741631637
+                ],
+                "observed_beacon_interval": [
+                  18.79607596754884,
+                  18.829167967548848
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.06953,
+                "maximum_proper_time": [
+                  25.308337041230068,
+                  25.308337041230075
+                ],
+                "observed_beacon_interval": [
+                  25.308337087753873,
+                  25.34142908775388
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.05827,
+                "maximum_proper_time": [
+                  31.823573302368736,
+                  31.823573302368743
+                ],
+                "observed_beacon_interval": [
+                  31.82357701237569,
+                  31.856669012375697
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.05808,
+                "maximum_proper_time": [
+                  37.60993875830541,
+                  37.609938758305425
+                ],
+                "observed_beacon_interval": [
+                  37.60994274802431,
+                  37.64303474802432
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.12691,
+                "maximum_proper_time": [
+                  6.495088213747058,
+                  6.49508821374706
+                ],
+                "observed_beacon_interval": [
+                  6.495090986328786,
+                  6.528182986328788
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.09493,
+                "maximum_proper_time": [
+                  12.283404370535296,
+                  12.2834043705353
+                ],
+                "observed_beacon_interval": [
+                  12.283408279238726,
+                  12.31650027923873
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.08015,
+                "maximum_proper_time": [
+                  18.795668188057178,
+                  18.795668188057185
+                ],
+                "observed_beacon_interval": [
+                  18.79566939944376,
+                  18.828761399443767
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.06542,
+                "maximum_proper_time": [
+                  25.310906701802942,
+                  25.31090670180295
+                ],
+                "observed_beacon_interval": [
+                  25.310909324065573,
+                  25.34400132406558
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.06372,
+                "maximum_proper_time": [
+                  31.097270274800714,
+                  31.09727027480072
+                ],
+                "observed_beacon_interval": [
+                  31.097275059714196,
+                  31.130367059714203
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.13147,
+                "maximum_proper_time": [
+                  5.771770423169981,
+                  5.771770423169983
+                ],
+                "observed_beacon_interval": [
+                  5.771771292909941,
+                  5.804863292909943
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.09392,
+                "maximum_proper_time": [
+                  12.284029037295731,
+                  12.284029037295735
+                ],
+                "observed_beacon_interval": [
+                  12.284032413114975,
+                  12.317124413114978
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.07182,
+                "maximum_proper_time": [
+                  18.79927113365618,
+                  18.799271133656188
+                ],
+                "observed_beacon_interval": [
+                  18.799272337736788,
+                  18.832364337736795
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.06765,
+                "maximum_proper_time": [
+                  24.585633565234232,
+                  24.58563356523424
+                ],
+                "observed_beacon_interval": [
+                  24.58563807338541,
+                  24.618730073385418
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.1256,
+                "maximum_proper_time": [
+                  6.49571450105697,
+                  6.4957145010569715
+                ],
+                "observed_beacon_interval": [
+                  6.495715120205034,
+                  6.528807120205036
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.08416,
+                "maximum_proper_time": [
+                  13.010954379492954,
+                  13.010954379492958
+                ],
+                "observed_beacon_interval": [
+                  13.010955044826847,
+                  13.04404704482685
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.07523,
+                "maximum_proper_time": [
+                  18.797319337242353,
+                  18.79731933724236
+                ],
+                "observed_beacon_interval": [
+                  18.79732078047547,
+                  18.830412780475477
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.11456,
+                "maximum_proper_time": [
+                  6.498693031373226,
+                  6.498693031373228
+                ],
+                "observed_beacon_interval": [
+                  6.498693924621814,
+                  6.531785924621816
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.08933,
+                "maximum_proper_time": [
+                  12.28505714500747,
+                  12.285057145007473
+                ],
+                "observed_beacon_interval": [
+                  12.285059660270436,
+                  12.31815166027044
+                ]
+              },
+              {
+                "echoes": [
+                  6,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.13663,
+                "maximum_proper_time": [
+                  5.769818792931129,
+                  5.76981879293113
+                ],
+                "observed_beacon_interval": [
+                  5.769819735648623,
+                  5.802911735648625
+                ]
+              }
+            ],
+            "uniform_geodesic_family": {
+              "all_rates_inclusive": [
+                "0",
+                "0.003"
+              ],
+              "named_reflections": 7,
+              "raw_clock_stamps": 21,
+              "smallest_proved_interior_margin": 0.0025040141790103375
+            },
+            "without_independent_gain": {
+              "compatible_rate_domain": "every nonnegative H in the constant-curvature comparison",
+              "actual_raw_stamps": 21,
+              "unsurveyed_remote_proper_gain": "2/3",
+              "radial_coordinate_speed_over_c": "24/25",
+              "adjacent_controls": [
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                }
+              ]
+            },
+            "joint_free_motion_witnesses": [
+              {
+                "rate_per_single_duty_radian": 0.0,
+                "smallest_interior_stamp_margin": 0.003094339978131021,
+                "verified_all_pairs": 21
+              },
+              {
+                "rate_per_single_duty_radian": 0.003,
+                "smallest_interior_stamp_margin": 0.0025040159941582835,
+                "verified_all_pairs": 21
+              }
+            ]
+          }
+        }
+      }
+    },
+    "level202-r3000": {
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "native_launch_read_return": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": {
+        "1": {
+          "matched_proper_gains": {
+            "midpoint_calibrated_gain": [
+              1,
+              1
+            ],
+            "first_last": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.07288,
+              "maximum_proper_time": [
+                37.61052728037189,
+                37.610527280371905
+              ],
+              "observed_beacon_interval": [
+                37.610528926928225,
+                37.643620926928236
+              ]
+            },
+            "tightest_pair": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.07288,
+              "maximum_proper_time": [
+                37.61052728037189,
+                37.610527280371905
+              ],
+              "observed_beacon_interval": [
+                37.610528926928225,
+                37.643620926928236
+              ]
+            },
+            "all_pairs": [
+              {
+                "echoes": [
+                  1,
+                  2
+                ],
+                "first_excluded_grid_rate": 0.15013,
+                "maximum_proper_time": [
+                  6.494029566079463,
+                  6.4940295660794645
+                ],
+                "observed_beacon_interval": [
+                  6.4940318636394645,
+                  6.527123863639466
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.10855,
+                "maximum_proper_time": [
+                  13.008382570722258,
+                  13.008382570722262
+                ],
+                "observed_beacon_interval": [
+                  13.008384027767356,
+                  13.04147602776736
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.09785,
+                "maximum_proper_time": [
+                  18.794475759542745,
+                  18.794475759542753
+                ],
+                "observed_beacon_interval": [
+                  18.794478155368893,
+                  18.8275701553689
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.0849,
+                "maximum_proper_time": [
+                  25.308688373494533,
+                  25.30868837349454
+                ],
+                "observed_beacon_interval": [
+                  25.30869048089959,
+                  25.341782480899596
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.0783,
+                "maximum_proper_time": [
+                  31.821127374532125,
+                  31.821127374532132
+                ],
+                "observed_beacon_interval": [
+                  31.82113175971518,
+                  31.854223759715186
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.07288,
+                "maximum_proper_time": [
+                  37.61052728037189,
+                  37.610527280371905
+                ],
+                "observed_beacon_interval": [
+                  37.610528926928225,
+                  37.643620926928236
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.14196,
+                "maximum_proper_time": [
+                  6.49780348119003,
+                  6.497803481190032
+                ],
+                "observed_beacon_interval": [
+                  6.497806164127891,
+                  6.530898164127892
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.1114,
+                "maximum_proper_time": [
+                  12.28389545878723,
+                  12.283895458787233
+                ],
+                "observed_beacon_interval": [
+                  12.28390029172943,
+                  12.316992291729434
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.09032,
+                "maximum_proper_time": [
+                  18.79810824531305,
+                  18.798108245313056
+                ],
+                "observed_beacon_interval": [
+                  18.798112617260124,
+                  18.83120461726013
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.08016,
+                "maximum_proper_time": [
+                  25.310551214487393,
+                  25.3105512144874
+                ],
+                "observed_beacon_interval": [
+                  25.310553896075714,
+                  25.34364589607572
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.07293,
+                "maximum_proper_time": [
+                  31.099949339445033,
+                  31.09994933944504
+                ],
+                "observed_beacon_interval": [
+                  31.099951063288763,
+                  31.13304306328877
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.15899,
+                "maximum_proper_time": [
+                  5.769546978946935,
+                  5.769546978946937
+                ],
+                "observed_beacon_interval": [
+                  5.7695481276015395,
+                  5.802640127601541
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.10966,
+                "maximum_proper_time": [
+                  12.283755616954629,
+                  12.283755616954632
+                ],
+                "observed_beacon_interval": [
+                  12.283760453132233,
+                  12.316852453132237
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.09138,
+                "maximum_proper_time": [
+                  18.796199224692977,
+                  18.796199224692984
+                ],
+                "observed_beacon_interval": [
+                  18.79620173194782,
+                  18.82929373194783
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.08079,
+                "maximum_proper_time": [
+                  24.58559408182537,
+                  24.585594081825377
+                ],
+                "observed_beacon_interval": [
+                  24.58559889916087,
+                  24.618690899160878
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.13952,
+                "maximum_proper_time": [
+                  6.497663411438123,
+                  6.497663411438125
+                ],
+                "observed_beacon_interval": [
+                  6.497666325530694,
+                  6.530758325530695
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.10121,
+                "maximum_proper_time": [
+                  13.010105601277939,
+                  13.010105601277942
+                ],
+                "observed_beacon_interval": [
+                  13.010107604346283,
+                  13.043199604346286
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.08478,
+                "maximum_proper_time": [
+                  18.79950100106861,
+                  18.799501001068617
+                ],
+                "observed_beacon_interval": [
+                  18.79950477155933,
+                  18.832596771559338
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.14327,
+                "maximum_proper_time": [
+                  6.495894857595436,
+                  6.495894857595438
+                ],
+                "observed_beacon_interval": [
+                  6.495895278815588,
+                  6.52898727881559
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.10532,
+                "maximum_proper_time": [
+                  12.285288508763152,
+                  12.285288508763156
+                ],
+                "observed_beacon_interval": [
+                  12.285292446028638,
+                  12.318384446028642
+                ]
+              },
+              {
+                "echoes": [
+                  6,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.14935,
+                "maximum_proper_time": [
+                  5.772849822512851,
+                  5.772849822512852
+                ],
+                "observed_beacon_interval": [
+                  5.772851167213049,
+                  5.805943167213051
+                ]
+              }
+            ],
+            "uniform_geodesic_family": {
+              "all_rates_inclusive": [
+                "0",
+                "0.003"
+              ],
+              "named_reflections": 7,
+              "raw_clock_stamps": 21,
+              "smallest_proved_interior_margin": 0.0055862165380344666
+            },
+            "without_independent_gain": {
+              "compatible_rate_domain": "every nonnegative H in the constant-curvature comparison",
+              "actual_raw_stamps": 21,
+              "unsurveyed_remote_proper_gain": "2/3",
+              "radial_coordinate_speed_over_c": "24/25",
+              "adjacent_controls": [
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                }
+              ]
+            },
+            "joint_free_motion_witnesses": [
+              {
+                "rate_per_single_duty_radian": 0.0,
+                "smallest_interior_stamp_margin": 0.006582786013125602,
+                "verified_all_pairs": 21
+              },
+              {
+                "rate_per_single_duty_radian": 0.003,
+                "smallest_interior_stamp_margin": 0.0055862183531824134,
+                "verified_all_pairs": 21
+              }
+            ]
+          }
+        },
+        "2": {
+          "matched_proper_gains": {
+            "midpoint_calibrated_gain": [
+              1,
+              1
+            ],
+            "first_last": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.05847,
+              "maximum_proper_time": [
+                37.61052308518463,
+                37.610523085184646
+              ],
+              "observed_beacon_interval": [
+                37.610528926928225,
+                37.643620926928236
+              ]
+            },
+            "tightest_pair": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.05847,
+              "maximum_proper_time": [
+                37.61052308518463,
+                37.610523085184646
+              ],
+              "observed_beacon_interval": [
+                37.610528926928225,
+                37.643620926928236
+              ]
+            },
+            "all_pairs": [
+              {
+                "echoes": [
+                  1,
+                  2
+                ],
+                "first_excluded_grid_rate": 0.12823,
+                "maximum_proper_time": [
+                  6.4940305647687175,
+                  6.494030564768719
+                ],
+                "observed_beacon_interval": [
+                  6.4940318636394645,
+                  6.527123863639466
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.08922,
+                "maximum_proper_time": [
+                  13.008379688855753,
+                  13.008379688855756
+                ],
+                "observed_beacon_interval": [
+                  13.008384027767356,
+                  13.04147602776736
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.08072,
+                "maximum_proper_time": [
+                  18.794472963644658,
+                  18.794472963644665
+                ],
+                "observed_beacon_interval": [
+                  18.794478155368893,
+                  18.8275701553689
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.06877,
+                "maximum_proper_time": [
+                  25.30868879343603,
+                  25.308688793436037
+                ],
+                "observed_beacon_interval": [
+                  25.30869048089959,
+                  25.341782480899596
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.06255,
+                "maximum_proper_time": [
+                  31.82112962351303,
+                  31.821129623513038
+                ],
+                "observed_beacon_interval": [
+                  31.82113175971518,
+                  31.854223759715186
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.05847,
+                "maximum_proper_time": [
+                  37.61052308518463,
+                  37.610523085184646
+                ],
+                "observed_beacon_interval": [
+                  37.610528926928225,
+                  37.643620926928236
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.11844,
+                "maximum_proper_time": [
+                  6.497803803718262,
+                  6.497803803718264
+                ],
+                "observed_beacon_interval": [
+                  6.497806164127891,
+                  6.530898164127892
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.0935,
+                "maximum_proper_time": [
+                  12.283897452957005,
+                  12.283897452957008
+                ],
+                "observed_beacon_interval": [
+                  12.28390029172943,
+                  12.316992291729434
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.07452,
+                "maximum_proper_time": [
+                  18.79810929948952,
+                  18.79810929948953
+                ],
+                "observed_beacon_interval": [
+                  18.798112617260124,
+                  18.83120461726013
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.06532,
+                "maximum_proper_time": [
+                  25.310548523252145,
+                  25.31054852325215
+                ],
+                "observed_beacon_interval": [
+                  25.310553896075714,
+                  25.34364589607572
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.05973,
+                "maximum_proper_time": [
+                  31.09994873540783,
+                  31.099948735407835
+                ],
+                "observed_beacon_interval": [
+                  31.099951063288763,
+                  31.13304306328877
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.13823,
+                "maximum_proper_time": [
+                  5.769545699421749,
+                  5.769545699421751
+                ],
+                "observed_beacon_interval": [
+                  5.7695481276015395,
+                  5.802640127601541
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.09402,
+                "maximum_proper_time": [
+                  12.28375580481115,
+                  12.283755804811154
+                ],
+                "observed_beacon_interval": [
+                  12.283760453132233,
+                  12.316852453132237
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.07753,
+                "maximum_proper_time": [
+                  18.796196391234414,
+                  18.79619639123442
+                ],
+                "observed_beacon_interval": [
+                  18.79620173194782,
+                  18.82929373194783
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.06891,
+                "maximum_proper_time": [
+                  24.585595046316396,
+                  24.585595046316403
+                ],
+                "observed_beacon_interval": [
+                  24.58559889916087,
+                  24.618690899160878
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.11927,
+                "maximum_proper_time": [
+                  6.497665122270023,
+                  6.497665122270025
+                ],
+                "observed_beacon_interval": [
+                  6.497666325530694,
+                  6.530758325530695
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.08564,
+                "maximum_proper_time": [
+                  13.010103617750877,
+                  13.01010361775088
+                ],
+                "observed_beacon_interval": [
+                  13.010107604346283,
+                  13.043199604346286
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.07215,
+                "maximum_proper_time": [
+                  18.799504642946623,
+                  18.79950464294663
+                ],
+                "observed_beacon_interval": [
+                  18.79950477155933,
+                  18.832596771559338
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.12294,
+                "maximum_proper_time": [
+                  6.495893576903382,
+                  6.495893576903383
+                ],
+                "observed_beacon_interval": [
+                  6.495895278815588,
+                  6.52898727881559
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.09075,
+                "maximum_proper_time": [
+                  12.285291599176801,
+                  12.285291599176805
+                ],
+                "observed_beacon_interval": [
+                  12.285292446028638,
+                  12.318384446028642
+                ]
+              },
+              {
+                "echoes": [
+                  6,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.13005,
+                "maximum_proper_time": [
+                  5.772850539979382,
+                  5.772850539979384
+                ],
+                "observed_beacon_interval": [
+                  5.772851167213049,
+                  5.805943167213051
+                ]
+              }
+            ],
+            "uniform_geodesic_family": {
+              "all_rates_inclusive": [
+                "0",
+                "0.003"
+              ],
+              "named_reflections": 7,
+              "raw_clock_stamps": 21,
+              "smallest_proved_interior_margin": 0.0031984366302441323
+            },
+            "without_independent_gain": {
+              "compatible_rate_domain": "every nonnegative H in the constant-curvature comparison",
+              "actual_raw_stamps": 21,
+              "unsurveyed_remote_proper_gain": "2/3",
+              "radial_coordinate_speed_over_c": "24/25",
+              "adjacent_controls": [
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 9,
+                  "remote_proper_duration": "6",
+                  "centre_wait": "83/12",
+                  "all_moving_upper": "63/25"
+                },
+                {
+                  "midpoint_gap": 8,
+                  "remote_proper_duration": "16/3",
+                  "centre_wait": "71/12",
+                  "all_moving_upper": "56/25"
+                }
+              ]
+            },
+            "joint_free_motion_witnesses": [
+              {
+                "rate_per_single_duty_radian": 0.0,
+                "smallest_interior_stamp_margin": 0.003360519229840619,
+                "verified_all_pairs": 21
+              },
+              {
+                "rate_per_single_duty_radian": 0.003,
+                "smallest_interior_stamp_margin": 0.0031984384453920787,
+                "verified_all_pairs": 21
+              }
+            ]
+          },
+          "early_reciprocal_bracket_gains": {
+            "midpoint_calibrated_gain": [
+              0.9945630329748462,
+              1.0060003952631271
+            ],
+            "first_last": {
+              "echoes": [
+                1,
+                7
+              ],
+              "first_excluded_grid_rate": 0.44432,
+              "maximum_proper_time": [
+                37.40604086079125,
+                37.406040860791265
+              ],
+              "observed_beacon_interval": [
+                37.40604172135392,
+                37.86949753162512
+              ]
+            },
+            "tightest_pair": {
+              "echoes": [
+                2,
+                3
+              ],
+              "first_excluded_grid_rate": 0.19705,
+              "maximum_proper_time": [
+                6.46247340129837,
+                6.4624734012983716
+              ],
+              "observed_beacon_interval": [
+                6.462477806277687,
+                6.57008613453589
+              ]
+            },
+            "all_pairs": [
+              {
+                "echoes": [
+                  1,
+                  2
+                ],
+                "first_excluded_grid_rate": 0.20407,
+                "maximum_proper_time": [
+                  6.458720988207935,
+                  6.458720988207936
+                ],
+                "observed_beacon_interval": [
+                  6.45872402653656,
+                  6.566289186752692
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.20842,
+                "maximum_proper_time": [
+                  12.93765639290006,
+                  12.937656392900063
+                ],
+                "observed_beacon_interval": [
+                  12.937657872757848,
+                  13.119730038748559
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.25267,
+                "maximum_proper_time": [
+                  18.692290097062234,
+                  18.69229009706224
+                ],
+                "observed_beacon_interval": [
+                  18.692293197383183,
+                  18.940543018145366
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.31378,
+                "maximum_proper_time": [
+                  25.17108791420197,
+                  25.171087914201976
+                ],
+                "observed_beacon_interval": [
+                  25.171087965305116,
+                  25.49384319245718
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.38257,
+                "maximum_proper_time": [
+                  31.648119005868587,
+                  31.648119005868594
+                ],
+                "observed_beacon_interval": [
+                  31.648121315634537,
+                  32.045361693073566
+                ]
+              },
+              {
+                "echoes": [
+                  1,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.44432,
+                "maximum_proper_time": [
+                  37.40604086079125,
+                  37.406040860791265
+                ],
+                "observed_beacon_interval": [
+                  37.40604172135392,
+                  37.86949753162512
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  3
+                ],
+                "first_excluded_grid_rate": 0.19705,
+                "maximum_proper_time": [
+                  6.46247340129837,
+                  6.4624734012983716
+                ],
+                "observed_beacon_interval": [
+                  6.462477806277687,
+                  6.57008613453589
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.20702,
+                "maximum_proper_time": [
+                  12.217109098638295,
+                  12.217109098638298
+                ],
+                "observed_beacon_interval": [
+                  12.217113130903021,
+                  12.390899113932699
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.24617,
+                "maximum_proper_time": [
+                  18.69590585808243,
+                  18.695905858082437
+                ],
+                "observed_beacon_interval": [
+                  18.695907898824952,
+                  18.944199288244512
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.30975,
+                "maximum_proper_time": [
+                  25.172939034168813,
+                  25.17293903416882
+                ],
+                "observed_beacon_interval": [
+                  25.172941249154373,
+                  25.4957177888609
+                ]
+              },
+              {
+                "echoes": [
+                  2,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.37043,
+                "maximum_proper_time": [
+                  30.930859940088784,
+                  30.93085994008879
+                ],
+                "observed_beacon_interval": [
+                  30.930861654873766,
+                  31.319853627412456
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  4
+                ],
+                "first_excluded_grid_rate": 0.20913,
+                "maximum_proper_time": [
+                  5.738175781419436,
+                  5.738175781419438
+                ],
+                "observed_beacon_interval": [
+                  5.738179284681733,
+                  5.837458261936832
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.20736,
+                "maximum_proper_time": [
+                  12.216970653421527,
+                  12.21697065342153
+                ],
+                "observed_beacon_interval": [
+                  12.216974052603666,
+                  12.390758436248646
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.24926,
+                "maximum_proper_time": [
+                  18.694002133490027,
+                  18.694002133490034
+                ],
+                "observed_beacon_interval": [
+                  18.694007402933085,
+                  18.942276936865035
+                ]
+              },
+              {
+                "echoes": [
+                  3,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.30532,
+                "maximum_proper_time": [
+                  24.451923838613524,
+                  24.45192383861353
+                ],
+                "observed_beacon_interval": [
+                  24.451927808652478,
+                  24.76641277541659
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  5
+                ],
+                "first_excluded_grid_rate": 0.19774,
+                "maximum_proper_time": [
+                  6.462335988416332,
+                  6.462335988416334
+                ],
+                "observed_beacon_interval": [
+                  6.462338727978332,
+                  6.569945456851837
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.20577,
+                "maximum_proper_time": [
+                  12.939369123407017,
+                  12.93936912340702
+                ],
+                "observed_beacon_interval": [
+                  12.93937207830775,
+                  13.121463957468224
+                ]
+              },
+              {
+                "echoes": [
+                  4,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.24401,
+                "maximum_proper_time": [
+                  18.697289025577373,
+                  18.69728902557738
+                ],
+                "observed_beacon_interval": [
+                  18.69729248402714,
+                  18.94559979601978
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  6
+                ],
+                "first_excluded_grid_rate": 0.20028,
+                "maximum_proper_time": [
+                  6.460575694390358,
+                  6.46057569439036
+                ],
+                "observed_beacon_interval": [
+                  6.460577310385816,
+                  6.568163783156412
+                ]
+              },
+              {
+                "echoes": [
+                  5,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.20476,
+                "maximum_proper_time": [
+                  12.218493855551808,
+                  12.218493855551811
+                ],
+                "observed_beacon_interval": [
+                  12.21849771610521,
+                  12.392299621707968
+                ]
+              },
+              {
+                "echoes": [
+                  6,
+                  7
+                ],
+                "first_excluded_grid_rate": 0.20302,
+                "maximum_proper_time": [
+                  5.741463036173068,
+                  5.741463036173069
+                ],
+                "observed_beacon_interval": [
+                  5.741464365775792,
+                  5.84078112109158
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "level202_reporting_delay": {
+    "beacon_read_versions": [
+      10,
+      62
+    ],
+    "ordinary_returns": [
+      11,
+      63
+    ],
+    "deferred_returns": [
+      12,
+      64
+    ],
+    "first_last": {
+      "ordinary_return": {
+        "first_excluded_grid_rate": 0.05847,
+        "maximum_proper_time": [
+          37.61052308518463,
+          37.610523085184646
+        ],
+        "observed_beacon_interval": [
+          37.610528926928225,
+          37.643620926928236
+        ],
+        "H_0p05_maximum": [
+          37.61577651017206,
+          37.615776510172076
+        ],
+        "H_0p05_excludes_remote": false
+      },
+      "deferred_return": {
+        "first_excluded_grid_rate": 0.03562,
+        "maximum_proper_time": [
+          37.61051686435767,
+          37.610516864357685
+        ],
+        "observed_beacon_interval": [
+          37.610528926928225,
+          37.643620926928236
+        ],
+        "H_0p05_maximum": [
+          37.5917583236149,
+          37.59175832361491
+        ],
+        "H_0p05_excludes_remote": true
+      }
+    }
+  },
+  "geometric_controls": {
+    "synthetic": true,
+    "H": 1,
+    "radius": "log(2)",
+    "central_midpoint_elapsed": "4 log(2)",
+    "exact_free_elapsed": "2 asinh(3/2)",
+    "free": [
+      2.389526434574218,
+      2.389526434574219
+    ],
+    "supported": [
+      2.2180709777918244,
+      2.2180709777918253
+    ],
+    "flat_free": [
+      2.7725887222397807,
+      2.7725887222397816
+    ]
+  }
+}

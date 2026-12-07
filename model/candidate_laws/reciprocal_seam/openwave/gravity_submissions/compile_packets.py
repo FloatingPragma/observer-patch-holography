@@ -59,7 +59,11 @@ def compile_row(row, commit, output):
         f"  python -B -m {MASS_GRAVITY}.release.charged_reader.measure\n"
         "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.marked_front.measure\n"
         "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.two_light_arrivals.measure\n"
-        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.free_radar.measure\n\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.free_radar.measure\n"
+        f"  python -B -m {SHARED_ORDER}.de_sitter_clocks.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.central_release.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.source_optical_triangle.measure\n"
+        "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.two_clock_radar.measure\n\n"
         "With the archived Level 2 and both Level 202 cuts available, set "
         "OPH_OBSERVATIONS to the release's observations directory and run\n"
         f'  python -B -m {MASS_GRAVITY}.common_geometry.clock.measure --archive "$OPH_OBSERVATIONS"\n'

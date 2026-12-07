@@ -4,6 +4,8 @@ Yes for the credited causal comparisons on these 379 identified events. There is
 
 The same records admit a second construction that places two identified signal pairs exactly on first-arriving radial light rays. [Two-ray existence theorem and its scope](../../../../row_27/two_light_arrivals/README.md)
 
+The same four histories and 32 clock readings also fit a continuum of positive vacuum curvatures. [Four clocks in de Sitter spacetime](../de_sitter_clocks/README.md)
+
 ## Scope of the existence theorem
 
 Let a finite connected predecessor graph carry an integer rank increasing by one on each edge, with rank span at most eight. On its vertices use the recorded order of directed reachability. There is a connected smooth open spatial domain in three dimensions and a single placement of the events in its product with time such that every Schwarzschild mass length from zero to one realizes exactly that order, with cosmological constant zero. Distances and mass lengths here use the construction’s edge unit. For the four Level 202 pasts the ranks are local journal version indices. Coordinate time below has no assigned conversion into an observer's proper seconds.

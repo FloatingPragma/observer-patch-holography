@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+On the marked central link three released probes separate electric deflection from a common force. Two charged readings predict the independently withheld neutral arrival. The interval for a common source response includes zero. The energized source and the optical edge are now shared by the experiment, while its gravitational normalization remains open. [Central source, two charges and a neutral release](central_release/README.md)
+
 A released charged single produces an electric reading on a separate seam. Reversing the applied winding changes the tag detection probability. The independently weighed source parities have the same charged-guide dynamics on this aperture. This closes the electric detection premise. Coupling to the source through the exterior metric requires a separate comparison. [Charged tag and remote electric reader](mass_gravity/release/charged_reader/README.md)
 
 On a separate 98-event source chart two regular isotropic Einstein fluids fit all causal pairs and the same area. They predict third-clock shifts differing by 40 parts per billion. The existing simulated hands cannot distinguish the two, and the coupling from independently measured source to exterior gravity remains open. [Observer metric](shell_mass/observer_metric/README.md)
