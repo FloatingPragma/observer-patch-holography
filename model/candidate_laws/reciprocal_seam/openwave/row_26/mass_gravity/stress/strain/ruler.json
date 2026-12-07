@@ -1,0 +1,306 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "parked_source_sha256": "d4467139c9c6d3588b752655f2d06f742339b2758b38a9c8bfba8256326d24be",
+  "original_source_sha256": "188dde7d18a526841930233a12b2dbe365e958ec61564c894677d8b9fa7bfb4d",
+  "geometry": {
+    "level2": {
+      "guard": 304,
+      "dimer": [
+        82,
+        94
+      ],
+      "shortest_detour": [
+        82,
+        83,
+        81,
+        92,
+        95,
+        94
+      ],
+      "independent_material_clock": [
+        315,
+        312
+      ],
+      "clock_degree": 3,
+      "clock_exterior_exchange_holds": [
+        [
+          80,
+          312
+        ],
+        [
+          148,
+          312
+        ],
+        [
+          313,
+          315
+        ],
+        [
+          314,
+          315
+        ]
+      ],
+      "face_turns": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "held_contacts_on_detour": [
+        [
+          82,
+          83
+        ],
+        [
+          94,
+          95
+        ]
+      ]
+    },
+    "level202-r3000": {
+      "guard": 1597173357,
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "shortest_detour": [
+        1597173372,
+        1597173361,
+        1597173363,
+        1597173362,
+        1597173374,
+        1597173375
+      ],
+      "independent_material_clock": [
+        1597173339,
+        1597173337
+      ],
+      "clock_degree": 3,
+      "clock_exterior_exchange_holds": [
+        [
+          1597173336,
+          1597173339
+        ],
+        [
+          1597173337,
+          1597173342
+        ],
+        [
+          1597173337,
+          1597173670
+        ],
+        [
+          1597173338,
+          1597173339
+        ]
+      ],
+      "face_turns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "held_contacts_on_detour": [
+        [
+          1597173361,
+          1597173372
+        ],
+        [
+          1597173374,
+          1597173375
+        ]
+      ]
+    },
+    "level202-r7904": {
+      "guard": 1597173357,
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "shortest_detour": [
+        1597173372,
+        1597173361,
+        1597173363,
+        1597173362,
+        1597173374,
+        1597173375
+      ],
+      "independent_material_clock": [
+        1597173339,
+        1597173337
+      ],
+      "clock_degree": 3,
+      "clock_exterior_exchange_holds": [
+        [
+          1597173336,
+          1597173339
+        ],
+        [
+          1597173337,
+          1597173342
+        ],
+        [
+          1597173337,
+          1597173670
+        ],
+        [
+          1597173338,
+          1597173339
+        ]
+      ],
+      "face_turns": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "held_contacts_on_detour": [
+        [
+          1597173361,
+          1597173372
+        ],
+        [
+          1597173374,
+          1597173375
+        ]
+      ]
+    }
+  },
+  "native_transport": {
+    "checked_sharp_preparations": 9604,
+    "direct_book": [
+      [
+        0,
+        5
+      ]
+    ],
+    "routed_book": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "neutral_endpoint_final_pointer_changes": [
+      {},
+      {}
+    ],
+    "charged_control_endpoint_labels": [
+      0,
+      5
+    ],
+    "charged_control_direct_outward": -3,
+    "charged_control_long_outward": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ]
+  },
+  "independent_hand": {
+    "short": "1/145",
+    "detour": "13116132590561665921/28334269484119140625",
+    "short_plus_eight_idle": "13116132590561665921/28334269484119140625",
+    "held_short_plus_one_idle": "576/21025",
+    "probabilities": [
+      "0",
+      "1/145",
+      "576/21025",
+      "185761/3048625",
+      "47114496/442050625",
+      "10453222081/64097340625",
+      "2127233918016/9294114390625",
+      "407198135080801/1347646586640625",
+      "74428866680103936/195408755062890625",
+      "13116132590561665921/28334269484119140625"
+    ]
+  },
+  "strain_controls": {
+    "sampled_log_length_strains": [
+      "-1/8",
+      "0",
+      "1/8"
+    ],
+    "extra_strain": "1/16",
+    "positive_curves": [
+      {
+        "derivative": 0,
+        "common_sampled_gains": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gain_at_held_eighths_midpoint": "4105/4096",
+        "material_active_difference": "-1/2"
+      },
+      {
+        "derivative": 1,
+        "common_sampled_gains": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gain_at_held_eighths_midpoint": "17197/16384",
+        "material_active_difference": "0"
+      },
+      {
+        "derivative": 2,
+        "common_sampled_gains": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gain_at_held_eighths_midpoint": "2249/2048",
+        "material_active_difference": "1/2"
+      }
+    ],
+    "material_traversal_lengths_in_inverse_energy": {
+      "1/2": "4",
+      "1": "2",
+      "2": "1"
+    }
+  }
+}

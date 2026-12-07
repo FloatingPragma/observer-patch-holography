@@ -1,0 +1,2613 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "parked_material_receipt_sha256": "d4467139c9c6d3588b752655f2d06f742339b2758b38a9c8bfba8256326d24be",
+  "panels": {
+    "level2": {
+      "dimer": [
+        82,
+        94
+      ],
+      "source_field_check": {
+        "branches": 64,
+        "distinct_restricted_fields": 1
+      },
+      "taps": [
+        [
+          82,
+          83
+        ],
+        [
+          94,
+          95
+        ]
+      ],
+      "endpoints_enrolled_faces": [
+        [
+          [
+            81,
+            83,
+            82,
+            94,
+            95,
+            92
+          ]
+        ],
+        [
+          [
+            81,
+            83,
+            82,
+            94,
+            95,
+            92
+          ]
+        ]
+      ],
+      "signal_faces": [
+        [
+          21,
+          29,
+          26,
+          81,
+          92,
+          86
+        ],
+        [
+          81,
+          83,
+          82,
+          94,
+          95,
+          92
+        ]
+      ],
+      "clock_faces": [
+        [
+          81,
+          83,
+          82,
+          94,
+          95,
+          92
+        ],
+        [
+          21,
+          29,
+          26,
+          81,
+          92,
+          86
+        ]
+      ],
+      "outward_and_return_windings": [
+        [
+          82,
+          83,
+          81,
+          26,
+          29,
+          31,
+          30,
+          25,
+          27,
+          24,
+          36,
+          148,
+          312,
+          315,
+          313
+        ],
+        [
+          94,
+          89,
+          91,
+          88,
+          244,
+          164,
+          167,
+          165,
+          246,
+          247,
+          245,
+          253,
+          250,
+          85,
+          87,
+          86,
+          92,
+          95
+        ]
+      ],
+      "writing_circuits": [
+        {
+          "pilot_station": 81,
+          "charged_spare": 92,
+          "completed_swaps": 32
+        },
+        {
+          "pilot_station": 89,
+          "charged_spare": 306,
+          "completed_swaps": 38
+        }
+      ],
+      "local_clock_pairs": [
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "4/9"
+          ],
+          [
+            "4/9",
+            "-29/81"
+          ],
+          [
+            "-29/81",
+            "-701/729"
+          ],
+          [
+            "-701/729",
+            "-6764/6561"
+          ],
+          [
+            "-6764/6561",
+            "-31151/59049"
+          ],
+          [
+            "-31151/59049",
+            "142921/531441"
+          ],
+          [
+            "142921/531441",
+            "4381204/4782969"
+          ],
+          [
+            "4381204/4782969",
+            "45379051/43046721"
+          ]
+        ],
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "2/9"
+          ],
+          [
+            "2/9",
+            "-59/81"
+          ],
+          [
+            "-59/81",
+            "-811/729"
+          ],
+          [
+            "-811/729",
+            "-4142/6561"
+          ],
+          [
+            "-4142/6561",
+            "20129/59049"
+          ],
+          [
+            "20129/59049",
+            "556921/531441"
+          ],
+          [
+            "556921/531441",
+            "4495682/4782969"
+          ],
+          [
+            "4495682/4782969",
+            "4341901/43046721"
+          ]
+        ]
+      ],
+      "settings": {
+        "baseline": {
+          "material_only": {
+            "material_bonds_held": [],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 2,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "2/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-2/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "2/9",
+                  "44/81",
+                  "572/729",
+                  "5330/6561",
+                  "36080/59049",
+                  "155408/531441",
+                  "160706/4782969",
+                  "-932932/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "2/9",
+                  "43/81",
+                  "539/729",
+                  "4762/6561",
+                  "29840/59049",
+                  "114736/531441",
+                  "141050/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-2/9",
+                  "-43/81",
+                  "-539/729",
+                  "-4762/6561",
+                  "-29840/59049",
+                  "-114736/531441",
+                  "-141050/4782969",
+                  "-2064931/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-2/9",
+                  "-44/81",
+                  "-572/729",
+                  "-5330/6561",
+                  "-36080/59049",
+                  "-155408/531441",
+                  "-160706/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 2,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "2/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-2/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "2/9",
+                  "44/81",
+                  "572/729",
+                  "5330/6561",
+                  "36080/59049",
+                  "155408/531441",
+                  "160706/4782969",
+                  "-932932/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "2/9",
+                  "43/81",
+                  "539/729",
+                  "4762/6561",
+                  "29840/59049",
+                  "114736/531441",
+                  "141050/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-2/9",
+                  "-43/81",
+                  "-539/729",
+                  "-4762/6561",
+                  "-29840/59049",
+                  "-114736/531441",
+                  "-141050/4782969",
+                  "-2064931/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-2/9",
+                  "-44/81",
+                  "-572/729",
+                  "-5330/6561",
+                  "-36080/59049",
+                  "-155408/531441",
+                  "-160706/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          }
+        },
+        "right": {
+          "material_only": {
+            "material_bonds_held": [
+              [
+                89,
+                94
+              ]
+            ],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 2,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "2/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-2/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "2/9",
+                  "44/81",
+                  "572/729",
+                  "5330/6561",
+                  "36080/59049",
+                  "155408/531441",
+                  "160706/4782969",
+                  "-932932/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "2/9",
+                  "43/81",
+                  "539/729",
+                  "4762/6561",
+                  "29840/59049",
+                  "114736/531441",
+                  "141050/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-2/9",
+                  "-43/81",
+                  "-539/729",
+                  "-4762/6561",
+                  "-29840/59049",
+                  "-114736/531441",
+                  "-141050/4782969",
+                  "-2064931/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-2/9",
+                  "-44/81",
+                  "-572/729",
+                  "-5330/6561",
+                  "-36080/59049",
+                  "-155408/531441",
+                  "-160706/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [
+              [
+                89,
+                94
+              ]
+            ],
+            "electrically_withdrawn": [
+              [
+                89,
+                94
+              ]
+            ],
+            "enrolled_faces": 2,
+            "both_private_windings": false,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "2/9"
+              },
+              null
+            ],
+            "reciprocal_measurement": null,
+            "ranges": null
+          }
+        },
+        "left": {
+          "material_only": {
+            "material_bonds_held": [
+              [
+                82,
+                83
+              ]
+            ],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 2,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "2/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-2/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "2/9",
+                  "44/81",
+                  "572/729",
+                  "5330/6561",
+                  "36080/59049",
+                  "155408/531441",
+                  "160706/4782969",
+                  "-932932/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "2/9",
+                  "43/81",
+                  "539/729",
+                  "4762/6561",
+                  "29840/59049",
+                  "114736/531441",
+                  "141050/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-2/9",
+                  "-43/81",
+                  "-539/729",
+                  "-4762/6561",
+                  "-29840/59049",
+                  "-114736/531441",
+                  "-141050/4782969",
+                  "-2064931/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-2/9",
+                  "-44/81",
+                  "-572/729",
+                  "-5330/6561",
+                  "-36080/59049",
+                  "-155408/531441",
+                  "-160706/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [
+              [
+                82,
+                83
+              ]
+            ],
+            "electrically_withdrawn": [
+              [
+                82,
+                83
+              ]
+            ],
+            "enrolled_faces": 1,
+            "both_private_windings": false,
+            "calibrated_phase_pair_available": false,
+            "individual_one_way_records": [
+              null,
+              null
+            ],
+            "reciprocal_measurement": null,
+            "ranges": null
+          }
+        },
+        "both": {
+          "material_only": {
+            "material_bonds_held": [
+              [
+                82,
+                83
+              ],
+              [
+                89,
+                94
+              ]
+            ],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 2,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "2/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-2/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "2/9",
+                  "44/81",
+                  "572/729",
+                  "5330/6561",
+                  "36080/59049",
+                  "155408/531441",
+                  "160706/4782969",
+                  "-932932/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "2/9",
+                  "43/81",
+                  "539/729",
+                  "4762/6561",
+                  "29840/59049",
+                  "114736/531441",
+                  "141050/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-2/9",
+                  "-43/81",
+                  "-539/729",
+                  "-4762/6561",
+                  "-29840/59049",
+                  "-114736/531441",
+                  "-141050/4782969",
+                  "-2064931/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-2/9",
+                  "-44/81",
+                  "-572/729",
+                  "-5330/6561",
+                  "-36080/59049",
+                  "-155408/531441",
+                  "-160706/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [
+              [
+                82,
+                83
+              ],
+              [
+                89,
+                94
+              ]
+            ],
+            "electrically_withdrawn": [
+              [
+                82,
+                83
+              ],
+              [
+                89,
+                94
+              ]
+            ],
+            "enrolled_faces": 1,
+            "both_private_windings": false,
+            "calibrated_phase_pair_available": false,
+            "individual_one_way_records": [
+              null,
+              null
+            ],
+            "reciprocal_measurement": null,
+            "ranges": null
+          }
+        }
+      },
+      "hold_reflector_one_more_phase": [
+        {
+          "first": 1,
+          "turn": 2,
+          "back": 3,
+          "outward_at_receiver": [
+            "0",
+            "2/9",
+            "44/81",
+            "572/729",
+            "5330/6561",
+            "36080/59049",
+            "155408/531441",
+            "160706/4782969",
+            "-932932/43046721"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "2/9",
+            "43/81",
+            "539/729",
+            "4762/6561",
+            "29840/59049",
+            "114736/531441"
+          ]
+        },
+        {
+          "first": 1,
+          "turn": 2,
+          "back": 3,
+          "outward_at_receiver": [
+            "0",
+            "-2/9",
+            "-43/81",
+            "-539/729",
+            "-4762/6561",
+            "-29840/59049",
+            "-114736/531441",
+            "-141050/4782969",
+            "-2064931/43046721"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "-2/9",
+            "-44/81",
+            "-572/729",
+            "-5330/6561",
+            "-36080/59049",
+            "-155408/531441"
+          ]
+        }
+      ],
+      "delayed_ranges": [
+        {
+          "emission": {
+            "flux_pair": [
+              "1",
+              "1"
+            ],
+            "landmark": 0
+          },
+          "first_reception": {
+            "flux_pair": [
+              "1",
+              "2/9"
+            ],
+            "landmark": 1
+          },
+          "turnaround": {
+            "flux_pair": [
+              "2/9",
+              "-59/81"
+            ],
+            "landmark": 2
+          },
+          "return_to_sender": {
+            "flux_pair": [
+              "-29/81",
+              "-701/729"
+            ],
+            "landmark": 3
+          },
+          "raw_radar_range": "3/2",
+          "delay_corrected_range": "1"
+        },
+        {
+          "emission": {
+            "flux_pair": [
+              "1",
+              "1"
+            ],
+            "landmark": 0
+          },
+          "first_reception": {
+            "flux_pair": [
+              "1",
+              "4/9"
+            ],
+            "landmark": 1
+          },
+          "turnaround": {
+            "flux_pair": [
+              "4/9",
+              "-29/81"
+            ],
+            "landmark": 2
+          },
+          "return_to_sender": {
+            "flux_pair": [
+              "-59/81",
+              "-811/729"
+            ],
+            "landmark": 3
+          },
+          "raw_radar_range": "3/2",
+          "delay_corrected_range": "1"
+        }
+      ],
+      "common_face_only": [
+        {
+          "first": 1,
+          "turn": 1,
+          "back": 2,
+          "outward_at_receiver": [
+            "0",
+            "2/9",
+            "14/27",
+            "56/81",
+            "152/243",
+            "266/729",
+            "182/2187",
+            "-208/6561",
+            "1904/19683"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "2/9",
+            "14/27",
+            "56/81",
+            "152/243",
+            "266/729",
+            "182/2187",
+            "-208/6561"
+          ]
+        },
+        {
+          "first": 1,
+          "turn": 1,
+          "back": 2,
+          "outward_at_receiver": [
+            "0",
+            "-2/9",
+            "-14/27",
+            "-56/81",
+            "-152/243",
+            "-266/729",
+            "-182/2187",
+            "208/6561",
+            "-1904/19683"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "-2/9",
+            "-14/27",
+            "-56/81",
+            "-152/243",
+            "-266/729",
+            "-182/2187",
+            "208/6561"
+          ]
+        }
+      ],
+      "withdraw_common_face": [
+        {
+          "first": null,
+          "turn": null,
+          "back": null,
+          "outward_at_receiver": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "first": null,
+          "turn": null,
+          "back": null,
+          "outward_at_receiver": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "threshold_crossings_at_three_twentieths": [
+        1,
+        1
+      ]
+    },
+    "3000": {
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "source_field_check": {
+        "branches": 64,
+        "distinct_restricted_fields": 2
+      },
+      "taps": [
+        [
+          1597173372,
+          1597173361
+        ],
+        [
+          1597173375,
+          1597173374
+        ]
+      ],
+      "endpoints_enrolled_faces": [
+        [
+          [
+            1597173361,
+            1597173363,
+            1597173362,
+            1597173374,
+            1597173375,
+            1597173372
+          ]
+        ],
+        [
+          [
+            1597173361,
+            1597173363,
+            1597173362,
+            1597173374,
+            1597173375,
+            1597173372
+          ],
+          [
+            1597173369,
+            1597173371,
+            1597173370,
+            1597173373,
+            1597173375,
+            1597173374
+          ]
+        ]
+      ],
+      "signal_faces": [
+        [
+          1597173317,
+          1597173325,
+          1597173322,
+          1597173369,
+          1597173374,
+          1597173362
+        ],
+        [
+          1597173336,
+          1597173360,
+          1597173363,
+          1597173361,
+          1597173338,
+          1597173339
+        ],
+        [
+          1597173361,
+          1597173363,
+          1597173362,
+          1597173374,
+          1597173375,
+          1597173372
+        ],
+        [
+          1597173369,
+          1597173371,
+          1597173370,
+          1597173373,
+          1597173375,
+          1597173374
+        ]
+      ],
+      "clock_faces": [
+        [
+          1597173361,
+          1597173363,
+          1597173362,
+          1597173374,
+          1597173375,
+          1597173372
+        ],
+        [
+          1597173317,
+          1597173325,
+          1597173322,
+          1597173369,
+          1597173374,
+          1597173362
+        ]
+      ],
+      "outward_and_return_windings": [
+        [
+          1597173372,
+          1597173361,
+          1597173363,
+          1597173362,
+          1597173374,
+          1597173369,
+          1597173371,
+          1597173370,
+          1597173349,
+          1597173357,
+          1597173354,
+          1597173355,
+          1597173352,
+          1597173364,
+          1597173367,
+          1597173366
+        ],
+        [
+          1597173375,
+          1597173373,
+          1597173370,
+          1597173371,
+          1597173369,
+          1597173374
+        ]
+      ],
+      "writing_circuits": [
+        {
+          "pilot_station": 1597173361,
+          "charged_spare": 1597173338,
+          "completed_swaps": 34
+        },
+        {
+          "pilot_station": 1597173373,
+          "charged_spare": 1597173365,
+          "completed_swaps": 14
+        }
+      ],
+      "local_clock_pairs": [
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "4/9"
+          ],
+          [
+            "4/9",
+            "-29/81"
+          ],
+          [
+            "-29/81",
+            "-701/729"
+          ],
+          [
+            "-701/729",
+            "-6764/6561"
+          ],
+          [
+            "-6764/6561",
+            "-31151/59049"
+          ],
+          [
+            "-31151/59049",
+            "142921/531441"
+          ],
+          [
+            "142921/531441",
+            "4381204/4782969"
+          ],
+          [
+            "4381204/4782969",
+            "45379051/43046721"
+          ]
+        ],
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "2/9"
+          ],
+          [
+            "2/9",
+            "-59/81"
+          ],
+          [
+            "-59/81",
+            "-811/729"
+          ],
+          [
+            "-811/729",
+            "-4142/6561"
+          ],
+          [
+            "-4142/6561",
+            "20129/59049"
+          ],
+          [
+            "20129/59049",
+            "556921/531441"
+          ],
+          [
+            "556921/531441",
+            "4495682/4782969"
+          ],
+          [
+            "4495682/4782969",
+            "4341901/43046721"
+          ]
+        ]
+      ],
+      "settings": {
+        "baseline": {
+          "material_only": {
+            "material_bonds_held": [],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 4,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "1/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-1/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "1/9",
+                  "19/81",
+                  "64/243",
+                  "394/2187",
+                  "4240/59049",
+                  "24656/531441",
+                  "615118/4782969",
+                  "9999610/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "1/9",
+                  "16/81",
+                  "85/729",
+                  "-11/81",
+                  "-23239/59049",
+                  "-233501/531441",
+                  "-880121/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-1/9",
+                  "-16/81",
+                  "-85/729",
+                  "11/81",
+                  "23239/59049",
+                  "233501/531441",
+                  "880121/4782969",
+                  "-10376393/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-1/9",
+                  "-19/81",
+                  "-64/243",
+                  "-394/2187",
+                  "-4240/59049",
+                  "-24656/531441",
+                  "-615118/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 4,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "1/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-1/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "1/9",
+                  "19/81",
+                  "64/243",
+                  "394/2187",
+                  "4240/59049",
+                  "24656/531441",
+                  "615118/4782969",
+                  "9999610/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "1/9",
+                  "16/81",
+                  "85/729",
+                  "-11/81",
+                  "-23239/59049",
+                  "-233501/531441",
+                  "-880121/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-1/9",
+                  "-16/81",
+                  "-85/729",
+                  "11/81",
+                  "23239/59049",
+                  "233501/531441",
+                  "880121/4782969",
+                  "-10376393/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-1/9",
+                  "-19/81",
+                  "-64/243",
+                  "-394/2187",
+                  "-4240/59049",
+                  "-24656/531441",
+                  "-615118/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          }
+        },
+        "right": {
+          "material_only": {
+            "material_bonds_held": [
+              [
+                1597173373,
+                1597173375
+              ]
+            ],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 4,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "1/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-1/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "1/9",
+                  "19/81",
+                  "64/243",
+                  "394/2187",
+                  "4240/59049",
+                  "24656/531441",
+                  "615118/4782969",
+                  "9999610/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "1/9",
+                  "16/81",
+                  "85/729",
+                  "-11/81",
+                  "-23239/59049",
+                  "-233501/531441",
+                  "-880121/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-1/9",
+                  "-16/81",
+                  "-85/729",
+                  "11/81",
+                  "23239/59049",
+                  "233501/531441",
+                  "880121/4782969",
+                  "-10376393/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-1/9",
+                  "-19/81",
+                  "-64/243",
+                  "-394/2187",
+                  "-4240/59049",
+                  "-24656/531441",
+                  "-615118/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [
+              [
+                1597173373,
+                1597173375
+              ]
+            ],
+            "electrically_withdrawn": [
+              [
+                1597173373,
+                1597173375
+              ]
+            ],
+            "enrolled_faces": 3,
+            "both_private_windings": false,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "4/9"
+              },
+              null
+            ],
+            "reciprocal_measurement": null,
+            "ranges": null
+          }
+        },
+        "left": {
+          "material_only": {
+            "material_bonds_held": [
+              [
+                1597173361,
+                1597173372
+              ]
+            ],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 4,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "1/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-1/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "1/9",
+                  "19/81",
+                  "64/243",
+                  "394/2187",
+                  "4240/59049",
+                  "24656/531441",
+                  "615118/4782969",
+                  "9999610/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "1/9",
+                  "16/81",
+                  "85/729",
+                  "-11/81",
+                  "-23239/59049",
+                  "-233501/531441",
+                  "-880121/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-1/9",
+                  "-16/81",
+                  "-85/729",
+                  "11/81",
+                  "23239/59049",
+                  "233501/531441",
+                  "880121/4782969",
+                  "-10376393/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-1/9",
+                  "-19/81",
+                  "-64/243",
+                  "-394/2187",
+                  "-4240/59049",
+                  "-24656/531441",
+                  "-615118/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [
+              [
+                1597173361,
+                1597173372
+              ]
+            ],
+            "electrically_withdrawn": [
+              [
+                1597173361,
+                1597173372
+              ]
+            ],
+            "enrolled_faces": 3,
+            "both_private_windings": false,
+            "calibrated_phase_pair_available": false,
+            "individual_one_way_records": [
+              null,
+              null
+            ],
+            "reciprocal_measurement": null,
+            "ranges": null
+          }
+        },
+        "both": {
+          "material_only": {
+            "material_bonds_held": [
+              [
+                1597173361,
+                1597173372
+              ],
+              [
+                1597173373,
+                1597173375
+              ]
+            ],
+            "electrically_withdrawn": [],
+            "enrolled_faces": 4,
+            "both_private_windings": true,
+            "calibrated_phase_pair_available": true,
+            "individual_one_way_records": [
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "2/9"
+                ],
+                "signed_arrival_amplitude": "1/9"
+              },
+              {
+                "receiver_first_mark": 1,
+                "receiver_local_pair": [
+                  "1",
+                  "4/9"
+                ],
+                "signed_arrival_amplitude": "-1/9"
+              }
+            ],
+            "reciprocal_measurement": [
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "1/9",
+                  "19/81",
+                  "64/243",
+                  "394/2187",
+                  "4240/59049",
+                  "24656/531441",
+                  "615118/4782969",
+                  "9999610/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "1/9",
+                  "16/81",
+                  "85/729",
+                  "-11/81",
+                  "-23239/59049",
+                  "-233501/531441",
+                  "-880121/4782969"
+                ]
+              },
+              {
+                "first": 1,
+                "turn": 1,
+                "back": 2,
+                "outward_at_receiver": [
+                  "0",
+                  "-1/9",
+                  "-16/81",
+                  "-85/729",
+                  "11/81",
+                  "23239/59049",
+                  "233501/531441",
+                  "880121/4782969",
+                  "-10376393/43046721"
+                ],
+                "returned_at_sender": [
+                  "0",
+                  "0",
+                  "-1/9",
+                  "-19/81",
+                  "-64/243",
+                  "-394/2187",
+                  "-4240/59049",
+                  "-24656/531441",
+                  "-615118/4782969"
+                ]
+              }
+            ],
+            "ranges": [
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "2/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "4/9",
+                    "-29/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              },
+              {
+                "emission": {
+                  "flux_pair": [
+                    "1",
+                    "1"
+                  ],
+                  "landmark": 0
+                },
+                "first_reception": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "turnaround": {
+                  "flux_pair": [
+                    "1",
+                    "4/9"
+                  ],
+                  "landmark": 1
+                },
+                "return_to_sender": {
+                  "flux_pair": [
+                    "2/9",
+                    "-59/81"
+                  ],
+                  "landmark": 2
+                },
+                "raw_radar_range": "1",
+                "delay_corrected_range": "1"
+              }
+            ]
+          },
+          "withdraw_electric_seams_too": {
+            "material_bonds_held": [
+              [
+                1597173361,
+                1597173372
+              ],
+              [
+                1597173373,
+                1597173375
+              ]
+            ],
+            "electrically_withdrawn": [
+              [
+                1597173361,
+                1597173372
+              ],
+              [
+                1597173373,
+                1597173375
+              ]
+            ],
+            "enrolled_faces": 2,
+            "both_private_windings": false,
+            "calibrated_phase_pair_available": false,
+            "individual_one_way_records": [
+              null,
+              null
+            ],
+            "reciprocal_measurement": null,
+            "ranges": null
+          }
+        }
+      },
+      "hold_reflector_one_more_phase": [
+        {
+          "first": 1,
+          "turn": 2,
+          "back": 3,
+          "outward_at_receiver": [
+            "0",
+            "1/9",
+            "19/81",
+            "64/243",
+            "394/2187",
+            "4240/59049",
+            "24656/531441",
+            "615118/4782969",
+            "9999610/43046721"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "1/9",
+            "16/81",
+            "85/729",
+            "-11/81",
+            "-23239/59049",
+            "-233501/531441"
+          ]
+        },
+        {
+          "first": 1,
+          "turn": 2,
+          "back": 3,
+          "outward_at_receiver": [
+            "0",
+            "-1/9",
+            "-16/81",
+            "-85/729",
+            "11/81",
+            "23239/59049",
+            "233501/531441",
+            "880121/4782969",
+            "-10376393/43046721"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "-1/9",
+            "-19/81",
+            "-64/243",
+            "-394/2187",
+            "-4240/59049",
+            "-24656/531441"
+          ]
+        }
+      ],
+      "delayed_ranges": [
+        {
+          "emission": {
+            "flux_pair": [
+              "1",
+              "1"
+            ],
+            "landmark": 0
+          },
+          "first_reception": {
+            "flux_pair": [
+              "1",
+              "2/9"
+            ],
+            "landmark": 1
+          },
+          "turnaround": {
+            "flux_pair": [
+              "2/9",
+              "-59/81"
+            ],
+            "landmark": 2
+          },
+          "return_to_sender": {
+            "flux_pair": [
+              "-29/81",
+              "-701/729"
+            ],
+            "landmark": 3
+          },
+          "raw_radar_range": "3/2",
+          "delay_corrected_range": "1"
+        },
+        {
+          "emission": {
+            "flux_pair": [
+              "1",
+              "1"
+            ],
+            "landmark": 0
+          },
+          "first_reception": {
+            "flux_pair": [
+              "1",
+              "4/9"
+            ],
+            "landmark": 1
+          },
+          "turnaround": {
+            "flux_pair": [
+              "4/9",
+              "-29/81"
+            ],
+            "landmark": 2
+          },
+          "return_to_sender": {
+            "flux_pair": [
+              "-59/81",
+              "-811/729"
+            ],
+            "landmark": 3
+          },
+          "raw_radar_range": "3/2",
+          "delay_corrected_range": "1"
+        }
+      ],
+      "common_face_only": [
+        {
+          "first": 1,
+          "turn": 1,
+          "back": 2,
+          "outward_at_receiver": [
+            "0",
+            "4/9",
+            "28/27",
+            "112/81",
+            "304/243",
+            "532/729",
+            "364/2187",
+            "-416/6561",
+            "3808/19683"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "1/9",
+            "7/27",
+            "28/81",
+            "76/243",
+            "133/729",
+            "91/2187",
+            "-104/6561"
+          ]
+        },
+        {
+          "first": 1,
+          "turn": 1,
+          "back": 2,
+          "outward_at_receiver": [
+            "0",
+            "-1/9",
+            "-7/27",
+            "-28/81",
+            "-76/243",
+            "-133/729",
+            "-91/2187",
+            "104/6561",
+            "-952/19683"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "-4/9",
+            "-28/27",
+            "-112/81",
+            "-304/243",
+            "-532/729",
+            "-364/2187",
+            "416/6561"
+          ]
+        }
+      ],
+      "withdraw_common_face": [
+        {
+          "first": null,
+          "turn": null,
+          "back": null,
+          "outward_at_receiver": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "first": null,
+          "turn": null,
+          "back": null,
+          "outward_at_receiver": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "returned_at_sender": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "threshold_crossings_at_three_twentieths": [
+        2,
+        2
+      ]
+    },
+    "7904": {
+      "matches": "3000"
+    }
+  }
+}

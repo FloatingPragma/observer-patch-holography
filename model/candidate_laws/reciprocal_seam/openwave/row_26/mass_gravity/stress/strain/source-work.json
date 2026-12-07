@@ -1,0 +1,128 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "parked_receipt_sha256": "d4467139c9c6d3588b752655f2d06f742339b2758b38a9c8bfba8256326d24be",
+  "panels": {
+    "level2": {
+      "dimer": [
+        82,
+        94
+      ],
+      "guard": 304,
+      "withdrawn_spectator_load_contacts": [
+        [
+          82,
+          83
+        ],
+        [
+          89,
+          94
+        ]
+      ],
+      "checked_fine_readings": 64,
+      "nominal_half_and_removed": {
+        "1": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "0",
+          "guard_minus_mean_blank": "-1/2"
+        },
+        "1/2": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "4",
+          "guard_minus_mean_blank": "7/2"
+        },
+        "0": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "8",
+          "guard_minus_mean_blank": "15/2"
+        }
+      },
+      "off_pair_load_on_these_two_contacts": {
+        "blank_in_either_orientation": 8,
+        "guard": 0
+      }
+    },
+    "level202-r3000": {
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "guard": 1597173357,
+      "withdrawn_spectator_load_contacts": [
+        [
+          1597173361,
+          1597173372
+        ],
+        [
+          1597173373,
+          1597173375
+        ]
+      ],
+      "checked_fine_readings": 64,
+      "nominal_half_and_removed": {
+        "1": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "0",
+          "guard_minus_mean_blank": "-1/2"
+        },
+        "1/2": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "4",
+          "guard_minus_mean_blank": "7/2"
+        },
+        "0": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "8",
+          "guard_minus_mean_blank": "15/2"
+        }
+      },
+      "off_pair_load_on_these_two_contacts": {
+        "blank_in_either_orientation": 8,
+        "guard": 0
+      }
+    },
+    "level202-r7904": {
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "guard": 1597173357,
+      "withdrawn_spectator_load_contacts": [
+        [
+          1597173361,
+          1597173372
+        ],
+        [
+          1597173373,
+          1597173375
+        ]
+      ],
+      "checked_fine_readings": 64,
+      "nominal_half_and_removed": {
+        "1": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "0",
+          "guard_minus_mean_blank": "-1/2"
+        },
+        "1/2": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "4",
+          "guard_minus_mean_blank": "7/2"
+        },
+        "0": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "8",
+          "guard_minus_mean_blank": "15/2"
+        }
+      },
+      "off_pair_load_on_these_two_contacts": {
+        "blank_in_either_orientation": 8,
+        "guard": 0
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # OW-26 draft · Derive the inward pull and its strength from observer records
 
+Two observer clocks and an independent spectrum resolve the stationary pair. Removing one neighbouring material contact at either end shifts the oscillation frequency to $\sqrt{65}$ by detuning the endpoints. Symmetric removal preserves the one-unit gap and changes the guard-minus-reference work from −½ to +7½. All four settings return the signal at two sender landmarks. The energy response to proper strain remains undetermined. [Simultaneous setting comparison and finite implications](../../row_26/mass_gravity/stress/strain/README.md)
+
 **Stationary source preparation.** Exchange parity on a held pair resolves stationary material differences of 0 and −1, with mean −½. A fully compensating work store can bring the enclosed energy change to zero. Applying this result to the original three tour arms requires a common, independently weighed enclosure and an ordinary gravitational normalization. [Branch readings and support test](../mass_gravity/stress/PARK.md) · [Clock, source and release results](../mass_gravity/README.md)
 
 Two observed zero means and one ordinary calibration determine all three relative gravitational weights on these preparations. Two static controls give the same squared clock ratios and fall-speed forecasts but different balanced weights. The two bearings of an oblique ray discriminate between them. [Two nulls and an angular comparison](../../row_26/mass_gravity/TWO_NULLS.md)

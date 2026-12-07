@@ -1,0 +1,406 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "receipt_sha256": {
+    "spectroscopy": "47bd8f276ede67508a0bd5d1353c3f79fc9855e743c9a1cfd15ab4dfe66227d7",
+    "ranging": "49eb71c40a53fb5c455cc17f77cbb7250e9ea266111c6662749d20c44bceb484",
+    "source-work": "a7102348ea290554650377bc0b515dd3a6573b9e474ab6e67ff1951dff9758ee",
+    "ruler": "87ce44dfca03033682105c72f3503af16d31f9549fc3fd110a04926406a6ef23"
+  },
+  "panels": {
+    "level2": {
+      "owners": [
+        82,
+        94
+      ],
+      "settings": {
+        "intact": {
+          "spectator_load_contacts_withdrawn": [],
+          "frequency_interval": [
+            0.9767619,
+            1.0246241
+          ],
+          "exchange_interval": [
+            0.9505206,
+            1.0530457
+          ],
+          "detuning_interval": [
+            -0.0113231,
+            0.0122223
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "left": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              82,
+              83
+            ]
+          ],
+          "frequency_interval": [
+            7.9670688,
+            8.1573962
+          ],
+          "exchange_interval": [
+            0.9411597,
+            1.0621903
+          ],
+          "detuning_interval": [
+            -8.1957754,
+            -7.8077842
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "right": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              89,
+              94
+            ]
+          ],
+          "frequency_interval": [
+            7.9581321,
+            8.1476554
+          ],
+          "exchange_interval": [
+            0.9356899,
+            1.0547474
+          ],
+          "detuning_interval": [
+            7.8012255,
+            8.1850219
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "symmetric": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              82,
+              83
+            ],
+            [
+              89,
+              94
+            ]
+          ],
+          "frequency_interval": [
+            0.9775008,
+            1.0251506
+          ],
+          "exchange_interval": [
+            0.9515241,
+            1.0532668
+          ],
+          "detuning_interval": [
+            -0.010124,
+            0.0131693
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        }
+      },
+      "symmetric_minus_intact_gap_interval": [
+        "-0.0471233",
+        "0.0483887"
+      ],
+      "immediate_round_trip_ratio": [
+        1,
+        1
+      ],
+      "extra_wait_raw_ratio": "3/2",
+      "complete_material_work": {
+        "1": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "0",
+          "guard_minus_mean_blank": "-1/2"
+        },
+        "1/2": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "4",
+          "guard_minus_mean_blank": "7/2"
+        },
+        "0": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "8",
+          "guard_minus_mean_blank": "15/2"
+        }
+      },
+      "resolved_proper_length_secant": null
+    },
+    "level202-r3000": {
+      "owners": [
+        1597173372,
+        1597173375
+      ],
+      "settings": {
+        "intact": {
+          "spectator_load_contacts_withdrawn": [],
+          "frequency_interval": [
+            0.976391,
+            1.0232414
+          ],
+          "exchange_interval": [
+            0.9512659,
+            1.0503904
+          ],
+          "detuning_interval": [
+            -0.0107373,
+            0.0117538
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "left": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              1597173361,
+              1597173372
+            ]
+          ],
+          "frequency_interval": [
+            7.9726292,
+            8.1616175
+          ],
+          "exchange_interval": [
+            0.9470934,
+            1.0615231
+          ],
+          "detuning_interval": [
+            -8.192856,
+            -7.8195184
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "right": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              1597173373,
+              1597173375
+            ]
+          ],
+          "frequency_interval": [
+            7.9687753,
+            8.1593313
+          ],
+          "exchange_interval": [
+            0.93789,
+            1.0595228
+          ],
+          "detuning_interval": [
+            7.809178,
+            8.198835
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "symmetric": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              1597173361,
+              1597173372
+            ],
+            [
+              1597173373,
+              1597173375
+            ]
+          ],
+          "frequency_interval": [
+            0.9741804,
+            1.0231755
+          ],
+          "exchange_interval": [
+            0.9465689,
+            1.0531704
+          ],
+          "detuning_interval": [
+            -0.0135655,
+            0.0112838
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        }
+      },
+      "symmetric_minus_intact_gap_interval": [
+        "-0.0490610",
+        "0.0467845"
+      ],
+      "immediate_round_trip_ratio": [
+        1,
+        1
+      ],
+      "extra_wait_raw_ratio": "3/2",
+      "complete_material_work": {
+        "1": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "0",
+          "guard_minus_mean_blank": "-1/2"
+        },
+        "1/2": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "4",
+          "guard_minus_mean_blank": "7/2"
+        },
+        "0": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "8",
+          "guard_minus_mean_blank": "15/2"
+        }
+      },
+      "resolved_proper_length_secant": null
+    },
+    "level202-r7904": {
+      "owners": [
+        1597173372,
+        1597173375
+      ],
+      "settings": {
+        "intact": {
+          "spectator_load_contacts_withdrawn": [],
+          "frequency_interval": [
+            0.9767487,
+            1.0238869
+          ],
+          "exchange_interval": [
+            0.951352,
+            1.0513456
+          ],
+          "detuning_interval": [
+            -0.0112517,
+            0.011496
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "left": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              1597173361,
+              1597173372
+            ]
+          ],
+          "frequency_interval": [
+            7.9633058,
+            8.1527956
+          ],
+          "exchange_interval": [
+            0.9407109,
+            1.0587319
+          ],
+          "detuning_interval": [
+            -8.1883913,
+            -7.8070577
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "right": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              1597173373,
+              1597173375
+            ]
+          ],
+          "frequency_interval": [
+            7.9749273,
+            8.1665382
+          ],
+          "exchange_interval": [
+            0.9448058,
+            1.0701527
+          ],
+          "detuning_interval": [
+            7.8110563,
+            8.2084239
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        },
+        "symmetric": {
+          "spectator_load_contacts_withdrawn": [
+            [
+              1597173361,
+              1597173372
+            ],
+            [
+              1597173373,
+              1597173375
+            ]
+          ],
+          "frequency_interval": [
+            0.9759547,
+            1.0225583
+          ],
+          "exchange_interval": [
+            0.9510841,
+            1.0494184
+          ],
+          "detuning_interval": [
+            -0.0109935,
+            0.0112582
+          ],
+          "two_sender_round_trips": [
+            2,
+            2
+          ]
+        }
+      },
+      "symmetric_minus_intact_gap_interval": [
+        "-0.0479322",
+        "0.0458096"
+      ],
+      "immediate_round_trip_ratio": [
+        1,
+        1
+      ],
+      "extra_wait_raw_ratio": "3/2",
+      "complete_material_work": {
+        "1": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "0",
+          "guard_minus_mean_blank": "-1/2"
+        },
+        "1/2": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "4",
+          "guard_minus_mean_blank": "7/2"
+        },
+        "0": {
+          "odd_minus_even": "1",
+          "guard_minus_even": "8",
+          "guard_minus_mean_blank": "15/2"
+        }
+      },
+      "resolved_proper_length_secant": null
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# The dimer owners compare their electric echo range
+
+On the individually named dimer endpoints, the **operational electric radar distance has ratio 1** across all four tested material settings. Each sender records the return after two increments of its calibrated local phase hand. Deliberately delaying the reply by one receiver increment shifts the return to three sender increments. The corresponding uncorrected radar ratio is **3/2** at the same two endpoints. These observations distinguish a measured echo range from a change in the proper length that enters mechanical work. [Source preparation](../PARK.md) · [Exact per-owner records](ranging.json)
+
+| Native runs | Sending and reflecting observers | Private edge taps at the two observers | Material contacts varied |
+| --- | --- | --- | --- |
+| Level 2 | 82 and 94 | 82–83 and 94–95 | 82–83 and 94–89 |
+| Level 202, both mounted cuts | 1597173372 and 1597173375 | 1597173372–1597173361 and 1597173375–1597173374 | 1597173372–1597173361 and 1597173375–1597173373 |
+
+## How the two stations tell time
+
+Each station reads its own oriented electric flux on an incident edge that the other owner does not touch. The two hands are prepared in the distinct circulation modes of a pair of enrolled hexagons sharing an edge. Their exact eigenvalues are 5 and 7. An owner compares its previous and current normalized flux. In the finite observation window these pairs identify distinct landmarks. Both hands begin at (1, 1). At the first landmark they record (1, 4/9) and (1, 2/9). At the second they record (4/9, −29/81) and (2/9, −59/81). Two independently prepared modes thus calibrate the named receivers without treating a scheduler index as their elapsed time. Within eight advances the minimum separation between distinct normalized flux pairs is greater than 0.083 for the first hand and 0.060 for the second in the maximum norm. Independent component errors below 0.030 therefore preserve all landmark identities. The calibration compares the hands under the same native field evolution. A shared proper time for matter and light is a further physical premise. [Hand preparation and inverse phase lookup](ranging.py)
+
+For the signal, each sender uses a unit of electric circulation on an enrolled loop that avoids the other owner. The loop has zero divergence. Its initial reading at the opposite private tap is zero. A completed charged-pilot winding realizes the same field change using native swaps and restores every material label. The receiver records its first change and commissions the opposite winding as the return. Blank runs with the same input field remove the direct outgoing signal at the original sender. Replays on each starting-source field give the same differences. The stationary dimer has neutral stocks in both orders, so their live swap also preserves the pointer. [Signal loops, pilot circuits and source-field checks](ranging.json)
+
+The radar quantity is half the difference between the local sending and return landmarks, in that sender’s landmark units. Both owners read one unit under baseline, left-only, right-only and symmetric material-contact removal. These four settings retain electric enrollment. With the delayed reply they read 1½ units before correcting for the measured turnaround and one unit afterward. The reversal is separately computed. An instantaneous template insertion represents completion of an extended, precommissioned winding. Its preparation time and charge reserve are external to the flight comparison. The apparatus establishes neither a point emission on an undisturbed source nor the speed of light in proper length units.
+
+## Which controls can change the reading?
+
+- Restrict the signal to the shared hexagon. On Level 202 the first forward amplitude changes from 1/9 to 4/9 while both first-arrival landmarks stay fixed. On Level 2 the first amplitude stays at 2/9 and the second changes from 44/81 to 14/27. With a visibility threshold of 3/20 the original signal first registers at landmark 1 on Level 2 and at 2 on Level 202. An amplitude threshold and the first nonzero field change are different detectors.
+- Withdraw the shared hexagon from the signal while keeping the separate clock copies. Neither direction gives a return in the eight-landmark window. On this signal aperture the private receiving tap lies outside the remaining active face.
+- Withdraw a spectator contact from **electric enrollment** as well as the material generator. The affected endpoint then has only one available non-dimer edge. Conservation forbids a divergence-free circulation there that both marks the endpoint and avoids the other owner. Right-only withdrawal leaves both clock modes and the outward pulse available on each tested level. The second owner still records its first arrival at (1, 2/9). The Level 2 amplitude stays at 2/9. The Level 202 amplitude rises from 1/9 to 4/9 after the extra receiver face is lost. The second owner can no longer prepare the private return winding. Left-only and symmetric withdrawal also remove the common clock face. These configurations provide no reciprocal private-winding range. The measured distance cannot be assigned zero.
+
+Equal radar distances alone do not identify a homogeneous change of proper length. For an explicit example, on the unit interval use the static metric $ds^2=\Omega(x)^2(-dt^2+dx^2)$ with $\Omega(x)=1+6\epsilon x(1-x)$ and $|\epsilon|<1/2$. The endpoint clocks and light-return readings agree for all these geometries, while the spatial proper length is $1+\epsilon$. Even verified proper clocks at the endpoints would admit this ambiguity without additional interior readings. No nonzero common proper strain was established for differentiating the dimer's material energy. [Independent strain-ruler comparison](ruler.md)
+
+Replay from the research checkout with the pinned release mounted.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -m model.candidate_laws.reciprocal_seam.openwave.row_26.mass_gravity.stress.strain.ranging
+~~~

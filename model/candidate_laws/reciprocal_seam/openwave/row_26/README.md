@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+Two observer clocks and an independent spectrum resolve the stationary pair. Removing one neighbouring material contact at either end shifts the oscillation frequency to $\sqrt{65}$ by detuning the endpoints. Symmetric removal preserves the one-unit gap and changes the guard-minus-reference work from −½ to +7½. All four settings return the signal at two sender landmarks. The energy response to proper strain remains undetermined. [Read the gap, work and two-ended range](mass_gravity/stress/strain/README.md)
+
 **Stationary source preparation.** Exchange parity on a held pair resolves stationary material differences of 0 and −1, with mean −½. A fully compensating work store can bring the enclosed energy change to zero. Applying this result to the original three tour arms requires a common, independently weighed enclosure and an ordinary gravitational normalization. [Branch readings and support test](mass_gravity/stress/PARK.md) · [Clock, source and release results](mass_gravity/README.md)
 
 [Three ways to measure the mass–gravity link](mass_gravity/README.md). The three reservoir arms share a final guard. Their own before/after material work differences are +16½, +8 and −½. A balanced source tests the relative gravitational weights of load and exchange energy. A separate recoil and clock control predicts the speed of a falling tag.

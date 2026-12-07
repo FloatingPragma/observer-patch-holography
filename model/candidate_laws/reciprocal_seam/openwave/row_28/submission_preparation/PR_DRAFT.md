@@ -12,6 +12,12 @@ On the registered Level 202 preparation, one interior native owner is already en
 
 Both Level 202 cuts retain the same early causal interval for observer 0. Smooth effective controls share that past with different future optical ranges. A separately proved positive late expansion bound, or an independently identified expanding vacuum branch, resolves the continuation ambiguity without commissioning a larger finite slice. The area or recoverable capacity must refer to that same physical horizon. [Exact paired-prefix and continuation proof](../OBSERVER_FUTURE.md)
 
+## Can growth of shared records explain expansion?
+
+Seven launches connect the same central receiver and booked beacon to an independent journal comparison. At each launch, compare the receiver’s origin reports with those in the specific earlier beacon record it consulted. The shared count grows from 82 to 4,295 on Level 13 and from 89 to 5,119 on the Level 202 radius-3,000 cut. If each shared origin contributed the same spatial volume at every epoch in a shape-preserving cell, the same tracked separation would have to grow by factors of 3.7415 and 3.8601. The independent echo readouts instead bound those factors to about 1.011705 and 1.011943, respectively, and allow zero growth, if the beacon is freely comoving, the contrast is prompt light and the supplied clock measures proper time. This discrepancy rejects that **combined reading** on the tested apparatus. Free motion and proper light flight remain open on this native preparation. A growing nested causal history and the spatial volume of the same material cohort at successive proper times are different observer comparisons. [Exact common origins at all seven launches](../comoving_echo/volume_bridge/overlap.json) · [Native joint record and clock test](../comoving_echo/volume_bridge/README.md) · [Finite spatial-volume and acceleration implications](../comoving_echo/volume_bridge/VolumeBridge.lean)
+
+A separate exact light-and-clock control holds the agreed messages fixed. A and B acknowledge one, two and three independent bits. A freely comoving reflector in the expanding vacuum control gives exponentiated echo durations of 8/7, 6/5 and 9/7 on A's clock. A supported reflector in the same geometry has the same first return and unchanged subsequent durations. A freely receding flat-spacetime control matching the first two returns predicts 63/50 at the third. Repeating one shared bit instead changes the information count while preserving all of the ranges in each preparation. A proposed native coupling must select a physically normalized spatial information density and predict a held free-target comparison. The absolute horizon-area result has its own premises below. [Agreed-bit and free-observer controls](../comoving_echo/consensus_range.md) · [Exact local readings](../comoving_echo/consensus-range.json)
+
 ## What would clear the scientific hold
 
 The theorem already gives Λ if the fixed Level 202 screen with the calibrated proper area per cell is established as one observer's physical four-dimensional de Sitter horizon. No second experiment deriving Λ is required once that premise is proved on the same records. Checking the horizon attachment is different from re-deriving why the level is 202. In addition to a proper-waist test, the existing proof permits a tangency test of an independently identified ingoing null front at the calibrated screen radius on the expanding vacuum branch. These are alternatives. [Interior-shell ambiguity and ingoing tangency](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L118)
@@ -26,5 +32,9 @@ Bounded component replays from the repository root. These check the deposited nu
 base=model/candidate_laws/reciprocal_seam/openwave/row_28
 python -B "$base/read_beacon_evidence.py"
 python -S -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.clock_curvature_test --compact "$base/level202-v16-enrolled-ball.json" --verify
+python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.comoving_echo.consensus_range
+# With the pinned archive mounted, compare joint records at the same launch events.
+python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.comoving_echo.volume_bridge.measure
+python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.comoving_echo.volume_bridge.overlap
 python -B model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/check_evidence.py 28
 ```

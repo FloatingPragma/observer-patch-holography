@@ -1,5 +1,7 @@
 # A stationary source with a signed material energy reading
 
+The complete stationary energy comparison includes a measurable guard-to-even offset as well as the odd–even gap. Under symmetric contact removal only the offset changes. A common two-ended radar instrument sees the same length to its resolution. [Joint energy and strain test](strain/README.md)
+
 The reservoir and guard observers can compare two **stationary material preparations** that differ by half an exchange unit on average. They can keep every detector outcome. On the measured branches the individual differences are **0** and **−1**. This discharges the stationary *material* preparation on a commissioned, locally held aperture. The full assembly also includes the apparatus that holds the contacts, the work store and the physical stresses at its boundary. [Exact replay](park.py) · [Observer addresses, holdings, energies and release hashes](park.json) · [Finite dimer proof](../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ParkedDimer.lean)
 
 ## Which records stay stationary?

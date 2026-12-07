@@ -1,5 +1,7 @@
 # OW-19 draft · Test extra gravity without assuming a dark particle
 
+For the ordinary calibration, opening two contacts changes the stationary guard-to-even energy by eight exchange units at the same measured range. The original source’s gravitational weight also depends on the offset response and supports. [Complete material energy and ranging](../../row_26/mass_gravity/stress/strain/README.md)
+
 The two energy-balanced mixtures now give an independent test of gravitational weighting across the three calibrated preparations. A reciprocal optical bearing separates source assignments that predict the same radial clock ratios and drop speeds. Predicting a positive, normalized halo contribution from overlap remains a separate test. [Two nulls and an angular comparison](../../row_26/mass_gravity/TWO_NULLS.md)
 
 ## 7 December 2026 · What would weigh an overlap contribution?

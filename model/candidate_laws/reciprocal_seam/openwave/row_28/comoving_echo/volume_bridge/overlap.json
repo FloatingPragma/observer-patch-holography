@@ -1,0 +1,132 @@
+{
+  "source_sha256": "2e0529f2bce5e86359ee62e38601ce2d341b29d95fe081919587fa12e53d0cf1",
+  "release": "20261203-electric-seams-v1",
+  "panels": {
+    "level13": {
+      "receiver": 0,
+      "beacon": 268435456,
+      "address_base": "0",
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "original_central_catalogue_sha256": "ae4ad8c92e69ebaebdc4ed0b7125eb5ddf66c9d6007d137926c16146cd4002b9",
+      "reconstructed_beacon_catalogue_sha256": "67b8aa4fa342dc0b4fa53efb4ed772cee760aff141e414174a2aada48af85335",
+      "bounded_depth": 64,
+      "rows": [
+        {
+          "launch": 9,
+          "beacon_cited": 8,
+          "shared_with_past_beacon": 82,
+          "shared_with_equal_local_version_beacon": 92,
+          "shared_with_beacon_at_acceptance": 97
+        },
+        {
+          "launch": 18,
+          "beacon_cited": 17,
+          "shared_with_past_beacon": 351,
+          "shared_with_equal_local_version_beacon": 372,
+          "shared_with_beacon_at_acceptance": 381
+        },
+        {
+          "launch": 27,
+          "beacon_cited": 26,
+          "shared_with_past_beacon": 803,
+          "shared_with_equal_local_version_beacon": 830,
+          "shared_with_beacon_at_acceptance": 847
+        },
+        {
+          "launch": 35,
+          "beacon_cited": 34,
+          "shared_with_past_beacon": 1385,
+          "shared_with_equal_local_version_beacon": 1425,
+          "shared_with_beacon_at_acceptance": 1446
+        },
+        {
+          "launch": 44,
+          "beacon_cited": 43,
+          "shared_with_past_beacon": 2213,
+          "shared_with_equal_local_version_beacon": 2263,
+          "shared_with_beacon_at_acceptance": 2289
+        },
+        {
+          "launch": 53,
+          "beacon_cited": 52,
+          "shared_with_past_beacon": 3197,
+          "shared_with_equal_local_version_beacon": 3258,
+          "shared_with_beacon_at_acceptance": 3287
+        },
+        {
+          "launch": 61,
+          "beacon_cited": 60,
+          "shared_with_past_beacon": 4295,
+          "shared_with_equal_local_version_beacon": 4363,
+          "shared_with_beacon_at_acceptance": 4393
+        }
+      ],
+      "exact_past_overlap_ratio": "4295/82",
+      "constant_shape_density_scale_ratio": 3.7415346533588747,
+      "minimum_density_ratio_at_clock_bound": 50.58108779201373
+    },
+    "level202-r3000": {
+      "receiver": 1597151118,
+      "beacon": 1597151106,
+      "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "original_central_catalogue_sha256": "cd41b8b60628a8d7d4da8e29de5670e826f07c6a87e7d780f33a4ae7e8da6e10",
+      "reconstructed_beacon_catalogue_sha256": "cb7e1f591495e4243b6b922dd9f0b85827a1e6b7a5e0ef16a774a5381e1bccee",
+      "bounded_depth": 64,
+      "rows": [
+        {
+          "launch": 9,
+          "beacon_cited": 8,
+          "shared_with_past_beacon": 89,
+          "shared_with_equal_local_version_beacon": 99,
+          "shared_with_beacon_at_acceptance": 110
+        },
+        {
+          "launch": 18,
+          "beacon_cited": 17,
+          "shared_with_past_beacon": 399,
+          "shared_with_equal_local_version_beacon": 418,
+          "shared_with_beacon_at_acceptance": 436
+        },
+        {
+          "launch": 27,
+          "beacon_cited": 26,
+          "shared_with_past_beacon": 938,
+          "shared_with_equal_local_version_beacon": 967,
+          "shared_with_beacon_at_acceptance": 998
+        },
+        {
+          "launch": 35,
+          "beacon_cited": 34,
+          "shared_with_past_beacon": 1613,
+          "shared_with_equal_local_version_beacon": 1648,
+          "shared_with_beacon_at_acceptance": 1682
+        },
+        {
+          "launch": 44,
+          "beacon_cited": 43,
+          "shared_with_past_beacon": 2588,
+          "shared_with_equal_local_version_beacon": 2633,
+          "shared_with_beacon_at_acceptance": 2682
+        },
+        {
+          "launch": 53,
+          "beacon_cited": 52,
+          "shared_with_past_beacon": 3843,
+          "shared_with_equal_local_version_beacon": 3894,
+          "shared_with_beacon_at_acceptance": 3949
+        },
+        {
+          "launch": 61,
+          "beacon_cited": 60,
+          "shared_with_past_beacon": 5119,
+          "shared_with_equal_local_version_beacon": 5179,
+          "shared_with_beacon_at_acceptance": 5241
+        }
+      ],
+      "exact_past_overlap_ratio": "5119/89",
+      "constant_shape_density_scale_ratio": 3.8600983878870765,
+      "minimum_density_ratio_at_clock_bound": 55.50443309842567
+    }
+  }
+}

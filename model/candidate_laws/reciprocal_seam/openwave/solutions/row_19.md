@@ -1,5 +1,7 @@
 # Row 19 · Dark matter
 
+For the ordinary calibration, opening two contacts changes the stationary guard-to-even energy by eight exchange units at the same measured range. The original source’s gravitational weight also depends on the offset response and supports. [Complete material energy and ranging](../row_26/mass_gravity/stress/strain/README.md)
+
 The two energy-balanced mixtures now give an independent test of gravitational weighting across the three calibrated preparations. A reciprocal optical bearing separates source assignments that predict the same radial clock ratios and drop speeds. Predicting a positive, normalized halo contribution from overlap remains a separate test. [Observed quantities and theorem](../row_26/mass_gravity/TWO_NULLS.md)
 
 [Compensated source control](../row_26/mass_gravity/stress/README.md). On the three reservoir arms, two preparations give zero mean material work with equal and opposite load and exchange contributions. They distinguish equal active weighting from an additional sector response if the enclosing region and gravity reader are calibrated.

@@ -1,0 +1,1572 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ranging_receipt_sha256": "49eb71c40a53fb5c455cc17f77cbb7250e9ea266111c6662749d20c44bceb484",
+  "panels": {
+    "level2": {
+      "owners": [
+        82,
+        94
+      ],
+      "first_signed_tap_gains": [
+        "2/9",
+        "-2/9"
+      ],
+      "compared_histories_including_empty": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "sample_word_and_echo_counts": [
+        {
+          "count": 1,
+          "shared": "+",
+          "range": "1"
+        },
+        {
+          "count": 2,
+          "shared": "+-",
+          "range": "1"
+        },
+        {
+          "count": 4,
+          "shared": "+--+",
+          "range": "1"
+        }
+      ],
+      "local_phase_pairs": [
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "4/9"
+          ],
+          [
+            "4/9",
+            "-29/81"
+          ],
+          [
+            "-29/81",
+            "-701/729"
+          ],
+          [
+            "-701/729",
+            "-6764/6561"
+          ],
+          [
+            "-6764/6561",
+            "-31151/59049"
+          ],
+          [
+            "-31151/59049",
+            "142921/531441"
+          ],
+          [
+            "142921/531441",
+            "4381204/4782969"
+          ],
+          [
+            "4381204/4782969",
+            "45379051/43046721"
+          ]
+        ],
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "2/9"
+          ],
+          [
+            "2/9",
+            "-59/81"
+          ],
+          [
+            "-59/81",
+            "-811/729"
+          ],
+          [
+            "-811/729",
+            "-4142/6561"
+          ],
+          [
+            "-4142/6561",
+            "20129/59049"
+          ],
+          [
+            "20129/59049",
+            "556921/531441"
+          ],
+          [
+            "556921/531441",
+            "4495682/4782969"
+          ],
+          [
+            "4495682/4782969",
+            "4341901/43046721"
+          ]
+        ]
+      ],
+      "edges_by_round": [
+        [
+          {
+            "prefix": "",
+            "shared": "-",
+            "sender": 82,
+            "input": -1,
+            "receiver_reading": "-2/9",
+            "same_history_no_send": "0",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-55/81",
+            "same_history_no_reply": "-37/81",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              0,
+              1,
+              1,
+              2
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "",
+            "shared": "+",
+            "sender": 82,
+            "input": 1,
+            "receiver_reading": "2/9",
+            "same_history_no_send": "0",
+            "receiver_decoded": 1,
+            "sender_return_reading": "55/81",
+            "same_history_no_reply": "37/81",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              0,
+              1,
+              1,
+              2
+            ],
+            "corrected_range": "1"
+          }
+        ],
+        [
+          {
+            "prefix": "-",
+            "shared": "--",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "-382/729",
+            "same_history_no_send": "-544/729",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-2504/6561",
+            "same_history_no_reply": "-3962/6561",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-",
+            "shared": "-+",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "-706/729",
+            "same_history_no_send": "-544/729",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-11576/6561",
+            "same_history_no_reply": "-10118/6561",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+",
+            "shared": "+-",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "706/729",
+            "same_history_no_send": "544/729",
+            "receiver_decoded": -1,
+            "sender_return_reading": "11576/6561",
+            "same_history_no_reply": "10118/6561",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+",
+            "shared": "++",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "382/729",
+            "same_history_no_send": "544/729",
+            "receiver_decoded": 1,
+            "sender_return_reading": "2504/6561",
+            "same_history_no_reply": "3962/6561",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          }
+        ],
+        [
+          {
+            "prefix": "--",
+            "shared": "---",
+            "sender": 82,
+            "input": -1,
+            "receiver_reading": "-17927/59049",
+            "same_history_no_send": "-4805/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-505273/531441",
+            "same_history_no_reply": "-387175/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "--",
+            "shared": "--+",
+            "sender": 82,
+            "input": 1,
+            "receiver_reading": "8317/59049",
+            "same_history_no_send": "-4805/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "216437/531441",
+            "same_history_no_reply": "98339/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+",
+            "shared": "-+-",
+            "sender": 82,
+            "input": -1,
+            "receiver_reading": "-112859/59049",
+            "same_history_no_send": "-99737/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-1505623/531441",
+            "same_history_no_reply": "-1387525/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+",
+            "shared": "-++",
+            "sender": 82,
+            "input": 1,
+            "receiver_reading": "-86615/59049",
+            "same_history_no_send": "-99737/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-783913/531441",
+            "same_history_no_reply": "-902011/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-",
+            "shared": "+--",
+            "sender": 82,
+            "input": -1,
+            "receiver_reading": "86615/59049",
+            "same_history_no_send": "99737/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "783913/531441",
+            "same_history_no_reply": "902011/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-",
+            "shared": "+-+",
+            "sender": 82,
+            "input": 1,
+            "receiver_reading": "112859/59049",
+            "same_history_no_send": "99737/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "1505623/531441",
+            "same_history_no_reply": "1387525/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++",
+            "shared": "++-",
+            "sender": 82,
+            "input": -1,
+            "receiver_reading": "-8317/59049",
+            "same_history_no_send": "4805/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-216437/531441",
+            "same_history_no_reply": "-98339/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++",
+            "shared": "+++",
+            "sender": 82,
+            "input": 1,
+            "receiver_reading": "17927/59049",
+            "same_history_no_send": "4805/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "505273/531441",
+            "same_history_no_reply": "387175/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          }
+        ],
+        [
+          {
+            "prefix": "---",
+            "shared": "----",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "-4846750/4782969",
+            "same_history_no_send": "-5909632/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "2782342/43046721",
+            "same_history_no_reply": "-6783596/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "---",
+            "shared": "---+",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "-6972514/4782969",
+            "same_history_no_send": "-5909632/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-56739050/43046721",
+            "same_history_no_reply": "-47173112/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "--+",
+            "shared": "--+-",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "2291618/4782969",
+            "same_history_no_send": "1228736/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "95161222/43046721",
+            "same_history_no_reply": "85595284/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "--+",
+            "shared": "--++",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "165854/4782969",
+            "same_history_no_send": "1228736/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "35639830/43046721",
+            "same_history_no_reply": "45205768/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+-",
+            "shared": "-+--",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "-11475628/4782969",
+            "same_history_no_send": "-12538510/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-117328508/43046721",
+            "same_history_no_reply": "-126894446/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+-",
+            "shared": "-+-+",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "-13601392/4782969",
+            "same_history_no_send": "-12538510/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-176849900/43046721",
+            "same_history_no_reply": "-167283962/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-++",
+            "shared": "-++-",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "-4337260/4782969",
+            "same_history_no_send": "-5400142/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-24949628/43046721",
+            "same_history_no_reply": "-34515566/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-++",
+            "shared": "-+++",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "-6463024/4782969",
+            "same_history_no_send": "-5400142/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-84471020/43046721",
+            "same_history_no_reply": "-74905082/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+--",
+            "shared": "+---",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "6463024/4782969",
+            "same_history_no_send": "5400142/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "84471020/43046721",
+            "same_history_no_reply": "74905082/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+--",
+            "shared": "+--+",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "4337260/4782969",
+            "same_history_no_send": "5400142/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "24949628/43046721",
+            "same_history_no_reply": "34515566/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-+",
+            "shared": "+-+-",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "13601392/4782969",
+            "same_history_no_send": "12538510/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "176849900/43046721",
+            "same_history_no_reply": "167283962/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-+",
+            "shared": "+-++",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "11475628/4782969",
+            "same_history_no_send": "12538510/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "117328508/43046721",
+            "same_history_no_reply": "126894446/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++-",
+            "shared": "++--",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "-165854/4782969",
+            "same_history_no_send": "-1228736/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-35639830/43046721",
+            "same_history_no_reply": "-45205768/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++-",
+            "shared": "++-+",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "-2291618/4782969",
+            "same_history_no_send": "-1228736/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-95161222/43046721",
+            "same_history_no_reply": "-85595284/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+++",
+            "shared": "+++-",
+            "sender": 94,
+            "input": -1,
+            "receiver_reading": "6972514/4782969",
+            "same_history_no_send": "5909632/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "56739050/43046721",
+            "same_history_no_reply": "47173112/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+++",
+            "shared": "++++",
+            "sender": 94,
+            "input": 1,
+            "receiver_reading": "4846750/4782969",
+            "same_history_no_send": "5909632/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-2782342/43046721",
+            "same_history_no_reply": "6783596/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          }
+        ]
+      ],
+      "controls": {
+        "drop": {
+          "sender": 94,
+          "input": -1,
+          "receiver_reading": "706/729",
+          "same_history_no_send": "544/729",
+          "receiver_decoded": -1,
+          "sender_return_reading": "10118/6561",
+          "same_history_no_reply": "10118/6561",
+          "ack_decoded": 0,
+          "accepted": false,
+          "local_landmarks": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "corrected_range": null
+        },
+        "flip": {
+          "sender": 94,
+          "input": -1,
+          "receiver_reading": "706/729",
+          "same_history_no_send": "544/729",
+          "receiver_decoded": -1,
+          "sender_return_reading": "8660/6561",
+          "same_history_no_reply": "10118/6561",
+          "ack_decoded": 1,
+          "accepted": false,
+          "local_landmarks": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "corrected_range": "1"
+        },
+        "wait": {
+          "sender": 94,
+          "input": -1,
+          "receiver_reading": "706/729",
+          "same_history_no_send": "544/729",
+          "receiver_decoded": -1,
+          "sender_return_reading": "80783/59049",
+          "same_history_no_reply": "67661/59049",
+          "ack_decoded": -1,
+          "accepted": true,
+          "local_landmarks": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "corrected_range": "1"
+        }
+      },
+      "decisions_disagreeing_with_unsubtracted_tap_out_of_60": 22
+    },
+    "3000": {
+      "owners": [
+        1597173372,
+        1597173375
+      ],
+      "first_signed_tap_gains": [
+        "1/9",
+        "-1/9"
+      ],
+      "compared_histories_including_empty": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "sample_word_and_echo_counts": [
+        {
+          "count": 1,
+          "shared": "+",
+          "range": "1"
+        },
+        {
+          "count": 2,
+          "shared": "+-",
+          "range": "1"
+        },
+        {
+          "count": 4,
+          "shared": "+--+",
+          "range": "1"
+        }
+      ],
+      "local_phase_pairs": [
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "4/9"
+          ],
+          [
+            "4/9",
+            "-29/81"
+          ],
+          [
+            "-29/81",
+            "-701/729"
+          ],
+          [
+            "-701/729",
+            "-6764/6561"
+          ],
+          [
+            "-6764/6561",
+            "-31151/59049"
+          ],
+          [
+            "-31151/59049",
+            "142921/531441"
+          ],
+          [
+            "142921/531441",
+            "4381204/4782969"
+          ],
+          [
+            "4381204/4782969",
+            "45379051/43046721"
+          ]
+        ],
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "2/9"
+          ],
+          [
+            "2/9",
+            "-59/81"
+          ],
+          [
+            "-59/81",
+            "-811/729"
+          ],
+          [
+            "-811/729",
+            "-4142/6561"
+          ],
+          [
+            "-4142/6561",
+            "20129/59049"
+          ],
+          [
+            "20129/59049",
+            "556921/531441"
+          ],
+          [
+            "556921/531441",
+            "4495682/4782969"
+          ],
+          [
+            "4495682/4782969",
+            "4341901/43046721"
+          ]
+        ]
+      ],
+      "edges_by_round": [
+        [
+          {
+            "prefix": "",
+            "shared": "-",
+            "sender": 1597173372,
+            "input": -1,
+            "receiver_reading": "-1/9",
+            "same_history_no_send": "0",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-2/27",
+            "same_history_no_reply": "1/27",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              0,
+              1,
+              1,
+              2
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "",
+            "shared": "+",
+            "sender": 1597173372,
+            "input": 1,
+            "receiver_reading": "1/9",
+            "same_history_no_send": "0",
+            "receiver_decoded": 1,
+            "sender_return_reading": "2/27",
+            "same_history_no_reply": "-1/27",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              0,
+              1,
+              1,
+              2
+            ],
+            "corrected_range": "1"
+          }
+        ],
+        [
+          {
+            "prefix": "-",
+            "shared": "--",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "229/729",
+            "same_history_no_send": "148/729",
+            "receiver_decoded": -1,
+            "sender_return_reading": "692/2187",
+            "same_history_no_reply": "449/2187",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-",
+            "shared": "-+",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "67/729",
+            "same_history_no_send": "148/729",
+            "receiver_decoded": 1,
+            "sender_return_reading": "3392/2187",
+            "same_history_no_reply": "3635/2187",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+",
+            "shared": "+-",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "-67/729",
+            "same_history_no_send": "-148/729",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-3392/2187",
+            "same_history_no_reply": "-3635/2187",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+",
+            "shared": "++",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "-229/729",
+            "same_history_no_send": "-148/729",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-692/2187",
+            "same_history_no_reply": "-449/2187",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              2,
+              3,
+              3,
+              4
+            ],
+            "corrected_range": "1"
+          }
+        ],
+        [
+          {
+            "prefix": "--",
+            "shared": "---",
+            "sender": 1597173372,
+            "input": -1,
+            "receiver_reading": "-25093/59049",
+            "same_history_no_send": "-18532/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-347158/531441",
+            "same_history_no_reply": "-288109/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "--",
+            "shared": "--+",
+            "sender": 1597173372,
+            "input": 1,
+            "receiver_reading": "-11971/59049",
+            "same_history_no_send": "-18532/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-268426/531441",
+            "same_history_no_reply": "-327475/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+",
+            "shared": "-+-",
+            "sender": 1597173372,
+            "input": -1,
+            "receiver_reading": "78749/59049",
+            "same_history_no_send": "85310/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "222920/531441",
+            "same_history_no_reply": "281969/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+",
+            "shared": "-++",
+            "sender": 1597173372,
+            "input": 1,
+            "receiver_reading": "91871/59049",
+            "same_history_no_send": "85310/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "301652/531441",
+            "same_history_no_reply": "242603/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-",
+            "shared": "+--",
+            "sender": 1597173372,
+            "input": -1,
+            "receiver_reading": "-91871/59049",
+            "same_history_no_send": "-85310/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-301652/531441",
+            "same_history_no_reply": "-242603/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-",
+            "shared": "+-+",
+            "sender": 1597173372,
+            "input": 1,
+            "receiver_reading": "-78749/59049",
+            "same_history_no_send": "-85310/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-222920/531441",
+            "same_history_no_reply": "-281969/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++",
+            "shared": "++-",
+            "sender": 1597173372,
+            "input": -1,
+            "receiver_reading": "11971/59049",
+            "same_history_no_send": "18532/59049",
+            "receiver_decoded": -1,
+            "sender_return_reading": "268426/531441",
+            "same_history_no_reply": "327475/531441",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++",
+            "shared": "+++",
+            "sender": 1597173372,
+            "input": 1,
+            "receiver_reading": "25093/59049",
+            "same_history_no_send": "18532/59049",
+            "receiver_decoded": 1,
+            "sender_return_reading": "347158/531441",
+            "same_history_no_reply": "288109/531441",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              4,
+              5,
+              5,
+              6
+            ],
+            "corrected_range": "1"
+          }
+        ],
+        [
+          {
+            "prefix": "---",
+            "shared": "----",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "-2867239/4782969",
+            "same_history_no_send": "-3398680/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "10598294/43046721",
+            "same_history_no_reply": "5815325/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "---",
+            "shared": "---+",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "-3930121/4782969",
+            "same_history_no_send": "-3398680/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "63742394/43046721",
+            "same_history_no_reply": "68525363/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "--+",
+            "shared": "--+-",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "-4809295/4782969",
+            "same_history_no_send": "-5340736/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-69787078/43046721",
+            "same_history_no_reply": "-74570047/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "--+",
+            "shared": "--++",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "-5872177/4782969",
+            "same_history_no_send": "-5340736/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-16642978/43046721",
+            "same_history_no_reply": "-11860009/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+-",
+            "shared": "-+--",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "4164857/4782969",
+            "same_history_no_send": "3633416/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-84941368/43046721",
+            "same_history_no_reply": "-89724337/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-+-",
+            "shared": "-+-+",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "3101975/4782969",
+            "same_history_no_send": "3633416/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-31797268/43046721",
+            "same_history_no_reply": "-27014299/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-++",
+            "shared": "-++-",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "2222801/4782969",
+            "same_history_no_send": "1691360/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-165326740/43046721",
+            "same_history_no_reply": "-170109709/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "-++",
+            "shared": "-+++",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "1159919/4782969",
+            "same_history_no_send": "1691360/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-112182640/43046721",
+            "same_history_no_reply": "-107399671/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+--",
+            "shared": "+---",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "-1159919/4782969",
+            "same_history_no_send": "-1691360/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "112182640/43046721",
+            "same_history_no_reply": "107399671/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+--",
+            "shared": "+--+",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "-2222801/4782969",
+            "same_history_no_send": "-1691360/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "165326740/43046721",
+            "same_history_no_reply": "170109709/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-+",
+            "shared": "+-+-",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "-3101975/4782969",
+            "same_history_no_send": "-3633416/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "31797268/43046721",
+            "same_history_no_reply": "27014299/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+-+",
+            "shared": "+-++",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "-4164857/4782969",
+            "same_history_no_send": "-3633416/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "84941368/43046721",
+            "same_history_no_reply": "89724337/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++-",
+            "shared": "++--",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "5872177/4782969",
+            "same_history_no_send": "5340736/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "16642978/43046721",
+            "same_history_no_reply": "11860009/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "++-",
+            "shared": "++-+",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "4809295/4782969",
+            "same_history_no_send": "5340736/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "69787078/43046721",
+            "same_history_no_reply": "74570047/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+++",
+            "shared": "+++-",
+            "sender": 1597173375,
+            "input": -1,
+            "receiver_reading": "3930121/4782969",
+            "same_history_no_send": "3398680/4782969",
+            "receiver_decoded": -1,
+            "sender_return_reading": "-63742394/43046721",
+            "same_history_no_reply": "-68525363/43046721",
+            "ack_decoded": -1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          },
+          {
+            "prefix": "+++",
+            "shared": "++++",
+            "sender": 1597173375,
+            "input": 1,
+            "receiver_reading": "2867239/4782969",
+            "same_history_no_send": "3398680/4782969",
+            "receiver_decoded": 1,
+            "sender_return_reading": "-10598294/43046721",
+            "same_history_no_reply": "-5815325/43046721",
+            "ack_decoded": 1,
+            "accepted": true,
+            "local_landmarks": [
+              6,
+              7,
+              7,
+              8
+            ],
+            "corrected_range": "1"
+          }
+        ]
+      ],
+      "controls": {
+        "drop": {
+          "sender": 1597173375,
+          "input": -1,
+          "receiver_reading": "-67/729",
+          "same_history_no_send": "-148/729",
+          "receiver_decoded": -1,
+          "sender_return_reading": "-3635/2187",
+          "same_history_no_reply": "-3635/2187",
+          "ack_decoded": 0,
+          "accepted": false,
+          "local_landmarks": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "corrected_range": null
+        },
+        "flip": {
+          "sender": 1597173375,
+          "input": -1,
+          "receiver_reading": "-67/729",
+          "same_history_no_send": "-148/729",
+          "receiver_decoded": -1,
+          "sender_return_reading": "-3878/2187",
+          "same_history_no_reply": "-3635/2187",
+          "ack_decoded": 1,
+          "accepted": false,
+          "local_landmarks": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "corrected_range": "1"
+        },
+        "wait": {
+          "sender": 1597173375,
+          "input": -1,
+          "receiver_reading": "-67/729",
+          "same_history_no_send": "-148/729",
+          "receiver_decoded": -1,
+          "sender_return_reading": "-92600/59049",
+          "same_history_no_reply": "-99161/59049",
+          "ack_decoded": -1,
+          "accepted": true,
+          "local_landmarks": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "corrected_range": "1"
+        }
+      },
+      "decisions_disagreeing_with_unsubtracted_tap_out_of_60": 28
+    },
+    "7904": {
+      "same_native_apparatus_as": "3000"
+    }
+  }
+}

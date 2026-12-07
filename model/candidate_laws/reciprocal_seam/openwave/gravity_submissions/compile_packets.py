@@ -43,13 +43,20 @@ def compile_row(row, commit, output):
         "From the extraction directory, verify the archive contents with\n"
         "  LC_ALL=C shasum -a 256 -c SHA256SUMS\n\n"
         "Run the following independent comparisons with a Python environment containing "
-        "the packages in model/requirements.txt. Both use the included finite evidence.\n"
+        "the packages in model/requirements.txt. These use the included finite evidence.\n"
         f"  python -B -m {MASS_GRAVITY}.two_nulls\n"
-        f"  python -B -m {MASS_GRAVITY}.release.native_passage\n\n"
+        f"  python -B -m {MASS_GRAVITY}.release.native_passage\n"
+        f"  python -B -m {MASS_GRAVITY}.stress.strain.comparison\n\n"
         "With the archived Level 2 and both Level 202 cuts available, set "
         "OPH_OBSERVATIONS to the release's observations directory and run\n"
         f'  python -B -m {MASS_GRAVITY}.clock.remote --archive "$OPH_OBSERVATIONS"\n'
         f'  python -B -m {MASS_GRAVITY}.stress.park --archive "$OPH_OBSERVATIONS"\n'
+        "The following compare material work, reciprocal phase clocks, stock routes "
+        "and independent gap measurements on the parked source. Run each against the same cuts.\n"
+        f'  python -B -m {MASS_GRAVITY}.stress.strain.source_work --archive "$OPH_OBSERVATIONS"\n'
+        f'  python -B -m {MASS_GRAVITY}.stress.strain.ranging --archive "$OPH_OBSERVATIONS"\n'
+        f'  python -B -m {MASS_GRAVITY}.stress.strain.ruler --archive "$OPH_OBSERVATIONS"\n'
+        f'  python -B -m {MASS_GRAVITY}.stress.strain.spectroscopy --archive "$OPH_OBSERVATIONS"\n'
         "Archive acquisition instructions are in model/candidate_laws/reciprocal_seam/RUNS.md. "
         "The linked source checkout supplies the full Lean project, Collider runtime "
         "and prerequisites for the other historical experiments.\n"

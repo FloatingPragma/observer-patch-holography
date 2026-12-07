@@ -1,0 +1,696 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "panels": {
+    "level2": {
+      "endpoints": [
+        82,
+        94
+      ],
+      "original_endpoint_journals": {
+        "first_receipts_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+        "scope": "all native observers through closure",
+        "event_pairs": {
+          "prefix": [
+            {
+              "local_version_of_each": 0,
+              "totals": [
+                1,
+                1
+              ],
+              "common_total": 0,
+              "new_common": 0,
+              "new_origin_witnesses": []
+            },
+            {
+              "local_version_of_each": 1,
+              "totals": [
+                4,
+                4
+              ],
+              "common_total": 2,
+              "new_common": 2,
+              "new_origin_witnesses": [
+                {
+                  "origin": 82,
+                  "sharp_load": 1,
+                  "first_local_versions": [
+                    0,
+                    1
+                  ],
+                  "supplier_offsets": [
+                    null,
+                    82
+                  ]
+                },
+                {
+                  "origin": 94,
+                  "sharp_load": 1,
+                  "first_local_versions": [
+                    1,
+                    0
+                  ],
+                  "supplier_offsets": [
+                    94,
+                    null
+                  ]
+                }
+              ]
+            },
+            {
+              "local_version_of_each": 2,
+              "totals": [
+                9,
+                9
+              ],
+              "common_total": 6,
+              "new_common": 4,
+              "new_origin_witnesses": [
+                {
+                  "origin": 83,
+                  "sharp_load": 1,
+                  "first_local_versions": [
+                    1,
+                    2
+                  ],
+                  "supplier_offsets": [
+                    83,
+                    82
+                  ]
+                },
+                {
+                  "origin": 89,
+                  "sharp_load": 1,
+                  "first_local_versions": [
+                    2,
+                    1
+                  ],
+                  "supplier_offsets": [
+                    94,
+                    89
+                  ]
+                },
+                {
+                  "origin": 95,
+                  "sharp_load": 1,
+                  "first_local_versions": [
+                    2,
+                    1
+                  ],
+                  "supplier_offsets": [
+                    94,
+                    95
+                  ]
+                },
+                {
+                  "origin": 313,
+                  "sharp_load": 1,
+                  "first_local_versions": [
+                    1,
+                    2
+                  ],
+                  "supplier_offsets": [
+                    313,
+                    82
+                  ]
+                }
+              ]
+            },
+            {
+              "local_version_of_each": 3,
+              "totals": [
+                15,
+                16
+              ],
+              "common_total": 12,
+              "new_common": 6
+            },
+            {
+              "local_version_of_each": 4,
+              "totals": [
+                24,
+                24
+              ],
+              "common_total": 19,
+              "new_common": 7
+            },
+            {
+              "local_version_of_each": 5,
+              "totals": [
+                35,
+                36
+              ],
+              "common_total": 29,
+              "new_common": 10
+            },
+            {
+              "local_version_of_each": 6,
+              "totals": [
+                49,
+                49
+              ],
+              "common_total": 42,
+              "new_common": 13
+            }
+          ],
+          "single_owner_updates": {
+            "local_version_pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "common_totals": [
+              0,
+              1,
+              2
+            ],
+            "original_homes": [
+              1,
+              1
+            ],
+            "redelivery_new_origins": 0,
+            "proper_radar": null,
+            "measured_exchange_gap": null
+          }
+        },
+        "controlled_fixed_contact_replay": {
+          "dispatch_orders": [
+            "ascending",
+            "descending"
+          ],
+          "local_inputs": [
+            82,
+            83,
+            89,
+            94,
+            95,
+            313
+          ],
+          "equal_confirmed_prefix": true,
+          "common_totals_by_stage": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "physical_clock_in_this_replica": null,
+          "proper_range_in_this_replica": null
+        },
+        "seal_versions": [
+          25,
+          24
+        ],
+        "common_at_closure": 317
+      }
+    },
+    "level202-r3000": {
+      "endpoints": [
+        1597173372,
+        1597173375
+      ],
+      "original_endpoint_journals": null,
+      "original_central_journal": {
+        "receiver_offset": 1597151118,
+        "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+        "scope": "selected native observer certified prefix",
+        "original_journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+        "index_sha256": "402b4aa581ae1e98c4ad5e7358cd030028d577fe01c0aa0d42515ed2c60c7c81",
+        "prefix_read_bytes": 39816,
+        "prefix_sha256": "fcc610ad56d6b7c46ebf4812a32c50d09ce42a27459cb8fa044d2c39119c984d",
+        "first_receipts": [
+          {
+            "origin_offset": 1597173372,
+            "load": 2,
+            "first_receiver_version": 56,
+            "supplier_slot": 0,
+            "supplier_offset": 1597151106,
+            "supplier_version": 55
+          },
+          {
+            "origin_offset": 1597173375,
+            "load": 2,
+            "first_receiver_version": 55,
+            "supplier_slot": 0,
+            "supplier_offset": 1597151106,
+            "supplier_version": 54
+          }
+        ]
+      },
+      "reconstructed_endpoint_prefix": {
+        "prefix": [
+          {
+            "local_version_of_each": 0,
+            "totals": [
+              1,
+              1
+            ],
+            "common_total": 0,
+            "new_common": 0,
+            "new_origin_witnesses": []
+          },
+          {
+            "local_version_of_each": 1,
+            "totals": [
+              4,
+              4
+            ],
+            "common_total": 2,
+            "new_common": 2,
+            "new_origin_witnesses": [
+              {
+                "origin": 1597173372,
+                "sharp_load": 2,
+                "first_local_versions": [
+                  0,
+                  1
+                ],
+                "supplier_offsets": [
+                  null,
+                  1597173372
+                ]
+              },
+              {
+                "origin": 1597173375,
+                "sharp_load": 2,
+                "first_local_versions": [
+                  1,
+                  0
+                ],
+                "supplier_offsets": [
+                  1597173375,
+                  null
+                ]
+              }
+            ]
+          },
+          {
+            "local_version_of_each": 2,
+            "totals": [
+              10,
+              10
+            ],
+            "common_total": 6,
+            "new_common": 4,
+            "new_origin_witnesses": [
+              {
+                "origin": 1597173361,
+                "sharp_load": 1,
+                "first_local_versions": [
+                  1,
+                  2
+                ],
+                "supplier_offsets": [
+                  1597173361,
+                  1597173372
+                ]
+              },
+              {
+                "origin": 1597173366,
+                "sharp_load": 1,
+                "first_local_versions": [
+                  1,
+                  2
+                ],
+                "supplier_offsets": [
+                  1597173366,
+                  1597173372
+                ]
+              },
+              {
+                "origin": 1597173373,
+                "sharp_load": 0,
+                "first_local_versions": [
+                  2,
+                  1
+                ],
+                "supplier_offsets": [
+                  1597173375,
+                  1597173373
+                ]
+              },
+              {
+                "origin": 1597173374,
+                "sharp_load": 2,
+                "first_local_versions": [
+                  2,
+                  1
+                ],
+                "supplier_offsets": [
+                  1597173375,
+                  1597173374
+                ]
+              }
+            ]
+          },
+          {
+            "local_version_of_each": 3,
+            "totals": [
+              18,
+              19
+            ],
+            "common_total": 14,
+            "new_common": 8
+          },
+          {
+            "local_version_of_each": 4,
+            "totals": [
+              29,
+              28
+            ],
+            "common_total": 23,
+            "new_common": 9
+          },
+          {
+            "local_version_of_each": 5,
+            "totals": [
+              40,
+              41
+            ],
+            "common_total": 34,
+            "new_common": 11
+          },
+          {
+            "local_version_of_each": 6,
+            "totals": [
+              54,
+              57
+            ],
+            "common_total": 47,
+            "new_common": 13
+          }
+        ],
+        "single_owner_updates": {
+          "local_version_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "common_totals": [
+            0,
+            1,
+            2
+          ],
+          "original_homes": [
+            2,
+            2
+          ],
+          "redelivery_new_origins": 0,
+          "proper_radar": null,
+          "measured_exchange_gap": null
+        }
+      },
+      "controlled_fixed_contact_replay": {
+        "dispatch_orders": [
+          "ascending",
+          "descending"
+        ],
+        "local_inputs": [
+          1597173361,
+          1597173366,
+          1597173372,
+          1597173373,
+          1597173374,
+          1597173375
+        ],
+        "equal_confirmed_prefix": true,
+        "common_totals_by_stage": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "physical_clock_in_this_replica": null,
+        "proper_range_in_this_replica": null
+      }
+    },
+    "level202-r7904": {
+      "endpoints": [
+        1597173372,
+        1597173375
+      ],
+      "original_endpoint_journals": null,
+      "original_central_journal": {
+        "receiver_offset": 1597151118,
+        "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+        "scope": "selected native observer certified prefix",
+        "original_journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+        "index_sha256": "3749556b3dec9827b7ffd2536923478cd47fce66071179bdcac75c3488d20058",
+        "prefix_read_bytes": 39816,
+        "prefix_sha256": "fcc610ad56d6b7c46ebf4812a32c50d09ce42a27459cb8fa044d2c39119c984d",
+        "first_receipts": [
+          {
+            "origin_offset": 1597173372,
+            "load": 2,
+            "first_receiver_version": 56,
+            "supplier_slot": 0,
+            "supplier_offset": 1597151106,
+            "supplier_version": 55
+          },
+          {
+            "origin_offset": 1597173375,
+            "load": 2,
+            "first_receiver_version": 55,
+            "supplier_slot": 0,
+            "supplier_offset": 1597151106,
+            "supplier_version": 54
+          }
+        ]
+      },
+      "reconstructed_endpoint_prefix": {
+        "prefix": [
+          {
+            "local_version_of_each": 0,
+            "totals": [
+              1,
+              1
+            ],
+            "common_total": 0,
+            "new_common": 0,
+            "new_origin_witnesses": []
+          },
+          {
+            "local_version_of_each": 1,
+            "totals": [
+              4,
+              4
+            ],
+            "common_total": 2,
+            "new_common": 2,
+            "new_origin_witnesses": [
+              {
+                "origin": 1597173372,
+                "sharp_load": 2,
+                "first_local_versions": [
+                  0,
+                  1
+                ],
+                "supplier_offsets": [
+                  null,
+                  1597173372
+                ]
+              },
+              {
+                "origin": 1597173375,
+                "sharp_load": 2,
+                "first_local_versions": [
+                  1,
+                  0
+                ],
+                "supplier_offsets": [
+                  1597173375,
+                  null
+                ]
+              }
+            ]
+          },
+          {
+            "local_version_of_each": 2,
+            "totals": [
+              10,
+              10
+            ],
+            "common_total": 6,
+            "new_common": 4,
+            "new_origin_witnesses": [
+              {
+                "origin": 1597173361,
+                "sharp_load": 1,
+                "first_local_versions": [
+                  1,
+                  2
+                ],
+                "supplier_offsets": [
+                  1597173361,
+                  1597173372
+                ]
+              },
+              {
+                "origin": 1597173366,
+                "sharp_load": 1,
+                "first_local_versions": [
+                  1,
+                  2
+                ],
+                "supplier_offsets": [
+                  1597173366,
+                  1597173372
+                ]
+              },
+              {
+                "origin": 1597173373,
+                "sharp_load": 0,
+                "first_local_versions": [
+                  2,
+                  1
+                ],
+                "supplier_offsets": [
+                  1597173375,
+                  1597173373
+                ]
+              },
+              {
+                "origin": 1597173374,
+                "sharp_load": 2,
+                "first_local_versions": [
+                  2,
+                  1
+                ],
+                "supplier_offsets": [
+                  1597173375,
+                  1597173374
+                ]
+              }
+            ]
+          },
+          {
+            "local_version_of_each": 3,
+            "totals": [
+              18,
+              19
+            ],
+            "common_total": 14,
+            "new_common": 8
+          },
+          {
+            "local_version_of_each": 4,
+            "totals": [
+              29,
+              28
+            ],
+            "common_total": 23,
+            "new_common": 9
+          },
+          {
+            "local_version_of_each": 5,
+            "totals": [
+              40,
+              41
+            ],
+            "common_total": 34,
+            "new_common": 11
+          },
+          {
+            "local_version_of_each": 6,
+            "totals": [
+              54,
+              57
+            ],
+            "common_total": 47,
+            "new_common": 13
+          }
+        ],
+        "single_owner_updates": {
+          "local_version_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "common_totals": [
+            0,
+            1,
+            2
+          ],
+          "original_homes": [
+            2,
+            2
+          ],
+          "redelivery_new_origins": 0,
+          "proper_radar": null,
+          "measured_exchange_gap": null
+        }
+      },
+      "controlled_fixed_contact_replay": {
+        "dispatch_orders": [
+          "ascending",
+          "descending"
+        ],
+        "local_inputs": [
+          1597173361,
+          1597173366,
+          1597173372,
+          1597173373,
+          1597173374,
+          1597173375
+        ],
+        "equal_confirmed_prefix": true,
+        "common_totals_by_stage": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "physical_clock_in_this_replica": null,
+        "proper_range_in_this_replica": null
+      }
+    }
+  }
+}

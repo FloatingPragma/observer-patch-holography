@@ -1,0 +1,159 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "clock_receipt_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "confidence_for_clock_arm": 0.99,
+  "panels": {
+    "level13": {
+      "receiver": "0",
+      "beacon": "268435456",
+      "slot": 0,
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "journal_prefix_canonical_sha256": "ae4ad8c92e69ebaebdc4ed0b7125eb5ddf66c9d6007d137926c16146cd4002b9",
+      "seven_launches": [
+        {
+          "launch": 9,
+          "cited_beacon_snapshot": 8,
+          "beacon_read": 10,
+          "central_return": 11,
+          "confirmed_common_min": 39,
+          "possible_common_max": 97,
+          "measured_round_trip_radians_double_hand": 2.894912464718077
+        },
+        {
+          "launch": 18,
+          "cited_beacon_snapshot": 17,
+          "beacon_read": 19,
+          "central_return": 20,
+          "confirmed_common_min": 170,
+          "possible_common_max": 381,
+          "measured_round_trip_radians_double_hand": 2.895626702581332
+        },
+        {
+          "launch": 27,
+          "cited_beacon_snapshot": 26,
+          "beacon_read": 28,
+          "central_return": 29,
+          "confirmed_common_min": 401,
+          "possible_common_max": 847,
+          "measured_round_trip_radians_double_hand": 2.895598641679115
+        },
+        {
+          "launch": 35,
+          "cited_beacon_snapshot": 34,
+          "beacon_read": 36,
+          "central_return": 37,
+          "confirmed_common_min": 693,
+          "possible_common_max": 1446,
+          "measured_round_trip_radians_double_hand": 2.895790605251314
+        },
+        {
+          "launch": 44,
+          "cited_beacon_snapshot": 43,
+          "beacon_read": 45,
+          "central_return": 46,
+          "confirmed_common_min": 1131,
+          "possible_common_max": 2289,
+          "measured_round_trip_radians_double_hand": 2.89394949862956
+        },
+        {
+          "launch": 53,
+          "cited_beacon_snapshot": 52,
+          "beacon_read": 54,
+          "central_return": 55,
+          "confirmed_common_min": 1635,
+          "possible_common_max": 3287,
+          "measured_round_trip_radians_double_hand": 2.8937761363735746
+        },
+        {
+          "launch": 61,
+          "cited_beacon_snapshot": 60,
+          "beacon_read": 62,
+          "central_return": 63,
+          "confirmed_common_min": 2181,
+          "possible_common_max": 4393,
+          "measured_round_trip_radians_double_hand": 2.8955078390549716
+        }
+      ],
+      "minimum_final_to_initial_count": "2181/97",
+      "minimum_scale_ratio_for_constant_density": 2.8224611782596116,
+      "maximum_scale_ratio_on_expanding_vacuum_clock_arm": 1.0117045820293509,
+      "minimum_final_to_initial_density_if_spatial_shape_fixed": 21.713147397235623
+    },
+    "level202-r3000": {
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "slot": 0,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "journal_prefix_canonical_sha256": "cd41b8b60628a8d7d4da8e29de5670e826f07c6a87e7d780f33a4ae7e8da6e10",
+      "seven_launches": [
+        {
+          "launch": 9,
+          "cited_beacon_snapshot": 8,
+          "beacon_read": 10,
+          "central_return": 11,
+          "confirmed_common_min": 59,
+          "possible_common_max": 110,
+          "measured_round_trip_radians_double_hand": 2.895468694286606
+        },
+        {
+          "launch": 18,
+          "cited_beacon_snapshot": 17,
+          "beacon_read": 19,
+          "central_return": 20,
+          "confirmed_common_min": 253,
+          "possible_common_max": 436,
+          "measured_round_trip_radians_double_hand": 2.8962983209019946
+        },
+        {
+          "launch": 27,
+          "cited_beacon_snapshot": 26,
+          "beacon_read": 28,
+          "central_return": 29,
+          "confirmed_common_min": 583,
+          "possible_common_max": 998,
+          "measured_round_trip_radians_double_hand": 2.89521691983893
+        },
+        {
+          "launch": 35,
+          "cited_beacon_snapshot": 34,
+          "beacon_read": 36,
+          "central_return": 37,
+          "confirmed_common_min": 988,
+          "possible_common_max": 1682,
+          "measured_round_trip_radians_double_hand": 2.8920271922799756
+        },
+        {
+          "launch": 44,
+          "cited_beacon_snapshot": 43,
+          "beacon_read": 45,
+          "central_return": 46,
+          "confirmed_common_min": 1615,
+          "possible_common_max": 2682,
+          "measured_round_trip_radians_double_hand": 2.8949014689467276
+        },
+        {
+          "launch": 53,
+          "cited_beacon_snapshot": 52,
+          "beacon_read": 54,
+          "central_return": 55,
+          "confirmed_common_min": 2423,
+          "possible_common_max": 3949,
+          "measured_round_trip_radians_double_hand": 2.894710648238558
+        },
+        {
+          "launch": 61,
+          "cited_beacon_snapshot": 60,
+          "beacon_read": 62,
+          "central_return": 63,
+          "confirmed_common_min": 3255,
+          "possible_common_max": 5241,
+          "measured_round_trip_radians_double_hand": 2.896755409071403
+        }
+      ],
+      "minimum_final_to_initial_count": "651/22",
+      "minimum_scale_ratio_for_constant_density": 3.093044031994858,
+      "maximum_scale_ratio_on_expanding_vacuum_clock_arm": 1.0119424562530217,
+      "minimum_final_to_initial_density_if_spatial_shape_fixed": 28.555571483152647
+    }
+  }
+}
