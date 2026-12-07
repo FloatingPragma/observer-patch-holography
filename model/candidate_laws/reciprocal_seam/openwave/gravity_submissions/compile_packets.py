@@ -42,7 +42,7 @@ def compile_row(row, commit, output):
         "To rerun, check out that commit and follow the commands in the linked "
         "experiment records. The full slice and Collider runtime have separate "
         "download instructions in the source checkout. To verify the files "
-        "included here, extract the archive and run shasum -a 256 -c SHA256SUMS "
+        "included here, extract the archive and run LC_ALL=C shasum -a 256 -c SHA256SUMS "
         "from the extraction directory.\n"
     ).encode()
     files["SHA256SUMS"] = "".join(
@@ -61,8 +61,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--commit", default="HEAD")
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--row", type=int, choices=(19, 26, 27), help="compile only this row")
     args = parser.parse_args()
     commit = git("rev-parse", "--verify", f"{args.commit}^{{commit}}").decode().strip()
     args.output.mkdir(parents=True, exist_ok=True)
-    for row in (19, 26, 27):
+    rows = (19, 26, 27) if args.row is None else (args.row,)
+    for row in rows:
         compile_row(row, commit, args.output)
