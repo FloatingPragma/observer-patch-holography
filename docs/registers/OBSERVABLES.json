@@ -7918,7 +7918,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/common_geometry/matter/FreeProbe.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/ThreeClocks.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/charged_reader/ChargedReader.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/central_release/ChargeEven.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/central_release/ChargeEven.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/BoundaryShare.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8002,7 +8003,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/charged_reader/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/central_release/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/central_release/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/central_release/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/work.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -8033,7 +8037,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/shell_mass/observer_metric/ThreeClocks.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/calibration/AffineClockGluing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/marked_front/FirstArrival.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/OpticalTriangle.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/OpticalTriangle.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/LocalizedPaths.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8136,7 +8141,9 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/two_light_arrivals/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/two_light_arrivals/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/README.md"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -8160,7 +8167,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/GluedOrder.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/free_radar/FreeRadar.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/two_clock_radar/TwoClockRadar.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/de_sitter_clocks/FreeClock.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/de_sitter_clocks/FreeClock.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/central_capacity/PublicWords.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8200,7 +8208,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_28/two_clock_radar/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/two_clock_radar/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/de_sitter_clocks/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/de_sitter_clocks/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order/de_sitter_clocks/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/central_capacity/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/central_capacity/README.md",
+    "code/cosmology/level202_screen/runtime/ruler_free_vacuum.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",

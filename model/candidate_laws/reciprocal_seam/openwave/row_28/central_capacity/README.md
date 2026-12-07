@@ -1,0 +1,61 @@
+# Which records reach observer 0 if nobody announces the launch?
+
+Observer 0 (1597151118) and its slot-zero beacon (1597151106) can **each recover four messages at an arbitrarily late, unannounced checkpoint**. Each observer keeps six consecutive flux increments on one seam. Two independent material stations can make nine signed winding choices within a measured energy budget. Announcing the first appointment lets each observer recover all nine. Withholding the launch time leaves precisely four robust messages, even if the two readers pool any fixed finite number of consecutive readings. A third writer expends the same energy on another enrolled face. Its own instrument responds, while every enrolled port of the central observer and beacon is blind to that write. [Native words, work and receiver readings](readings.json)
+
+## What was prepared and measured
+
+Both mounted cuts of the December 3 electric release give the same 110 surveyed owners. The code traces both orientations of each of the 16 seams in the central chain. Eighteen directed face traversals close on three hexagons, and 14 terminate at a named missing enrolled slot before leaving the surveyed data. These three faces therefore form a whole component for free electric circulation. All three enrolled ports of each reader lie on it. The two winding stations 1597150784 and 1597151114 lie on its disjoint end hexagons. Each reader uses its own private outward seam, towards 1597151119 and 1597151107 respectively. The release manifest digests for radii 3,000 and 7,904 are in the numerical receipt. [Source aperture and clock owners](../comoving_echo/shared_order/calibration/README.md)
+
+At each writing station book one charge −3 stock against neutral stocks on its hexagon. Six +1 spectators balance the preparation. A stationary reference flux has the correct Gauss value at every owner and zero signed circulation on each enrolled face in the three-face component. The two writers independently wind their own stock by signed integers $a,b$ using full native exchanges. Their operations commute because they use disjoint sets of owners. All original stocks and enclosed charges return. No writer communicates its choices or an elapsed time to either receiver. The read stage uses the native free curl comparison with step $1/3$. An appointment labels a local field comparison in this experiment. Proper elapsed time is unnecessary for the capacity calculation.
+
+Each winding adds three flux units around six edges. The cross term with the reference vanishes by the measured zero circulation. The separate stations share no edge, so the excess $\sum_e(E_e^2-E_{e,0}^2)/2$ at release is exactly $27(a^2+b^2)$ in the instrument's units. Allow the cost of two individual single winds, 54. Exactly nine integer pairs are within budget. A double wind costs 108 even if the other station parks. This limits the **net energy deposited at release** within this write repertoire. The preparation, work budget, free continuation and error model are declared. The archive certifies the enrollment, and the replay executes the commissioned writes. The primary journal does not record these interventions.
+
+## Why each reader gets four robust messages
+
+Let $C$ be signed seam/face incidence in the order left, centre, right. The two oriented readings give
+```text
+        [ 6 -1  0 ]
+CᵀC = K=[-1  6 -1 ]     M = 2I − K/9
+        [ 0 -1  6 ]
+```
+For each appointment $j$ the three face increments satisfy $b_{j+2}=Mb_{j+1}-b_j$, starting at $b_0=0$, $b_1=-K(a,0,b)^T$. Each reader measures one component of $b_j/3$ with its own outward sign. The six-sample matrix on $(b_j,b_{j+1})$ has determinant $-1/387420489$ at either private seam. Thus either reader can reconstruct the two consecutive vectors using only that reader's own six numbers, at any unknown appointment.
+
+The quantity $Q(x,y)=x^Tx+y^Ty-x^TMy$ is conserved. Project each vector first onto the antisymmetric direction $(1,0,-1)$ and then onto its perpendicular complement. These commute with $M$. The two conserved quantities at launch are $18(a-b)^2$ and $19(a+b)^2$ respectively. After dividing by their known coefficients, the held predictions for the two local power readings are:
+
+| Writers' choice | $(a+b)^2$ | $(a-b)^2$ |
+|---|---:|---:|
+| Both park | 0 | 0 |
+| Either winds alone, in either direction | 1 | 1 |
+| Both wind in the same direction | 4 | 0 |
+| Both wind in opposite directions | 0 | 4 |
+
+The replay compared 54 six-reading blocks across both observers, nine words and three checkpoint choices. At every possible starting appointment $Q\le76$ and $Q\ge(2/9)(\|x\|^2+\|y\|^2)$ because the eigenvalues of $K$ lie between 4 and 8. Each increment therefore has absolute value below 7. For each locally reconstructed normalized power $s^TLs$, an error at most $\epsilon$ per increment changes it by at most $\sum|L_{ij}|(14\epsilon+\epsilon^2)$. Both exact matrices give a bound below $1/2$ at $\epsilon=10^{-8}$ native flux units. Nearest-integer decoding recovers the four distinct pairs for every free appointment. This is a sufficient reader precision for this construction. A physical noise measurement would have to establish it separately. [Exact decoder constants and controls](measure.py)
+
+## Why additional signed choices cannot survive an unknown delay
+
+The three eigenvalues of $K$ are $6,6+\sqrt2,6-\sqrt2$. Their free time factors $z_j$ have unit modulus and traces $z_j+z_j^{-1}$ equal to $4/3,(12+\sqrt2)/9,(12-\sqrt2)/9$. The three rotations are multiplicatively independent:
+
+1. Work in $F=\mathbb Q(\sqrt2)$. The square classes of the three quadratic discriminants are $-5$ and $-178\pm24\sqrt2$. Each conjugate has nonsquare norm $4\cdot17\cdot449$. Multiplication by $-5$ preserves this obstruction. The product of the two conjugates is that positive rational and is neither a rational square nor twice one, hence is nonsquare in $F$. Its product with $-5$ is negative in a real embedding, as is $-5$. These checks exhaust the seven nonempty products.
+2. In the resulting multiquadratic extension one can independently invert any one $z_j$ while fixing the other two. No $z_j$ is a root of unity, since the trace of a root of unity is an algebraic integer. Here $4/3$ is nonintegral and the other two traces have rational noninteger norm $142/81$. Applying single inversions to any multiplicative relation forces every exponent to vanish.
+3. The integer appointments therefore visit a dense subset of the three phase circles jointly. Equivalently every nonconstant torus character has a vanishing average over appointments by the geometric-sum formula. This remains true after any finite delay. [Kronecker's theorem, §16.3](https://public.websites.umich.edu/hlm/math775/ch16.pdf#page=13)
+
+The real launch amplitude of the antisymmetric mode is proportional to $a-b$. Each symmetric mode has amplitude proportional to $a+b$, with fixed factors. Words in the same row of the table thus differ only by mode signs. Independent mode phases can simultaneously approach the sign changes to arbitrary accuracy, **at the same checkpoint for both readers**. Every fixed finite collection of readings is continuous in those phases. Consequently for any positive bounded read error the two words have overlapping possible records at some unknown checkpoints. Even pooled samples cannot distinguish them uniformly. Conversely the two normalized powers separate different rows. For $0<\epsilon\le10^{-8}$ this gives exactly four zero-error messages under bounded measurement error, or $\ln4$ nats per preparation. With the first appointment known, the nine distinct six-reading blocks clear the same error budget. A native control changes the largest difference of two opposite writes across both six-sample readers from 5.33333 to 0.06309 by delaying one window by 56 appointments. The all-delays upper bound follows from the phase proof. [Lean checks of the sign classes, energy identity and closed readout](PublicWords.lean)
+
+## Can the three-face result be multiplied by the number of tiles?
+
+For this carrier and these readers, **an extra disconnected tile adds zero recoverable messages**. All 11 other complete faces found in the surveyed sample are disjoint in seam incidence from the central component. The verified missing slots rule out a later chain of enrolled free faces connecting to its rim, even beyond the sample. The two-step circulation recurrence therefore evolves the central block autonomously. Two starts agreeing on its faces and seams continue to agree at all six oriented reader ports, for every free appointment and any outside circulation. As a positive control a third station, 1597150336, winds another surveyed hexagon at the same cost 27. Its own local change starts $3,1,-44/27$. Neither central observer sees any change in seven direct comparisons. The block proof extends the null to every future free update on this enrollment. Adding outside copies can increase the separately retained records of other observers without increasing what observer 0 and this beacon jointly recover. [Exterior source and the six monitored ports](readings.json)
+
+**Even an area-sized work budget cannot give this one-shot free carrier area-sized information.** Enlarge the source to arbitrary electric launch contrasts $e$ at the same moment, starting with zero face contrast. Give the preparation the positive quadratic budget $W=\|e\|^2/2\le wN$ over $N$ cells. For the two independent windings this is exactly the measured work above. For arbitrary launches it is a stated bound on contrast energy. All future free increments on every enrolled port of the two readers depend only on the three real numbers $b_1=-C^Te/3$ in their component. With $\lambda_{\max}(K)<8$, $\|b_1\|^2\le16W/9$. Place each coordinate of this launch vector into bins of side $\epsilon$. If two launch vectors share three bins then $Q_{\rm diff}\le3\epsilon^2$ initially. Stability gives $\|b_j^{\rm diff}\|^2\le (9/2)Q_{\rm diff}$ forever. A port row of $C$ has norm at most $\sqrt2$. Therefore **every future port-increment difference is at most $\sqrt3\,\epsilon<2\epsilon$ simultaneously**. A common projected record lies inside both bounded-error envelopes, even for readers pooling unlimited successive increments. Granting an objective launch time would not undo this collision.
+
+Thus the number of robust messages is at most $(1+\lceil 8\sqrt{wN}/(3\epsilon)\rceil)^3$. At fixed units, precision and work per cell, its logarithm grows at most as $(3/2)\log N+O(1)$. For the fixed Level 202 count $N=20\cdot4^{202}$, even granting $w=54$ and $\epsilon=10^{-8}$ gives **strictly less than 706 bits** at these central readers. The area proposal asks for roughly $3.37\times10^{122}$ nats. The numerical program rounds the square root and the number of bins upwards using integers. This exclusion covers one preparation with subsequent free propagation and bounded-error signed increments. Ongoing writes, noiseless analog precision, noise that can be independently averaged away, or a different boundary reader change the claim. [Integer packing bound](readings.json)
+
+This closes a two-sided capacity premise for a specified local write and read policy on the actual central wiring. Extending it to the Level 202 horizon requires a law-selected set of admissible writers, resource and continuation limits, and a coupling or collective code that carries outer distinctions to these observers. Its recoverable information must also be tied to independently calibrated proper area on the vacuum branch. An unrestricted material transport or re-enrollment is a different channel from the source-free field continuation tested here. [Full criterion and fixed-screen implication](../CLOSEOUT_20261206.md)
+
+```sh
+m=model.candidate_laws.reciprocal_seam.openwave.row_28.central_capacity.measure
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -m "$m"
+archive='/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -m "$m" --archive "$archive"
+cd Lean
+lake env lean -j 1 ../model/candidate_laws/reciprocal_seam/openwave/row_28/central_capacity/PublicWords.lean
+```

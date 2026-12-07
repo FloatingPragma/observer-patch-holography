@@ -1,0 +1,366 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "generator_and_clock_receipt_sha256": "dce0d589ea822994d962ffd0ffe20e7a5290c13b37e94f9a468d4f3e8df25ca6",
+  "shots_per_bank": 4294967296,
+  "seed": 26073318,
+  "material_joint_coverage": 0.99,
+  "probability_halfwidth": 3.3067351893512336e-05,
+  "panels": {
+    "level2": {
+      "dimer": [
+        82,
+        94
+      ],
+      "guide": [
+        83,
+        81
+      ],
+      "clock_owner": 94,
+      "local_exposure_reading": [
+        0.49706074321058547,
+        0.5030978877579408
+      ],
+      "settings": {
+        "intact": {
+          "source_load": -8,
+          "guide_load": -16,
+          "contact_load": 8,
+          "counts": {
+            "upper": {
+              "source_left": 2142354323,
+              "source_even": 9880530,
+              "guide_inner": 22343333,
+              "guide_even": 1956452300,
+              "different_contact_stocks": 2164451090
+            },
+            "lower": {
+              "source_left": 2151388763,
+              "source_even": 4280372870,
+              "guide_inner": 32543398,
+              "guide_even": 1894207349,
+              "different_contact_stocks": 2182996461
+            }
+          },
+          "work_slope_zero_active_combination": 1,
+          "work_slope_one_active_combination": [
+            1.0340143,
+            1.0350726
+          ],
+          "measured_source": [
+            1.0105342,
+            1.0117247
+          ],
+          "forecast_source": [
+            1.0093844,
+            1.0126912
+          ],
+          "guide_only": [
+            0.0223813,
+            0.02463
+          ],
+          "measured_contact": [
+            -0.0350726,
+            -0.0340143
+          ],
+          "guide_plus_contact": [
+            -0.0126912,
+            -0.0093844
+          ],
+          "source_forecast_omitting_contact": [
+            0.97537,
+            0.9776187
+          ]
+        },
+        "contact_off": {
+          "source_load": -8,
+          "guide_load": -16,
+          "contact_load": 0,
+          "counts": {
+            "upper": {
+              "source_left": 1716734412,
+              "source_even": 3446041785,
+              "guide_inner": 9705954,
+              "guide_even": 1992298058,
+              "different_contact_stocks": 1718715213
+            },
+            "lower": {
+              "source_left": 2578253364,
+              "source_even": 848954560,
+              "guide_inner": 9697146,
+              "guide_even": 1992340455,
+              "different_contact_stocks": 2576250854
+            }
+          },
+          "work_slope_zero_active_combination": 1,
+          "work_slope_one_active_combination": [
+            1.0,
+            1.0
+          ],
+          "measured_source": [
+            0.9994273,
+            1.0006179
+          ],
+          "forecast_source": [
+            0.9988986,
+            1.0011473
+          ],
+          "guide_only": [
+            -0.0011473,
+            0.0011014
+          ],
+          "measured_contact": [
+            0.0,
+            0.0
+          ],
+          "guide_plus_contact": [
+            -0.0011473,
+            0.0011014
+          ],
+          "source_forecast_omitting_contact": [
+            0.9988986,
+            1.0011473
+          ]
+        }
+      }
+    },
+    "level202-r3000": {
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "guide": [
+        1597173361,
+        1597173338
+      ],
+      "clock_owner": 1597173375,
+      "local_exposure_reading": [
+        0.49659369790119673,
+        0.502630842448552
+      ],
+      "settings": {
+        "intact": {
+          "source_load": -8,
+          "guide_load": -8,
+          "contact_load": 8,
+          "counts": {
+            "upper": {
+              "source_left": 2146234092,
+              "source_even": 51589082,
+              "guide_inner": 144095029,
+              "guide_even": 1993758058,
+              "different_contact_stocks": 2277525982
+            },
+            "lower": {
+              "source_left": 2144937401,
+              "source_even": 4241746916,
+              "guide_inner": 126989870,
+              "guide_even": 2144412171,
+              "different_contact_stocks": 2264965178
+            }
+          },
+          "work_slope_zero_active_combination": 1,
+          "work_slope_one_active_combination": [
+            0.9760746,
+            0.9771328
+          ],
+          "measured_source": [
+            0.9725866,
+            0.9737771
+          ],
+          "forecast_source": [
+            0.9722633,
+            0.974512
+          ],
+          "guide_only": [
+            0.0026208,
+            0.0038113
+          ],
+          "measured_contact": [
+            0.0228672,
+            0.0239254
+          ],
+          "guide_plus_contact": [
+            0.025488,
+            0.0277367
+          ],
+          "source_forecast_omitting_contact": [
+            0.9961887,
+            0.9973792
+          ]
+        },
+        "contact_off": {
+          "source_load": -8,
+          "guide_load": -8,
+          "contact_load": 0,
+          "counts": {
+            "upper": {
+              "source_left": 1716713450,
+              "source_even": 3446074446,
+              "guide_inner": 53838682,
+              "guide_even": 1716772799,
+              "different_contact_stocks": 1727514406
+            },
+            "lower": {
+              "source_left": 2578243143,
+              "source_even": 848905611,
+              "guide_inner": 53851156,
+              "guide_even": 1716780847,
+              "different_contact_stocks": 2567448369
+            }
+          },
+          "work_slope_zero_active_combination": 1,
+          "work_slope_one_active_combination": [
+            1.0,
+            1.0
+          ],
+          "measured_source": [
+            0.9994283,
+            1.0006189
+          ],
+          "forecast_source": [
+            0.9993796,
+            1.0005702
+          ],
+          "guide_only": [
+            -0.0005702,
+            0.0006204
+          ],
+          "measured_contact": [
+            0.0,
+            0.0
+          ],
+          "guide_plus_contact": [
+            -0.0005702,
+            0.0006204
+          ],
+          "source_forecast_omitting_contact": [
+            0.9993796,
+            1.0005702
+          ]
+        }
+      }
+    },
+    "level202-r7904": {
+      "dimer": [
+        1597173372,
+        1597173375
+      ],
+      "guide": [
+        1597173361,
+        1597173338
+      ],
+      "clock_owner": 1597173375,
+      "local_exposure_reading": [
+        0.49669503800896103,
+        0.5027321825563164
+      ],
+      "settings": {
+        "intact": {
+          "source_load": -8,
+          "guide_load": -8,
+          "contact_load": 8,
+          "counts": {
+            "upper": {
+              "source_left": 2146187678,
+              "source_even": 51573044,
+              "guide_inner": 144059344,
+              "guide_even": 1993819935,
+              "different_contact_stocks": 2277477571
+            },
+            "lower": {
+              "source_left": 2144914525,
+              "source_even": 4241746706,
+              "guide_inner": 126988814,
+              "guide_even": 2144420425,
+              "different_contact_stocks": 2264955192
+            }
+          },
+          "work_slope_zero_active_combination": 1,
+          "work_slope_one_active_combination": [
+            0.9761461,
+            0.9772044
+          ],
+          "measured_source": [
+            0.9726341,
+            0.9738247
+          ],
+          "forecast_source": [
+            0.9722828,
+            0.9745315
+          ],
+          "guide_only": [
+            0.0026728,
+            0.0038633
+          ],
+          "measured_contact": [
+            0.0227956,
+            0.0238539
+          ],
+          "guide_plus_contact": [
+            0.0254685,
+            0.0277172
+          ],
+          "source_forecast_omitting_contact": [
+            0.9961367,
+            0.9973272
+          ]
+        },
+        "contact_off": {
+          "source_load": -8,
+          "guide_load": -8,
+          "contact_load": 0,
+          "counts": {
+            "upper": {
+              "source_left": 1716748626,
+              "source_even": 3446056489,
+              "guide_inner": 53849413,
+              "guide_even": 1716767502,
+              "different_contact_stocks": 1727572284
+            },
+            "lower": {
+              "source_left": 2578238576,
+              "source_even": 848870327,
+              "guide_inner": 53836941,
+              "guide_even": 1716740908,
+              "different_contact_stocks": 2567429741
+            }
+          },
+          "work_slope_zero_active_combination": 1,
+          "work_slope_one_active_combination": [
+            1.0,
+            1.0
+          ],
+          "measured_source": [
+            0.9993503,
+            1.0005408
+          ],
+          "forecast_source": [
+            0.9994342,
+            1.0006247
+          ],
+          "guide_only": [
+            -0.0006247,
+            0.0005658
+          ],
+          "measured_contact": [
+            0.0,
+            0.0
+          ],
+          "guide_plus_contact": [
+            -0.0006247,
+            0.0005658
+          ],
+          "source_forecast_omitting_contact": [
+            0.9994342,
+            1.0006247
+          ]
+        }
+      }
+    }
+  }
+}

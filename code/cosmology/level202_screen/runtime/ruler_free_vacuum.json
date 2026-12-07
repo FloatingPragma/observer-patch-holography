@@ -1,0 +1,214 @@
+{
+  "sources": {
+    "bao": "https://arxiv.org/abs/2503.14738",
+    "clocks": "https://arxiv.org/abs/2511.02730",
+    "alternative_forest": "https://arxiv.org/abs/2607.27410"
+  },
+  "bao_file_sha256": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "clock_paper_sha256": "3ac2b5c5a5b2051108e0a925a45e99bcd5dbe8f0259ac80e2aadd7252de61a60",
+  "H_unit": "km/s/Mpc",
+  "level202_conditional_rate": 55.26744968982199,
+  "original_DR2": {
+    "kinematic": {
+      "pairs": [
+        {
+          "z": 0.51,
+          "coasting_ratio": 0.6222855727485178,
+          "measured_ratio": 0.6214891536355314,
+          "linear_contrast": 0.017412068745510823,
+          "standard_error": 0.3743691793916827,
+          "z_score": 0.04651042260958532
+        },
+        {
+          "z": 0.706,
+          "coasting_ratio": 0.9112623721125453,
+          "measured_ratio": 0.8918211017171782,
+          "linear_contrast": 0.3782367040446637,
+          "standard_error": 0.4101392734526673,
+          "z_score": 0.922215277899532
+        },
+        {
+          "z": 0.934,
+          "coasting_ratio": 1.2756478278581524,
+          "measured_ratio": 1.223005193169959,
+          "linear_contrast": 0.9286947576872429,
+          "standard_error": 0.3475040060767415,
+          "z_score": 2.672472090817144
+        },
+        {
+          "z": 1.321,
+          "coasting_ratio": 1.954277653445428,
+          "measured_ratio": 1.9470100283531242,
+          "linear_contrast": 0.10302600992582,
+          "standard_error": 0.6413906197480438,
+          "z_score": 0.16062911859592133
+        },
+        {
+          "z": 1.484,
+          "coasting_ratio": 2.2601174875529413,
+          "measured_ratio": 2.3805805950697523,
+          "linear_contrast": -1.5439756056762448,
+          "standard_error": 1.6840834092655272,
+          "z_score": -0.9168047123922519
+        },
+        {
+          "z": 2.33,
+          "coasting_ratio": 4.005897772294534,
+          "measured_ratio": 4.517032688082611,
+          "linear_contrast": -4.411884371633498,
+          "standard_error": 0.7949685915422406,
+          "z_score": -5.549759347189344
+        }
+      ],
+      "largest_at_z": 0.934,
+      "six_bin_one_sided_p_upper": 0.022588391246651844
+    },
+    "radial_shape": {
+      "radial_z": [
+        0.51,
+        2.33
+      ],
+      "ratio": 2.5329121438483644,
+      "ratio_interval": [
+        2.4049051338196086,
+        2.664410489892107
+      ],
+      "mu": 0.36500224611998083,
+      "mu_interval": [
+        0.2811632275526363,
+        0.48854256843558436
+      ]
+    },
+    "transition_z": 0.7629695837980917,
+    "clock_windows": [
+      0.46,
+      0.67,
+      0.83
+    ],
+    "observed_window_rates": [
+      88.48,
+      119.45,
+      108.28
+    ],
+    "level202_forecast_window_rates": [
+      77.70289707052561,
+      91.17200748254861,
+      106.11746541124982
+    ],
+    "clock_mean": 105.40333333333335,
+    "clock_mean_standard_error": 15.207058111473648,
+    "inferred_vacuum_rate": 63.55129150923666,
+    "conservative_95_percent_vacuum_interval": [
+      39.03242659770542,
+      90.96882404035225
+    ],
+    "compatible_adjacent_levels": {
+      "201": false,
+      "202": true,
+      "203": false
+    }
+  },
+  "replacement_forest": {
+    "kinematic": {
+      "pairs": [
+        {
+          "z": 0.51,
+          "coasting_ratio": 0.6222855727485178,
+          "measured_ratio": 0.6214891536355314,
+          "linear_contrast": 0.017412068745510823,
+          "standard_error": 0.3743691793916827,
+          "z_score": 0.04651042260958532
+        },
+        {
+          "z": 0.706,
+          "coasting_ratio": 0.9112623721125453,
+          "measured_ratio": 0.8918211017171782,
+          "linear_contrast": 0.3782367040446637,
+          "standard_error": 0.4101392734526673,
+          "z_score": 0.922215277899532
+        },
+        {
+          "z": 0.934,
+          "coasting_ratio": 1.2756478278581524,
+          "measured_ratio": 1.223005193169959,
+          "linear_contrast": 0.9286947576872429,
+          "standard_error": 0.3475040060767415,
+          "z_score": 2.672472090817144
+        },
+        {
+          "z": 1.321,
+          "coasting_ratio": 1.954277653445428,
+          "measured_ratio": 1.9470100283531242,
+          "linear_contrast": 0.10302600992582,
+          "standard_error": 0.6413906197480438,
+          "z_score": 0.16062911859592133
+        },
+        {
+          "z": 1.484,
+          "coasting_ratio": 2.2601174875529413,
+          "measured_ratio": 2.3805805950697523,
+          "linear_contrast": -1.5439756056762448,
+          "standard_error": 1.6840834092655272,
+          "z_score": -0.9168047123922519
+        },
+        {
+          "z": 2.33,
+          "coasting_ratio": 4.005897772294534,
+          "measured_ratio": 4.572093023255814,
+          "linear_contrast": -4.869279158267005,
+          "standard_error": 0.3735503620939712,
+          "z_score": -13.035134355035314
+        }
+      ],
+      "largest_at_z": 0.934,
+      "six_bin_one_sided_p_upper": 0.022588391246651844
+    },
+    "radial_shape": {
+      "radial_z": [
+        0.51,
+        2.33
+      ],
+      "ratio": 2.542203123255814,
+      "ratio_interval": [
+        2.422910558944567,
+        2.6630005594467017
+      ],
+      "mu": 0.3722533120084688,
+      "mu_interval": [
+        0.29139851943800466,
+        0.48693223293553084
+      ]
+    },
+    "transition_z": 0.7514475724241252,
+    "clock_windows": [
+      0.46,
+      0.67,
+      0.83
+    ],
+    "observed_window_rates": [
+      88.48,
+      119.45,
+      108.28
+    ],
+    "level202_forecast_window_rates": [
+      78.09987961867401,
+      91.74432203639881,
+      106.86432775811832
+    ],
+    "clock_mean": 105.40333333333335,
+    "clock_mean_standard_error": 15.207058111473648,
+    "inferred_vacuum_rate": 63.15714337927994,
+    "conservative_95_percent_vacuum_interval": [
+      39.07757322525989,
+      90.04049345638325
+    ],
+    "compatible_adjacent_levels": {
+      "201": false,
+      "202": true,
+      "203": false
+    }
+  }
+}

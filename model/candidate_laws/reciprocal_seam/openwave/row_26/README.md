@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+On both Level 202 cuts, a neutral guide acquires more material energy beside the upper level of a weighed dimer. Reading the guide and their shared contact predicts the independently measured energy left in the dimer. A separate phase calibration predicts the clamped switch work on the inner cut within 0.02288–0.02392 units. Independent energy meters read 0.02301–0.02389. The same readings admit different stresses under strain. The source-budget theorem still needs calibrated stress or surface traction and its gravitational normalization. [Where the measured source energy goes](material_balance/README.md)
+
 On the marked central link three released probes separate electric deflection from a common force. Two charged readings predict the independently withheld neutral arrival. The interval for a common source response includes zero. The energized source and the optical edge are now shared by the experiment, while its gravitational normalization remains open. [Central source, two charges and a neutral release](central_release/README.md)
 
 A released charged single produces an electric reading on a separate seam. Reversing the applied winding changes the tag detection probability. The independently weighed source parities have the same charged-guide dynamics on this aperture. This closes the electric detection premise. Coupling to the source through the exterior metric requires a separate comparison. [Charged tag and remote electric reader](mass_gravity/release/charged_reader/README.md)

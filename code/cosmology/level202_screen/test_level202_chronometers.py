@@ -84,3 +84,18 @@ def test_observer_zero_periods_and_chronometer_coverage():
         assert received + panel["missing_pulse_pairs"] == result["enrolled_beacons_per_epoch"]
         assert panel["pulse_pairs_in_galaxy_fit_range"] == 0
     assert result["enrolled_beacons_per_epoch"] == 274
+
+
+def test_ruler_free_window_contains_an_independent_age_integral():
+    from scipy.integrate import quad
+    from level202_chronometer_windows import SUB_Z, slopes
+    from ruler_free_vacuum import window_enclosure
+
+    lo, hi = 0.28, 0.49
+    lower, upper = window_enclosure(lo, hi)
+    for mu in (lo, 0.365, hi):
+        def dt(z):
+            return 1 / ((1 + z) * np.sqrt(1 + mu * (1 + z)**3))
+        ages = [-quad(dt, SUB_Z[0], z)[0] for z in SUB_Z]
+        response = np.mean(-1 / ((1 + Z) * slopes(ages)))
+        assert lower <= response <= upper
