@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+[Mass comparisons and their units](../row_26/mass_gravity/README.md) distinguish the guide curvature that measures inertia, the independently referenced rest energy, and the exterior clock signal a complete source must predict. The dust fixture recovers two probes’ supplied masses from recoil and a timed return.
+
 **Well-posed on observer records.** Official requirement ([OW-02](../../../../evaluation/openwave_criteria.json)):
 "Select a localized state dynamically. With its energy anchored at 511 keV, predict and independently measure another
 physical quantity fixed by that anchor." [All rows](README.md)

@@ -1,0 +1,45 @@
+# Weigh the probe locally and predict its arrival speed from two clocks
+
+A is a supported observer who releases a probe from rest. B is a supported observer who sees it pass. Before release, B sends two marked light pulses to A. Each uses their own clock for the interval between the marks. During the passage B times light reflected back by an identified marker on the probe. On a stationary geometry these two experiments test a common coupling using dimensionless ratios. They need no radius, source mass, fitted force strength or synchronized clock origins.
+
+## Three readings and their implication
+
+1. Calibrate the inertia of the probe in a flat reference. Give it a locally calibrated impulse of magnitude $p$ and compare its speed $\beta c$ with light. On the local relativistic dispersion branch $m=p\sqrt{1-\beta^2}/(c\beta)$. At small momentum the curvature of a dispersion measurement is an alternative inertia calibration. Transferring this measurement to a different body requires an identified preparation.
+2. Compare the stationary pulse intervals. B emits them $\Delta\tau_B$ apart, and A receives them $\Delta\tau_A$ apart. On the common static signal path $z=\Delta\tau_B/\Delta\tau_A=N_B/N_A$, where $N$ gives the supported clocks’ rate relative to any common stationary time unit. The arbitrary choice of that unit cancels.
+3. Compare the probe's motion. For local radial reflection at passage, $D=\Delta\tau_{B,\mathrm{emit}}/\Delta\tau_{B,\mathrm{return}}$ approaches $(1+\beta_B)/(1-\beta_B)$ for an approaching probe. Both sets of timestamps are on B. Static energy conservation for universal free fall gives $N_A mc^2=N_B\gamma_Bmc^2$, hence $\beta_B^2=1-z^2$. Equivalently the two light records satisfy **$z^2(D+1)^2=4D$**. A separate local catcher measuring arriving momentum $p_B$ could compare the recoil mass with $z|p_B|/[c\sqrt{1-z^2}]$ for $0<z<1$. All three identities are conditional on the specified free motion, local mass shell and clock or reflection protocols. [Lean identities](ReleaseClock.lean)
+
+This tests the passive response to the measured metric difference. A potential drop with $z<1$ and the same detector’s positive incoming speed are the discriminating case. With equal rates the stationary comparison has no sensitivity to a nonzero potential drop between the endpoints. Clock data at two points also leave the shape of the field between them open.
+
+## Separate spherical-dust calculation
+
+B is the inner station at surveyed radius 2 and A is the outer station at 4 in the declared spherical-dust comparison. Only the stationary stamps enter the speed forecast. The independently generated flight uses the supplied spherical material, the mass counted in each source arm, and the local Hamiltonian of the fixture. A separate flat recoil with a programmed impulse of $3/4$ recovers tag masses 1 and 3 from light reflected in flight. The dust construction supplies its light law and local relativistic dispersion. [Stationary timestamps](../../radial_clock_ruler/receipt.json) · [Dust carrier and radar integrator](../../../../../interval_echo_published_records/spherical_dust/exterior_reader.py)
+
+| Source arm | Clock-only prediction for $v_B/c$ | Reconstructed passage speed, masses 1 and 3 | Changed passive potential, mass 3 |
+| --- | --- | --- | --- |
+| Ordinary | 0.20851424 to 0.20851462 | 0.2084527 to 0.2085751 | 0.1821975 to 0.1823200 |
+| Held | 0.27847969 to 0.27847996 | 0.2784178 to 0.2785402 | 0.2450463 to 0.2451687 |
+
+The changed passive control adds $m\mu/(4r)$ to the material Hamiltonian after the same flat inertia calibration. It gives the identical stationary clock readings. In the held arm, the observed energy ratio $z\gamma_B$ is 0.9999812 to 1.0000183 with common coupling, and 0.9906454 to 0.9906772 with that change. The reflection experiment distinguishes them. The altered potential is a control on the dust fixture.
+
+The moving tag follows $H=v(r)p+\sqrt{m^2+p^2}+\epsilon m\mu/r$, $v=-\sqrt{2\mu/r}$. At two events immediately before passage we integrate the outward and return null travel times to the tag's instantaneous location. B records emission and reception in bins of $10^{-12}$. Taking the interval ratio uses no matter frequency, crossing momentum or redshift forecast. The crossing event only locates the common measurement window. Halving the maximum integration step changes the stamps by at most two bins in this replay. The speed intervals include the registered bin allowance and the conversion from a finite light interval to the crossing speed. They do not constitute interval certification of the numerical differential-equation solver.
+
+For the latter conversion write $w=p/\sqrt{m^2+p^2}$. The negative derivative of echo range with respect to mean echo time gives the instantaneous inward speed $\beta=-(v+w)/(1+vw)$: the outgoing and incoming radial light speeds are $v+1$ and $v-1$. The speed from a pair of reflections is a positive time-weighted average of this value over the pair. On the sampled arcs $r\ge2$, $\mu\le1/5$, $|v|<1/2$, $|w|<1$ and $|\epsilon|\le1/4$. The Hamilton equations give $|\dot v|\le3/16$ and $|\dot w|\le1/8+1/80$. Consequently $|\dot\beta|\le (|\dot v|+|\dot w|)/(1-|v|)^2<2$ in the carrier’s time label. With both reflections within $2^{-15}$ of passage the allowance is $2^{-14}$. As an independent audit of each speed enclosure, the stationary fixture Hamiltonian gives the exact squared crossing speed $1-N_B^2/[N_A+\epsilon\mu(1/r_A-1/r_B)]^2$. Rational square-root bounds verify containment for all six flights. This check follows the echo measurement. The two changed-coupling exact speeds are 0.182259121096 and 0.245108152005. Carrier time is used to bound this simulated flight only. B's comparison uses its four proper clock stamps.
+
+## What the Reciprocal Seam observers can read
+
+The six-port probe ring starts at observer 1597173359. The two compared stocks and their respective media carry zero electric charge. Their matched nearest-neighbour exchange gives $E(k)=17-\cos k$ with equal inertia in guide units. In a commissioned field-clock comparison on the same ring, observers 1597173345 and 1597173359 record unit rate ratios in both directions for two spacings and two oscillator modes. The clock times booked circuit operations. [Full source, probe and clock definitions](../../source_force/README.md)
+
+We separately reconstruct the signed guide current from the six measured winding probabilities $p_j$, giving every outcome outside the selected one-tag sector a reported absence and zero contribution: $J=\sum_j p_j\sin(2\pi j/6)$. This uses the current of the independently calibrated nearest-neighbour guide. Switching the guard from upper single to vacancy at exposure 1/16 changes $J$ by **−0.50620859** ports per exposure for the vacancy tag and **+0.50620859** for the single tag. Fewer than 0.00049 of the total probability is outside the chosen sector per arm. Even allowing every missing result any signed speed in [−1,1] changes either contrast by less than 0.00093. Swapping tag and medium cancels the common current change on these matched input readings. The equal measured guide dispersions therefore coexist with opposite source-dependent currents.
+
+These stationary clock intervals and winding readings do not include a tag released from rest at A and identified by prompt moving reflections at B. A winding is measured over the guide and the packet covers two prepared sites. The native clock–fall ratio $z\gamma_B$ consequently remains unmeasured. The new exact endpoint identity reduces the required native test to one stationary unequal-rate exchange and one identified coasting passage with a calibrated local speed. A second probe of separately measured inertia tests universality. Match the source preparation and the support work throughout, reverse the source switch, and include a change of local contact or coupling that the detector can distinguish. Predicting these records from an independently established common matter-and-light branch would also close the passive link on its proved domain.
+
+## Replay
+
+The release is `20261203-electric-seams-v1`. The two Level 202 manifest hashes, the hashes of both input files, the raw clock bins, winding outcomes used in the contrasts and each control are specified by the [receipt](receipt.json), the [native acquisition](../../source_force/readings.json) and the [calculation](replay.py). From the research root:
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.mass_gravity.release.replay
+(cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/ReleaseClock.lean)
+```
+
+Pass `--archive '/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations'` to check both mounted manifest hashes. The two native probe panels use their published acquired observations. Fresh numerical flights and flat inertial calibrations use the separate spherical-dust construction. No physical speed in metres per second is assigned to the native guide.

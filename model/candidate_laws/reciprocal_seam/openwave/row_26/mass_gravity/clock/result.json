@@ -1,0 +1,313 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "receipt_sha256": {
+    "joint-exterior.json": "031876f0fbf03c0c35f907522b3222fe52149ee6c5e878c064d12ccfae06c439",
+    "sphere-transfer.json": "188dde7d18a526841930233a12b2dbe365e958ec61564c894677d8b9fa7bfb4d"
+  },
+  "native": {
+    "level2": {
+      "guard": 304,
+      "branch_comparisons": 192,
+      "distinct_final_material_field_and_collar_arms_per_orientation": 1,
+      "closed_material_differences": [
+        "33/2",
+        "8",
+        "-1/2"
+      ],
+      "probes": [
+        [
+          237,
+          229,
+          231
+        ],
+        [
+          319,
+          316,
+          310
+        ],
+        [
+          94,
+          82,
+          83
+        ]
+      ],
+      "three_arm_electric_marks_identical_before_after": true,
+      "measured_guard_gain": "25",
+      "reservoir_cost_per_contact_from_hand": "17/2",
+      "localized_hand_slope": [
+        "1",
+        "1"
+      ],
+      "symmetric_hand_slope": [
+        "-17/2",
+        "17/2"
+      ],
+      "finite_exposure": "1/64",
+      "finite_quadratures_by_vacancy_then_single": [
+        [
+          0.015578312012,
+          -0.13241406421
+        ],
+        [
+          0.01557783589,
+          0.13241406421
+        ]
+      ],
+      "absolute_quadrature_error_bound": "1/1000000000",
+      "symmetric_hand_changes": [
+        [
+          "17",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "17",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "17"
+        ]
+      ],
+      "parked_hand_slopes": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "3000": {
+      "guard": 1597173357,
+      "branch_comparisons": 192,
+      "distinct_final_material_field_and_collar_arms_per_orientation": 1,
+      "closed_material_differences": [
+        "33/2",
+        "8",
+        "-1/2"
+      ],
+      "probes": [
+        [
+          1597173335,
+          1597173332,
+          1597173364
+        ],
+        [
+          1597173352,
+          1597173355,
+          1597173353
+        ],
+        [
+          1597173375,
+          1597173372,
+          1597173361
+        ]
+      ],
+      "three_arm_electric_marks_identical_before_after": true,
+      "measured_guard_gain": "25",
+      "reservoir_cost_per_contact_from_hand": "17/2",
+      "localized_hand_slope": [
+        "1",
+        "1"
+      ],
+      "symmetric_hand_slope": [
+        "-17/2",
+        "17/2"
+      ],
+      "finite_exposure": "1/64",
+      "finite_quadratures_by_vacancy_then_single": [
+        [
+          0.015578312012,
+          -0.13241406421
+        ],
+        [
+          0.01557783589,
+          0.13241406421
+        ]
+      ],
+      "absolute_quadrature_error_bound": "1/1000000000",
+      "symmetric_hand_changes": [
+        [
+          "17",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "17",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "17"
+        ]
+      ],
+      "parked_hand_slopes": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "7904": {
+      "guard": 1597173357,
+      "branch_comparisons": 192,
+      "distinct_final_material_field_and_collar_arms_per_orientation": 1,
+      "closed_material_differences": [
+        "33/2",
+        "8",
+        "-1/2"
+      ],
+      "probes": [
+        [
+          1597173335,
+          1597173332,
+          1597173364
+        ],
+        [
+          1597173352,
+          1597173355,
+          1597173353
+        ],
+        [
+          1597173375,
+          1597173372,
+          1597173361
+        ]
+      ],
+      "three_arm_electric_marks_identical_before_after": true,
+      "measured_guard_gain": "25",
+      "reservoir_cost_per_contact_from_hand": "17/2",
+      "localized_hand_slope": [
+        "1",
+        "1"
+      ],
+      "symmetric_hand_slope": [
+        "-17/2",
+        "17/2"
+      ],
+      "finite_exposure": "1/64",
+      "finite_quadratures_by_vacancy_then_single": [
+        [
+          0.015578312012,
+          -0.13241406421
+        ],
+        [
+          0.01557783589,
+          0.13241406421
+        ]
+      ],
+      "absolute_quadrature_error_bound": "1/1000000000",
+      "symmetric_hand_changes": [
+        [
+          "17",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "17",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "17"
+        ]
+      ],
+      "parked_hand_slopes": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ]
+    }
+  },
+  "synthetic_static_clock_control": {
+    "expected_cross_ratio": "-32",
+    "source_masses": [
+      "1/6",
+      "1/24",
+      "7/66",
+      "15/88"
+    ],
+    "control_mass_per_energy": "1/132",
+    "clock_bins": [
+      {
+        "emitted": 100000000,
+        "received": [
+          290114939,
+          394995824
+        ],
+        "round_trip": 413132359
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          238282259,
+          339363371
+        ],
+        "round_trip": 403238110
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          266903144,
+          369826515
+        ],
+        "round_trip": 408308183
+      },
+      {
+        "emitted": 100000000,
+        "received": [
+          291525679,
+          396537094
+        ],
+        "round_trip": 413434892
+      }
+    ],
+    "cross_ratio_enclosure": [
+      -32.0023770652,
+      -31.9976779213
+    ],
+    "fourth_forecast": [
+      1.1027396014,
+      1.1027398595
+    ],
+    "fourth_observed": [
+      1.1027396419,
+      1.1027398142
+    ],
+    "wrong_last_source_bins": {
+      "emitted": 100000000,
+      "received": [
+        288701578,
+        393452953
+      ],
+      "round_trip": 412829904
+    },
+    "sign_reversal": [
+      1.0972849706,
+      1.0972851423
+    ]
+  }
+}

@@ -17,6 +17,10 @@ python3 -I -B model/candidate_laws/reciprocal_seam/openwave/row_26/submission_pr
 
 The optional `--camera /path/to/face.json` rebuilds the 30 contacts from the [pinned Collider camera](https://github.com/muellerberndt/large-defect-collider/blob/31e3107462eb233a048f0fa51dd4128b2e8cfabd/docs/LSS/data/player-electric/face.json). The checker uses exact fractions and a new star-mesh implementation. It shares the published input records with the original Laplacian calculation. To type-check the theorem in the [source checkout](https://github.com/FloatingPragma/observer-patch-holography/tree/0c1d77453b3fdd60607a2892925678f747925ba7), run `cd Lean && lake build ObserverPatchHolography.EinsteinBranch.HolographicShellScaling`.
 
+## Matched work, clock and recoil tests
+
+The reservoir comparisons now have a finite source control, two kinds of clock hand and an independently timed release test. The shared final guard requires a matched initial reading for every work difference. The zero-work mixtures distinguish equal sector weight, and the spherical-dust release distinguishes a universal passive coupling from an added probe potential. On Reciprocal Seam the available matter hand shifts by contact and the moving crossing still lacks a qualified clock. [Derivation, data, controls and three Lean checks](../mass_gravity/README.md)
+
 ## Earlier source and geometry tests
 
 **Interior survey and held clock.** The fixed 98-event chart places every plotted event outside the interior. Of the other 37 records, 30 are excluded by witnessed dependencies alone, and all 37 by the faithful-order reading. A range-only survey establishes the centre and quarter-radius in a synthetic comparison on the two supplied metrics, then the independently read clock separates them. Native interior placement and source-to-metric normalization remain unestablished. [Placement audit and controlled comparison](../../row_26/interior_clock_locator/README.md)

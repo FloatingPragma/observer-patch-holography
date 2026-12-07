@@ -1,0 +1,275 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "source_files": {
+    "source_force/readings.json": "057bf8aba01105f24e0ecc7b9d6c65164b4bcf9468a74ab3aa71d51e8d8fee33",
+    "radial_clock_ruler/receipt.json": "e62a058f522b4ae601c3f49b5f5242b9a47546dad7b64328226dbb9416ee0c11"
+  },
+  "native": {
+    "named_clock_stations": [
+      1597173345,
+      1597173359
+    ],
+    "ring": [
+      1597173359,
+      1597173356,
+      1597173345,
+      1597173347,
+      1597173346,
+      1597173358
+    ],
+    "mode_rates": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "probes": [
+      {
+        "tag": 0,
+        "medium": 4,
+        "current_change": -0.5062085940658144,
+        "all_bounded_assignments": [
+          -0.5071377957658144,
+          -0.5052793923658144
+        ],
+        "current_change_units_sqrt3_over_2": "-5845193361/10000000000",
+        "outside_probabilities": [
+          0.0004437122,
+          0.0004854875
+        ]
+      },
+      {
+        "tag": 4,
+        "medium": 0,
+        "current_change": 0.5062085940658144,
+        "all_bounded_assignments": [
+          0.5052793923658144,
+          0.5071377957658144
+        ],
+        "current_change_units_sqrt3_over_2": "5845193361/10000000000",
+        "outside_probabilities": [
+          0.0004854875,
+          0.0004437122
+        ]
+      }
+    ],
+    "common_guide_current_change": 0,
+    "local_coincident_moving_reflector_read": false
+  },
+  "flat_recoil": {
+    "1": {
+      "kick": "3/4",
+      "emitted": [
+        -2000000000000,
+        -400000000000
+      ],
+      "received": [
+        2000000000000,
+        2400000000000
+      ],
+      "mass_bounds": [
+        0.9999999999947916,
+        1.0000000000052083
+      ]
+    },
+    "3": {
+      "kick": "3/4",
+      "emitted": [
+        -2000000000000,
+        -757464374964
+      ],
+      "received": [
+        2000000000000,
+        2757464374964
+      ],
+      "mass_bounds": [
+        2.9999999999780913,
+        3.000000000030661
+      ]
+    }
+  },
+  "dust_tick": 1e-12,
+  "dust_reflection_window": 3.0517578125e-05,
+  "dust": [
+    {
+      "arm": "ordinary",
+      "emitted_gap": 100000000,
+      "received_gap": 102247472,
+      "predicted_speed_bounds": [
+        0.20851424922093575,
+        0.20851461217297346
+      ],
+      "drops": [
+        {
+          "inertial_mass": 1,
+          "extra_potential": 0,
+          "audited_exact_fixture_speed": 0.208514414057,
+          "final_over_initial_clock_weighted_energy": [
+            0.9999865188903223,
+            1.0000132644268933
+          ],
+          "emitted": [
+            -37572382,
+            -18786195
+          ],
+          "received": [
+            -24607087,
+            -12303542
+          ],
+          "echo_speed_bounds": [
+            0.20851379484390536,
+            0.20851405216358893
+          ],
+          "crossing_speed_bounds": [
+            0.20845275968765536,
+            0.20857508731983893
+          ]
+        },
+        {
+          "inertial_mass": 3,
+          "extra_potential": 0,
+          "audited_exact_fixture_speed": 0.208514414057,
+          "final_over_initial_clock_weighted_energy": [
+            0.9999865188903223,
+            1.0000132644268933
+          ],
+          "emitted": [
+            -37572382,
+            -18786195
+          ],
+          "received": [
+            -24607087,
+            -12303542
+          ],
+          "echo_speed_bounds": [
+            0.20851379484390536,
+            0.20851405216358893
+          ],
+          "crossing_speed_bounds": [
+            0.20845275968765536,
+            0.20857508731983893
+          ]
+        },
+        {
+          "inertial_mass": 3,
+          "extra_potential": 0.25,
+          "audited_exact_fixture_speed": 0.182259121096,
+          "final_over_initial_clock_weighted_energy": [
+            0.9946680671621957,
+            0.9946910848941308
+          ],
+          "emitted": [
+            -36462060,
+            -18231033
+          ],
+          "received": [
+            -25219964,
+            -12609981
+          ],
+          "echo_speed_bounds": [
+            0.18225862252889902,
+            0.18225888192377618
+          ],
+          "crossing_speed_bounds": [
+            0.18219758737264902,
+            0.18231991708002618
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "held",
+      "emitted_gap": 100000000,
+      "received_gap": 104118720,
+      "predicted_speed_bounds": [
+        0.278479691715416,
+        0.2784799514696494
+      ],
+      "drops": [
+        {
+          "inertial_mass": 1,
+          "extra_potential": 0,
+          "audited_exact_fixture_speed": 0.278479838423,
+          "final_over_initial_clock_weighted_energy": [
+            0.9999812545979484,
+            1.0000182614096074
+          ],
+          "emitted": [
+            -40363611,
+            -20181813
+          ],
+          "received": [
+            -22779549,
+            -11389772
+          ],
+          "echo_speed_bounds": [
+            0.278478884883,
+            0.2784791382754899
+          ],
+          "crossing_speed_bounds": [
+            0.27841784972675,
+            0.2785401734317399
+          ]
+        },
+        {
+          "inertial_mass": 3,
+          "extra_potential": 0,
+          "audited_exact_fixture_speed": 0.278479838423,
+          "final_over_initial_clock_weighted_energy": [
+            0.9999812545979484,
+            1.0000182614096074
+          ],
+          "emitted": [
+            -40363611,
+            -20181813
+          ],
+          "received": [
+            -22779549,
+            -11389772
+          ],
+          "echo_speed_bounds": [
+            0.278478884883,
+            0.2784791382754899
+          ],
+          "crossing_speed_bounds": [
+            0.27841784972675,
+            0.2785401734317399
+          ]
+        },
+        {
+          "inertial_mass": 3,
+          "extra_potential": 0.25,
+          "audited_exact_fixture_speed": 0.245108152005,
+          "final_over_initial_clock_weighted_energy": [
+            0.9906454673549879,
+            0.9906771469412418
+          ],
+          "emitted": [
+            -38761289,
+            -19380651
+          ],
+          "received": [
+            -23500455,
+            -11750226
+          ],
+          "echo_speed_bounds": [
+            0.24510737204974087,
+            0.24510762902941316
+          ],
+          "crossing_speed_bounds": [
+            0.24504633689349087,
+            0.24516866418566316
+          ]
+        }
+      ]
+    }
+  ]
+}

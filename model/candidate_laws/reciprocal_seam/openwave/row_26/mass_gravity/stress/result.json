@@ -1,0 +1,199 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "preparation_sha256": "188dde7d18a526841930233a12b2dbe365e958ec61564c894677d8b9fa7bfb4d",
+  "original_arms_sha256": "031876f0fbf03c0c35f907522b3222fe52149ee6c5e878c064d12ccfae06c439",
+  "panels": {
+    "level2": {
+      "guard": 304,
+      "common_final_vacancy": 304,
+      "arms": [
+        {
+          "reservoir": 237,
+          "degree": 1,
+          "electric": "0",
+          "load": "16",
+          "exchange": "1/2"
+        },
+        {
+          "reservoir": 319,
+          "degree": 2,
+          "electric": "0",
+          "load": "8",
+          "exchange": "0"
+        },
+        {
+          "reservoir": 94,
+          "degree": 3,
+          "electric": "0",
+          "load": "0",
+          "exchange": "-1/2"
+        }
+      ]
+    },
+    "level202-r3000": {
+      "guard": 1597173357,
+      "common_final_vacancy": 1597173357,
+      "arms": [
+        {
+          "reservoir": 1597173335,
+          "degree": 1,
+          "electric": "0",
+          "load": "16",
+          "exchange": "1/2"
+        },
+        {
+          "reservoir": 1597173352,
+          "degree": 2,
+          "electric": "0",
+          "load": "8",
+          "exchange": "0"
+        },
+        {
+          "reservoir": 1597173375,
+          "degree": 3,
+          "electric": "0",
+          "load": "0",
+          "exchange": "-1/2"
+        }
+      ]
+    },
+    "level202-r7904": {
+      "guard": 1597173357,
+      "common_final_vacancy": 1597173357,
+      "arms": [
+        {
+          "reservoir": 1597173335,
+          "degree": 1,
+          "electric": "0",
+          "load": "16",
+          "exchange": "1/2"
+        },
+        {
+          "reservoir": 1597173352,
+          "degree": 2,
+          "electric": "0",
+          "load": "8",
+          "exchange": "0"
+        },
+        {
+          "reservoir": 1597173375,
+          "degree": 3,
+          "electric": "0",
+          "load": "0",
+          "exchange": "-1/2"
+        }
+      ]
+    }
+  },
+  "balanced_mixtures": [
+    {
+      "weights": [
+        "0",
+        "1/17",
+        "16/17"
+      ],
+      "terms": {
+        "load": "8/17",
+        "exchange": "-8/17",
+        "electric": "0"
+      },
+      "material_work": "0",
+      "material_dial_readings": [
+        "0",
+        "1/17",
+        "-1/17",
+        "0"
+      ],
+      "vacancy_entropy_before_nats": 0.223718076066,
+      "vacancy_entropy_after_nats": 0,
+      "arm_and_vacancy_joint_entropy_change_nats": 0
+    },
+    {
+      "weights": [
+        "1/34",
+        "0",
+        "33/34"
+      ],
+      "terms": {
+        "load": "8/17",
+        "exchange": "-8/17",
+        "electric": "0"
+      },
+      "material_work": "0",
+      "material_dial_readings": [
+        "0",
+        "1/17",
+        "-1/17",
+        "0"
+      ],
+      "vacancy_entropy_before_nats": 0.13269142084,
+      "vacancy_entropy_after_nats": 0,
+      "arm_and_vacancy_joint_entropy_change_nats": 0
+    }
+  ],
+  "interior_entropy_test": {
+    "midpoint": [
+      "1/68",
+      "1/34",
+      "65/68"
+    ],
+    "direction": [
+      1,
+      -2,
+      1
+    ],
+    "material_work_slope": 0,
+    "initial_vacancy_entropy_slope_log_argument": "4/65",
+    "neighbouring_ensembles": [
+      {
+        "weights": [
+          "1/136",
+          "3/68",
+          "129/136"
+        ],
+        "terms": {
+          "load": "8/17",
+          "exchange": "-8/17",
+          "electric": "0"
+        },
+        "material_work": "0",
+        "material_dial_readings": [
+          "0",
+          "1/17",
+          "-1/17",
+          "0"
+        ],
+        "vacancy_entropy_before_nats": 0.223931672662,
+        "vacancy_entropy_after_nats": 0,
+        "arm_and_vacancy_joint_entropy_change_nats": 0
+      },
+      {
+        "weights": [
+          "3/136",
+          "1/68",
+          "131/136"
+        ],
+        "terms": {
+          "load": "8/17",
+          "exchange": "-8/17",
+          "electric": "0"
+        },
+        "material_work": "0",
+        "material_dial_readings": [
+          "0",
+          "1/17",
+          "-1/17",
+          "0"
+        ],
+        "vacancy_entropy_before_nats": 0.182265322747,
+        "vacancy_entropy_after_nats": 0,
+        "arm_and_vacancy_joint_entropy_change_nats": 0
+      }
+    ]
+  }
+}

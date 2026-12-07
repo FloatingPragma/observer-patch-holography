@@ -48,6 +48,34 @@ def predicted_distance_ratios(z, names, matter, h0_times_rd):
     return np.array(values)
 
 
+def angular_radial_shape(z, names, observed, covariance, matter):
+    """Test DM/DH at each paired redshift without estimating a distance scale."""
+    pairs = []
+    contrasts = []
+    for redshift in np.unique(z):
+        positions = {name: i for i, name in enumerate(names) if z[i] == redshift}
+        if not {"DM_over_rs", "DH_over_rs"} <= positions.keys():
+            continue
+        i, j = positions["DM_over_rs"], positions["DH_over_rs"]
+        # F_AP = E(z) integral_0^z du/E(u) for a flat background.
+        shape = expansion(redshift, matter) * quad(lambda u: 1 / expansion(u, matter), 0, redshift)[0]
+        contrast = np.zeros(len(z))
+        contrast[i], contrast[j] = 1, -shape
+        pairs.append({"z": float(redshift), "measured_DM_over_DH": float(observed[i] / observed[j]),
+                      "predicted_DM_over_DH": float(shape)})
+        contrasts.append(contrast)
+    matrix = np.array(contrasts)
+    residual = matrix @ observed
+    projected = matrix @ covariance @ matrix.T
+    whitened = solve_triangular(np.linalg.cholesky(projected), residual, lower=True)
+    for scale in (60.0 * RD, 75.0 * RD):
+        prediction = predicted_distance_ratios(z, names, matter, scale)
+        if not np.allclose(matrix @ prediction, 0, rtol=0, atol=4e-14):
+            raise ValueError("The radial/angular comparison retained a common distance scale")
+    return {"pairs": pairs, "linear_residuals": residual.tolist(), "covariance": projected.tolist(),
+            "chi_squared": float(whitened @ whitened), "contrasts": len(pairs)}
+
+
 def read_bao():
     for filename, expected in BAO_FILES.items():
         if sha256((BAO_DIRECTORY / filename).read_bytes()).hexdigest() != expected:
@@ -171,6 +199,10 @@ def compare():
         "redshift_of_OPH_transition": float(model["conditional_dust_history"]["acceleration_transition_redshift"]),
         "redshifts": z.tolist(), "quantity": names.tolist(),
         "DESI_DR2_BAO": likelihood(z, names, *baoonly, cases),
+        "DESI_DR2_angular_radial_shape": {
+            "shared_OPH_and_Planck_matter_fraction": angular_radial_shape(z, names, *baoonly, matter),
+            "flat_matter_only_control": angular_radial_shape(z, names, *baoonly, 1.0),
+        },
         "DESI_DR2_galaxies_plus_Lyman_alpha_full_shape": likelihood(z, names, *fullshape, cases),
         "structure_assumptions": "GR linear growing mode for pressureless matter, normalized with Planck sigma8. "
                                  "With the same matter fraction the normalized OPH and Planck curves coincide. "

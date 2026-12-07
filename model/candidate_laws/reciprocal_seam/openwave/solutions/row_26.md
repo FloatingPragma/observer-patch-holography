@@ -1,5 +1,7 @@
 # Row 26 · Newton limit
 
+[Matched source, clock and release experiments](../row_26/mass_gravity/README.md) now give a zero-work control with opposite sector shifts of 8/17, a four-reading clock test without a fitted mass scale, and a crossing speed forecast from two clocks. The forecast succeeds on the spherical-dust control. The two registered native clock preparations do not share a common rate response to the source.
+
 **Static theorem.** Scalar radial composition and degree-minus-one scaling determine the inverse-radius potential. Positive stiffness and the same mass coupling for source and probe give inward inverse-square release. Clock readings at two separate radii verify the non-dyadic prediction on spherical dust. The directly tested Level 202 hop annuli violate the required scaling. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)
 
 **What can two clocks establish?** Two clock records and reciprocal light bearings recover the mass length without either surveyed radius on the spherical-dust construction. The ordinary clock mass and shared-source counts predict four separate releases and a held lensing angle. On Reciprocal Seam the matched-marginal entropy variation is stationary, and a transverse clock can distinguish effective continuums with identical causal records. The native ordinary source-to-geometry calibration is still open. [Measurements, proof and controls](../experiments/gravity_records/README.md)

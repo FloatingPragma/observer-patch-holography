@@ -1,5 +1,7 @@
 # Row 27 · Local metric effects
 
+[Independent rate and moving-echo comparison](../row_26/mass_gravity/README.md). A commissioned native matter hand resolves the reservoir vacancy in one quadrature, while a second preparation retains its slope. On a separate spherical-dust exterior, two stationary clock records predict the speed a receiving observer measures with a moving echo.
+
 **Well-posed on observer records.** Official requirement ([OW-27](../../../../evaluation/openwave_criteria.json)):
 "Measure local curved-metric phenomena with material clocks and light, such as bending, gravitational redshift or
 Shapiro delay." [All rows](README.md)
