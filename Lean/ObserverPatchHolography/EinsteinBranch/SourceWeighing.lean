@@ -42,7 +42,7 @@ theorem zero_work_sectors (p q r : ℝ) (norm : p + q + r = 1)
 
 /-- Vary an interior tag distribution by (+t,-2t,+t). Both sector energies
 are constant along this line. The entropy of the initially observed location
-can still vary at first order. -/
+can vary at first order. -/
 theorem location_entropy_slope {p q r : ℝ} (hp : 0 < p) (hq : 0 < q) (hr : 0 < r) :
     HasDerivAt (fun t : ℝ =>
       Real.negMulLog (p + t) + Real.negMulLog (q - 2*t) + Real.negMulLog (r+t))
@@ -73,7 +73,7 @@ theorem sector_gain_bound (a b observed error ε : ℝ)
   apply abs_le.mpr
   constructor <;> linarith
 
-/-- On a previously established linear two-sector source, an ordinary
+/-- On a linear two-sector source, with linearity established separately, an ordinary
 pure-load reference and the balanced null determine the response everywhere
 on that span. The ordinary strength is independently given. -/
 theorem ordinary_and_null_suffice (a b ordinary : ℝ)
