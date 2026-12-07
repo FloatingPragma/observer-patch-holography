@@ -72,21 +72,3 @@ python3 -B -m model.candidate_laws.reciprocal_seam.openwave.field_matter_respons
 python3 -B -m pytest -q -W error "$P"
 (cd Lean && lake env lean -DwarningAsError=true "../$P/FieldMatterResponse.lean")
 ~~~
-
-### Local validation
-
-The bounded commands ran offline with Node 22.22.3, Python 3.14 and Lean 4.29.1. Collider replay took 0.24 s, independent replay 1.30 s, the three scientific tests 2.78 s, and the warning-as-error proof check 5.25 s with the existing Mathlib cache at the same manifest. Durations are elapsed wall time from local runs.
-
-| Command from the named root | Result |
-| --- | --- |
-| OPH `python3 -B -m model evaluate --check` | Current, 5.71 s |
-| OPH `python3 -B tools/check_observables.py`, `python3 -B tools/check_private_links.py`, `python3 -B tools/check_docs_policy.py` | Passed in 0.16 s, 2.33 s and 0.08 s |
-| OPH `python3 -B tools/check_axiom_consistency.py --check-inventory` | Passed after the owning generator added exactly this README to the inventory. The untouched base also passed. |
-| OPH `python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_04.flux_phase`, `python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_05.stationary_source`, `python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_01.seam_field.native` | Passed in 1.07 s, 1.02 s and 1.26 s |
-| OPH `node model/candidate_laws/reciprocal_seam/openwave/row_30/weak_pair_transport.mjs --verify` and `python3 -B model/candidate_laws/reciprocal_seam/openwave/row_30/check_weak_pair_transport.py` | Passed with the sibling Collider in 0.64 s and 0.09 s |
-| OPH `python3 -B -m model.candidate_laws.reciprocal_seam.coupled.electric_audit --verify` | The C++ replay requires `openssl/sha.h`. Both this branch and untouched base stopped at that missing header, in 6.44 s and 3.75 s. |
-| OPH `python3 -B -m pytest -q -W error -p no:cacheprovider model` | Both this branch and the untouched base stopped on the same three collection errors, missing `camb` in two tests and a pytest deprecation in one. Runtime 31.03 s and 28.38 s. |
-| Collider `node tools/test.mjs --help` and `node tools/test.mjs` | Help passed. Offline suite outside the sandbox took 63.34 s and reported 23 passes, 1 failure, 7 skips. Cargo was unavailable, so no fresh module or native runner existed. Fresh-module parity failed and native/CLI-dependent checks skipped. The chart-margin example skipped for missing `scs`. |
-| Collider `python3 -B tools/check-rer.py "$OPH_ROOT"` and `node tools/verify-electric.mjs` | Explicit comparison against the real OPH path passed the source-byte check. Both commands stopped at the missing native runner, in 0.25 s and 0.04 s. The bounded package independently checked the shipped Wasm domain. |
-| OPH `python3 -B tools/run_mandatory_suite.py` | Incomplete. The suite passed the inventory test after resuming with a writable checkout, and passed the Lean style gate from a path outside the hidden worktree directory. The scattering check passed after attaching the existing Mathlib package cache. The run passed all 35 preceding steps and was stopped at the stationary Whitney group when it attempted an unrelated fresh Lean build under the temporary checkout. Later steps remain unverified. |
-| OPH `git diff --check` and staged equivalent | Passed. |
