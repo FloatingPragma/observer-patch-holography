@@ -156,9 +156,9 @@ def retag_urls_only(repo_root: Path, from_release_id: str | None, current_releas
 
 
 def release_url_pattern(release_id: str) -> re.Pattern[str]:
-    """Match repository URLs pinned to ``release_id`` (``blob/<id>/`` or ``tree/<id>/``)."""
+    """Match an exact release tag in a path or at the end of a TeX citation URL."""
     return re.compile(
-        r"(%s(?:blob|tree)/)%s(?=/)" % (re.escape(REPOSITORY_URL_FRAGMENT), re.escape(release_id))
+        r"(%s(?:blob|tree)/)%s(?=[/?#}\s]|$)" % (re.escape(REPOSITORY_URL_FRAGMENT), re.escape(release_id))
     )
 
 
