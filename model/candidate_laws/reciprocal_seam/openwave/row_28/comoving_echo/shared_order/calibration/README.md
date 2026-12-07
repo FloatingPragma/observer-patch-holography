@@ -16,7 +16,7 @@ For a departure and return with local phases p and q, the local midpoint is (p+q
 
 Set the origin of O’s two-pulse hand at its first reading. For each leaf, fit just a positive gain and an offset from the two O→leaf→O brackets starting at O’s versions zero and six. The fitted gains, in O’s phase units per leaf radian, are 2.000520, 1.999519 and 1.999448 for A, B and C. All remaining eligible prompt brackets are predictions. They share time samples, so the count below carries no assumption of 56 statistically independent trials.
 
-| Comparison | Result in calibrated O radians |
+| Test or control | Result in calibrated O radians |
 |---|---|
 | 36 held direct and 20 held two-hop brackets | All within their joint phase boxes. The worst chord residual is 0.010998 against a bound of 0.032835. |
 | Two independent edge calibrations closing O–A–B–O and O–A–C–O | Loop gains are 0.999378 and 0.999862. The largest interpolated return discrepancy at the three interior marks is 0.007531. |
