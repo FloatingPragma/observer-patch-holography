@@ -39,21 +39,28 @@ def phase_arcs(cosine, sine_sign):
     return arcs
 
 
-def reconstruct(initial, final, probability_allowance):
-    """Read the generator coefficient and the clock phase modulo one turn.
-
-    The commissioned preparation is w0 and the analyzer angle is -pi/2.
-    The input contains no exposure, link setting, owner sign or reference rate.
-    """
-    error = Fraction(str(probability_allowance))
+def generator_reading(initial, flux, singlet, error):
+    """Return coefficient and displacement intervals using the two generator terms."""
     if not 0 <= error < 1:
         raise ValueError("Invalid probability allowance")
     p0 = probability_band(initial["flux"], error)
     e0 = probability_band(initial["phase"], error)
     if p0[1] != 1 or not e0[0] <= Fraction(1, 2) <= e0[1]:
         raise ValueError("Initial readings exclude the commissioned preparation")
+    drop = p0[0]-flux[1], p0[1]-flux[0]
+    if drop[0] <= 0:
+        return None, drop
+    change = singlet[0]-e0[1], singlet[1]-e0[0]
+    slopes = [b/d for b in change for d in drop]
+    return (min(slopes), max(slopes)), drop
+
+
+def reconstruct(initial, final, probability_allowance):
+    """Read the coefficient and phase modulo one turn for w0 and analyzer -pi/2."""
+    error = Fraction(str(probability_allowance))
     p = probability_band(final["flux"], error)
     e = probability_band(final["phase"], error)
+    coefficient, (d_lo, d_hi) = generator_reading(initial, p, e, error)
     y = probability_band(final["phase_y"], error)
 
     # The three terminal projectors measure mutually perpendicular Bloch axes.
@@ -61,13 +68,8 @@ def reconstruct(initial, final, probability_allowance):
     if not sum(lo for lo, _ in coordinates) <= 1 <= sum(hi for _, hi in coordinates):
         raise ValueError("The three terminal queries exclude a pure clock orbit")
 
-    # H = E + lambda P conserves the sum of its two readings.
-    d_lo, d_hi = p0[0]-p[1], p0[1]-p[0]
-    if d_lo <= 0:
+    if coefficient is None:
         return {"status": "unresolved flux displacement"}
-    b_lo, b_hi = e[0]-e0[1], e[1]-e0[0]
-    slopes = [b/d for b in (b_lo, b_hi) for d in (d_lo, d_hi)]
-    coefficient = min(slopes), max(slopes)
     l2_lo, l2_hi = square(coefficient)
     # cos(phi) = 1 - 2 (1 + lambda^2) D. The sign of sin(phi) is the
     # sign of 1 - 2 p_Y at the commissioned negative analyzer angle.

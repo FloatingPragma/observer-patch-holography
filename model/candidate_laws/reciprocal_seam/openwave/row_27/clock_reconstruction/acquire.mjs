@@ -150,7 +150,11 @@ function emit(name, data) {
         const actual = Array.isArray(got) ? got : [got];
         const reference = Array.isArray(value) ? value : [value];
         assert.equal(actual.length,reference.length);
-        assert.ok(actual.every((p,j) => typeof p === 'number' && Math.abs(p-reference[j]) <= 1e-12));
+        assert.ok(actual.every((p,j) => Number.isFinite(p) && 0 <= p && p <= 1 && Math.abs(p-reference[j]) <= 1e-12));
+        if (Array.isArray(value)) {
+          assert.equal(actual[2], 0, 'refusal branch on an admitted clock query');
+          assert.ok(Math.abs(actual[0]+actual[1]-1) <= NUMERICAL_TOLERANCE);
+        }
         retained.cohorts[i][epoch][reader] = value;
       }
     }

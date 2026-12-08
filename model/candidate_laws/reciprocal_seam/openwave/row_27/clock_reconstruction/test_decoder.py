@@ -139,6 +139,50 @@ class ClockExperimentTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "withheld singlet"):
                 experiment.score(modified, settings)
 
+    def test_forecast_runs_with_withheld_columns_removed(self):
+        data = json.loads((experiment.HERE/"observations.json").read_bytes())
+        key = json.loads((experiment.HERE/"scoring.json").read_bytes())
+        expected = experiment.score(data, key)["held_out_singlet_forecasts"]
+        rows, visits = experiment.indexed(data["cohorts"]), experiment.indexed(key["cohorts"])
+        for name, visit in visits.items():
+            del visit["lambda"]
+            del rows[name]["final"]["phase_y"]
+            if visit["suite"] == "crossed":
+                del rows[name]["final"]["phase"]
+        forecasts = experiment.forecast_panels(rows, visits, Fraction(str(data["probability_allowance"])))
+        self.assertEqual(len(forecasts), 12)
+        for record in expected:
+            replay = forecasts[record["id"]]
+            self.assertEqual((replay["training_id"], replay["predicted"]),
+                             (record["training_id"], record["predicted"]))
+
+    def test_equal_generator_at_other_endpoint_is_not_a_matched_calibration(self):
+        data = json.loads((experiment.HERE/"observations.json").read_bytes())
+        key = json.loads((experiment.HERE/"scoring.json").read_bytes())
+        visits = [r for r in key["cohorts"] if r["suite"] == "crossed" and r["exposure_over_pi"] == [1, 3]]
+        first = next(r for r in visits if (r["owner"], r["flux_thirds"]) == (1, 3))
+        other = next(r for r in visits if (r["owner"], r["flux_thirds"]) == (66, -3))
+        self.assertEqual(first["lambda"], other["lambda"])
+        first["preparation"] = other["preparation"]
+        with self.assertRaisesRegex(ValueError, "preparation label"):
+            experiment.score(data, key)
+
+    def test_zero_exposure_checks_each_query_even_when_the_inverse_is_unresolved(self):
+        data = json.loads((experiment.HERE/"observations.json").read_bytes())
+        key = json.loads((experiment.HERE/"scoring.json").read_bytes())
+        zero = next(s for s in key["cohorts"] if s["exposure_over_pi"][0] == 0)
+        target = experiment.indexed(data["cohorts"])[zero["id"]]
+        for field in ("phase", "phase_y"):
+            with self.subTest(field=field):
+                original = target["final"].copy()
+                target["final"].update(flux=0.9999)
+                target["final"][field] = 0.51
+                self.assertEqual(reconstruct(target["initial"], target["final"], data["probability_allowance"]),
+                                 {"status": "unresolved flux displacement"})
+                with self.assertRaisesRegex(ValueError, "zero-exposure"):
+                    experiment.score(data, key)
+                target["final"] = original
+
 
 if __name__ == "__main__":
     unittest.main()

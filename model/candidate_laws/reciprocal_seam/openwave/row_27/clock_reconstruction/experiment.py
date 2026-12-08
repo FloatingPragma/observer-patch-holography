@@ -8,7 +8,8 @@ from fractions import Fraction
 from pathlib import Path
 
 from model.candidate_laws.reciprocal_seam.openwave.receipts import matches
-from .decoder import decimal_band, probability_band, reconstruct
+from tools.strict_json import load, loads
+from .decoder import decimal_band, generator_reading, probability_band, reconstruct
 
 HERE = Path(__file__).resolve().parent
 
@@ -40,13 +41,79 @@ def overlaps(left, right):
     return left[0] <= right[1] and right[0] <= left[1]
 
 
+def marked_preparation(setting):
+    owner, flux, coupling = (setting[k] for k in ("owner", "flux_thirds", "coupling"))
+    if setting["preparation"] != f"owner:{owner}/flux:{flux}/coupling:{coupling}":
+        raise ValueError(f"{setting['id']}: preparation label differs from its marked endpoint or controls")
+    return owner, flux, coupling
+
+
+def forecast_panels(rows, settings, error):
+    """Forecast all crossed panels from the calibration visits and target flux alone."""
+    calibration = {}
+    seen = set()
+    forecasts = {}
+    for name, setting in settings.items():
+        if setting["suite"] == "archive" and setting["exposure_over_pi"] == [1, 2]:
+            group = marked_preparation(setting)
+            if group in calibration:
+                raise ValueError(f"{group}: ambiguous calibration cohort")
+            calibration[group] = name
+    for name, setting in sorted(settings.items()):
+        if setting["suite"] != "crossed" or setting["exposure_over_pi"][0] == 0:
+            continue
+        group = marked_preparation(setting)
+        visit = (*group, tuple(setting["exposure_over_pi"]))
+        if visit in seen or group not in calibration:
+            raise ValueError(f"{name}: repeated visit or missing matched calibration")
+        seen.add(visit)
+        training = calibration[group]
+        source, target = rows[training], rows[name]
+        if (source["owner"], target["owner"]) != (setting["owner"], setting["owner"]):
+            raise ValueError(f"{name}: calibration and target must belong to the same endpoint")
+        source_flux = probability_band(source["final"]["flux"], error)
+        source_singlet = probability_band(source["final"]["phase"], error)
+        coefficient, _ = generator_reading(source["initial"], source_flux, source_singlet, error)
+        if coefficient is None:
+            raise ValueError(f"{training}: unresolved calibration displacement")
+        initial, flux = target["initial"], target["final"]["flux"]
+        forecasts[name] = {"training_id": training,
+                           "predicted": forecast_singlet(decimal_band(*coefficient), initial, flux, error),
+                           "reference": forecast_singlet([-.5, -.5], initial, flux, error)}
+    enrolled = {(owner, flux, 1, duration) for owner in (1, 66) for flux in (-3, 0, 3)
+                for duration in ((1, 3), (5, 8))}
+    if seen != enrolled:
+        raise ValueError("Incomplete crossed forecast grid")
+    return forecasts
+
+
+def check_zero_controls(rows, settings, error):
+    """At zero exposure all generators return exactly the commissioned w0 readings."""
+    controls = set()
+    for name, setting in settings.items():
+        if setting["exposure_over_pi"][0] != 0:
+            continue
+        group = marked_preparation(setting)
+        if group in controls or setting["suite"] != "crossed":
+            raise ValueError(f"{name}: unexpected zero-exposure control")
+        controls.add(group)
+        for field, expected in (("flux", 1), ("phase", Fraction(1, 2)), ("phase_y", Fraction(1, 2))):
+            lo, hi = probability_band(rows[name]["final"][field], error)
+            if not lo <= expected <= hi:
+                raise ValueError(f"{name}: zero-exposure {field} excludes the initial word")
+    if controls != {(owner, flux, 1) for owner in (1, 66) for flux in (-3, 3)}:
+        raise ValueError("Incomplete zero-exposure control grid")
+
+
 def score(observations, key):
-    readings = read_observations(observations)
     rows = indexed(observations["cohorts"])
     settings = indexed(key["cohorts"])
     if rows.keys() != settings.keys():
         raise ValueError("Observation and setting IDs differ")
     error = Fraction(str(observations["probability_allowance"]))
+    predictions = forecast_panels(rows, settings, error)
+    check_zero_controls(rows, settings, error)
+    readings = read_observations(observations)
     coefficients = sorted({setting["lambda"] for setting in settings.values()})
     resolved = 0
     widths = []
@@ -72,26 +139,20 @@ def score(observations, key):
         widths.append(band[1]-band[0])
         phase_widths.append(sum(hi-lo for lo, hi in arcs))
 
-    calibration = {}
-    for name, setting in settings.items():
-        if setting["suite"] == "archive" and setting["exposure_over_pi"] == [1, 2]:
-            group = setting["preparation"]
-            if group in calibration:
-                raise ValueError(f"{group}: ambiguous calibration cohort")
-            calibration[group] = name
     forecasts = []
     short_drops = []
-    for name, setting in sorted(settings.items()):
-        if setting["suite"] != "crossed" or setting["exposure_over_pi"][0] == 0:
-            continue
-        training = calibration[setting["preparation"]]
+    containment_margins = []
+    for name, prediction in predictions.items():
+        setting = settings[name]
         row = rows[name]
-        band = forecast_singlet(readings[training]["coefficient"], row["initial"], row["final"]["flux"], error)
-        reference = forecast_singlet([-.5, -.5], row["initial"], row["final"]["flux"], error)
+        band, reference = prediction["predicted"], prediction["reference"]
         observed = row["final"]["phase"]
         measured_band = probability_band(observed, error)
         if not overlaps(band, measured_band):
             raise ValueError(f"{name}: withheld singlet query misses its forecast")
+        # A nonnegative margin means the forecast contains the entire held-out band.
+        containment_margins.append(min(measured_band[0]-Fraction(str(band[0])),
+                                       Fraction(str(band[1]))-measured_band[1]))
         reference_excluded = not overlaps(reference, measured_band)
         if reference_excluded != (setting["lambda"] != -.5):
             raise ValueError(f"{name}: incorrect reference-clock discrimination")
@@ -103,7 +164,7 @@ def score(observations, key):
                 raise ValueError(f"{name}: recorded short-exposure contrast misses its design margin")
             short_drops.append(drop_lower)
         gap = max(0, measured_band[0]-Fraction(str(reference[1])), Fraction(str(reference[0]))-measured_band[1])
-        forecasts.append({"id": name, "training_id": training, "predicted": band,
+        forecasts.append({"id": name, "training_id": prediction["training_id"], "predicted": band,
                           "withheld_singlet": observed, "reference_excluded": reference_excluded,
                           "lower_gap_to_reference": decimal_band(gap, gap)[0],
                           "observed_center_in_forecast": band[0] <= observed <= band[1]})
@@ -124,6 +185,7 @@ def score(observations, key):
             "largest_coefficient_interval_width": round(max(widths), 8),
             "largest_phase_set_width_in_turns": round(max(phase_widths), 8),
             "minimum_short_exposure_drop_lower_bound": decimal_band(min(short_drops), max(short_drops))[0],
+            "minimum_withheld_band_containment_margin": math.floor(min(containment_margins)*10**8) / 10**8,
             "held_out_singlet_forecasts": forecasts, "winding_controls": wraps}
 
 
@@ -132,7 +194,7 @@ def run():
     blobs = [p.read_bytes() for p in paths]
     return {"schema": "oph.row27.clock-reconstruction.v1",
             "input_sha256": {p.name: hashlib.sha256(b).hexdigest() for p, b in zip(paths, blobs)},
-            **score(*(json.loads(b) for b in blobs))}
+            **score(*(loads(b) for b in blobs))}
 
 
 if __name__ == "__main__":
@@ -140,10 +202,17 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--write", action="store_true")
     mode.add_argument("--verify", action="store_true")
+    mode.add_argument("--forecast", action="store_true",
+                      help="Print conditional singlet forecasts before comparing with the withheld readings")
     args = parser.parse_args()
     # With no setting key, a reader can still reconstruct every observation.
-    if not args.write and not args.verify:
-        print(json.dumps(read_observations(json.loads((HERE/"observations.json").read_bytes())), indent=2))
+    if args.forecast:
+        data = load(HERE/"observations.json")
+        visits = load(HERE/"scoring.json")
+        print(json.dumps(forecast_panels(indexed(data["cohorts"]), indexed(visits["cohorts"]),
+                                         Fraction(str(data["probability_allowance"]))), indent=2))
+    elif not args.write and not args.verify:
+        print(json.dumps(read_observations(load(HERE/"observations.json")), indent=2))
     else:
         result = run()
         receipt = HERE/"reconstruction.json"
