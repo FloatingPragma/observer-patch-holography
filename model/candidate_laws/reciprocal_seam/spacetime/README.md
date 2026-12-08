@@ -18,7 +18,7 @@ The same holds for the observers' quantum experiments. Every finite admitted net
 
 The registered orders of the Level 3 and Level 4 spheres have 59,798 and 463,154 events. Crediting only the supplier of each reading gives 199,167 and 1,592,958 direct dependencies; counting every consultation gives 211,265 and 1,673,355. Thirty fixed intervals, for owners 0, 3, N/4, N/2 and N − 1 with upper tips at versions 8, 16 and 24, give ordering fractions and Myrheim–Meyer reference values. The two dependency rules are compared on 240 matched endpoint pairs over eight seeds. [E19](https://ldc.floatingpragma.ai/evidence.html#E19)
 
-| Myrheim–Meyer reference value | Version 8 | Version 16 | Version 24 |
+| Myrheim–Meyer value | Version 8 | Version 16 | Version 24 |
 |---|---:|---:|---:|
 | Level 3 | 2.120–2.458 | 2.582–2.713 | 2.725–2.834 |
 | Level 4 | 2.157–2.566 | 2.480–2.709 | 2.572–2.849 |

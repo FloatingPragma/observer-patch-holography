@@ -90,7 +90,7 @@ jobs:
         if: matrix.suite == 'replays'
         run: |
           rows=model.candidate_laws.reciprocal_seam.openwave
-          python -B -O -W error -m "$rows.row_01.spatial_charge_source" --reacquire
+          python -B -O -W error -m "$rows.row_01.spatial_charge_source"
           python -B -O -W error -m "$rows.row_01.crossing_charge.probe" --verify
           python -B -O -W error -m "$rows.row_01.crossing_charge.second_moment" --verify
           python -B -O -W error -m "$rows.row_01.crossing_charge.stored_counts"
@@ -205,7 +205,7 @@ jobs:
           for meter in source scattering scattering_full enclosure; do
             python -B -O -W error -m "$pkg.$meter" --verify
           done
-          python -B -O -W error -m "$pkg.clocks" --reacquire --verify
+          python -B -O -W error -m "$pkg.clocks" --verify
           python -B -O -W error -m "$pkg.paired_clocks" --verify
       - name: Measure spatial charge and resolve the sharp half-flux control
         run: |
