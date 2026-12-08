@@ -1,0 +1,225 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "neutral_home": 1597149967,
+  "exposures": [
+    "1/256",
+    "1/128"
+  ],
+  "clock": {
+    "link": [
+      1597149967,
+      1597149965
+    ],
+    "shots_per_bank": 268435456,
+    "repeats": [
+      1,
+      8
+    ],
+    "outcomes": [
+      "ready",
+      "moved"
+    ],
+    "counts": [
+      [
+        [
+          133699622,
+          134735834
+        ],
+        [
+          130024378,
+          138411078
+        ]
+      ],
+      [
+        [
+          133176455,
+          135259001
+        ],
+        [
+          125836991,
+          142598465
+        ]
+      ]
+    ],
+    "inferred_actions": [
+      [
+        0.00387427,
+        0.00393711
+      ],
+      [
+        0.00777408,
+        0.00784142
+      ]
+    ]
+  },
+  "phase_order": [
+    "+i",
+    "-i"
+  ],
+  "outcomes": [
+    "even",
+    "odd",
+    "complement"
+  ],
+  "shots_per_bank": 16777216,
+  "simultaneous_confidence": 0.99,
+  "preparations": [
+    {
+      "destination": 1597149964,
+      "load_gain": "1",
+      "counts": [
+        [
+          [
+            8387208,
+            8389880,
+            128
+          ],
+          [
+            8385709,
+            8391352,
+            155
+          ]
+        ],
+        [
+          [
+            8392048,
+            8384671,
+            497
+          ],
+          [
+            8388458,
+            8388247,
+            511
+          ]
+        ]
+      ],
+      "inferred_material_change": [
+        -1.02085284,
+        1.06337537
+      ],
+      "independent_material_change": "0",
+      "forecast_two_port_contrast": [
+        -0.75322422,
+        0.72310409
+      ],
+      "independent_two_port_contrast": "0"
+    },
+    {
+      "destination": 1597149965,
+      "load_gain": "1",
+      "counts": [
+        [
+          [
+            7309798,
+            9467227,
+            191
+          ],
+          [
+            9463775,
+            7313240,
+            201
+          ]
+        ],
+        [
+          [
+            6250522,
+            10525845,
+            849
+          ],
+          [
+            10525562,
+            6250853,
+            801
+          ]
+        ]
+      ],
+      "inferred_material_change": [
+        -35.11194349,
+        -30.80354491
+      ],
+      "independent_material_change": "-33",
+      "forecast_two_port_contrast": [
+        21.81917764,
+        24.87095997
+      ],
+      "independent_two_port_contrast": "187/8"
+    },
+    {
+      "destination": 1597149966,
+      "load_gain": "1",
+      "counts": [
+        [
+          [
+            8390533,
+            8386563,
+            120
+          ],
+          [
+            8384601,
+            8392504,
+            111
+          ]
+        ],
+        [
+          [
+            8387883,
+            8388804,
+            529
+          ],
+          [
+            8388336,
+            8388360,
+            520
+          ]
+        ]
+      ],
+      "inferred_material_change": [
+        -0.91809138,
+        1.16613683
+      ],
+      "independent_material_change": "0",
+      "forecast_two_port_contrast": [
+        -0.82601359,
+        0.65031473
+      ],
+      "independent_two_port_contrast": "0"
+    },
+    {
+      "destination": 1597149965,
+      "load_gain": "1/2",
+      "counts": [
+        [
+          [
+            7831321,
+            8945707,
+            188
+          ],
+          [
+            8952090,
+            7824931,
+            195
+          ]
+        ],
+        [
+          [
+            7274908,
+            9501454,
+            854
+          ],
+          [
+            9502237,
+            7274099,
+            880
+          ]
+        ]
+      ],
+      "inferred_material_change": [
+        -18.75972849,
+        -15.52565535
+      ],
+      "independent_material_change": "-17"
+    }
+  ]
+}

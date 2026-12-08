@@ -1,5 +1,7 @@
 # Two observers weigh a charged birth by counting where it goes
 
+On coherent preparations of these four source words the two charge receivers miss exchange energy. Three routed measurements at a third receiver recover the complete material expectation. Independent stock and parity readings separate two sources with identical populations by $\sqrt3$ contact units. [Weighing the coherent birth](COHERENT_WEIGHING.md)
+
 On the registered Level 202 electric birth at 1597149965–1597149967, two neighbours can infer a change in the complete material energy from the motion of the original −e stock. Neither reader sees the neutral partner's move or the material energy teller. On a held mixture their simulated counts give **−13.711 to −11.178 contact units** at simultaneous 99% confidence. The independently counted change was **−12.375**. On a second preparation, three electric pulse receivers on the actual −e/3 and +2e/3 candidate rim detect a change in the background while giving identical passage times for the same +e/3 launch. [Charged-release receipt](readings.json) · [Rim receipt](rim-optics.json)
 
 ## One source, two independent measurements
