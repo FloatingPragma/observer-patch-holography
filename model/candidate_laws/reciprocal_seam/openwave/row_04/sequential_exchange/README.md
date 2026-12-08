@@ -26,7 +26,7 @@ The outward central flux at A is constant on each side because the tree has a si
 
 Resolve one initial charge order to exercise both first outcomes, each with probability ½. Record the first parity, undo, apply the chosen intervention at A, and repeat on the same four stocks and links. The fine-location control also records where the charge sits within the indicated side. The following probabilities are exact conditional predictions for either first sign. [All joint outcome tables](receipt.json) · [Independent density-matrix check](verify.py)
 
-| Information retained by first meter | Second parity repeats after idle | After phase reversal | After unread charge measurement at A |
+| Information retained by first meter | Second parity repeats after idle | After phase reversal | After an unread charge reading at A |
 |---|---:|---:|---:|
 | Central flux only | 1 | 0 | ½ |
 | Central flux and charged site | 1 | ½ | ¾ |
