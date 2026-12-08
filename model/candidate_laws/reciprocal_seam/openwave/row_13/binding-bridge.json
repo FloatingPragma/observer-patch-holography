@@ -1,0 +1,485 @@
+{
+  "schema": "oph.row13.binding-bridge.v1",
+  "source_sha256": {
+    "row_12/colour_string_tests/separation-work.json": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+    "row_13/tagged-composites.json": "918cc601b333f6f44738d0f2bd23b674828c5a0564ad963e88d7e436146d87f0",
+    "row_13/ldc-binding-bridge.json": "e99cae00df62186567ee5f9aaa68f2533af92a73b63f3828a36c913aeafd8109"
+  },
+  "owners_stationary_home_donor": [
+    48006007,
+    48006002,
+    48006004
+  ],
+  "single_cell_boundary_floors_0_to_8": [
+    0,
+    5,
+    8,
+    9,
+    10,
+    11,
+    10,
+    11,
+    10
+  ],
+  "arms": {
+    "uud": {
+      "primitive_stock_number": 7,
+      "total_charge_thirds": 3,
+      "source_words": 48,
+      "all_eight_colour_generators_zero": true,
+      "three_source_pair_odd_probabilities": [
+        "1",
+        "1",
+        "1"
+      ],
+      "all_red_pair_odd_probabilities": [
+        "0",
+        "0",
+        "0"
+      ],
+      "contrast_boundary": 11,
+      "odd_exchange_mean": "13",
+      "variance_for_exchange_gain_one": "17/4",
+      "closed_mean_at_8_1": "101",
+      "all_red_closed_mean_at_8_1": "95",
+      "proper_fragment_partitions": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "breakup_contrast_floor": 15,
+      "connected_configuration_contrast_floor": 11,
+      "open_contrast_boundary": 12,
+      "open_odd_exchange_mean": "27/2",
+      "open_variance_for_exchange_gain_one": "9/2",
+      "open_binding_sufficient_ratio_strictly_greater_than": "9/2",
+      "common_per_stock_offset_cancels": true,
+      "coefficient_comparisons": [
+        {
+          "contrast_to_exchange": "0",
+          "mean": "27/2",
+          "breakup_floor": "0",
+          "binding_margin": "-27/2",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "2",
+          "mean": "75/2",
+          "breakup_floor": "30",
+          "binding_margin": "-15/2",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "3",
+          "mean": "99/2",
+          "breakup_floor": "45",
+          "binding_margin": "-9/2",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "4",
+          "mean": "123/2",
+          "breakup_floor": "60",
+          "binding_margin": "-3/2",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "9/2",
+          "mean": "135/2",
+          "breakup_floor": "135/2",
+          "binding_margin": "0",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "5",
+          "mean": "147/2",
+          "breakup_floor": "75",
+          "binding_margin": "3/2",
+          "subthreshold_weight_lower_bound": "1/3",
+          "connected_probability_lower_bound": "3/40"
+        },
+        {
+          "contrast_to_exchange": "8",
+          "mean": "219/2",
+          "breakup_floor": "120",
+          "binding_margin": "21/2",
+          "subthreshold_weight_lower_bound": "49/51",
+          "connected_probability_lower_bound": "21/64"
+        },
+        {
+          "contrast_to_exchange": "16",
+          "mean": "411/2",
+          "breakup_floor": "240",
+          "binding_margin": "69/2",
+          "subthreshold_weight_lower_bound": "529/531",
+          "connected_probability_lower_bound": "69/128"
+        }
+      ],
+      "source_krylov_gram_for_twice_h": [
+        [
+          "1",
+          "202",
+          "40821"
+        ],
+        [
+          "202",
+          "40821",
+          "8253317"
+        ],
+        [
+          "40821",
+          "8253317",
+          "1669661050"
+        ]
+      ],
+      "source_krylov_gram_determinant": "343528",
+      "exact_vector_nonzero_words": [
+        48,
+        756,
+        8610
+      ],
+      "number_of_distinct_material_spectral_values_at_least": 3,
+      "primary_output_equals_full_input_on_every_source_column": true
+    },
+    "udd": {
+      "primitive_stock_number": 8,
+      "total_charge_thirds": 0,
+      "source_words": 48,
+      "all_eight_colour_generators_zero": true,
+      "three_source_pair_odd_probabilities": [
+        "1",
+        "1",
+        "1"
+      ],
+      "all_red_pair_odd_probabilities": [
+        "0",
+        "0",
+        "0"
+      ],
+      "contrast_boundary": 10,
+      "odd_exchange_mean": "27/2",
+      "variance_for_exchange_gain_one": "9/2",
+      "closed_mean_at_8_1": "187/2",
+      "all_red_closed_mean_at_8_1": "175/2",
+      "proper_fragment_partitions": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "breakup_contrast_floor": 16,
+      "connected_configuration_contrast_floor": 10,
+      "open_contrast_boundary": 11,
+      "open_odd_exchange_mean": "14",
+      "open_variance_for_exchange_gain_one": "19/4",
+      "open_binding_sufficient_ratio_strictly_greater_than": "14/5",
+      "common_per_stock_offset_cancels": true,
+      "coefficient_comparisons": [
+        {
+          "contrast_to_exchange": "0",
+          "mean": "14",
+          "breakup_floor": "0",
+          "binding_margin": "-14",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "2",
+          "mean": "36",
+          "breakup_floor": "32",
+          "binding_margin": "-4",
+          "subthreshold_weight_lower_bound": "0",
+          "connected_probability_lower_bound": "0"
+        },
+        {
+          "contrast_to_exchange": "3",
+          "mean": "47",
+          "breakup_floor": "48",
+          "binding_margin": "1",
+          "subthreshold_weight_lower_bound": "4/23",
+          "connected_probability_lower_bound": "1/18"
+        },
+        {
+          "contrast_to_exchange": "4",
+          "mean": "58",
+          "breakup_floor": "64",
+          "binding_margin": "6",
+          "subthreshold_weight_lower_bound": "144/163",
+          "connected_probability_lower_bound": "1/4"
+        },
+        {
+          "contrast_to_exchange": "9/2",
+          "mean": "127/2",
+          "breakup_floor": "72",
+          "binding_margin": "17/2",
+          "subthreshold_weight_lower_bound": "289/308",
+          "connected_probability_lower_bound": "17/54"
+        },
+        {
+          "contrast_to_exchange": "5",
+          "mean": "69",
+          "breakup_floor": "80",
+          "binding_margin": "11",
+          "subthreshold_weight_lower_bound": "484/503",
+          "connected_probability_lower_bound": "11/30"
+        },
+        {
+          "contrast_to_exchange": "8",
+          "mean": "102",
+          "breakup_floor": "128",
+          "binding_margin": "26",
+          "subthreshold_weight_lower_bound": "2704/2723",
+          "connected_probability_lower_bound": "13/24"
+        },
+        {
+          "contrast_to_exchange": "16",
+          "mean": "190",
+          "breakup_floor": "256",
+          "binding_margin": "66",
+          "subthreshold_weight_lower_bound": "17424/17443",
+          "connected_probability_lower_bound": "11/16"
+        }
+      ],
+      "source_krylov_gram_for_twice_h": [
+        [
+          "1",
+          "187",
+          "34987"
+        ],
+        [
+          "187",
+          "34987",
+          "6549929"
+        ],
+        [
+          "34987",
+          "6549929",
+          "1227118996"
+        ]
+      ],
+      "source_krylov_gram_determinant": "349286",
+      "exact_vector_nonzero_words": [
+        48,
+        804,
+        9702
+      ],
+      "number_of_distinct_material_spectral_values_at_least": 3,
+      "primary_output_equals_full_input_on_every_source_column": true
+    }
+  },
+  "full_row_verdict": "SCIENTIFIC_CANDIDATE_FOR_INDEPENDENT_REVIEW",
+  "scoped_restriction": "The fixed pair instrument and identity primary channel do not alone implement the continuing seven/eight-stock material generator; the separately registered blank-collar material dwell has its own source ancestry and observer protocol.",
+  "positive_scope": "Exact binding and all-exposure connected-probability implication on the declared material generator; both open-gateway sources have positive certified subthreshold weight for kappa/g > 9/2.",
+  "excluded_blockers": [
+    "absolute nucleon masses",
+    "all-red control also binding",
+    "a unique original pairing"
+  ],
+  "independence": "Standard library only. Reads raw geometry, compiled LDC columns and deposited values; imports no producer or reviewer calculation."
+}

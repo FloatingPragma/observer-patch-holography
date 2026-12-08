@@ -1,0 +1,207 @@
+{
+  "schema": "oph.openwave21.retrospective-headline-replay.v1",
+  "kind": "known-result offline replay of the receipt copies; no new experiment and no confirmatory run",
+  "completed_utc": "2026-12-08T09:37:37+00:00",
+  "command": "python3 -I -B openwave/21/headline.py",
+  "working_directory": "repository root",
+  "python": "3.13.0",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "network_or_external_imports": false,
+  "imports": [
+    "argparse",
+    "copy",
+    "json",
+    "math",
+    "sys",
+    "fractions",
+    "itertools",
+    "pathlib"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.146,
+  "headline_values": {
+    "C1": {
+      "period": 512,
+      "lorentz_max_error": 0.0160541,
+      "lorentz_bound_read_back": 0.0311203,
+      "phase_chart_max_error": 0.0133787,
+      "phase_chart_bound_read_back": 0.0373713,
+      "common_time_at_measured_origin": 0.898937,
+      "common_slice_lorentz": 0.8975403,
+      "speed": 0.799645,
+      "tick_rate": 0.599906,
+      "sharp_front_contrasts": [
+        "1",
+        "1/9",
+        "1/81",
+        "1/729",
+        "1/6561",
+        "1/59049"
+      ],
+      "front_over_long_wave_speed": 2.44949
+    },
+    "C2": {
+      "events": 19,
+      "ordered_pairs": 81,
+      "spacelike_pairs": 90,
+      "first_update_gap": [
+        "225/4",
+        "-225/4"
+      ]
+    },
+    "C3": {
+      "events": 379,
+      "pairs": 71631,
+      "timelike": 10131,
+      "spacelike": 61500,
+      "cross_view": 5125,
+      "one_dimension_best_adjacent": 2,
+      "required_adjacent": 3
+    },
+    "C4": {
+      "F_slope": 27.4177,
+      "F_intercept": -1.0789,
+      "F_mean_misfit": 0.00696,
+      "F_harmonics_2_4_6": [
+        0.00052,
+        0.00111,
+        0.00061
+      ],
+      "J_harmonics_2_4_6": [
+        0.0026,
+        0.0039,
+        0.0583
+      ],
+      "J_equals_twice_first_receipt": "300 of 300",
+      "M1_equals_J": "300 of 300",
+      "F_over_J": [
+        0.9734,
+        1.3558
+      ],
+      "registered_ring_chart_reflectors_reading_A": 0
+    },
+    "C5": {
+      "radar_micro": [
+        3137905,
+        3146376
+      ],
+      "uniform_leg_reunion_micro": [
+        31812528,
+        31842070
+      ],
+      "transported_reunion_micro": [
+        1042969,
+        1051546
+      ],
+      "parked_control_micro": [
+        1041945,
+        1050522
+      ],
+      "uniform_leg_speed_micro": [
+        199715,
+        200358
+      ],
+      "elapsed_intervals": "read back from the receipt; each comes from 2^20 seeded draws per bank"
+    },
+    "C6": {
+      "first_radius_at_one_percent": {
+        "0.25": 4,
+        "1": 5,
+        "2": 7,
+        "4": 9,
+        "8": 12,
+        "16": 18
+      },
+      "shell_banks_checked": 32,
+      "arrival_counts": "seeded draws from computed probabilities; the probability carries the claim"
+    },
+    "C7": {
+      "fresh_pairs": 384,
+      "productive_pairs": 381,
+      "carried_pairs": 363,
+      "pairs": 903,
+      "existing_address_offers": 4096,
+      "equal_prior_flux_success": "3/4",
+      "magnetic_first_arrivals": [
+        "1",
+        "1/9",
+        "1/81"
+      ],
+      "first_responding_update": [
+        3,
+        2,
+        null,
+        1
+      ]
+    },
+    "C8": {
+      "s4_over_s0": "-71/81",
+      "source_end_flux_after_four_steps": "71/243",
+      "source": "equations of model/candidate_laws/reciprocal_seam/openwave/row_21/README.md; no receipt"
+    }
+  },
+  "negative_controls": [
+    "control rejected as required: C1 one held waveform value moved by 0.05: Lorentz waveform error at N=512: 0.0598944 against 0.0160541",
+    "control rejected as required: C1 one frame matrix entry changed: speed at N=512: 0.71999999856 against 0.79964465",
+    "control rejected as required: C2 one recorded dependency removed: frame change alters a recorded causal comparison",
+    "control rejected as required: C2 Galilean change of frame in place of the Lorentz boost: interval changed under the frame change",
+    "control rejected as required: C4 one F two-way time raised by 10 percent: F slope against the receipt: 27.41039279045082 against 27.4175",
+    "control rejected as required: C5 one round-trip reading lowered: half round trip less turnaround",
+    "control rejected as required: C7 one row of fresh-address detections erased: journal counts",
+    "control rejected as required: C7 archived source circulation changed from -3 to -2 thirds: face recurrence differs from the receipt"
+  ],
+  "final_line": "Row 21 headline check passed: every stated value recomputed; every negative control rejected.",
+  "stderr": "",
+  "mutation_test_on_a_scratch_copy": {
+    "change": "data/phase-frame.json: first measured held-waveform value at period 512 raised by 0.01",
+    "exit_code": 1,
+    "printed": "MISMATCH: local readings at N=512: 0.009977600000000031 against 2.23e-05",
+    "second_change": "data/journal.json: fresh_pairs set to 385",
+    "second_exit_code": 1,
+    "second_printed": "MISMATCH: journal counts"
+  },
+  "data_sha256": {
+    "birth-signal.json": "0ee28a318da46988bf8b4097cf889ea3dbf8684eefd3f2de9d10af09bb2aa9da",
+    "clock-signal.json": "1d4eab4d109e3959544df69a9c66b55051413c042870b0a4b5ae6acc9e723c38",
+    "frames.json": "e786c579a91a018e7b9103c74e990d2138b831a5b71e74771233431df845a28c",
+    "journal.json": "13f538c325d76c02c0e57b9b3247a8ddc5f88dcec0467f160b04f53a5d02bf1f",
+    "observer-past.json": "3b41b899997aff0ea2aab922dfdfc8c3d801d2f5000612e92c803dacd01c339d",
+    "order-geometry.json": "f6c863db795786b64072fceb568de71f7e50166cd1552c70fab5886286e75d27",
+    "phase-frame.json": "a15e362e7508521e40a8c45c4f5bd7a9525de429c2d48f37565d6101837f0e60",
+    "race.json": "0fa3f648fc8e29b8ccd2030bb70d1dc6a03310717fa5f200deccd8f60fd40be8",
+    "shared-order.json": "c04b8009b3911182b06e8523c9a806746db4b92117344d92068ebd2267f7ddbd",
+    "signal-cone.json": "81a9d0ce71e60d5b040f8af6f0ccda8726786a10020f66b05526b9c08944d2b4",
+    "thickening.json": "ae044952e4628df87a5406aaac2ab218de7cc77f34fd1449f10f262b1f1728df"
+  },
+  "how_the_research_results_were_computed": {
+    "C1": "Exact integer circulation preparations and the second-order face recurrence on periodic arrays of period 64 to 512, read by linear Fourier analysis and by each held face's two-sample analyzer; deterministic floating point (phase_frame.py).",
+    "C2": "Exact rational arithmetic on the 19 recorded events and the supplied chart (frames.py).",
+    "C3": "Exact graph distances on the 379-event credited union rebuilt from the 110-row material sample, certified distance bounds and exhaustive enumeration of 24 orderings (thickening.py).",
+    "C4": "One run of the collider's registered modules and compiled kernel on the complete Level 6 sphere; recomputed by a second method and an independent check (race.mjs, second_method.py, independent_check.py).",
+    "C5": "Complete port amplitudes of commissioned stores evolved on the booked edges; every elapsed interval from 2^20 seeded draws per bank of the computed probabilities (clock_signal.py).",
+    "C6": "Analytic bound; direct sparse evolution on all 768 ports of the 64-owner aperture; arrival counts are 2^20 seeded draws per bank (signal_cone.py).",
+    "C7": "Exact replay of the asynchronous journal on 122 snapshots with interventions at each of 43 source events; exact rational field recurrence on four faces (journal.py, birth_signal.py).",
+    "C8": "Exact rational replay of 932 completed ordinary services per arm over four face steps (reciprocity.py)."
+  },
+  "larger_replays_not_run": [
+    "python -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order.phase_frame --verify",
+    "python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.comoving_echo.shared_order.frames",
+    "python -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.comoving_echo.shared_order.embedding.thickening (with --archive it needs the mounted release)",
+    "node model/candidate_laws/reciprocal_seam/openwave/experiments/signal_race/race.mjs (needs the collider checkout)",
+    "python3 -B model/candidate_laws/reciprocal_seam/openwave/experiments/signal_race/independent_check.py",
+    "python -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order.clock_signal --verify",
+    "python -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order.signal_cone --verify",
+    "python -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order.journal --verify",
+    "python -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_21.signal_order.birth_signal --verify",
+    "python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_21.reciprocity",
+    "python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_21.action_replay",
+    "lake env lean -j 1 .../embedding/RankDistance.lean, GluedOrder.lean, AffineStations.lean"
+  ],
+  "read_back_not_recomputed": [
+    "C1 waveform error bounds (uniform_error_ceiling) and the null residuals and composition error",
+    "C3 pair counts of the 379-event union",
+    "C4 random-bearing 95th percentiles and the registered-enrollment chart outcomes",
+    "C5 every elapsed interval decoded from clicks",
+    "C7 the single receiver catalogue of the 4,096 offers"
+  ]
+}

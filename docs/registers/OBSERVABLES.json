@@ -6298,10 +6298,11 @@
    "category": "OpenWave Recovery",
    "status": "Demonstrated",
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
-   "why": "Interval Echo spectroscopy retains signed history with weight at least 0.9999994989 after free evolution, while its adopted two-load OpenWave protocol and the separate Reciprocal Seam joint material and field experiment each grade Partial.",
+   "why": "Interval Echo spectroscopy retains signed history with weight at least 0.9999994989 after free evolution, and the heralded Reciprocal Seam charged single keeps its complete local state under the registered primary service, outside booked exchange and elapsed lifetimes.",
    "premises": [],
    "lean": [
-    "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean"
    ],
    "model": [
     "model/candidate_laws/interval_echo/openwave/review_packets/row_04/spectroscopy_release/METHOD_NOTE.md",
@@ -6346,9 +6347,13 @@
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/records.json",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_04/CHECKLIST.md",
-    "model/candidate_laws/interval_echo/openwave/review_packets/row_04/row_04_receipt.json"
+    "model/candidate_laws/interval_echo/openwave/review_packets/row_04/row_04_receipt.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/result.json"
    ],
    "papers": [
+    "openwave/4/PR.md",
+    "openwave/4/charged_single/AUDIT.md",
     "paper/executable_observer_construction.pdf",
     "flagship/from_observer_consensus_to_standard_physics.pdf"
    ]
@@ -7017,12 +7022,13 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Quarks carry fractional electric charges of -1/3 and +2/3 of the elementary charge.",
-   "why": "A model has to produce fractional charge, for instance as a fractional winding, and match it against an independent electric standard.",
+   "why": "Closed cuts and a closed-loop phase read one third of the weak unit on prepared colour stocks, a value fixed by the declared balanced response of the five-level code, while a localized string is not distinguished from ordinary electric dressing.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_12/StringEndpoint.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_12/ColourTurn.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/ChargeCalibration.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7044,9 +7050,15 @@
     "model/candidate_laws/interval_echo/openwave/row_12_flux/winding_current/README.md",
     "model/candidate_laws/interval_echo/openwave/row_12_flux/winding_current/measure.py",
     "model/candidate_laws/interval_echo/openwave/row_12_flux/winding_current/band.py",
-    "model/candidate_laws/interval_echo/openwave/row_12_flux/winding_current/clock.npz"
+    "model/candidate_laws/interval_echo/openwave/row_12_flux/winding_current/clock.npz",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/receipt.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/source-ancestry.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/independent_review/REVIEW.md"
    ],
    "papers": [
+    "openwave/12/PR.md",
+    "openwave/12/AUDIT.md",
     "paper/executable_observer_construction.pdf"
    ]
   },
@@ -7057,9 +7069,11 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Protons and neutrons are stable bound states of three quarks held together by the strong force.",
-   "why": "The prepared Reciprocal Seam singlets weigh less than every independent breakup floor on the commissioned material meter, while a lighter same-occupation colour control and unresolved light flavours leave physical nucleon binding open.",
+   "why": "Prepared Reciprocal Seam singlets lie below every breakup floor on a continuous exchange process commissioned beside the registered services, while that binding reads no colour and three constituents, light flavours and the registered process remain open.",
    "premises": [],
-   "lean": [],
+   "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/BindingBridge.lean"
+   ],
    "model": [
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
@@ -7089,9 +7103,18 @@
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/README.md",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/measure.py",
     "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/records.json",
-    "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/test_product.py"
+    "model/candidate_laws/interval_echo/openwave/row_13_baryon/arm_symmetry/released_product/test_product.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/BINDING_PREPARATION.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/BINDING_BRIDGE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-preparation.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-occupations.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/COLOUR_SECTOR.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/colour-sector.json"
    ],
-   "papers": []
+   "papers": [
+    "openwave/13/PR.md",
+    "openwave/13/AUDIT.md"
+   ]
   },
   {
    "id": "ow-14-baryon-ordering-profile",

@@ -1,0 +1,101 @@
+{
+  "complete_instrument_orientations": 2,
+  "exchange_acceptances_by_peer": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+  ],
+  "failure_controls": [
+    "quiet full exchange rejected",
+    "missing positive-weight herald rejected"
+  ],
+  "half_exchange_acceptance": "1/2",
+  "instrument_sha256": "8c85ba5c153dd7ef1812314eb9d725c9384217466fcf750ba6b296351cb4a017",
+  "intermediate_measurements_or_resets": 0,
+  "inverse_half_exchange_intact_unread": [
+    "1",
+    "1/2"
+  ],
+  "load_charge_joint_rank": 1,
+  "native_births": [
+    {
+      "complete_positive_weight_heralds": [
+        {
+          "charged_endpoint": 0,
+          "conditional_acceptance": "1",
+          "current_thirds": 0,
+          "weight": "1/2"
+        },
+        {
+          "charged_endpoint": 1,
+          "conditional_acceptance": "1",
+          "current_thirds": 3,
+          "weight": "1/2"
+        }
+      ],
+      "source": [
+        6,
+        0
+      ],
+      "unread_local_rank": 2,
+      "withhold_acceptances": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "complete_positive_weight_heralds": [
+        {
+          "charged_endpoint": 0,
+          "conditional_acceptance": "1",
+          "current_thirds": -3,
+          "weight": "1/2"
+        },
+        {
+          "charged_endpoint": 1,
+          "conditional_acceptance": "1",
+          "current_thirds": 0,
+          "weight": "1/2"
+        }
+      ],
+      "source": [
+        0,
+        6
+      ],
+      "unread_local_rank": 2,
+      "withhold_acceptances": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "native_column_count": 147,
+  "native_repair_isometry": [
+    55,
+    49
+  ],
+  "peer_matrix_units": 98,
+  "retained_instrument_outcomes": [
+    0,
+    1,
+    "refused"
+  ],
+  "source_free_divergence_unchanged": true,
+  "source_free_field_steps": 3,
+  "source_free_seams_changed": true,
+  "status": "retrospective exact source/instrument replay; no prospective or upstream mark claim",
+  "strict_descent_input_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ]
+}

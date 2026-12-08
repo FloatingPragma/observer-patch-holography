@@ -1,0 +1,279 @@
+{
+  "level_1_sphere": {
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "birth": [
+      10,
+      11
+    ],
+    "closed_booked_route": [
+      11,
+      9,
+      6,
+      7,
+      4,
+      8
+    ],
+    "compensators": [
+      13,
+      36,
+      15
+    ],
+    "enrolled_seams": 105,
+    "intact_faces": 18,
+    "native_field_step": "1/3",
+    "matter_changed_after_release": false,
+    "receivers": [
+      {
+        "signed_seam": [
+          5,
+          21
+        ],
+        "first_nonzero_step": 1,
+        "loop_minus_parked_in_e": [
+          "0",
+          "-1/9",
+          "-5/27",
+          "-59/729",
+          "1147/6561",
+          "22453/59049",
+          "58048/177147"
+        ],
+        "reverse_loop_sign": -1,
+        "curl_off": "0"
+      },
+      {
+        "signed_seam": [
+          2,
+          5
+        ],
+        "first_nonzero_step": 2,
+        "loop_minus_parked_in_e": [
+          "0",
+          "0",
+          "1/81",
+          "29/729",
+          "128/2187",
+          "1880/59049",
+          "-9079/177147"
+        ],
+        "reverse_loop_sign": -1,
+        "curl_off": "0"
+      }
+    ]
+  },
+  "level_202_slice": {
+    "slice_manifest_sha256": "7b0cb2fbf44bc06bb86ce64ee9fb8cf8f8695e40c7859d21940c919c6df0f1ac",
+    "birth": [
+      1597173463,
+      1597173462
+    ],
+    "closed_booked_route": [
+      1597173462,
+      1597173417,
+      1597173422,
+      1597173410,
+      1597173457,
+      1597173468
+    ],
+    "compensators": [
+      1597173460,
+      1597173461,
+      1597173416
+    ],
+    "enrolled_seams": 193,
+    "intact_faces": 27,
+    "native_field_step": "1/3",
+    "matter_changed_after_release": false,
+    "receivers": [
+      {
+        "signed_seam": [
+          1597173408,
+          1597173411
+        ],
+        "first_nonzero_step": 1,
+        "loop_minus_parked_in_e": [
+          "0",
+          "-1/9",
+          "-5/27",
+          "-59/729",
+          "1151/6561",
+          "22661/59049",
+          "59767/177147"
+        ],
+        "reverse_loop_sign": -1,
+        "curl_off": "0"
+      },
+      {
+        "signed_seam": [
+          1597173328,
+          1597173456
+        ],
+        "first_nonzero_step": 2,
+        "loop_minus_parked_in_e": [
+          "0",
+          "0",
+          "1/81",
+          "1/27",
+          "304/6561",
+          "130/19683",
+          "-13706/177147"
+        ],
+        "reverse_loop_sign": -1,
+        "curl_off": "0"
+      }
+    ]
+  },
+  "regular_tangent_modes": {
+    "modes": [
+      {
+        "momentum_quarter_turns": [
+          0,
+          0
+        ],
+        "face_boundary_eigenvalue": 0,
+        "propagating_electric_rank": 0,
+        "cosine_per_step": "1"
+      },
+      {
+        "momentum_quarter_turns": [
+          0,
+          1
+        ],
+        "face_boundary_eigenvalue": 4,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "7/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          0,
+          2
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          0,
+          3
+        ],
+        "face_boundary_eigenvalue": 4,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "7/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          1,
+          0
+        ],
+        "face_boundary_eigenvalue": 4,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "7/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          1,
+          1
+        ],
+        "face_boundary_eigenvalue": 4,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "7/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          1,
+          2
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          1,
+          3
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          2,
+          0
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          2,
+          1
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          2,
+          2
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          2,
+          3
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          3,
+          0
+        ],
+        "face_boundary_eigenvalue": 4,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "7/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          3,
+          1
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          3,
+          2
+        ],
+        "face_boundary_eigenvalue": 8,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "5/9"
+      },
+      {
+        "momentum_quarter_turns": [
+          3,
+          3
+        ],
+        "face_boundary_eigenvalue": 4,
+        "propagating_electric_rank": 1,
+        "cosine_per_step": "7/9"
+      }
+    ],
+    "double_momentum_control": {
+      "first_cosine": "7/9",
+      "second_cosine": "5/9",
+      "second_cosine_if_linear_frequency": "17/81"
+    }
+  }
+}

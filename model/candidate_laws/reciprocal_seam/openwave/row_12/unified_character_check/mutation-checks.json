@@ -1,0 +1,23 @@
+{
+  "allMutationsRejected": true,
+  "tests": [
+    {
+      "name": "changed-native-source",
+      "rejected": true,
+      "returncode": 1,
+      "lastDiagnostic": "AssertionError: src/electric.rs"
+    },
+    {
+      "name": "missing-refused-outcome-with-consistent-file-hashes",
+      "rejected": true,
+      "returncode": 1,
+      "lastDiagnostic": "AssertionError"
+    },
+    {
+      "name": "optimized-python",
+      "rejected": true,
+      "returncode": 1,
+      "lastDiagnostic": "RuntimeError: Scientific verification requires Python assertions; omit -O and PYTHONOPTIMIZE."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "oph-openwave-row12-readiness-v1",
+  "scientificAssessment": "PARTIAL: a closed-loop electric character at one third of the lower weak frequency is read on a prepared colour stock with commissioned coherent control; the third follows from the law's declared trace-free three-plus-two response and weak calibration; a localized string is not distinguished from ordinary electric dressing",
+  "audit": "openwave/12/AUDIT.md",
+  "sourceReview": "independent_review/REVIEW.md",
+  "sourceReviewSha256": "94315c6861df9f47dee34498b02be6f1c7d1c2c4692ff966d30502ea29378159",
+  "sourceReviewAuthor": "the session that produced the package; no independent review",
+  "sourceBarResolution": "open: trace balance is declared for every port generator P - Q; the two-bank task, designed for determinant one, realizes it on all 252 equal-exposure sign menus; the weak calibration (0, -e) then gives colour e/3; both points of the forced-or-chosen test hold",
+  "literalScope": "prepared native colour stock, balanced field whose connected fractional support holds for every Gauss-law field, closed-loop fractional electric character through complete observer instruments; the string clause is not yet shown",
+  "scopedAssumptions": [
+    "registered native 3+2 carrier and frame-to-bank map",
+    "declared trace-free equal-rank port response P - Q",
+    "two complete banks at fixed contact exposure with no extra strength-dependent successful-branch correction",
+    "electric identification by the declared weak reference calibration (0, -e)",
+    "prepared source, compensators at ports 2, 3 and 4 and spanning-tree balanced field",
+    "commissioned coherent controller and noncompact field reference"
+  ],
+  "all342UnifiedBranchesVerified": true,
+  "all83968IndependentBankLeavesRetained": true,
+  "coarsenedEndpointChecks": 108,
+  "leanTheorems": 9,
+  "upstreamAward": false,
+  "filingStatus": "HOLD_PARTIAL_GRADE_G1_AND_CANDIDATE_ADOPTION",
+  "prospectiveGateComplete": false,
+  "upstreamCandidatePinAdoptedForThisPackage": false,
+  "claimIsLaboratoryEvidence": false,
+  "reviewBase": "b9a1a5f7feaaf03cb658448feadc738e427e72f1",
+  "antecedentSourceReceipt": "source-ancestry-13c9.json",
+  "ldcCoreBase": "f83aeb4904beaea38672b5a3d8ba7ace2b48e734"
+}

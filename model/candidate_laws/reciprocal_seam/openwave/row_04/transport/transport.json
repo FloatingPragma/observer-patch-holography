@@ -1,0 +1,113 @@
+{
+  "schema": "oph.reciprocal-seam.row04.transport.v1",
+  "completed_primary_service": {
+    "ordered_stock_pairs": 49,
+    "probability_that_the_reading_repeats": {
+      "vacancy": {
+        "lowest_over_all_peers": "0",
+        "peers_with_loss": [
+          "double"
+        ]
+      },
+      "colour 1": {
+        "lowest_over_all_peers": "1",
+        "peers_with_loss": []
+      },
+      "colour 2": {
+        "lowest_over_all_peers": "1",
+        "peers_with_loss": []
+      },
+      "colour 3": {
+        "lowest_over_all_peers": "1",
+        "peers_with_loss": []
+      },
+      "neutral weak single": {
+        "lowest_over_all_peers": "1",
+        "peers_with_loss": []
+      },
+      "charged single": {
+        "lowest_over_all_peers": "1",
+        "peers_with_loss": []
+      },
+      "double": {
+        "lowest_over_all_peers": "0",
+        "peers_with_loss": [
+          "vacancy"
+        ]
+      }
+    }
+  },
+  "booked_full_exchange": {
+    "ordered_stock_pairs": 49,
+    "pairs_with_unlike_stocks_all_moved_whole": 42,
+    "flux_change_equals_the_charge_moved": true,
+    "inverse_restores_stocks_and_flux": true
+  },
+  "words_on_three_owners": {
+    "placements": 147,
+    "words_per_placement": 341,
+    "runs": 50127,
+    "runs_on_blank_collars_only": 49811,
+    "runs_with_a_service_on_a_marked_collar": 316,
+    "runs_with_a_strict_write": 928,
+    "runs_that_move_the_single": 27244,
+    "most_branches_in_one_run": 4,
+    "single_whole_at_its_booked_address": 50127,
+    "runs_that_keep_continuity_at_every_owner": 50127
+  },
+  "control_on_one_path": {
+    "path": [
+      "double",
+      "charged single",
+      "vacancy"
+    ],
+    "word": [
+      "exchange of owners 1 and 2",
+      "completed service of owners 0 and 1"
+    ],
+    "single_at_its_booked_address_owner_2": "1",
+    "double_at_any_owner": "0",
+    "vacancy_at_any_owner": "0",
+    "two_charged_singles_recorded": "1",
+    "second_charged_single_at_owner": {
+      "0": "1/2",
+      "1": "1/2"
+    },
+    "branches": 4,
+    "service_withheld": {
+      "single_at_owner_2": "1",
+      "double_at_owner_0": "1"
+    },
+    "charge_thirds_before_and_after": [
+      -6,
+      [
+        -6
+      ]
+    ]
+  },
+  "exposure_to_the_continuous_generator": {
+    "stock_counts": {
+      "stock_words": 343,
+      "count_operators": 7,
+      "largest_commutator_entry": 0
+    },
+    "kappa": 8,
+    "tolerance": 1e-12,
+    "one_seam": {
+      "exposures": "j pi / 6 for j = 0 to 12",
+      "home_probability": "cos^2(t/2) within the tolerance",
+      "home_probability_at_pi": 0.0,
+      "home_probability_at_two_pi": 1.0,
+      "probability_that_exactly_one_owner_records_the_single": "one within the tolerance"
+    },
+    "closed_cell": {
+      "owners": 12,
+      "seams": 30,
+      "exposure_grid": "0.01 to 200 in steps of 0.01",
+      "home_probability_at_pi": 0.328282,
+      "lowest_home_probability_on_the_grid": 0.0,
+      "long_exposure_mean_home_probability": "11/36",
+      "probability_that_exactly_one_owner_records_the_single": "one within the tolerance"
+    }
+  }
+}

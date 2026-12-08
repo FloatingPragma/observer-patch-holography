@@ -12,6 +12,12 @@ The [row programme](ROW_PROGRAM.md) maps each of the 31 criteria to the measured
 
 The [earlier 31-row audit](AUDIT_20261206.md) records the prior grades. The [current local scorecard](../SCORECARD.md) records the new scoped result. No upstream award, filing or pin changed. The local stability result does not meet the owner's two-row repin threshold on its own.
 
+## Rows 04, 12 and 13 · 8 December 2026
+
+Three research packages carry new exact results, each with an independent audit. [OW-04 stability](row_04/full_local_state/README.md): the herald of a strict birth leaves the charged end in a rank-one local state, so the registered primary service and the field step return its complete local state together with any reference the observers kept. The grade stays Demonstrated on that domain and filing stays on HOLD. [Audit](../../../../openwave/4/charged_single/AUDIT.md) [OW-12 quarks](row_12/unified_character_check/README.md): on a prepared colour stock a closed loop returns the electric phase $e^{2\pi i/3}$ at one whole weak-charge cycle, and trace balance of the declared three-plus-two response fixes the third. No string is distinguished from ordinary electric dressing, and the row stays Partial. [Audit](../../../../openwave/12/AUDIT.md) [OW-13 baryon binding](row_13/BINDING_BRIDGE.md): a uniform source over every stock placement and an operator bound keep the accepted singlet sources below every breakup floor at every exposure, on a continuous contrast and exchange generator commissioned beside the registered services. The binding is colour-blind: the lowest level of every connected sector is colour-symmetric and every colour singlet lies above it ([proof and record](row_13/COLOUR_SECTOR.md)). The row stays Partial. [Audit](../../../../openwave/13/AUDIT.md)
+
+The [full-criterion assessment](acceptance_review/README.md) records all 31 rows at 1 Demonstrated, 10 Partial and 20 Open. No upstream award, filing or pin changed.
+
 The [law design study](law_design/README.md) gives the local form of a charge-preserving repair, proves the restrictions on producing colour, and compares three ways a receiving observer could see a transported colour. Its [31 acceptance tests](law_design/ROW_TESTS.md) trace the shared design choices to the measurements each row requires.
 
 ## Parallel experiments on mass and gravity

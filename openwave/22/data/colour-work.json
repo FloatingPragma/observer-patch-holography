@@ -1,0 +1,440 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs": {
+  "run_file": "runs/level2-seed2026120113.npz",
+  "run_file_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+ },
+ "sphere": "Level 2, electric shot 0, archived primary flux change as opening field",
+ "face_step_h": "1/3",
+ "face_steps_after_each_exchange": 2,
+ "faces_traced": 162,
+ "faces_fully_enrolled": 68,
+ "relabelling_check": {
+  "checks": 1764,
+  "failures": 0,
+  "scope": "6 colour relabellings x 49 ordered inputs x 3 incoming fluxes x {primary repair, booked full exchange}"
+ },
+ "pair_casimirs": {
+  "antisymmetric": "4/3",
+  "symmetric": "10/3"
+ },
+ "closed_form_link_note": "kappa C2(R) d with kappa = 1/2; computed beside the readers, read by neither",
+ "paths": [
+  {
+   "anchor": 1,
+   "path": [
+    1,
+    66,
+    78,
+    73,
+    6,
+    7,
+    5,
+    13,
+    10
+   ],
+   "nine_colour_words_identical_field_work_budget": true,
+   "rows": [
+    {
+     "separation_hops": 1,
+     "electric_work": "0",
+     "budget_change": "0",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "1",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-1"
+    },
+    {
+     "separation_hops": 2,
+     "electric_work": "8",
+     "budget_change": "8",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-2"
+    },
+    {
+     "separation_hops": 3,
+     "electric_work": "1373/162",
+     "budget_change": "1373/162",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-3"
+    },
+    {
+     "separation_hops": 4,
+     "electric_work": "7963/486",
+     "budget_change": "7963/486",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-4"
+    },
+    {
+     "separation_hops": 5,
+     "electric_work": "16990751/1062882",
+     "budget_change": "16990751/1062882",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-5"
+    },
+    {
+     "separation_hops": 6,
+     "electric_work": "1918650259/86093442",
+     "budget_change": "1918650259/86093442",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-6"
+    },
+    {
+     "separation_hops": 7,
+     "electric_work": "980848490/43046721",
+     "budget_change": "980848490/43046721",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-7"
+    },
+    {
+     "separation_hops": 8,
+     "electric_work": "2759660019430/94143178827",
+     "budget_change": "2759660019430/94143178827",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-8"
+    }
+   ]
+  },
+  {
+   "anchor": 8,
+   "path": [
+    8,
+    11,
+    9,
+    22,
+    28,
+    31,
+    30,
+    25,
+    27
+   ],
+   "nine_colour_words_identical_field_work_budget": true,
+   "rows": [
+    {
+     "separation_hops": 1,
+     "electric_work": "0",
+     "budget_change": "0",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "1",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-1"
+    },
+    {
+     "separation_hops": 2,
+     "electric_work": "1/2",
+     "budget_change": "1/2",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-2"
+    },
+    {
+     "separation_hops": 3,
+     "electric_work": "71/162",
+     "budget_change": "71/162",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-3"
+    },
+    {
+     "separation_hops": 4,
+     "electric_work": "45059/13122",
+     "budget_change": "45059/13122",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-4"
+    },
+    {
+     "separation_hops": 5,
+     "electric_work": "25810/6561",
+     "budget_change": "25810/6561",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-5"
+    },
+    {
+     "separation_hops": 6,
+     "electric_work": "58181/13122",
+     "budget_change": "58181/13122",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-6"
+    },
+    {
+     "separation_hops": 7,
+     "electric_work": "163157/13122",
+     "budget_change": "163157/13122",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-7"
+    },
+    {
+     "separation_hops": 8,
+     "electric_work": "84859/6561",
+     "budget_change": "84859/6561",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-8"
+    }
+   ]
+  },
+  {
+   "anchor": 10,
+   "path": [
+    10,
+    13,
+    5,
+    7,
+    6,
+    73,
+    78,
+    66,
+    1
+   ],
+   "nine_colour_words_identical_field_work_budget": true,
+   "rows": [
+    {
+     "separation_hops": 1,
+     "electric_work": "0",
+     "budget_change": "0",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "1",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-1"
+    },
+    {
+     "separation_hops": 2,
+     "electric_work": "8",
+     "budget_change": "8",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-2"
+    },
+    {
+     "separation_hops": 3,
+     "electric_work": "17/2",
+     "budget_change": "17/2",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-3"
+    },
+    {
+     "separation_hops": 4,
+     "electric_work": "2669/162",
+     "budget_change": "2669/162",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-4"
+    },
+    {
+     "separation_hops": 5,
+     "electric_work": "70721/4374",
+     "budget_change": "70721/4374",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-5"
+    },
+    {
+     "separation_hops": 6,
+     "electric_work": "648267013/28697814",
+     "budget_change": "648267013/28697814",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-6"
+    },
+    {
+     "separation_hops": 7,
+     "electric_work": "70339144633/2324522934",
+     "budget_change": "70339144633/2324522934",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-7"
+    },
+    {
+     "separation_hops": 8,
+     "electric_work": "6243181948099/188286357654",
+     "budget_change": "6243181948099/188286357654",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-8"
+    }
+   ]
+  },
+  {
+   "anchor": 17,
+   "path": [
+    17,
+    28,
+    31,
+    30,
+    25,
+    38,
+    44,
+    33,
+    18
+   ],
+   "nine_colour_words_identical_field_work_budget": true,
+   "rows": [
+    {
+     "separation_hops": 1,
+     "electric_work": "0",
+     "budget_change": "0",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "1",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-1"
+    },
+    {
+     "separation_hops": 2,
+     "electric_work": "1/2",
+     "budget_change": "1/2",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-2"
+    },
+    {
+     "separation_hops": 3,
+     "electric_work": "1",
+     "budget_change": "1",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-3"
+    },
+    {
+     "separation_hops": 4,
+     "electric_work": "9",
+     "budget_change": "9",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-4"
+    },
+    {
+     "separation_hops": 5,
+     "electric_work": "17",
+     "budget_change": "17",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-5"
+    },
+    {
+     "separation_hops": 6,
+     "electric_work": "35/2",
+     "budget_change": "35/2",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-6"
+    },
+    {
+     "separation_hops": 7,
+     "electric_work": "518976517/28697814",
+     "budget_change": "518976517/28697814",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-7"
+    },
+    {
+     "separation_hops": 8,
+     "electric_work": "266662712/14348907",
+     "budget_change": "266662712/14348907",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-8"
+    }
+   ]
+  },
+  {
+   "anchor": 36,
+   "path": [
+    36,
+    39,
+    38,
+    44,
+    33,
+    35,
+    32,
+    16,
+    0
+   ],
+   "nine_colour_words_identical_field_work_budget": true,
+   "rows": [
+    {
+     "separation_hops": 1,
+     "electric_work": "0",
+     "budget_change": "0",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "1",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-1"
+    },
+    {
+     "separation_hops": 2,
+     "electric_work": "8",
+     "budget_change": "8",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-2"
+    },
+    {
+     "separation_hops": 3,
+     "electric_work": "17/2",
+     "budget_change": "17/2",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-3"
+    },
+    {
+     "separation_hops": 4,
+     "electric_work": "19684/2187",
+     "budget_change": "19684/2187",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-4"
+    },
+    {
+     "separation_hops": 5,
+     "electric_work": "2889922/177147",
+     "budget_change": "2889922/177147",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-5"
+    },
+    {
+     "separation_hops": 6,
+     "electric_work": "487516715/28697814",
+     "budget_change": "487516715/28697814",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-6"
+    },
+    {
+     "separation_hops": 7,
+     "electric_work": "20186749762/1162261467",
+     "budget_change": "20186749762/1162261467",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-7"
+    },
+    {
+     "separation_hops": 8,
+     "electric_work": "3277035107989/188286357654",
+     "budget_change": "3277035107989/188286357654",
+     "work_difference_between_colour_words": "0",
+     "material_H_antisymmetric_minus_symmetric": "0",
+     "closed_form_link_value_antisymmetric_minus_symmetric": "-8"
+    }
+   ]
+  }
+ ],
+ "material_difference_by_separation": {
+  "1:1": 5,
+  "2:0": 5,
+  "3:0": 5,
+  "4:0": 5,
+  "5:0": 5,
+  "6:0": 5,
+  "7:0": 5,
+  "8:0": 5
+ }
+}

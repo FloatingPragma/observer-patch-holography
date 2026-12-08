@@ -1,0 +1,121 @@
+{
+  "schema": "oph.openwave30.retrospective-reproduction.v1",
+  "kind": "known-result offline reproduction of the package headline; no confirmatory run",
+  "completed_utc": "2026-12-08T09:42:12+00:00",
+  "command": "python3 -I -B openwave/30/headline.py  (from the repository root)",
+  "python": "3.13.0",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "exit_code": 0,
+  "elapsed_seconds": 0.228,
+  "stderr": "",
+  "headline": {
+    "valley_energy": "40.6046176983",
+    "cone_coefficient_s": 0.0028113373,
+    "conical_doublets_flat_bands": [
+      7,
+      10
+    ],
+    "refinement_rows_inside_bound": 36,
+    "fit_speed_over_s_a": [
+      0.95592,
+      1.01399
+    ],
+    "gap_over_s_a_sqrt3_half": {
+      "0": 0.0,
+      "1": 1.00236,
+      "2": 2.00936,
+      "3": 3.02096,
+      "4": 4.03707,
+      "6": 6.0826,
+      "-2": 1.99046
+    },
+    "largest_heldout_relative_miss": "1.9113e-04",
+    "tick_exposure_nano": [
+      3137469362,
+      3143220694
+    ],
+    "quarter_tick_rate": 0.14634,
+    "positive_1_2_per_exposure_nano": [
+      79925,
+      80237
+    ],
+    "slope_interval_nano": [
+      2780320,
+      2836968
+    ],
+    "held_spectral_frequency_nano": {
+      "1,0": 45999.9,
+      "1,2": 80047.8,
+      "4,2": 157816.4,
+      "1,-2": 122432.9
+    },
+    "packet_mean_columns": {
+      "released_lower": -8.97816,
+      "released_upper": 8.98428,
+      "ordinary_quiet": 0.00131
+    },
+    "packet_computed_mean_columns": {
+      "released_lower": -8.97776,
+      "released_upper": 8.9824,
+      "ordinary_quiet": 0.0
+    },
+    "packet_mean_radius": 0.1555,
+    "neutral_temporal_advance_modes_0_1_2": [
+      0,
+      0,
+      0
+    ],
+    "neutral_waits_compared": [
+      0,
+      1,
+      4
+    ],
+    "charged_contrast_after_1_or_4_waits": 0,
+    "port_arrival_fraction_and_forecast (read back)": [
+      0.682934,
+      0.681742
+    ],
+    "second_launch_archived_vs_rebooked (read back)": [
+      0,
+      357687
+    ],
+    "levels_below_40_57 (read back)": {
+      "congruent": 0,
+      "all_gateways": 24,
+      "archived": 44
+    }
+  },
+  "negative_controls": [
+    "negative control clock of 3*pi exposure per tick: rejected (3-pi clock predicts quarter-tick rate 0.85355, measured 0.14634)",
+    "negative control ordinary service with a planted 9-column drift: rejected (ordinary quiet service mean column +9.00131 exceeds the radius 0.156)",
+    "negative control valley polynomial with one coefficient changed: rejected (Valley energy outside its stated bounds)",
+    "negative control neutral mode m=1 given a temporal advance: rejected (Neutral mode 1 advanced after 1 waits)",
+    "negative control upper-branch clock record replaced by the lower branch: rejected (Signed clock (1, 2)/1: [-80124, -79960])"
+  ],
+  "final_line": "OW-30 headline reproduced: spectral map, held clocks, packets, settled-matter fringes, port record.",
+  "data_sha256": {
+    "openwave/30/data/cell-readings.json": "0d821754ce186a60ea8241fb6b5b5c11bb45011fa7c9a66554e9fd328616e3cc",
+    "openwave/30/data/cell-spectrum.json": "778eba0fc84388d7d4d57a8a075e4eac80c4a36c6b2a2e96c3273069455a3a10",
+    "openwave/30/data/flux-release.json": "2e6df23f40340a75bb1dc1243ef9fcae68473c1e9f0ea20fdb865143e9545c78",
+    "openwave/30/data/port-graph.json": "d7568be62c9f7a5ea969fcfa23fc5760dafa781e052308bc879e063b28d4d875",
+    "openwave/30/data/row30-winding.json": "24358cbc17b97ed72cad19175399617af1d80ff4dc9d1aab2eb10dfdfe499612"
+  },
+  "network_or_repository_imports": false,
+  "research_computation": {
+    "spectral_map": "Exact rational elimination of the 24-port cell to P, Q and the flat factor, with SymPy, in model/candidate_laws/reciprocal_seam/openwave/row_30/cell_spectrum.py; independent full-matrix check in test_cell_spectrum.py.",
+    "held_frequencies_and_packets": "Exact eigen-decomposition of the 24-port Bloch blocks at each translation setting (NumPy and SciPy), then seeded multinomial draws of 2^25 copies per bank from the computed outcome laws on a 2^32 grid, in cell_readings.py. The counts are draws; the computed values carry the claim.",
+    "winding_test": "Numerical roots of F = P/Q = -+rho on the exact map for every allowed winding, in premises/choice_ledgers/row30_winding.py; no sampling.",
+    "settled_face": "Collider WebAssembly material kernel and exact rational face engine on fresh preparations, with an ideal coherent analyser under a phase-trivial lift, in row_30/flux_release.mjs; finite Lean proof in row_30/SettledMatter.lean.",
+    "sphere_arrivals": "Direct evolution of the 960-port generator with simulated banks of 524,288 launches and a frequency-domain forecast with 256 Cayley steps, in row_30/port_graph.py."
+  },
+  "not_run": [
+    "python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_30 (research tests; NumPy, SciPy, SymPy)",
+    "python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_30.cell_readings --verify (24-port evolution and draws)",
+    "python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_30.cell_spectrum (exact elimination)",
+    "python3 -B model/candidate_laws/reciprocal_seam/openwave/premises/choice_ledgers/row30_winding.py",
+    "python -B -O -m model.candidate_laws.reciprocal_seam.openwave.row_30.port_graph --verify and --verify-archive (needs the Level 1 archive)",
+    "node model/candidate_laws/reciprocal_seam/openwave/row_30/flux_release.mjs --verify (needs the Collider checkout)",
+    "node model/candidate_laws/reciprocal_seam/openwave/row_30/field_tag_control.mjs (needs the Collider checkout)",
+    "(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_30/SettledMatter.lean)"
+  ]
+}

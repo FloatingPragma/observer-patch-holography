@@ -1,0 +1,165 @@
+{
+  "colour_collars": {
+    "12": {
+      "admitted": 55,
+      "p1_p8_p10": [
+        "1/30",
+        "16/33",
+        "53/110"
+      ],
+      "pooled_octet_residual": "749/1089000",
+      "single_octet_dimension_residual": "-2251/1089000"
+    },
+    "19": {
+      "admitted": 12,
+      "p1_p8_p10": [
+        "1/18",
+        "1/2",
+        "4/9"
+      ],
+      "pooled_octet_residual": "619/414720",
+      "single_octet_dimension_residual": "-149/103680"
+    },
+    "7": {
+      "admitted": 82,
+      "p1_p8_p10": [
+        "13/246",
+        "67/123",
+        "33/82"
+      ],
+      "pooled_octet_residual": "18739/19365120",
+      "single_octet_dimension_residual": "-12149/4841280"
+    },
+    "planted_ratio_and_probabilities": [
+      "1/2",
+      "2/23",
+      "16/23",
+      "5/23"
+    ],
+    "same_three_at_12_and_19": 3,
+    "same_three_at_7_and_12": 4,
+    "same_three_at_7_and_19": 0
+  },
+  "contact_saving_exchange_units": {
+    "2pn_minus_pp_minus_nn": "-17/144",
+    "nn": "133/18",
+    "pn": "931/144",
+    "pp": "815/144",
+    "same_inventory_all_red_pn": "943/144"
+  },
+  "manifests": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "profile": {
+    "all_28_charge_assignments_at_fixed_load": {
+      "negative": 14,
+      "positive": 14
+    },
+    "bookings": 58,
+    "owners": [
+      48006007,
+      48006002,
+      48006004
+    ],
+    "receiver": {
+      "contact": {
+        "centres": [
+          6
+        ],
+        "mean_shell_thirds": [
+          "0",
+          "2",
+          "-3",
+          "1"
+        ],
+        "mean_square_e_gateway_squared": "-1/3",
+        "shell_thirds_by_centre": [
+          [
+            0,
+            2,
+            -3,
+            1
+          ]
+        ]
+      },
+      "load": {
+        "centres": [
+          0,
+          5
+        ],
+        "mean_shell_thirds": [
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        "mean_square_e_gateway_squared": "-1/3",
+        "shell_thirds_by_centre": [
+          [
+            1,
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -3,
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    "source": {
+      "contact": {
+        "centres": [
+          6
+        ],
+        "mean_shell_thirds": [
+          "0",
+          "2",
+          "-3",
+          "1"
+        ],
+        "mean_square_e_gateway_squared": "-1/3",
+        "shell_thirds_by_centre": [
+          [
+            0,
+            2,
+            -3,
+            1
+          ]
+        ]
+      },
+      "load": {
+        "centres": [
+          0,
+          5
+        ],
+        "mean_shell_thirds": [
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        "mean_square_e_gateway_squared": "-1/3",
+        "shell_thirds_by_centre": [
+          [
+            1,
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -3,
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "release": "20261203-electric-seams-v1"
+}

@@ -1,0 +1,62 @@
+{
+  "exactFrameIdentities": [
+    "zero first moments",
+    "unit diagonal Gram",
+    "second moments 4 I",
+    "mixed second moment zero",
+    "common antipodes"
+  ],
+  "nativeRankOnePortCurrents": 12,
+  "eachFiveLevelCurrentTrace": "0",
+  "calibrationWeights": "1/12 - fast_frame_z/4",
+  "exactElectricGenerator": [
+    "1/3",
+    "1/3",
+    "1/3",
+    "0",
+    "-1"
+  ],
+  "sevenStockChargeThirdsDerived": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "uniqueness": "colour scalar a, weak values 0 and -e, trace zero imply a=e/3",
+  "wholeColourControlTraceInWeakUnits": 2,
+  "ancestry": [
+    {
+      "commit": "4f0dc084",
+      "path": "model/candidate_laws/reciprocal_seam/SPEC.md",
+      "role": "rank-one P-Q port response and native 3+2 code specified before electric seam adoption"
+    },
+    {
+      "commit": "45e50136",
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/regional_moments.py",
+      "role": "geometric electric analyzer and table reconstruction before electric seam adoption"
+    },
+    {
+      "commit": "161baf82",
+      "path": "model/candidate_laws/reciprocal_seam/electric.py",
+      "role": "electric law imports calibrated charge spectrum and uses its termwise difference"
+    }
+  ],
+  "sourceInputs": [
+    "three-colour plus two-weak carried code",
+    "rank-one P-Q port-response law",
+    "colour-invariant electric direction within the port-current span",
+    "upper weak zero and lower weak -e calibration",
+    "electric seam records this calibrated current"
+  ],
+  "conclusion": "The one-third value is forced on this registered response and calibration. It is not an independent fractional-charge fit parameter.",
+  "boundary": "The source construction declares the port response and electric identification. This proof does not derive them from overlap consistency alone.",
+  "sourceSha256": {
+    "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+    "model/candidate_laws/reciprocal_seam/openwave/row_01/regional_moments.py": "038e3d8a573495970f7eb0a483d68bbfdcab9c6206cc3c574a37835ca1002d2b",
+    "model/candidate_laws/reciprocal_seam/SPEC.md": "b13779669181473237b04b03c64f050c72d0812c8d90688331681ce178c082c8",
+    "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d"
+  }
+}

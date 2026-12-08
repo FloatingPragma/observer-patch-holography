@@ -1,0 +1,5768 @@
+{
+  "schema": "oph.row13.unbiased-occupations.v1",
+  "input_sha256": {
+    "row_12/colour_string_tests/separation-work.json": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+    "row_13/tagged-composites.json": "918cc601b333f6f44738d0f2bd23b674828c5a0564ad963e88d7e436146d87f0",
+    "row_13/ldc-binding-bridge.json": "e99cae00df62186567ee5f9aaa68f2533af92a73b63f3828a36c913aeafd8109",
+    "row_13/binding-preparation.json": "ad2e8622727c5dac5d049631b706a9a93668b21b442369d9046695769170912a"
+  },
+  "source_rule": "Uniform six colour sites, uniform disjoint weak site set, uniform perfect matching, uniform independent colour words; all draws and refusals retained.",
+  "mean_identity": "2 mean(H) = 17 occupied_boundary + occupied_internal_edges - weak_weak_edges + nominated_colour_pair_edges",
+  "variance_identity": "Var(H) = (occupied_boundary + colour_weak_edges)/4 + Var(sum of internal colour transpositions)/4",
+  "native_colour_swap_gram_numerator": [
+    [
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      48
+    ],
+    [
+      0,
+      48,
+      0,
+      -24,
+      -24,
+      0,
+      -48,
+      24,
+      24,
+      0,
+      -24,
+      -24,
+      24,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      48,
+      -24,
+      -24,
+      -48,
+      0,
+      24,
+      24,
+      0,
+      24,
+      24,
+      -24,
+      -24,
+      0
+    ],
+    [
+      0,
+      -24,
+      -24,
+      48,
+      0,
+      24,
+      24,
+      0,
+      -48,
+      0,
+      -24,
+      24,
+      -24,
+      24,
+      0
+    ],
+    [
+      0,
+      -24,
+      -24,
+      0,
+      48,
+      24,
+      24,
+      -48,
+      0,
+      0,
+      24,
+      -24,
+      24,
+      -24,
+      0
+    ],
+    [
+      0,
+      0,
+      -48,
+      24,
+      24,
+      48,
+      0,
+      -24,
+      -24,
+      0,
+      -24,
+      -24,
+      24,
+      24,
+      0
+    ],
+    [
+      0,
+      -48,
+      0,
+      24,
+      24,
+      0,
+      48,
+      -24,
+      -24,
+      0,
+      24,
+      24,
+      -24,
+      -24,
+      0
+    ],
+    [
+      0,
+      24,
+      24,
+      0,
+      -48,
+      -24,
+      -24,
+      48,
+      0,
+      0,
+      -24,
+      24,
+      -24,
+      24,
+      0
+    ],
+    [
+      0,
+      24,
+      24,
+      -48,
+      0,
+      -24,
+      -24,
+      0,
+      48,
+      0,
+      24,
+      -24,
+      24,
+      -24,
+      0
+    ],
+    [
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      48
+    ],
+    [
+      0,
+      -24,
+      24,
+      -24,
+      24,
+      -24,
+      24,
+      -24,
+      24,
+      0,
+      48,
+      0,
+      0,
+      -48,
+      0
+    ],
+    [
+      0,
+      -24,
+      24,
+      24,
+      -24,
+      -24,
+      24,
+      24,
+      -24,
+      0,
+      0,
+      48,
+      -48,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      -24,
+      -24,
+      24,
+      24,
+      -24,
+      -24,
+      24,
+      0,
+      0,
+      -48,
+      48,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      -24,
+      24,
+      -24,
+      24,
+      -24,
+      24,
+      -24,
+      0,
+      -48,
+      0,
+      0,
+      48,
+      0
+    ],
+    [
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      48
+    ]
+  ],
+  "native_colour_swap_gram_denominator": 48,
+  "source_colours_are_measured_by_rank_one_symmetry_herald_not_inserted_as_a_target_vector": true,
+  "thresholds_from_all_primitive_breakup_partitions": {
+    "uud": 120,
+    "udd": 128
+  },
+  "arms": {
+    "uud": {
+      "colour_sites": 6,
+      "weak_sites": 1,
+      "spatial_stock_placements": 5544,
+      "pairings_per_placement": 15,
+      "spatial_pairing_classes": 83160,
+      "colour_basis_words_per_class": 729,
+      "total_equally_weighted_inputs": 60623640,
+      "all_gateway_ports_local": [
+        2,
+        8,
+        0
+      ],
+      "twice_mean_histogram_all_classes": {
+        "216": 144,
+        "217": 594,
+        "218": 810,
+        "219": 342,
+        "233": 312,
+        "234": 1287,
+        "235": 1755,
+        "236": 741,
+        "249": 216,
+        "250": 672,
+        "251": 855,
+        "252": 405,
+        "253": 57,
+        "265": 84,
+        "266": 729,
+        "267": 1620,
+        "268": 1707,
+        "269": 585,
+        "282": 1224,
+        "283": 3897,
+        "284": 3564,
+        "285": 1035,
+        "286": 45,
+        "298": 324,
+        "299": 2262,
+        "300": 5499,
+        "301": 4500,
+        "302": 1275,
+        "315": 1932,
+        "316": 4518,
+        "317": 4635,
+        "318": 2388,
+        "319": 387,
+        "331": 402,
+        "332": 3771,
+        "333": 6327,
+        "334": 4845,
+        "335": 1350,
+        "348": 894,
+        "349": 2421,
+        "350": 2961,
+        "351": 1779,
+        "352": 450,
+        "365": 1056,
+        "366": 1692,
+        "367": 1053,
+        "368": 294,
+        "382": 888,
+        "383": 1440,
+        "384": 891,
+        "385": 246
+      },
+      "mean_and_variance_histogram_all_classes": [
+        {
+          "twice_mean": 216,
+          "variance": "15/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 216,
+          "variance": "17/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 216,
+          "variance": "9/2",
+          "classes": 18
+        },
+        {
+          "twice_mean": 216,
+          "variance": "19/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 216,
+          "variance": "11/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 217,
+          "variance": "15/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 217,
+          "variance": "4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 217,
+          "variance": "17/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 217,
+          "variance": "9/2",
+          "classes": 162
+        },
+        {
+          "twice_mean": 217,
+          "variance": "19/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 217,
+          "variance": "5",
+          "classes": 36
+        },
+        {
+          "twice_mean": 217,
+          "variance": "23/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 217,
+          "variance": "6",
+          "classes": 36
+        },
+        {
+          "twice_mean": 217,
+          "variance": "25/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 218,
+          "variance": "15/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 218,
+          "variance": "4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 218,
+          "variance": "17/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 218,
+          "variance": "9/2",
+          "classes": 126
+        },
+        {
+          "twice_mean": 218,
+          "variance": "19/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 218,
+          "variance": "5",
+          "classes": 36
+        },
+        {
+          "twice_mean": 218,
+          "variance": "21/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 218,
+          "variance": "11/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 218,
+          "variance": "23/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 218,
+          "variance": "6",
+          "classes": 36
+        },
+        {
+          "twice_mean": 219,
+          "variance": "9/2",
+          "classes": 162
+        },
+        {
+          "twice_mean": 219,
+          "variance": "19/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 219,
+          "variance": "5",
+          "classes": 72
+        },
+        {
+          "twice_mean": 219,
+          "variance": "21/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 219,
+          "variance": "6",
+          "classes": 36
+        },
+        {
+          "twice_mean": 233,
+          "variance": "4",
+          "classes": 39
+        },
+        {
+          "twice_mean": 233,
+          "variance": "9/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 233,
+          "variance": "19/4",
+          "classes": 39
+        },
+        {
+          "twice_mean": 233,
+          "variance": "5",
+          "classes": 78
+        },
+        {
+          "twice_mean": 233,
+          "variance": "23/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 234,
+          "variance": "4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 234,
+          "variance": "17/4",
+          "classes": 156
+        },
+        {
+          "twice_mean": 234,
+          "variance": "9/2",
+          "classes": 273
+        },
+        {
+          "twice_mean": 234,
+          "variance": "19/4",
+          "classes": 351
+        },
+        {
+          "twice_mean": 234,
+          "variance": "5",
+          "classes": 156
+        },
+        {
+          "twice_mean": 234,
+          "variance": "21/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 234,
+          "variance": "6",
+          "classes": 78
+        },
+        {
+          "twice_mean": 234,
+          "variance": "25/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 234,
+          "variance": "13/2",
+          "classes": 39
+        },
+        {
+          "twice_mean": 235,
+          "variance": "4",
+          "classes": 117
+        },
+        {
+          "twice_mean": 235,
+          "variance": "17/4",
+          "classes": 273
+        },
+        {
+          "twice_mean": 235,
+          "variance": "9/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 235,
+          "variance": "19/4",
+          "classes": 273
+        },
+        {
+          "twice_mean": 235,
+          "variance": "5",
+          "classes": 390
+        },
+        {
+          "twice_mean": 235,
+          "variance": "21/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 235,
+          "variance": "11/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 235,
+          "variance": "23/4",
+          "classes": 156
+        },
+        {
+          "twice_mean": 235,
+          "variance": "6",
+          "classes": 156
+        },
+        {
+          "twice_mean": 235,
+          "variance": "25/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 236,
+          "variance": "19/4",
+          "classes": 351
+        },
+        {
+          "twice_mean": 236,
+          "variance": "5",
+          "classes": 78
+        },
+        {
+          "twice_mean": 236,
+          "variance": "21/4",
+          "classes": 156
+        },
+        {
+          "twice_mean": 236,
+          "variance": "11/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 236,
+          "variance": "25/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 249,
+          "variance": "9/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 249,
+          "variance": "19/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 249,
+          "variance": "5",
+          "classes": 36
+        },
+        {
+          "twice_mean": 249,
+          "variance": "21/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 250,
+          "variance": "4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 250,
+          "variance": "17/4",
+          "classes": 75
+        },
+        {
+          "twice_mean": 250,
+          "variance": "9/2",
+          "classes": 108
+        },
+        {
+          "twice_mean": 250,
+          "variance": "19/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 250,
+          "variance": "5",
+          "classes": 147
+        },
+        {
+          "twice_mean": 250,
+          "variance": "21/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 250,
+          "variance": "23/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 250,
+          "variance": "6",
+          "classes": 42
+        },
+        {
+          "twice_mean": 250,
+          "variance": "7",
+          "classes": 36
+        },
+        {
+          "twice_mean": 251,
+          "variance": "17/4",
+          "classes": 42
+        },
+        {
+          "twice_mean": 251,
+          "variance": "9/2",
+          "classes": 84
+        },
+        {
+          "twice_mean": 251,
+          "variance": "19/4",
+          "classes": 129
+        },
+        {
+          "twice_mean": 251,
+          "variance": "5",
+          "classes": 99
+        },
+        {
+          "twice_mean": 251,
+          "variance": "21/4",
+          "classes": 120
+        },
+        {
+          "twice_mean": 251,
+          "variance": "11/2",
+          "classes": 42
+        },
+        {
+          "twice_mean": 251,
+          "variance": "23/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 251,
+          "variance": "6",
+          "classes": 36
+        },
+        {
+          "twice_mean": 251,
+          "variance": "25/4",
+          "classes": 42
+        },
+        {
+          "twice_mean": 251,
+          "variance": "13/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 251,
+          "variance": "27/4",
+          "classes": 111
+        },
+        {
+          "twice_mean": 252,
+          "variance": "17/4",
+          "classes": 9
+        },
+        {
+          "twice_mean": 252,
+          "variance": "9/2",
+          "classes": 21
+        },
+        {
+          "twice_mean": 252,
+          "variance": "19/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 252,
+          "variance": "5",
+          "classes": 57
+        },
+        {
+          "twice_mean": 252,
+          "variance": "21/4",
+          "classes": 174
+        },
+        {
+          "twice_mean": 252,
+          "variance": "11/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 252,
+          "variance": "23/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 252,
+          "variance": "6",
+          "classes": 12
+        },
+        {
+          "twice_mean": 252,
+          "variance": "25/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 252,
+          "variance": "13/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 253,
+          "variance": "5",
+          "classes": 27
+        },
+        {
+          "twice_mean": 253,
+          "variance": "21/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 253,
+          "variance": "11/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 253,
+          "variance": "23/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 253,
+          "variance": "13/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 265,
+          "variance": "4",
+          "classes": 3
+        },
+        {
+          "twice_mean": 265,
+          "variance": "19/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 265,
+          "variance": "5",
+          "classes": 18
+        },
+        {
+          "twice_mean": 265,
+          "variance": "21/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 265,
+          "variance": "23/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 265,
+          "variance": "6",
+          "classes": 6
+        },
+        {
+          "twice_mean": 265,
+          "variance": "25/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 265,
+          "variance": "27/4",
+          "classes": 9
+        },
+        {
+          "twice_mean": 266,
+          "variance": "9/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 266,
+          "variance": "19/4",
+          "classes": 111
+        },
+        {
+          "twice_mean": 266,
+          "variance": "5",
+          "classes": 198
+        },
+        {
+          "twice_mean": 266,
+          "variance": "21/4",
+          "classes": 114
+        },
+        {
+          "twice_mean": 266,
+          "variance": "11/2",
+          "classes": 168
+        },
+        {
+          "twice_mean": 266,
+          "variance": "23/4",
+          "classes": 30
+        },
+        {
+          "twice_mean": 266,
+          "variance": "6",
+          "classes": 18
+        },
+        {
+          "twice_mean": 266,
+          "variance": "25/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 266,
+          "variance": "13/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 266,
+          "variance": "7",
+          "classes": 6
+        },
+        {
+          "twice_mean": 267,
+          "variance": "4",
+          "classes": 9
+        },
+        {
+          "twice_mean": 267,
+          "variance": "17/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 267,
+          "variance": "9/2",
+          "classes": 168
+        },
+        {
+          "twice_mean": 267,
+          "variance": "19/4",
+          "classes": 270
+        },
+        {
+          "twice_mean": 267,
+          "variance": "5",
+          "classes": 216
+        },
+        {
+          "twice_mean": 267,
+          "variance": "21/4",
+          "classes": 357
+        },
+        {
+          "twice_mean": 267,
+          "variance": "11/2",
+          "classes": 174
+        },
+        {
+          "twice_mean": 267,
+          "variance": "6",
+          "classes": 180
+        },
+        {
+          "twice_mean": 267,
+          "variance": "25/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 267,
+          "variance": "13/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 267,
+          "variance": "27/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 267,
+          "variance": "29/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 268,
+          "variance": "9/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 268,
+          "variance": "19/4",
+          "classes": 171
+        },
+        {
+          "twice_mean": 268,
+          "variance": "5",
+          "classes": 246
+        },
+        {
+          "twice_mean": 268,
+          "variance": "21/4",
+          "classes": 168
+        },
+        {
+          "twice_mean": 268,
+          "variance": "11/2",
+          "classes": 246
+        },
+        {
+          "twice_mean": 268,
+          "variance": "23/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 268,
+          "variance": "6",
+          "classes": 312
+        },
+        {
+          "twice_mean": 268,
+          "variance": "25/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 268,
+          "variance": "13/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 268,
+          "variance": "7",
+          "classes": 234
+        },
+        {
+          "twice_mean": 269,
+          "variance": "5",
+          "classes": 156
+        },
+        {
+          "twice_mean": 269,
+          "variance": "21/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 269,
+          "variance": "11/2",
+          "classes": 312
+        },
+        {
+          "twice_mean": 269,
+          "variance": "27/4",
+          "classes": 39
+        },
+        {
+          "twice_mean": 282,
+          "variance": "17/4",
+          "classes": 21
+        },
+        {
+          "twice_mean": 282,
+          "variance": "19/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 282,
+          "variance": "5",
+          "classes": 144
+        },
+        {
+          "twice_mean": 282,
+          "variance": "21/4",
+          "classes": 306
+        },
+        {
+          "twice_mean": 282,
+          "variance": "11/2",
+          "classes": 252
+        },
+        {
+          "twice_mean": 282,
+          "variance": "23/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 282,
+          "variance": "6",
+          "classes": 150
+        },
+        {
+          "twice_mean": 282,
+          "variance": "25/4",
+          "classes": 120
+        },
+        {
+          "twice_mean": 282,
+          "variance": "13/2",
+          "classes": 42
+        },
+        {
+          "twice_mean": 282,
+          "variance": "7",
+          "classes": 45
+        },
+        {
+          "twice_mean": 283,
+          "variance": "17/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 283,
+          "variance": "9/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 283,
+          "variance": "19/4",
+          "classes": 450
+        },
+        {
+          "twice_mean": 283,
+          "variance": "5",
+          "classes": 663
+        },
+        {
+          "twice_mean": 283,
+          "variance": "21/4",
+          "classes": 594
+        },
+        {
+          "twice_mean": 283,
+          "variance": "11/2",
+          "classes": 510
+        },
+        {
+          "twice_mean": 283,
+          "variance": "23/4",
+          "classes": 462
+        },
+        {
+          "twice_mean": 283,
+          "variance": "6",
+          "classes": 282
+        },
+        {
+          "twice_mean": 283,
+          "variance": "25/4",
+          "classes": 258
+        },
+        {
+          "twice_mean": 283,
+          "variance": "13/2",
+          "classes": 240
+        },
+        {
+          "twice_mean": 283,
+          "variance": "27/4",
+          "classes": 120
+        },
+        {
+          "twice_mean": 283,
+          "variance": "29/4",
+          "classes": 174
+        },
+        {
+          "twice_mean": 284,
+          "variance": "17/4",
+          "classes": 63
+        },
+        {
+          "twice_mean": 284,
+          "variance": "9/2",
+          "classes": 84
+        },
+        {
+          "twice_mean": 284,
+          "variance": "19/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 284,
+          "variance": "5",
+          "classes": 426
+        },
+        {
+          "twice_mean": 284,
+          "variance": "21/4",
+          "classes": 948
+        },
+        {
+          "twice_mean": 284,
+          "variance": "11/2",
+          "classes": 807
+        },
+        {
+          "twice_mean": 284,
+          "variance": "23/4",
+          "classes": 318
+        },
+        {
+          "twice_mean": 284,
+          "variance": "6",
+          "classes": 96
+        },
+        {
+          "twice_mean": 284,
+          "variance": "25/4",
+          "classes": 318
+        },
+        {
+          "twice_mean": 284,
+          "variance": "13/2",
+          "classes": 54
+        },
+        {
+          "twice_mean": 284,
+          "variance": "27/4",
+          "classes": 186
+        },
+        {
+          "twice_mean": 284,
+          "variance": "7",
+          "classes": 78
+        },
+        {
+          "twice_mean": 284,
+          "variance": "15/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 285,
+          "variance": "19/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 285,
+          "variance": "5",
+          "classes": 231
+        },
+        {
+          "twice_mean": 285,
+          "variance": "21/4",
+          "classes": 138
+        },
+        {
+          "twice_mean": 285,
+          "variance": "11/2",
+          "classes": 264
+        },
+        {
+          "twice_mean": 285,
+          "variance": "23/4",
+          "classes": 198
+        },
+        {
+          "twice_mean": 285,
+          "variance": "6",
+          "classes": 6
+        },
+        {
+          "twice_mean": 285,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 285,
+          "variance": "13/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 285,
+          "variance": "27/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 285,
+          "variance": "29/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 286,
+          "variance": "21/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 286,
+          "variance": "11/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 286,
+          "variance": "23/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 286,
+          "variance": "7",
+          "classes": 3
+        },
+        {
+          "twice_mean": 298,
+          "variance": "5",
+          "classes": 72
+        },
+        {
+          "twice_mean": 298,
+          "variance": "21/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 298,
+          "variance": "11/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 298,
+          "variance": "23/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 298,
+          "variance": "6",
+          "classes": 60
+        },
+        {
+          "twice_mean": 298,
+          "variance": "25/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 298,
+          "variance": "13/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 298,
+          "variance": "27/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 298,
+          "variance": "15/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 299,
+          "variance": "9/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 299,
+          "variance": "19/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 299,
+          "variance": "5",
+          "classes": 84
+        },
+        {
+          "twice_mean": 299,
+          "variance": "21/4",
+          "classes": 309
+        },
+        {
+          "twice_mean": 299,
+          "variance": "11/2",
+          "classes": 462
+        },
+        {
+          "twice_mean": 299,
+          "variance": "23/4",
+          "classes": 468
+        },
+        {
+          "twice_mean": 299,
+          "variance": "6",
+          "classes": 150
+        },
+        {
+          "twice_mean": 299,
+          "variance": "25/4",
+          "classes": 294
+        },
+        {
+          "twice_mean": 299,
+          "variance": "13/2",
+          "classes": 159
+        },
+        {
+          "twice_mean": 299,
+          "variance": "27/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 299,
+          "variance": "7",
+          "classes": 12
+        },
+        {
+          "twice_mean": 299,
+          "variance": "29/4",
+          "classes": 186
+        },
+        {
+          "twice_mean": 300,
+          "variance": "9/2",
+          "classes": 54
+        },
+        {
+          "twice_mean": 300,
+          "variance": "19/4",
+          "classes": 114
+        },
+        {
+          "twice_mean": 300,
+          "variance": "5",
+          "classes": 630
+        },
+        {
+          "twice_mean": 300,
+          "variance": "21/4",
+          "classes": 747
+        },
+        {
+          "twice_mean": 300,
+          "variance": "11/2",
+          "classes": 900
+        },
+        {
+          "twice_mean": 300,
+          "variance": "23/4",
+          "classes": 756
+        },
+        {
+          "twice_mean": 300,
+          "variance": "6",
+          "classes": 525
+        },
+        {
+          "twice_mean": 300,
+          "variance": "25/4",
+          "classes": 426
+        },
+        {
+          "twice_mean": 300,
+          "variance": "13/2",
+          "classes": 330
+        },
+        {
+          "twice_mean": 300,
+          "variance": "27/4",
+          "classes": 534
+        },
+        {
+          "twice_mean": 300,
+          "variance": "7",
+          "classes": 249
+        },
+        {
+          "twice_mean": 300,
+          "variance": "15/2",
+          "classes": 234
+        },
+        {
+          "twice_mean": 301,
+          "variance": "9/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 301,
+          "variance": "19/4",
+          "classes": 69
+        },
+        {
+          "twice_mean": 301,
+          "variance": "5",
+          "classes": 234
+        },
+        {
+          "twice_mean": 301,
+          "variance": "21/4",
+          "classes": 675
+        },
+        {
+          "twice_mean": 301,
+          "variance": "11/2",
+          "classes": 1122
+        },
+        {
+          "twice_mean": 301,
+          "variance": "23/4",
+          "classes": 942
+        },
+        {
+          "twice_mean": 301,
+          "variance": "6",
+          "classes": 390
+        },
+        {
+          "twice_mean": 301,
+          "variance": "25/4",
+          "classes": 132
+        },
+        {
+          "twice_mean": 301,
+          "variance": "13/2",
+          "classes": 465
+        },
+        {
+          "twice_mean": 301,
+          "variance": "27/4",
+          "classes": 63
+        },
+        {
+          "twice_mean": 301,
+          "variance": "7",
+          "classes": 210
+        },
+        {
+          "twice_mean": 301,
+          "variance": "29/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 302,
+          "variance": "21/4",
+          "classes": 267
+        },
+        {
+          "twice_mean": 302,
+          "variance": "11/2",
+          "classes": 174
+        },
+        {
+          "twice_mean": 302,
+          "variance": "23/4",
+          "classes": 360
+        },
+        {
+          "twice_mean": 302,
+          "variance": "6",
+          "classes": 204
+        },
+        {
+          "twice_mean": 302,
+          "variance": "13/2",
+          "classes": 54
+        },
+        {
+          "twice_mean": 302,
+          "variance": "27/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 315,
+          "variance": "21/4",
+          "classes": 312
+        },
+        {
+          "twice_mean": 315,
+          "variance": "11/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 315,
+          "variance": "23/4",
+          "classes": 570
+        },
+        {
+          "twice_mean": 315,
+          "variance": "6",
+          "classes": 288
+        },
+        {
+          "twice_mean": 315,
+          "variance": "25/4",
+          "classes": 228
+        },
+        {
+          "twice_mean": 315,
+          "variance": "13/2",
+          "classes": 66
+        },
+        {
+          "twice_mean": 315,
+          "variance": "27/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 315,
+          "variance": "7",
+          "classes": 42
+        },
+        {
+          "twice_mean": 315,
+          "variance": "29/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 315,
+          "variance": "31/4",
+          "classes": 42
+        },
+        {
+          "twice_mean": 316,
+          "variance": "19/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 316,
+          "variance": "5",
+          "classes": 204
+        },
+        {
+          "twice_mean": 316,
+          "variance": "21/4",
+          "classes": 228
+        },
+        {
+          "twice_mean": 316,
+          "variance": "11/2",
+          "classes": 783
+        },
+        {
+          "twice_mean": 316,
+          "variance": "23/4",
+          "classes": 570
+        },
+        {
+          "twice_mean": 316,
+          "variance": "6",
+          "classes": 804
+        },
+        {
+          "twice_mean": 316,
+          "variance": "25/4",
+          "classes": 402
+        },
+        {
+          "twice_mean": 316,
+          "variance": "13/2",
+          "classes": 318
+        },
+        {
+          "twice_mean": 316,
+          "variance": "27/4",
+          "classes": 459
+        },
+        {
+          "twice_mean": 316,
+          "variance": "7",
+          "classes": 114
+        },
+        {
+          "twice_mean": 316,
+          "variance": "29/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 316,
+          "variance": "15/2",
+          "classes": 540
+        },
+        {
+          "twice_mean": 317,
+          "variance": "19/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 317,
+          "variance": "5",
+          "classes": 78
+        },
+        {
+          "twice_mean": 317,
+          "variance": "21/4",
+          "classes": 642
+        },
+        {
+          "twice_mean": 317,
+          "variance": "11/2",
+          "classes": 699
+        },
+        {
+          "twice_mean": 317,
+          "variance": "23/4",
+          "classes": 924
+        },
+        {
+          "twice_mean": 317,
+          "variance": "6",
+          "classes": 612
+        },
+        {
+          "twice_mean": 317,
+          "variance": "25/4",
+          "classes": 297
+        },
+        {
+          "twice_mean": 317,
+          "variance": "13/2",
+          "classes": 270
+        },
+        {
+          "twice_mean": 317,
+          "variance": "27/4",
+          "classes": 114
+        },
+        {
+          "twice_mean": 317,
+          "variance": "7",
+          "classes": 498
+        },
+        {
+          "twice_mean": 317,
+          "variance": "29/4",
+          "classes": 417
+        },
+        {
+          "twice_mean": 317,
+          "variance": "31/4",
+          "classes": 66
+        },
+        {
+          "twice_mean": 318,
+          "variance": "19/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 318,
+          "variance": "5",
+          "classes": 33
+        },
+        {
+          "twice_mean": 318,
+          "variance": "21/4",
+          "classes": 114
+        },
+        {
+          "twice_mean": 318,
+          "variance": "11/2",
+          "classes": 321
+        },
+        {
+          "twice_mean": 318,
+          "variance": "23/4",
+          "classes": 666
+        },
+        {
+          "twice_mean": 318,
+          "variance": "6",
+          "classes": 438
+        },
+        {
+          "twice_mean": 318,
+          "variance": "25/4",
+          "classes": 174
+        },
+        {
+          "twice_mean": 318,
+          "variance": "13/2",
+          "classes": 180
+        },
+        {
+          "twice_mean": 318,
+          "variance": "27/4",
+          "classes": 273
+        },
+        {
+          "twice_mean": 318,
+          "variance": "7",
+          "classes": 45
+        },
+        {
+          "twice_mean": 318,
+          "variance": "29/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 318,
+          "variance": "15/2",
+          "classes": 30
+        },
+        {
+          "twice_mean": 319,
+          "variance": "11/2",
+          "classes": 99
+        },
+        {
+          "twice_mean": 319,
+          "variance": "23/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 319,
+          "variance": "6",
+          "classes": 96
+        },
+        {
+          "twice_mean": 319,
+          "variance": "25/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 319,
+          "variance": "27/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 319,
+          "variance": "7",
+          "classes": 36
+        },
+        {
+          "twice_mean": 331,
+          "variance": "21/4",
+          "classes": 15
+        },
+        {
+          "twice_mean": 331,
+          "variance": "11/2",
+          "classes": 30
+        },
+        {
+          "twice_mean": 331,
+          "variance": "23/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 331,
+          "variance": "6",
+          "classes": 24
+        },
+        {
+          "twice_mean": 331,
+          "variance": "25/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 331,
+          "variance": "13/2",
+          "classes": 75
+        },
+        {
+          "twice_mean": 331,
+          "variance": "27/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 331,
+          "variance": "7",
+          "classes": 30
+        },
+        {
+          "twice_mean": 331,
+          "variance": "29/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 331,
+          "variance": "31/4",
+          "classes": 30
+        },
+        {
+          "twice_mean": 332,
+          "variance": "21/4",
+          "classes": 27
+        },
+        {
+          "twice_mean": 332,
+          "variance": "11/2",
+          "classes": 744
+        },
+        {
+          "twice_mean": 332,
+          "variance": "23/4",
+          "classes": 264
+        },
+        {
+          "twice_mean": 332,
+          "variance": "6",
+          "classes": 981
+        },
+        {
+          "twice_mean": 332,
+          "variance": "25/4",
+          "classes": 624
+        },
+        {
+          "twice_mean": 332,
+          "variance": "13/2",
+          "classes": 456
+        },
+        {
+          "twice_mean": 332,
+          "variance": "27/4",
+          "classes": 198
+        },
+        {
+          "twice_mean": 332,
+          "variance": "7",
+          "classes": 135
+        },
+        {
+          "twice_mean": 332,
+          "variance": "29/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 332,
+          "variance": "15/2",
+          "classes": 186
+        },
+        {
+          "twice_mean": 332,
+          "variance": "8",
+          "classes": 48
+        },
+        {
+          "twice_mean": 333,
+          "variance": "21/4",
+          "classes": 354
+        },
+        {
+          "twice_mean": 333,
+          "variance": "11/2",
+          "classes": 300
+        },
+        {
+          "twice_mean": 333,
+          "variance": "23/4",
+          "classes": 1185
+        },
+        {
+          "twice_mean": 333,
+          "variance": "6",
+          "classes": 744
+        },
+        {
+          "twice_mean": 333,
+          "variance": "25/4",
+          "classes": 1035
+        },
+        {
+          "twice_mean": 333,
+          "variance": "13/2",
+          "classes": 555
+        },
+        {
+          "twice_mean": 333,
+          "variance": "27/4",
+          "classes": 402
+        },
+        {
+          "twice_mean": 333,
+          "variance": "7",
+          "classes": 654
+        },
+        {
+          "twice_mean": 333,
+          "variance": "29/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 333,
+          "variance": "15/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 333,
+          "variance": "31/4",
+          "classes": 822
+        },
+        {
+          "twice_mean": 334,
+          "variance": "21/4",
+          "classes": 57
+        },
+        {
+          "twice_mean": 334,
+          "variance": "11/2",
+          "classes": 666
+        },
+        {
+          "twice_mean": 334,
+          "variance": "23/4",
+          "classes": 528
+        },
+        {
+          "twice_mean": 334,
+          "variance": "6",
+          "classes": 954
+        },
+        {
+          "twice_mean": 334,
+          "variance": "25/4",
+          "classes": 672
+        },
+        {
+          "twice_mean": 334,
+          "variance": "13/2",
+          "classes": 288
+        },
+        {
+          "twice_mean": 334,
+          "variance": "27/4",
+          "classes": 264
+        },
+        {
+          "twice_mean": 334,
+          "variance": "29/4",
+          "classes": 642
+        },
+        {
+          "twice_mean": 334,
+          "variance": "15/2",
+          "classes": 774
+        },
+        {
+          "twice_mean": 335,
+          "variance": "11/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 335,
+          "variance": "23/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 335,
+          "variance": "6",
+          "classes": 348
+        },
+        {
+          "twice_mean": 335,
+          "variance": "25/4",
+          "classes": 141
+        },
+        {
+          "twice_mean": 335,
+          "variance": "13/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 335,
+          "variance": "27/4",
+          "classes": 240
+        },
+        {
+          "twice_mean": 335,
+          "variance": "7",
+          "classes": 240
+        },
+        {
+          "twice_mean": 335,
+          "variance": "29/4",
+          "classes": 69
+        },
+        {
+          "twice_mean": 348,
+          "variance": "11/2",
+          "classes": 33
+        },
+        {
+          "twice_mean": 348,
+          "variance": "23/4",
+          "classes": 66
+        },
+        {
+          "twice_mean": 348,
+          "variance": "6",
+          "classes": 138
+        },
+        {
+          "twice_mean": 348,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 348,
+          "variance": "13/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 348,
+          "variance": "27/4",
+          "classes": 141
+        },
+        {
+          "twice_mean": 348,
+          "variance": "7",
+          "classes": 162
+        },
+        {
+          "twice_mean": 348,
+          "variance": "29/4",
+          "classes": 66
+        },
+        {
+          "twice_mean": 348,
+          "variance": "15/2",
+          "classes": 54
+        },
+        {
+          "twice_mean": 348,
+          "variance": "8",
+          "classes": 66
+        },
+        {
+          "twice_mean": 349,
+          "variance": "11/2",
+          "classes": 45
+        },
+        {
+          "twice_mean": 349,
+          "variance": "23/4",
+          "classes": 360
+        },
+        {
+          "twice_mean": 349,
+          "variance": "6",
+          "classes": 180
+        },
+        {
+          "twice_mean": 349,
+          "variance": "25/4",
+          "classes": 483
+        },
+        {
+          "twice_mean": 349,
+          "variance": "13/2",
+          "classes": 432
+        },
+        {
+          "twice_mean": 349,
+          "variance": "27/4",
+          "classes": 240
+        },
+        {
+          "twice_mean": 349,
+          "variance": "7",
+          "classes": 246
+        },
+        {
+          "twice_mean": 349,
+          "variance": "29/4",
+          "classes": 129
+        },
+        {
+          "twice_mean": 349,
+          "variance": "15/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 349,
+          "variance": "31/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 349,
+          "variance": "33/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 350,
+          "variance": "11/2",
+          "classes": 210
+        },
+        {
+          "twice_mean": 350,
+          "variance": "23/4",
+          "classes": 252
+        },
+        {
+          "twice_mean": 350,
+          "variance": "6",
+          "classes": 579
+        },
+        {
+          "twice_mean": 350,
+          "variance": "25/4",
+          "classes": 372
+        },
+        {
+          "twice_mean": 350,
+          "variance": "13/2",
+          "classes": 369
+        },
+        {
+          "twice_mean": 350,
+          "variance": "27/4",
+          "classes": 285
+        },
+        {
+          "twice_mean": 350,
+          "variance": "7",
+          "classes": 138
+        },
+        {
+          "twice_mean": 350,
+          "variance": "29/4",
+          "classes": 390
+        },
+        {
+          "twice_mean": 350,
+          "variance": "15/2",
+          "classes": 60
+        },
+        {
+          "twice_mean": 350,
+          "variance": "31/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 350,
+          "variance": "8",
+          "classes": 258
+        },
+        {
+          "twice_mean": 351,
+          "variance": "11/2",
+          "classes": 39
+        },
+        {
+          "twice_mean": 351,
+          "variance": "23/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 351,
+          "variance": "6",
+          "classes": 216
+        },
+        {
+          "twice_mean": 351,
+          "variance": "25/4",
+          "classes": 414
+        },
+        {
+          "twice_mean": 351,
+          "variance": "13/2",
+          "classes": 276
+        },
+        {
+          "twice_mean": 351,
+          "variance": "27/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 351,
+          "variance": "7",
+          "classes": 144
+        },
+        {
+          "twice_mean": 351,
+          "variance": "15/2",
+          "classes": 210
+        },
+        {
+          "twice_mean": 351,
+          "variance": "31/4",
+          "classes": 168
+        },
+        {
+          "twice_mean": 352,
+          "variance": "23/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 352,
+          "variance": "6",
+          "classes": 84
+        },
+        {
+          "twice_mean": 352,
+          "variance": "25/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 352,
+          "variance": "13/2",
+          "classes": 51
+        },
+        {
+          "twice_mean": 352,
+          "variance": "27/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 352,
+          "variance": "7",
+          "classes": 72
+        },
+        {
+          "twice_mean": 352,
+          "variance": "29/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 352,
+          "variance": "15/2",
+          "classes": 15
+        },
+        {
+          "twice_mean": 365,
+          "variance": "23/4",
+          "classes": 39
+        },
+        {
+          "twice_mean": 365,
+          "variance": "6",
+          "classes": 78
+        },
+        {
+          "twice_mean": 365,
+          "variance": "25/4",
+          "classes": 162
+        },
+        {
+          "twice_mean": 365,
+          "variance": "13/2",
+          "classes": 84
+        },
+        {
+          "twice_mean": 365,
+          "variance": "27/4",
+          "classes": 114
+        },
+        {
+          "twice_mean": 365,
+          "variance": "7",
+          "classes": 168
+        },
+        {
+          "twice_mean": 365,
+          "variance": "29/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 365,
+          "variance": "15/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 365,
+          "variance": "31/4",
+          "classes": 63
+        },
+        {
+          "twice_mean": 365,
+          "variance": "33/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 366,
+          "variance": "23/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 366,
+          "variance": "6",
+          "classes": 240
+        },
+        {
+          "twice_mean": 366,
+          "variance": "25/4",
+          "classes": 114
+        },
+        {
+          "twice_mean": 366,
+          "variance": "13/2",
+          "classes": 246
+        },
+        {
+          "twice_mean": 366,
+          "variance": "27/4",
+          "classes": 342
+        },
+        {
+          "twice_mean": 366,
+          "variance": "7",
+          "classes": 120
+        },
+        {
+          "twice_mean": 366,
+          "variance": "29/4",
+          "classes": 240
+        },
+        {
+          "twice_mean": 366,
+          "variance": "15/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 366,
+          "variance": "31/4",
+          "classes": 156
+        },
+        {
+          "twice_mean": 366,
+          "variance": "8",
+          "classes": 84
+        },
+        {
+          "twice_mean": 367,
+          "variance": "23/4",
+          "classes": 117
+        },
+        {
+          "twice_mean": 367,
+          "variance": "6",
+          "classes": 156
+        },
+        {
+          "twice_mean": 367,
+          "variance": "25/4",
+          "classes": 252
+        },
+        {
+          "twice_mean": 367,
+          "variance": "13/2",
+          "classes": 162
+        },
+        {
+          "twice_mean": 367,
+          "variance": "7",
+          "classes": 126
+        },
+        {
+          "twice_mean": 367,
+          "variance": "15/2",
+          "classes": 240
+        },
+        {
+          "twice_mean": 368,
+          "variance": "23/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 368,
+          "variance": "13/2",
+          "classes": 78
+        },
+        {
+          "twice_mean": 368,
+          "variance": "27/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 368,
+          "variance": "7",
+          "classes": 42
+        },
+        {
+          "twice_mean": 368,
+          "variance": "29/4",
+          "classes": 78
+        },
+        {
+          "twice_mean": 382,
+          "variance": "6",
+          "classes": 33
+        },
+        {
+          "twice_mean": 382,
+          "variance": "25/4",
+          "classes": 66
+        },
+        {
+          "twice_mean": 382,
+          "variance": "13/2",
+          "classes": 126
+        },
+        {
+          "twice_mean": 382,
+          "variance": "27/4",
+          "classes": 60
+        },
+        {
+          "twice_mean": 382,
+          "variance": "7",
+          "classes": 102
+        },
+        {
+          "twice_mean": 382,
+          "variance": "29/4",
+          "classes": 156
+        },
+        {
+          "twice_mean": 382,
+          "variance": "15/2",
+          "classes": 168
+        },
+        {
+          "twice_mean": 382,
+          "variance": "31/4",
+          "classes": 66
+        },
+        {
+          "twice_mean": 382,
+          "variance": "8",
+          "classes": 45
+        },
+        {
+          "twice_mean": 382,
+          "variance": "17/2",
+          "classes": 66
+        },
+        {
+          "twice_mean": 383,
+          "variance": "6",
+          "classes": 54
+        },
+        {
+          "twice_mean": 383,
+          "variance": "25/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 383,
+          "variance": "13/2",
+          "classes": 102
+        },
+        {
+          "twice_mean": 383,
+          "variance": "27/4",
+          "classes": 222
+        },
+        {
+          "twice_mean": 383,
+          "variance": "7",
+          "classes": 306
+        },
+        {
+          "twice_mean": 383,
+          "variance": "29/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 383,
+          "variance": "15/2",
+          "classes": 192
+        },
+        {
+          "twice_mean": 383,
+          "variance": "31/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 383,
+          "variance": "8",
+          "classes": 132
+        },
+        {
+          "twice_mean": 383,
+          "variance": "33/4",
+          "classes": 60
+        },
+        {
+          "twice_mean": 384,
+          "variance": "6",
+          "classes": 99
+        },
+        {
+          "twice_mean": 384,
+          "variance": "25/4",
+          "classes": 132
+        },
+        {
+          "twice_mean": 384,
+          "variance": "13/2",
+          "classes": 216
+        },
+        {
+          "twice_mean": 384,
+          "variance": "27/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 384,
+          "variance": "29/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 384,
+          "variance": "31/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 385,
+          "variance": "6",
+          "classes": 18
+        },
+        {
+          "twice_mean": 385,
+          "variance": "27/4",
+          "classes": 66
+        },
+        {
+          "twice_mean": 385,
+          "variance": "7",
+          "classes": 66
+        },
+        {
+          "twice_mean": 385,
+          "variance": "29/4",
+          "classes": 30
+        },
+        {
+          "twice_mean": 385,
+          "variance": "15/2",
+          "classes": 66
+        }
+      ],
+      "whole_record_mean_crosschecks": 53,
+      "symmetry_herald_probability_per_class": "1/1296",
+      "energy_selected_classes": 5985,
+      "energy_rejected_classes_after_symmetry_herald": 77175,
+      "selection_rule": "accept the class iff its native meter mean is strictly below every primitive breakup threshold",
+      "total_success_probability": "19/342144",
+      "total_refusal_probability": "342125/342144",
+      "conditional_all_exposure_connected_probability_at_least": "1417/8512",
+      "worst_accepted_class_all_exposure_connected_probability_at_least": "1/16",
+      "conditional_all_exposure_connected_and_random_three_pair_odd_probability_at_least": "1417/42560",
+      "unconditional_all_exposure_connected_and_random_three_pair_odd_probability_at_least": "1417/766402560",
+      "conditional_stable_spectral_weight_at_least": "227294889420585893849937768096573232582039090953773492727368063/324961752212018711903630183980576531379672715230815933329135000",
+      "unconditional_stable_spectral_weight_at_least": "227294889420585893849937768096573232582039090953773492727368063/5851774407833101587660823456202651408019302183154330878577029760000",
+      "uniform_material_norm_upper_bound": 378,
+      "energy_selection_is_classical_preparation_record_filter": true,
+      "no_claim_of_exact_below_threshold_projector_or_unit_survival": true
+    },
+    "udd": {
+      "colour_sites": 6,
+      "weak_sites": 2,
+      "spatial_stock_placements": 13860,
+      "pairings_per_placement": 15,
+      "spatial_pairing_classes": 207900,
+      "colour_basis_words_per_class": 729,
+      "total_equally_weighted_inputs": 151559100,
+      "all_gateway_ports_local": [
+        2,
+        8,
+        0
+      ],
+      "twice_mean_histogram_all_classes": {
+        "201": 60,
+        "202": 324,
+        "203": 423,
+        "204": 372,
+        "205": 81,
+        "218": 480,
+        "219": 2592,
+        "220": 3384,
+        "221": 2976,
+        "222": 648,
+        "234": 336,
+        "235": 1212,
+        "236": 2412,
+        "237": 1527,
+        "238": 732,
+        "239": 81,
+        "251": 1008,
+        "252": 3456,
+        "253": 6264,
+        "254": 3312,
+        "255": 1080,
+        "267": 1200,
+        "268": 5292,
+        "269": 7434,
+        "270": 6396,
+        "271": 1998,
+        "272": 360,
+        "283": 210,
+        "284": 3444,
+        "285": 12216,
+        "286": 15108,
+        "287": 9750,
+        "288": 2112,
+        "300": 1554,
+        "301": 6456,
+        "302": 12264,
+        "303": 10182,
+        "304": 5190,
+        "305": 894,
+        "316": 96,
+        "317": 3354,
+        "318": 10779,
+        "319": 14304,
+        "320": 7509,
+        "321": 1758,
+        "333": 192,
+        "334": 2838,
+        "335": 7470,
+        "336": 9852,
+        "337": 4974,
+        "338": 1134,
+        "350": 288,
+        "351": 1296,
+        "352": 1269,
+        "353": 792,
+        "354": 135,
+        "367": 384,
+        "368": 1728,
+        "369": 1692,
+        "370": 1056,
+        "371": 180
+      },
+      "mean_and_variance_histogram_all_classes": [
+        {
+          "twice_mean": 201,
+          "variance": "9/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 201,
+          "variance": "19/4",
+          "classes": 3
+        },
+        {
+          "twice_mean": 201,
+          "variance": "5",
+          "classes": 12
+        },
+        {
+          "twice_mean": 201,
+          "variance": "21/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 201,
+          "variance": "27/4",
+          "classes": 9
+        },
+        {
+          "twice_mean": 202,
+          "variance": "4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 202,
+          "variance": "17/4",
+          "classes": 30
+        },
+        {
+          "twice_mean": 202,
+          "variance": "9/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 202,
+          "variance": "19/4",
+          "classes": 60
+        },
+        {
+          "twice_mean": 202,
+          "variance": "5",
+          "classes": 72
+        },
+        {
+          "twice_mean": 202,
+          "variance": "21/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 202,
+          "variance": "23/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 202,
+          "variance": "6",
+          "classes": 36
+        },
+        {
+          "twice_mean": 202,
+          "variance": "25/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 202,
+          "variance": "7",
+          "classes": 12
+        },
+        {
+          "twice_mean": 203,
+          "variance": "17/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 203,
+          "variance": "9/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 203,
+          "variance": "19/4",
+          "classes": 93
+        },
+        {
+          "twice_mean": 203,
+          "variance": "5",
+          "classes": 42
+        },
+        {
+          "twice_mean": 203,
+          "variance": "21/4",
+          "classes": 60
+        },
+        {
+          "twice_mean": 203,
+          "variance": "11/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 203,
+          "variance": "23/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 203,
+          "variance": "6",
+          "classes": 12
+        },
+        {
+          "twice_mean": 203,
+          "variance": "25/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 203,
+          "variance": "13/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 203,
+          "variance": "27/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 204,
+          "variance": "17/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 204,
+          "variance": "9/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 204,
+          "variance": "19/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 204,
+          "variance": "5",
+          "classes": 60
+        },
+        {
+          "twice_mean": 204,
+          "variance": "21/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 204,
+          "variance": "11/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 204,
+          "variance": "23/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 204,
+          "variance": "6",
+          "classes": 24
+        },
+        {
+          "twice_mean": 204,
+          "variance": "25/4",
+          "classes": 42
+        },
+        {
+          "twice_mean": 204,
+          "variance": "13/2",
+          "classes": 6
+        },
+        {
+          "twice_mean": 204,
+          "variance": "7",
+          "classes": 12
+        },
+        {
+          "twice_mean": 205,
+          "variance": "5",
+          "classes": 18
+        },
+        {
+          "twice_mean": 205,
+          "variance": "21/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 205,
+          "variance": "11/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 205,
+          "variance": "23/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 205,
+          "variance": "13/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 205,
+          "variance": "27/4",
+          "classes": 3
+        },
+        {
+          "twice_mean": 218,
+          "variance": "19/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 218,
+          "variance": "5",
+          "classes": 24
+        },
+        {
+          "twice_mean": 218,
+          "variance": "21/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 218,
+          "variance": "11/2",
+          "classes": 192
+        },
+        {
+          "twice_mean": 218,
+          "variance": "7",
+          "classes": 72
+        },
+        {
+          "twice_mean": 219,
+          "variance": "17/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 219,
+          "variance": "9/2",
+          "classes": 240
+        },
+        {
+          "twice_mean": 219,
+          "variance": "19/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 219,
+          "variance": "5",
+          "classes": 480
+        },
+        {
+          "twice_mean": 219,
+          "variance": "21/4",
+          "classes": 576
+        },
+        {
+          "twice_mean": 219,
+          "variance": "11/2",
+          "classes": 288
+        },
+        {
+          "twice_mean": 219,
+          "variance": "6",
+          "classes": 192
+        },
+        {
+          "twice_mean": 219,
+          "variance": "25/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 219,
+          "variance": "13/2",
+          "classes": 144
+        },
+        {
+          "twice_mean": 219,
+          "variance": "29/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 220,
+          "variance": "9/2",
+          "classes": 384
+        },
+        {
+          "twice_mean": 220,
+          "variance": "19/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 220,
+          "variance": "5",
+          "classes": 744
+        },
+        {
+          "twice_mean": 220,
+          "variance": "21/4",
+          "classes": 336
+        },
+        {
+          "twice_mean": 220,
+          "variance": "11/2",
+          "classes": 480
+        },
+        {
+          "twice_mean": 220,
+          "variance": "23/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 220,
+          "variance": "6",
+          "classes": 192
+        },
+        {
+          "twice_mean": 220,
+          "variance": "25/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 220,
+          "variance": "13/2",
+          "classes": 192
+        },
+        {
+          "twice_mean": 220,
+          "variance": "27/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 220,
+          "variance": "7",
+          "classes": 192
+        },
+        {
+          "twice_mean": 221,
+          "variance": "9/2",
+          "classes": 144
+        },
+        {
+          "twice_mean": 221,
+          "variance": "19/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 221,
+          "variance": "5",
+          "classes": 576
+        },
+        {
+          "twice_mean": 221,
+          "variance": "21/4",
+          "classes": 480
+        },
+        {
+          "twice_mean": 221,
+          "variance": "11/2",
+          "classes": 864
+        },
+        {
+          "twice_mean": 221,
+          "variance": "23/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 221,
+          "variance": "6",
+          "classes": 96
+        },
+        {
+          "twice_mean": 221,
+          "variance": "25/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 221,
+          "variance": "13/2",
+          "classes": 336
+        },
+        {
+          "twice_mean": 221,
+          "variance": "27/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 221,
+          "variance": "29/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 222,
+          "variance": "21/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 222,
+          "variance": "11/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 222,
+          "variance": "23/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 222,
+          "variance": "6",
+          "classes": 96
+        },
+        {
+          "twice_mean": 222,
+          "variance": "27/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 222,
+          "variance": "7",
+          "classes": 24
+        },
+        {
+          "twice_mean": 234,
+          "variance": "17/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 234,
+          "variance": "19/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 234,
+          "variance": "5",
+          "classes": 72
+        },
+        {
+          "twice_mean": 234,
+          "variance": "21/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 234,
+          "variance": "11/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 234,
+          "variance": "23/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 234,
+          "variance": "6",
+          "classes": 24
+        },
+        {
+          "twice_mean": 234,
+          "variance": "25/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 235,
+          "variance": "17/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 235,
+          "variance": "9/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 235,
+          "variance": "19/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 235,
+          "variance": "5",
+          "classes": 180
+        },
+        {
+          "twice_mean": 235,
+          "variance": "21/4",
+          "classes": 147
+        },
+        {
+          "twice_mean": 235,
+          "variance": "11/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 235,
+          "variance": "23/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 235,
+          "variance": "25/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 235,
+          "variance": "13/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 235,
+          "variance": "27/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 235,
+          "variance": "29/4",
+          "classes": 57
+        },
+        {
+          "twice_mean": 236,
+          "variance": "17/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 236,
+          "variance": "9/2",
+          "classes": 60
+        },
+        {
+          "twice_mean": 236,
+          "variance": "19/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 236,
+          "variance": "5",
+          "classes": 192
+        },
+        {
+          "twice_mean": 236,
+          "variance": "21/4",
+          "classes": 564
+        },
+        {
+          "twice_mean": 236,
+          "variance": "11/2",
+          "classes": 384
+        },
+        {
+          "twice_mean": 236,
+          "variance": "23/4",
+          "classes": 252
+        },
+        {
+          "twice_mean": 236,
+          "variance": "6",
+          "classes": 144
+        },
+        {
+          "twice_mean": 236,
+          "variance": "25/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 236,
+          "variance": "13/2",
+          "classes": 132
+        },
+        {
+          "twice_mean": 236,
+          "variance": "27/4",
+          "classes": 162
+        },
+        {
+          "twice_mean": 236,
+          "variance": "7",
+          "classes": 96
+        },
+        {
+          "twice_mean": 236,
+          "variance": "15/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 237,
+          "variance": "19/4",
+          "classes": 132
+        },
+        {
+          "twice_mean": 237,
+          "variance": "5",
+          "classes": 156
+        },
+        {
+          "twice_mean": 237,
+          "variance": "21/4",
+          "classes": 261
+        },
+        {
+          "twice_mean": 237,
+          "variance": "11/2",
+          "classes": 234
+        },
+        {
+          "twice_mean": 237,
+          "variance": "23/4",
+          "classes": 276
+        },
+        {
+          "twice_mean": 237,
+          "variance": "6",
+          "classes": 108
+        },
+        {
+          "twice_mean": 237,
+          "variance": "25/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 237,
+          "variance": "13/2",
+          "classes": 108
+        },
+        {
+          "twice_mean": 237,
+          "variance": "27/4",
+          "classes": 60
+        },
+        {
+          "twice_mean": 237,
+          "variance": "7",
+          "classes": 48
+        },
+        {
+          "twice_mean": 237,
+          "variance": "29/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 238,
+          "variance": "19/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 238,
+          "variance": "5",
+          "classes": 6
+        },
+        {
+          "twice_mean": 238,
+          "variance": "21/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 238,
+          "variance": "11/2",
+          "classes": 108
+        },
+        {
+          "twice_mean": 238,
+          "variance": "23/4",
+          "classes": 204
+        },
+        {
+          "twice_mean": 238,
+          "variance": "6",
+          "classes": 36
+        },
+        {
+          "twice_mean": 238,
+          "variance": "25/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 238,
+          "variance": "13/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 238,
+          "variance": "27/4",
+          "classes": 90
+        },
+        {
+          "twice_mean": 238,
+          "variance": "7",
+          "classes": 6
+        },
+        {
+          "twice_mean": 238,
+          "variance": "15/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 239,
+          "variance": "11/2",
+          "classes": 18
+        },
+        {
+          "twice_mean": 239,
+          "variance": "23/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 239,
+          "variance": "6",
+          "classes": 12
+        },
+        {
+          "twice_mean": 239,
+          "variance": "25/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 239,
+          "variance": "7",
+          "classes": 24
+        },
+        {
+          "twice_mean": 239,
+          "variance": "29/4",
+          "classes": 3
+        },
+        {
+          "twice_mean": 251,
+          "variance": "9/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 251,
+          "variance": "5",
+          "classes": 72
+        },
+        {
+          "twice_mean": 251,
+          "variance": "21/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 251,
+          "variance": "11/2",
+          "classes": 216
+        },
+        {
+          "twice_mean": 251,
+          "variance": "23/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 251,
+          "variance": "6",
+          "classes": 144
+        },
+        {
+          "twice_mean": 251,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 251,
+          "variance": "13/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 252,
+          "variance": "9/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 252,
+          "variance": "19/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 252,
+          "variance": "5",
+          "classes": 540
+        },
+        {
+          "twice_mean": 252,
+          "variance": "21/4",
+          "classes": 504
+        },
+        {
+          "twice_mean": 252,
+          "variance": "11/2",
+          "classes": 432
+        },
+        {
+          "twice_mean": 252,
+          "variance": "23/4",
+          "classes": 432
+        },
+        {
+          "twice_mean": 252,
+          "variance": "6",
+          "classes": 468
+        },
+        {
+          "twice_mean": 252,
+          "variance": "13/2",
+          "classes": 432
+        },
+        {
+          "twice_mean": 252,
+          "variance": "27/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 252,
+          "variance": "7",
+          "classes": 144
+        },
+        {
+          "twice_mean": 252,
+          "variance": "15/2",
+          "classes": 144
+        },
+        {
+          "twice_mean": 253,
+          "variance": "9/2",
+          "classes": 216
+        },
+        {
+          "twice_mean": 253,
+          "variance": "19/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 253,
+          "variance": "5",
+          "classes": 288
+        },
+        {
+          "twice_mean": 253,
+          "variance": "21/4",
+          "classes": 504
+        },
+        {
+          "twice_mean": 253,
+          "variance": "11/2",
+          "classes": 1512
+        },
+        {
+          "twice_mean": 253,
+          "variance": "23/4",
+          "classes": 936
+        },
+        {
+          "twice_mean": 253,
+          "variance": "6",
+          "classes": 648
+        },
+        {
+          "twice_mean": 253,
+          "variance": "25/4",
+          "classes": 432
+        },
+        {
+          "twice_mean": 253,
+          "variance": "13/2",
+          "classes": 504
+        },
+        {
+          "twice_mean": 253,
+          "variance": "27/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 253,
+          "variance": "7",
+          "classes": 432
+        },
+        {
+          "twice_mean": 253,
+          "variance": "29/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 253,
+          "variance": "31/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 254,
+          "variance": "5",
+          "classes": 252
+        },
+        {
+          "twice_mean": 254,
+          "variance": "21/4",
+          "classes": 360
+        },
+        {
+          "twice_mean": 254,
+          "variance": "11/2",
+          "classes": 504
+        },
+        {
+          "twice_mean": 254,
+          "variance": "23/4",
+          "classes": 576
+        },
+        {
+          "twice_mean": 254,
+          "variance": "6",
+          "classes": 648
+        },
+        {
+          "twice_mean": 254,
+          "variance": "25/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 254,
+          "variance": "13/2",
+          "classes": 216
+        },
+        {
+          "twice_mean": 254,
+          "variance": "27/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 254,
+          "variance": "7",
+          "classes": 108
+        },
+        {
+          "twice_mean": 254,
+          "variance": "29/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 254,
+          "variance": "15/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 255,
+          "variance": "11/2",
+          "classes": 432
+        },
+        {
+          "twice_mean": 255,
+          "variance": "23/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 255,
+          "variance": "6",
+          "classes": 288
+        },
+        {
+          "twice_mean": 255,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 255,
+          "variance": "7",
+          "classes": 144
+        },
+        {
+          "twice_mean": 267,
+          "variance": "5",
+          "classes": 48
+        },
+        {
+          "twice_mean": 267,
+          "variance": "21/4",
+          "classes": 168
+        },
+        {
+          "twice_mean": 267,
+          "variance": "11/2",
+          "classes": 168
+        },
+        {
+          "twice_mean": 267,
+          "variance": "23/4",
+          "classes": 300
+        },
+        {
+          "twice_mean": 267,
+          "variance": "6",
+          "classes": 96
+        },
+        {
+          "twice_mean": 267,
+          "variance": "25/4",
+          "classes": 168
+        },
+        {
+          "twice_mean": 267,
+          "variance": "13/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 267,
+          "variance": "27/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 267,
+          "variance": "7",
+          "classes": 36
+        },
+        {
+          "twice_mean": 267,
+          "variance": "29/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 267,
+          "variance": "31/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 268,
+          "variance": "9/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 268,
+          "variance": "19/4",
+          "classes": 138
+        },
+        {
+          "twice_mean": 268,
+          "variance": "5",
+          "classes": 252
+        },
+        {
+          "twice_mean": 268,
+          "variance": "21/4",
+          "classes": 588
+        },
+        {
+          "twice_mean": 268,
+          "variance": "11/2",
+          "classes": 840
+        },
+        {
+          "twice_mean": 268,
+          "variance": "23/4",
+          "classes": 672
+        },
+        {
+          "twice_mean": 268,
+          "variance": "6",
+          "classes": 948
+        },
+        {
+          "twice_mean": 268,
+          "variance": "25/4",
+          "classes": 600
+        },
+        {
+          "twice_mean": 268,
+          "variance": "13/2",
+          "classes": 336
+        },
+        {
+          "twice_mean": 268,
+          "variance": "27/4",
+          "classes": 354
+        },
+        {
+          "twice_mean": 268,
+          "variance": "7",
+          "classes": 84
+        },
+        {
+          "twice_mean": 268,
+          "variance": "29/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 268,
+          "variance": "15/2",
+          "classes": 336
+        },
+        {
+          "twice_mean": 268,
+          "variance": "8",
+          "classes": 12
+        },
+        {
+          "twice_mean": 269,
+          "variance": "19/4",
+          "classes": 210
+        },
+        {
+          "twice_mean": 269,
+          "variance": "5",
+          "classes": 276
+        },
+        {
+          "twice_mean": 269,
+          "variance": "21/4",
+          "classes": 960
+        },
+        {
+          "twice_mean": 269,
+          "variance": "11/2",
+          "classes": 1020
+        },
+        {
+          "twice_mean": 269,
+          "variance": "23/4",
+          "classes": 1434
+        },
+        {
+          "twice_mean": 269,
+          "variance": "6",
+          "classes": 828
+        },
+        {
+          "twice_mean": 269,
+          "variance": "25/4",
+          "classes": 660
+        },
+        {
+          "twice_mean": 269,
+          "variance": "13/2",
+          "classes": 408
+        },
+        {
+          "twice_mean": 269,
+          "variance": "27/4",
+          "classes": 444
+        },
+        {
+          "twice_mean": 269,
+          "variance": "7",
+          "classes": 504
+        },
+        {
+          "twice_mean": 269,
+          "variance": "29/4",
+          "classes": 354
+        },
+        {
+          "twice_mean": 269,
+          "variance": "15/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 269,
+          "variance": "31/4",
+          "classes": 312
+        },
+        {
+          "twice_mean": 270,
+          "variance": "19/4",
+          "classes": 126
+        },
+        {
+          "twice_mean": 270,
+          "variance": "5",
+          "classes": 96
+        },
+        {
+          "twice_mean": 270,
+          "variance": "21/4",
+          "classes": 468
+        },
+        {
+          "twice_mean": 270,
+          "variance": "11/2",
+          "classes": 756
+        },
+        {
+          "twice_mean": 270,
+          "variance": "23/4",
+          "classes": 1464
+        },
+        {
+          "twice_mean": 270,
+          "variance": "6",
+          "classes": 1020
+        },
+        {
+          "twice_mean": 270,
+          "variance": "25/4",
+          "classes": 588
+        },
+        {
+          "twice_mean": 270,
+          "variance": "13/2",
+          "classes": 432
+        },
+        {
+          "twice_mean": 270,
+          "variance": "27/4",
+          "classes": 534
+        },
+        {
+          "twice_mean": 270,
+          "variance": "7",
+          "classes": 144
+        },
+        {
+          "twice_mean": 270,
+          "variance": "29/4",
+          "classes": 408
+        },
+        {
+          "twice_mean": 270,
+          "variance": "15/2",
+          "classes": 336
+        },
+        {
+          "twice_mean": 270,
+          "variance": "8",
+          "classes": 24
+        },
+        {
+          "twice_mean": 271,
+          "variance": "21/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 271,
+          "variance": "11/2",
+          "classes": 252
+        },
+        {
+          "twice_mean": 271,
+          "variance": "23/4",
+          "classes": 252
+        },
+        {
+          "twice_mean": 271,
+          "variance": "6",
+          "classes": 480
+        },
+        {
+          "twice_mean": 271,
+          "variance": "25/4",
+          "classes": 366
+        },
+        {
+          "twice_mean": 271,
+          "variance": "13/2",
+          "classes": 84
+        },
+        {
+          "twice_mean": 271,
+          "variance": "27/4",
+          "classes": 156
+        },
+        {
+          "twice_mean": 271,
+          "variance": "7",
+          "classes": 204
+        },
+        {
+          "twice_mean": 271,
+          "variance": "29/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 271,
+          "variance": "15/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 271,
+          "variance": "31/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 272,
+          "variance": "23/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 272,
+          "variance": "6",
+          "classes": 48
+        },
+        {
+          "twice_mean": 272,
+          "variance": "25/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 272,
+          "variance": "13/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 272,
+          "variance": "29/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 283,
+          "variance": "9/2",
+          "classes": 3
+        },
+        {
+          "twice_mean": 283,
+          "variance": "21/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 283,
+          "variance": "11/2",
+          "classes": 24
+        },
+        {
+          "twice_mean": 283,
+          "variance": "23/4",
+          "classes": 42
+        },
+        {
+          "twice_mean": 283,
+          "variance": "6",
+          "classes": 24
+        },
+        {
+          "twice_mean": 283,
+          "variance": "25/4",
+          "classes": 30
+        },
+        {
+          "twice_mean": 283,
+          "variance": "13/2",
+          "classes": 27
+        },
+        {
+          "twice_mean": 283,
+          "variance": "27/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 283,
+          "variance": "7",
+          "classes": 6
+        },
+        {
+          "twice_mean": 283,
+          "variance": "31/4",
+          "classes": 6
+        },
+        {
+          "twice_mean": 284,
+          "variance": "5",
+          "classes": 48
+        },
+        {
+          "twice_mean": 284,
+          "variance": "21/4",
+          "classes": 168
+        },
+        {
+          "twice_mean": 284,
+          "variance": "11/2",
+          "classes": 558
+        },
+        {
+          "twice_mean": 284,
+          "variance": "23/4",
+          "classes": 456
+        },
+        {
+          "twice_mean": 284,
+          "variance": "6",
+          "classes": 819
+        },
+        {
+          "twice_mean": 284,
+          "variance": "25/4",
+          "classes": 342
+        },
+        {
+          "twice_mean": 284,
+          "variance": "13/2",
+          "classes": 468
+        },
+        {
+          "twice_mean": 284,
+          "variance": "27/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 284,
+          "variance": "7",
+          "classes": 201
+        },
+        {
+          "twice_mean": 284,
+          "variance": "29/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 284,
+          "variance": "15/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 284,
+          "variance": "8",
+          "classes": 60
+        },
+        {
+          "twice_mean": 285,
+          "variance": "9/2",
+          "classes": 9
+        },
+        {
+          "twice_mean": 285,
+          "variance": "19/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 285,
+          "variance": "5",
+          "classes": 324
+        },
+        {
+          "twice_mean": 285,
+          "variance": "21/4",
+          "classes": 630
+        },
+        {
+          "twice_mean": 285,
+          "variance": "11/2",
+          "classes": 1212
+        },
+        {
+          "twice_mean": 285,
+          "variance": "23/4",
+          "classes": 1974
+        },
+        {
+          "twice_mean": 285,
+          "variance": "6",
+          "classes": 1434
+        },
+        {
+          "twice_mean": 285,
+          "variance": "25/4",
+          "classes": 2352
+        },
+        {
+          "twice_mean": 285,
+          "variance": "13/2",
+          "classes": 1197
+        },
+        {
+          "twice_mean": 285,
+          "variance": "27/4",
+          "classes": 732
+        },
+        {
+          "twice_mean": 285,
+          "variance": "7",
+          "classes": 828
+        },
+        {
+          "twice_mean": 285,
+          "variance": "29/4",
+          "classes": 246
+        },
+        {
+          "twice_mean": 285,
+          "variance": "15/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 285,
+          "variance": "31/4",
+          "classes": 942
+        },
+        {
+          "twice_mean": 285,
+          "variance": "33/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 286,
+          "variance": "5",
+          "classes": 348
+        },
+        {
+          "twice_mean": 286,
+          "variance": "21/4",
+          "classes": 522
+        },
+        {
+          "twice_mean": 286,
+          "variance": "11/2",
+          "classes": 1935
+        },
+        {
+          "twice_mean": 286,
+          "variance": "23/4",
+          "classes": 1788
+        },
+        {
+          "twice_mean": 286,
+          "variance": "6",
+          "classes": 3066
+        },
+        {
+          "twice_mean": 286,
+          "variance": "25/4",
+          "classes": 1686
+        },
+        {
+          "twice_mean": 286,
+          "variance": "13/2",
+          "classes": 1104
+        },
+        {
+          "twice_mean": 286,
+          "variance": "27/4",
+          "classes": 1200
+        },
+        {
+          "twice_mean": 286,
+          "variance": "7",
+          "classes": 726
+        },
+        {
+          "twice_mean": 286,
+          "variance": "29/4",
+          "classes": 1182
+        },
+        {
+          "twice_mean": 286,
+          "variance": "15/2",
+          "classes": 807
+        },
+        {
+          "twice_mean": 286,
+          "variance": "31/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 286,
+          "variance": "8",
+          "classes": 672
+        },
+        {
+          "twice_mean": 287,
+          "variance": "5",
+          "classes": 72
+        },
+        {
+          "twice_mean": 287,
+          "variance": "21/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 287,
+          "variance": "11/2",
+          "classes": 768
+        },
+        {
+          "twice_mean": 287,
+          "variance": "23/4",
+          "classes": 1368
+        },
+        {
+          "twice_mean": 287,
+          "variance": "6",
+          "classes": 2064
+        },
+        {
+          "twice_mean": 287,
+          "variance": "25/4",
+          "classes": 1602
+        },
+        {
+          "twice_mean": 287,
+          "variance": "13/2",
+          "classes": 828
+        },
+        {
+          "twice_mean": 287,
+          "variance": "27/4",
+          "classes": 756
+        },
+        {
+          "twice_mean": 287,
+          "variance": "7",
+          "classes": 792
+        },
+        {
+          "twice_mean": 287,
+          "variance": "29/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 287,
+          "variance": "15/2",
+          "classes": 612
+        },
+        {
+          "twice_mean": 287,
+          "variance": "31/4",
+          "classes": 720
+        },
+        {
+          "twice_mean": 288,
+          "variance": "23/4",
+          "classes": 276
+        },
+        {
+          "twice_mean": 288,
+          "variance": "6",
+          "classes": 192
+        },
+        {
+          "twice_mean": 288,
+          "variance": "25/4",
+          "classes": 744
+        },
+        {
+          "twice_mean": 288,
+          "variance": "13/2",
+          "classes": 300
+        },
+        {
+          "twice_mean": 288,
+          "variance": "27/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 288,
+          "variance": "7",
+          "classes": 192
+        },
+        {
+          "twice_mean": 288,
+          "variance": "29/4",
+          "classes": 264
+        },
+        {
+          "twice_mean": 288,
+          "variance": "15/2",
+          "classes": 108
+        },
+        {
+          "twice_mean": 300,
+          "variance": "19/4",
+          "classes": 15
+        },
+        {
+          "twice_mean": 300,
+          "variance": "21/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 300,
+          "variance": "11/2",
+          "classes": 180
+        },
+        {
+          "twice_mean": 300,
+          "variance": "23/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 300,
+          "variance": "6",
+          "classes": 372
+        },
+        {
+          "twice_mean": 300,
+          "variance": "25/4",
+          "classes": 168
+        },
+        {
+          "twice_mean": 300,
+          "variance": "13/2",
+          "classes": 162
+        },
+        {
+          "twice_mean": 300,
+          "variance": "27/4",
+          "classes": 159
+        },
+        {
+          "twice_mean": 300,
+          "variance": "7",
+          "classes": 96
+        },
+        {
+          "twice_mean": 300,
+          "variance": "29/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 300,
+          "variance": "15/2",
+          "classes": 108
+        },
+        {
+          "twice_mean": 300,
+          "variance": "8",
+          "classes": 48
+        },
+        {
+          "twice_mean": 301,
+          "variance": "19/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 301,
+          "variance": "5",
+          "classes": 36
+        },
+        {
+          "twice_mean": 301,
+          "variance": "21/4",
+          "classes": 276
+        },
+        {
+          "twice_mean": 301,
+          "variance": "11/2",
+          "classes": 186
+        },
+        {
+          "twice_mean": 301,
+          "variance": "23/4",
+          "classes": 1020
+        },
+        {
+          "twice_mean": 301,
+          "variance": "6",
+          "classes": 720
+        },
+        {
+          "twice_mean": 301,
+          "variance": "25/4",
+          "classes": 1089
+        },
+        {
+          "twice_mean": 301,
+          "variance": "13/2",
+          "classes": 660
+        },
+        {
+          "twice_mean": 301,
+          "variance": "27/4",
+          "classes": 684
+        },
+        {
+          "twice_mean": 301,
+          "variance": "7",
+          "classes": 528
+        },
+        {
+          "twice_mean": 301,
+          "variance": "29/4",
+          "classes": 459
+        },
+        {
+          "twice_mean": 301,
+          "variance": "15/2",
+          "classes": 216
+        },
+        {
+          "twice_mean": 301,
+          "variance": "31/4",
+          "classes": 444
+        },
+        {
+          "twice_mean": 301,
+          "variance": "33/4",
+          "classes": 120
+        },
+        {
+          "twice_mean": 302,
+          "variance": "19/4",
+          "classes": 45
+        },
+        {
+          "twice_mean": 302,
+          "variance": "5",
+          "classes": 66
+        },
+        {
+          "twice_mean": 302,
+          "variance": "21/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 302,
+          "variance": "11/2",
+          "classes": 762
+        },
+        {
+          "twice_mean": 302,
+          "variance": "23/4",
+          "classes": 1416
+        },
+        {
+          "twice_mean": 302,
+          "variance": "6",
+          "classes": 1914
+        },
+        {
+          "twice_mean": 302,
+          "variance": "25/4",
+          "classes": 1386
+        },
+        {
+          "twice_mean": 302,
+          "variance": "13/2",
+          "classes": 1896
+        },
+        {
+          "twice_mean": 302,
+          "variance": "27/4",
+          "classes": 1401
+        },
+        {
+          "twice_mean": 302,
+          "variance": "7",
+          "classes": 606
+        },
+        {
+          "twice_mean": 302,
+          "variance": "29/4",
+          "classes": 1104
+        },
+        {
+          "twice_mean": 302,
+          "variance": "15/2",
+          "classes": 390
+        },
+        {
+          "twice_mean": 302,
+          "variance": "31/4",
+          "classes": 252
+        },
+        {
+          "twice_mean": 302,
+          "variance": "8",
+          "classes": 798
+        },
+        {
+          "twice_mean": 302,
+          "variance": "17/2",
+          "classes": 12
+        },
+        {
+          "twice_mean": 303,
+          "variance": "21/4",
+          "classes": 186
+        },
+        {
+          "twice_mean": 303,
+          "variance": "11/2",
+          "classes": 360
+        },
+        {
+          "twice_mean": 303,
+          "variance": "23/4",
+          "classes": 1287
+        },
+        {
+          "twice_mean": 303,
+          "variance": "6",
+          "classes": 1608
+        },
+        {
+          "twice_mean": 303,
+          "variance": "25/4",
+          "classes": 2262
+        },
+        {
+          "twice_mean": 303,
+          "variance": "13/2",
+          "classes": 1140
+        },
+        {
+          "twice_mean": 303,
+          "variance": "27/4",
+          "classes": 588
+        },
+        {
+          "twice_mean": 303,
+          "variance": "7",
+          "classes": 696
+        },
+        {
+          "twice_mean": 303,
+          "variance": "29/4",
+          "classes": 324
+        },
+        {
+          "twice_mean": 303,
+          "variance": "15/2",
+          "classes": 918
+        },
+        {
+          "twice_mean": 303,
+          "variance": "31/4",
+          "classes": 525
+        },
+        {
+          "twice_mean": 303,
+          "variance": "8",
+          "classes": 24
+        },
+        {
+          "twice_mean": 303,
+          "variance": "33/4",
+          "classes": 264
+        },
+        {
+          "twice_mean": 304,
+          "variance": "21/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 304,
+          "variance": "11/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 304,
+          "variance": "23/4",
+          "classes": 432
+        },
+        {
+          "twice_mean": 304,
+          "variance": "6",
+          "classes": 732
+        },
+        {
+          "twice_mean": 304,
+          "variance": "25/4",
+          "classes": 1128
+        },
+        {
+          "twice_mean": 304,
+          "variance": "13/2",
+          "classes": 858
+        },
+        {
+          "twice_mean": 304,
+          "variance": "27/4",
+          "classes": 456
+        },
+        {
+          "twice_mean": 304,
+          "variance": "7",
+          "classes": 420
+        },
+        {
+          "twice_mean": 304,
+          "variance": "29/4",
+          "classes": 510
+        },
+        {
+          "twice_mean": 304,
+          "variance": "15/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 304,
+          "variance": "31/4",
+          "classes": 264
+        },
+        {
+          "twice_mean": 304,
+          "variance": "8",
+          "classes": 240
+        },
+        {
+          "twice_mean": 305,
+          "variance": "6",
+          "classes": 132
+        },
+        {
+          "twice_mean": 305,
+          "variance": "25/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 305,
+          "variance": "13/2",
+          "classes": 288
+        },
+        {
+          "twice_mean": 305,
+          "variance": "27/4",
+          "classes": 150
+        },
+        {
+          "twice_mean": 305,
+          "variance": "7",
+          "classes": 12
+        },
+        {
+          "twice_mean": 305,
+          "variance": "29/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 305,
+          "variance": "15/2",
+          "classes": 108
+        },
+        {
+          "twice_mean": 305,
+          "variance": "31/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 316,
+          "variance": "11/2",
+          "classes": 15
+        },
+        {
+          "twice_mean": 316,
+          "variance": "23/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 316,
+          "variance": "13/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 316,
+          "variance": "27/4",
+          "classes": 12
+        },
+        {
+          "twice_mean": 316,
+          "variance": "7",
+          "classes": 12
+        },
+        {
+          "twice_mean": 316,
+          "variance": "15/2",
+          "classes": 9
+        },
+        {
+          "twice_mean": 317,
+          "variance": "5",
+          "classes": 21
+        },
+        {
+          "twice_mean": 317,
+          "variance": "11/2",
+          "classes": 42
+        },
+        {
+          "twice_mean": 317,
+          "variance": "23/4",
+          "classes": 516
+        },
+        {
+          "twice_mean": 317,
+          "variance": "6",
+          "classes": 396
+        },
+        {
+          "twice_mean": 317,
+          "variance": "25/4",
+          "classes": 816
+        },
+        {
+          "twice_mean": 317,
+          "variance": "13/2",
+          "classes": 372
+        },
+        {
+          "twice_mean": 317,
+          "variance": "27/4",
+          "classes": 330
+        },
+        {
+          "twice_mean": 317,
+          "variance": "7",
+          "classes": 357
+        },
+        {
+          "twice_mean": 317,
+          "variance": "29/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 317,
+          "variance": "15/2",
+          "classes": 84
+        },
+        {
+          "twice_mean": 317,
+          "variance": "31/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 317,
+          "variance": "33/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 318,
+          "variance": "5",
+          "classes": 24
+        },
+        {
+          "twice_mean": 318,
+          "variance": "21/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 318,
+          "variance": "11/2",
+          "classes": 645
+        },
+        {
+          "twice_mean": 318,
+          "variance": "23/4",
+          "classes": 336
+        },
+        {
+          "twice_mean": 318,
+          "variance": "6",
+          "classes": 1866
+        },
+        {
+          "twice_mean": 318,
+          "variance": "25/4",
+          "classes": 1104
+        },
+        {
+          "twice_mean": 318,
+          "variance": "13/2",
+          "classes": 1629
+        },
+        {
+          "twice_mean": 318,
+          "variance": "27/4",
+          "classes": 1248
+        },
+        {
+          "twice_mean": 318,
+          "variance": "7",
+          "classes": 1080
+        },
+        {
+          "twice_mean": 318,
+          "variance": "29/4",
+          "classes": 816
+        },
+        {
+          "twice_mean": 318,
+          "variance": "15/2",
+          "classes": 639
+        },
+        {
+          "twice_mean": 318,
+          "variance": "31/4",
+          "classes": 324
+        },
+        {
+          "twice_mean": 318,
+          "variance": "8",
+          "classes": 864
+        },
+        {
+          "twice_mean": 318,
+          "variance": "17/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 319,
+          "variance": "5",
+          "classes": 63
+        },
+        {
+          "twice_mean": 319,
+          "variance": "21/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 319,
+          "variance": "11/2",
+          "classes": 186
+        },
+        {
+          "twice_mean": 319,
+          "variance": "23/4",
+          "classes": 858
+        },
+        {
+          "twice_mean": 319,
+          "variance": "6",
+          "classes": 1440
+        },
+        {
+          "twice_mean": 319,
+          "variance": "25/4",
+          "classes": 2358
+        },
+        {
+          "twice_mean": 319,
+          "variance": "13/2",
+          "classes": 1482
+        },
+        {
+          "twice_mean": 319,
+          "variance": "27/4",
+          "classes": 2064
+        },
+        {
+          "twice_mean": 319,
+          "variance": "7",
+          "classes": 1539
+        },
+        {
+          "twice_mean": 319,
+          "variance": "29/4",
+          "classes": 564
+        },
+        {
+          "twice_mean": 319,
+          "variance": "15/2",
+          "classes": 1602
+        },
+        {
+          "twice_mean": 319,
+          "variance": "31/4",
+          "classes": 798
+        },
+        {
+          "twice_mean": 319,
+          "variance": "8",
+          "classes": 312
+        },
+        {
+          "twice_mean": 319,
+          "variance": "33/4",
+          "classes": 1014
+        },
+        {
+          "twice_mean": 320,
+          "variance": "23/4",
+          "classes": 222
+        },
+        {
+          "twice_mean": 320,
+          "variance": "6",
+          "classes": 1071
+        },
+        {
+          "twice_mean": 320,
+          "variance": "25/4",
+          "classes": 1272
+        },
+        {
+          "twice_mean": 320,
+          "variance": "13/2",
+          "classes": 1680
+        },
+        {
+          "twice_mean": 320,
+          "variance": "27/4",
+          "classes": 924
+        },
+        {
+          "twice_mean": 320,
+          "variance": "7",
+          "classes": 168
+        },
+        {
+          "twice_mean": 320,
+          "variance": "29/4",
+          "classes": 516
+        },
+        {
+          "twice_mean": 320,
+          "variance": "15/2",
+          "classes": 87
+        },
+        {
+          "twice_mean": 320,
+          "variance": "31/4",
+          "classes": 954
+        },
+        {
+          "twice_mean": 320,
+          "variance": "8",
+          "classes": 615
+        },
+        {
+          "twice_mean": 321,
+          "variance": "6",
+          "classes": 84
+        },
+        {
+          "twice_mean": 321,
+          "variance": "25/4",
+          "classes": 300
+        },
+        {
+          "twice_mean": 321,
+          "variance": "13/2",
+          "classes": 312
+        },
+        {
+          "twice_mean": 321,
+          "variance": "27/4",
+          "classes": 246
+        },
+        {
+          "twice_mean": 321,
+          "variance": "7",
+          "classes": 156
+        },
+        {
+          "twice_mean": 321,
+          "variance": "29/4",
+          "classes": 300
+        },
+        {
+          "twice_mean": 321,
+          "variance": "15/2",
+          "classes": 360
+        },
+        {
+          "twice_mean": 333,
+          "variance": "23/4",
+          "classes": 30
+        },
+        {
+          "twice_mean": 333,
+          "variance": "6",
+          "classes": 24
+        },
+        {
+          "twice_mean": 333,
+          "variance": "27/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 333,
+          "variance": "7",
+          "classes": 24
+        },
+        {
+          "twice_mean": 333,
+          "variance": "29/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 333,
+          "variance": "31/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 334,
+          "variance": "21/4",
+          "classes": 21
+        },
+        {
+          "twice_mean": 334,
+          "variance": "23/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 334,
+          "variance": "6",
+          "classes": 300
+        },
+        {
+          "twice_mean": 334,
+          "variance": "25/4",
+          "classes": 324
+        },
+        {
+          "twice_mean": 334,
+          "variance": "13/2",
+          "classes": 588
+        },
+        {
+          "twice_mean": 334,
+          "variance": "27/4",
+          "classes": 336
+        },
+        {
+          "twice_mean": 334,
+          "variance": "7",
+          "classes": 270
+        },
+        {
+          "twice_mean": 334,
+          "variance": "29/4",
+          "classes": 405
+        },
+        {
+          "twice_mean": 334,
+          "variance": "15/2",
+          "classes": 240
+        },
+        {
+          "twice_mean": 334,
+          "variance": "31/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 334,
+          "variance": "8",
+          "classes": 108
+        },
+        {
+          "twice_mean": 334,
+          "variance": "17/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 335,
+          "variance": "21/4",
+          "classes": 18
+        },
+        {
+          "twice_mean": 335,
+          "variance": "11/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 335,
+          "variance": "23/4",
+          "classes": 474
+        },
+        {
+          "twice_mean": 335,
+          "variance": "6",
+          "classes": 234
+        },
+        {
+          "twice_mean": 335,
+          "variance": "25/4",
+          "classes": 1224
+        },
+        {
+          "twice_mean": 335,
+          "variance": "13/2",
+          "classes": 744
+        },
+        {
+          "twice_mean": 335,
+          "variance": "27/4",
+          "classes": 1095
+        },
+        {
+          "twice_mean": 335,
+          "variance": "7",
+          "classes": 828
+        },
+        {
+          "twice_mean": 335,
+          "variance": "29/4",
+          "classes": 732
+        },
+        {
+          "twice_mean": 335,
+          "variance": "15/2",
+          "classes": 636
+        },
+        {
+          "twice_mean": 335,
+          "variance": "31/4",
+          "classes": 489
+        },
+        {
+          "twice_mean": 335,
+          "variance": "8",
+          "classes": 300
+        },
+        {
+          "twice_mean": 335,
+          "variance": "33/4",
+          "classes": 552
+        },
+        {
+          "twice_mean": 335,
+          "variance": "35/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 336,
+          "variance": "21/4",
+          "classes": 63
+        },
+        {
+          "twice_mean": 336,
+          "variance": "11/2",
+          "classes": 18
+        },
+        {
+          "twice_mean": 336,
+          "variance": "23/4",
+          "classes": 138
+        },
+        {
+          "twice_mean": 336,
+          "variance": "6",
+          "classes": 618
+        },
+        {
+          "twice_mean": 336,
+          "variance": "25/4",
+          "classes": 1140
+        },
+        {
+          "twice_mean": 336,
+          "variance": "13/2",
+          "classes": 1566
+        },
+        {
+          "twice_mean": 336,
+          "variance": "27/4",
+          "classes": 1086
+        },
+        {
+          "twice_mean": 336,
+          "variance": "7",
+          "classes": 1284
+        },
+        {
+          "twice_mean": 336,
+          "variance": "29/4",
+          "classes": 1251
+        },
+        {
+          "twice_mean": 336,
+          "variance": "15/2",
+          "classes": 366
+        },
+        {
+          "twice_mean": 336,
+          "variance": "31/4",
+          "classes": 1098
+        },
+        {
+          "twice_mean": 336,
+          "variance": "8",
+          "classes": 438
+        },
+        {
+          "twice_mean": 336,
+          "variance": "33/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 336,
+          "variance": "17/2",
+          "classes": 570
+        },
+        {
+          "twice_mean": 337,
+          "variance": "6",
+          "classes": 168
+        },
+        {
+          "twice_mean": 337,
+          "variance": "25/4",
+          "classes": 657
+        },
+        {
+          "twice_mean": 337,
+          "variance": "13/2",
+          "classes": 900
+        },
+        {
+          "twice_mean": 337,
+          "variance": "27/4",
+          "classes": 1248
+        },
+        {
+          "twice_mean": 337,
+          "variance": "7",
+          "classes": 600
+        },
+        {
+          "twice_mean": 337,
+          "variance": "29/4",
+          "classes": 132
+        },
+        {
+          "twice_mean": 337,
+          "variance": "15/2",
+          "classes": 360
+        },
+        {
+          "twice_mean": 337,
+          "variance": "31/4",
+          "classes": 42
+        },
+        {
+          "twice_mean": 337,
+          "variance": "8",
+          "classes": 570
+        },
+        {
+          "twice_mean": 337,
+          "variance": "33/4",
+          "classes": 297
+        },
+        {
+          "twice_mean": 338,
+          "variance": "25/4",
+          "classes": 84
+        },
+        {
+          "twice_mean": 338,
+          "variance": "13/2",
+          "classes": 192
+        },
+        {
+          "twice_mean": 338,
+          "variance": "27/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 338,
+          "variance": "7",
+          "classes": 186
+        },
+        {
+          "twice_mean": 338,
+          "variance": "29/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 338,
+          "variance": "15/2",
+          "classes": 156
+        },
+        {
+          "twice_mean": 338,
+          "variance": "31/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 350,
+          "variance": "6",
+          "classes": 45
+        },
+        {
+          "twice_mean": 350,
+          "variance": "25/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 350,
+          "variance": "7",
+          "classes": 108
+        },
+        {
+          "twice_mean": 350,
+          "variance": "29/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 350,
+          "variance": "15/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 350,
+          "variance": "8",
+          "classes": 27
+        },
+        {
+          "twice_mean": 351,
+          "variance": "6",
+          "classes": 54
+        },
+        {
+          "twice_mean": 351,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 351,
+          "variance": "13/2",
+          "classes": 144
+        },
+        {
+          "twice_mean": 351,
+          "variance": "27/4",
+          "classes": 198
+        },
+        {
+          "twice_mean": 351,
+          "variance": "7",
+          "classes": 180
+        },
+        {
+          "twice_mean": 351,
+          "variance": "29/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 351,
+          "variance": "15/2",
+          "classes": 288
+        },
+        {
+          "twice_mean": 351,
+          "variance": "31/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 351,
+          "variance": "8",
+          "classes": 54
+        },
+        {
+          "twice_mean": 351,
+          "variance": "35/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 352,
+          "variance": "6",
+          "classes": 153
+        },
+        {
+          "twice_mean": 352,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 352,
+          "variance": "13/2",
+          "classes": 216
+        },
+        {
+          "twice_mean": 352,
+          "variance": "27/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 352,
+          "variance": "7",
+          "classes": 162
+        },
+        {
+          "twice_mean": 352,
+          "variance": "29/4",
+          "classes": 234
+        },
+        {
+          "twice_mean": 352,
+          "variance": "15/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 352,
+          "variance": "31/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 352,
+          "variance": "8",
+          "classes": 36
+        },
+        {
+          "twice_mean": 352,
+          "variance": "33/4",
+          "classes": 108
+        },
+        {
+          "twice_mean": 352,
+          "variance": "17/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 353,
+          "variance": "6",
+          "classes": 18
+        },
+        {
+          "twice_mean": 353,
+          "variance": "13/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 353,
+          "variance": "27/4",
+          "classes": 180
+        },
+        {
+          "twice_mean": 353,
+          "variance": "7",
+          "classes": 108
+        },
+        {
+          "twice_mean": 353,
+          "variance": "29/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 353,
+          "variance": "15/2",
+          "classes": 180
+        },
+        {
+          "twice_mean": 353,
+          "variance": "8",
+          "classes": 162
+        },
+        {
+          "twice_mean": 353,
+          "variance": "33/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 354,
+          "variance": "7",
+          "classes": 36
+        },
+        {
+          "twice_mean": 354,
+          "variance": "29/4",
+          "classes": 54
+        },
+        {
+          "twice_mean": 354,
+          "variance": "15/2",
+          "classes": 36
+        },
+        {
+          "twice_mean": 354,
+          "variance": "8",
+          "classes": 9
+        },
+        {
+          "twice_mean": 367,
+          "variance": "25/4",
+          "classes": 60
+        },
+        {
+          "twice_mean": 367,
+          "variance": "13/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 367,
+          "variance": "29/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 367,
+          "variance": "15/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 367,
+          "variance": "31/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 367,
+          "variance": "33/4",
+          "classes": 36
+        },
+        {
+          "twice_mean": 368,
+          "variance": "25/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 368,
+          "variance": "13/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 368,
+          "variance": "27/4",
+          "classes": 192
+        },
+        {
+          "twice_mean": 368,
+          "variance": "7",
+          "classes": 264
+        },
+        {
+          "twice_mean": 368,
+          "variance": "29/4",
+          "classes": 240
+        },
+        {
+          "twice_mean": 368,
+          "variance": "15/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 368,
+          "variance": "31/4",
+          "classes": 384
+        },
+        {
+          "twice_mean": 368,
+          "variance": "8",
+          "classes": 240
+        },
+        {
+          "twice_mean": 368,
+          "variance": "33/4",
+          "classes": 72
+        },
+        {
+          "twice_mean": 368,
+          "variance": "9",
+          "classes": 72
+        },
+        {
+          "twice_mean": 369,
+          "variance": "25/4",
+          "classes": 204
+        },
+        {
+          "twice_mean": 369,
+          "variance": "13/2",
+          "classes": 96
+        },
+        {
+          "twice_mean": 369,
+          "variance": "27/4",
+          "classes": 288
+        },
+        {
+          "twice_mean": 369,
+          "variance": "7",
+          "classes": 96
+        },
+        {
+          "twice_mean": 369,
+          "variance": "29/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 369,
+          "variance": "15/2",
+          "classes": 312
+        },
+        {
+          "twice_mean": 369,
+          "variance": "31/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 369,
+          "variance": "8",
+          "classes": 96
+        },
+        {
+          "twice_mean": 369,
+          "variance": "33/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 369,
+          "variance": "17/2",
+          "classes": 144
+        },
+        {
+          "twice_mean": 369,
+          "variance": "35/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 370,
+          "variance": "25/4",
+          "classes": 24
+        },
+        {
+          "twice_mean": 370,
+          "variance": "27/4",
+          "classes": 96
+        },
+        {
+          "twice_mean": 370,
+          "variance": "7",
+          "classes": 240
+        },
+        {
+          "twice_mean": 370,
+          "variance": "29/4",
+          "classes": 144
+        },
+        {
+          "twice_mean": 370,
+          "variance": "15/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 370,
+          "variance": "31/4",
+          "classes": 240
+        },
+        {
+          "twice_mean": 370,
+          "variance": "33/4",
+          "classes": 216
+        },
+        {
+          "twice_mean": 370,
+          "variance": "17/2",
+          "classes": 48
+        },
+        {
+          "twice_mean": 371,
+          "variance": "29/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 371,
+          "variance": "15/2",
+          "classes": 72
+        },
+        {
+          "twice_mean": 371,
+          "variance": "31/4",
+          "classes": 48
+        },
+        {
+          "twice_mean": 371,
+          "variance": "33/4",
+          "classes": 12
+        }
+      ],
+      "whole_record_mean_crosschecks": 63,
+      "symmetry_herald_probability_per_class": "1/1296",
+      "energy_selected_classes": 32760,
+      "energy_rejected_classes_after_symmetry_herald": 175140,
+      "selection_rule": "accept the class iff its native meter mean is strictly below every primitive breakup threshold",
+      "total_success_probability": "13/106920",
+      "total_refusal_probability": "106907/106920",
+      "conditional_all_exposure_connected_probability_at_least": "1109/5824",
+      "worst_accepted_class_all_exposure_connected_probability_at_least": "1/96",
+      "conditional_all_exposure_connected_and_random_three_pair_odd_probability_at_least": "1109/29120",
+      "unconditional_all_exposure_connected_and_random_three_pair_odd_probability_at_least": "1109/239500800",
+      "conditional_stable_spectral_weight_at_least": "6804217546747426934858714135622064950986416281123569722379580891355888934693061859420732987242480324732770335118381970609987279373088042678105712501178414826446802198664554842791574064719001/10444478464696740413953524188290249308520922540475327902180706307560658898749857407947896303207570008303763483867533995589891955748396714922080578285567368655225810701580781967104291622496000",
+      "unconditional_stable_spectral_weight_at_least": "6804217546747426934858714135622064950986416281123569722379580891355888934693061859420732987242480324732770335118381970609987279373088042678105712501178414826446802198664554842791574064719001/85901818265028883466146985093230265851312079848278619946243162954183511496487288773676082518381029637526030130393594985267019069893736673805296571560989465893595667708693631378676220021328640000",
+      "uniform_material_norm_upper_bound": 432,
+      "energy_selection_is_classical_preparation_record_filter": true,
+      "no_claim_of_exact_below_threshold_projector_or_unit_survival": true
+    }
+  },
+  "scope": "All positions on the source cell and all quark pairings are sampled before meter selection. Binding is a theorem about their subsequent declared H exposure, including complete vacant exterior extensions."
+}

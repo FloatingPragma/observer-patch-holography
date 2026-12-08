@@ -185,8 +185,9 @@ observer instrument; a result transfers only through an explicit proved
 connection on the claimed domain.
 
 Keep working research drafts, HOLD reviews and experiments in the tested law's OpenWave directory.
-After the full scientific criterion passes independent audit, prepare `openwave/<n>/PR.md`
-and the necessary data for that completed row. Use its decimal number, for example `openwave/28/PR.md`.
+Once an independent audit supports a Partial or Demonstrated grade on the tested law, prepare
+`openwave/<n>/PR.md` and the necessary data for that row, with the verdict and the expected mark at its head.
+Use its decimal number, for example `openwave/28/PR.md`.
 Link the beginner-friendly experiment-atlas page. For a theorem-led result trace each premise from
 observer records or an established theorem, with the full informal argument and formal derivation linked
 to its Lean source. The human owner files after the exact outgoing package passes review.
@@ -200,7 +201,8 @@ openwave-labs/openwave. Read them in full before such work.
 - Codex audits every outgoing version against the mandatory checklist of the
   guidelines. A row is filed only when Codex expects full credit (✅) on the
   complete official criterion and the owner has authorized that exact version.
-  A scoped or partial result stays on HOLD in the research record.
+  A scoped or partial result stays on HOLD. Its package in `openwave/<n>/`
+  states that verdict and requests no full credit.
 - A scorecard grade is a local assessment of a local candidate law. It is no
   OpenWave mark and does not make a row submittable. The OpenWave maintainers
   decide the pin and every cell, and a row computed on a law other than the

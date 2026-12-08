@@ -1,0 +1,47 @@
+{
+  "schema": "oph.openwave13.gates.v1",
+  "kind": "known-result confirmatory gates, unregistered draft",
+  "random_seed": null,
+  "sampling": "exhaustive, no held-out random cohort",
+  "native_exchange_columns": 49,
+  "primary_identity_columns": 36,
+  "source_columns": 729,
+  "source_selector_outcomes": 64,
+  "source_success": "1/1296",
+  "classes": {
+    "uud": 83160,
+    "udd": 207900
+  },
+  "accepted_classes": {
+    "uud": 5985,
+    "udd": 32760
+  },
+  "full_source_success": {
+    "uud": "19/342144",
+    "udd": "13/106920"
+  },
+  "breakup_floor": {
+    "uud": 120,
+    "udd": 128
+  },
+  "conditional_connected": {
+    "uud": "1417/8512",
+    "udd": "1109/5824"
+  },
+  "conditional_joint_three_pair": {
+    "uud": "1417/42560",
+    "udd": "1109/29120"
+  },
+  "minimum_conditional_spectral_weight": {
+    "uud": "6994/10000",
+    "udd": "6514/10000"
+  },
+  "exchange_only_accepted": {
+    "uud": 0,
+    "udd": 0
+  },
+  "dephased_C2": "6",
+  "maximum_runtime_seconds": 60,
+  "replay": "byte-identical data/headline.json",
+  "failure_policy": "Retain all outcomes, mismatch, timeout and exception. Do not alter source or thresholds after the run; amend before another confirmation."
+}

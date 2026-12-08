@@ -1,0 +1,248 @@
+{
+  "changed_law_controls": {
+    "distinguishable_exchange_controls": 6,
+    "half_exchange_original_owner_acceptance": "1/2",
+    "inverse_half_exchange_after_unread_location_acceptance": "1/2",
+    "inverse_half_exchange_intact_acceptance": "1",
+    "sharp_peer_controls": [
+      {
+        "exchange_acceptance": "0",
+        "native_acceptance": "1",
+        "peer_stock": 0
+      },
+      {
+        "exchange_acceptance": "0",
+        "native_acceptance": "1",
+        "peer_stock": 1
+      },
+      {
+        "exchange_acceptance": "0",
+        "native_acceptance": "1",
+        "peer_stock": 2
+      },
+      {
+        "exchange_acceptance": "0",
+        "native_acceptance": "1",
+        "peer_stock": 3
+      },
+      {
+        "exchange_acceptance": "0",
+        "native_acceptance": "1",
+        "peer_stock": 4
+      },
+      {
+        "exchange_acceptance": "1",
+        "native_acceptance": "1",
+        "peer_stock": 5
+      },
+      {
+        "exchange_acceptance": "0",
+        "native_acceptance": "1",
+        "peer_stock": 6
+      }
+    ]
+  },
+  "checker_failure_controls": [
+    "quiet full swap rejected",
+    "omitted positive-weight herald rejected",
+    "charge-only reader exposes a false inactive-source acceptance"
+  ],
+  "disposition": {
+    "physical_lifetime_claim": false,
+    "prospective_task_registration_claim": false,
+    "scientific_claim": "heralded charged single retains its complete local stock state in native primary free evolution",
+    "unread_pair_claim": false,
+    "upstream_full_mark_claim": false
+  },
+  "evidence_kind": "retrospective exact finite quantum implication and implementation audit",
+  "free_services": {
+    "charged_input_columns": 14,
+    "finite_prefix_extension": "induction over completed native services",
+    "intermediate_observer_read_or_reset": false,
+    "peer_matrix_units": 98,
+    "quiet_local_density": "rank-one joint load-and-charge projector",
+    "reference_extension": "linearity and finite purification theorem"
+  },
+  "material_columns": {
+    "counts": {
+      "exchange": 49,
+      "repair": 49,
+      "withhold": 49
+    },
+    "exact_conservation_on_every_term": true,
+    "repair_gram_is_identity": true,
+    "repair_isometry_shape": [
+      55,
+      49
+    ]
+  },
+  "native_births": [
+    {
+      "heralds": [
+        {
+          "charged_endpoint": 0,
+          "conditional_acceptance": "1",
+          "conditional_local_rank": 1,
+          "current_thirds": 0,
+          "unconditional_weight": "1/2",
+          "withhold_acceptance": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "charged_endpoint": 1,
+          "conditional_acceptance": "1",
+          "conditional_local_rank": 1,
+          "current_thirds": 3,
+          "unconditional_weight": "1/2",
+          "withhold_acceptance": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "source": [
+        6,
+        0
+      ],
+      "unread_endpoint_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "heralds": [
+        {
+          "charged_endpoint": 0,
+          "conditional_acceptance": "1",
+          "conditional_local_rank": 1,
+          "current_thirds": -3,
+          "unconditional_weight": "1/2",
+          "withhold_acceptance": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "charged_endpoint": 1,
+          "conditional_acceptance": "1",
+          "conditional_local_rank": 1,
+          "current_thirds": 0,
+          "unconditional_weight": "1/2",
+          "withhold_acceptance": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "source": [
+        0,
+        6
+      ],
+      "unread_endpoint_ranks": [
+        2,
+        2
+      ]
+    }
+  ],
+  "previous_receipts": {
+    "camera_complete_births": 414,
+    "camera_distinguishable_contacts": 304,
+    "camera_later_contacts": 367,
+    "matched_full_exchange_moved": 39,
+    "matched_half_exchange_spread": 39,
+    "matched_heralds": 74,
+    "matched_native_retained": 74,
+    "status": "bound prior receipts, not an independent archive reacquisition"
+  },
+  "schema": "oph.row4.full-local-state-result.v1",
+  "sharp_selector_and_meter": {
+    "charge_reader_rank": 2,
+    "joint_reader_rank": 1,
+    "load_reader_rank": 5,
+    "selected_stock": 5,
+    "strict_descents_on_load_pairs": [
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ]
+    ],
+    "tested_load_transitions": 81
+  },
+  "source_free_field": {
+    "all_closed_cut_charges_unchanged": true,
+    "closed_cuts": 8,
+    "elapsed_time_inferred": false,
+    "individual_seams_changed": true,
+    "steps": 3
+  },
+  "source_sha256": {
+    "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/QUIET_SELECTOR.md": "44b7f7c1a45a392f9bf97ddd07fc2d823fba4fa346a865624d7cb91cc45c4f32",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/QuietSelector.lean": "e6c648512b64dab2db17e8c49565b2ad8fe49b8ed8f5017dc1a086fde0234bc0",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/charged-profile.json": "33fb218adde052917d241f4fa0a9764dba27683de5d4bb489daeb9e4bb297875",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean": "f404fb313066f833df679d8042efa029b33d13c6f7813a415d80d64d764f677c",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/acquire.mjs": "ee47938579b1f901f7094c4eab7dcb5d88f72bc6a48e530fa04703b0b7361d96",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/check.py": "1027a74c08e54bb786e095944486868b53ee3207899d8bb25e43456b771d32c1",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/instrument.json": "8c85ba5c153dd7ef1812314eb9d725c9384217466fcf750ba6b296351cb4a017",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/quiet-selector.json": "85871a69b725c05417b2dd3696b0dd7931b622f087913b0d202771b5c27a84aa",
+    "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806"
+  },
+  "unified_instrument": [
+    {
+      "conditional_exchanged_same_owner_acceptance": "0",
+      "conditional_repeated_acceptance": "1",
+      "herald_weights": [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "native_code_labels": [
+        [
+          5,
+          4,
+          0
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "native_quiet_bridge": "exact material-column restriction; repeated read alone is not evolution",
+      "orientation": "double_to_vacancy"
+    },
+    {
+      "conditional_exchanged_same_owner_acceptance": "0",
+      "conditional_repeated_acceptance": "1",
+      "herald_weights": [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "native_code_labels": [
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          4,
+          -3
+        ]
+      ],
+      "native_quiet_bridge": "exact material-column restriction; repeated read alone is not evolution",
+      "orientation": "vacancy_to_double"
+    }
+  ]
+}

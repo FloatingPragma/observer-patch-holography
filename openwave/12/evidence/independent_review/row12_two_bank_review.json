@@ -1,0 +1,54 @@
+{
+  "source": "native H=(I-S)/2 on two five-line stocks; direct scipy expm and every programme outcome",
+  "reviewBase": "b9a1a5f7feaaf03cb658448feadc738e427e72f1",
+  "ldcAcquisitionPin": "f83aeb4904beaea38672b5a3d8ba7ace2b48e734",
+  "programmeDeclarationCommit": "4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa",
+  "auditProducerSha256": "38b06980c5b6bba352844c441d016076e9639f3f100afe3bfac046f46b527f4c",
+  "sourceSha256": {
+    "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+    "model/experiments/joined_seam/program_turn.py": "395ce87ebb8a93bb78f64ffaf4eeccce0bfaf55e9f51202b27a606b281c1f0ad",
+    "model/experiments/joined_seam/PROGRAM_TURN.md": "6db2b1b7add541ecfe88e246387eaca6065683730fb0ef8ba631b07574023e22",
+    "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d"
+  },
+  "numericalLibraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "symbolicContactDeterminant": "c^4 z^(-4 epsilon), z=exp(i theta/2)",
+  "symbolicWordDeterminant": "det U=z^(-4 sum epsilon)",
+  "clockConstraint": "T=m_plus theta+m_minus(2pi-theta); fixed10pi in the ten-contact class implies m_plus=m_minus=5",
+  "noAdditionalPauseOrCompensation": "An explicit frozen menu premise; not a theorem about arbitrary controllers",
+  "finiteChecks": [
+    {
+      "theta": 0.37,
+      "signWords": 1024,
+      "balancedWords": 252,
+      "completeLeavesPerWord": 41,
+      "successProbabilityForEveryInput": 0.7592864224220857,
+      "maximumPrimitiveCompletenessError": 8.88185801809066e-16,
+      "maximumCompleteTreeError": 3.1086244689504383e-15,
+      "maximumUniformSuccessError": 1.7763568394002505e-15,
+      "maximumDeterminantError": 1.4209553613032564e-14,
+      "leastUnbalancedDeterminantDistanceFromOne": 0.36119253578845384
+    },
+    {
+      "theta": 1.19,
+      "signWords": 1024,
+      "balancedWords": 252,
+      "completeLeavesPerWord": 41,
+      "successProbabilityForEveryInput": 0.048947611394184576,
+      "maximumPrimitiveCompletenessError": 8.881784197001252e-16,
+      "maximumCompleteTreeError": 1.2212717637402283e-15,
+      "maximumUniformSuccessError": 3.469447525196769e-16,
+      "maximumDeterminantError": 2.0946763489242333e-14,
+      "leastUnbalancedDeterminantDistanceFromOne": 0.19015640865272257
+    }
+  ],
+  "totalWords": 2048,
+  "totalLeaves": 83968,
+  "rawLeavesSha256": "193c61d20a4bca9a08b66cd65b92f951fd24f220b2f77109371ff0be9a749c08",
+  "compressedLeavesSha256": "46efce7efac1088c7bffa8ad646e68b7f9e3cba6a4e9f5f37414d1662c179226",
+  "compressedBytes": 75987,
+  "conclusion": "Within the recorded complete two-bank fixed-exposure service, trace balance follows from the clock task; no fractional-charge coefficient enters the derivation."
+}

@@ -1,0 +1,494 @@
+{
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "owners": 901,
+  "enrolled_seams": 1148,
+  "enrolled_hexagons": 188,
+  "seams_outside_all_open_faces": 296,
+  "source_partner": [
+    1557803337,
+    1557806214
+  ],
+  "primary_rank": 2,
+  "archived_outward_thirds": 0,
+  "approach": [
+    1557803337,
+    1557803342,
+    1557803330,
+    1557803331,
+    1557803328,
+    1557803840,
+    1557803648
+  ],
+  "oriented_detector": [
+    1557803648,
+    1557803651,
+    1557803649,
+    1557806658,
+    1557806670,
+    1557806671,
+    1557806668,
+    1557806657,
+    1557806659,
+    1557806656
+  ],
+  "contractible_control": [
+    1557803330,
+    1557803331,
+    1557803328,
+    1557806208,
+    1557806211,
+    1557806209
+  ],
+  "charged_forward": {
+    "branch_at_source": 5,
+    "branch_probability": "1/2",
+    "booked_clock_ticks": 22,
+    "direction": 1,
+    "prepared_common_rim_field_thirds": 0,
+    "colour_references": [
+      1557803339,
+      1557803336,
+      1557803338
+    ],
+    "terminal_detector_thirds": {
+      "routed": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "parked": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "readings": [
+      {
+        "free_updates": 0,
+        "routed_period_thirds": "30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      },
+      {
+        "free_updates": 1,
+        "routed_period_thirds": "30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      },
+      {
+        "free_updates": 3,
+        "routed_period_thirds": "30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      },
+      {
+        "free_updates": 7,
+        "routed_period_thirds": "30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      }
+    ]
+  },
+  "charged_reverse": {
+    "branch_at_source": 5,
+    "branch_probability": "1/2",
+    "booked_clock_ticks": 22,
+    "direction": -1,
+    "prepared_common_rim_field_thirds": 0,
+    "colour_references": [
+      1557803339,
+      1557803336,
+      1557803338
+    ],
+    "terminal_detector_thirds": {
+      "routed": [
+        "-3",
+        "-3",
+        "-3",
+        "-3",
+        "-3",
+        "-3",
+        "-3",
+        "-3",
+        "-3",
+        "-3"
+      ],
+      "parked": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "readings": [
+      {
+        "free_updates": 0,
+        "routed_period_thirds": "-30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      },
+      {
+        "free_updates": 1,
+        "routed_period_thirds": "-30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      },
+      {
+        "free_updates": 3,
+        "routed_period_thirds": "-30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      },
+      {
+        "free_updates": 7,
+        "routed_period_thirds": "-30",
+        "parked_period_thirds": "0",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "45"
+      }
+    ]
+  },
+  "neutral_forward": {
+    "branch_at_source": 4,
+    "branch_probability": "1/2",
+    "booked_clock_ticks": 22,
+    "direction": 1,
+    "prepared_common_rim_field_thirds": 0,
+    "colour_references": [
+      1557803339,
+      1557803336,
+      1557803338
+    ],
+    "terminal_detector_thirds": {
+      "routed": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "parked": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "readings": [
+      {
+        "free_updates": 0,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 0,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "0"
+      },
+      {
+        "free_updates": 1,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 0,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "0"
+      },
+      {
+        "free_updates": 3,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 0,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "0"
+      },
+      {
+        "free_updates": 7,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 0,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "0"
+      }
+    ]
+  },
+  "filled_face": {
+    "branch_at_source": 5,
+    "branch_probability": "1/2",
+    "booked_clock_ticks": 10,
+    "direction": 1,
+    "prepared_common_rim_field_thirds": 0,
+    "colour_references": [
+      1557803339,
+      1557803336,
+      1557803338
+    ],
+    "terminal_detector_thirds": {
+      "routed": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "parked": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "readings": [
+      {
+        "free_updates": 0,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 21,
+        "different_magnetic": 4,
+        "rim_quadratic_excess_thirds_squared": "0"
+      },
+      {
+        "free_updates": 1,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 21,
+        "different_magnetic": 4,
+        "rim_quadratic_excess_thirds_squared": "0"
+      },
+      {
+        "free_updates": 3,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 21,
+        "different_magnetic": 4,
+        "rim_quadratic_excess_thirds_squared": "0"
+      },
+      {
+        "free_updates": 7,
+        "routed_period_thirds": "0",
+        "parked_period_thirds": "0",
+        "different_electric": 21,
+        "different_magnetic": 4,
+        "rim_quadratic_excess_thirds_squared": "0"
+      }
+    ]
+  },
+  "biased_forward": {
+    "branch_at_source": 5,
+    "branch_probability": "1/2",
+    "booked_clock_ticks": 22,
+    "direction": 1,
+    "prepared_common_rim_field_thirds": 1,
+    "colour_references": [
+      1557803339,
+      1557803336,
+      1557803338
+    ],
+    "terminal_detector_thirds": {
+      "routed": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "parked": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "readings": [
+      {
+        "free_updates": 0,
+        "routed_period_thirds": "40",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "75"
+      },
+      {
+        "free_updates": 1,
+        "routed_period_thirds": "40",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "75"
+      },
+      {
+        "free_updates": 3,
+        "routed_period_thirds": "40",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "75"
+      },
+      {
+        "free_updates": 7,
+        "routed_period_thirds": "40",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "75"
+      }
+    ]
+  },
+  "biased_reverse": {
+    "branch_at_source": 5,
+    "branch_probability": "1/2",
+    "booked_clock_ticks": 22,
+    "direction": -1,
+    "prepared_common_rim_field_thirds": 1,
+    "colour_references": [
+      1557803339,
+      1557803336,
+      1557803338
+    ],
+    "terminal_detector_thirds": {
+      "routed": [
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2"
+      ],
+      "parked": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "readings": [
+      {
+        "free_updates": 0,
+        "routed_period_thirds": "-20",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "15"
+      },
+      {
+        "free_updates": 1,
+        "routed_period_thirds": "-20",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "15"
+      },
+      {
+        "free_updates": 3,
+        "routed_period_thirds": "-20",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "15"
+      },
+      {
+        "free_updates": 7,
+        "routed_period_thirds": "-20",
+        "parked_period_thirds": "10",
+        "different_electric": 10,
+        "different_magnetic": 0,
+        "rim_quadratic_excess_thirds_squared": "15"
+      }
+    ]
+  },
+  "two_terminal_voltage_control": {
+    "terminal_stations": [
+      1557803648,
+      1557803651
+    ],
+    "component_owners": 894,
+    "closed_forward_and_reverse_thirds": [
+      "0",
+      "0"
+    ],
+    "open_forward_matched_open_reverse_thirds": [
+      "160954783042539255932508952051564468203683467992319872204600207706041279855252080179830798803787377846815541629503172388146810693809606660375967528496805849645502828860393657259036118448762195499718/61069236970528941518414019033015364525448722426862613670504595498658797898714881516887444635034703116011129371875219070025286021462466159680257092585156987554203733192862839902556094127982031953365",
+      "0",
+      "-160954783042539255932508952051564468203683467992319872204600207706041279855252080179830798803787377846815541629503172388146810693809606660375967528496805849645502828860393657259036118448762195499718/61069236970528941518414019033015364525448722426862613670504595498658797898714881516887444635034703116011129371875219070025286021462466159680257092585156987554203733192862839902556094127982031953365"
+    ]
+  },
+  "added_ten_seam_face_control": {
+    "period_after_one_tick_thirds": "-10/3",
+    "magnetic_on_added_face": "-10"
+  }
+}

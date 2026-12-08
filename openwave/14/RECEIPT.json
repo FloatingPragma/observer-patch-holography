@@ -1,0 +1,180 @@
+{
+  "schema": "oph.openwave14.retrospective-reproduction.v1",
+  "kind": "known-result offline reproduction; no prospective or confirmatory run",
+  "completed_utc": "2026-12-08T09:35:29Z",
+  "command": "python3 -I -B openwave/14/headline.py",
+  "script_sha256": "0a36d584430804c93dd448898e94ef6f09b87e5c2833dbd8d25e633d3768ef08",
+  "working_directory": "repository root",
+  "python": "Python 3.13.0",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "exit_status": 0,
+  "runtime_seconds": 0.106,
+  "network_or_external_imports": false,
+  "imports": [
+    "collections",
+    "fractions",
+    "hashlib",
+    "itertools",
+    "json",
+    "pathlib",
+    "sys"
+  ],
+  "stdout_lines": [
+    "ok   chamber receipt named by tagged-composites: True",
+    "ok   chamber receipt named by transfer-barrier: True",
+    "ok   chamber seams, cell seams, gateways: (92, 30, 2, True)",
+    "ok   largest port range on the cell: 3",
+    "ok   occupied ports: [0, 1, 4, 5, 7, 9, 10, 11]",
+    "ok   occupied ports in the transfer receipt: [0, 1, 4, 5, 7, 9, 10, 11]",
+    "ok   total charge, thirds: 0",
+    "ok   tag charges, thirds: [2, -1, -1]",
+    "ok   load centres (recomputed): [0, 5]",
+    "ok   contact centre (read back from the stored summary): [6]",
+    "ok   load shells per centre equal the receipt: [[1, 1, -2, 0], [1, -3, 2, 0]]",
+    "ok   contact shells equal the receipt: [[0, 2, -3, 1]]",
+    "ok   load mean shells, thirds: ['1', '-1', '0', '0']",
+    "ok   contact mean shells, thirds: ['0', '2', '-3', '1']",
+    "ok   load second moment, e x range^2: -1/3",
+    "ok   contact second moment, e x range^2: -1/3",
+    "ok   load inner charge equals 1 - x on the grid: True",
+    "ok   contact inner charge equals x(1-x)(2-x) on the grid: True",
+    "ok   both inner charges positive on 255 grid points of (0,1): True",
+    "ok   complement apertures read the negative (neutral total): ['0', '0']",
+    "ok   enclosed charge to range 1 at centres 0 and 5, e: ['2/3', '-2/3']",
+    "ok   second moment about centre 0 alone and centre 5 alone (outside the claim): ['-7/3', '5/3']",
+    "info inner charge about centre 5 alone at x = 3/4, thirds: -1/8",
+    "ok   sharp cut enclosed charge about the load centres, e: ['1/3', '0', '0', '0']",
+    "ok   sharp cut enclosed charge about the contact centre, e: ['0', '2/3', '-1/3', '0']",
+    "ok   28 placements: signs of the load-centred moment: {'positive': 14, 'negative': 14}",
+    "ok   28 placements equal the receipt: {'positive': 14, 'negative': 14}",
+    "ok   bookings: tag setup, delivery, tag sort: [11, 36, 11]",
+    "ok   bookings in the profile receipt: 58",
+    "ok   occupied-vacant seams after each booking equal the receipt: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 15, 17, 14, 13, 21, 16, 17, 21, 20, 21, 21, 22, 22, 20, 22, 21, 21, 22, 20, 22, 21, 21, 22, 20, 22, 22, 21, 21, 21, 20, 21, 21, 19, 18, 17, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]",
+    "ok   net seam currents equal the receipt: [[12, 13, 4], [12, 17, -1], [12, 23, -4], [13, 20, 3], [14, 18, -1], [14, 23, 1], [15, 16, 1], [15, 20, -1], [16, 17, 4], [17, 21, 2], [18, 20, -2], [18, 22, 1], [19, 20, -1], [20, 21, -1], [24, 34, 1], [25, 31, 1], [26, 28, -2], [26, 34, 2], [28, 29, -1], [28, 33, -1], [28, 35, -3], [31, 34, 2], [34, 35, 6]]",
+    "ok   receiver cut readings equal the source tag charges: True",
+    "ok   home and spectator vacant after delivery: True",
+    "ok   receiver load shells equal the receipt: [[1, 1, -2, 0], [1, -3, 2, 0]]",
+    "ok   receiver contact shells equal the receipt: [[0, 2, -3, 1]]",
+    "ok   receiver second moments, e x range^2: ['-1/3', '-1/3']",
+    "ok   negative control 1 (lower weak stocks moved to ports 0 and 1): moment 7/3 differs from the stated -1/3, input rejected",
+    "ok   negative control 2 (last of 58 bookings dropped): receiver cut readings differ from the source tag charges, input rejected",
+    "Row 14 headline reproduced: positive inner and negative outer charge on both centre rules at both stations."
+  ],
+  "stderr": "",
+  "headline_values": {
+    "load_centres": [
+      0,
+      5
+    ],
+    "contact_centre_read_back": [
+      6
+    ],
+    "load_mean_shells_thirds_of_e": [
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "contact_mean_shells_thirds_of_e": [
+      "0",
+      "2",
+      "-3",
+      "1"
+    ],
+    "inner_charge_thirds_of_e": {
+      "load": "1 - x",
+      "contact": "x(1 - x)(2 - x)",
+      "positive_on": "0 < x < 1 (checked on 255 rational points; proved in Profile.lean)"
+    },
+    "second_moment_e_times_port_range_squared": {
+      "source": {
+        "load": "-1/3",
+        "contact": "-1/3"
+      },
+      "receiver": {
+        "load": "-1/3",
+        "contact": "-1/3"
+      }
+    },
+    "bookings": {
+      "tag_setup": 11,
+      "delivery": 36,
+      "tag_sort": 11
+    },
+    "nonzero_net_seam_currents_equal_receipt": 23,
+    "receiver_cut_readings_equal_source_tag_charges": true,
+    "control_28_placements": {
+      "negative": 14,
+      "positive": 14
+    },
+    "enclosed_to_range_1_at_centres_0_and_5_e": [
+      "2/3",
+      "-2/3"
+    ],
+    "derived_outside_the_claim": {
+      "moment_about_centre_0_and_5_alone": [
+        "-7/3",
+        "5/3"
+      ],
+      "sharp_cut_enclosed_e_load": [
+        "1/3",
+        "0",
+        "0",
+        "0"
+      ],
+      "sharp_cut_enclosed_e_contact": [
+        "0",
+        "2/3",
+        "-1/3",
+        "0"
+      ]
+    }
+  },
+  "data_sha256": {
+    "openwave/14/data/separation-work.json": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+    "openwave/14/data/tagged-composites.json": "918cc601b333f6f44738d0f2bd23b674828c5a0564ad963e88d7e436146d87f0",
+    "openwave/14/data/tagged-profiles-result.json": "bfc711e0f48677c4f8c079ff4a2cde1b9e96b06c2e0b47e257714816bb379bbe",
+    "openwave/14/data/transfer-barrier.json": "3149d1188ff7a0e646fa63fa3a9afa63149b092cd3856b55c2827a4a7bc07661"
+  },
+  "negative_controls": [
+    {
+      "input": "lower weak stocks moved to ports 0 and 1",
+      "outcome": "moment 7/3, rejected"
+    },
+    {
+      "input": "last of the 58 bookings dropped",
+      "outcome": "receiver cut readings differ from the source tag charges, rejected"
+    }
+  ],
+  "mutation_tests_in_a_scratch_copy": [
+    {
+      "mutation": "control count negative 14 -> 13 in tagged-profiles-result.json",
+      "exit_status": 1
+    },
+    {
+      "mutation": "second lower weak port 4 -> 3 in tagged-composites.json",
+      "exit_status": 1
+    },
+    {
+      "mutation": "one delivery booking replaced by a non-seam pair in transfer-barrier.json",
+      "exit_status": 1
+    },
+    {
+      "mutation": "one receiver shell value changed in tagged-profiles-result.json",
+      "exit_status": 1
+    }
+  ],
+  "research_result_computation": "Exact rational arithmetic on sharp records. The research check (experiments/tagged_profiles/check.py, charge_profiles) builds the balanced opening on a spanning tree, computes the contact meter from the native swap terms on the 48 signed colour words, replays the 58 booked full exchanges with their native current writes, and reads closed cuts. No sampling and no enumeration of draws.",
+  "research_replay_run_for_this_package": {
+    "what": "charge_profiles() of experiments/tagged_profiles/check.py, called alone; it reads no archive",
+    "interpreter": "Python 3.12 of the repository virtual environment, PYTHONPATH set to the repository root, -B",
+    "outcome": "returned profile equal to the stored 'profile' entry of result.json",
+    "runtime_seconds": 3.79
+  },
+  "not_run": [
+    "check.py --verify on the mounted release archive (checks both manifests and also computes the row 16 contact savings and the row 23 colour collars)",
+    "Lean check of Profile.lean",
+    "Any Collider acquisition or browser view",
+    "A changed-law control on this preparation"
+  ]
+}

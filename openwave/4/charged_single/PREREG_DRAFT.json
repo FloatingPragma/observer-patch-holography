@@ -1,0 +1,28 @@
+{
+  "schema": "oph.openwave.confirmatory-task-draft.v1",
+  "row": 4,
+  "registered": false,
+  "upstream_task_id": null,
+  "pushed_before_confirmatory_acquisition": false,
+  "task": "openwave/4/charged_single/TASK_DRAFT.md",
+  "candidate": "Reciprocal Seam completed primary services and declared field-only extension",
+  "source_integration_base": "b9a1a5f7feaaf03cb658448feadc738e427e72f1",
+  "ldc_core": "f83aeb4904beaea38672b5a3d8ba7ace2b48e734",
+  "publication_manifest": "openwave/4/charged_single/MANIFEST.sha256",
+  "audit": "AUDIT.md",
+  "prior_knowledge": "Every proposed headline and control outcome was known before this task draft; the proposed run is confirmation, not a novel prospective prediction.",
+  "randomization": "None: complete finite columns and exact symbolic implications.",
+  "gates": {
+    "native_columns": 147,
+    "repair_input_dimension": 49,
+    "repair_output_words": 55,
+    "conditional_heralds": 4,
+    "each_herald_probability": "1/2",
+    "coherent_peer_matrix_units": 98,
+    "withheld_acceptance": "0",
+    "distinct_peer_exchange_acceptance": "0",
+    "half_exchange_acceptance": "1/2",
+    "missing_positive_weight_outcome": "reject"
+  },
+  "filing_disposition": "HOLD on the two points of the independent audit (AUDIT.md) and until genuine pre-run source publication, upstream task, candidate decision and independent confirmation; no backdating."
+}

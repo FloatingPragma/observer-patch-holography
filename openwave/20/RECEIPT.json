@@ -1,0 +1,186 @@
+{
+ "schema": "oph.openwave20.headline-receipt.v1",
+ "kind": "retrospective offline reproduction of known results; no prospective run",
+ "date": "2026-12-08",
+ "timezone": "Asia/Bangkok",
+ "command": "python3 -I -B openwave/20/headline.py",
+ "working_directory": "repository root",
+ "python": "3.13.0",
+ "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+ "exit_status": 0,
+ "runtime_seconds": 0.102,
+ "network_or_repository_imports": false,
+ "headline_values": {
+  "terminal_voltage": {
+   "specimens": 6,
+   "voltage_equals_forecast_at_ticks_0_1_3_8": "6 of 6",
+   "single_path_reading_changes_with_ticks": "6 of 6",
+   "forecast_range_thirds": [
+    "3.084628",
+    "4.748547"
+   ],
+   "largest_mean_offset_thirds": "0.084767",
+   "largest_bin_discrepancy": "0.01647",
+   "inverse_restores_prebooking_contrast": "6 of 6",
+   "note": "path counts are seeded draws from an exactly computed path law; the gates test the sampler"
+  },
+  "camera_shells": {
+   "component_sites": [
+    894,
+    402
+   ],
+   "held_hops_with_positive_excess": "9 of 9",
+   "excess_hop9_hop12_hop17_millionths": [
+    2467,
+    44416,
+    134340
+   ],
+   "hop9_excess_reference_hop10_and_radius16_millionths": [
+    9066,
+    9781
+   ],
+   "three_shell_contrast": "-0.03156373236",
+   "every_A_plus_B_over_r_misses_by_more_than": "0.01578186",
+   "exact_bound_12_places": "0.015781866181",
+   "means_beyond_reference_hop18_to_33": [
+    "1.619314",
+    "1.651489"
+   ]
+  },
+  "camera_electrostatics": {
+   "radius24_births_with_stationary_circulation": "34 of 37",
+   "radius24_bookings_with_stationary_circulation": "123 of 126",
+   "radius24_births_without_circulation_ranks": [
+    13,
+    16,
+    28
+   ],
+   "double_consumed_earlier_radius24": "24 of 126",
+   "double_consumed_earlier_radius8": "1 of 5"
+  },
+  "route_memory": {
+   "closed_route_period_thirds": [
+    30,
+    -30
+   ],
+   "closed_route_voltage_thirds": [
+    0,
+    0
+   ],
+   "open_hop_and_reverse_voltage_thirds": [
+    "2.635611",
+    "-2.635611"
+   ],
+   "neutral_launch_period": 0,
+   "added_face_period_after_one_tick": "-10/3"
+  },
+  "one_cell": {
+   "shells_1_2_3_hops": [
+    "-2/165",
+    "7/165",
+    "2/33"
+   ],
+   "fit": "16/165 + (-6/55)/r",
+   "source": "read back from assertions in research electrostatic.py; not recomputed here"
+  }
+ },
+ "negative_controls": [
+  "negative control, changed path count: rejected: stored sampled mean differs from counts",
+  "negative control, inverse-hop profile planted on the held shells: rejected: rounded shell means disagree with the exact contrast",
+  "negative control, planted exact A + B/r profile, three-shell contrast: 0"
+ ],
+ "final_line": "PASS: row 20 headline values agree with the bound receipts. Local grade Partial; filing HOLD.",
+ "data_sha256": {
+  "terminal-voltage.json": "fc23e96800df7cbcbdd91e5d8d8cef3496c087891517285d18363715fac57aa5",
+  "camera-shells.json": "d1813bc680fe7af2ebe81680706ac44c5cc5e4b6301643e587372f210c17eb24",
+  "route-memory.json": "4068eedd8a40235b7e4baeac2eb722c3c430138fa015cc3a87002819d4b7d9d6",
+  "camera-electrostatics.json": "a024bc71a794afa7bff870e67960431d821b34a230943e6b8e7f94b7f34b5117"
+ },
+ "mutation_checks_on_scratch_copies": [
+  {
+   "mutation": "sampled_mean_thirds of the first specimen changed from 849/256 to 850/256, bound hash kept",
+   "exit_status": 1,
+   "message": "FAIL: terminal-voltage.json: SHA-256 differs from the bound copy"
+  },
+  {
+   "mutation": "same change with the bound hash updated to the changed file",
+   "exit_status": 1,
+   "message": "FAIL: stored sampled mean differs from counts"
+  },
+  {
+   "mutation": "hop-13 shell mean replaced by its inverse-hop forecast (1505327 to 1448199 millionths), bound hash updated",
+   "exit_status": 1,
+   "message": "FAIL: hop 13: excess"
+  }
+ ],
+ "how_the_research_result_was_computed": {
+  "terminal_voltage": "Exact rational solves of the unit-weight graph Poisson equation and exact field updates with the native ElectricField on matched sharp copies of each herald; path counts are 4,096 seeded draws (seed 200612) per specimen of loop-erased random walks, from a path law the receipt also holds exactly.",
+  "camera_shells": "Exact rational potentials averaged over 52 matched sharp preparations; shell means stored rounded to millionths; three-shell contrast stored exactly.",
+  "camera_electrostatics": "Exact rational projections on graph-cycle and active-face bases; squared norms stored rounded down in millionths.",
+  "route_memory": "Literal native writes, booked swaps and face steps on matched copies, exact rational readings.",
+  "one_cell_profile": "Asserted exact values in research electrostatic.py; no receipt file holds them."
+ },
+ "research_replays_rerun_for_this_package": {
+  "interpreter": "repository virtual environment, Python 3.12, NumPy, SciPy, SymPy, networkx",
+  "runs": [
+   {
+    "command": "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_20.camera_shells --verify",
+    "exit_status": 0,
+    "seconds": 12.76
+   },
+   {
+    "command": "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_20.camera_electrostatics --verify",
+    "exit_status": 0,
+    "seconds": 15.92
+   },
+   {
+    "command": "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_20.route_memory --verify",
+    "exit_status": 0,
+    "seconds": 9.6
+   },
+   {
+    "command": "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_20.terminal_voltage --verify",
+    "exit_status": 0,
+    "seconds": 14.04
+   },
+   {
+    "command": "python -B -m model.candidate_laws.reciprocal_seam.openwave.row_20.electrostatic",
+    "exit_status": 0,
+    "seconds": 2.0
+   },
+   {
+    "command": "python -B -m pytest -q model/candidate_laws/reciprocal_seam/openwave/row_20",
+    "exit_status": 0,
+    "seconds": 31.73,
+    "result": "14 passed"
+   }
+  ],
+  "repository_checks": [
+   {
+    "command": "python -B tools/check_private_links.py",
+    "exit_status": 0,
+    "output": "private links: 0 file(s)",
+    "scope": "tracked files; this folder is untracked"
+   },
+   {
+    "command": "python -B tools/check_docs_policy.py",
+    "exit_status": 0,
+    "output": "docs policy OK: 20 files, 0 known violation(s) exempted",
+    "scope": "docs/ only"
+   },
+   {
+    "command": "python -B -m model evaluate --check",
+    "exit_status": 1,
+    "output": "ValueError: Unknown repository evidence: model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_single/PR.md",
+    "scope": "workspace diagnostic of another row's package, unrelated to row 20"
+   }
+  ]
+ },
+ "not_run": [
+  "Archive reacquisition from the release manifests (needs the mounted archive)",
+  "Collider replays",
+  "Lean proofs (SeamField.lean, SeamGain.lean, InverseSquareShellLaw.lean)",
+  "python -B -m pytest -q model/candidate_laws/reciprocal_seam/openwave (whole folder)",
+  "A clean-copy replay of a published commit"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "allChecksPassed": true,
+  "independentImplementation": "NumPy complete Kraus maps and SymPy Laurent identity",
+  "panels": 57,
+  "completeBranches": 342,
+  "maximumMatrixResidual": 4.5102810375396984e-17,
+  "exactFiniteWindowIdentities": [
+    {
+      "terms": 8,
+      "shift": -3,
+      "overlap": "5*z**3/8",
+      "reservedValue": "5/8"
+    },
+    {
+      "terms": 8,
+      "shift": -1,
+      "overlap": "7*z/8",
+      "reservedValue": "-7/16 + 7*sqrt(3)*I/16"
+    },
+    {
+      "terms": 8,
+      "shift": 0,
+      "overlap": "1",
+      "reservedValue": "1"
+    },
+    {
+      "terms": 8,
+      "shift": 1,
+      "overlap": "7/(8*z)",
+      "reservedValue": "-7/16 - 7*sqrt(3)*I/16"
+    },
+    {
+      "terms": 8,
+      "shift": 3,
+      "overlap": "5/(8*z**3)",
+      "reservedValue": "5/8"
+    },
+    {
+      "terms": 16,
+      "shift": -3,
+      "overlap": "13*z**3/16",
+      "reservedValue": "13/16"
+    },
+    {
+      "terms": 16,
+      "shift": -1,
+      "overlap": "15*z/16",
+      "reservedValue": "-15/32 + 15*sqrt(3)*I/32"
+    },
+    {
+      "terms": 16,
+      "shift": 0,
+      "overlap": "1",
+      "reservedValue": "1"
+    },
+    {
+      "terms": 16,
+      "shift": 1,
+      "overlap": "15/(16*z)",
+      "reservedValue": "-15/32 - 15*sqrt(3)*I/32"
+    },
+    {
+      "terms": 16,
+      "shift": 3,
+      "overlap": "13/(16*z**3)",
+      "reservedValue": "13/16"
+    }
+  ],
+  "carrierIncidenceMatched": true,
+  "sourceHashesMatched": true,
+  "independentCoarsenedEndpointChecks": 108,
+  "rawBranchesSha256": "3d3ebba6e557a09511af0629e5768b0efb6944652f28458fc63a1efc5c4523e5",
+  "receiptSha256": "5829fe02b5b0fc201fd5ef31acf9a9361d7a6988b72d56ec68015d1800b3ca93"
+}

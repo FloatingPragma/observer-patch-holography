@@ -1,0 +1,3728 @@
+{
+  "schema": "oph.row4.full-local-state.v1",
+  "evidence_kind": "retrospective exact-source and instrument audit",
+  "source_sha256": {
+    "docs/LSS/causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532",
+    "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "docs/LSS/engine/lss.wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "docs/LSS/native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+    "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+    "docs/LSS/sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+    "docs/LSS/sphere-geometry.js": "6f9fee813ea1e3665991391be7ca8934a71d87e36f6ccf8a54224ab68dc45bdf",
+    "docs/LSS/whole-sphere.js": "6dc15e5caa1d1525ed6de7e2e799b5001f9644f5be9f472c3cc607380afe34c3",
+    "docs/LSS/work-bay-runtime.js": "c9155b8d08f04e12f94aed70554b66ece2add516bc779e19444f8a28ba5c248a",
+    "docs/LSS/work-bay.js": "abfa5923c5220871ef23eeda3f6d88d944118a27357dccba313391328d6d8f9f",
+    "src/electric.rs": "000560947db08f7aaa06d698092c4b775c3e9f0c7b138b739610e3193c139c28"
+  },
+  "execution": {
+    "material_column_queries": 147,
+    "strict_orientations": 2,
+    "retained_herald_outcomes_per_orientation": 3,
+    "note": "Column queries and selective probability laws, not sampled histories or elapsed time."
+  },
+  "columns": [
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        1
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        2
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        3
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        4
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        5
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        0,
+        6
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 1,
+          "coin": 0,
+          "collar": -2,
+          "changeThirds": 0
+        },
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": -1,
+          "coin": 0,
+          "collar": -2,
+          "changeThirds": -3
+        },
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 1,
+          "coin": 1,
+          "collar": -2,
+          "changeThirds": 0
+        },
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": -1,
+          "coin": 1,
+          "collar": -2,
+          "changeThirds": -3
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        0
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        2
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        3
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        4
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        5
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        1,
+        6
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        0
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        1
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        3
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        4
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        5
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        2,
+        6
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        0
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        1
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        2
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        4
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        5
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        3,
+        6
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        0
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        1
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        2
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        3
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        5
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        4,
+        6
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        0
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        1
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        2
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        3
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        4
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        5,
+        6
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        0
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 1,
+          "coin": 0,
+          "collar": 2,
+          "changeThirds": 3
+        },
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": -1,
+          "coin": 0,
+          "collar": 2,
+          "changeThirds": 0
+        },
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 1,
+          "coin": 1,
+          "collar": 2,
+          "changeThirds": 3
+        },
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": -1,
+          "coin": 1,
+          "collar": 2,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        1
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        2
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        3
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        4
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        5
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "repair",
+      "input": [
+        6,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        0,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        1,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        2,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        3,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 1
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        4,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": -3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        5,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 4
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 3
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "exchange",
+      "input": [
+        6,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        1
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        2
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        3
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        4
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        5
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        0,
+        6
+      ],
+      "terms": [
+        {
+          "left": 0,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        0
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        1
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        2
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        3
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        4
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        5
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        1,
+        6
+      ],
+      "terms": [
+        {
+          "left": 1,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        0
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        1
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        2
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        3
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        4
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        5
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        2,
+        6
+      ],
+      "terms": [
+        {
+          "left": 2,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        0
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        1
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        2
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        3
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        4
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        5
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        3,
+        6
+      ],
+      "terms": [
+        {
+          "left": 3,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        0
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        1
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        2
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        3
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        4
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        5
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        4,
+        6
+      ],
+      "terms": [
+        {
+          "left": 4,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        0
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        1
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        2
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        3
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        4
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        5
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        5,
+        6
+      ],
+      "terms": [
+        {
+          "left": 5,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        0
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 0,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        1
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 1,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        2
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 2,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        3
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 3,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        4
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 4,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        5
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 5,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    },
+    {
+      "operation": "withhold",
+      "input": [
+        6,
+        6
+      ],
+      "terms": [
+        {
+          "left": 6,
+          "right": 6,
+          "amplitudeHalves": 2,
+          "coin": null,
+          "collar": null,
+          "changeThirds": 0
+        }
+      ]
+    }
+  ],
+  "instruments": [
+    {
+      "orientation": "double_to_vacancy",
+      "version": "ldc.unified-instrument.v2",
+      "labels": [
+        [
+          5,
+          4,
+          0
+        ],
+        [
+          4,
+          5,
+          3
+        ]
+      ],
+      "certificate": {
+        "loggedReads": 2,
+        "grantOrRefusal": 2,
+        "selectiveUnits": 16,
+        "spectatorUnits": 64,
+        "eigeninputs": [
+          {
+            "reader": "flux",
+            "outcome": "hit",
+            "survives": true,
+            "collarRestored": true
+          },
+          {
+            "reader": "flux",
+            "outcome": "complement",
+            "survives": true,
+            "collarRestored": true
+          },
+          {
+            "reader": "phase",
+            "outcome": "hit",
+            "survives": true,
+            "collarRestored": true
+          },
+          {
+            "reader": "phase",
+            "outcome": "complement",
+            "survives": true,
+            "collarRestored": true
+          }
+        ],
+        "preferredPhaseQuery": "native absolute load contrast",
+        "stagingCollarReturnsBlank": true,
+        "blankAndContrastAgreeOnlyOnCode": true
+      },
+      "backend": {
+        "name": "wasm",
+        "maxReferenceDim": 256,
+        "policy": "Auto uses JavaScript for small individual operations; WASM for reference dimension >=8 or coherent segments >=32."
+      },
+      "branches": [
+        {
+          "herald": 0,
+          "weight": 0.5,
+          "density": [
+            0.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "journal": [
+            {
+              "sequence": 0,
+              "operation": "read",
+              "setting": "flux",
+              "outcome": 0,
+              "probability": 0.5,
+              "conditionalProbability": 0.5,
+              "reason": null
+            }
+          ],
+          "repeated": [
+            {
+              "outcome": 0,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ],
+          "exchanged": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "herald": 1,
+          "weight": 0.5,
+          "density": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.5,
+            0
+          ],
+          "journal": [
+            {
+              "sequence": 0,
+              "operation": "read",
+              "setting": "flux",
+              "outcome": 1,
+              "probability": 0.5,
+              "conditionalProbability": 0.5,
+              "reason": null
+            }
+          ],
+          "repeated": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ],
+          "exchanged": [
+            {
+              "outcome": 0,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "herald": "refused",
+          "weight": 0,
+          "density": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "journal": [
+            {
+              "sequence": 0,
+              "operation": "read",
+              "setting": "flux",
+              "outcome": "refused",
+              "probability": 0,
+              "conditionalProbability": 0,
+              "reason": null
+            }
+          ],
+          "repeated": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            }
+          ],
+          "exchanged": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "orientation": "vacancy_to_double",
+      "version": "ldc.unified-instrument.v2",
+      "labels": [
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          4,
+          -3
+        ]
+      ],
+      "certificate": {
+        "loggedReads": 2,
+        "grantOrRefusal": 2,
+        "selectiveUnits": 16,
+        "spectatorUnits": 64,
+        "eigeninputs": [
+          {
+            "reader": "flux",
+            "outcome": "hit",
+            "survives": true,
+            "collarRestored": true
+          },
+          {
+            "reader": "flux",
+            "outcome": "complement",
+            "survives": true,
+            "collarRestored": true
+          },
+          {
+            "reader": "phase",
+            "outcome": "hit",
+            "survives": true,
+            "collarRestored": true
+          },
+          {
+            "reader": "phase",
+            "outcome": "complement",
+            "survives": true,
+            "collarRestored": true
+          }
+        ],
+        "preferredPhaseQuery": "native absolute load contrast",
+        "stagingCollarReturnsBlank": true,
+        "blankAndContrastAgreeOnlyOnCode": true
+      },
+      "backend": {
+        "name": "wasm",
+        "maxReferenceDim": 256,
+        "policy": "Auto uses JavaScript for small individual operations; WASM for reference dimension >=8 or coherent segments >=32."
+      },
+      "branches": [
+        {
+          "herald": 0,
+          "weight": 0.5,
+          "density": [
+            0.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "journal": [
+            {
+              "sequence": 0,
+              "operation": "read",
+              "setting": "flux",
+              "outcome": 0,
+              "probability": 0.5,
+              "conditionalProbability": 0.5,
+              "reason": null
+            }
+          ],
+          "repeated": [
+            {
+              "outcome": 0,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ],
+          "exchanged": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "herald": 1,
+          "weight": 0.5,
+          "density": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.5,
+            0
+          ],
+          "journal": [
+            {
+              "sequence": 0,
+              "operation": "read",
+              "setting": "flux",
+              "outcome": 1,
+              "probability": 0.5,
+              "conditionalProbability": 0.5,
+              "reason": null
+            }
+          ],
+          "repeated": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ],
+          "exchanged": [
+            {
+              "outcome": 0,
+              "weight": 0.5,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0.5,
+                  "conditionalProbability": 1,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0.5,
+                  "conditionalProbability": 0.5,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "herald": "refused",
+          "weight": 0,
+          "density": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "journal": [
+            {
+              "sequence": 0,
+              "operation": "read",
+              "setting": "flux",
+              "outcome": "refused",
+              "probability": 0,
+              "conditionalProbability": 0,
+              "reason": null
+            }
+          ],
+          "repeated": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            }
+          ],
+          "exchanged": [
+            {
+              "outcome": 0,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 0,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": 1,
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": 1,
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            },
+            {
+              "outcome": "refused",
+              "weight": 0,
+              "journal": [
+                {
+                  "sequence": 0,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": 0,
+                  "reason": null
+                },
+                {
+                  "sequence": 1,
+                  "operation": "read",
+                  "setting": "flux",
+                  "outcome": "refused",
+                  "probability": 0,
+                  "conditionalProbability": null,
+                  "reason": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

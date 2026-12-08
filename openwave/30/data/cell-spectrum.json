@@ -1,0 +1,490 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "source_owner": 1431127786,
+  "variable": "twice_energy_minus_85",
+  "P_descending": [
+    1,
+    -31,
+    167,
+    1281,
+    -1187,
+    -6571,
+    2211,
+    7585
+  ],
+  "Q_descending": [
+    2,
+    -2,
+    -10,
+    10,
+    0
+  ],
+  "flat_descending": [
+    1,
+    -40,
+    497,
+    -1960,
+    2378,
+    2424,
+    -7998,
+    4200,
+    4117,
+    -5136,
+    1517
+  ],
+  "valley_doublets": [
+    {
+      "energy_bounds_1e10": [
+        406046176983,
+        406046176984
+      ],
+      "cone_coefficient_approx": 0.0028113373
+    },
+    {
+      "energy_bounds_1e10": [
+        414621107068,
+        414621107069
+      ],
+      "cone_coefficient_approx": 0.0005220853
+    },
+    {
+      "energy_bounds_1e10": [
+        419259208415,
+        419259208416
+      ],
+      "cone_coefficient_approx": 0.0013576793
+    },
+    {
+      "energy_bounds_1e10": [
+        432104701330,
+        432104701331
+      ],
+      "cone_coefficient_approx": 0.0002714624
+    },
+    {
+      "energy_bounds_1e10": [
+        434894910599,
+        434894910600
+      ],
+      "cone_coefficient_approx": 0.0002197847
+    },
+    {
+      "energy_bounds_1e10": [
+        506566948808,
+        506566948809
+      ],
+      "cone_coefficient_approx": 0.0238107998
+    },
+    {
+      "energy_bounds_1e10": [
+        516506946795,
+        516506946796
+      ],
+      "cone_coefficient_approx": 0.0217833788
+    }
+  ],
+  "flat_bands_including_multiplicity": 10,
+  "lowest_twice_energy_interval": [
+    "81.19",
+    "81.23"
+  ],
+  "uniform_quadratic_inverse_remainder": "51/21807104",
+  "refinement": [
+    {
+      "period": 48,
+      "transverse_offset": -2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.004670946,
+        0.004672546
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 0.000372937
+    },
+    {
+      "period": 48,
+      "transverse_offset": -2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005605479,
+        0.005607784
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 0.000559288
+    },
+    {
+      "period": 48,
+      "transverse_offset": -2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.010355771,
+        0.01036364
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.002050667
+    },
+    {
+      "period": 48,
+      "transverse_offset": 0,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.0,
+        -0.0
+      ],
+      "limiting_magnitude": 0.0,
+      "absolute_error_ceiling": 0.0
+    },
+    {
+      "period": 48,
+      "transverse_offset": 0,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.002809041,
+        0.00280962
+      ],
+      "limiting_magnitude": 0.002811337,
+      "absolute_error_ceiling": 0.000186285
+    },
+    {
+      "period": 48,
+      "transverse_offset": 0,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.00837735,
+        0.008382499
+      ],
+      "limiting_magnitude": 0.008434012,
+      "absolute_error_ceiling": 0.001677377
+    },
+    {
+      "period": 48,
+      "transverse_offset": 2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.005038293,
+        0.005040155
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 0.000372937
+    },
+    {
+      "period": 48,
+      "transverse_offset": 2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005605479,
+        0.005607784
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 0.000559288
+    },
+    {
+      "period": 48,
+      "transverse_offset": 2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.008893179,
+        0.008898982
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.002050667
+    },
+    {
+      "period": 96,
+      "transverse_offset": -2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.004773518,
+        0.004774353
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 0.000186432
+    },
+    {
+      "period": 96,
+      "transverse_offset": -2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005618083,
+        0.00561924
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 0.00027958
+    },
+    {
+      "period": 96,
+      "transverse_offset": -2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.010076587,
+        0.01008031
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.001024893
+    },
+    {
+      "period": 96,
+      "transverse_offset": 0,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.0,
+        -0.0
+      ],
+      "limiting_magnitude": 0.0,
+      "absolute_error_ceiling": 0.0
+    },
+    {
+      "period": 96,
+      "transverse_offset": 0,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.002810691,
+        0.00281098
+      ],
+      "limiting_magnitude": 0.002811337,
+      "absolute_error_ceiling": 9.3132e-05
+    },
+    {
+      "period": 96,
+      "transverse_offset": 0,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.008419171,
+        0.00842177
+      ],
+      "limiting_magnitude": 0.008434012,
+      "absolute_error_ceiling": 0.000838379
+    },
+    {
+      "period": 96,
+      "transverse_offset": 2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.004957421,
+        0.004958322
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 0.000186432
+    },
+    {
+      "period": 96,
+      "transverse_offset": 2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005618083,
+        0.00561924
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 0.00027958
+    },
+    {
+      "period": 96,
+      "transverse_offset": 2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.009341892,
+        0.009345093
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.001024893
+    },
+    {
+      "period": 192,
+      "transverse_offset": -2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.0048223,
+        0.004822727
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 9.3207e-05
+    },
+    {
+      "period": 192,
+      "transverse_offset": -2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005621381,
+        0.005621961
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 0.000139775
+    },
+    {
+      "period": 192,
+      "transverse_offset": -2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.009914841,
+        0.009916644
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.000512344
+    },
+    {
+      "period": 192,
+      "transverse_offset": 0,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.0,
+        -0.0
+      ],
+      "limiting_magnitude": 0.0,
+      "absolute_error_ceiling": 0.0
+    },
+    {
+      "period": 192,
+      "transverse_offset": 0,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.002811139,
+        0.002811284
+      ],
+      "limiting_magnitude": 0.002811337,
+      "absolute_error_ceiling": 4.6564e-05
+    },
+    {
+      "period": 192,
+      "transverse_offset": 0,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.008429974,
+        0.008431277
+      ],
+      "limiting_magnitude": 0.008434012,
+      "absolute_error_ceiling": 0.000419117
+    },
+    {
+      "period": 192,
+      "transverse_offset": 2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.004914285,
+        0.004914728
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 9.3207e-05
+    },
+    {
+      "period": 192,
+      "transverse_offset": 2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005621381,
+        0.005621961
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 0.000139775
+    },
+    {
+      "period": 192,
+      "transverse_offset": 2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.009547035,
+        0.009548706
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.000512344
+    },
+    {
+      "period": 384,
+      "transverse_offset": -2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.004846054,
+        0.00484627
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 4.6602e-05
+    },
+    {
+      "period": 384,
+      "transverse_offset": -2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005622279,
+        0.005622569
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 6.9884e-05
+    },
+    {
+      "period": 384,
+      "transverse_offset": -2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.00982857,
+        0.009829455
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.000256147
+    },
+    {
+      "period": 384,
+      "transverse_offset": 0,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.0,
+        -0.0
+      ],
+      "limiting_magnitude": 0.0,
+      "absolute_error_ceiling": 0.0
+    },
+    {
+      "period": 384,
+      "transverse_offset": 0,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.00281127,
+        0.002811342
+      ],
+      "limiting_magnitude": 0.002811337,
+      "absolute_error_ceiling": 2.3282e-05
+    },
+    {
+      "period": 384,
+      "transverse_offset": 0,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.008432839,
+        0.008433491
+      ],
+      "limiting_magnitude": 0.008434012,
+      "absolute_error_ceiling": 0.000209541
+    },
+    {
+      "period": 384,
+      "transverse_offset": 2,
+      "longitudinal_offset": 0,
+      "scaled_relative_frequencies": [
+        -0.004892052,
+        0.004892271
+      ],
+      "limiting_magnitude": 0.004869379,
+      "absolute_error_ceiling": 4.6602e-05
+    },
+    {
+      "period": 384,
+      "transverse_offset": 2,
+      "longitudinal_offset": 1,
+      "scaled_relative_frequencies": [
+        -0.005622279,
+        0.005622569
+      ],
+      "limiting_magnitude": 0.005622675,
+      "absolute_error_ceiling": 6.9884e-05
+    },
+    {
+      "period": 384,
+      "transverse_offset": 2,
+      "longitudinal_offset": 3,
+      "scaled_relative_frequencies": [
+        -0.009644601,
+        0.009645454
+      ],
+      "limiting_magnitude": 0.009738758,
+      "absolute_error_ceiling": 0.000256147
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "schema": "oph.openwave.full-criterion-assessment.v1",
+  "source_pins": {
+    "openwave": "a592cc61258c1f786aa7d8ceec5b17746bc5de3f",
+    "oph": "b9a1a5f7feaaf03cb658448feadc738e427e72f1",
+    "ldc": "f83aeb4904beaea38672b5a3d8ba7ace2b48e734",
+    "initial_acquisition_oph": "13c9cc7ef32650e8d01dcb9213232ebdf44e6782",
+    "integration_parent": "8c75dd3273f23d10492b805878f27eda9b87b2d2",
+    "integration_parent_change": "Only regenerated evaluation copies of the already reviewed clock premises; no native source or acquired evidence changed."
+  },
+  "official_m10": {
+    "candidate": "Interval Echo",
+    "pin": "09f062f77f7f540f2783f128ae6314c5d8b818ea",
+    "full": 0,
+    "partial": 1,
+    "untested": 30,
+    "note": "An independent maintainer decision is required to change these marks."
+  },
+  "local_reciprocal_seam_at_base": {
+    "demonstrated": 1,
+    "partial": 10,
+    "open": 20
+  },
+  "evidence_kind": "Retrospective source audit, exact theorem extensions and new bounded implementation comparisons; no prospective task registration or physical laboratory acquisition is claimed.",
+  "selected": [
+    4,
+    12,
+    13
+  ],
+  "excluded": [
+    19,
+    26,
+    27
+  ],
+  "ontology_rule": "Evaluate records available to named observers. No independent background container or unobserved particle trajectory is required. All empirical clauses and the source process remain part of the test.",
+  "rows": [
+    {
+      "row": 1,
+      "criterion": "Charge quantization",
+      "simplest_test": "integer topological charge; a split e → e/2 + e/2 impossible",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Whole-unit closed-cut outcomes and zero fractional split on the nominated release; same-reader half-current controls are resolved.",
+      "remaining_obligation": "Attach the unit to a native compact topological sector and exclude half daughters in that sector. The full-sphere Weyl field is noncompact; charge conservation alone does not supply this step.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_01.md"
+      ]
+    },
+    {
+      "row": 2,
+      "criterion": "Electron rest energy (mass)",
+      "simplest_test": "a localized state the dynamics selects, set to 511 keV by one anchor; validated when a second quantity fixed by that anchor agrees with measurement",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Native strict repair produces a localized charged stock; booked coherent sources have measurable energy differences.",
+      "remaining_obligation": "Identify the same dynamically selected particle in the energy reader, use one 511 keV anchor, and obtain a second held observable. A per-stock scalar energy offset remains invisible to the comparison.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_02.md"
+      ]
+    },
+    {
+      "row": 3,
+      "criterion": "de Broglie clock (Zitterbewegung)",
+      "simplest_test": "self-starting frequency-rigid internal oscillation at ω = mc²/ℏ",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "A paired source on the complete sphere accumulates a source-dependent phase per recorded tick on the declared record schedule.",
+      "remaining_obligation": "Produce a self-starting rigid rest oscillation of the nominated massive particle and match its rest energy and observer clock. An imposed coherent pair, action scale and schedule do not establish that relation.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_03.md"
+      ]
+    },
+    {
+      "row": 4,
+      "criterion": "Particle stability (Derrick escape)",
+      "simplest_test": "the particle state persists in free evolution",
+      "regime": "dynamic",
+      "official_m10_mark": "⚠️",
+      "reciprocal_seam_assessment": "Demonstrated",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": true,
+      "supported_result": "A complete native flux herald prepares the load-one, charge −e single. The registered primary service returns every stock pair that contains a load-one stock unchanged. The strict-descent and no-write rules fix its sharp load and charge readings, and the rank-one joint event, positivity and induction fix every local stock effect with retained references and no detector between services. Inserted full and half exchanges change the reading.",
+      "remaining_obligation": "For filing: the choice record of the addressed charge reading, which entered the law on 3 December, and either a state of the candidate that lacks the property or a narrowed claim, since a platform review can read the persistence as carried by the declared quiet branch. Outside the domain: the whole-stock exchange generator, the continuous contrast and exchange generator, an elapsed lifetime and the coherent pair. Prospective registration and confirmation, candidate adoption and the maintainer decision are filing requirements.",
+      "scientific_verdict": "demonstrated_on_registered_primary_service",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_04.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/README.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/result.json",
+        "openwave/4/charged_single/REVIEW.md",
+        "openwave/4/PR.md",
+        "openwave/4/charged_single/AUDIT.md"
+      ],
+      "filing_verdict": "HOLD",
+      "expected_scientific_mark": "declared or partial until the two filing points are answered",
+      "submission_package": "openwave/4/PR.md"
+    },
+    {
+      "row": 5,
+      "criterion": "Magnetic moment μ (g ≈ 2, magnetostatics)",
+      "simplest_test": "intrinsic magnetostatics: a stationary state sources a static dipole B from internal circulation, g ≈ 2; dipole Larmor response",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Calibrated electric/weak-direction comparisons distinguish code generators; the source-free stationary magnetic comparison vanishes.",
+      "remaining_obligation": "On the same nominated particle, establish a stationary magnetic dipole from internal circulation, g near 2, and its Larmor response.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_05.md"
+      ]
+    },
+    {
+      "row": 6,
+      "criterion": "Angular momentum J (spin ℏ/2)",
+      "simplest_test": "field-carried J = ℏ/2 on the electron state",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "A weak doublet and its internal correlation readers are present on the finite stock code.",
+      "remaining_obligation": "Measure the generator of physical rotations and field-carried angular momentum of the nominated electron-class source; the internal doublet alone does not establish hbar/2.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_06.md"
+      ]
+    },
+    {
+      "row": 7,
+      "criterion": "Spin-½ statistics (720° double cover)",
+      "simplest_test": "a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "The complete electric field comparison gives plus one for the tested identical-charge exchange; an inserted minus-phase control is detected.",
+      "remaining_obligation": "Obtain a native interferometric minus sign for the full rotation or identical-core exchange. The existing control calibrates sensitivity without producing the target.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_07.md"
+      ]
+    },
+    {
+      "row": 8,
+      "criterion": "Antimatter + annihilation",
+      "simplest_test": "pair annihilation to radiation; follow-on: positronium 2γ/3γ",
+      "regime": "both",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "A conjugate weak pair can clear with probability one half and emit an outgoing field disturbance detected remotely.",
+      "remaining_obligation": "Close the incoming-matter to outgoing-radiation energy account on that source and distinguish annihilation from controller-powered release; retain the criterion's positronium follow-on scope.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_08.md"
+      ]
+    },
+    {
+      "row": 9,
+      "criterion": "Neutrinos (neutral states)",
+      "simplest_test": "light charge-0 states released in decays",
+      "regime": "both",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Native strict births produce an occupied neutral partner; booked transport and receiver records distinguish it from vacancy.",
+      "remaining_obligation": "Establish a light neutral decay product with an identified energy or mass and decay parent. Neutral occupancy alone leaves the lightness and species comparison open.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_09.md"
+      ]
+    },
+    {
+      "row": 10,
+      "criterion": "Neutrino oscillations (PMNS)",
+      "simplest_test": "3 flavors + oscillation; the PMNS angles",
+      "regime": "both",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "The native release has a neutral stock channel, and prepared bands can acquire relative phases.",
+      "remaining_obligation": "Obtain three flavor preparations, cross-flavor oscillation probabilities and the PMNS angles on one neutral-particle construction.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_10.md"
+      ]
+    },
+    {
+      "row": 11,
+      "criterion": "Lepton mass spectrum (μ, τ)",
+      "simplest_test": "exactly 3 charged-lepton minima; ratios 1 : 207 : 3477",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "One native charged weak branch and separately commissioned spectral bands are available.",
+      "remaining_obligation": "Obtain exactly three dynamically selected charged-lepton minima and the muon/electron and tau/electron mass ratios on that same source.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_11.md"
+      ]
+    },
+    {
+      "row": 12,
+      "criterion": "Quarks",
+      "simplest_test": "fractional charge as partial winding on a quark string",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": true,
+      "supported_result": "On a prepared balanced colour stock with commissioned coherent control, native closed-loop electric translations and the unified pointer give a complex character at one third of the weak reference on all three colours, with 342 retained branches. Every port generator is trace-free on the three-plus-two stock, so the weak calibration (0, −e) gives colour charge e/3. The two-bank programme realizes that balance on all 252 equal-exposure sign menus.",
+      "remaining_obligation": "Derive the trace-free equal-rank response from a requirement written independently of the charge pattern, excluding a representable alternative such as P − 2Q. Distinguish a localized string from ordinary electric dressing, for example by counting the seams that carry fractional flux on a transverse cut at three separations. Supply the absolute opening record on the release.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_12.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/README.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/source-ancestry.json",
+        "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/receipt.json",
+        "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/independent_review/REVIEW.md",
+        "openwave/12/PR.md",
+        "openwave/12/AUDIT.md"
+      ],
+      "filing_verdict": "HOLD",
+      "expected_scientific_mark": "partial",
+      "submission_package": "openwave/12/PR.md"
+    },
+    {
+      "row": 13,
+      "criterion": "Baryons: bound state (p, n)",
+      "simplest_test": "a stable three-quark composite",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": true,
+      "supported_result": "A complete 64-outcome native symmetry instrument and a uniform census of all 291,060 spatial and pairing classes give charged and neutral singlet sources with positive whole-source probability after an energy filter. On the continuous contrast and exchange generator, commissioned beside the registered services, exact moment and operator bounds give spectral weight below every breakup floor and a positive one-owner connected-occupation bound at every exposure, with all refusals retained.",
+      "remaining_obligation": "Binding under the registered process of the law: the primary service is the identity on every vacancy and single stock. A coupling fixed independently of binding: every even coupling gives the registered whole-stock exchange and the certificate needs a ratio above 9/2. Colour-specific binding: the contrast term is colour-blind and the lowest level of every block is colour-symmetric. Three constituents identified from records: the one-fifth reading holds on the whole singlet space. The light flavours.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_13.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_13/BINDING_PREPARATION.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_13/BINDING_BRIDGE.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-occupations.json",
+        "openwave/13/PR.md",
+        "model/candidate_laws/reciprocal_seam/openwave/row_13/independent_review/REVIEW.md",
+        "openwave/13/AUDIT.md"
+      ],
+      "filing_verdict": "HOLD",
+      "expected_scientific_mark": "partial",
+      "submission_package": "openwave/13/PR.md"
+    },
+    {
+      "row": 14,
+      "criterion": "Baryons: mass ordering + charge profile",
+      "simplest_test": "m_n > m_p; positive core, negative shell",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Nested electric comparisons resolve a positive core and negative exterior in the tagged neutral candidate, including after booked transfers.",
+      "remaining_obligation": "Establish neutron-heavier-than-proton ordering for the same identified pair of baryon candidates while retaining the measured charge profile.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_14.md"
+      ]
+    },
+    {
+      "row": 15,
+      "criterion": "Baryons: exact masses",
+      "simplest_test": "938.3 / 939.6 MeV from the field",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Dimensionless material energies and thresholds are computed for the charged and neutral tagged composites.",
+      "remaining_obligation": "Calibrate a single energy scale and derive both proton and neutron masses with the same particle identification and physical energy reader.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_15.md"
+      ]
+    },
+    {
+      "row": 16,
+      "criterion": "Deuteron (binding + quadrupole)",
+      "simplest_test": "m_d < m_p + m_n; the electric quadrupole moment",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Commissioned weak material contacts have resolved energy differences between prepared sources.",
+      "remaining_obligation": "Establish an identified proton-neutron bound deuteron with its binding energy and nonzero quadrupole moment.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_16.md"
+      ]
+    },
+    {
+      "row": 17,
+      "criterion": "Nuclear structure (levels, halos)",
+      "simplest_test": "binding curve, levels, halo-nuclei lifetimes",
+      "regime": "both",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Finite connected clusters and binding comparisons exist on declared sources.",
+      "remaining_obligation": "Identify nuclear species and obtain the requested binding curve, level structure and halo or lifetime signatures with common units.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_17.md"
+      ]
+    },
+    {
+      "row": 18,
+      "criterion": "Mesons (π, K)",
+      "simplest_test": "π/K states; strange decays (Λ⁰ → p + π⁻)",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Colour and weak stock combinations can be prepared and compared.",
+      "remaining_obligation": "Identify pion/kaon sources, their relative masses and a strangeness-changing decay on the same process.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_18.md"
+      ]
+    },
+    {
+      "row": 19,
+      "criterion": "Dark matter candidate",
+      "simplest_test": "a stable neutral massive state",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "separate assessment",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Assessed separately.",
+      "remaining_obligation": "No selection, experiment, edit or judgment in this assessment.",
+      "scientific_verdict": "separate_assignment",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_19.md"
+      ]
+    },
+    {
+      "row": 20,
+      "criterion": "Electric force (Coulomb 1/r, electrostatics)",
+      "simplest_test": "far-field 1/r potential at charge e; the strength (α) credited only when it follows from the model's own mechanism, never fitted",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Closed cuts read the charge they enclose, and a calibrated two-terminal meter reads the charge-sourced voltage on outward and return legs. On the 894-station component the inverse-hop profile misses the held shell means.",
+      "remaining_obligation": "The quasistatic potential on a two-dimensional screen chart is logarithmic. Establish the measured three-dimensional 1/r potential and the electric strength including the alpha calibration on the same observers.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_20.md"
+      ]
+    },
+    {
+      "row": 21,
+      "criterion": "Lorentz covariance (+ Coulomb = EM)",
+      "simplest_test": "Lorentz-invariant action, no preferred frame; boosted states contract, c-limited",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Finite coordinate, boost and wave comparisons provide conditional covariance results on stated constructions.",
+      "remaining_obligation": "Demonstrate a common operational Lorentz frame family for matter and fields, contraction and the limiting signal speed without a preferred observable frame.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_21.md"
+      ]
+    },
+    {
+      "row": 22,
+      "criterion": "Strong force: confinement",
+      "simplest_test": "linear inter-charge potential, ~1 GeV/fm (Cornell)",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Separating booked colour stocks changes recorded work and paths; a separately declared contact material generator also has binding penalties.",
+      "remaining_obligation": "Obtain a common length/work calibration and a linear quark-separation potential with the stated string tension. Colour-blind path-dependent work alone does not provide that observable.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_22.md"
+      ]
+    },
+    {
+      "row": 23,
+      "criterion": "Running coupling",
+      "simplest_test": "coupling varies with scale (onset at the core radius)",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Several colour-current collars and scale-dependent finite comparisons are resolved.",
+      "remaining_obligation": "Define one common physical coupling reader across scales and obtain the running and its core-scale onset. Changes of multiplicity or detector normalization are insufficient.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_23.md"
+      ]
+    },
+    {
+      "row": 24,
+      "criterion": "Weak force: muon decay",
+      "simplest_test": "μ relaxes to e + neutral ejecta",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "A strict native birth returns a charged and a neutral weak single.",
+      "remaining_obligation": "Identify a heavier muon-class parent and its decay to the electron plus the required neutral products, with a common source and energy account.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_24.md"
+      ]
+    },
+    {
+      "row": 25,
+      "criterion": "Weak force: beta decay (n → p)",
+      "simplest_test": "n → p + e + ν̄, parity-violating (needs a neutron)",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Internal chiral labels and matched decay-source comparisons are available; mirrored tested sources have equal outcomes.",
+      "remaining_obligation": "Obtain a neutron-to-proton beta channel and the parity-asymmetric observer correlation on that same process.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_25.md"
+      ]
+    },
+    {
+      "row": 26,
+      "criterion": "Gravity: Newton limit (GEM)",
+      "simplest_test": "attractive 1/r² between masses, via the GEM route; the strength (G) credited only when it follows from the model's own mechanism, never fitted",
+      "regime": "both",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "separate assessment",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Assessed separately.",
+      "remaining_obligation": "No selection, experiment, edit or judgment in this assessment.",
+      "scientific_verdict": "separate_assignment",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_26.md"
+      ]
+    },
+    {
+      "row": 27,
+      "criterion": "Gravity: local metric phenomena",
+      "simplest_test": "light bending, gravitational time dilation / Shapiro delay",
+      "regime": "both",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "separate assessment",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Assessed separately.",
+      "remaining_obligation": "No selection, experiment, edit or judgment in this assessment.",
+      "scientific_verdict": "separate_assignment",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_27.md"
+      ]
+    },
+    {
+      "row": 28,
+      "criterion": "Cosmology: Λ / cosmic acceleration",
+      "simplest_test": "Λ from the model's own mechanism, never fitted; every remaining gap and a falsification named",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Finite capacity/vacuum identities and cosmological comparisons exist with Level 202 supplied, as stipulated by the project.",
+      "remaining_obligation": "Discharge the physical horizon, stress and observer-time dictionary needed for the Lambda prediction; retain the measured gaps and a falsifier. The full-sphere field ground does not establish a shared gravitational vacuum reference.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_28.md"
+      ]
+    },
+    {
+      "row": 29,
+      "criterion": "EM waves (Maxwell)",
+      "simplest_test": "Maxwell recovered; transverse waves at c",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Area-weighted full-sphere field evolution has exact Gauss conservation, reversibility and a positive conserved form, and after n steps no reading changes outside ring n − 1 of its source.",
+      "remaining_obligation": "Show the two transverse polarizations and common speed on the reconstructed spatial domain demanded by Maxwell propagation. A single screen polarization and no calibrated third direction do not complete that comparison.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_29.md"
+      ]
+    },
+    {
+      "row": 30,
+      "criterion": "Quantum wave equation (Klein-Gordon)",
+      "simplest_test": "emergent ω² = k² + m² for matter waves",
+      "regime": "dynamic",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Partial",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "A declared periodic port construction has a Klein-Gordon dispersion; a paired source on the complete sphere accumulates a source-dependent phase per recorded tick.",
+      "remaining_obligation": "Establish the same massive particle's dispersion across measured momenta and its observer clock under the candidate's free continuation. One rest-phase rate is not the dispersion relation.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_30.md"
+      ]
+    },
+    {
+      "row": 31,
+      "criterion": "Orbital quantization (atomic structure)",
+      "simplest_test": "hydrogen-like discrete levels from standing waves",
+      "regime": "static",
+      "official_m10_mark": "🚧",
+      "reciprocal_seam_assessment": "Open",
+      "assignment": "this audit",
+      "selected_for_parallel_attempt": false,
+      "supported_result": "Conditional finite orbital and scalar-operator calculations are available; the quasistatic potential on a two-dimensional screen chart is logarithmic.",
+      "remaining_obligation": "Obtain mobile bound charge on the same calibrated interaction and the hydrogen-like level ratios. The logarithmic screen potential does not yield that hydrogen spectrum.",
+      "scientific_verdict": "not_fully_closed",
+      "evidence": [
+        "model/candidate_laws/reciprocal_seam/openwave/solutions/row_31.md"
+      ]
+    }
+  ],
+  "review_date": "2026-12-08",
+  "review_timezone": "Asia/Bangkok",
+  "reviewed_local_counts": {
+    "demonstrated": 1,
+    "partial": 10,
+    "open": 20,
+    "note": "Includes the unchanged register grades of rows 19, 26 and 27, which this assessment does not judge."
+  },
+  "scientific_closure_rows": [],
+  "official_closed_rows": [],
+  "filing_state": "HOLD: the prospective upstream task and confirmation, candidate adoption, the exact outgoing version and the owner release are open, and the independent audit names the open points of rows 04, 12 and 13.",
+  "acceptance_risks": {
+    "all_rows": "The upstream maintainers decide the official mark. Exact proofs and local review are no upstream award.",
+    "row_04": "The registered primary service is the identity on every load-one stock, so a platform review can read the persistence as declared. The addressed charge reading entered the law on 3 December in a commit that also carries row 4 material.",
+    "row_12": "The three-plus-two architecture, the trace-free response, the bank preparations, the coherent controller and the reference are declared or supplied. The one third follows from those declarations after the weak calibration.",
+    "row_13": "The contrast ratio comes from the pair-persistence programme, which already showed general cluster binding, and the continuous generator is commissioned beside the registered services."
+  },
+  "locally_demonstrated_rows": [
+    4
+  ],
+  "independent_audit": {
+    "date": "2026-12-08",
+    "records": [
+      "openwave/4/charged_single/AUDIT.md",
+      "openwave/12/AUDIT.md",
+      "openwave/13/AUDIT.md"
+    ],
+    "result": "Row 04 stays Demonstrated on the registered primary service with filing on hold. Rows 12 and 13 stay Partial."
+  }
+}

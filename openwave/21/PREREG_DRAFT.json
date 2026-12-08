@@ -1,0 +1,29 @@
+{
+  "schema": "oph.openwave.confirmatory-task-draft.v1",
+  "row": 21,
+  "registered": false,
+  "upstream_task_id": null,
+  "pushed_before_confirmatory_acquisition": false,
+  "task": "openwave/21/TASK_DRAFT.md",
+  "candidate": "Reciprocal Seam with its registered face step and the declared constructions of openwave/21/DESIGN.md",
+  "source_revision": "8c75dd3273f23d10492b805878f27eda9b87b2d2",
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "publication_manifest": "openwave/21/MANIFEST.sha256",
+  "prior_knowledge": "Every gate value was known before this draft. A run of this task reproduces known results and is no prospective test.",
+  "randomization": "C1, C2, C3, C7 and C8 are exact or deterministic. C4 compares harmonics with 2,000 random-bearing draws. C5 and C6 counts are seeded draws from computed probabilities.",
+  "gates": {
+    "C1_period": 512,
+    "C1_windings_right_left_rest": [9, 1, 3],
+    "C1_lorentz_error_at_most": 0.0312,
+    "C1_phase_chart_error_at_most": 0.03738,
+    "C1_common_time_miss_above": 0.03738,
+    "C1_error_falls_with_period": [64, 128, 256, 512],
+    "C2_ordered_pairs": 81,
+    "C2_spacelike_pairs": 90,
+    "C4_F_sixth_harmonic_below_random_95th_percentile": true,
+    "C4_J_at_twice_first_receipt_pairs": 300,
+    "C6_computed_probability_at_most_ceiling": true
+  },
+  "filing_disposition": "HOLD: local grade Partial; expected mark partial at the stated scope; no registration, no upstream task, no owner release."
+}

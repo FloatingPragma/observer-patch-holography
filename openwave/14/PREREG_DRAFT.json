@@ -1,0 +1,41 @@
+{
+  "schema": "oph.openwave.confirmatory-task-draft.v1",
+  "row": 14,
+  "criterion": "Baryons: mass ordering + charge profile",
+  "clause_covered": "positive core, negative shell",
+  "clauses_not_covered": ["m_n > m_p", "Distinguish neutron and proton"],
+  "registered": false,
+  "upstream_task_id": null,
+  "pushed_before_confirmatory_acquisition": false,
+  "task": "openwave/14/TASK_DRAFT.md",
+  "candidate": "Reciprocal Seam with its declared electric comparison",
+  "research_source_revision": "8c75dd3273f23d10492b805878f27eda9b87b2d2",
+  "release": "20261203-electric-seams-v1",
+  "publication_manifest": "openwave/14/MANIFEST.sha256",
+  "prior_knowledge": "Every gate value was known before this draft: published on 6 December 2026 in commit 4d3108988. A run under this draft is a reproduction, not a prospective test.",
+  "randomization": "None: exact rational readings of sharp records.",
+  "supplied": [
+    "neutral three-tag colour singlet of the row 13 records (colour pairs on ports (0,1), (5,9), (7,10); lower weak stocks on ports 11 and 4)",
+    "declared charge dictionary (colour +e/3, lower weak -e)",
+    "port range unit on the twelve-port cell",
+    "load and contact-energy centre rules, tied centres weighted equally",
+    "aperture family x^r",
+    "58-booking transfer schedule of the row 13 records"
+  ],
+  "gates": {
+    "chamber_seams": 92,
+    "occupied_ports": [0, 1, 4, 5, 7, 9, 10, 11],
+    "tag_charge_thirds": [2, -1, -1],
+    "load_centres": [0, 5],
+    "contact_centre": [6],
+    "load_mean_shells_thirds": ["1", "-1", "0", "0"],
+    "contact_mean_shells_thirds": ["0", "2", "-3", "1"],
+    "inner_charge_thirds": {"load": "1 - x", "contact": "x(1 - x)(2 - x)", "domain": "0 < x < 1", "sign": "positive"},
+    "second_moment_e_range_squared": "-1/3",
+    "bookings": [11, 36, 11],
+    "nonzero_net_seam_currents": 23,
+    "control_28_placements": {"negative": 14, "positive": 14},
+    "negative_controls_rejected": ["lower weak stocks moved to ports 0 and 1", "last booking dropped"]
+  },
+  "filing_disposition": "HOLD: the identification of the candidates and the rest-energy ordering are open, two deciding choices (layout and tie rule) have no record that fixes them before the result, and no task is registered upstream; no backdating."
+}

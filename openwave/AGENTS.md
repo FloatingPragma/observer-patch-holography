@@ -8,13 +8,15 @@ Apply [premise closure on observer records](../AGENTS.md#closing-a-physical-prem
 
 Translate legacy state language into a protocol for observers. Keep the benchmark's physical prediction and spell out the comparison wherever the translation changes what the experiment would measure.
 
-After independent scientific audit of a complete result, create `<n>/PR.md` and include the necessary data
-under that row's decimal number. Record the exact law, evidence pins, replay and candidate-specific controls.
+After independent scientific audit of a result graded Partial or Demonstrated on the tested law, create
+`<n>/PR.md` and include the necessary data under that row's decimal number. State the audit's verdict and the
+expected mark at the head of `PR.md`. Record the exact law, evidence pins, replay and candidate-specific controls.
 Link the beginner-friendly Atlas page. A theorem-led result includes a traceable informal derivation and
 formal proof chain with Lean source links. Audit the outgoing version. The human owner files one PR per row.
 Index a completed package in the [submission index](README.md) and record the filing date, PR and outcome
 when known. Existing dated packages are historical records.
 
-Keep research drafts and scientific HOLD findings with the tested law under `model/candidate_laws/<law>/openwave/`.
+Keep research drafts, experiments and their findings with the tested law under `model/candidate_laws/<law>/openwave/`.
+A package on HOLD states that verdict and requests no full credit.
 Record package preparation, exact-version readiness and human filing separately.
 [Submission guidelines](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#11-the-packet)

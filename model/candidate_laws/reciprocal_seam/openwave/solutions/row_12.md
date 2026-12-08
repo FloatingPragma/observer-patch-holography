@@ -47,8 +47,8 @@ preparer's journal order, and no duration enters.
    Y_d = 1/3 at N_c = 3, so constituent charges +2/3 and −1/3. Textbook argument; no Lean module for this theorem.
 3. **declared** Q = T₃ + Y on the law: the electric calibration (0, 1, 1, 1, 0, −3, −3) in e/3
    ([specification](../../SPEC.md#electric-seams)) is the generator diag(1/3, 1/3, 1/3, 0, −1) fixed by the cell
-   before any count. The analyzer is **measured**: weak-component contrast 0.18861 (0.18196-0.19526) against 0.18928
-   predicted, hypercharge projection −0.00078
+   before any count; link 12 gives its trace-free form. The analyzer is **measured**: weak-component contrast 0.18861
+   (0.18196-0.19526) against 0.18928 predicted, hypercharge projection −0.00078
    ([gauge paper L1213-1223](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1213)).
 4. **measured** Resolving readers read thirds. Prepared Level 13 fillings read +0.66200 ± 0.02075, −0.34221 ± 0.03112,
    +0.33287 ± 0.01037, −0.66986 ± 0.02075 (simultaneous 99%), Casimir 4/3, centre responses at the two nontrivial cube
@@ -106,10 +106,40 @@ preparer's journal order, and no duration enters.
     balance, closed faces, exactly two fractional owners; 72 of 72 certificates, [row 12](../row_12/README.md)), but
     the flux spreads: 49.36% to 85.28% of the squared field lies off the opening seam after source-free steps that sum
     to one unit of the step parameter, which is no duration. A tube and ordinary dressing give the same enclosing turns.
+12. **proved, declared** Trace balance and the third. Proved: on a colour-invariant three-plus-two code with zero
+    trace, the weak readings 0 and −e leave 3q − e = 0 for the colour charge q, and the frame moments, 4α on colour
+    and −6α ∓ 2β on the two weak levels, give 4α = e/3 from the two weak readings alone
+    ([`colour_charge_from_trace`, `colour_charge_from_weak_references`](../row_12/unified_character_check/ChargeCalibration.lean#L11),
+    linear arithmetic). Exact on the law's icosahedral frames v_p and their conjugates w_p (√5 → −√5):
+    Σ_p H_p = diag(4, 4, 4, −6, −6) and Σ_p w_{p,z} H_p = diag(0, 0, 0, −2, 2); the colour-invariant electric
+    direction lies in their span, and the weak calibration (0, −e) gives diag(1/3, 1/3, 1/3, 0, −1), the generator of
+    link 3 ([exact reconstruction](../row_12/unified_character_check/source-ancestry.json), recomputed by the
+    [independent audit of 8 December 2026](../../../../../openwave/12/AUDIT.md)).
+    **Declared**: the trace-free equal-rank response H_p = P_p − Q_p on the three-plus-two code
+    ([specification](../../SPEC.md#material-repair-and-booked-measurements), step 4), fixed by the cell before any
+    count. The third turns on it: a response P − 2Q gives 1/6, an n-plus-two code gives 1/n, and H_p + λI gives
+    (−3λ − 1)/(3(2λ − 1)). The two-bank programme of 1 December 2026 realizes the trace balance on all 252
+    equal-exposure sign menus. Its record states its purpose, "a heralded realization of the Standard Model global
+    form", and [`colour_charge_from_bank_clock`](../row_12/unified_character_check/ChargeCalibration.lean#L43) takes
+    the link from the bank programme to the electric charge as its hypothesis `native_trace`. Not yet shown: a theorem
+    on the registered law that forces this response.
+13. **measured, on commissioned coherent copies** The loop character. On a prepared balanced one-cell colour stock a
+    commissioned coherent controller compares the closed circuit 0 → 1 → 7 → 0 with parking, a field reference is
+    retained, and the unified weak-pair pointer reads two quadratures of the return. The inferred frequencies are +1
+    for each colour level, 0 for the upper weak level and −3 for the lower weak level. At the calibrated whole-charge
+    cycle the normalized colour return is e^{2πi/3}, that is (−1/2, √3/2), with visibility 7/8 on an eight-term
+    reference and 15/16 on sixteen terms ([receipt](../row_12/unified_character_check/receipt.json);
+    [method](../row_12/unified_character_check/README.md)). The reading returns the charge table of link 3 through the
+    registered flux-shift rule: the receipt records `"sourceChargeTableInputToRuntime": true` and
+    `"physicalObservation": false`. Given the registered columns the frequency cannot come out differently; the
+    visibility depends on the reference. The preparation is declared balanced, so the reading does not serve link 9,
+    and a tube and ordinary dressing give the same records on it (link 11).
 
 With links 9 and 10 discharged, observers would record exactly the observation pair: thirds on readers that resolve
 single constituents (link 4) and whole units on every long-range closed cut (links 6 to 9), with separations held short
-by link 10. The string clause of the requirement is link 11 and stands apart from that pair.
+by link 10. The string clause of the requirement is link 11 and stands apart from that pair. Links 12 and 13 state
+where the third of link 3 comes from and that a closed-loop reader on commissioned copies returns it. They discharge
+none of links 9, 10 and 11.
 
 ## The premises
 
@@ -117,6 +147,10 @@ by link 10. The string clause of the requirement is link 11 and stands apart fro
   exterior algebra of 3 + 2 modes, filtered by anomalies. Feeds links 1-2.
 - Q = T₃ + Y: declared on the law by the electric calibration; register `charge-quantization` Conditional
   [PR-35, PR-46, PR-47, PR-59].
+- The trace-free equal-rank response H_p = P_p − Q_p on the three-plus-two code (no register id): declared, link 12.
+  A theorem on the registered law that forces it is not yet shown.
+- The apparatus of link 13: the prepared source, the compensators at ports 2, 3 and 4, the spanning-tree balanced
+  field, the coherent controller, the field reference and the pointer are supplied.
 - PR-94 (Open): protected defects carry the five-level code with conserved ℤ₆ classes that observers read. The exact
   test finds that no operation outside the booked exchange writes a colour level and that no strict birth carries a
   nonzero class (0 native fractional endpoints on Levels 2 and 3).
@@ -165,19 +199,26 @@ prepared separately from the held-reference cohort, predicts 0 and +1/3. The spe
 for a held reference, so the calibration of that reader has to be declared before the read.
 
 **E12b, links 10 and 11:** the reader-level colour-link experiment of [row 22](row_22.md) (E22), with a transverse cut
-halfway between the endpoints read at three separations (number of seams carrying the fractional flux).
+halfway between the endpoints read at three separations (number of seams carrying the fractional flux). A tube and a
+spreading field give different counts, so E12b is the experiment for the string clause.
+
+**The missing structural step, link 12.** A theorem on the registered law, from a requirement written independently of
+the Standard Model charge pattern, that excludes a representable alternative such as P − 2Q or P − Q + λI. With it the
+third of link 3 is an outcome of the law.
 
 ## The challenge
 
 **Literal clause.** Fractional charge is to come from a partial winding of a quark string. A reading of the row takes
 that winding as a classical texture that turns by a fraction of π along a tube. OPH keeps one exact reading of "partial
 winding": the perimeter turn exp(2πiQ/e) around a closed cut equals the colour-centre phase of what it encloses
-([`charge_class`](../row_12/ColourTurn.lean#L11)), so a cut turns by a third exactly when it encloses odd triality. Not
-yet shown: a localized string that carries the turn. The flux spreads, and a tube and ordinary dressing give the same
-enclosing turns (link 11).
+([`charge_class`](../row_12/ColourTurn.lean#L11)), so a cut turns by a third exactly when it encloses odd triality. On
+commissioned coherent copies the source's own closed loop returns the character e^{2πi/3} at the whole-charge cycle,
+read on supplied apparatus (link 13). Not yet shown: a localized string that carries the turn. The flux spreads, and a
+tube and ordinary dressing give the same enclosing turns (link 11).
 
 **Alternate explanation.** The third is the hypercharge content that anomaly cancellation fixes, and the ℤ₆ quotient
-ties every third to colour, so colour-neutral states carry whole charges. In the Standard Model too, fractional charge
+ties every third to colour, so colour-neutral states carry whole charges. On the law the third is one unit of weak
+charge shared by three colours under a trace-free response (link 12). In the Standard Model too, fractional charge
 is no winding. The QCD "string" is the flux tube of the confining phase; it accounts for the cost of separation
 (row 22), not for the third. The observation pair then says that cuts with a fractional turn occur only at short range.
 This explanation does not count towards the literal clause.
@@ -193,12 +234,15 @@ report.
 of "partial winding": a closed cut turns by a third exactly when it encloses odd triality. Not yet shown: a localized
 string rather than spreading flux.
 
-**Alternate explanation.** The thirds are hypercharge content tied to colour. Proved: the matter image, the
-hypercharges, integer charge for every colour singlet given the declared Q = T₃ + Y, and whole-unit transport between
-regions under the law's primary services (0 of 3,229 cuts change class on complete spheres). Measured: thirds on
-prepared fillings with Casimir 4/3, and a one-third perimeter turn at 21 homes selected by the native booking ballot
-([row 12 record](../row_12/README.md)).
+**Alternate explanation.** The thirds are hypercharge content tied to colour. On the law the third is one unit of weak
+charge shared by three colours under a trace-free response: the arithmetic is proved and the response is declared
+(link 12). Proved: the matter image, the hypercharges, integer charge for every colour singlet given the declared
+Q = T₃ + Y, and whole-unit transport between regions under the law's primary services (0 of 3,229 cuts change class on
+complete spheres). Measured: thirds on prepared fillings with Casimir 4/3, a one-third perimeter turn at 21 homes
+selected by the native booking ballot ([row 12 record](../row_12/README.md)), and on commissioned coherent copies a
+closed-loop electric character at one third of the lower weak frequency (link 13).
 Not yet shown: the absolute balanced record of the release, that is the balance of the registered preparation and the
 class of a held reference, and the cost of separating colour to long range. The registered calibration of the terminal
 comparison excludes a shared balanced opening with uncharged references and fixes neither of the two
-([record](../experiments/held_reference_class/README.md)). This explanation does not count towards the literal clause.
+([record](../experiments/held_reference_class/README.md)). A theorem on the registered law that forces the trace-free
+response is not yet shown either. This explanation does not count towards the literal clause.

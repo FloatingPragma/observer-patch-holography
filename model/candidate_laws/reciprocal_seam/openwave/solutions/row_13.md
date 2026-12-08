@@ -8,7 +8,9 @@ Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electri
 exact tests of the [colour-endpoint premise](../premises/fractional_endpoints/README.md) and of the
 [spin and exchange premise](../premises/spin_and_exchange/README.md) and the test of the
 [class of a held reference](../experiments/held_reference_class/README.md), which moved one stock at a time and read no
-assembly of three, leave the row not yet shown.
+assembly of three, leave the row not yet shown. On the continuous contrast and exchange generator, commissioned beside
+the registered services, links 10 to 12 give a binding bound that does not read colour
+([independent audit of 8 December 2026](../../../../../openwave/13/AUDIT.md)).
 
 ## The observation
 
@@ -40,7 +42,7 @@ their own journals, under the law's own process, find the same composite.
    [gauge paper L1170-1173](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1170);
    162 held spectral comparisons agree). Colour binding of three units needs an interaction beyond seam exchange. No Lean
    module.
-4. **measured** On the commissioned meter H = Σ[8(n_i − n_j)² + ½(I − S_ij)], a supplied comparison generator
+4. **proved, exact** On the commissioned meter H = Σ[8(n_i − n_j)² + ½(I − S_ij)], a supplied comparison generator
    ([tagged composites, L15-17](../row_13/TAGGED_COMPOSITES.md)), the charged and neutral three-tag singlets have means
    101 and 93.5 exchange units, below their breakup floors 120 and 128; weight below the floor at least 1444/1461 and
    529/531; one owner holds all stocks on a connected set with probability at least 19/32 and 23/32 at every exposure
@@ -50,18 +52,56 @@ their own journals, under the law's own process, find the same composite.
 5. **open (first open link)** The three constituents identified from records of the composite. For every state in the
    six-colour singlet space a uniformly chosen pairing passes the three odd-pair tests with probability exactly 1/5,
    and the best observer identifies a hidden pairing with probability at most 1/3 ([pairing](../row_13/PAIRING.md)).
-   The grouping into three is the preparation's. The weak tag of each down-type constituent is also assigned.
+   A two-triple singlet ε_abc ε_def passes with the same 1/5 (per-matching values 0 and 1/3), so the reading
+   identifies the conserved singlet sector. The grouping into three is the preparation's. The weak tag of each
+   down-type constituent is also assigned.
 6. **open** Spin ½ and antisymmetric exchange of the constituents (PR-47, PR-95). The
    [exact test of this premise](../premises/spin_and_exchange/README.md) finds no fermionic sign on the booked exchange
-   of any label pair; its bearing on the row's bound composite is not yet shown.
-7. **open** Colour-specific binding: whether the colour singlet is the lowest sector at equal inventory under the
-   law's generator is not yet shown (E13 below).
+   of any label pair; its bearing on the row's bound composite is not yet shown. The upstream M5 cell of this row is
+   held at ⚠️ with three-quark statistics open.
+7. **open** Colour-specific binding. On the commissioned generator the colour singlet is not the lowest sector at
+   equal inventory (link 12), and coloured controls are accepted in the same classes as the singlet (link 11). A
+   colour-specific binding needs an ingredient this generator lacks, for example the exchange sign of identical stocks
+   that [row 07](row_07.md) asks for. No registered part of the law supplies it (E13 below).
 8. **open** Persistence under the law's own process. Ordinary service keeps the stocks quiet, and isolated stock
    controls persist too ([transfer, L21](../row_13/TRANSFER.md)), so native persistence does not test binding.
-   Complete booked transfer passes a disconnected occupancy (least peak means 182 and 191).
+   Complete booked transfer passes a disconnected occupancy (least peak means 182 and 191). The registered primary
+   service is the identity on every vacancy and single stock (36 of 36 columns) and keeps bound and fragmented layouts
+   alike. The bound of link 10 holds under the continuous exposure, which the specification does not register as a
+   many-body process.
 9. **open** Flavour: every reader ties u with c and t, and d with s and b
    ([quark readings, L3 and L30](../../particles/standard_model/QUARKS.md)); naming the composite a proton needs light
    flavour (PR-36 Partial).
+10. **proved** on the commissioned generator. The bound at every exposure. On the continuous contrast and exchange
+    generator H = Σ[8(n_a − n_b)² + (I − S^E)/2], commissioned beside the registered services, H ≥ 8V ≥ F·P + D(I − P).
+    V counts the occupied-vacant seams, P is the event that one owner holds all stocks on a connected set, and
+    (F, D) = (88, 120) for seven and (80, 128) for eight stocks. The floors come from the boundary minima
+    (0, 5, 8, 9, 10, 11, 10, 11, 10) of the twelve-port cell, which are subadditive, and from all 14 and 21 proper
+    partitions (15 and 16 contrast units). A source with mean μ below D keeps Pr(P) ≥ (D − μ)/(D − F) at every exposure
+    ([operator bound](../row_13/BINDING_BRIDGE.md), [receipt](../row_13/binding-bridge.json)).
+    [`BindingBridge.lean`](../row_13/BindingBridge.lean#L34), `charged_connected_bound` and `neutral_connected_bound`,
+    proves the scalar real-arithmetic implications; the operator inequality, the floors and the source moments enter
+    as hypotheses and none is formalized. The independent audit recomputes the floors and the source bounds and finds
+    the operator inequality valid.
+11. **proved, exact** on the commissioned generator. The uniform source followed by an energy filter. The source
+    samples every placement of six colour stocks and one or two lower weak stocks on the twelve ports (5,544 and
+    13,860), every one of the fifteen matchings and every colour input. A native symmetry herald (success 1/1296, every
+    refusal kept) prepares the six-colour singlet. The computed mean lies below every primitive breakup floor in 5,985
+    of 83,160 charged and 32,760 of 207,900 neutral classes; the whole-source probabilities are 19/342144 and
+    13/106920. Link 10 gives the accepted classes a connected bound of 1417/8512 and 1109/5824 on average and 1/16 and
+    1/96 in the weakest class; the weight below breakup is at least 0.6994 and 0.6514 on average and 0.390 and 0.034 in
+    the weakest class ([preparation](../row_13/BINDING_PREPARATION.md), [census](../row_13/binding-occupations.json)).
+    The energy filter that defines binding selects the classes and keeps the compact layouts (occupied-boundary count
+    at most 13 and 14). An all-red control and a maximally mixed colour control are accepted in exactly the same 5,985
+    and 32,760 classes: what binds is the count of occupied-vacant seams, and the smallest object the result needs is
+    a compact cluster of seven or eight loads. Source, herald, filter and generator are supplied.
+12. **proved** The lowest level is colour-symmetric. In the stock-word basis H has non-positive off-diagonal entries,
+    so by the Perron-Frobenius theorem the lowest level of every connected block is unique and colour-symmetric. On
+    this generator the singlet is never the lowest colour sector. On a closed cell with six colour stocks, two of each
+    colour, at coupling 8 the lowest level is 84.924 with quadratic Casimir 18, the value of the all-red level, and the
+    lowest singlet level is 89.805, which is 4.88 exchange units higher
+    ([colour sector](../row_13/COLOUR_SECTOR.md), [receipt](../row_13/colour-sector.json),
+    [audit](../../../../../openwave/13/AUDIT.md)). Bears on link 7. No Lean module.
 
 With links 5 to 9 discharged, observers would record a composite whose resolving readers return three quark-like
 constituents, whose cut reads +1 or 0, and whose singlet sector lies below every breakup at equal inventory.
@@ -77,26 +117,38 @@ constituents, whose cut reads +1 or 0, and whose singlet sector lies below every
 - PR-54 (Partial): an interaction beyond seam exchange (link 3); colour links are one route ([row 22](row_22.md)).
 - `pc-proton`, `pc-neutron` (Partial [PR-57, PR-55, PR-47, PR-54, PR-59, PR-94, PR-95]); `ow-13-baryon-bound-state`
   (Partial).
-- The generator H: supplied beside the process; its weights 8 and ½ are fixed by the compact-stock weighing of row 02.
+- The generator H: commissioned beside the registered services. The [specification](../../SPEC.md) registers its
+  exposure π on one isolated contact (the registered whole-stock exchange) and the port-zero clock inside one cell, and
+  no many-body continuous exposure. The coupling 8 comes from the contrast-memory sweep of 21 November 2026 and the
+  pair-persistence programme, whose target is binding and persistence of loads. Every even coupling gives the same
+  registered whole-stock exchange, and the outcome turns on the value: the census of link 11 accepts no charged class
+  at coupling 4 or less, 1,548 at 9/2, 1,890 at 5 and 6, 5,985 at 8 and 8,190 at 16. Open: the registration of the
+  continuous exposure, and an origin of the coupling that is independent of binding and persistence.
 
 ## The experiment
 
-**E13, links 5 and 7 on one cell.** Preparation: one intact 12-port cell, home 48006002 of `level202-r7904` (30 internal
-seams, gateways closed), six colour stocks (two of each colour) with one or two lower weak stocks, all on the vacant
-reference. Arms: (A) the commissioned H; (B) H with fermionic swap signs, a separate declared construction with the same
-alphabet, routing and colour symmetry, whose pass credits the statistics premise and not the pinned law. Observers: the
-home owner reads occupation, total colour C₂, three pair parities on a matching chosen from the occupation record by a
-rule registered beforehand (minimum-hop perfect matching, fixed tie-break), and the seam meter, on fresh replicas.
-Comparisons: (i) the lowest singlet level against the lowest level of every coloured sector at equal inventory; (ii) in
-the singlet ground band, the probability of three odd pairs on the spatial matching against the exact 1/5 of a uniform
-matching. Controls that can fail: the uniform matching must give exactly 1/5; the all-red inventory must fail every pair
-test; the sharp prepared word passes with 1 on its own matching (planted, credits nothing). Falsifier for the arm
-credited to the law: the singlet is not the lowest sector, or (ii) is not resolvably above 1/5. Expected in arm A: in the
-label basis H has nonpositive off-diagonal entries, so its ground vector in a connected sector is positive and symmetric
-under colour relabelling, while the singlet is orthogonal to every such vector; the experiment writes this as a finite
-proof and computes both arms. Size: singlet-reduced sectors of 4,620, 27,720 and 69,300 states, exact rationals,
-minutes; beside [tagged_composites.py](../row_13/tagged_composites.py), no Collider run. Serves rows 13, 14 (ground
-lines), 16 (pair binding) and 18 (grouping). Link 9 waits on the flavour test of [row 18](row_18.md).
+**The construction, link 8 and the generator premise.** An owner decision that registers the continuous exposure in
+the specification, with a pin move, and a record that fixes the coupling independently of binding and persistence.
+With the exposure registered, the bound of link 10 is a statement about the law's own process.
+
+**E13, links 5 and 7 on one cell, on that same construction.** Preparation: one intact 12-port cell, home 48006002 of
+`level202-r7904` (30 internal seams, gateways closed), six colour stocks (two of each colour) with one or two lower weak
+stocks, all on the vacant reference. Arms: (A) the commissioned H; (B) H with fermionic swap signs, a separate declared
+construction with the same alphabet, routing and colour symmetry, whose pass credits the statistics premise and not the
+pinned law. Observers: the home owner reads occupation, total colour C₂, three pair parities on a matching chosen from
+the occupation record by a rule registered beforehand (minimum-hop perfect matching, fixed tie-break), and the seam
+meter, on fresh replicas. Comparisons: (i) the lowest singlet level against the lowest level of every coloured sector at
+equal inventory; (ii) in the singlet ground band, the probability of three odd pairs on the spatial matching against the
+exact 1/5 of a uniform matching. Controls that can fail: the uniform matching must give exactly 1/5; the all-red
+inventory must fail every pair test; the sharp prepared word passes with 1 on its own matching (planted, credits
+nothing). Falsifier for the arm credited to the law: the singlet is not the lowest sector, or (ii) is not resolvably
+above 1/5. Arm A, comparison (i), is decided by link 12: the lowest level is colour-symmetric, and on the closed cell
+with six colour stocks the lowest singlet level lies 4.88 exchange units above it. The seven- and eight-stock cases with
+electric dressing are covered by the same argument and are not computed. Open: comparison (ii) in arm A, a reader whose
+acceptance is resolvably above 1/5, and both comparisons in arm B. Size: singlet-reduced sectors of 4,620, 27,720 and
+69,300 states, exact rationals, minutes; beside [tagged_composites.py](../row_13/tagged_composites.py), no Collider run.
+Serves rows 13, 14 (ground lines), 16 (pair binding) and 18 (grouping). Link 9 waits on the flavour test of
+[row 18](row_18.md).
 
 ## The challenge
 
@@ -111,8 +163,12 @@ equal-inventory energy comparison on one reference, and "persistent" as later re
 The row asks for a persistent bound composite of three identified quarks. In an OPH universe the requirement reads: a
 closed-cut observer reads +1 or 0 on the composite, resolving readers read three constituents in thirds with a
 colour-singlet total, and a weighing observer finds it below every breakup at equal inventory. Proved: the constituent
-charges and integer singlet charge, and that plain seam exchange adds no three-colour binding. On Reciprocal Seam, with
-supplied tags and a commissioned meter, both three-tag singlets lie below every breakup floor (101 against 120, 93.5
-against 128), and an all-red control binds as well. Not yet shown: the three-way grouping from records of the composite
-(a random pairing passes with exactly 1/5), fermionic exchange of the constituents, colour-specific binding, and
-persistence under the law's own process.
+charges and integer singlet charge, and that plain seam exchange adds no three-colour binding. On the continuous
+contrast and exchange generator, commissioned beside the registered services, with supplied tags: both three-tag
+singlets lie below every breakup floor (101 against 120, 93.5 against 128), and a uniform source followed by an energy
+filter gives 5,985 of 83,160 charged and 32,760 of 207,900 neutral classes below every floor, each with a positive
+one-owner bound at every exposure. The lowest level of this generator is colour-symmetric, and an all-red control binds
+as well. Not yet shown: the three-way grouping from records of the composite (a random pairing passes with exactly 1/5
+for every singlet), fermionic exchange of the constituents, colour-specific binding, and persistence under the law's
+own registered process. What would show it: the registration of the continuous exposure, an origin of the coupling that
+is independent of binding and persistence, and E13 on that construction.

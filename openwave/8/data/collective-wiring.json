@@ -1,0 +1,359 @@
+{
+  "run": "level202-r7904",
+  "center": 1557806886,
+  "radius": 8,
+  "manifestSHA256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "source": {
+    "a": 1557806150,
+    "b": 1557806151,
+    "slot_a": 1,
+    "slot_b": 1,
+    "port_a": 0,
+    "port_b": 3,
+    "rank": 49,
+    "receipts": [
+      24,
+      18
+    ],
+    "strict": true,
+    "outward": -3,
+    "archiveRows": [
+      52747103,
+      52747104
+    ]
+  },
+  "faces": [
+    [
+      1557806148,
+      1557806151,
+      1557806150,
+      1557806857,
+      1557806859,
+      1557806856
+    ],
+    [
+      1557806148,
+      1557806856,
+      1557806904,
+      1557806884,
+      1557806168,
+      1557806192
+    ],
+    [
+      1557806168,
+      1557806884,
+      1557806887,
+      1557806886,
+      1557806169,
+      1557806171
+    ]
+  ],
+  "edges": [
+    {
+      "a": 1557806148,
+      "b": 1557806151,
+      "slot_a": 1,
+      "slot_b": 2,
+      "port_a": 2,
+      "port_b": 1,
+      "rank": 50,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747101,
+        52747104
+      ]
+    },
+    {
+      "a": 1557806150,
+      "b": 1557806151,
+      "slot_a": 1,
+      "slot_b": 1,
+      "port_a": 0,
+      "port_b": 3,
+      "rank": 49,
+      "receipts": [
+        24,
+        18
+      ],
+      "strict": true,
+      "outward": -3,
+      "archiveRows": [
+        52747103,
+        52747104
+      ]
+    },
+    {
+      "a": 1557806150,
+      "b": 1557806857,
+      "slot_a": 0,
+      "slot_b": 2,
+      "port_a": 8,
+      "port_b": 10,
+      "rank": 17,
+      "receipts": [
+        4,
+        1
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747103,
+        52747810
+      ]
+    },
+    {
+      "a": 1557806857,
+      "b": 1557806859,
+      "slot_a": 1,
+      "slot_b": 0,
+      "port_a": 1,
+      "port_b": 2,
+      "rank": 16,
+      "receipts": [
+        9,
+        6
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747810,
+        52747812
+      ]
+    },
+    {
+      "a": 1557806856,
+      "b": 1557806859,
+      "slot_a": 1,
+      "slot_b": 2,
+      "port_a": 3,
+      "port_b": 0,
+      "rank": 2,
+      "receipts": [
+        9,
+        6
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747809,
+        52747812
+      ]
+    },
+    {
+      "a": 1557806148,
+      "b": 1557806856,
+      "slot_a": 2,
+      "slot_b": 0,
+      "port_a": 8,
+      "port_b": 10,
+      "rank": 3,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747101,
+        52747809
+      ]
+    },
+    {
+      "a": 1557806856,
+      "b": 1557806904,
+      "slot_a": 2,
+      "slot_b": 0,
+      "port_a": 1,
+      "port_b": 2,
+      "rank": 1,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747809,
+        52747857
+      ]
+    },
+    {
+      "a": 1557806884,
+      "b": 1557806904,
+      "slot_a": 0,
+      "slot_b": 2,
+      "port_a": 3,
+      "port_b": 0,
+      "rank": 15,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747837,
+        52747857
+      ]
+    },
+    {
+      "a": 1557806168,
+      "b": 1557806884,
+      "slot_a": 0,
+      "slot_b": 2,
+      "port_a": 8,
+      "port_b": 10,
+      "rank": 16,
+      "receipts": [
+        4,
+        1
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747121,
+        52747837
+      ]
+    },
+    {
+      "a": 1557806168,
+      "b": 1557806192,
+      "slot_a": 2,
+      "slot_b": 0,
+      "port_a": 2,
+      "port_b": 1,
+      "rank": 17,
+      "receipts": [
+        4,
+        1
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747121,
+        52747145
+      ]
+    },
+    {
+      "a": 1557806148,
+      "b": 1557806192,
+      "slot_a": 0,
+      "slot_b": 2,
+      "port_a": 0,
+      "port_b": 3,
+      "rank": 51,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747101,
+        52747145
+      ]
+    },
+    {
+      "a": 1557806884,
+      "b": 1557806887,
+      "slot_a": 1,
+      "slot_b": 2,
+      "port_a": 1,
+      "port_b": 2,
+      "rank": 12,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747837,
+        52747840
+      ]
+    },
+    {
+      "a": 1557806886,
+      "b": 1557806887,
+      "slot_a": 1,
+      "slot_b": 1,
+      "port_a": 3,
+      "port_b": 0,
+      "rank": 14,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747839,
+        52747840
+      ]
+    },
+    {
+      "a": 1557806169,
+      "b": 1557806886,
+      "slot_a": 2,
+      "slot_b": 0,
+      "port_a": 8,
+      "port_b": 10,
+      "rank": 9,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747122,
+        52747839
+      ]
+    },
+    {
+      "a": 1557806169,
+      "b": 1557806171,
+      "slot_a": 1,
+      "slot_b": 0,
+      "port_a": 2,
+      "port_b": 1,
+      "rank": 10,
+      "receipts": [
+        5,
+        5
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747122,
+        52747124
+      ]
+    },
+    {
+      "a": 1557806168,
+      "b": 1557806171,
+      "slot_a": 1,
+      "slot_b": 2,
+      "port_a": 0,
+      "port_b": 3,
+      "rank": 22,
+      "receipts": [
+        4,
+        1
+      ],
+      "strict": false,
+      "outward": 0,
+      "archiveRows": [
+        52747121,
+        52747124
+      ]
+    }
+  ],
+  "owners": 109,
+  "pairedGateways": 144
+}

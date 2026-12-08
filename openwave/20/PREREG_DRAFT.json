@@ -1,0 +1,50 @@
+{
+  "schema": "oph.openwave.confirmatory-task-draft.v1",
+  "row": 20,
+  "registered": false,
+  "upstream_task_id": null,
+  "pushed_before_confirmatory_acquisition": false,
+  "task": "openwave/20/TASK_DRAFT.md",
+  "candidate": "Reciprocal Seam electric seam rule and source-free face step, release 20261203-electric-seams-v1",
+  "research_source_revision": "8c75dd3273f23d10492b805878f27eda9b87b2d2",
+  "publication_manifest": "openwave/20/MANIFEST.sha256",
+  "prior_knowledge": "Every gate value below was computed and known before this draft. A run of this task reproduces known results and is no prospective test.",
+  "randomization": {
+    "path_bank_seed": 200612,
+    "paths_per_specimen": 4096,
+    "note": "Draws from an exactly computed path law; the gates on them test the sampler."
+  },
+  "inputs": {
+    "terminal_receipt_sha256": "fc23e96800df7cbcbdd91e5d8d8cef3496c087891517285d18363715fac57aa5",
+    "shell_receipt_sha256": "d1813bc680fe7af2ebe81680706ac44c5cc5e4b6301643e587372f210c17eb24",
+    "route_receipt_sha256": "4068eedd8a40235b7e4baeac2eb722c3c430138fa015cc3a87002819d4b7d9d6",
+    "camera_receipt_sha256": "a024bc71a794afa7bff870e67960431d821b34a230943e6b8e7f94b7f34b5117",
+    "camera_aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+    "catalogue_inputs_sha256": "481d7a4b24fb6a8564d9a9f35ee163f742d76278d76b380609a537eba26918ba"
+  },
+  "gates": {
+    "voltage_equals_forecast_specimens": 6,
+    "field_update_counts": [0, 1, 3, 8],
+    "forecast_range_thirds": ["3.084628", "4.748547"],
+    "inverse_restores_prebooking_specimens": 6,
+    "path_mean_half_width_thirds": "1/5",
+    "path_frequency_half_width": "1/25",
+    "closed_route_voltage_thirds": [0, 0],
+    "open_hop_voltage_thirds": "2.635611",
+    "added_face_period_thirds": "-10/3",
+    "stationary_births_radius24": "34 of 37",
+    "stationary_bookings_radius24": "123 of 126",
+    "fit_hops": [4, 8],
+    "held_hops": [9, 17],
+    "three_shell_hops": [9, 13, 17],
+    "three_shell_contrast_recorded": "-0.03156373236",
+    "inverse_hop_bound_recorded": "0.01578186"
+  },
+  "not_covered": [
+    "independently surveyed ranges",
+    "far-field reading",
+    "field phase on a carried charge",
+    "strength derived from the mechanism"
+  ],
+  "filing_disposition": "HOLD. Local grade Partial. No registration, no upstream task, no pin decision and no independent review of an outgoing version exist."
+}

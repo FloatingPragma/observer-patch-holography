@@ -1,0 +1,86 @@
+{
+  "schema": "oph.openwave.row-package-replay.v1",
+  "row": 8,
+  "kind": "known-result offline recomputation of deposited receipts; not a prospective or confirmatory run",
+  "command": "python3 -I -B openwave/8/headline.py",
+  "working_directory": "repository root",
+  "interpreter": "CPython 3.13.0",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "date": "2026-12-08",
+  "exit_status": 0,
+  "runtime_seconds": 0.06,
+  "stderr": "",
+  "printed_headline": [
+    "OpenWave row 8, Reciprocal Seam: headline recomputation from data/",
+    "strict contact, both reference charges restored: probability 1/2 (exact columns)",
+    "material meter on the contact: 65/2 -> 1 exchange units (decrease 63/2)",
+    "aperture Gram matrix C^T C = [[6, -1, 0], [-1, 6, -1], [0, -1, 6]]; effective resistance R = 169/204",
+    "wave energy (1 - R)/2 = 35/408",
+    "far meter determinant of six differences = -68/3486784401",
+    "k=-1: far energy cleared 0, nonclearing 35/408",
+    "k=+0: far energy cleared 35/408, nonclearing 0",
+    "k=+1: far energy cleared 35/102, nonclearing 35/408",
+    "first far contrast: tick 3, 1/729 e",
+    "24-bit certified interval (k=0, cleared): [0.0856404, 0.0859244]",
+    "read back: absolute field meter change on the k=0 clearing branch 25/102",
+    "census level1: 3 strict contacts, 0 restored, 3 persist",
+    "census level2: 20 strict contacts, 12 restored, 8 persist",
+    "census level3: 61 strict contacts, 33 restored, 28 persist",
+    "census level4: 218 strict contacts, 116 restored, 102 persist",
+    "census level202-r7904: 37 strict contacts, 20 restored, 17 persist",
+    "complete spheres: 161 of 302 restored",
+    "Level 202 camera clearing contacts: 17 with a remote response, 14 resolved by tick 64",
+    "incoming lead, outer launch at 74T: joint probability 0.499985433, missed contact 0.000029135",
+    "incoming lead, outer launch at 37T: 0.251349413; middle launch at T/2: 0.006734007 (= 2/297)",
+    "balanced guide (seeded draws): exposure 4 both original pairs even 72031 of 81531; exposure 16 left two odd 7731 of 82234; parked 0 and 0",
+    "negative control rejected: one far-seam reading of the clearing branch raised by 1/729 e -> Far calorimeter differs at k=0, cleared",
+    "negative control rejected: dark nonclearing series offered as the clearing record -> Far calorimeter differs at k=0, cleared",
+    "negative control rejected: far face orientation reversed in the wiring -> Face Gram matrix differs",
+    "negative control rejected: one Level 202 clearing contact rewritten as persisting -> level202-r7904: stored census differs",
+    "negative control rejected: pair compared with the swapped two-single reference -> Charge excess of arm pair differs",
+    "PASS"
+  ],
+  "data_sha256": {
+    "openwave/8/data/balanced-collision.json": "f1facd482dccdcd33284ea2d819fcac763fc1016bef9a85ca9553597551229f4",
+    "openwave/8/data/collective-wiring.json": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+    "openwave/8/data/contact-readings.json.gz": "f12c19b9273271fc56c194b6a6690d9a999a7b46f20c282fbcc4e87440d3aa2e",
+    "openwave/8/data/contact-survey.json": "37b44de4b81224e1247183ea6081526d5289df9425333b6434c9a8d761519814",
+    "openwave/8/data/incoming-collision.json": "75abb99736cb23120f4da8fa30c92142da74890ffef8d4b041f94b4b79b5267b",
+    "openwave/8/data/native-channel.json": "522243e43cb91d955aa7db8b4cfbe8ab7c8f75baf5b6b4066f4d8acec817c1e4",
+    "openwave/8/data/radiative-readout.json": "eb86efdf685e3394f15431adf6de49c2e9cc03f13632e844c60e0aa87ea1dc6b"
+  },
+  "imports": [
+    "cmath",
+    "gzip",
+    "json",
+    "math",
+    "sys",
+    "fractions",
+    "pathlib"
+  ],
+  "network_or_repository_imports": false,
+  "how_the_research_result_was_computed": {
+    "native_channel": "Exact enumeration of the signed strict, quiet and booked columns on the weak stocks and all 49^2 sharp input and reference assignments, in exact rational arithmetic (native-channel.json).",
+    "radiative_readout": "Exact rational field arithmetic: the registered face step on fresh replicas of the archived three-face aperture, every strict branch retained, seven sharp far readings per branch, exact inverse of the six-difference map (radiative-readout.json).",
+    "contact_census": "Literal archived events: one native draw per strict contact in the electric pass of release 20261203-electric-seams-v1 on the complete Level 1 to 4 spheres and the radius-24 Level 202 camera; matched field replays on all 188 camera faces with exact integer systems and 2^-24 e bins (contact-survey.json).",
+    "incoming_collision": "Exact three-position lead generator with a rational enclosure of sqrt(297) for the appointment; branch probabilities computed, not sampled (incoming-collision.json).",
+    "balanced_collision": "Computed outcome law on the eight-stock guide; the counts are seeded draws (seed 2026120408) from that law with 268,435,456 issued launches per bank (balanced-collision.json)."
+  },
+  "research_replays_run_for_this_package": {
+    "interpreter": "repository virtual environment, CPython 3.12.6 with SymPy, NumPy and SciPy",
+    "commands": {
+      "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_08.native_channel --verify": "exit 0, about 2 s",
+      "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_08.radiative_readout --verify": "exit 0, about 2 s",
+      "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_08.incoming_collision --verify": "exit 0, about 1 s",
+      "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_08.contact_survey --verify": "exit 0, about 14 s",
+      "python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_08.balanced_collision --verify": "exit 0, about 6 s",
+      "python -B -m pytest -q -W error -p no:cacheprovider model/candidate_laws/reciprocal_seam/openwave/row_08": "27 passed, 37 subtests passed, 49 s"
+    }
+  },
+  "replays_not_run": [
+    "The Collider acquisition acquire_contacts.mjs --verify of the row 8 record (needs a Collider checkout and the public archive)",
+    "The archive acquisition of the rank-49 wiring through the Collider camera (row 30 collective_wiring.mjs)",
+    "Lean checks of SeamField.lean, NativeMassIdentifiability.lean, TemporalMaxwellEvolution.lean and PortChargeMinimalCoupling.lean",
+    "The repository-wide checks of checklist item E5 (model evaluate --check, check_private_links, check_docs_policy, the full openwave test suite)"
+  ]
+}

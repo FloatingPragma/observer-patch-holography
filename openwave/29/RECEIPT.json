@@ -1,0 +1,68 @@
+{
+  "schema": "oph.openwave29.retrospective-reproduction.v1",
+  "kind": "bounded offline check of known results; not a confirmatory run",
+  "date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "command": "python3 -I -B openwave/29/headline.py",
+  "working_directory": "repository root",
+  "python": "3.13.0",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "exit_status": 0,
+  "runtime_seconds": 0.21,
+  "network_or_repository_imports": false,
+  "stdout_lines": [
+    "held magnetic readings predicted from neutral bookings: 1128 + 2376 = 3504 (disagreement counts read back)",
+    "complete two-contact neighbourhoods: 233 enrolled, 760 rebooked (read back)",
+    "neutral covariance Sigma = (2/9) Q; first magnetic impulse = 9(P - I) e0: recomputed",
+    "remote first changes paired with the neutral tag: 102 enrolled, 395 rebooked",
+    "limiting group speed squared of the screen wave: 1/2",
+    "directed tag speeds squared, one exchange per appointment: 3/4, 9/16",
+    "directed tag speeds squared, alternate appointments: 3/16, 9/64",
+    "rank-49 race over 19 receivers: {'0': {'wave_first': 14, 'quiet': 4, 'tied': 1}, '1/1000': {'wave_first': 14, 'quiet': 4, 'tied': 1}, '1/9': {'marker_first': 7, 'tied': 3, 'quiet': 6, 'wave_first': 3}, '1': {'quiet': 13, 'marker_first': 6}}",
+    "regular tangent modes: 15 of 16 carry rank one (read back), cosines recomputed",
+    "screen field: 74 momenta, max frequency loss 1.5588%, max longitudinal fraction 0.00123%",
+    "three-arm opening: seventh-shell determinant 1/1162261467; 7 of 7 radial modes fail the common-momentum test",
+    "camera pulse: 103 of 188 faces reached, 85 silent",
+    "three receivers identify 207 preparations at threshold 1/9 in 140 updates; minimum distance 18, 8 wrong reports corrected",
+    "ruler: 46 tripods reject a Euclidean ruler; 28 with missing arrivals at floor 1; ideal error 0.0981 updates",
+    "signal race control: slope 27.4177, intercept -1.0789, mean misfit 0.70%; order F_first < J = M1 < F_peak < M2 in 299 of 300 pairs",
+    "registered enrollment: ring-chart pulse read by 0 of 24 reflectors; simple-face chart mean misfit 25.12% (read back)",
+    "negative control rejected: one held magnetic reading mispredicted on the rebooked opening: all_gateway_rebooking: corner [-1, 2] misses a held reading",
+    "negative control rejected: one neutral return moved to an endpoint: two-contact kernel lacks three returns and six endpoints",
+    "negative control rejected: tag arrives one reference interval later: tag arrival interval differs",
+    "negative control rejected: magnetic transfer row changed: unpaired phases",
+    "negative control rejected: one control two-way time changed: control slope differs",
+    "OK: every stated headline number agrees with the receipts."
+  ],
+  "stderr": "",
+  "mutation_check": {
+    "change": "held_values_per_corner of the archived opening set from 1128 to 1127 in a scratch copy of data/wave-clock.json",
+    "exit_status": 1,
+    "message": "MISMATCH: archived_enrollment: held values are not six waits per face"
+  },
+  "data_sha256": {
+    "camera-pulse.json": "b9cc3579ae0483e38aa7a84c6f722806bc5905efceb4c46d73e60a519ba6f25f",
+    "finite-pulse.json": "0dba0b3fef794e0e14a45746519e680ceb9c47ff9e3f7d5457fe05c2a97c64b1",
+    "independent-check.json": "7a9a428d1c61e03c39035b32bfdc929f04f30a79d3635e6c051538bf96279407",
+    "paired-wavefront.json": "984b18e12ff091aff37ab1d2c45bc637a1f66aaf1daf0f5d2c3e3acef4f85294",
+    "polarization-channels.json": "264d2576691f27843eab0a1dee3e48854c2bfaf0e3c9b2bd90dba07d1b611e8e",
+    "pulse-identification.json": "e484d0afae089e0b959feb75e74f4b22d482c6f012d0d81ae9b05a027bd095c4",
+    "race.json": "0fa3f648fc8e29b8ccd2030bb70d1dc6a03310717fa5f200deccd8f60fd40be8",
+    "screen-field.json": "7aba86a3fff420d49581213e2e411d48cd8cb7b4874335a69a09ddfa458c24f3",
+    "wave-clock.json": "60166c04dcb3aa7b3f96b65da8d420704b278529d193d04ce9c565fa2a010cb4",
+    "wave-observability.json": "74db8f293fc0ce1065c10176a6413e60a02a5f7018bde17ee280ded7fbb31d11",
+    "wave-ranging.json": "2049ae2e89710fe751211579108be41b48365c4fea5d1004184157ae1c4675da"
+  },
+  "research_computation": {
+    "method": "Exact rational arithmetic on simulated preparations on the archived native wiring, as the row's receipts state: the native field step ElectricField.step on the declared chart, neutral two-contact bookings executed with the native exchange, exact rank certificates (modulo 10,007 and 65,521) and exhaustive comparison of the 207-record library. The signal race uses the collider's registered modules on the Level 6 sphere, exact whole-number face steps for first readings and floating point for envelopes, with 2,000 random-bearing draws to test its reader.",
+    "held_readings": "The receipts keep the count of disagreements per wait and corner, not the 3,504 readings; headline.py reads those counts back.",
+    "not_run": [
+      "the research replays of row_29 (python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_29.<study> --verify), which need the archived camera files",
+      "finite_pulse --material against the mounted archive",
+      "the Lean check of TangentMode.lean",
+      "the signal race scripts race.mjs, exact_check.mjs, second_method.py and independent_check.py, which need the collider checkout"
+    ]
+  },
+  "confirmatory_run_executed": false,
+  "upstream_registration": null
+}

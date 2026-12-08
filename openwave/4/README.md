@@ -1,5 +1,7 @@
 # OpenWave row 4 · Particle stability
 
+**The row's current package is the complete local state of the charged single ([PR.md](PR.md), [charged_single/](charged_single/AUDIT.md)): local grade Demonstrated on the registered primary service, filing on HOLD.** The rest of this README records the earlier material and electric packet, which graded Partial.
+
 **Reciprocal Seam earns local partial credit. The filing verdict is HOLD.** The archived packet verifies persistence of a particular weak pair on the material repair. The electric release adds charge-location and joint phase comparisons on a different instrument. Both are retrospective. OpenWave currently awards partial credit to Interval Echo on its own two-load preparation. [Official M10 cell](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L438) · [Candidate history and data digests](PIN.md) · [Filing checklist](CHECKLIST.md)
 
 ## What observers can establish

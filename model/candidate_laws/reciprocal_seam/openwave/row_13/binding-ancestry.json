@@ -1,0 +1,54 @@
+{
+  "schema": "oph.row13.binding-ancestry.v1",
+  "scope": "Public path histories and exact source bodies; first observed commit is not asserted to be the first unpublished development.",
+  "sources": [
+    {
+      "stage": "contrast_memory_law",
+      "path": "model/candidate_laws/contrast_memory_spherical_v1/law.py",
+      "commit": "3078a56fd1ed0a9c818a5966b2d1efb7e36e72bb",
+      "date": "2026-11-21T05:10:03Z",
+      "role": "Written-memory echo reduces to (I-SWAP)/2 + kappa*(n_a-n_b)^2 for symbolic kappa.",
+      "source_sha256": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
+      "source_url": "https://github.com/FloatingPragma/observer-patch-holography/blob/3078a56fd1ed0a9c818a5966b2d1efb7e36e72bb/model/candidate_laws/contrast_memory_spherical_v1/law.py"
+    },
+    {
+      "stage": "carried_stock_extension",
+      "path": "model/experiments/joined_seam/replay.py",
+      "commit": "4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa",
+      "date": "2026-12-01T15:17:56Z",
+      "role": "Seven-stock extension fixes KAPPA=8, preserves exchange normalization, and treats free dwell separately from guarded repair.",
+      "source_sha256": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+      "source_url": "https://github.com/FloatingPragma/observer-patch-holography/blob/4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa/model/experiments/joined_seam/replay.py"
+    },
+    {
+      "stage": "colour_meter",
+      "path": "model/candidate_laws/reciprocal_seam/particles/colour_binding.py",
+      "commit": "d75e36b9be73fc890359e0db4ad5ddb04f003e84",
+      "date": "2026-12-03T07:35:52Z",
+      "role": "Prepared colour-sector meter uses the same KAPPA=8 and exchange coefficient one half.",
+      "source_sha256": "8587d591a1098d231c7494e850a1b4738ce3e2975a106e8a8407841a8bfd1cc2",
+      "source_url": "https://github.com/FloatingPragma/observer-patch-holography/blob/d75e36b9be73fc890359e0db4ad5ddb04f003e84/model/candidate_laws/reciprocal_seam/particles/colour_binding.py"
+    },
+    {
+      "stage": "electric_dressing",
+      "path": "model/candidate_laws/reciprocal_seam/electric.py",
+      "commit": "161baf823dbdb809627b254cf5c2020964460dc2",
+      "date": "2026-12-03T08:26:06Z",
+      "role": "Charge-conserving whole-stock exchange includes the measured current write and its inverse.",
+      "source_sha256": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+      "source_url": "https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/electric.py"
+    },
+    {
+      "stage": "three_quark_source",
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/tagged_composites.py",
+      "commit": "d7356125bb74e8f39fb7baf7f2c0f5d25b2a5920",
+      "date": "2026-12-04T00:12:43Z",
+      "role": "First tagged three-quark binding source and primitive-breakup comparisons.",
+      "source_sha256": "d38d8778d754bd7f7e75079b8ea2ae5c2e13be9584ef696ffa3aee75cb8e064a",
+      "source_url": "https://github.com/FloatingPragma/observer-patch-holography/blob/d7356125bb74e8f39fb7baf7f2c0f5d25b2a5920/model/candidate_laws/reciprocal_seam/openwave/row_13/tagged_composites.py"
+    }
+  ],
+  "coefficient_inheritance": "The same ratio kappa/g=8 and exchange normalization (I-S)/2 occurs in the December1 carried-stock prototype before the December4 three-quark source. Electric dressing changes current custody and not these coefficients.",
+  "independence_scope": "Inherited for OW13; this does not reverse the documented deciding-choice finding for the earlier OW4 coupling search.",
+  "mode_scope": "The joined prototype defines free blank-collar dwell and parked-flight guarded repair as separate operations. The Reciprocal Seam material binding experiment explicitly commissions the former; primary-only archives do not execute it by implication."
+}

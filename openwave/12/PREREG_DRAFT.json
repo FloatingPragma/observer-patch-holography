@@ -1,0 +1,30 @@
+{
+  "schema": "oph-openwave-row12-prereg-draft-v1",
+  "status": "G1_PENDING",
+  "taskId": null,
+  "upstreamTaskUrl": null,
+  "pushedExperimentCommit": null,
+  "pushedSourceManifestSha256": null,
+  "confirmatoryRunPerformed": false,
+  "knownOutcomesAtDesign": true,
+  "claimType": "Known-model mathematical reproduction and instrument certification; no empirical constant prediction",
+  "row": 12,
+  "sourceBaseline": "b9a1a5f7feaaf03cb658448feadc738e427e72f1",
+  "ldcCoreBaseline": "f83aeb4904beaea38672b5a3d8ba7ace2b48e734",
+  "randomSeeds": [],
+  "sampling": "exact probabilities, complete unnormalized branch states",
+  "artifactHashes": {
+    "evidence/experiment.mjs": "8e57521aa9a6bc9460b711c5a5da720aab4987ca20d4614b1e3de9e4744e1da0",
+    "evidence/PROTOCOL.md": "8cb534850bd4cc167435363959e41aab7effe1252285d8bd9e443632c371013e",
+    "evidence/source_ancestry.py": "b09993bd31cfffe5946f908a7378644e18bd634c05118bd534fdb6c2a98a44b6",
+    "evidence/ChargeCalibration.lean": "6da145baf24a594a12cb4debe60ace1f1b7bf1b7ccd2e7f032fe9c0e6b49aae1",
+    "evidence/verify.py": "670faae57e8ac79f936b4f3c9da60fe27345c599a0fced25c800fe3974be66ea",
+    "evidence/mutation_checks.py": "c74c5b6d8c6309125969a1bc44a152d0a30c82206afb76683faf33da3a26d808",
+    "evidence/headline.py": "1d3ef1b85bd343f684a70377054218cdda98e21303edeb1fdb1c2463152436f9",
+    "evidence/source_task/PROGRAM_TURN.md": "6db2b1b7add541ecfe88e246387eaca6065683730fb0ef8ba631b07574023e22",
+    "evidence/independent_review/row12_two_bank_review.py": "38b06980c5b6bba352844c441d016076e9639f3f100afe3bfac046f46b527f4c"
+  },
+  "gates": "TASK_DRAFT.md",
+  "confirmatoryOutputDirectory": "fresh temporary directory, never the retained result directory",
+  "failureRule": "Retain failed outputs and block promotion; no retuning on confirmatory outputs."
+}

@@ -200,7 +200,7 @@ evidence. Both findings put the full-credit request on **HOLD**. Research can pr
 
 - A row submission requests full credit (✅) on the complete official criterion. Codex must expect ✅ for the entire
   criterion and support that judgment with evidence for every clause. A scoped, partial or registration-only result
-  stays on **HOLD** in the research record, together with prospective designs and historical reproductions.
+  stays on **HOLD**, together with prospective designs and historical reproductions ([its package](#11-the-packet)).
 - Submit each result row in a separate pull request, with its own readiness assessment, final package and
   exact-version audit. The row's pull request may also nominate its required candidate pin change. Shared source
   and supporting experiments may be cited without requesting credit for another row in that pull request.
@@ -1146,9 +1146,11 @@ after the maintainers decide.
 
 A candidate's research evidence, independent scientific review and HOLD findings live in `model/candidate_laws/<law>/openwave/`.
 The scorecard cites that evidence. First audit the actual observer measurements and derivation against every clause
-of the official row on the named law. Once that scientific audit supports full credit, prepare
-`openwave/<n>/PR.md` in the [submission archive](../openwave/README.md). Use the decimal row number, for example
-`openwave/28/PR.md`. This file is the proposed upstream PR text. Include the necessary data alongside it, with
+of the official row on the named law. Once that scientific audit supports a Partial or Demonstrated grade on
+that law, prepare `openwave/<n>/PR.md` in the [submission archive](../openwave/README.md). Use the decimal row
+number, for example `openwave/28/PR.md`. This file is the proposed upstream PR text. Its head states the audit's
+verdict and the expected mark. The verdict is HOLD until the audit expects full credit and every filing gate of
+section 9 is met, and a package on HOLD requests no full credit. Include the necessary data alongside it, with
 the exact source, outgoing diff, controls, receipts and replay. For a large archive, include the inputs needed
 for the bounded headline check and link the full data through an immutable, checksum-verified manifest.
 

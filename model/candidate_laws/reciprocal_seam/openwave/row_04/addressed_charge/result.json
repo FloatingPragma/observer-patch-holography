@@ -1,0 +1,32 @@
+{
+  "schema": "oph.reciprocal-seam.row04.addressed-charge.v1",
+  "unit": "e/3",
+  "ordered_stock_pairs": 49,
+  "incoming_flux_words": [
+    -3,
+    0,
+    3
+  ],
+  "registered_terms_with_continuity": 312,
+  "quiet_inputs": 47,
+  "strict_inputs": 2,
+  "load_and_charge_conserving_rewrites_of_quiet_inputs": {
+    "compared_flux_unchanged_and_both_charges_unchanged": 167,
+    "compared_flux_changed_and_a_charge_changed": 38,
+    "with_the_charged_single_and_flux_unchanged": 25,
+    "of_these_the_single_changes_its_line": 0
+  },
+  "full_exchanges_of_quiet_inputs_that_change_an_addressed_reading": {
+    "all": 34,
+    "change_a_compared_load": 20,
+    "keep_both_loads_and_change_a_charge": 14,
+    "of_these_with_the_charged_single": 8,
+    "flux_reading_changes_when_booked": 14,
+    "continuity_breaks_at_both_owners_when_unwritten": 14
+  },
+  "joint_reading": {
+    "load_one_lines": 5,
+    "charge_minus_three_lines": 2,
+    "joint_lines": 1
+  }
+}

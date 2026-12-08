@@ -1,0 +1,93 @@
+{
+  "schema": "oph.openwave22.package-replay.v1",
+  "kind": "retrospective offline replay of known results; no prospective or confirmatory run",
+  "command": "python3 -I -B openwave/22/headline.py",
+  "working_directory": "repository root",
+  "completed_utc": "2026-12-08T09:38:50+00:00",
+  "python": "3.13.0",
+  "platform": "macOS-15.3-arm64-arm-64bit-Mach-O",
+  "exit_status": 0,
+  "runtime_seconds": 3.36,
+  "stderr": "",
+  "printed_headline_values": {
+    "chart_r24_owners": "901",
+    "chart_r24_enrolled_seams": "1149",
+    "chart_r24_refused_seams": "147",
+    "chart_r24_hexagon_faces": "192",
+    "booked_pairs_of_retained_singles": "110",
+    "booked_pairs_with_zero_current": "49",
+    "neutral_colour_one_contact_transfers": "28",
+    "radius4_opening_stationary_minimum": "5/14",
+    "opening_wait_only_contrast_r24": "1/2",
+    "opening_driven_contrast_r24": "284/729",
+    "opening_driven_net_payment_r24": "565/1458",
+    "opening_driven_bookings": "197",
+    "opening_forward_face_updates": "3",
+    "infima_equal_one_half": "8",
+    "infima_below_one_half": "20",
+    "least_infimum_6dp": "0.339736",
+    "original_opening_infimum": "25615/72102",
+    "finite_budget_least": "217/486",
+    "finite_budget_greatest": "530183/1062882",
+    "finite_budget_least_6dp": "0.446502",
+    "finite_budget_greatest_6dp": "0.498816",
+    "finite_program_waits": "[5, 7]",
+    "finite_program_bookings": "[121, 443]",
+    "reversed_pulses_above_one_half": "20",
+    "infima_strictly_above_charge_only_minimum": "27",
+    "eight_hop_r24_intervals": "[['3.679512', '3.784086'], ['2.187728', '2.230821']]",
+    "eight_hop_r12_gap_6dp": "1.166913",
+    "one_hop_held_gap_6dp": "0.134688",
+    "contact_singlet_minus_octet_mean": "3/4",
+    "sector_difference_bounds": "['0', '3/2']",
+    "ground_line_difference_6dp": "['1.158424', '1.158426']",
+    "mobile_configurations": "552",
+    "farthest_routes": "20",
+    "route_register_singlet_bare_sharp": "['1', '1/20']",
+    "route_register_octet_bare_sharp": "['1/4', '1/80']",
+    "relabelling_checks": "1764",
+    "relabelling_failures": "0",
+    "colour_word_work_difference": "0",
+    "material_difference_contact_and_beyond": "['1', '0']"
+  },
+  "printed_negative_controls": [
+    "negative control rejected (infimum of the original opening set to 1/2): stored infimum of (48006004, 48006002) differs from the exact stationary minimum",
+    "negative control rejected (sign of the first commissioned circulation reversed): driven budget or net payment at radius 4 differs from the receipt"
+  ],
+  "printed_last_line": "OW-22 headline passed",
+  "data_sha256": {
+    "booking-infima.json": "12adc9d57f4378fc523552efdf789a478460c44c1e7e8df425c3a9615ee3ec41",
+    "colour-channel.json": "7893b24b86770da276620087db00cee1d02432191bc1d07afa28c11e6aff79e6",
+    "colour-work.json": "c163bd65330d4a552b0e8a9eeb03e85a74eeba6e4f9fa3a7fbf7f7f125375aef",
+    "native-work.json": "08e0a23970d20c0bac04748e7589577805d93fad54f068f482d6f6f8a44adcd9",
+    "relaxed-potential.json": "6a204f934fc068a8f94d53a5ff46890f6019b6c3f492adaee09a6c5986a389fa",
+    "source-chart.json": "bceccd83ecd7e06fe87eea021d729814c8659970ba8254d75c7b3b2455182a81",
+    "source-observations.json": "2a4db93a1c3b44aed9099cb018f27b4588d44bd140fffb68d08573026815a9d8"
+  },
+  "mutation_checks_in_scratch_copies": [
+    {
+      "change": "net payment of the radius-24 driven trial in data/native-work.json set to 565/1457",
+      "exit_status": 1,
+      "message": "FAIL: driven budget or net payment at radius 24 differs from the receipt"
+    },
+    {
+      "change": "primary readings of seam 48006003-48006004 in data/source-chart.json shifted by +3 and -3 thirds",
+      "exit_status": 1,
+      "message": "FAIL: driven budget or net payment at radius 4 differs from the receipt"
+    }
+  ],
+  "how_the_research_results_were_computed": {
+    "opening_and_drive": "Native stock replay of the archived inventory: every booking is a call of the registered full-exchange term on the seven-stock alphabet, every forward face update a call of the registered field step, in exact rationals; the terminal permutation of all owner labels and every terminal charge are checked (row_22/native_work.py). The package replay recomputes the field part from the net face circulations per tick, which equals the stock-level field because all bookings of one tick precede its face update.",
+    "infima": "Exact rational projection onto the stationary sector of the face chart and an exact closest-vector search over integral windings (row_22/booking_infima.py); finite programs replayed on the full stock inventory.",
+    "charge_only_bounds": "Rayleigh bounds (wired lower, open upper) certified in integer arithmetic after rounding a voltage solve to a multiple of 2^-23; exact rational elimination for the 28 openings (row_22/relaxed_potential.py).",
+    "colour_relabelling": "Lean theorem run_class over every program of registered seam comparisons, plus 1,764 enumerated relabelling checks and exact replays of five Level 2 paths (premises/fractional_endpoints/colour_work.py, ColourBlind.lean).",
+    "material_meter": "Exact operator identities on 27 colour words and 552 configurations; ground lines by Perron bounds with exact integer ratios; 24 first-moment contrasts by integer matrix powers (row_22/colour_channel.py)."
+  },
+  "not_run_here": [
+    "The research replays of row 22 (source_chart, relaxed_potential, colour_channel, field_control, native_work, winding_sectors, booking_infima with --verify) and their pytest files: they need the mounted release archive runs/level202-r7904.",
+    "The archive reader source_chart.mjs against the Large Defect Collider checkout.",
+    "The premise test replays cut_census.py, exact_recount.py, collider_replay.mjs and colour_work.py on the Level 2 and Level 3 archives.",
+    "Lean checking of ColourBlind.lean.",
+    "python -m model evaluate --check and the openwave pytest suite."
+  ]
+}

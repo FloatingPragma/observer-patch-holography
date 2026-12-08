@@ -1,0 +1,39 @@
+{
+  "schema": "oph.row13.colour-sector.v1",
+  "input_sha256": {
+    "row_12/colour_string_tests/separation-work.json": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+    "row_13/binding-occupations.json": "f73394e72a9a1b7732c25140333f18d4e1285d0adc2d43e8d185a454d649750d"
+  },
+  "generator": "H = sum over seams [kappa (n_a - n_b)^2 + (I - S)/2], kappa = 8, S the whole-stock exchange",
+  "closed_cell_two_of_each_colour": {
+    "occupations": 924,
+    "colour_words": 90,
+    "singlet_colour_states": 5,
+    "placements": 83160,
+    "placements_reached_by_seam_exchanges": 83160,
+    "one_colour_lowest_level": 84.923841928,
+    "one_colour_second_level": 84.923974163,
+    "smallest_entry_of_lowest_vector": 9.93e-07,
+    "singlet_lowest_level": 89.804556112
+  },
+  "copied_vector_residual_below": 1e-09,
+  "singlet_minus_lowest": 4.880714184,
+  "uniform_source_census": {
+    "uud": {
+      "classes": 83160,
+      "twice_mean_threshold": 240,
+      "singlet_classes_below_threshold": 5985,
+      "one_colour_classes_below_threshold": 5985,
+      "classes_below_threshold_for_both": 5985
+    },
+    "udd": {
+      "classes": 207900,
+      "twice_mean_threshold": 256,
+      "singlet_classes_below_threshold": 32760,
+      "one_colour_classes_below_threshold": 32760,
+      "classes_below_threshold_for_both": 32760
+    }
+  },
+  "statement": "In every connected sector the lowest level is the one-colour level and its vector is unchanged by every exchange of two colour stocks. Every colour-singlet state is orthogonal to it.",
+  "scope": "A statement about the continuous contrast and exchange generator commissioned beside the registered services. Levels are floating-point eigenvalues of exact rational matrices, kept to nine decimals. The census numbers are exact counts."
+}

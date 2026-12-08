@@ -1,0 +1,9 @@
+# Historical source-task context
+
+`PROGRAM_TURN.md` is an exact byte-for-byte custody copy of the registered task at OPH commit `4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa` of 1 December 2026. Its SHA-256 is `6db2b1b7add541ecfe88e246387eaca6065683730fb0ef8ba631b07574023e22`; `manifest.json` records its source and hash.
+
+Read the [immutable original document](https://github.com/FloatingPragma/observer-patch-holography/blob/4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa/model/experiments/joined_seam/PROGRAM_TURN.md) for its original directory context. Relative links inside that unedited historical document resolve against [the original joined-seam directory](https://github.com/FloatingPragma/observer-patch-holography/tree/4f0dc0847d8df5ded7025698ce2cc5f6282ca6aa/model/experiments/joined_seam), not this custody folder. In particular, `program_turn.py`, `program_turn_records.json`, `RUNNING_CLOCK.md`, `NATIVE_WITNESS.md` and `GLOBAL_GROUP.md` remain at that immutable original location.
+
+The copy is retained unchanged so that the contact-clock task can be checked against its original source. The record states its purpose: "This provides a heralded realization of the Standard Model global form on the declared control." It requires "the same total exposure in every armed and idle word". It prescribes the sign layout, plus throughout the first bank except at $Q$ and minus throughout the second bank except at $P$, with "Five waits of each kind give exposure $10\pi$." It gives its design reason: "The balanced programme words enforce determinant one by their two opposite rank-one phases."
+
+The `taskScope` sentence of `manifest.json` is written by the session that produced the package on 8 December 2026, with the one-third result known. Its clause "no extra strength-dependent successful-branch timing correction" does not occur in the record. This explanatory README is package material and no part of the historical task.

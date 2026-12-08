@@ -7,14 +7,22 @@ preparation or law choice fixed independently of the persistence target." [All r
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
 [row 04](../row_04/README.md), [persistence](../row_04/PERSISTENCE.md), [charged single](../row_04/CHARGED_PROFILE.md).
 
-**Bounded sharp-persistence closeout.** The earlier quiet-return choice is now addressed without assuming
-identity of the complete quantum channel. Independently specified strict descent and the no-enabled-transaction
-fixed point apply to the native two-owner repair on its sharp load and signed-charge readings. The blind read of
-settled pointers on the existing LDC Row 9 camera agrees with all 414 complete strict births. The production
-archive computes both views from the same branch. Four fresh matched preparations implement the downstream load
-and electric-cut meters separately. This closes the sharp observer claim for the ordinary primary window. The
-coherent-pair identification, proper-time lifetime, prospective platform run and outgoing audit are separate.
-[Dated selection, proof and controls](../row_04/QUIET_SELECTOR.md)
+**Demonstrated locally on the registered primary service. Filing is on HOLD.** A native strict repair and a complete
+flux herald prepare a load-one, charge −e single. Under the registered completed primary service and the source-free
+field step, every local stock reading of the charged observer keeps its law at that address after every finite
+sequence of services, with any reference the observers keep (link 13). The registered primary service returns every
+stock pair that contains a load-one stock unchanged. The declared quiet branch therefore carries this persistence,
+together with the ternary strict-descent rule and the no-write rule applied to the addressed charge reading. The
+blind read of settled pointers on the existing LDC Row 9 camera agrees with all 414 complete strict births. The
+production archive computes both views from the same branch. Four fresh matched preparations implement the downstream
+load and electric-cut meters separately. A platform review can hold two points against full credit: the declared
+quiet branch carries the persistence (link 14, the first open link), and the choice ledger for the addressed charge
+reading of 3 December 2026 is open (link 15). The persistence is not shown under the registered whole-stock exchange
+or under the continuous contrast and exchange generator H = Σ[8(n_a − n_b)² + (I − S^E)/2], commissioned beside the
+registered services. The coherent-pair identification, a lifetime in proper time and the prospective platform run are
+separate. [Dated rule sources, proof and controls](../row_04/QUIET_SELECTOR.md) ·
+[Complete local state](../row_04/full_local_state/README.md) ·
+[Independent audit of 8 December 2026](../../../../../openwave/4/charged_single/AUDIT.md)
 
 ## The observation
 
@@ -90,19 +98,45 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
     is idempotent and recoverable on the complete material channel leaves every input unchanged.
 11. **declared.** The quiet service restores the staged stocks ([specification](../../SPEC.md)). It decides the spatial
     profile: total charge, every load, the Gauss relation and unitarity hold under the full and halfway exchanges as
-    well ([charged single](../row_04/CHARGED_PROFILE.md)).
+    well ([charged single](../row_04/CHARGED_PROFILE.md)). The registered primary service is the identity on every
+    stock pair that contains a load-one stock: 45 of the 49 ordered pairs. On 47 of the 49 inputs repair equals
+    withhold ([receipt](../row_04/full_local_state/instrument.json)).
 12. **proved for the sharp measurement claim.** The independently specified October rule admits only conservative
     strict squared-load descent. The November quotient rule fixes the material readings when no transaction is
     enabled. The exact ternary descent census gives only `(0,2)` and `(2,0)` to `(1,1)`. The two stock endpoints
     have separate load and signed-current pointers, so a change visible to either owner is not the same quotient
     point. The native gateway service is one local repair on these readings. An ordinary service touching a born
     single cannot descend and so fixes the sharp pair. [`QuietSelector.lean`](../row_04/QuietSelector.lean),
-    `descent_iff`, `fixed_if_single`, `charge_at_each_receipt`. Complete coherent restoration still needs the
-    distinct material-reference contract discussed in the [addressed reference](../row_04/address_reference/README.md).
-13. **not claimed.** Persistence on a named observer's calibrated clock: journal versions fix no duration
+    `descent_iff`, `fixed_if_single`, `charge_at_each_receipt`. The signed-current pointer is the addressed charge
+    reading of 3 December 2026; its place among the protected readings is link 15. For the charged single's own
+    local state, link 13 settles the complete restoration. For the coherent pair it still needs the distinct
+    material-reference contract discussed in the [addressed reference](../row_04/address_reference/README.md).
+13. **proved.** Every local stock reading at the heralded single's address keeps its law: the complete local state.
+    The joint load-one and charge −e event is the rank-one projector on one line of the seven-line stock. Certainty
+    of a rank-one local event fixes the local density with any retained reference, and induction over the service
+    prefix carries it through every finite sequence of completed primary services. The source-free field step writes
+    no stock. [`RankOnePersistence.lean`](../row_04/full_local_state/RankOnePersistence.lean),
+    `joint_kernel_factorizes`, `local_state_is_stock_projector`, `no_leak_for_superpositions`,
+    `native_sequence_preserves_local_state`. Its per-step premise is read on the 14 native charged-input columns with
+    blank collar input. Receipt [`result.json`](../row_04/full_local_state/result.json): 147 native columns, four
+    heralds of weight ½ and 98 coherent-peer matrix units agree with the prediction. A named instance: observers
+    1569210734 and 1569210735 endorse the strict birth at rank 6, and 1569210734 and 1569210729 endorse the later
+    contact at rank 16, where the charged owner 1569210734 reads `(1,−e)` again and both record zero transfer
+    ([record](../row_04/full_local_state/README.md)).
+14. **open (first open link).** A state of the candidate in which the property is absent. In the claimed class
+    nothing acts on a load-one stock, so the persistence of link 13 holds for every load-one stock, including a
+    coherent weak superposition, and [section 6 of the submission guidelines](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#6-the-form-of-every-test)
+    reads such a property as `declared`. What persists under the candidate's other operations is not yet shown: the
+    registered whole-stock exchange (coupling 8, exposure π) and the continuous contrast and exchange generator
+    H = Σ[8(n_a − n_b)² + (I − S^E)/2], commissioned beside the registered services, under which a single next to a
+    vacancy is at home with probability cos²(t/2) at exposure t.
+15. **open.** A dated record that fixes the addressed charge among the protected readings independently of this row.
+    The electric readings entered the law on 3 December 2026 in commit `161baf823`, which also carries row 04
+    material. On the aggregates that the joined design protects an exchange of equal-load stocks preserves every one.
+16. **not claimed.** Persistence on a named observer's calibrated clock: journal versions fix no duration
     ([`tick_declaration_not_forced`](../../../../../Lean/Thermodynamics/PhysicalCalibrationImport.lean#L543)), so a
     lifetime in proper time needs the hand of [row 03](row_03.md) coupled to the later contacts (PR-175).
-14. **standard.** In ordinary physics the electron's stability is a statement about its type: charge is conserved and
+17. **standard.** In ordinary physics the electron's stability is a statement about its type: charge is conserved and
     no lighter state carries its charge, so it has nothing to decay into, while its wave packet spreads freely (any
     particle physics text, for example Griffiths, Introduction to Elementary Particles, chapter 1).
 
@@ -111,10 +145,20 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
 - **Quiet restoration** (links 2, 11). Declared in the first Reciprocal Seam specification. The joined design
   protected total load, charge, the collar's accepted fact and the service records, and an exchange of equal stocks
   preserves all of them ([addressed reference](../row_04/address_reference/README.md)).
+- **The declared quiet branch carries the persistence** (link 14, HOLD point). Open. The registered primary service
+  is the identity on every stock pair that contains a load-one stock, so no state of the candidate in the claimed
+  class has a heralded single that fails to persist. One candidate needs one definition of free evolution: the
+  specification registers the completed primary service, the booked whole-stock exchange and the field step, and the
+  continuous many-body exposure is commissioned beside them.
+- **The addressed charge among the protected readings** (link 15, HOLD point). Open. It is declared with the electric
+  comparison of 3 December 2026, in a commit that also carries row 04 material. No dated record fixes it without the
+  row 04 target.
 - **Sharp repair projection** (link 12). The conservative strict descent and quotient fixed-point rules predate
   this candidate. Ternary native loads and the binding of an ordinary gateway service to one material repair
   transfer those rules to the separately readable sharp load and charge. This does not choose the full quantum
-  channel. Idempotence and recoverability on that channel are not yet fixed independently for the stronger claim.
+  channel. For the charged single, the rank-one implication of link 13 gives the same local state under every
+  channel with that sharp support. For the coherent pair, idempotence and recoverability on that channel are not yet
+  fixed independently.
 - **Zero-current receipts** (link 5). Measured on the native release by two readers. With local charge conservation
   and the measured load they fix the sharp charge location even for a quiet service that copies the location.
 - **Charge calibration.** Declared: the comparator assigns −1 and 0 to the two weak levels ([row 01](row_01.md)).
@@ -130,7 +174,7 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
   [Level 4 instrument report](https://github.com/muellerberndt/large-defect-collider/blob/99e95f015a4f9751683e4ab60bfeb6d01fac87b4/science/level4_instrument/REPORT.md)
   runs the reader apparatus at all 218 strict births and 436 endpoints, a coverage of the apparatus that enlarges
   neither the service window nor a lifetime.
-- **Observer clock** (link 13): PR-175 (Partial) in the [register](../../../../../docs/registers/OBSERVABLES.json). The
+- **Observer clock** (link 16): PR-175 (Partial) in the [register](../../../../../docs/registers/OBSERVABLES.json). The
   light clock and the cap clocks of named observers on the complete small spheres
   ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light),
   [vacuum](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum)) could time a
@@ -152,6 +196,14 @@ The older [full reference return](../row_04/address_reference/README.md) and [ph
 test different observables. The charged-single conclusion requires neither complete addressed-reference return
 nor a pair-phase result.
 
+**The smallest step for each open link.** For link 14: the heralded single run under the registered whole-stock
+exchange (coupling 8, exposure π) and under the continuous contrast and exchange generator, with what persists
+reported. The same meter reads acceptance 1 at the original owner under the registered primary service and 0 under
+the inserted full exchange with a distinct peer, so it separates the outcomes. The alternative is the narrowed scope
+with the verdict `declared`. For link 15: a dated record that fixes the addressed charge among the protected readings
+without the row 04 target, or a proof that the protected readings contain every calibrated observable.
+[Open items and smallest steps](../../../../../openwave/4/charged_single/AUDIT.md#what-would-show-it)
+
 ## The challenge
 
 A reading of the row takes "free evolution" of "the particle state", and "Derrick escape" in the title, as a lump of
@@ -164,9 +216,14 @@ profile depends on the quiet service; the native restoration keeps both.
 ## Answer to OpenWave
 
 The native strict comparison makes a single identifiable by its two sharp readings `(1,−e)`. In free primary
-material repair the same owner reads those values again. The October strict-descent rule and November no-enabled
-fixed point force that result on the registered ternary, two-endpoint interface. The same measurements distinguish
-an inserted exchange. A separate retrospective Level 202 camera gives 414 matching birth-to-terminal comparisons,
-250 after at least one later ordinary contact. This is localized persistence on a finite native service window,
-not a calibrated lifetime, binding energy, or a claim about the coherent pair. The outgoing platform packet and
-prospective run remain outstanding.
+material repair the same owner reads those values again, and every other local stock reading at that address keeps
+its law, with any reference the observers keep (link 13). The registered primary service returns every stock pair
+that contains a load-one stock unchanged. The declared quiet branch therefore carries this persistence, together with
+the October strict-descent rule and the November no-enabled fixed point applied to the addressed charge reading of
+3 December 2026 on the registered ternary, two-endpoint interface. The same measurements distinguish an inserted
+exchange. A separate retrospective Level 202 camera gives 414 matching birth-to-terminal comparisons, 250 after at
+least one later ordinary contact. This is localized persistence on a finite native service window. It gives no
+calibrated lifetime and no binding energy, and it makes no claim about the coherent pair, the registered whole-stock
+exchange or the continuous contrast and exchange generator. Filing is on HOLD on two points: the declared quiet
+branch carries the persistence, and the choice ledger for the addressed charge reading is open. The prospective run
+is open.
