@@ -155,6 +155,25 @@ words.forEach((w,i) => {
   assert.equal(w.flux.reduce((s,n) => s+n*n,0),23);
 });
 
+// For each local parity query, expose only the named neutral spoke. Occupied
+// inputs have 2H = 17 I - X and the other two words have zero action.
+// With a +i phase at the spoke end, a pi/2 pulse followed by the home
+// occupancy query therefore reads |a_home - a_end|²/2 on every opening word.
+for (const [j, end] of neutralBasis.entries()) {
+  if (end === park) continue;
+  assert(bonds.some(([a,b]) => a===Math.min(park,end) && b===Math.max(park,end)));
+  for (const [i,word] of words.entries()) {
+    const {diagonal,outcomes} = column(word,[[park,end]]);
+    if (i===0 || i===j) {
+      assert.equal(diagonal,17);
+      assert.deepEqual(outcomes,[words[i===0 ? j : 0]]);
+    } else {
+      assert.equal(diagonal,0);
+      assert.deepEqual(outcomes,[]);
+    }
+  }
+}
+
 // An isolated charge/vacancy reference hand. Expose one side bond only.
 // The unaffected seams have identical electric energy on both sharp alternatives.
 const referenceHand = {charged_owner:lower, side_receivers:sideReceivers, flux_before:[], flux_after:[]};

@@ -21,6 +21,7 @@ HERE = Path(__file__).resolve().parent
 RECEIPT = HERE / "external-probe.json"
 INNER, OUTER = measure.stage.REFERENCE[1], 1597150002
 ACTION = 2
+CLOCK_RANGE = (0, 3)
 SHOTS = 2**29
 SEED = 26080931
 
@@ -192,19 +193,22 @@ def first_current_term(columns, openings, admitted):
     return None
 
 
-def independent_probabilities(columns, initial, admitted):
+def independent_probabilities(columns, initial, admitted, action=ACTION):
     row, col, values = [], [], []
     for i, (diag, *neighbors) in enumerate(columns):
         row.extend([i, *neighbors])
         col.extend([i]*(1+len(neighbors)))
         values.extend([diag, *([-1]*len(neighbors))])
     twice = coo_matrix((values, (row,col)), shape=(len(columns),)*2).tocsr()
-    evolved = expm_multiply(-1j*(ACTION/2)*twice, initial)
+    evolved = expm_multiply(-1j*(action/2)*twice, initial)
     return np.sum(np.abs(evolved[admitted])**2, axis=0)
 
 
 def interval(lo, hi, scale=10**11):
-    return [(lo*scale//1)/scale, -((-hi*scale)//1)/scale]
+    endpoints = [(lo*scale//1)/scale, -((-hi*scale)//1)/scale]
+    if not Q(str(endpoints[0])) <= lo <= hi <= Q(str(endpoints[1])):
+        raise ArithmeticError("The published decimal interval does not enclose its rational endpoints")
+    return endpoints
 
 
 def count_error(cap, err, shots=SHOTS):
@@ -215,8 +219,10 @@ def count_error(cap, err, shots=SHOTS):
     return Q(isqrt(q.numerator*grid**2//q.denominator)+1, grid) + Q(16, 3*shots)+err+Q(1,2**52)
 
 
-def clock_interval(count, halfwidth, shots=SHOTS):
+def clock_interval(count, halfwidth, shots=SHOTS, *, open_booking, shutter_booking):
     """Invert the shuttered guide on its commissioned first swing, 0 <= t <= 3."""
+    if open_booking != shutter_booking or not CLOCK_RANGE[0] <= open_booking <= CLOCK_RANGE[1]:
+        raise ValueError("Clock transfer requires matched bookings on the commissioned first swing")
     def clock(t):
         # Alternating Taylor enclosure for (1-cos(t))/2 on this branch.
         center = sum((-1)**(j+1)*t**(2*j)/factorial(2*j) for j in range(1,13))/2
@@ -224,8 +230,8 @@ def clock_interval(count, halfwidth, shots=SHOTS):
     result = []
     for lower in (True, False):
         target = Q(count, shots)+(-halfwidth if lower else halfwidth)
-        lo, hi = 0, 3_000_000
-        if not 0 < target < clock(Q(3))[0]:
+        lo, hi = (t*10**6 for t in CLOCK_RANGE)
+        if not clock(Q(CLOCK_RANGE[0]))[1] < target < clock(Q(CLOCK_RANGE[1]))[0]:
             raise ValueError("The reference hand left its monotone aperture")
         while hi-lo>1:
             mid = (lo+hi)//2
@@ -236,6 +242,55 @@ def clock_interval(count, halfwidth, shots=SHOTS):
                 hi = mid
         result.append(Q(lo if lower else hi, 10**6))
     return result
+
+
+def shutter_extra_turn(columns, opening, admitted, coherent, booked):
+    """Enclose the open guide after one unresolved full turn of its shutter clock."""
+    # 3.1415926535 < pi < 3.1415926536, so this rational exposure is
+    # within 10^-9 of 2+2*pi. The shutter probability is exactly periodic.
+    aliased = Q(8283185307, 10**9)
+    if ACTION != 2 or not CLOCK_RANGE[0] <= ACTION <= CLOCK_RANGE[1] < aliased:
+        raise ValueError("The extra turn must lie outside the commissioned first swing")
+    steps, degree, grid = 128, 24, 2**64
+    step = aliased/(2*steps)  # columns are twice the material generator
+    shift = (max(row[0]+len(row)-1 for row in columns)+1)//2
+    radius = step*max(abs(row[0]-shift)+len(row)-1 for row in columns)
+    if radius >= 3:
+        raise ArithmeticError("The alias Taylor segment exceeds its error budget")
+    # Horner evaluation of the short unitary Taylor polynomial. Every rounded
+    # complex vector adds at most sqrt(2*n)/(2*grid) in Euclidean norm.
+    # Horner propagates these errors by at most exp(radius)<21. Unitarity
+    # adds segment errors; both unnormalised input vectors stay below norm 2.
+    tail = radius**(degree+1)/factorial(degree+1)
+    delta = steps*(2*tail+21*Q(isqrt(2*len(columns))+1, 2*grid))
+    if delta >= Q(1, 4):
+        raise ArithmeticError("Cannot bound the intermediate vector norms by two")
+    selected = set(admitted)
+    rate = Q(max(sum((i in selected)!=(j in selected) for j in c[1:])
+                 for i,c in enumerate(columns)), 2)
+    err = delta*(2+delta)+rate*Q(1, 10**9)
+    numeric = independent_probabilities(columns, coherent, admitted, 2+2*np.pi)
+    bounds = []
+    for sign, check in zip((1,-1), numeric, strict=True):
+        real = [grid*int(i == opening[0]) for i in range(len(columns))]
+        imag = [sign*grid*int(i == opening[1]) for i in range(len(columns))]
+        for _ in range(steps):
+            a, b = real, imag
+            for k in range(degree, 0, -1):
+                den = k*step.denominator
+                da, db = advance(columns,b,shift), advance(columns,a,shift)
+                a = [u+(step.numerator*v+den//2)//den for u,v in zip(real,da,strict=True)]
+                b = [u+(-step.numerator*v+den//2)//den for u,v in zip(imag,db,strict=True)]
+            real, imag = a, b
+        p = Q(sum(real[i]**2+imag[i]**2 for i in admitted), 2*grid**2)
+        if not p-err <= Q(float(check)) <= p+err:
+            raise ArithmeticError("The independent extra-turn propagation misses its enclosure")
+        bounds.append((p-err,p+err))
+    lo, hi = bounds[0][0]-bounds[1][1], bounds[0][1]-bounds[1][0]
+    if not hi < 0 < booked:
+        raise ArithmeticError("The open guide did not reverse its phase contrast after a shutter turn")
+    return dict(action="2+2*pi", shutter_probability="sin(1)^2",
+                open_return_bounds=[interval(*b) for b in bounds], open_contrast=interval(lo,hi))
 
 
 def timed_contrast(probs, slopes, acceleration, err, times):
@@ -278,9 +333,10 @@ def real_mixtures(columns, opening, admitted, full, before, launched, shutter, r
                                   for k,p in zip(counts,probabilities,strict=True))):
         raise ArithmeticError("The current-free preparations do not resolve the predicted difference")
     diff = probabilities[0]-probabilities[1]
-    clock_p, clock_err = shutter
+    clock_p, clock_err, shutter_booking = shutter
     clock_counts = [int(rng.binomial(shots, float(clock_p))) for _ in probabilities]
-    times = [clock_interval(k,count_error(Q(1),clock_err,shots),shots) for k in clock_counts]
+    times = [clock_interval(k,count_error(Q(1),clock_err,shots),shots,
+                            open_booking=ACTION,shutter_booking=shutter_booking) for k in clock_counts]
     slopes = [(curves[0][3][i]+curves[1][3][1-i])/2 for i in (0,1)]
     return dict(other_neutral_site=before[2][0][3], original_material_mean=str(exact_means[0]),
                 after_launch_material_mean=str(exact_means[1]), shots_per_bank=shots,
@@ -367,7 +423,7 @@ def read(camera):
             raise ArithmeticError("The leading source-current coefficient changed")
         if not bridge and (predicted or leading is not None or abs(observed)>2*error):
             raise ArithmeticError("An isolated guide distinguished the source phases")
-        panels[name] = dict(load_gain=gain, source_probe_contact=bridge,
+        panels[name] = dict(load_gain=gain, source_probe_contact=bridge, booked_action=ACTION,
                             first_current_coefficient=leading, degree=degree,
                             probability_bounds=[interval(p-err,p+err) for p in probabilities],
                             count_error_upper=interval(0,error)[1],
@@ -379,8 +435,9 @@ def read(camera):
         if name == "shutter":
             # With only the guide bond active its free probability is sin²(t/2).
             # Each corresponding source cohort has its own exterior reference.
-            times = [clock_interval(k,error) for k in counts]
-            shutter = probabilities[0], err
+            times = [clock_interval(k,error,open_booking=panels["native"]["booked_action"],
+                                    shutter_booking=panels["shutter"]["booked_action"]) for k in counts]
+            shutter = probabilities[0], err, panels["shutter"]["booked_action"]
     probs, slopes, acceleration, err = native_curve
     real_panel = real_mixtures(native, opening, admitted, full, inputs, launches, shutter, rng)
     # On a fresh copy an isolated pi/2 exchange reads even the direction of
@@ -395,6 +452,9 @@ def read(camera):
                 original_material_mean=str(before),
                 after_launch_material_mean=str(after), electric_launch_work=str(final_electric[0]-initial_electric[0]),
                 booked_contact_action=ACTION, shots_per_bank=SHOTS, seed=SEED, readings=panels,
+                shutter_clock=dict(allowed_action=list(CLOCK_RANGE),
+                    transfer_premise="Each shuttered reference and its matching open cohort share one repeatable material action.",
+                    extra_turn=shutter_extra_turn(native,opening[:2],admitted,coherent,probs[0]-probs[1]-2*err)),
                 real_equal_work_mixtures=real_panel,
                 shutter_clock_actions=[interval(lo,hi,10**6) for lo,hi in times],
                 independent_clock_contrast=timed_contrast(probs, slopes, acceleration, err, times))

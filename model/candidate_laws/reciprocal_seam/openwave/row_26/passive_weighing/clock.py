@@ -129,8 +129,17 @@ def run():
         pass
     else:
         raise ArithmeticError("The reference comparison accepted an extra turn")
+    bank_count = sum(len(row["arrivals"])+len(row["local"]) for phase in ("training", "validation")
+                     for row in reader[phase].values())
+    for row in reader["held"].values():
+        bank_count += len(row["local_reference"]["counts"])
+        bank_count += sum(len(row[str(site)]["arrivals"]) for site in hand["side_receivers"])
+    bank_count += sum(len(bank) for panel in panels.values()
+                      for appointment in panel["moved_and_positive_y"] for bank in appointment)
+    bank_count += sum(map(len, slip))
     return dict(release=source["release"], run=source["run"], manifest_sha256=source["manifest_sha256"],
                 copies_per_bank=COPIES, seed=SEED, allowed_action=[0, MAX_ACTION],
+                total_binary_banks=bank_count, hoeffding_exponent=counts.HOEFFDING_EXPONENT,
                 squared_gaps=["1", "5/4"], actions=reader["actions"], stations=panels,
                 interstation_energy_allowance=counts.enclosure(0, extra)[1],
                 held_halfwidth_including_transfer=counts.enclosure(0, total)[1],

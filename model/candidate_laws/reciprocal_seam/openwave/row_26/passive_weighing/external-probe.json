@@ -41,6 +41,7 @@
     "native": {
       "load_gain": 8,
       "source_probe_contact": true,
+      "booked_action": 2,
       "first_current_coefficient": [
         5,
         "1/12"
@@ -77,6 +78,7 @@
     "shutter": {
       "load_gain": 8,
       "source_probe_contact": false,
+      "booked_action": 2,
       "first_current_coefficient": null,
       "degree": 203,
       "probability_bounds": [
@@ -110,6 +112,7 @@
     "half_load": {
       "load_gain": 4,
       "source_probe_contact": true,
+      "booked_action": 2,
       "first_current_coefficient": [
         5,
         "1/24"
@@ -141,6 +144,31 @@
       "predicted_contrast": [
         0.00024679702,
         0.00024679703
+      ]
+    }
+  },
+  "shutter_clock": {
+    "allowed_action": [
+      0,
+      3
+    ],
+    "transfer_premise": "Each shuttered reference and its matching open cohort share one repeatable material action.",
+    "extra_turn": {
+      "action": "2+2*pi",
+      "shutter_probability": "sin(1)^2",
+      "open_return_bounds": [
+        [
+          0.00778698315,
+          0.00778698516
+        ],
+        [
+          0.00786758884,
+          0.00786759085
+        ]
+      ],
+      "open_contrast": [
+        -8.06077e-05,
+        -8.060369e-05
       ]
     }
   },

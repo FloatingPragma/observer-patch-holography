@@ -16,8 +16,9 @@ HERE = Path(__file__).parent
 TRAIN = 2**32
 VALIDATE = 2**36
 HELD = 2**32
-SEEDS = (26320261, 26320262, 26320263, 26320264)
+SEEDS = (26320261, 26320262, 26320263, 26320264, 26320265)
 ENERGY_LIMIT = Q(1, 4)
+HOEFFDING_EXPONENT = 12
 
 
 def standards():
@@ -101,7 +102,8 @@ def probability_error(n, simulation_error):
     # Hoeffding with x=12 and an upward-rounded square root. The rational
     # allowance also covers projection to the nearest 12-decimal binomial input.
     scale = 10**15
-    return Q(isqrt(6*scale**2//n)+1, scale) + simulation_error + Q(1, 10**12)
+    radius = isqrt(HOEFFDING_EXPONENT*scale**2//(2*n))+1
+    return Q(radius, scale) + simulation_error + Q(1, 10**12)
 
 
 def certify(records, weights, n, simulation_error):
@@ -133,7 +135,7 @@ def run(calibration=None):
     if not np.array_equal(85.5*np.eye(4)-33*local[0]-local[1]+sum(local[2:]), material):
         raise ArithmeticError("The local reference must weigh the complete original material source")
     states = standards()
-    train_rng, validation_rng, held_rng, opposite_rng = [np.random.default_rng(s) for s in SEEDS]
+    train_rng, validation_rng, held_rng, opposite_rng, local_rng = [np.random.default_rng(s) for s in SEEDS]
     train = cohort(states, effects, local, TRAIN, train_rng)
     weights = fit(train, TRAIN)
     validation = cohort(states, effects, local, VALIDATE, validation_rng)
@@ -160,15 +162,24 @@ def run(calibration=None):
         if any(np.array_equal(np.array(state, dtype=complex), known) for known in states.values()):
             raise ValueError("A held preparation duplicates a calibration standard")
         truth = Q(sp.trace(state*exact_material))
-        panel = {"independent_material": str(truth)}
+        local_counts = observe(np.array(state, dtype=complex), local, HELD, local_rng)
+        local_read = reference(local_counts, HELD)
+        # Five local binary queries have coefficients -33, -1, 1, 1, 1.
+        local_halfwidth = 37*probability_error(HELD, 0)
+        if abs(local_read-truth) > local_halfwidth:
+            raise ArithmeticError(f"The held local meter misses the original energy for {name}")
+        panel = {"independent_material": str(truth),
+                 "local_reference": {"counts": local_counts,
+                                     "energy": enclosure(local_read-local_halfwidth, local_read+local_halfwidth)}}
         for owner, port, generator in ((c["receiver"], effects, held_rng),
                                        (c["paired_receiver"], c["paired_effects"], opposite_rng)):
             # Each port accepts its own six terminal words. The opposite station
             # receives no training banks and uses the first station's weights.
             hits = observe(np.array(state, dtype=complex), port, HELD, generator)
             estimate = decode(hits, weights, HELD)
-            if not estimate-halfwidth <= truth <= estimate+halfwidth:
-                raise ArithmeticError(f"The independent material tally misses {name} at {owner}")
+            if (abs(estimate-truth) > halfwidth or
+                    abs(estimate-local_read) > halfwidth+local_halfwidth):
+                raise ArithmeticError(f"The exterior reading disagrees with the source for {name} at {owner}")
             panel[str(owner)] = dict(arrivals=hits, energy=enclosure(estimate-halfwidth, estimate+halfwidth))
         held[name] = panel
     return dict(neutral_basis=basis, actions=list(map(int, c["actions"])),

@@ -7,10 +7,46 @@ import unittest
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing import clock, counts, passive
+from model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing import clock, counts, external_probe, passive
 
 
 class PassiveWeighingTest(unittest.TestCase):
+    def test_guide_clock_requires_matching_first_swing_bookings(self):
+        hits = 708_073
+        width = Q(1, 10**4)
+        shots = 10**6
+        lo, hi = external_probe.clock_interval(hits, width, shots, open_booking=2, shutter_booking=2)
+        self.assertLess(lo, 2)
+        self.assertGreater(hi, 2)
+        for opened, shuttered in ((2, 1), (4, 4), (-1, -1)):
+            with self.subTest(opened=opened, shuttered=shuttered), self.assertRaisesRegex(ValueError, "bookings"):
+                external_probe.clock_interval(hits, width, shots, open_booking=opened, shutter_booking=shuttered)
+
+    def test_local_parity_reader_and_held_meter(self):
+        source = json.loads(passive.SOURCE.read_bytes())
+        birth = source["neutral_basis"].index(1597149965)
+        local = counts.local_meter(birth)
+        for end in range(1, 4):
+            # Propagate the home query backwards through the signed phase and
+            # half exchange. The common phase of the two occupied words cancels.
+            h = np.array([[8.5, -.5], [-.5, 8.5]])
+            e, v = np.linalg.eigh(h)
+            pulse = (v*np.exp(-1j*e*np.pi/2))@v.T
+            reader = np.zeros(4, dtype=complex)
+            reader[[0, end]] = pulse[0] * np.array([1, 1j])
+            np.testing.assert_allclose(np.outer(reader.conj(), reader), local[1+end], atol=2e-15)
+        meter = json.loads((counts.HERE/"counts.json").read_bytes(), parse_float=Q)
+        n = meter["copies_per_bank"]["held"]
+        width = 37*counts.probability_error(n, 0)
+        for panel in meter["held"].values():
+            record = panel["local_reference"]
+            values = counts.binary_counts(record, "counts", n, 5)
+            mean = counts.reference(values, n)
+            lo, hi = record["energy"]
+            self.assertLessEqual(lo, mean-width)
+            self.assertGreaterEqual(hi, mean+width)
+            self.assertLessEqual(abs(mean-Q(panel["independent_material"])), width)
+
     def test_complex_sources_and_both_physical_ports(self):
         source = json.loads(passive.SOURCE.read_bytes())
         c = passive.calibration()
