@@ -132,7 +132,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Journal.** What a simulated observer keeps of the readings that reach it. Version 0 holds its own reading, and each later version copies every reading its neighbors' previous versions held and it lacked, with the supplier noted. At version r it holds the readings of exactly the cells within r gateways, and the first comparison that adds nothing seals it.
 
-**Lag record.** A comparison of a field with itself some number of repairs later. Lag records give space its third direction: weighting the longer lags more heavily carries the screen's field inward, the deeper the coordinate the longer the lags, as the exponential of minus the depth times the square root of the screen operator. On the complete small spheres the third direction is read as the size of an observer's cap.
+**Lag record.** A comparison of a field with itself some number of repairs later. Lag records give space its third direction: weighting the longer lags more heavily carries the screen's field inward, the deeper the coordinate the longer the lags, as the exponential of minus the depth times the square root of the screen operator. On the complete small spheres the stored history spreads over the screen's two directions, and like every finite order it can also be drawn in three directions of space.
 
 **Lagrangian.** A function of configurations and their rates, or a field density, whose action gives equations of motion. It compresses dynamics, and it comes last: every symbol on the Standard Model's line has an account in the structure before the line is written. Different lines can compress the same histories, so the line is a summary and the histories are the evidence.
 
@@ -160,13 +160,13 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Normal form.** A state with no move left to make. When repair terminates and is confluent, every order of repairs from a given start reaches the same one. A patch with nothing to do knows that about itself and nothing about the rest.
 
-**Observer.** A bounded system that reads its boundary, keeps records, acts on what it reads and carries all of it forward: an algebra of questions bounded by its interface, a record algebra at its center, an interface that behaves the same way every time, and a state fixing the odds. A thermostat qualifies. Being an observer takes no mind.
+**Observer.** A bounded system that reads its boundary, keeps records, acts on what it reads and carries all of it forward: an algebra of questions bounded by its interface, a record algebra at its center, an interface that behaves the same way every time, and a state fixing the odds. A thermostat qualifies. Being an observer takes no mind. In the simulated world an observer reads, compares the reading with its memory, updates its memory and its next move, and commits a record that never changes afterward; a reading counts as an observation when a different content, with the same records behind it, would change what the observer does next.
 
 **Orbit.** Every place the moves in a group can send one thing. The four corners of a square make one orbit under its eight moves, the four edge midpoints make another, and nothing carries a corner into the second set.
 
-**Order.** Precedence between events: one comes before another when a chain of certified reads runs from the first to the second. Events with no chain between them have no order, and numbering them anyway creates none.
+**Order.** Precedence between events: one comes before another when a chain of certified reads runs from the first to the second. Events with no chain between them have no order, and numbering them anyway creates none. Observers who match their copies of each record and admit no loop find exactly one least order that all their records witness; agreeing in pairs alone can close a loop.
 
-**Ordering fraction.** Of all the pairs of events inside a causal diamond, the share in which one could have influenced the other. It is a half with one direction of space, eight thirty-fifths with two and a tenth with three, which makes it a dimension meter that needs no ruler.
+**Ordering fraction.** Of all the pairs of events inside a causal diamond, the share in which one could have influenced the other. For events scattered at random through flat spacetime it is a half with one direction of space, eight thirty-fifths with two and a tenth with three, which makes it a dimension meter that needs no ruler. For an order with a structure of its own, such as the journals of the simulated spheres, the fraction measures no dimension.
 
 **Overlap rule.** Two accounts have to match where both parties look, and nowhere else. Alice's brown table and Bob's waxy one never have to be reconciled.
 
@@ -216,6 +216,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Selector.** What settles an ambiguous fiber, where every record in existence is already satisfied and repair has nothing left to bite on. Which repair law gets run by the observers capable of running one is a selector.
 
+**Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Which drawing matches what instruments read in every small region is work in progress.
+
 **Spin.** A two-outcome measurement with a direction attached. Aim the magnet however you like and the atom answers with one of exactly two deflections, and the aim is the only thing you choose. Every quantum of matter holds one such direction, a pointer with two settings, and a full turn negates it. Gauss's law cancels the signs on its slots, its transport and the reference, so the world comes back with one minus sign for each quark and lepton, which is spin one half. A twist with no quantum in it, a ripple and the reference come back unchanged, with whole-number spin. Since exchanging two identical particles is the same loop as turning one of them once, identical fermions anticommute and exclude each other.
 
 **Static rule.** The repair, its record law and its memory law, which do not change anywhere in the history. What changes is the history. Every law of physics is a pattern the static rule cannot erase: conserved totals, the slow band, loop residues and settled records.
@@ -226,7 +228,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Temperature.** The exchange rate between energy and questions, in joules per bit. Three hundred kelvin sets that rate at 2.87 joules divided by ten to the twenty-first, for each yes-or-no question a record settles.
 
-**Tick.** One committed record of an observer, one Planck time. No record fixes that length; the construction declares it.
+**Tick.** One committed record of an observer, one Planck time. No record fixes that length; the construction declares it. Each observer's clock reads zero at its own first record, and no clock belongs to the world as a whole. On the simulated law extended by a mass, readers compared at equal numbers of ticks gather different phases, which is how gravity shows up on these clocks.
 
 **Tsirelson ceiling.** The quantum ceiling on the four-question score, 2 times the square root of 2, a winning fraction of about 85.36 percent. Answer sheets, and every written record with its answers fixed on each side, top out at 2, or 75 percent. A world that only forbade signalling would allow scores above the ceiling; non-commuting questions and a state put it at 2√2 exactly.
 

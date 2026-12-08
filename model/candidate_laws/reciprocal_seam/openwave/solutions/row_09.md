@@ -33,20 +33,26 @@ The same observation in an OPH universe, on the tested law:
 ## The chain
 
 1. **Matter as persisting records.**
-   [`hyp:defect`, particle paper L113](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L113):
+   [`hyp:defect`, particle paper L113](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L120):
    unstable species may be internal excitations; creation, transport and detection are operations of one source; one
    energy and clock dictionary. **Declared** (hypothesis).
 2. **A decay with a charged and a neutral product.**
-   [`sec:rs-pair`, fragment L99](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L99).
+   [`sec:rs-pair`, fragment L99](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L100).
    **Measured**: 20 of 20 strict births on Level 2 give one occupied neutral and one −e single (12 neutral at the former
    double, 8 at the former vacancy; [flux daughter](../row_09/FLUX_DAUGHTER.md)); all 426 complete strict births on the
-   Level 202 radius-3,000 shard give an occupied neutral ([shard receiver](../row_09/SHARD_RECEIVER.md)). Reading the
+   Level 202 radius-3,000 shard give an occupied neutral ([shard receiver](../row_09/SHARD_RECEIVER.md)). The sharp
+   charge camera of the archived Level 2 sphere reads the same split at its 20 repaired gateways: 12 record a change
+   of +e at the former double and −e at its peer, 8 record zero at both ends, and at every cell the change of charge
+   equals the sum of its outward link changes ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)). Reading the
    strict birth as the decay and the upper half as the neutral daughter is an interpretive identification:
    **declared**.
-3. **Charge zero.** [`prop:rs-gauss`, fragment L251](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L251),
+3. **Charge zero.** [`prop:rs-gauss`, fragment L251](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L334),
    Lean [`ReciprocalSeam.SeamField.preserves_budget`](../row_01/seam_field/SeamField.lean#L8): **proved**. A neutral
    upper delivery at Level 202 reads −0.00023 (95%: −0.03459 to +0.03570)
-   ([fragment L215](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L215)): **measured**.
+   ([fragment L215](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L347)): **measured**.
+   Along the record clock of each strict pair a gauge-invariant pointer reads the stock charges 0, 1 and −3 in thirds
+   repeatably; the charge replay over 51 preparations holds 56,196 local charge records with peer receipts
+   ([E17](https://ldc.floatingpragma.ai/evidence.html#E17)).
 4. **The product leaves its birth seam.** Lean [`upper_stays_left`](../row_09/NeutralRelease.lean#L18) and
    [`upper_stays_right`](../row_09/NeutralRelease.lean#L21) in `ReciprocalSeam.NeutralRelease`: an ordinary contact
    leaves an upper stock in place; **proved**. Measured: 19 later ordinary comparisons at the neutral endpoint, 0 charge
@@ -54,7 +60,7 @@ The same observation in an OPH universe, on the tested law:
 5. **The parent fixes only the sum of the daughters' energies.** [`primary_sum`](../row_09/NeutralRelease.lean#L31) and
    [`fixed_parent_distinct_neutral`](../row_09/NeutralRelease.lean#L44): the same parent and the same totals admit
    neutral shares 1/1000 and 1/2.
-   [`thm:rs-mass-identifiability`, fragment L451](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L451)
+   [`thm:rs-mass-identifiability`, fragment L451](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L626)
    ([`history_phase_invisible`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L27),
    [`work_difference_invariant`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L38)): a common
    energy per unit of load is invisible to every native record. **Proved.**

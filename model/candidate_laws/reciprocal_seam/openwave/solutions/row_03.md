@@ -36,22 +36,28 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
 ## The chain
 
 1. **proved.** Consensus normal form, `thm:confluence`
-   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)): the click
+   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1022)): the click
    records are shared records.
 2. **proved.** Observer clocks. [`ClockComparison.lean`](../../../../../Lean/Time/ClockComparison.lean#L106):
    `calibration_unique` (two shared events fix the positive affine comparison of two clocks) and
    `affineConsistent_iff_crossMultiplication` (a third event tests it).
    [`PhysicalCalibrationImport.lean`](../../../../../Lean/Thermodynamics/PhysicalCalibrationImport.lean#L543)
    `tick_declaration_not_forced`: journal versions fix no duration. **declared:** the clock exposures of booked swaps
-   and pulses (`sec:supplied`, [flagship line 3014](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3014)).
+   and pulses (`sec:supplied`, [flagship line 3014](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3205)).
+   **declared** for the strict-pair experiment below: each owner counts one tick per committed record from its home
+   record ([clock record](../../CLOCKS.md)), and one field step runs per comparison round, with joint readings at equal
+   record counts. A sealed catalogue supplies no further ticks; a longer trace needs a continuing record program with a
+   finite record horizon, one time-homogeneous completely positive transition on code, program memory and record
+   register whose active steps each write one outcome and apply, as their phase part, the reference modular
+   automorphism at θ/log 3 for a phase step θ.
 3. **proved, exact.** Cell levels, `thm:rank-three`
-   ([flagship lines 1262 to 1281](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262)): the
+   ([flagship lines 1262 to 1281](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1361)): the
    twelve-port adjacency has eigenvalues 5, √5, −1, −√5 with multiplicities 1, 3, 5, 3, so the cell generator
    (5I − A)/2 has levels 0, Δ, 3 and (5 + √5)/2, and the three-direction band sits at Δ (join "Three-dimensional
-   carrier completion", [line 2943](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2943):
+   carrier completion", [line 2943](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3146):
    "the clock reads that band").
 4. **proved, exact.** The click law, `sec:cell-clock`
-   ([flagship lines 1406 to 1412](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1406)):
+   ([flagship lines 1406 to 1412](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1496)):
    fresh cosine and sine preparations give port-zero arrival probabilities 1/6 + cos(Δt)/(4√3) and
    1/6 + sin(Δt)/(4√3) at exposure t. It follows from link 3: port zero carries weight 1/12 in the uniform mode and
    1/4 in the slow mode aligned with it, so an equal superposition gives (1/12 + 1/4)/2 = 1/6 plus a beat of amplitude
@@ -59,7 +65,7 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
 5. **measured.** The observers' fits contain Δ: Level 10, 1.381997 (1.381823 to 1.382175) outbound and 1.381940
    (1.381837 to 1.382028) on the corrected round trip, simultaneous 99%; Level 13, 1.381955 to 1.381978 at 95%;
    2,273,398 bookings in the Level 202 region, 1.382059 (1.381818 to 1.382284)
-   ([flagship lines 1413 to 1420](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1413);
+   ([flagship lines 1413 to 1420](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1503);
    [clock results](../../clocks/results.json)).
 6. **measured.** Frequency rigidity, with a held-out transfer. From 3,528,248 Level 10 bookings, 0.1151656 revolutions
    per booked π/6 pulse (99%: 0.1151510 to 0.1151808) predicts all 32 held-out click counts of 2,438,364 bookings in
@@ -67,7 +73,7 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
    ratio lies in 0.999752 to 1.000186. The Level 202 rate predicts all eight click fractions of 12,831 formed-pair
    bookings on Level 13. A beacon's turns read on the central hand at period ratio 0.999975 (0.999103 to 1.000848);
    doubling only the central exposure gives 0.499981
-   ([flagship lines 1422 to 1435](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1422)).
+   ([flagship lines 1422 to 1435](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1512)).
    Nothing drives the beat during the exposure except the reader's own hand. The fresh preparation and the booked
    exposure are declared (link 2).
 7. **proved,** on the declared Lorentz module.
@@ -78,14 +84,14 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
    `outcome_phase_invisible` (a common phase changes no outcome). Gives: the de Broglie rest phase belongs to the
    effective plane-wave description, and what an observer records of it is a beat between two alternatives.
 8. **proved,** on the programmed scalar instrument. `thm:scalar-limit`
-   ([flagship lines 1349 to 1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1349)): on
+   ([flagship lines 1349 to 1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1427)): on
    the cyclic plane of the equal coin the walk rotates through E(θ) and e*Uⁿe = cos(nE). The probability that the
    detector finds the prepared code again is cos²(nE) = ½ + ½cos(2nE). At zero momentum E = hω0 + O((hω0)³), with the
-   rest frequency ω0 = π|s|/L ([line 1388](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1388)).
+   rest frequency ω0 = π|s|/L ([line 1388](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1480)).
    Read on the instrument's fair material clock, every event probability at t = 2rh lies within
    tε/h + B²th + Pr(N_r > C) of the Klein–Gordon value. Gives: the detection probability trembles at 2ω0, twice the
    rest frequency, on the instrument's own clock. **declared:** routing, order of contacts, private register and clock
-   cadence ([lines 1399 to 1401](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1399)).
+   cadence ([lines 1399 to 1401](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1489)).
 9. **standard.** A Klein–Gordon or Dirac field at rest evolves as cos(ω0t) = (e^{iω0t} + e^{−iω0t})/2, and every
    probability read on it beats at 2ω0 = 2mc²/ℏ. The beat is the difference of two branch energies, unchanged by a
    common energy shift (Schrödinger 1930; Bjorken and Drell, Relativistic Quantum Mechanics, chapter 3).
@@ -109,11 +115,11 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
     one action unit `κ` per record, the same `κ` for every pair, with no exposure booked (experiment below). It prices
     the pair's gap, not the cell's, and `κ` is declared.
 11. **not yet shown.** The programmed scalar's chart and limit from the law's own records
-    ([flagship line 2913](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2913)), so that the
+    ([flagship line 2913](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3107)), so that the
     beat of links 4 to 6 and the tremble of link 8 belong to one excitation in one effective description.
 12. **not yet shown.** The gap identified with the rest energy of the excitation that [row 02](row_02.md) weighs
     (PR-156), and seconds: one booked pulse of one Planck time would turn the hand 2.1362 × 10⁴² times per second
-    ([flagship line 1452](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1452)).
+    ([flagship line 1452](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1542)).
 
 ## The premises
 
@@ -177,7 +183,7 @@ six lines, and on the port-zero load after an unread exposure it returns −0.79
 examined read no positive β, and the registered native two-station load records fit no contrast temperature
 ([record](../row_02/NATIVE_ENTROPY_REFERENCE.md)), so a positive β on the port-zero frames is not yet shown. The
 reference needs a process with feedback on the modes of the hand, such as a repair or the memory refresh of the flagship
-([lines 1212 to 1216](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1212)). The other route
+([lines 1212 to 1216](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1299)). The other route
 is a recoil on a mass shell ([row 02](row_02.md)). The same record serves row 02, as the work standard that a
 vacuum-referenced weighing needs.
 
@@ -186,18 +192,21 @@ registered settlement of the complete Level 1, 3 and 4 spheres on the [declared
 construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres). A strict birth displaces the
 field on its seam by one charge unit, and the pair is held with no exchange booked between birth and reading.
 Observers: the owner of each pair reads its phase and quadrature readers at its own record counts `v`. Comparison: the
-beat that the owner reads against the energy that the step's conserved form gives the pair's static field. The owner
-reads `(1 + V cos Θ(v))/2` in phase and `(1 + V sin Θ(v))/2` in quadrature, with `Θ(v) = v θ_G + Φ_r(v)`. The phase
-advances per record by `θ_G = (h/2κ)‖d_G‖²`, the pair's Coulomb energy over `κ` per field step, for every strict pair
-off a bridge seam: 3, 57 and 210 pairs on Levels 1, 3 and 4, with κ-free rates `κθ_G/h` from 2.996 to 4.014 on
-Level 4. One `κ` serves every gap. The remainder is bounded, `|Φ_r| ≤ 0.030` rad at `κ = 18` on all three levels, so the beat is rigid on the
-owner's clock: the principal pair of Level 4 advances by `θ_G = 0.0631449` per record at `κ = 18` and reads
-`Θ(95) = 6.000029` rad against 5.99877 from its rate. Controls that can fail: a parked pair reads 1 in phase and 1/2 in
-quadrature at every version, and a schedule of one step per received origin reads `Θ(3) = 0.747088` against 0.207366.
-At three standard errors the reader separates the record schedule from parking with 237 replays and from the
-per-origin schedule with 3 (Level 4, last record). A pair on a bridge seam keeps its visibility at every `κ`, and its
-rate is a convention ([strict pairs in the
-field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)).
+beat that the owner reads against the energy that the step's conserved form gives the pair's static field. With the
+declared quantization (action unit `κ`), the locality assumption of its electric factor and one field step per record,
+the reader law gives `(1 + V cos Θ(v))/2` in phase and `(1 + V sin Θ(v))/2` in quadrature, with `V = e^{−Γ}` and
+`Θ(v) = v θ_G + (1/κ) Σ_j g_j sin(v φ_j)`. The phase advances per record by `θ_G = (h/2κ)‖d_G‖²`, the pair's Coulomb
+energy over `κ` per field step, with `‖d_G‖² = 9 R_eff` for the resistance `R_eff` across the pair's seam and
+`κΘ(1) = 3/2` for every pair. One `κ` serves every gap. The radiative remainder obeys `|Θ(v) − v θ_G| ≤ Σ_j g_j/κ`,
+and `e^{−2 Σ_j g_j/κ} ≤ V ≤ 1`, so the beat is rigid on the owner's clock up to that bound. Independent two-mode Fock
+controls agree with these formulas below 8 × 10⁻¹⁵ at 48 levels per mode
+([E09](https://ldc.floatingpragma.ai/evidence.html#E09)). The observer protocol ran on every strict pair of the
+registered seed and sixteen further seeds at each level, 51 preparations and 4,683 pairs: every pair reads phase 1 at
+birth, link 1/2 and a third read of 3/4, by exact rational branch enumeration
+([E17](https://ldc.floatingpragma.ai/evidence.html#E17)). Controls that can fail: a parked pair reads 1 in phase and
+1/2 in quadrature at every record. The phase reading depends on the declared schedule, since one field step per
+received origin assigns other step counts to the same records. On a bridge seam `V = 1`; the step leaves the seam
+factor there free, and the locality assumption `a = 0` gives `θ_G = 9h/(2κ)`.
 
 Outcome: the relation of link 10 holds on the gap of a strict pair, on the declared construction, and link 10 stays
 open for the cell's gap. On that construction a strict pair gives its owner a frequency-rigid beat,
@@ -233,8 +242,8 @@ description on the instrument's own clock. Measured, on release `20261201-versio
 On one cell a commissioned battery gains rungs at the six lines that the owner reads on its own hand. The construction
 supplies that agreement, since the rung of the battery is a rate on the owner's booked exposure, and it prices no
 energy. On the declared construction of the quantized field each strict pair gives its owner a second beat, rigid
-within 0.030 rad, whose rate per record is the pair's field energy over one action unit `κ`, the same `κ` for every
-pair, with no exposure booked; the quantization, `κ`, the schedule and the clock are declared there, and the pair is
-static. Not yet shown: an independent energy reading of the cell's gap, whose deciding record is the populations of the
+up to a bounded radiative remainder, whose rate per record is the pair's field energy over one action unit `κ`, the
+same `κ` for every pair, with no exposure booked; the quantization, `κ`, the schedule and the clock are declared
+there, and the pair is static. Not yet shown: an independent energy reading of the cell's gap, whose deciding record is the populations of the
 port-zero frames in a reference that the law's own process leaves; the same tremble from the law's own records; a
 released excitation; and a gap identified with the rest energy that row 02 weighs.

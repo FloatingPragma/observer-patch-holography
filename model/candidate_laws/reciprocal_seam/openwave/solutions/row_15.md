@@ -20,7 +20,7 @@ E² − c²p² from recoil, ranging and clock records, and converts with one anc
 1. **open (first open link)** Identified proton and neutron: [row 13](row_13.md), link 5; ordered on one reference:
    [row 14](row_14.md).
 2. **proved** Native mass identifiability
-   ([flagship `tab:joins`, L2976-2978](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2976);
+   ([flagship `tab:joins`, L3107-3109](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3107);
    [`history_phase_invisible`, `work_difference_invariant`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L27)):
    no native record fixes an energy per unit of load; weighing needs a recoil or a vacuum-referenced cost.
 3. **open** Rest energy above vacancy on a translation branch of each composite (PR-156 Open). The
@@ -28,7 +28,7 @@ E² − c²p² from recoil, ranging and clock records, and converts with one anc
 4. **proved** Mass shell: Lean
    [`fourMomentum_time_sq_eq_mass_sq_add_spatial`](../../../../../Lean/Geometry/MassShellKinematics.lean#L70).
 5. **open** Clock and energy calibration, map M2
-   ([flagship L3034-3036](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3034); PR-15 Open):
+   ([flagship L3243-3245](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3243); PR-15 Open):
    one conversion for both species, fixed elsewhere, with the difference as a second number that can miss.
 6. **standard** Once a confining gauge theory with its running coupling is fixed, the nucleon rest energies follow from
    it with one dimensionful anchor (lattice QCD).

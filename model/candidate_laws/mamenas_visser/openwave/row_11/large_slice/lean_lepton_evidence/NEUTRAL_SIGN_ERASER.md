@@ -14,7 +14,7 @@ On each offered start keep the terminal label projection, signed charge change a
 
 For the coherent instrument the exact held contrast ranges from 0.03824 to 0.16703, and the accepted charge event occurs on 15.32% to 17.91% of starts. With one route open the contrast is zero. Copying the sign labels before the analyzer halves every joint rate and preserves the relative contrast, with conditional fidelity below 0.930 in the held banks. Copying the terminal neutral line preserves the full rates and brings fidelity to one half. Two banks use $2^{28}$ simulated starts per setting, with disjoint phase-calibration probes. The retained sign control distinguishes true transfer of the two-line phase from a tag-dependent acceptance rate.
 
-This establishes the coexistence of phase and a matching-dependent signed transfer on the prepared coherent instrument. A flavour identification on the native run requires independently identified charged partners and a native operation supplying the same observable comparison. [Finite charged-current dictionary](../../../../../../../Lean/Screen/ChargedCurrentDictionary.lean) · [OPH flavour premise](../../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L647)
+This establishes the coexistence of phase and a matching-dependent signed transfer on the prepared coherent instrument. A flavour identification on the native run requires independently identified charged partners and a native operation supplying the same observable comparison. [Finite charged-current dictionary](../../../../../../../Lean/Screen/ChargedCurrentDictionary.lean) · [OPH flavour premise](../../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L331)
 
 From the research root:
 

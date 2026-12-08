@@ -30,12 +30,13 @@ closed cuts about a centre fixed by the composite's own records, with radii from
    inventory: tag sizes [2, 2, 3] (charged) and [2, 3, 3] (neutral) in
    [tagged-composites.json](../row_13/tagged-composites.json).
 3. **open** Rest energy above vacancy, needed for unequal inventories: a recoil or a vacuum-referenced dispersion
-   ([flagship `sec:mass`, L1897-1935](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1897);
+   ([flagship `sec:mass`, L1954-1992](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1954);
    row 02).
 4. **standard** Kinematics: an equal-inventory release Q = m_n − m_p − m_e > 0 with m_e > 0 gives m_n > m_p.
 5. **proved** Gauss on nested cuts: [`preserves_budget`](../row_01/seam_field/SeamField.lean#L8),
    [`enclosing_turn`](../row_12/StringEndpoint.lean#L28); needs the balanced opening record of [row 12](row_12.md),
-   link 9, **open**.
+   link 9, **open**. On the archived Level 2 sphere the sharp charge camera finds at every cell a change of charge
+   equal to the sum of its outward link changes ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
 6. **open** Shell radii from an independent ruler (PR-160 Partial; rows 20, 29) and a centre fixed beforehand. On
    another law the choice of centre reversed both shell signs (OW-14 entry of the
    [official criteria](../../../../evaluation/openwave_criteria.json)).
@@ -48,13 +49,11 @@ closed cuts about a centre fixed by the composite's own records, with radii from
   [exact test of this premise](../premises/free_body/README.md) sets row 14 to not yet shown: equal inventories make the
   ordering offset-free, unequal ones wait on row 02's route.
 - PR-15 (Open) for any energy unit; the balanced opening record of row 12; a ruler (PR-160). On the complete small
-  spheres observer 0 reads the range of a source station from the arrival of its light pulse on its own seams, with a
-  held-out median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one, for stations
-  between 0.1π and 0.8π of its light sky
-  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
-  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). Shell radii in
-  that unit need the same ranging at the scale of the composite's ports, below the calibrated span, about a centre
-  fixed beforehand.
+  spheres the field of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+  travels at c·tick = h√(3/2)Δ to leading order in every direction of a regular patch, and 48 paired pulse tests read
+  its predicted signed response ([E20](https://ldc.floatingpragma.ai/evidence.html#E20)). For ranges the remaining
+  link is the experiment that reads range and bearing with a stable angle estimator on the complete sphere. Shell radii
+  in that unit need the same ranging at the scale of the composite's ports, about a centre fixed beforehand.
 
 ## The experiment
 

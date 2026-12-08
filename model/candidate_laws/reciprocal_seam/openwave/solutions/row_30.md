@@ -27,17 +27,17 @@ stays the same when O turns the bearing of the launch.
 ## The chain
 
 1. **One public history and an agreed order.** `thm:confluence` ([flagship
-   L976-982](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L976), journals
-   [L1017-1033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1017)),
+   L1021-1027](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1021), journals
+   [L1027-1043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1027)),
    `thm:source-causal-precursor` ([flagship
-   L1539-1566](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1539)); Lean
+   L1605-1632](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1605)); Lean
    [`newman_unique_nf`](../../../../../Lean/ObserverPatchHolography/AbstractRewriting.lean#L97),
    [`Geometry.SourceDerivedSpacetimeCarrier`](../../../../../Lean/Geometry/SourceDerivedSpacetimeCarrier.lean). Each
    observer holds one complete journal under every maximal accepted schedule, and the journals form a finite causal set
    whose heights are no clock. **proved**; **measured**: eight dispatch orders, one set of journals ([flagship
-   L1035-1037](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1035)).
+   L1072-1074](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1072)).
 2. **A clock.** Flagship `sec:cell-clock`
-   ([L1405-1453](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1406)): each cell beats at
+   ([L1496-1544](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1496)): each cell beats at
    (5 − √5)/2 per booked exposure. `thm:two-frequency-records` ([spacetime paper
    L953-966](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L953);
    Lean [`common_random_time`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean#L63)):
@@ -58,43 +58,47 @@ stays the same when O turns the bearing of the launch.
    sides along the gateway directions, a property of the wiring that stores the records; the test identifies no signal
    and reads no limiting speed. The two directions of the charts describe where the records are stored, and neither
    ruler has a unit of time. Light of the
-   [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) supplies a clock,
-   a ruler and a limiting speed on the complete small spheres
-   ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)). Under
-   the declared schedule of one field step per tick of every station, the arrival notes of observer 0's pulse follow
-   one speed, t = t0 + k(R/c)θ with k from 0.990 to 0.995 on Levels 4 to 7, and observer 0 reads ranges from arrival
-   steps and bearings from three seam records, with held-out median errors of 1.4 % and 2.8° on the regular screen and
-   7.9 % and 10.3° on the registered seed at Level 4. These light records measure two directions of space on a closed
-   sphere: the angle excess of light triangles follows the enclosed area over R², and the lines of observer 0's own
-   record give R/c = 25.91 ticks at Level 4. **measured** on a **declared** construction.
+   [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) supplies a clock
+   and a limiting speed on the complete small spheres. Away from the twelve pentagons a fully enrolled chart is a
+   triangular lattice of face spacing Δ, and under the declared schedule of one field step per comparison round, with
+   one tick per committed record, the wave of the field travels at c·tick = h√(3/2)Δ to leading order, the same in
+   every direction; under regular refinement every fixed modal frequency of the step converges to c√μ_j, with μ_j the
+   Laplacian eigenvalues of the surface ([evidence entry E10](https://ldc.floatingpragma.ai/evidence.html#E10)).
+   Observer 0's unit kick on its first nonbridge seam s changes the readings of the two owners of the receiving seam j
+   by −h²(CA⁻¹Cᵀ)_js and its opposite in all 48 paired tests on Levels 1, 3 and 4 ([evidence entry
+   E20](https://ldc.floatingpragma.ai/evidence.html#E20)). The sphere is closed with two directions: twelve conical
+   vertices carry a deficit of π/3 each, 4π in all, and a geodesic triangle that avoids them has an angle excess equal
+   to the deficits it encloses. Range and bearing read with this light, with a stable angle estimator on the complete
+   sphere, are the remaining experiment. **proved** for the speed and the curvature, **measured** for the pulses, on
+   a **declared** construction.
 4. **Three directions.** `thm:rank-three` ([flagship
-   L1262-1274](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262); Lean
+   L1361-1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1361); Lean
    [`portGram_eq_four_p3`](../../../../../Lean/Screen/PortGramRepairBand.lean#L54)): one cell's slow response has three
    independent directions. **proved**; "the federation needs its own observation map" ([flagship
-   L1295-1296](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1295)). On a programmed scalar
+   L1394-1395](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1394)). On a programmed scalar
    instrument on the same carrier, observers recover three directions from anonymous detector counts: largest
    discrepancy 0.001022 within a tolerance of 0.01, and a chart with two directions errs by at least 0.11377 (flagship
-   `sec:blind-chart`, [L1300-1334](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1301)).
+   `sec:blind-chart`, [L1400-1434](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1400)).
    **measured**; the routing is **declared**.
 5. **The wave equation on the programmed instrument.** `thm:scalar-limit` ([flagship
-   L1349-1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1349);
+   L1427-1451](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1427);
    [proof](../../../../experiments/seam_program/PROOF.md), which compiles the instrument from seam events of the
    contrast-memory candidate; no Lean module). The walk U = S(2ee* − I) with three spatial indices and one periodic
    private index converges at fixed momentum to the propagator of (∂t² − ¼Δ + π²s²/L²)φ = 0 on a flat chart with three
    directions: wave speed 1/2, rest frequencies π|s|/L. Error per period at most (hB)³/4 on the band ω ≤ B; read with a
    fair material clock, tε/h + B²th + Pr(N > C). **proved** on a **declared** instrument: "The routing, the order of
    contacts, the compact private register and the clock cadence are apparatus of this instrument" ([flagship
-   L1399-1401](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1399)).
+   L1489-1491](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1489)).
 6. **A smooth description.** `prop:effective-lorentzian` ([flagship
-   L1477-1485](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1477); spacetime paper
+   L1567-1575](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1567); spacetime paper
    `prop:smooth-effective-descriptions`,
    [L2732](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2732);
    no Lean module): for every finite menu of readouts of a free scalar field on a declared radial interval over the
    screen, a smooth static metric with one time and three space directions predicts them within any ε. **proved**; "the
    readouts of the law are instruments on finite registers" ([flagship
-   L2994-2998](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2994)). The mass shell
+   L3204-3205](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3204)). The mass shell
    E² − c²|p|² is one invariant for observers in relative motion (flagship `sec:mass`,
-   [L1898-1907](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1898); Lean
+   [L2031-2040](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2031); Lean
    [`fourMomentum_time_sq_eq_mass_sq_add_spatial`](../../../../../Lean/Geometry/MassShellKinematics.lean#L70)),
    **proved** on a declared Lorentz module.
 7. **On the law's bonds, a declared array.** One neutral stock on a periodic array of twelve-port cells with all 30
@@ -107,15 +111,15 @@ stays the same when O turns the bearing of the launch.
    ledgers](../premises/choice_ledgers/README.md)): every allowed transverse winding η gives ω² = c²k² + ω₀² to leading
    order in the inverse period, held-out misses at most 1.91 × 10⁻⁴; ω₀ = (√3/2)·s·a·|η| follows the winding that the
    preparation chose and vanishes at η = 0; the same frequencies fit a massless wave in two directions; the packet ran
-   at η = 0 and the massive frequencies were read at η = ±2. Light ranges the two directions of the screen on the
-   complete small spheres (link 3). This array is a declared periodic copy of the screen's tangent on which no light
+   at η = 0 and the massive frequencies were read at η = ±2. The light of link 3 propagates in the two directions of the
+   screen on the complete small spheres. This array is a declared periodic copy of the screen's tangent on which no light
    is ranged, so no light record says whether the stock's transverse winding is motion along a light-ranged direction
    or an internal register; E30-A decides whether the winding reads as a rest term.
 8. **The same relation from the law's own records: open (first open link).** Flagship `tab:acceptance`, row "Programmed
    scalar": "The same chart and limit from the law's own records"
-   ([L2911-2914](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2911)); row "Mass": "A free
+   ([L3107-3110](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3107)); row "Mass": "A free
    recoil or a vacuum-referenced dispersion on one native excitation"
-   ([L2901-2904](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2901)). Three records are
+   ([L3104-3107](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3104)). Three records are
    asked for. (a) An excitation that the law itself moves. The exact test of this premise ([free
    body](../premises/free_body/README.md)): no native operation moves a settled single on the complete Level 1 and Level
    2 spheres (164 contacts and 22 abstentions; 671 and 118; Lean
@@ -131,8 +135,8 @@ stays the same when O turns the bearing of the launch.
    (b) O's clock and ruler on the same events: the central journal read as a field fails the uniform
    nearest-neighbour wave equation, and a first detection reads no gap (`prop:first-arrival-gap`, [spacetime paper
    L1079-1097](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1079)).
-   Light of the declared construction gives a clock and a ruler on the same stations (link 3); the events of a mover
-   to time and range are what (a) asks for.
+   Light of the declared construction gives a clock and a limiting speed on the same stations, and its range and
+   bearing are the remaining experiment of link 3; the events of a mover to time and range are what (a) asks for.
    (c) A record that says which direction is space for O, which decides between the massless and the massive reading of
    link 7. [Register](../../../../../docs/registers/OBSERVABLES.json): PR-156, PR-87 (Open); PR-157, PR-160, PR-162,
    PR-52 (Partial).
@@ -147,8 +151,9 @@ stays the same when O turns the bearing of the launch.
   [`shell_selects_offset`](../premises/free_body/FreeBodyCensus.lean) fixes the mass term once kinetic increments at
   several momenta exist.
 - PR-160, PR-52 (Partial), clock and ruler on the same events: the cell clock and the record rulers exist separately,
-  and the rulers give ranges without a bearing. Light of the declared construction gives one clock, ranges and
-  bearings on the same stations of the complete small spheres, with the step per tick declared (link 3). On the
+  and the rulers give ranges without a bearing. Light of the declared construction gives one declared clock and one
+  analytic speed on the same stations of the complete small spheres, with the step per tick declared and 48 paired
+  pulse tests read as predicted; range and bearing with it are the remaining experiment (link 3). On the
   complete Level 1 sphere an exact reduction predicts an arrival
   probability of 0.681742 against 358,054 of 524,288 direct launches under a declared exposure ([sphere
   record](../row_30/PORT_GRAPH.md)). A clocked dispersion on that sphere: not yet shown.
@@ -205,9 +210,9 @@ observer reads ω on its cell clock and k across receivers that its own ruler ha
 instrument the walk converges to the Klein–Gordon equation on a flat chart with three directions, with explicit band and
 clock errors, and every finite menu of readouts of a free field has a smooth description with one time and three space
 directions. Measured on a declared periodic array of the law's bonds: a neutral stock propagates, and every transverse
-winding gives the relation to leading order, with ω₀ set by the winding the preparation chose. Measured on the declared
-field construction of the complete small spheres: light gives one clock, ranges, bearings and one limiting speed for the
-slope, and measures two directions of space on a closed sphere; a strict pair, which stays where it is born, gives one
-frequency at zero momentum, which is no dispersion. Not yet shown: the same relation from the law's own records, that
-is an excitation that the law itself moves, timed and ranged by one observer, with a record that fixes which direction
-is space.
+winding gives the relation to leading order, with ω₀ set by the winding the preparation chose. On the declared field
+construction of the complete small spheres light gives one clock and one analytic limiting speed for the slope, and it
+propagates in two directions of space on a closed sphere; range and bearing read with it are the remaining experiment,
+and a strict pair, which stays where it is born, gives one frequency at zero momentum, which is no dispersion. Not yet
+shown: the same relation from the law's own records, that is an excitation that the law itself moves, timed and ranged
+by one observer, with a record that fixes which direction is space.

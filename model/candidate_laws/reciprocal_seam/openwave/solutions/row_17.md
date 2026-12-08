@@ -26,7 +26,7 @@ first-escape record at an absorbing exterior receiver, censored trials counted, 
    ([`work_difference_invariant`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L38);
    [exact test of the free-body premise](../premises/free_body/README.md), row 17).
 3. **measured** A clock: the port-zero beat at (5 − √5)/2 on Levels 10, 13 and 202
-   ([flagship L2879-2885](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2879)); on Level 10
+   ([flagship L3082-3088](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3082)); on Level 10
    the fitted 1.381997 [1.381823, 1.382175] contains the predicted 1.381966, as frequency per unit of booked exchange
    exposure ([clocks, L26-31](../../CLOCKS.md)). A duration per journal version is a required extension (same flagship
    lines).
@@ -41,14 +41,15 @@ first-escape record at an absorbing exterior receiver, censored trials counted, 
 - Rows 13, 14, 16; in the [register](../../../../../docs/registers/OBSERVABLES.json) `ow-17-nuclear-structure`
   (Partial on other laws' evidence only); `cosmo-bbn` (Open, [PR-114, PR-170, PR-15]) waits on this sector; PR-15
   (Open); PR-160 (Partial).
-- For links 3 and 5 the complete small spheres supply a light clock and ruler of named stations under the declared
-  schedule of one field step per tick: observer 0 reads the range of a source station from the arrival of its pulse,
-  with a held-out median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one, and its
-  bearing with a median error of 2.8° and 10.3°
-  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
-  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). A halo radius and
-  a survival distribution on that clock still need an identified nuclide, a ruler at the nuclide's own scale and an
-  exterior from which nothing returns; a complete sphere is closed and its field returns.
+- For links 3 and 5 the complete small spheres supply a declared clock of one tick per committed record and a
+  declared schedule of one field step per comparison round. There the field of the
+  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) travels at
+  c·tick = h√(3/2)Δ to leading order in every direction of a regular patch, and 48 paired pulse tests read its
+  predicted signed response ([E20](https://ldc.floatingpragma.ai/evidence.html#E20)). For ranges and bearings the
+  remaining link is the experiment that reads them with a stable angle estimator on the complete sphere. A sealed
+  catalogue supplies no further ticks, so a survival trace needs a continuing record program with a finite record
+  horizon. A halo radius and a survival distribution on that clock need an identified nuclide, a ruler at the
+  nuclide's own scale and an exterior from which nothing returns; a complete sphere is closed and its field returns.
 
 ## The experiment
 

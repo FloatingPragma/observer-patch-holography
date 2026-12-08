@@ -34,24 +34,23 @@ on R's records; no duration enters. The magnitude is the eigenvalue ½, in units
 The chain runs from one observer's records to a two-valued reading. Its first open link is link 5.
 
 1. **proved** *An observer has a sky.*
-   [Flagship `thm:rank-three`, L1262-1274](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262):
+   [Flagship `thm:rank-three`, L1299-1311](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1299):
    the slow response of a cell has exactly three directions, on which the sixty proper carrier maps act faithfully and
    isometrically (Lean [`selected_band_action_faithful`](../../../../../Lean/Screen/PortGramA5Isometry.lean#L115)).
-   [`thm:source-causal-precursor`, L1539-1566, F2](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1539):
+   [`thm:source-causal-precursor`, L1539-1566, F2](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1560):
    unit directions, S² and future null rays are equivalent (Lean
    [`futureNullRayEquivCelestial`](../../../../../Lean/Geometry/CelestialNullCone.lean#L123)). Holds in one cell; as
    decoded space it consumes the realization map M1
-   ([L3031-3033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3031)), open. Beyond one
-   cell the light of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
-   measures two directions of space on a closed sphere
-   ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)):
-   observer 0 places each source by a range and one bearing, and the angle excess of light triangles follows the
-   enclosed area over R². On that description the turns of an observer's sky have one axis, and no pair of spatial
-   turns fails to commute. The three directions of this link are those of one cell.
+   ([L3240-3242](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3240)), open. Beyond one
+   cell the field of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+   is a free wave sector with two spatial directions on a closed sphere. A field in three spatial directions needs an
+   additional localization map, and a screen with F − 1 canonical pairs preserves at most F − 1 independent pairs
+   ([E16](https://ldc.floatingpragma.ai/evidence.html#E16)). On that description the turns of an observer's sky have
+   one axis, and no pair of spatial turns fails to commute. The three directions of this link are those of one cell.
 2. **standard, imported; finite part proved** *The group of the sky and its two-valued lift.*
-   [Flagship `eq:lorentz`, L1518-1525](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1518):
+   [Flagship `eq:lorentz`, L1535-1542](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1535):
    Conf⁺(S²) ≅ PSL(2,ℂ) ≅ SO⁺(3,1), "imported and not source-derived"
-   ([microphysics paper L2402-2405](../../../../../paper/screen_microphysics_and_observer_synchronization.tex#L2402)).
+   ([microphysics paper L2673-2676](../../../../../paper/screen_microphysics_and_observer_synchronization.tex#L2673)).
    The rotations of R's sky are the subgroup SO(3) that fixes R's frame. A ↦ (H ↦ AHA†) maps SL(2,ℂ) onto SO⁺(3,1)
    with kernel {±I}, and SU(2) onto SO(3): a sky point is a rank-one matrix ξξ†, which fixes its two-component
    coordinate ξ up to a phase, and with a tangent direction up to a sign (Penrose and Rindler, Spinors and
@@ -61,11 +60,11 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    cover of the sixty rotations
    ([`slToPort_ker`, `slToPort_neg_one`](../../../../../Lean/Screen/SL2F5PortCover.lean#L65)); none covers SL(2,ℂ).
 3. **proved, then standard** *Records fix a description up to phase.*
-   [Flagship `thm:born`, L1119-1139](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1119):
+   [Flagship `thm:born`, L1151-1171](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1151):
    every record probability is a trace;
-   [particle paper, "Classical records select no coherent phase", L332-338](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L332).
+   [particle paper, "Classical records select no coherent phase", L343-349](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L343).
    Two descriptions of one public history
-   ([`thm:confluence`, L977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)) whose sky
+   ([`thm:confluence`, L977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L996)) whose sky
    charts differ by a rotation agree on every probability, so the map between them is unitary up to phase and
    rotations act through SU(2) (Wigner; Bargmann; Weinberg, The Quantum Theory of Fields, vol. 1, ch. 2). On an
    irreducible record space the full turn is (−1)^{2j}: two values.
@@ -81,13 +80,13 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    spin-doublet premise of
    [`prop:defect-statistics`, L114-120](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L114); the
    commuting actions on ℂ²⊗ℂ¹⁵ with "physical-spin central element −I on all thirty states" and the test they have to
-   pass ([gauge paper L482-503](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L482));
+   pass ([gauge paper L600-621](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L600));
    the Weyl fields in the hypothesis of
-   [`thm:hypercharge`, L895-908](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L895).
+   [`thm:hypercharge`, L1104-1117](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1104).
    "On that law the spin doublet is a premise"
-   ([particle paper L105-108](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L105)), and
+   ([particle paper L107-110](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L107)), and
    "a conjugate scalar doublet has the same internal numbers"
-   ([flagship L1837-1839](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1837)). Lean
+   ([flagship L1970-1972](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1970)). Lean
    [`InheritanceMatrix`, row 2](../../../../../Lean/QFT/InheritanceMatrix.lean#L43): the finite observer net carries
    no symmetry-group action. To be proved or measured: a lift of the overlap cocycle to SL(2,ℂ) that acts on this
    excitation at fixed charge with type 2. [Experiment E06](../experiments/sky_turn/README.md) stops one mechanism for
@@ -99,7 +98,7 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    outside the stopped mechanism.
 6. **proved, measured** *The sign that one cell carries is the weak one.* The full turn of the carrier's rotation
    cover acts on the code as diag(1,1,1,−1,−1) = e^{iπ·6Y}
-   ([flagship L2202-2204](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2202)). Lean
+   ([flagship L2342-2344](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2342)). Lean
    [`hCube_trivial_on_realized_weights`](../../../../../Lean/Screen/Z6Descent.lean#L99): the weak centre equals the
    hypercharge half-turn on every realized weight;
    [`no_universal_fermion_minus_one`](../../../../../Lean/Screen/Z6Descent.lean#L106): no central element is −1 on
@@ -116,9 +115,10 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    The spatial sign is −1 on all five multiplets and sits at fixed charge −e, an even multiple of e/6. An electron's
    chiral halves differ in the first and share the second. The commissioned link and phase readers of a strict pair
    ([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census)) give exact
-   Born probabilities on the pair's two-level code, certified on every strict birth of the complete Levels 1 to 4.
-   That code is the internal weak pair of this link, whose full-turn sign marks weak doublets and no spin, so these
-   readers hold no spatial-spin record.
+   Born probabilities on the pair's two-level code, certified on every strict birth of the complete Levels 1 to 4. Over
+   51 preparations the observer protocol reads phase 1 at birth, link 1/2 and a third read of 3/4 on all 4,683 strict
+   pairs ([E17](https://ldc.floatingpragma.ai/evidence.html#E17)). That code is the internal weak pair of this link,
+   whose full-turn sign marks weak doublets and no spin, so these readers hold no spatial-spin record.
 7. **standard, conditional on link 5** *The clause on the carrier.* The literal clause needs a derived field whose
    contribution supplies the ½. One candidate is the effective spin-½ field itself: the excitation is a quantum of
    it, J generates its sky rotations, and at rest ħ/2 is the circulating momentum density of the wave field
@@ -132,11 +132,9 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    [experiment E06](../experiments/sky_turn/README.md) carries the charge once around each of the twenty faces by
    booked exchanges: the loop phases sum to 0 under the field-held reader, a commissioned joint reader, and a planted
    unit of face flux reads 2π through the same reader. With sharp flux words no loop phase is read. Beyond one cell
-   the quantized field of the declared construction
-   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)) lives on the
-   two directions of space that light measures, where its angular momentum has one axis: it can supply no half unit
-   that reads two outcomes on every axis. The field route of the clause therefore rests on the three directions of
-   one cell.
+   the quantized field of the declared construction is a free wave sector with two spatial directions, where its
+   angular momentum has one axis, so it can supply no half unit that reads two outcomes on every axis. The field route
+   of the clause therefore rests on the three directions of one cell.
 
 ## The premises
 
@@ -149,9 +147,13 @@ Register ids refer to the [register of observables and premises](../../../../../
   the booked transport of the stocks by a port map with the code held; a recharting that acts on the code, a turn with
   compensating link phases and coherent records of the seam flux are outside its domain.
 - **M1** with PR-52 (Partial) and PR-164 (Open): R's directions as decoded space beyond one cell, and calibrated
-  bearings ([flagship L2879-2885](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2879)).
-  Light of the declared construction gives ranges and bearings on the complete small spheres, in two directions of
-  space; three directions beyond one cell are not yet shown.
+  bearings ([flagship L3082-3088](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3082)).
+  The declared field travels at c·tick = h√(3/2)Δ to leading order in every direction of a regular patch, and 48
+  paired pulse tests read its predicted signed response ([E20](https://ldc.floatingpragma.ai/evidence.html#E20)). For
+  ranges and bearings the remaining link is the experiment that reads them with a stable angle estimator on the
+  complete sphere.
+  The declared field is a free wave sector with two spatial directions; three directions beyond one cell need an
+  additional localization map ([E16](https://ldc.floatingpragma.ai/evidence.html#E16)).
 - **PR-59** exterior grammar behind the hypercharges: Demonstrated, declared.
 - The [criteria file](../../../../evaluation/openwave_criteria.json) holds no note of this law for OW-06.
 
@@ -162,7 +164,7 @@ declared rechartings and booked moves with the code charge reader. This test boo
 transport of the cell's stocks, with the code held, and reads it on R's analyzers, path meter and seam register. It
 addresses the spin-doublet premise of `prop:defect-statistics` in the form
 the gauge paper asks for
-([L500-503](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L500)):
+([L618-621](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L618)):
 rotations identified on R's own directions, independent of the internal currents. It serves [row 05](row_05.md)
 (link 6 there), [row 07](row_07.md) (rotation route) and the spin clauses of rows 11, 13, 25 and 31.
 
@@ -174,7 +176,7 @@ rotations identified on R's own directions, independent of the internal currents
   each of R's twelve ports to the port the map names and writes the moved charge on the flux of the 30 internal seams.
   It is an active transport, the registered implementation of a coordinate turn. R's analyzers and the parked arm stay
   fixed. A recharting is implemented internally (premise A2,
-  [flagship L1976-1983](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1976); a declared
+  [flagship L2091-2098](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2091); a declared
   intervention on this law, [recharting certificate](../../coupled/gauge/atomic-rechart.json)) and acts on the code.
   Here no pulse acts on the code; readers (c) check it.
 - **Readings.** (a) A fixed analyzer perpendicular to the arrival bearing, after one and two turns of 72° about it.
@@ -184,7 +186,7 @@ rotations identified on R's own directions, independent of the internal currents
 - **The premise holds if** (a) reads (5−√5)/8 and (5+√5)/8, the two orders of two perpendicular half-turns read dark
   against each other on the path meter, (c) reads −1 throughout and (d) reads 2π with filters of rank one. The order
   comparison is the record that the gauge paper names
-  ([L504-509](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L504)),
+  ([L622-627](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L622)),
   and it does not depend on the lift of a turn. Reading (b) does: a turn of 72° has two lifts, with fifth powers −1
   and +1, so a record of type 2 reads 0 or 1 at k = 5. By link 4, (a) with (c) gives the sign and the magnitude only
   for a record that all sixty turns map into itself. Reading (e) belongs to the literal clause alone: 2π if a seam
@@ -231,13 +233,13 @@ are tracked apart.
 
 **Literal clause.** Angular momentum ħ/2 carried by a field of the same excitation is not yet shown. It needs a
 derived field whose contribution supplies the ½: the effective spin-½ field, or a seam field through which the charge
-carries its half unit as a flux. Neither is on record on the tested law. Beyond one cell a field lives on the two
-directions of space that light measures, where its angular momentum has one axis.
+carries its half unit as a flux. Neither is on record on the tested law. Beyond one cell the declared field is a
+free wave sector with two spatial directions, where its angular momentum has one axis.
 
 **Alternate explanation.** Angular momentum is the generator of the rotations of an observer's own sky acting on its
 records, and ħ/2 is the eigenvalue ½ of a two-valued record at fixed charge. This account assigns the ½ to no
-carrier. It needs turns about three axes, which one cell supplies and which light does not supply beyond one cell. It
-is a distinct claim, conditional on the open link 5, and it is no result on the literal clause.
+carrier. It needs turns about three axes; one cell supplies them, and beyond one cell the declared field has two
+spatial directions. It is a distinct claim, conditional on the open link 5, and it is no result on the literal clause.
 
 The two give the same two outcomes on every axis, the same half-angle law and the same sign after a full turn. They
 differ in reading (e) of the experiment: 2π over the closed sky when a seam field carries the half unit, 0 when the
@@ -257,14 +259,14 @@ the identity weak centre = e^{iπ·6Y}, which marks weak doublets and no spin.
 **Literal clause.** Angular momentum carried by a field of the same excitation is not yet shown. It needs a derived
 field that supplies the ½, and none is on record. The loop phases of the charge around the twenty faces of the
 receiver's cell sum to 0 with the registered exchange and the field held, where a planted unit of face flux reads 2π
-through the same reader. Beyond one cell the light of the declared field construction measures two directions of
-space on a closed sphere, where a field's angular momentum has one axis.
+through the same reader. Beyond one cell the declared field construction is a free wave sector with two spatial
+directions on a closed sphere, where a field's angular momentum has one axis.
 
 **Alternate explanation.** The ½ as the eigenvalue of a two-valued record under the rotations of the observer's own
 sky is not yet shown either: no two-level record at fixed charge −e that those rotations move is on record. It is the
 record that separates a lepton from a scalar doublet with the same charges. One mechanism for it is stopped on one
 cell and on the 43-unit chamber: a turn booked as a transport of the cell's stocks, with the code held, returns +1 on
 the two orders of two perpendicular half-turns, the declared amplitude of the booked exchange. The turns about three
-axes that it needs are those of one cell: beyond one cell no pair of spatial turns fails to commute in the light
-description, and the exact readers of a strict pair read the internal weak pair, no spatial spin. This account is
-tracked apart and counts as no result on the literal clause.
+axes that it needs are those of one cell: beyond one cell no pair of spatial turns fails to commute in the
+two-direction field description, and the exact readers of a strict pair read the internal weak pair, no spatial spin.
+This account is tracked apart and counts as no result on the literal clause.

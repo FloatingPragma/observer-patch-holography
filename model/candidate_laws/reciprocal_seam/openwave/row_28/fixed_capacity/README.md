@@ -15,7 +15,7 @@ HΛ                                    = 55.26745 km/s/Mpc
 (D″/D)vacuum = c²Λ/3                   = 3.20803 × 10⁻³⁶ s⁻²
 ```
 
-Here D is an agreed separation along a freely falling Jacobi direction and derivatives are in the named observer's calibrated proper time. The same derivation gives a constant vacuum contribution while the relevant horizon capacity and units stay fixed. A present matter-era expansion rate requires more inputs and is not what this static row asks for. The formula is exact with stated premises. The quoted SI digits use the stated pixel and Planck calibration. If the eventual capacity identification is approximate, its finite error propagates reciprocally to Λ. [Lean area and capacity implications](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean) · [Vacuum dynamics](../../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L731)
+Here D is an agreed separation along a freely falling Jacobi direction and derivatives are in the named observer's calibrated proper time. The same derivation gives a constant vacuum contribution while the relevant horizon capacity and units stay fixed. A present matter-era expansion rate requires more inputs and is not what this static row asks for. The formula is exact with stated premises. The quoted SI digits use the stated pixel and Planck calibration. If the eventual capacity identification is approximate, its finite error propagates reciprocally to Λ. [Lean area and capacity implications](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean) · [Vacuum dynamics](../../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L751)
 
 ## What we tested on the carrier
 

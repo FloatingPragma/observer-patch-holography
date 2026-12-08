@@ -70,15 +70,16 @@ a round brings nothing new.
   the Born rule and Tsirelson's bound on Bell correlations. A declared reader
   of a freshly formed pair obeys the Born and Lüders rules exactly.
   [Consensus paper](paper/reality_as_consensus_protocol.pdf)
-- **Space and time come out of the records.** The order in which news reaches
-  the central observer of the level-202 region fits exactly into a spacetime
-  with three dimensions of space and one of time, and a single dimension of
-  space is ruled out. Every cell has a clock: a clock calibrated on a sphere of
-  21 million observers predicts all 32 held-out clock counts in the level-202
-  region, and a rate off by 0.1% fails. On complete spheres of 5,120 to 327,680
-  observers, light from the field keeps one speed in every direction, and
-  observer 0's own clock finds the sphere of 5,120 observers 25.9 ticks in
-  radius.
+- **Space and time come out of the records.** Each observer's clock counts
+  its own records, and no clock belongs to the universe as a whole. The
+  journals fix one shared order of events, and like every finite order it fits
+  a smooth, curved spacetime with three dimensions of space and one of time
+  that keeps every observer's quantum predictions intact, so spacetime and
+  quantum mechanics are two descriptions of the same records. Every cell also
+  carries a material clock, and one calibrated on a sphere of 21 million
+  observers predicts every held-out clock count in the level-202 region, while
+  a rate off by 0.1% fails.
+  [Observers and records](paper/observers_are_all_you_need.pdf) ·
   [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **The Standard Model lives in every cell.** The twelve ports of each cell
   carry twelve currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra
@@ -105,16 +106,19 @@ a round brings nothing new.
 - **Gravity from entropy.** The records live on a two-dimensional screen, so a
   region of the three-dimensional description that gains entropy has to wrap
   the same volume in less area. Less area around the same volume is curvature,
-  and ten observers turn it into Einstein's equation.
-  [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  and ten observers turn it into Einstein's equation. Extend the simulated law
+  by a mass, and two readers at different depths count the same number of
+  ticks yet gather different phases, so gravity shows up as a phase per tick.
+  [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Phase per tick](https://ldc.floatingpragma.ai/evidence.html#E21)
 
 ## Where it stands
 
 The law passes its agreement and gauge tests exactly. The open measurements are
 the ones that would close the loop to our world: spin, free travel and weighing
-on the same particle candidates, a signal timed between two observers whose caps
-hold different shares of the sphere, which decides the third direction of
-space, and a source whose light-measured lengths respond to it.
+on the same particle candidates, an echo timed on one observer's own clock
+from a reflector of known size, which tests the horizon, and readings in every
+small region that pin the shared spacetime down as a field.
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
 the [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main

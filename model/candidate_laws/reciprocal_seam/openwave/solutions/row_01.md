@@ -13,7 +13,7 @@ Physicists read whole charges in three ways. Millikan timed oil drops in a known
 drop changes only in whole steps of e; automated Millikan-type searches find no free fractional charge. An
 electrometer on a closed Faraday cup reads the same enclosed charge whatever the shape of the cup, which is Gauss's law.
 Bulk matter reads neutral to about 10⁻²¹ e per atom (the bound quoted beside `thm:charge-quantization` in the
-[gauge paper](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L944)).
+[gauge paper](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1144)).
 From these readings they infer a charge that is a whole number and that no deformation of the surface changes.
 
 The same observation in an OPH universe:
@@ -35,27 +35,30 @@ The same observation in an OPH universe:
 ## The chain
 
 1. **proved.** Consensus normal form, `thm:confluence`
-   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)). Consumes journals
+   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1022)). Consumes journals
    with protected initial readings, a descending count and commuting appends. Gives one completed journal per observer
    under every accepted schedule, so the rim sums are shared records.
 2. **proved** on a declared module. Finite matter image, `thm:matter-image`
-   ([flagship line 2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2043)), and gauge
-   Lie-type forcing, `thm:inner-action-closure` ([line 1986](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1986)).
+   ([flagship line 2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2188)), and gauge
+   Lie-type forcing, `thm:inner-action-closure` ([line 1986](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2116)).
    Consume the five-level code and its twelve port generators. Give the conjugate pair (d^c, L) and the integrated
-   group S(U(3)×U(2)) on one cell.
+   group S(U(3)×U(2)) on one cell. Signed π/6 pulses with paired frame rotations close to the finite menu
+   G_12 = {A ⊕ B ∈ S(U(3)×U(2)) : (det A)¹² = 1}, and independently selectable fifth-turns give G_60; both have
+   identity component SU(3)×SU(2), and neither is a dynamical nonabelian gauge field
+   ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
 3. **proved** on its premises. `thm:hypercharge`
-   ([gauge paper line 896](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L896))
-   fixes Y up to normalization on the declared packet. `thm:charge-quantization` ([line 944](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L944)):
+   ([gauge paper line 896](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1096))
+   fixes Y up to normalization on the declared packet. `thm:charge-quantization` ([line 944](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1144)):
    if the faithful image is the packet group and Q = T3 + Y on a separately assumed electroweak branch, every colour
    singlet has integer charge. Lean [`Z6Descent.lean`](../../../../../Lean/Screen/Z6Descent.lean#L73):
    `kernel_on_realized_weights` and `fractional_singlet_kernel_is_trivial`.
 4. **declared.** The electric seam rule and the charge table (0, 1, 1, 1, 0, −3, −3) in thirds on (vacancy, three
    colours, weak upper, weak lower, double), which is Q = T3 + Y ([specification, electric seams](../../SPEC.md#electric-seams)).
    The overall sign is a convention (`prop:conditional-matter-image`,
-   [gauge paper line 869](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L869)).
+   [gauge paper line 869](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1069)).
 5. **measured.** The isospin weight. A comparator calibrated on the two weak levels reads the three colour levels at
    0.363, 0.353 and 0.333 of the weak unit; each interval contains ⅓ and excludes 0, ½ and 1
-   ([flagship lines 2113 to 2121](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2113)). These
+   ([flagship lines 2113 to 2121](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2258)). These
    are difference readings. In the family Q = s(αT3 + Y) + tN, with N the load, they give (⅓ − (α − 1)/2)/α = ⅓, so
    α = 1. They exclude Q = Y, the table under which a strict birth reads (−½, −½) with probability one. They leave t
    free, because every reader of one fixed-load stock is blind to a common shift.
@@ -84,19 +87,28 @@ The same observation in an OPH universe:
    Levels 1 to 4 the field step of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
    leaves every owner's sum of its own seam readings unchanged, exactly, after each of 12 steps
    ([sphere field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)), as the
-   incidence identity D C = 0 entails.
+   incidence identity D C = 0 entails. That identity holds exactly on each of the 54 charts of the native field cohort
+   ([E18](https://ldc.floatingpragma.ai/evidence.html#E18)).
 9. **proved and measured.** Whole-unit transport, [`Fragmentation.lean`](../row_01/fragmentation/Fragmentation.lean#L23):
    `region_residue`, `throughout_history`, `excludes_one_third_excess`, `excludes_half_excess` (`sec:whole-charge`,
-   [flagship line 1852](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1852); join "Region
-   residue", [line 2973](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2973)). On two Level 202
+   [flagship line 1852](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1985); join "Region
+   residue", [line 2973](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3181)). On two Level 202
    formations the source and three neighbours read (−1, 0, 0, 0) under the law and (0, −⅓, −⅓, −⅓) under an altered
    interaction.
 10. **measured.** The rims above; closed cuts of six and seven seams read −1 inside and 0 after the booked exit
-    ([flagship lines 1869 to 1876](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1869)). The
+    ([flagship lines 1869 to 1876](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2002)). The
     readers resolve halves: depositing half the current gives (−½, −½) with cross moment ¼. On all three strict births
     of the complete Level 1 sphere (manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`),
     g = 1 gives whole units equal to the enclosed charge, g = ½ gives halves, and g = 0 and g = 2 give whole units that
     differ from the enclosed material reading ([the exact test of this premise](../premises/choice_ledgers/README.md)).
+    On the archived Level 2 sphere of 320 cells the sharp charge camera reads final stocks of −e at 102 cells, 0 at 93
+    and +e/3 at 125. At every cell the change of charge equals the sum of its outward link changes; 12 of the 20
+    repaired gateways record a change of +e at the former double and −e at its peer, 8 record zero at both ends, the
+    391 quiet gateways record zero and 69 abstained ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)). Along the
+    record clock of a strict pair a charge pointer reads the stock charges 0, 1 and −3 in thirds, and consecutive
+    records give Δq_a = Δf_ab, Δq_b = −Δf_ab and Δ(q_a + q_b) = 0; the charge replay over 51 preparations holds 9,366
+    alternative histories with 56,196 local charge records and peer receipts
+    ([E17](https://ldc.floatingpragma.ai/evidence.html#E17)).
 11. **standard.** In the effective field description the flux through any closed surface equals the enclosed charge
     (Gauss's theorem; Jackson, Classical Electrodynamics, chapter 1). With whole enclosed charges every Faraday-cup
     reading is whole.
@@ -179,6 +191,8 @@ variables, and carries no winding class.
 comparison. Proved: only gain one keeps those comparisons balanced on any finite graph, completed services move charge
 between regions only in whole units, and colour singlets of the gauge group carry whole charge given Q = T3 + Y.
 Exact on the complete spheres of Levels 1 to 4: the field step keeps every owner's Gauss comparison.
+On the archived Level 2 sphere the charge camera records every cell's change of charge equal to its outward link
+changes, and each repaired gateway moves one whole unit or none ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
 Measured: the same readers resolve two sharp halves when half the current is deposited, and the colour levels read one
 third of the weak unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of
 load as a record of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response

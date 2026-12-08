@@ -40,21 +40,21 @@ owners of different geometry.
 
 1. **A neutral product with a charged partner at one birth.** [Row 9](row_09.md), links 2 to 4. **Measured** (20 of 20
    on Level 2).
-2. **Three as a selected band.** [`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1261);
+2. **Three as a selected band.** [`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1537);
    Lean [`OPH.A5FamilyBand.family_band_selected`](../../../../../Lean/Screen/A5FamilyBand.lean#L378),
    [`cost_order_strict`](../../../../../Lean/Screen/A5FamilyBand.lean#L359),
    [`band_kernels`](../../../../../Lean/Screen/A5FamilyBand.lean#L338). Hypotheses: one complete faithful band in the
    window 3 ≤ r ≤ 5 realizes the family carrier, and the lower seam cost selects. Gives the rank-three band of cost
    5 − √5. **Proved** (conditional).
-   [`cor:declared-completion`, L1302](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1302):
+   [`cor:declared-completion`, L1302](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1588):
    three generations enter with a declared attachment of this band to the matter packet.
 3. **The family band is also the three directions of the cell.**
    [`OPH.PortGramRepairBand.selected_family_band_is_port_gram`](../../../../../Lean/Screen/PortGramRepairBand.lean#L125):
    the selected band is the port Gram band, which the flagship's
-   [`thm:rank-three`, L1263](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1263) reads as the
-   three directions of the cell and its [cell clock, L1406](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1406)
+   [`thm:rank-three`, L1263](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1299) reads as the
+   three directions of the cell and its [cell clock, L1406](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1496)
    as the clock band. The gauge paper's
-   [`sec:carrier-rotations`, L453](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L453)
+   [`sec:carrier-rotations`, L453](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L568)
    keeps the spatial, family and colour roles distinct, and its family-feedback construction uses a gauge-trivial
    ancillary triplet. **Proved.** Attachment to propagating matter: PR-36 (Partial).
 4. **First open link: records that separate the family role, with three distinct rates.** The
@@ -66,19 +66,19 @@ owners of different geometry.
    that separates the three values, and records that separate the family role from the role as the three directions of
    the cell. **Open.**
 5. **How many rates a symmetric register gives.** Proposition "Real cyclic averaging forces a repeated eigenvalue"
-   ([particle paper L350](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L350)): a real
+   ([particle paper L350](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L356)): a real
    three-fold symmetric kernel gives at most two values. **Proved.** Diagnostic of the computation from the same exact
    test: the regular mouth triple {0, 2, 8} gives band levels 82.924459 and 83.852317 (twice); the irregular triples
    (0, 1, 2) and (0, 2, 3), carried by 24 of the 80 Level 1 owners, give three distinct levels 82.763932, 83.419257,
    84.949707. These are eigenvalues of a declared generator; no receiver clock reading was simulated.
 6. **Flavour is a charged-current coincidence.**
-   [`sec:flavor-labels`, particle paper L301](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L301):
+   [`sec:flavor-labels`, particle paper L301](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L331):
    with a connected charged-current mixing graph, conserved additive labels give one common neutrino label and one
    common charged-lepton label, so flavour names come from the charged partner at each vertex. Lean
    [`OPH.ChargedCurrentDictionary.charged_selection_rule`](../../../../../Lean/Screen/ChargedCurrentDictionary.lean#L319):
    the charged coupling links exactly the two components of a doublet. **Proved.**
 7. **Mixing needs two different bases.**
-   [Gauge paper L1294-1296](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1294):
+   [Gauge paper L1494-1496](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1494):
    the mismatch of two diagonalizers of one current gives the mixing matrix (stated for quarks; the lepton case is the
    same algebra). On the one-stock construction the exchange generator is [8D + (D − A)/2] ⊗ I₅, all five labels share
    one spectrum, and no internally generated oscillation occurs there ([flavour transport](../../particles/FLAVOUR_TRANSPORT.md)).
@@ -100,7 +100,7 @@ owners of different geometry.
 | Family band attached to moving matter | PR-36, Partial; three-generations, Partial | [Family label](../premises/family_label/README.md): conserved three-valued record under the whole-stock route, one rate |
 | Family-labelled couplings with physical chirality | PR-50, Open | Not tested |
 | Muon and tau flavour production and detection | pc-numu, pc-nutau, Partial | Not tested |
-| One clock and ruler on the same events | PR-160, Partial; PR-52, Partial | [Light ranging](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) of observer 0 on the complete small spheres; not yet used for this row |
+| One clock and ruler on the same events | PR-160, Partial; PR-52, Partial | Holds in part on the complete small spheres, with journal rulers as recorded, a declared clock of one tick per committed record and a declared schedule of one field step per comparison round; the declared field travels at h√(3/2)Δ per tick to leading order in every direction of a regular patch, and 48 paired pulse tests read its predicted signed response ([E20](https://ldc.floatingpragma.ai/evidence.html#E20)); the remaining link is the experiment that reads range and bearing with a stable angle estimator on the complete sphere |
 | Mixing angles | neutrino-mixing, Open; `ow-10-neutrino-oscillations`, Open | Not tested |
 
 Register: [observables](../../../../../docs/registers/OBSERVABLES.json). The pair readers of the common apparatus act on

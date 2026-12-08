@@ -79,16 +79,17 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
   borne de Tsirelson sur les corrélations de Bell. Un lecteur déclaré d’une
   paire qui vient de se former suit exactement les règles de Born et de Lüders.
   [Article sur le consensus](paper/reality_as_consensus_protocol.pdf)
-- **L’espace et le temps sortent des registres.** L’ordre dans lequel les
-  nouvelles atteignent l’observateur central de la région de niveau 202 se
-  place exactement dans un espace-temps à trois dimensions d’espace et une de
-  temps, et une seule dimension d’espace est exclue. Chaque cellule a une
-  horloge : une horloge calibrée sur une sphère de 21 millions d’observateurs
-  prédit les 32 comptes d’horloge réservés de la région de niveau 202, et un
-  rythme décalé de 0,1 % échoue. Sur des sphères complètes de 5 120 à
-  327 680 observateurs, la lumière du champ garde une seule vitesse dans toutes
-  les directions, et l’horloge de l’observateur 0 trouve à la sphère de
-  5 120 observateurs un rayon de 25,9 tops.
+- **L’espace et le temps sortent des registres.** L’horloge de chaque
+  observateur compte ses propres registres, et aucune horloge n’appartient à
+  l’univers tout entier. Les journaux fixent un seul ordre partagé des
+  événements, et comme tout ordre fini il se place dans un espace-temps lisse et
+  courbe à trois dimensions d’espace et une de temps qui garde intactes les
+  prédictions quantiques de chaque observateur, si bien que l’espace-temps et la
+  mécanique quantique sont deux descriptions des mêmes registres. Chaque cellule
+  porte aussi une horloge matérielle, et une horloge calibrée sur une sphère de
+  21 millions d’observateurs prédit chaque compte d’horloge réservé de la région
+  de niveau 202, tandis qu’un rythme décalé de 0,1 % échoue.
+  [Observateurs et registres](paper/observers_are_all_you_need.pdf) ·
   [Espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **Le Modèle standard vit dans chaque cellule.** Les douze ports de chaque
   cellule portent douze courants qui se referment exactement sur
@@ -118,17 +119,21 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
   dimensions : une région de la description à trois dimensions qui gagne de
   l’entropie doit envelopper le même volume dans moins d’aire. Moins d’aire
   autour du même volume, c’est de la courbure, et dix observateurs en tirent
-  l’équation d’Einstein.
-  [Gravitation par les registres](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  l’équation d’Einstein. Étendez la loi simulée par une masse, et deux lecteurs
+  à des profondeurs différentes comptent le même nombre de tops mais accumulent
+  des phases différentes, si bien que la gravitation apparaît comme une phase
+  par top.
+  [Gravitation par les registres](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Phase par top](https://ldc.floatingpragma.ai/evidence.html#E21)
 
 ## Où en est la recherche
 
 La loi réussit exactement ses tests d’accord et de jauge. Les mesures ouvertes
 sont celles qui refermeraient la boucle vers notre monde : le spin, la
-propagation libre et la pesée sur les mêmes candidats particules, un signal
-chronométré entre deux observateurs dont les calottes couvrent des parts
-différentes de la sphère, qui tranche la troisième direction de l’espace, et une
-source dont les longueurs mesurées par la lumière répondent à sa présence.
+propagation libre et la pesée sur les mêmes candidats particules, un écho
+chronométré sur la propre horloge d’un observateur depuis un réflecteur de
+taille connue, qui met l’horizon à l’épreuve, et des lectures dans chaque petite
+région qui fixent l’espace-temps partagé comme un champ.
 Chaque exécution est publique,
 avec ses sommes de contrôle, dans l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
 le [Large Defect Collider](https://ldc.floatingpragma.ai/) est le simulateur

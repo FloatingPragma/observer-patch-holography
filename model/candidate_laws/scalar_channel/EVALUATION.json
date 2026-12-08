@@ -1543,7 +1543,7 @@
   {
    "id": "PR-160",
    "name": "Step index to proper-time dictionary (source clock and duration)",
-   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two. One face step runs per journal round, so the step index of a resting observer is its record tick.",
+   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two. The schedule declares one field step per comparison round, with joint readings at equal record counts, and the clock declares one tick per committed record, so a resting observer's step index counts its record ticks while it commits records; a sealed catalogue adds no tick.",
    "type": "derivable",
    "role": "law",
    "status": "open",

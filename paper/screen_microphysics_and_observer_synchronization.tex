@@ -55,9 +55,10 @@ two single loads with linked weak and electric readings, while every other
 comparison is restored exactly. Every repair shifts the electric flux of
 its seam by the charge it moves, so closed boundaries read the charge
 inside, and the seams carry an exact Coulomb potential and Maxwell-type
-dynamics whose sharp stability condition the law meets; on complete spheres,
-light timed on the observers' record clocks keeps one speed in every
-direction. Each cell carries
+dynamics whose sharp stability condition the law meets; on a fully enrolled
+sphere long waves of this field travel at one speed in every direction, and
+under regular refinement its vacuum becomes a free field on the sphere. Each
+cell carries
 a clock that ticks with the gap $(5-\sqrt5)/2$ of its three slowest
 directions, and a calibration on a small simulated sphere predicts every
 held-out clock count in a region of 13.5 million observers. Two shared
@@ -110,10 +111,13 @@ comparison takes the \emph{quiet branch}, which restores the staged loads and
 leaves the flux unchanged. Each observer keeps a
 \emph{journal}: version \(r\) lists the initial readings that originate within
 \(r\) enrolled gateways, and the journal \emph{seals} at the first comparison
-that adds nothing. Journal versions order what reaches an observer. One
-committed record of an observer is one tick of its clock, one Planck time,
-and one face step runs per journal round; the \emph{clock hand} of the cell
-is a second, material clock.
+that adds nothing. Journal versions order what reaches an observer and carry
+no duration. Each observer sets its clock to zero at its own home record and
+counts one tick, one Planck time, per committed record; scheduler order,
+ballot order and version labels only dispatch the work. A declared schedule
+runs one face step of the seam field per comparison round, and observers
+compare joint readings at equal record counts. The \emph{clock hand} of the
+cell is a second, material clock.
 
 Section~\ref{sec:twelve-port-carrier} selects the carrier, characterizes the
 fair seam rule by four requirements and places the strict write as the
@@ -640,15 +644,13 @@ frame of \(G\) and \(Q_p\) on the two-level block from the frame of \(G'\)
 (Section~\ref{sec:edge-sectors}). The band of
 \(G\) is distinct from the screen spectral dimension near two of the
 federation diffusion diagnostic (Section~\ref{subsec:native-transport-evidence}).
-It gives every cell three response directions; the remaining link to three
-spatial directions shared across cells is a theorem that carries this band
-through the observation map of the federation. On the complete spheres of the
-reciprocal seam law light and the agreed records fill two directions of space.
-Under the horizon reading the third direction of the static patch is the size
-of an observer's cap, and the experiment that decides it times a signal
-between two cap observers of different shares against
-\(cT=2R\,\mathrm{artanh}(r/R)\), with \(r\) the static radius in a horizon of
-radius \(R\)~\cite{ldcspheres}.
+It gives every cell three response directions. On the complete spheres of the
+reciprocal seam law the seam field is a free wave in the two directions of the
+screen (Section~\ref{subsec:sphere-field}), and the journals store the agreed
+records on the same surface. The remaining link to three spatial directions
+shared across cells is a theorem that carries this band through the
+observation map of the federation and localizes the modes of the field in a
+third direction.
 
 \subsection{An alternative variational selector}
 
@@ -1798,15 +1800,13 @@ the reciprocal seam law each repair term shifts the link flux by the
 calibrated charge it moves, and a declared face chart carries a reversible
 curl step on that flux (Section~\ref{subsec:seam-current-record} and
 Proposition~\ref{prop:scaled-maxwell-stability}); on complete spheres its
-area-weighted form, given with the face step of the law later in this
-section, is reversible, symplectic and stable for every step below \(2/3\).
-The remaining link is a
-theorem that carries those link and face records to the field of this theorem
-through a common spatial refinement, an observer clock calibration and a
-current map for the instruments used~\cite{ophRSlaw}. On complete spheres one
-face step runs per journal round, light keeps one speed, and the readings of
-the field vacuum converge at second order under refinement on regular
-screens~\cite{ldcspheres}.
+area-weighted form is reversible, symplectic and stable for every step below
+\(2/3\), and under regular refinement its modes and its vacuum converge to the
+free wave field on the two-dimensional screen
+(Section~\ref{subsec:sphere-field}). The remaining link is a theorem that
+carries those link and face records to the three-dimensional field of this
+theorem through a map that localizes the screen modes, an observer clock
+calibration and a current map for the instruments used~\cite{ophRSlaw}.
 
 The two seam-carrier packages are premise-free exact finite mathematics
 on the committed thirty-seam, twelve-port incidence table. Write
@@ -2283,26 +2283,297 @@ compensator separates two charge placements at the third step by
 holding the charge reads \(-0.99973\) before an addressed transfer and
 \(+0.00004\) after it, within a simultaneous \(99\%\) bound of
 \(0.03829\)~\cite{ophRSlaw}. The face chart and the step are declared
-preparation parameters. On a complete sphere the declared chart keeps the
-enrolled gateways of observer~0's enrolled component as its seams, joins the
-two faces of every other gateway and gives each face the area \(A_f\) of its
-corner count over six, \(1\) for a hexagon and \(5/6\) for a pentagon. With \(A\) the diagonal matrix of these areas, the step
-\(B'_f=B_f-(h/A_f)(CE)_f\), then \(E'=E+hC^{\mathsf T}B'\), is the
-registered step on elementary hexagons; it is reversible and symplectic,
-keeps the Gauss data and conserves
-\(Q=E^{\mathsf T}E+B^{\mathsf T}AB-h\,B^{\mathsf T}CE\). The identity
-\(18A-2CC^{\mathsf T}=T^{\mathsf T}T\) (Lean \texttt{area\_weighted\_identity} in
-module \texttt{AreaWeightedFaceStep}), with \(T\) the count of each owner's
-corners on each face, gives \(CC^{\mathsf T}\le9A\), so the step is stable
-for every \(h<2/3\) on every level, enrollment and seed. One committed record
-of an observer is one tick of its clock, one Planck time, and one face step
-runs per journal round. Light timed on these ticks has one speed in every
-direction: stations read the half-maximum arrival of a kick of observer~0 at
-\(t_0+k(R/c)\theta\), with \(\theta\) their angle from the kick and
-\(k=0.990\) to \(0.995\) on levels 4 to 7, and the level-4 sphere has the
-radius \(R/c=25.9084\) ticks~\cite{ldcspheres}. The remaining link to the
-photon is the third direction of space
-(Section~\ref{sec:twelve-port-carrier}).
+preparation parameters; on a complete sphere they give the seam field of the
+next subsection.
+
+\subsection{The seam field on a complete sphere}
+\label{subsec:sphere-field}
+
+On a complete sphere each owner reads the electric values of its enrolled
+gateways, outward from itself and in thirds of the charge unit, and the
+declared face chart joins these readings into one field. Its seams are the
+enrolled gateways of observer~0's enrolled component, and its faces are those
+of the embedded enrolled graph: the native hexagons and pentagons, joined
+across every gateway that is no seam. A face \(f\) has the area \(A_f\) of
+its native corners over six, \(1\) for a hexagon and \(5/6\) for a pentagon,
+so every native owner contributes \(1/2\) and the areas on a sphere of \(N\)
+observers sum to \(N/2\). A fully enrolled chart has \(12\) pentagons and
+\(N/2-10\) hexagons. The registered level-4 component has \(5{,}113\) owners,
+\(6{,}789\) seams and \(1{,}678\) faces; \(263\) of its seams are bridges,
+with one face on both sides, and the other seven owners lie outside
+it~\cite{ldcspheres}. Let \(C\) be the face--seam incidence (\(+1\) on the
+left face, \(-1\) on the right, a zero column for a bridge), \(\partial\) the
+owner--seam boundary, so that \(\partial C^{\mathsf T}=0\), \(A\) the diagonal
+matrix of areas and \(T\) the matrix that counts the corners of each native
+owner on each face. With face values \(B\) and fluxes \(\Phi_f=A_fB_f\), the
+area-weighted step is
+\begin{equation}
+B'_f=B_f-\frac h{A_f}(CE)_f,\qquad E'=E+hC^{\mathsf T}B',
+\label{eq:sphere-face-step}
+\end{equation}
+the registered step on elementary hexagons and, after the usual staggering,
+the leapfrog scheme of the seam field.
+
+\begin{theorem}[The face step on a complete sphere]
+\label{thm:sphere-face-step}
+For every chart of this kind and every positive diagonal \(A\), the
+step~\eqref{eq:sphere-face-step} is invertible, keeps the Gauss reading
+\(\partial E\) of every owner and the total flux, conserves
+\(Q=E^{\mathsf T}E+B^{\mathsf T}AB-h\,B^{\mathsf T}CE\) and keeps the bracket
+\(\{E_s,\Phi_f\}=C_{fs}\). The corner areas obey
+\begin{equation}
+18A-2CC^{\mathsf T}=T^{\mathsf T}T,
+\label{eq:corner-identity}
+\end{equation}
+so \(CC^{\mathsf T}\le9A\) and
+\(Q\ge(1-\tfrac32|h|)(E^{\mathsf T}E+B^{\mathsf T}AB)\). The step is stable
+for \(|h|<2/3\), and at \(h=1/3\) the conserved form is at least half the
+field energy.
+\end{theorem}
+
+\begin{proof}
+The inverse is \(E=E'-hC^{\mathsf T}B'\), \(B=B'+hA^{-1}CE\), and
+\(\partial E'=\partial E+h\,\partial C^{\mathsf T}B'=\partial E\). Every column
+of \(C\) sums to zero, so the total flux changes by
+\(-h\mathbf 1^{\mathsf T}CE=0\). Substituting \(E'=E+hC^{\mathsf T}B'\) and
+then \(B'=B-hA^{-1}CE\) into \(Q(E',B')\), the terms of order \(h^2\) cancel in
+pairs and the expansion returns \(Q(E,B)\). In the variables \((E,\Phi)\) the step is the
+shear \(\Phi\mapsto\Phi-hCE\) followed by the shear
+\(E\mapsto E+hC^{\mathsf T}A^{-1}\Phi\), and a seam--face bracket
+\(\{E_s,\Phi_f\}=X_{fs}\) is kept by both exactly when \(CX^{\mathsf T}\) and
+\(X^{\mathsf T}A^{-1}C\) are symmetric, as they are for \(X=C\). For a face
+vector \(x\),
+\(x^{\mathsf T}CC^{\mathsf T}x=\sum_s(x_{\mathrm{left}(s)}-x_{\mathrm{right}(s)})^2\).
+Each owner is a corner of three faces \(f_1,f_2,f_3\), counted with
+multiplicity, whose differences its three gateways carry, a joined gateway or
+a bridge carrying zero, and each seam is a gateway of its two end owners.
+Summing \((x_1+x_2+x_3)^2=3\sum_ix_i^2-\sum_{i<j}(x_i-x_j)^2\) over all
+owners, with \(6A_f\) corners on face \(f\), gives
+\(x^{\mathsf T}T^{\mathsf T}Tx=18x^{\mathsf T}Ax-2x^{\mathsf T}CC^{\mathsf T}x\),
+which is~\eqref{eq:corner-identity}. Hence
+\(\lVert A^{-1/2}CE\rVert\le3\lVert E\rVert\) and
+\(\lvert B^{\mathsf T}CE\rvert\le3\lVert A^{1/2}B\rVert\lVert E\rVert
+\le\tfrac32(E^{\mathsf T}E+B^{\mathsf T}AB)\), which gives the lower bound;
+the conserved \(Q\) then bounds every reading for \(|h|<2/3\) (Lean
+\texttt{area\_weighted\_identity}, \texttt{step\_conserves\_form} and
+\texttt{step\_stable} in module \texttt{AreaWeightedFaceStep}).
+\end{proof}
+
+\begin{theorem}[Uniqueness of the bracket]
+\label{thm:sphere-bracket}
+Among antisymmetric brackets that pair each seam only with the faces it
+borders, the step with any \(h\ne0\) and any positive \(A\) keeps exactly the
+multiples of \(\{E_s,\Phi_f\}=C_{fs}\), on every chart with at least three
+faces.
+\end{theorem}
+
+\begin{proof}
+By the proof above, a bracket \(X\) is kept exactly when \(CX^{\mathsf T}\)
+and \(X^{\mathsf T}A^{-1}C\) are symmetric. Take the dual multigraph with the
+faces as vertices and the nonbridge seams as edges. Two edges \(s,t\) from
+\(f\) to distinct neighbours share only the face \(f\), so the \((s,t)\)
+entry of the second condition gives \(X_{fs}/C_{fs}=X_{ft}/C_{ft}\). Parallel
+edges inherit this ratio through an edge to a third face; if \(f\) has a
+single neighbour \(g\), then \(g\) has another, its ratios agree, and the
+condition on the parallel edges fixes those at \(f\). Hence
+\(X_{fs}=r_fC_{fs}\) on every nonbridge seam, and the entry of a bridge
+against a nonbridge seam of its face forces the bridge entry to vanish.
+Finally \((CX^{\mathsf T})_{fg}=-r_gm_{fg}\) for \(f\ne g\), with \(m_{fg}\) the
+number of seams the two faces share, so \(r_f=r_g\) across every dual edge,
+and the chart is connected.
+\end{proof}
+
+One ring wider the step also keeps \(CC^{\mathsf T}A^{-1}C\), so the
+restriction to incident pairs is essential. The identity and
+\(\partial C^{\mathsf T}=0\) hold exactly on all \(54\) charts of a native
+cohort rebuilt from the native neighbour and offer arrays: the registered seed
+\(2026120113\) and the sixteen seeds \(2026120800\) to \(2026120815\) at levels
+\(1\), \(3\) and \(4\), with a fully enrolled control at each level. Two
+hundred fifty steps followed by as many inverse steps return every chart with
+a relative drift of \(Q\) below \(3\times10^{-15}\). The corner areas carry
+the stability. With unit areas the step at \(h=1/3\) needs the largest
+eigenvalue of \(CC^{\mathsf T}\) below \(36\); it exceeds \(36\) on none of
+the sixteen fresh level-1 charts, on \(10\) of the sixteen at level~3 and on
+all sixteen at level~4, and the registered level-3 and level-4 charts reach
+\(40.2424\) and \(42.5332\). The largest eigenvalue of
+\(A^{-1/2}CC^{\mathsf T}A^{-1/2}\) lies between \(8.6144\) and \(8.7903\) at
+level~3 and between \(8.6410\) and \(8.7913\) at level~4, the observed extremes
+of the cohort, below the proved \(9\). These preparations make \(42\) to \(65\)
+repairs at level~3 and \(199\) to \(236\) at level~4, against \(61\) and
+\(218\) for the registered seed (entry E18 of~\cite{ldcevidence}). The
+simulator runs the area-weighted step.
+
+\begin{theorem}[Signal cone]
+\label{thm:sphere-cone}
+Let ring \(0\) be the faces of a kicked seam, or the kicked face, and ring
+\(k+1\) the faces outside rings \(0\) to \(k\) that share a seam with ring \(k\).
+(a) After \(n\ge1\) steps every reading changed by the kick lies on a face
+within ring \(n-1\) or on a seam of such a face. (b) Let the kick sit on a
+seam \(s\) at owner \(Y\), and let \(\rho_s(X)\) be the least ring of a face
+at a corner of owner \(X\). Apart from the kick itself, no reading of \(X\)
+changes before step \(\rho_s(X)+1\), and
+\(\rho_s(X)\le\lfloor d(X,Y)/2\rfloor\) for \(d(X,Y)\) the number of enrolled
+gateways between \(X\) and \(Y\).
+\end{theorem}
+
+\begin{proof}
+One step, forward or inverse, writes each face from that face and its seams
+and each seam from its own value and its two faces, so (a) follows by
+induction (Lean \texttt{support\_pow\_le} and \texttt{kick\_support\_le} in
+module \texttt{FaceStepCone}). The readings of \(X\) sit on seams of faces at
+its corners, which gives the first claim of (b). Along a shortest enrolled
+path \(Y=o_0,\dots,o_d=X\) the three faces at one owner are equal or
+adjacent, and two gateways at one owner share a face, since each borders two
+of its three. Hence a face of \(s\) lies at \(o_1\), and some face at \(o_i\)
+lies at \(o_{i+2}\), so the least ring grows by at most one per two gateways.
+\end{proof}
+
+Under the declared schedule owner \(X\) holds \(Y\)'s home record from
+journal version \(d(X,Y)\) on, and \(\rho_s(X)+1\le d(X,Y)\) for \(X\ne Y\), so
+the journal ball of radius \(d\) lies inside the cone of the field after \(d\)
+steps. This bounds supports and implies no equality of the two speeds:
+interference may cancel a first response, and a bridge or pure Coulomb kick
+may leave no magnetic reading.
+
+Quantization with this bracket and a declared action unit \(\kappa\) gives a
+Weyl algebra over a finite-dimensional presymplectic space, in which
+\(\partial E\) and the total flux are central; on stocks and field together
+the conserved Gauss generator is \(q-\partial E\), with \(q\) the stock
+charge. With the central values fixed and the null directions divided out,
+the regular irreducible representations are unique by the Stone--von Neumann
+theorem, and a regional restriction is of type~I, with oscillator factors that
+are in general infinite-dimensional. At zero total flux, in the gauge
+\(\sum_fA_f\varphi_f=0\) for face potentials \(\varphi_f\),
+\([\varphi_f,\Phi_g]=i\kappa(\delta_{fg}-A_g/A_\Sigma)\) with
+\(A_\Sigma=\sum_fA_f\), the canonical relation on \(F-1\) mode pairs. No
+finite matrices obey it, since a commutator has trace zero (Lean
+\texttt{no\_finite\_ccr} in module \texttt{EventAlgebra.ObserverProtocol}): a
+finite sphere bounds the number of modes, a finite capacity of the field needs
+a declared cutoff, and counting record registers gives it no area law.
+
+Away from its twelve pentagons a fully enrolled chart is a triangular lattice
+of face centres with spacing \(\Delta\), where \(A=I\) and
+\(CC^{\mathsf T}\) has the long-wave eigenvalue
+\(\lambda=\tfrac32\Delta^2k^2+O(\Delta^4k^4)\) at wave number \(k\). A mode of
+eigenvalue \(\lambda\) turns by \(\phi=2\arcsin(h\sqrt\lambda/2)\) per step,
+so a long wave advances by \(h\sqrt{3/2}\,\Delta\) per step to leading order,
+in every direction of the screen. With one step per tick this reads
+\(c\cdot\mathrm{tick}=h\sqrt{3/2}\,\Delta\), and at \(h=1/3\) the triangle of
+face centres around one owner has area \(3\sqrt3/2\) in units of
+\((c\cdot\mathrm{tick})^2\). The twelve conical vertices persist under
+refinement, and a round sphere is a comparison geometry for this surface.
+
+Observers read the field in signed pulses. On the seeds \(2026120113\) to
+\(2026120128\) at levels \(1\), \(3\) and \(4\), observer~0 adds one unit to
+its first nonbridge seam \(s\), and the two owners of the receiving seam
+\(j\), the first nonbridge seam with endpoints disjoint from those of \(s\)
+that shares a face with \(s\), compare their first-step readings with the kick
+on and off. By~\eqref{eq:sphere-face-step} the difference is
+\(-h^2(C^{\mathsf T}A^{-1}C)_{js}\) at one end and its opposite at the other,
+whatever the field holds, since two runs with one source history that differ
+by a probe differ by the linear response of the step to that probe (Lean
+\texttt{affine\_probe} in module \texttt{EventAlgebra.ObserverProtocol}). All
+\(48\) paired tests record exactly these values, on the empty field and with
+the receiving seam loaded by one unit. On the registered level-4 chart a kick
+at the seam \((0,1024)\) changes owner~1's reading towards owner~3 by
+\(-1/9\) and the reverse reading by \(+1/9\), in thirds of the charge unit
+(entry E20 of~\cite{ldcevidence}). A pulse delayed by \(k\) steps translates
+the trace by \(k\) steps, since the step does not depend on time. The field is
+a free wave with two spatial directions and one propagating oscillator per
+nonzero primitive momentum on a regular patch; reading it as a field in three
+spatial directions needs an additional map that localizes its modes.
+
+\begin{theorem}[Regular refinement]
+\label{thm:regular-refinement}
+Realize fully enrolled charts as the uniform equilateral refinements of one
+fixed piecewise-flat icosahedral surface \(\Sigma\), with spacing
+\(\Delta_L=2^{-L}\Delta_0\) between adjacent face centres, and let \(K_L\),
+\(M_L\) and \(\widetilde M_L\) be the stiffness, consistent mass and lumped
+mass matrices of continuous piecewise-linear functions on the triangles of
+face centres. Then
+\[
+K_L=\frac{C_LC_L^{\mathsf T}}{\sqrt3},\qquad
+\widetilde M_L=\frac{\sqrt3\,\Delta_L^2}{2}A_L=M_L+\frac{\Delta_L^2}{8}K_L.
+\]
+Every fixed eigenvalue \(\mu_{j,L}\) of \(\widetilde M_L^{-1}K_L\) converges,
+with multiplicity, to the \(j\)th eigenvalue \(\mu_j\) of the weak Laplacian
+of \(\Sigma\). With the comparison interval
+\(\delta\tau_L=h\sqrt{3/2}\,\Delta_L/c\) and \(0<h<2/3\), every fixed modal
+frequency of the step converges to \(c\sqrt{\mu_j}\).
+\end{theorem}
+
+\begin{proof}
+On an equilateral triangle of side \(\Delta\) and area
+\(a=\sqrt3\Delta^2/4\), the consistent mass is \(\tfrac a{12}(I+J)\), with
+\(J\) the all-ones matrix, lumping gives \(\tfrac a3I\), and the difference
+\(\tfrac a{12}(3I-J)\) equals \(\tfrac{\Delta^2}8\) times the element
+stiffness \(\tfrac1{2\sqrt3}(3I-J)\), which the cotangents of the
+\(60^\circ\) angles give. A face centre carries a third of the area of its
+\(6A_f\) triangles, and the cotangent weights put \(1/\sqrt3\) on each pair of
+adjacent centres, so assembly gives both identities. With \(\nu_{j,L}\) the
+consistent-mass eigenvalue, the second identity gives exactly
+\(\mu_{j,L}=\nu_{j,L}/(1+\Delta_L^2\nu_{j,L}/8)\). The spaces are nested and
+dense in \(H^1(\Sigma)\), whose embedding in \(L^2(\Sigma)\) is compact, so
+the min--max principle gives \(\nu_{j,L}\downarrow\mu_j\) without smoothness
+at the conical vertices~\cite{Boffi2010}, and \(\mu_{j,L}\to\mu_j\). The same
+mode has the eigenvalue \(w=\tfrac32\Delta_L^2\mu_{j,L}\) of
+\(A_L^{-1}C_LC_L^{\mathsf T}\) and the step angle
+\(2\arcsin(h\sqrt w/2)=2\arcsin(c\,\delta\tau_L\sqrt{\mu_{j,L}}/2)\); dividing
+by \(\delta\tau_L\) proves the frequency claim.
+\end{proof}
+
+\begin{corollary}[Smeared free-field limit]
+\label{cor:regular-gaussian}
+Fix the central values, \(\kappa>0\) and \(0<h<2/3\), and put
+\(\alpha_L=\sqrt{3/2}\,\Delta_L\). Write the seam field at fixed Gauss
+readings through face potentials, \(E=E_0+C^{\mathsf T}\varphi\), expand
+\(x=A^{1/2}\varphi\) and \(\pi=A^{-1/2}\Phi\) in the eigenvectors of
+\(A^{-1/2}CC^{\mathsf T}A^{-1/2}\), and rescale each mode to
+\(X=\sqrt{\alpha_L}\,x\), \(P=\pi/\sqrt{\alpha_L}\). For mean-zero
+\(f\in L^2(\Sigma)\) and \(g\in H^1(\Sigma)\) modulo constants, the smeared
+Weyl functions of the declared vacuum and their finite products at bounded
+comparison times converge to those of the free Gaussian field with covariance
+\(\tfrac\kappa2\operatorname{diag}(H^{-1/2},H^{1/2})\), \(H\) the Laplacian of
+\(\Sigma\). The local algebras of the derivative fields \(dX\) and \(P\)
+propagate at speed \(c\) and have positive regional GNS representations.
+\end{corollary}
+
+\begin{proof}
+In a mode of eigenvalue \(\lambda=\alpha_L^2\mu\) the conserved form is
+\(\bar\pi^2+\lambda(1-h^2\lambda/4)x^2\) with \(\bar\pi=\pi-h\lambda x/2\),
+and its ground state, written in \((X,P)\), has covariance
+\[
+V_L=\frac\kappa2\begin{pmatrix}H_L^{-1/2}Z_L&\tfrac{h\alpha_L}2H_L^{1/2}Z_L\\[2pt]
+\tfrac{h\alpha_L}2H_L^{1/2}Z_L&H_L^{1/2}Z_L\end{pmatrix},\qquad
+Z_L=\Bigl(I-\frac{h^2\alpha_L^2}4H_L\Bigr)^{-1/2},
+\]
+with \(H_L=\widetilde M_L^{-1}K_L\) on mean-zero functions.
+Theorem~\ref{thm:sphere-face-step} gives \(\alpha_L^2H_L\le9I\), so
+\(I\le Z_L\le\delta^{-1}I\) with \(\delta=\sqrt{1-9h^2/4}\), uniformly in
+\(L\). The tests enter through the lumped \(L^2\) projection of \(f\) and the
+Ritz projection of \(g\), which converge in \(L^2\) and \(H^1\). On a fixed
+spectral band Theorem~\ref{thm:regular-refinement} gives
+\(V_L\to\tfrac\kappa2\operatorname{diag}(H^{-1/2},H^{1/2})\); above a
+cutoff \(b\) the variances of the smeared fields are at most
+\(\kappa(\lVert f\rVert^2+\lVert\nabla g\rVert^2)/(\delta\sqrt b)\) for every
+\(L\), and the cross covariance is of order \(\alpha_L\), so \(L\to\infty\)
+and then \(b\to\infty\) give the covariance. The step of a mode,
+\(\bigl(\begin{smallmatrix}1-h^2\alpha_L^2\mu&h\alpha_L\\-h\alpha_L\mu&1\end{smallmatrix}\bigr)\)
+in \((X,P)\), raised to \(\lfloor t/\delta\tau_L\rfloor\) converges for
+bounded \(t\) to the flow \(\dot X=cP\), \(\dot P=-cHX\), and the step keeps
+the vacuum, so the tail bounds hold at every time. Gaussian Weyl products
+depend only on the covariance and the symplectic pairing, so they converge,
+and positivity passes to the limit. The weak wave equation on \(\Sigma\)
+propagates at speed \(c\); the constant mode adds to the raw commutator a term
+constant in space and linear in time, which neither \(dX\) nor a commutator of
+two momenta contains, so the commutators of \(dX\) and \(P\) vanish outside
+the cone.
+\end{proof}
+
+The identities and spectra of the regular charts are replayed in entry E10
+of~\cite{ldcevidence}. The limit is the regular \(2+1\) polyhedral one, with
+the twelve conical vertices kept. The remaining link to the registered spheres
+is a homogenization theorem for charts of random enrollment.
 
 \subsection{Overlap transport and the defect obligation}
 \label{subsec:carrier-transport-defects}
@@ -2452,7 +2723,11 @@ observer and around its level-201 parent agree on all \(327\) gateway
 incidences after a cyclic relabelling of the three gateway slots, and the
 level-15 patch agrees with its level-10 ancestor on \(5{,}134\) port
 assignments, \(109\) material readings and \(92\) journal
-readings~\cite{ophRSdata,ophRSlaw}. Exact native-hop balls give finite
+readings~\cite{ophRSdata,ophRSlaw}. Such agreement carries readings between
+sizes: an owner's readings through version \(v\) depend on a finite
+neighbourhood, so two owners with isomorphic neighbourhoods record equal
+readings whenever their preparations, references, settings and schedules also
+correspond. Exact native-hop balls give finite
 dimensionless distance data whose quadratic growth is the access of
 Section~\ref{subsec:journal-growth}; they establish no three-dimensional
 physical bulk and no path-independent global frame.
@@ -2538,9 +2813,7 @@ theorem turns the total area \(C_{202}P_\star\ell_P^2\) into the vacuum values
 of Table~\ref{tab:level202-constants} once the screen is the horizon of the
 observers who read it. Only the total enters: on the model's round chart the
 cell areas range from \(0.93\) to \(1.21\) times the mean, so equal proper area
-per cell is an assignment. On the complete spheres light measures the mean
-area per cell, \(a_N\) of the previous paragraphs, which tends to a value
-\(0.185\%\) above \(P_\star\). The law's records rule out two shortcuts to that
+per cell is an assignment. The law's records rule out two shortcuts to that
 horizon. Summed over cells, the marginal entropies of the archived journals
 are statistics of the preparation draws, and the generator derives a whole
 preparation from one \(64\)-bit seed, so the joint journal over the seed
@@ -2549,12 +2822,16 @@ radius-\(3{,}000\) and the radius-\(7{,}904\) slice, \(24\) chart steps from
 observer~0, has no gateway enrolled at both ends, so its home record reaches
 observer~0 under no schedule of the registered enrollment: the screen is no
 census of the owners whose sharp records observer~0 can read~\cite{ophRSlaw}.
-In the vacuum of the field, the ground state of its conserved form, an
-observer whose cap holds a share \(s\) of a complete sphere keeps a modular
-clock that runs at \(\sqrt{1-s}\) of the centre's, with measured ratios to that
-rate of \(0.987\) to \(1.013\) for shares \(0.2\) to \(0.5\) on levels 3 to
-5, the identity \(q^2=1-A_s/A\) of a conformal vacuum on small
-spheres~\cite{ldcspheres}.
+In the declared vacuum of the seam field, the ground state of its conserved
+form (Section~\ref{subsec:sphere-field}), the observers of a cap
+compare differences of face potentials and centred fluxes
+\(\Phi-\tfrac h2CC^{\mathsf T}\varphi\) inside a collar one face wide, at
+fixed central flux. For two regional states \(\rho\) and \(\sigma\) with
+\(K=-\log\sigma\) the relative entropy is
+\(D(\rho\Vert\sigma)=\Delta\langle K\rangle-\Delta S\), and a Gaussian
+displacement of the field keeps the regional covariance and entropy, so a
+displacement test reads modular energy alone. The boundary of such a cap on
+the screen is a length, while the area theorem concerns a proper area.
 The remaining link is the experiment that reads a proper area of that horizon,
 or the resolved lapse of a stationary beacon at a measured round-trip time, on
 the same observers.
@@ -3144,10 +3421,16 @@ theorem~\cite{ophconsensus,ophsynthesis} therefore gives one complete journal
 per observer under every maximal accepted schedule, and the observer shell
 theorem identifies its versions: version \(r\) holds exactly the origins within
 \(r\) enrolled hops, and the readings that first arrive at version \(r\) form
-the hop shell at distance \(r\).\footnote{Lean \nolinkurl{newman_unique_nf} in
+the hop shell at distance \(r\). An owner of eccentricity \(e\) in its
+enrolled component therefore makes \(e\) productive versions and one seal,
+with the same contents and the same supplying neighbours under every maximal
+admitted dispatch schedule; on the complete level-1 sphere owner~5 learns its
+\(79\) remote origins in eleven productive versions and seals at version
+twelve.\footnote{Lean \nolinkurl{newman_unique_nf} in
 \nolinkurl{AbstractRewriting}; \nolinkurl{holds_iff_graph_ball} and
 \nolinkurl{new_receipt_iff_graph_shell} in
-\nolinkurl{Geometry.ObserverReceiptShells}.} What reaches an observer, and in
+\nolinkurl{Geometry.ObserverReceiptShells}; \nolinkurl{catalogue_eq_ball} in
+\nolinkurl{EventAlgebra.ObserverProtocol}.} What reaches an observer, and in
 which order, is a fact that every other observer can recompute from the
 shared records. Synchronization is agreement on such facts over a named
 domain, on order from the journals and on elapsed time from each observer's
@@ -3185,11 +3468,20 @@ that can depend on the buffer, so the slice is not sealed; independent
 breadth-first replays reproduce every first receipt. On the complete level-1
 sphere observers \(0\), \(16\), \(3\) and \(4\) reconstruct \(326\) common
 events with the same \(52{,}975\) pairwise order
-labels~\cite{ophRSatlas,ophRSdata,ophRSlaw}. Assigning any increasing
-durations to the \(6{,}143\) updates of observer~0 on level \(10\) leaves every
-click and journal field unchanged~\cite{rsClocks}. The construction declares
-one committed record per Planck time; a hand reading booked at both ends of a
-journal interval measures the rate of the material clock against that tick.
+labels~\cite{ophRSatlas,ophRSdata,ophRSlaw}.
+
+Durations belong to the observers. Each observer's clock reads zero at its own
+home record and gains one tick, one Planck time by declaration, per committed
+record. Scheduler order, ballot order and synchronous version labels dispatch
+the work and carry no time: assigning any increasing durations to the
+\(6{,}143\) updates of observer~0 on level \(10\) leaves every click and
+journal field unchanged~\cite{rsClocks}. A sealed catalogue commits nothing
+further and so supplies no further ticks; a detector trace that runs longer
+needs a continuing record program, which writes records up to a finite record
+horizon~\cite{ophparticles}. The seam field enters through the declared
+schedule of one face step per comparison round, and joint readings compare
+equal record counts. A hand reading booked at both ends of a journal interval
+measures the rate of the material clock against the record tick.
 
 \subsection{Why observers' clocks agree}
 \label{subsec:clocks-agree}
@@ -3583,12 +3875,11 @@ commutators close with a bracket span of rank \(11\),
 \(S(U(3)\times U(2))\), the image of \(SU(3)\times SU(2)\times U(1)\) under a map
 with a kernel of order six. Two native vertex turns
 generate the sixty proper port rotations and \(120\) signed lifts on the code.
-In the held-code instrument, discarding the electric link separates the
-charge-transfer sectors. The two transverse weak blades then have exactly
-zero signed contrast. Each corrected chart has numerical calibration rank
-ten. Keeping the $120$ charts as distinct readouts gives rank twelve on
-each arm. A sampled rank requires a fit with simultaneous
-uncertainty~\cite{rsElectricReaders}. On a supplied filling and charge
+In the native stock--link detector, tracing over the charge-shifted link
+removes two weak off-diagonal responses when the protocol undoes the frame
+rotation before return, and the calibrated response has rank ten; the signed
+contrasts of fresh stocks returned without undoing that rotation raise it to
+twelve~\cite{rsElectricReaders}. On a supplied filling and charge
 reader, one port pulse of angle \(\pi/6\) changes the code charge only when
 exactly one weak level is occupied: in \(561{,}881\) of \(12{,}582{,}912\) trials
 at a source of the level-13 sphere and \(561{,}787\) of \(12{,}582{,}912\) at a
@@ -3636,18 +3927,23 @@ two shared marks fix the comparison of two hands, and one calibration taken on
 the level-10 sphere predicts the held-out clock counts of the level-202 slice.
 The twelve port currents span
 \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\) on the
-five-level code. Two transverse blades of the material-only reader have zero
-contrast at fixed chart; the chart-labelled calibration spans twelve directions, and completed
-repairs move charge across a region only in whole units. Icosahedral symmetry
-fixes isotropy through angular rank five and the possible rank-six residue;
-the seam incidence gives an integer current image, continuity, a Coulomb
-solution and Maxwell-shaped actions with a sharp stability bound. For the
-complete spheres the construction declares six instruments: the reader
-apparatus of a strict birth (the adjoint of the strict write, blank and link
-flags, pointer copy and reset, none of which the released kernel runs), the
-face chart with its corner areas, one face step per journal round, the action
-unit \(\kappa\), the vacuum of the field as the ground state of its conserved
-form, and the record tick.
+five-level code. The native stock--link detector reads ten of these
+directions when it undoes the frame rotation before return and all twelve with
+the signed contrasts of fresh stocks, and completed repairs move charge across
+a region only in whole units. Icosahedral symmetry fixes isotropy through
+angular rank five and the possible rank-six residue; the seam incidence gives
+an integer current image, continuity, a Coulomb solution and Maxwell-shaped
+actions with a sharp stability bound. On complete spheres the area-weighted
+face step is stable below \(h=2/3\), long waves cross
+\(h\sqrt{3/2}\,\Delta\) per step in every direction, and regular refinement
+carries the vacuum to the free field of the two-dimensional screen. For the
+complete spheres the construction declares six choices: the reader apparatus
+of a strict pair (the echo of the strict column, blank and link flags, pointer
+copy and reset, and a private collar coin), the face chart with its corner
+areas and the step \(h=1/3\), the schedule of one face step per comparison
+round, quantization with the step's own bracket and an action unit
+\(\kappa\), the vacuum of the field as the ground state of its conserved form,
+and the clock of one tick per committed record.
 
 The remaining links are experiments on the same records. A hand qualified
 against independently timed arms and read at both ends of a journal interval
@@ -4283,6 +4579,16 @@ Pragma Research (2026). \emph{Large Defect Collider}: instruments for the comple
 levels 1, 3 and 4 of the reciprocal seam law (bay census, sphere field, sphere light, sphere vacuum and
 pair field), archive release \nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113}.
 \url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}
+
+\bibitem{ldcevidence}
+Pragma Research (2026). \emph{Large Defect Collider evidence catalogue}:
+executable checks and retained records of the reciprocal seam law, cited by
+entry. \url{https://ldc.floatingpragma.ai/evidence.html}
+
+\bibitem{Boffi2010}
+D.~Boffi, ``Finite element approximation of eigenvalue problems,''
+\emph{Acta Numerica} \textbf{19} (2010), 1--120.
+\url{https://doi.org/10.1017/S0962492910000012}.
 
 \end{thebibliography}
 

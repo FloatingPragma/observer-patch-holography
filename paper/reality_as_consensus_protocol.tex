@@ -60,10 +60,11 @@ complete journal: on a complete sphere of 1.3 billion observers the
 central journal seals exactly at the version registered before the run.
 In a region of the sphere of $20\cdot4^{202}$ cells that carries our
 Universe, four observers glue their records into one causal history of 379
-events, their emergent universe, which a smooth, curved
-$3+1$-dimensional spacetime describes together with their clocks, and 7.3
-million of 46.8 million fully observed faces carry a twist that no
-relabelling removes.
+events, their emergent universe, which is the least order their records
+witness. A smooth, curved $3+1$-dimensional spacetime describes it
+together with their clocks, as such a spacetime describes every finite
+order, and 7.3 million of 46.8 million fully observed faces carry a twist
+that no relabelling removes.
 \end{abstract}
 
 
@@ -145,7 +146,10 @@ the strict births of the complete spheres obey Born probabilities and the
 L\"uders update exactly for every density matrix: a fresh birth reads
 \(1/2,1/2\) on its link and \(1,0\) on its phase, three reads leave
 \(\mathrm{diag}(3/4,1/4)\), \(k\) phase gates give
-\((1+\cos(k\pi/4))/2\), and every named control fails~\cite{ldcspheres}. A strict write or a booked reading
+\((1+\cos(k\pi/4))/2\), and every named control fails; exact branch
+enumeration finds these values on all \(4{,}683\) strict pairs of 51
+preparations of levels 1, 3 and 4 (entries E09 and E17
+of~\cite{ldcevidence}). A strict write or a booked reading
 is a complete operation on declared registers, so by
 Proposition~\ref{prop:bipartite-marginal-invariance} it leaves the record law
 of every observer on other registers unchanged. The port generators and the
@@ -744,16 +748,28 @@ spends attempts on empty polls reaches the sealed tuple under the weak
 fairness of Corollary~\ref{cor:adaptive-canonical-public-endpoint}. A
 distributed implementation keeps the conclusion when version checks and the
 one-time seal survive retries. Journal versions count enrolled gateway
-distance, and each committed record is one tick of its observer's clock, one
-Planck time; the cell clock is a second, material clock.
+distance and name the preceding versions that a comparison reads; the common
+version label orders dependencies and is no global clock. Each observer
+sets its own clock to zero at its home record and advances it by one tick
+at every record it commits, the seal and every later instrument record
+included, and the construction declares one tick to be one Planck time of
+that observer's clock. Two observers can agree that a send preceded its
+receipt while their clocks show different counts. The cell clock is a
+second, material clock.
 
 The distance identity, that version \(r\) holds exactly the origins within
 \(r\) enrolled gateways and that an origin first arrives at the version equal
-to its enrolled distance, is checked in Lean~\cite{ophrepo}. Journals of
+to its enrolled distance, is checked in Lean, and the module
+\texttt{EventAlgebra.ObserverProtocol} proves the catalogue form as
+\texttt{catalogue\_eq\_ball}~\cite{ophrepo}. Journals of
 every observer were computed on the complete spheres of levels 1 to 4 (80,
 320, \(1{,}280\) and \(5{,}120\) observers, with \(898\), \(7{,}540\),
 \(58{,}518\) and \(458{,}034\) productive updates), each arrival checked
-independently. Eight dispatch orders on the 320-observer sphere returned one
+independently. On levels 1, 3 and 4 the enrolled component of observer 0
+holds 80, \(1{,}278\) and \(5{,}113\) owners; the other 2 and 7 owners of
+levels 3 and 4 form components of their own and share no record with
+observer 0. An isolated owner has \(e_i=0\), so its seal follows its home
+record directly. Eight dispatch orders on the 320-observer sphere returned one
 identical tuple of journals with \(7{,}540\) productive updates and 320
 seals. Enrollment decides the arrivals and the wiring alone does not:
 enrolled distances give all \(3{,}396\) first arrivals of observer 13 on
@@ -3128,6 +3144,72 @@ inhabits no such receipt. The generated order is informational. No theorem
 here supplies invariance over the full admissible implementation class,
 event separation, physical causal faithfulness, or a Lorentzian continuum.
 
+\paragraph{The least order the observers witness.}
+Each observer holds its own past. Comparing pasts requires identifying the
+copies of one record that different observers hold, and equal outcome
+values identify nothing: a match needs the same run, origin, version and
+measurement context. Let observer \(i\) retain the finite set \(E_i\) of
+occurrences with certified strict dependencies \(\prec_i\), and quotient the
+disjoint union by the witnessed identifications of shared events,
+\[
+ E=\Bigl(\coprod_iE_i\Bigr)\Big/{\sim},\qquad
+ R=\bigcup_i\{(q_i(e),q_i(f)):e\prec_if\},
+\]
+with \(q_i\) the quotient map on \(E_i\). A public reading carries a context
+key, and matched occurrences agree where they assert the same key; the
+clock readings of two observers are different keys. Let \(F\) collect the
+pairs certified incomparable in the intended relation; an absent signal
+certifies nothing. The construction assigns no joint values to unperformed
+incompatible measurements.
+
+\begin{theorem}[Least shared witnessed order]
+\label{thm:least-shared-witnessed-order}
+Let every \(q_i\) be injective, let matched readings agree on common context
+keys, let \((E,R)\) be acyclic and let neither orientation of a pair in \(F\)
+be reachable. Then \(e\prec f\iff(e,f)\in R^+\) defines the unique least
+strict partial order on \(E\) that extends every supplied dependency and
+respects \(F\). Its reflexive closure is locally finite, and relabelling
+observers, duplicating reports or replacing generating edges by their
+closure leaves it unchanged up to isomorphism.
+\end{theorem}
+
+\begin{proof}
+Reachability is transitive. A reachable pair \((e,e)\) would close a cycle
+of \(R\), so \(R^+\) is irreflexive, and finiteness of \(E\) makes every
+interval finite. Injectivity and context agreement keep each local event
+identity and reading. Every transitive relation that contains \(R\)
+contains every \(R\)-path and hence \(R^+\), and the hypothesis on \(F\)
+keeps its exclusions. The listed changes alter neither the quotient nor its
+paths.
+\end{proof}
+
+The module \texttt{EventAlgebra.ObserverProtocol} checks irreflexivity,
+transitivity and leastness as \texttt{shared\_order\_irrefl},
+\texttt{shared\_order\_trans} and
+\texttt{shared\_order\_least}~\cite{ophrepo}. Each observer's complete
+local past embeds in this order when, relative to the union of the supplied
+edges, it retains every direct predecessor of its events and every edge
+between them: a path of \(R\) that ends in that past runs inside it, so the
+restricted orders coincide. The same condition derives global acyclicity
+from local acyclicity, since a cycle would lie in every past that contains
+one of its events. Pairwise agreement is weaker than these hypotheses.
+Three local chains \(a\prec_Ab\), \(b\prec_Bc\) and \(c\prec_Ca\) agree on
+every singleton overlap and close a cycle through \(a\)
+(\texttt{three\_chains\_cycle}), and two unrelated singleton reports admit
+either ordering besides the minimal antichain.
+
+The exhaustive certificate on the complete level-1 sphere assembles all
+eighty final observer pasts before it reads a separately generated ledger.
+Its \(39{,}020\) local occurrences identify 978 events, \(3{,}249\) direct
+dependencies and \(159{,}908\) strict pairs; every required predecessor is
+retained, and every local restriction equals the shared order (entry E13
+of~\cite{ldcevidence}). That order includes every consulted neighbour.
+Counting only neighbours credited with an origin the reader lacked gives \(3{,}036\)
+direct dependencies on the same events. Seals count as ticks of their
+owners and stay outside this certificate of productive events. The
+certificate establishes the witnessed order; physical influence, dimension
+and volume need readings of their own.
+
 The generated structure meets two established programs. In causal set theory,
 a locally finite partial order represents proto-causality
 \cite{bombelli1987,surya2019}. The OPH order is finite and therefore locally
@@ -3157,18 +3239,19 @@ both reproduce all 171 relations, so the order fixes neither range nor
 motion~\cite{rsatlas,rslaw}. Observer 0 and three neighbours glue their
 complete credited pasts through their eighth update into one order of 379
 events; the 185 events known to all four carry the same predecessors in
-every history, and a finite theorem makes the glued order unique. This
-agreed causal history is the emergent universe of these four observers. A
-single map into a smooth, curved \(3+1\)-dimensional vacuum domain
-preserves all \(10{,}131\) ordered and \(61{,}500\) unordered pairs, and
-smooth worldlines reproduce the 32 elapsed intervals of their calibrated
-clocks; a flat domain with accelerated observers and a description with
-two spatial dimensions fit the same records~\cite{ophEinstein}. Over 48 versions of observer 0 the fraction of
-comparable pairs falls to \(0.2389\), near the value \(8/35\) of flat
-\(2+1\) dimensions and far from the \(1/10\) of \(3+1\): the journal order
-describes the two-dimensional screen on which the records are stored.
-Reading such orders as spacetime requires the placement, clock and
-count--volume premises of the spacetime layer.
+every history, and Theorem~\ref{thm:least-shared-witnessed-order} makes
+the glued order unique. This agreed causal history is the emergent universe
+of these four observers. A single map into a smooth, curved
+\(3+1\)-dimensional vacuum domain preserves all \(10{,}131\) ordered and
+\(61{,}500\) unordered pairs, and smooth worldlines reproduce the 32 elapsed
+intervals of their calibrated clocks; a flat domain with accelerated
+observers and a description with two spatial dimensions fit the same
+records~\cite{ophEinstein}. Such fits select no dimension: every finite
+strict partial order has an order-faithful realization in a smooth,
+globally hyperbolic \(3+1\)-dimensional spacetime whose dimension and
+curvature the construction chooses~\cite{ophObservers}. A physical field
+reading of the order needs a regional observable map, and a count--volume
+reading needs the premises of the spacetime layer.
 Neither continuum existence nor the causal-set Hauptvermutung follows from a
 finite order. In distributed computing the generated relation is an
 authenticated read-from dependence suborder and analogue of
@@ -3176,6 +3259,52 @@ happened-before~\cite{lamport1978}; record or program order contributes only
 when a later commit genuinely consumes the earlier record. Its OPH-specific content is the binding to
 quotient-visible mismatch, certified read supports, writer-blind static
 scores, and the strict-order interface of the finite event world.
+
+\paragraph{Order intervals of the journals.}
+The registered orders of levels 3 and 4 have \(59{,}798\) and
+\(463{,}154\) events. Counting credited suppliers gives \(199{,}167\) and
+\(1{,}592{,}958\) direct dependencies, counting every consultation
+\(211{,}265\) and \(1{,}673{,}355\); both rules include the observer's own
+previous version. Fix in advance the owners \(0\), \(3\), \(N/4\), \(N/2\)
+and \(N-1\) and the tips \(v=8,16,24\). For each of these thirty choices
+take the open order interval between the records \((i,0)\) and \((i,v)\),
+without its endpoints. An independent transitive closure gives its
+interior size \(n\), its number \(R_I\) of comparable pairs and its
+ordering fraction \(r_I=R_I/\binom n2\), and the abundances
+\(\mathcal N_k=\#\{(a,b):a\prec b,\ \#(a,b)=k\}\) are kept with
+\(\sum_k\mathcal N_k=R_I\) checked exactly. Homogeneous volume samples from
+an interval of \(d\)-dimensional Minkowski space have the expected ordering
+fraction
+\[
+ r(d)=\frac{\Gamma(d+1)\Gamma(d/2)}{2\Gamma(3d/2)},\qquad
+ r(2)=\tfrac12,\quad r(3)=\tfrac8{35},\quad r(4)=\tfrac1{10},
+\]
+and solving \(r(d_{\mathrm{MM}})=r_I\) gives the Myrheim--Meyer reference
+value~\cite{myrheim1978,meyer1989}:
+\begin{center}
+\begin{tabular}{ccccc}
+\hline
+Level & Tip \(v\) & Interior \(n\) & \(r_I\) & \(d_{\mathrm{MM}}\)\\
+\hline
+3 & 8  & 52--79     & 0.3518--0.4566 & 2.120--2.458\\
+3 & 16 & 314--479   & 0.2877--0.3191 & 2.582--2.713\\
+3 & 24 & 1091--1455 & 0.2613--0.2850 & 2.725--2.834\\
+4 & 8  & 53--92     & 0.3232--0.4442 & 2.157--2.566\\
+4 & 16 & 299--543   & 0.2886--0.3458 & 2.480--2.709\\
+4 & 24 & 1067--1650 & 0.2582--0.3217 & 2.572--2.849\\
+\hline
+\end{tabular}
+\end{center}
+The ranges run over the five fixed owners and are no sampling errors. The
+two dependency rules are compared on 240 matched endpoint pairs over eight
+seeds; at level 4, owner 0 and \(v=16\) the interior holds 299 events with
+credited suppliers and 339 with every consultation (entry E19
+of~\cite{ldcevidence}). The journals are neither Poisson volume samples nor
+an established manifold approximation, so these values estimate no
+dimension. They describe the screen on which the history is stored, and the
+\(3+1\) description of the same order comes from the realization theorem
+without any condition on them. Approximating homogeneous four-volume
+samples would be a stronger, separate property.
 
 Every finite strict partial order compiles exactly into an abstract
 authenticated log, with rank derived from predecessor cardinality. In this
@@ -3198,9 +3327,10 @@ component can compare their records pair by pair. The record of observer
 \(p\) at its version \(u\) has been read into the record of \(q\) at its
 version \(v\) exactly when \(v-u\) is at least their enrolled separation, so
 the journals are past-closed parts of one agreed order. On levels 1 to 4
-every pair of observers shares an origin from versions 7, 14, 25 and 50, and
-the joint history holds \(978\), \(7{,}852\), \(59{,}796\) and
-\(463{,}147\) records. The source-derived finite \((1+3)\) causal precursor
+every pair of observers in the enrolled component of observer 0 shares an
+origin from versions 7, 14, 25 and 50, and the joint history of that
+component holds \(978\), \(7{,}852\), \(59{,}796\) and \(463{,}147\)
+records. The source-derived finite \((1+3)\) causal precursor
 of the flagship paper places such an order injectively in a
 four-dimensional Lorentzian carrier with ancestry inside the future cone
 (Lean \texttt{Geometry.SourceDerivedSpacetimeCarrier})~\cite{ophsynthesis}.
@@ -3225,20 +3355,17 @@ order, first receipts and chains of reads, miss a flat chart by \(2.5\) to
 \(5.4\) percent on the registered spheres of levels 6 to 8, read chains fit
 a flat chart to \(0.10\) to \(0.21\) percent when every gateway is enrolled, and
 these two rulers give an observer its own row of two ranges to each station
-and no bearing~\cite{rslaw}. Light timed on the observers' record ticks gives
-each observer ranges and bearings: on level 4 held-out ranges miss by
-\(1.41\%\) on regular and \(7.91\%\) on registered screens and bearings by
-\(2.77^\circ\) and \(10.27^\circ\). Counting by light gives
-\(KR^2=1.012\pm0.053\) for the curvature \(K\) of a sphere of light radius
-\(R\), and triangles of light with sides of one radian place the curvature at
-the twelve five-fold corners, about \(60^\circ\) each, with a mean excess of
-\(29.9^\circ\pm4.0^\circ\) against the \(28.40^\circ\) of
-\(\mathrm{Area}/R^2\)~\cite{ldcspheres}. Light and the agreed records fill
-two directions of space. Under the horizon reading the third direction of the
-static patch is the size of an observer's cap, and the remaining link is the
-experiment that decides it: a signal timed between two cap observers of
-different shares against \(cT=2R\,\mathrm{artanh}(r/R)\), with \(r\) the
-static radius in a horizon of radius \(R\)~\cite{ophEinstein}.
+and no bearing~\cite{rslaw}. The screen carries its curvature in exact
+form: the fully enrolled surface has twelve vertices of deficit \(\pi/3\),
+\(4\pi\) in total, and a geodesic triangle has an angle excess equal to the
+deficits it encloses. Each observer's view grows outward from its own frame
+as reports arrive (Proposition~\ref{prop:journal-confluence}). In a de
+Sitter reading each observer stands at the centre of its own causal patch,
+and for an independently fixed radius \(R\) the echo of a reflector at known
+areal radius \(r\) returns after \(cT=2R\,\mathrm{artanh}(r/R)\) on the
+observer's own clock. The remaining links are the experiment that reads
+ranges and bearings with the field's light through a stable angle estimator
+on a complete sphere and the timed echo that tests the de Sitter reading.
 
 \paragraph{Character-block coexistence of regional algebras.}
 For every \(n\ge 2\) the full matrix algebra \(M_n(\mathbb C)\) admits no unital complex-algebra homomorphism into the scalars: the matrix
@@ -3458,6 +3585,46 @@ they nor \(\Omega_{\omega_\xi}\) are identified as a physical vacuum.  No
 Hamiltonian or physical dynamics, energy--momentum, field content, Lorentzian
 attachment, continuum or infinite-volume limit, interacting theory, or
 physical time-slice theorem follows~\cite{ophrepo}.
+
+\paragraph{Observer dependence and agreement.}
+Fix a comparison cut of a complete instrument network, let
+\(\rho_\gamma\) be the subnormalized outputs of its branches \(\gamma\), and
+let \(r_i(\gamma)\) be the record that observer \(i\) retains on branch
+\(\gamma\). For a record \(h\) with \(p_i(h)>0\) the observer's prediction
+for an accessible effect \(B\) is
+\[
+ p_i(h)=\sum_{r_i(\gamma)=h}\operatorname{Tr}\rho_\gamma,\qquad
+ \omega_{i,h}(B)=\frac1{p_i(h)}\sum_{r_i(\gamma)=h}
+ \operatorname{Tr}(\rho_\gamma B).
+\]
+Positivity and completeness of the instrument make \(\omega_{i,h}\) a
+state. A finer record partitions the sum, so the prediction of a coarser
+record is the probability-weighted average of the finer predictions; this
+forgets a received label and adds or removes no disturbing measurement. The
+cut is bookkeeping and no additional clock. Let observers \(i\) and \(j\)
+identify a shared algebra \(\mathcal B\) through embeddings
+\(\alpha_i,\alpha_j\) on which their restricted functionals agree. Then
+\(\pi_i(\alpha_i(B))\Omega_i\mapsto\pi_j(\alpha_j(B))\Omega_j\) is well
+defined and preserves inner products, since the functionals agree on every
+\(B^*C\), so it is a canonical unitary between the two cyclic subspaces.
+Different private histories can give different functionals, while the
+protected copies of one known outcome agree exactly. Conditioning is
+therefore observer-relative, and record identity and causal precedence are
+shared. These statements concern the commuting record algebra of the
+executed context. A cell can act coherently on another cell's accessible
+material code, but its append-only journal admits only readout and copying
+in the committed basis, so an interference experiment on a whole observer
+and every copy of its journal would need an operation that undoes those
+writes, and the read interface supplies none. No joint assignment is made
+across mutually incompatible friend and Wigner experiments, and the
+construction claims no way around the Local Friendliness
+theorem~\cite{bong2020}. Here every observer means its declared accessible
+algebra, which may be commutative or trivial. A field claim for every
+designated observer needs in addition a dense regional instrument menu on
+its accessible spacetime domain \(D_i\), with causal control, return paths
+and compatible refinement errors, and compatibility on \(D_i\cap D_j\);
+identical private states and access to the whole spacetime are not needed.
+Connected record enrollment alone does not supply this coverage.
 
 \paragraph{An exact finite two-site Hamiltonian benchmark.}
 As a separate finite-dimensional test of Hamiltonian structures outside the
@@ -4461,7 +4628,9 @@ while the whole screen, of hop diameter \(6\cdot2^{202}-1\), is a completed
 history that no present record spans. A chart with two directions of space
 and one of time describes the agreed order of a complete sphere and keeps 90
 to 97 percent of its pairs; its points, times and distances are no
-observers, clocks or ranges. A journal carries readings and their suppliers; detector outcomes,
+observers, clocks or ranges. Observers who join their pasts obtain the
+least order their records witness, whereas pairwise agreement alone admits
+a cycle. A journal carries readings and their suppliers; detector outcomes,
 load values and later material changes leave it unchanged, and two
 presentations of one run, on two machines or in two builds, give the same
 records. Every repair moves the electric flux of its seam with the charge it
@@ -4761,11 +4930,30 @@ Pragma Research,
 2026.\\
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
 
-\bibitem{ldcspheres}
-Pragma Research (2026). \emph{Large Defect Collider}: instruments for the complete spheres of
-levels 1, 3 and 4 of the reciprocal seam law (bay census, sphere field, sphere light, sphere vacuum and
-pair field), archive release \nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113}.
-\url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}
+\bibitem{ldcevidence}
+Pragma Research,
+\emph{Large Defect Collider evidence catalogue},
+2026.\\
+Available at \url{https://ldc.floatingpragma.ai/evidence.html}.
+
+\bibitem{myrheim1978}
+J.~Myrheim,
+\emph{Statistical geometry},
+CERN preprint CERN-TH-2538 (1978).
+\url{https://cds.cern.ch/record/293594}
+
+\bibitem{meyer1989}
+D.~A.~Meyer,
+\emph{The dimension of causal sets},
+Ph.D. thesis, Massachusetts Institute of Technology (1989).
+\url{https://dspace.mit.edu/handle/1721.1/14328}
+
+\bibitem{bong2020}
+K.-W.~Bong, A.~Utreras-Alarc\'on, F.~Ghafari, Y.-C.~Liang, N.~Tischler,
+E.~G.~Cavalcanti, G.~J.~Pryde, and H.~M.~Wiseman,
+\emph{A strong no-go theorem on the Wigner's friend paradox},
+Nature Phys.\ \textbf{16}, 1199--1205 (2020).
+\url{https://doi.org/10.1038/s41567-020-0990-x}
 
 \bibitem{ophsynthesis}
 B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, B.~Cassie, P.~Nguyen, J.~Kim, D.~Matscheko, D.~A.~Friedman, J.~Hill, W.~T.~Glynn, M.~A.~Visser, K.~A.~Anirudha, and B.~de La Fourni\`ere,

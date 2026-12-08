@@ -579,10 +579,14 @@ A_{202}=20\cdot4^{202}P_\star\ell_P^2\simeq3.52057\times10^{53}\,\mathrm m^2 .
 Entropy stationarity turns the observers' readings into the Einstein
 equation. In the finite theorem of Ref.~\cite{ophflagship}, the
 entropy, area and stress readings of ten observers in relative motion on
-small balls of fixed proper volume bound every component of
-\(G_{ab}+\Lambda g_{ab}-8\pi G_NT_{ab}\), with \(G_N=1/(4\eta_*)\) set by the
-area coefficient \(\eta_*\) of ordinary matter and one constant \(\Lambda\)
-(Lean module \texttt{EinsteinBranch.QuantitativeSmallBall}, theorems
+small balls of radius \(\ell\) and fixed proper volume bound every component
+of \(X=G+\Lambda g-(2\pi/\eta)T\): if the three readings miss their
+relations by at most \(e_b\), \(e_a\) and \(e_s\) in each direction, then
+\(\|X\|_{\max}\le17(e_b+\eta e_a+e_s)/(8\eta C_\ell)\) with
+\(C_\ell=4\pi\ell^4/15\). Controlled refinement gives
+\(G_{ab}+\Lambda g_{ab}=8\pi G_NT_{ab}\), with \(G_N=1/(4\eta_*)\) set by
+the area coefficient \(\eta_*\) of ordinary matter and one constant
+\(\Lambda\) (Lean module \texttt{EinsteinBranch.QuantitativeSmallBall}, theorems
 \texttt{small\_ball\_tensor\_bound} and \texttt{lambda\_constant}). The tower
 closes on a declared clock-pair material, which returns \(G_N=1/4\) in its
 units as \(0.2500000000\) and \(0.2499999999\). Its vacuum branch is de
@@ -617,7 +621,11 @@ with \(\Lambda\)CDM, and a confirmed evolving \(w\) would contradict the
 fixed screen together with its cell-area calibration and horizon
 identification.
 
-The central observer reads the horizon on its own clock. A stationary beacon
+Each observer counts its own time: its clock reads zero at its home record
+and advances by one tick at every record it commits, and there is no
+global clock. Its view grows outward from its own cell as reports arrive,
+so in the de Sitter reading every observer stands at the centre of its own
+static patch. The central observer reads the horizon on its own clock. A stationary beacon
 on a round shell of proper area \(A_s\) delivers successive crests with
 period ratio \(q=T_{\rm emit}/T_{\rm rec}\), and on the static branch
 \(A_H=A_s/(1-q^2)\); the level-202 screen predicts \(A_s/A_{202}+q^2=1\). A prompt
@@ -662,17 +670,25 @@ never reaches observer 0 at the registered enrollment: the horizon these
 observers read is a proper area read with clocks and rulers, and no census
 of the owners whose records reach observer 0~\cite{ophhistory,rslaw}.
 
+A source enters these records as a phase per recorded tick. On a declared
+extension of the law, with the static Schwarzschild lapse written as a
+phase rule for the pair readers, two readers at radial addresses \(1\) and
+\(25/12\) of a source with \(GM=3/8\) commit equal numbers of records and
+compare the phase ratio \(8/5\), and the source-free control gives \(1\);
+summaries received through the enrolled graph give \(1.6040\), \(1.6186\)
+and \(1.5930\) on levels 1, 3 and 4 (entry E21 of~\cite{ldcevidence}).
+Matched observers count equal ticks, so gravity appears to them as a
+source-dependent phase per tick, and a phase period is no tick.
+
 The remaining link is the horizon identification of the calibrated screen
-area, an experiment joined to a theorem. Complete small spheres of the law
-show the shell relation in the vacuum of their field, the ground state of
-its conserved form: an observer whose cap holds a share \(s\) of the screen
-keeps a modular clock that runs at \(\sqrt{1-s}\) of the centre's, with
-readings between \(0.987\) and \(1.013\) of that prediction for shares
-\(0.2\) to \(0.5\) on levels 3 to 5, the identity \(q^2=1-A_s/A\) of a
-conformal vacuum on small spheres~\cite{ldcspheres}. Under the horizon
-reading the third direction of the static patch is the size of an
-observer's cap, and the experiment that decides it times a signal between
-two cap observers of different shares against
+area, an experiment joined to a theorem. On complete small spheres of the
+law the vacuum of the field, the ground state of its conserved form, gives
+each cap a modular flow, and a cap reading against that vacuum \(\sigma\)
+reads modular energy, \(D(\rho\Vert\sigma)=\Delta\langle K\rangle-\Delta
+S\) with \(K=-\log\sigma\). The boundary of a cap on the screen is a length,
+the horizon relation concerns a proper area, and the flow parameter of a
+cap is no observer's clock. The experiment times the echo of a reflector of
+independently known areal radius \(r\) on one observer's own clock against
 \(cT=2R\operatorname{artanh}(r/R)\). Observers on complete spheres of
 levels 8 and 10, with level 13 held out, survey two diamond waists at
 durations \(T\) and \(2T\) on one calibrated clock, whose ratio the
@@ -765,13 +781,10 @@ FloatingPragma,
 \emph{The reciprocal seam law: specification, runs and clocks}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
 
-\bibitem{ldcspheres}
+\bibitem{ldcevidence}
 Pragma Research,
-\emph{Large Defect Collider: instruments for the complete spheres of levels
-1, 3 and 4 of the reciprocal seam law} (bay census, sphere field, sphere
-light, sphere vacuum and pair field), archive release
-\nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113}, 2026.
-\url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}.
+\emph{Large Defect Collider evidence catalogue}, 2026.
+\url{https://ldc.floatingpragma.ai/evidence.html}.
 
 \bibitem{ophsphere}
 FloatingPragma,

@@ -27,7 +27,7 @@ A receiver unitary can align the two phases and attains this ceiling with exact 
 | Copy the terminal neutral line | Same as retained | Fidelity one half on both sign products |
 | Ordinary separate delivery | No forward exchange | No signed charge event at any tested booking |
 
-Pooling both sign products yields a forward charge rate of one half for every pairing on the retained route. The more selective sign product acts as a filter on the neutral input, and its measured imbalance limits the remaining phase even with a separate phase correction. The prepared orbital tags and retained comparisons supply this finite test. Physical flavour needs independently identified charged partners and a source-linked native charged-current action. [Finite charged-current dictionary](../../../../../../../Lean/Screen/ChargedCurrentDictionary.lean) · [OPH flavour premise](../../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L647)
+Pooling both sign products yields a forward charge rate of one half for every pairing on the retained route. The more selective sign product acts as a filter on the neutral input, and its measured imbalance limits the remaining phase even with a separate phase correction. The prepared orbital tags and retained comparisons supply this finite test. Physical flavour needs independently identified charged partners and a source-linked native charged-current action. [Finite charged-current dictionary](../../../../../../../Lean/Screen/ChargedCurrentDictionary.lean) · [OPH flavour premise](../../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L331)
 
 From the research root, replay the receipt and proof.
 

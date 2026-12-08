@@ -27,19 +27,19 @@ anchors lies near 1 GeV/fm.
 ## The chain
 
 1. **declared** Seam cost of a colour link. The code average of a plaquette cost is 1 − Re tr₅U_P/5
-   ([gauge paper L1120-1124](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1120));
+   ([gauge paper L1320-1324](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1320));
    restricted to a colour holonomy W it is (3/5)(1 − Re tr W/3), the Wilson plaquette action with β = 6/g²
-   ([gauge paper L1156-1158](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1156);
-   [flagship L2243-2247](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2243)). The colour
+   ([gauge paper L1356-1358](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1356);
+   [flagship L2379-2383](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2379)). The colour
    centre is the flux classes 2 and 4 of
-   [`thm:defect-classes`, L2169-2182](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2169).
+   [`thm:defect-classes`, L2262-2275](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2262).
    Stated in the papers; no Lean module.
 2. **open (first open link)** Colour links that act on the code. The gauge paper states: "native colour holonomy is
    trivial ... No operation of the law gives the code a phase from either link quantity"
-   ([L1059-1070](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1059)).
+   ([L1259-1270](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1259)).
    A colour-singlet receiver returns tr W/3 = 1 under native operations in both orders and 1/9 with a supplied
    noncommuting link, and "A gluon reading on the law needs an operation outside full-stock permutations"
-   ([L1174-1180](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1174)).
+   ([L1374-1380](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1374)).
    The [exact test of this premise](../premises/fractional_endpoints/README.md) proves (`run_class`) that every
    registered seam comparison writes the same flux record in every colour sector. Register PR-54 (Partial), PR-35
    (Open).
@@ -49,20 +49,20 @@ anchors lies near 1 GeV/fm.
    OPH premises before it applies on the law: link 2; a positive transfer matrix along a named observer's clock
    (reflection positivity); the observers' chart with three directions (`thm:rank-three` holds on one cell; the chart
    from the law's own records is a required extension,
-   [flagship L2911-2914](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2911)).
+   [flagship L3107-3110](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3107)).
 4. **standard** Phase check of this action: first-order deconfinement at β_c = 5.6925(2) for N_t = 4 with
    T_c/√σ = 0.598(3)
-   ([gauge paper L1161-1163](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1161),
+   ([gauge paper L1361-1363](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1361),
    Boyd et al. 1996).
 5. **declared** Coupling at the cell: equal bare couplings g₃ = g₂ = g₁ in the grand-unified normalization
-   ([flagship L2238-2242](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2238)); the declared
+   ([flagship L2372-2376](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2372)); the declared
    chain gives α_s(m_Z) = 0.11834 against the measured 0.1180(9), and "the chain is not derived"
-   ([gauge paper L1133-1154](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1133)).
+   ([gauge paper L1333-1354](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1333)).
    Register PR-37 (Open).
 6. **standard** Dimensional transmutation: with asymptotic freedom ([row 23](row_23.md), link 3) σ is a fixed multiple
    of the square of the scale at which the running coupling becomes strong; a lattice computation gives the multiple.
 7. **open** Units and ruler: a length anchor (PR-17 Open; map M1) and a clock and energy anchor (PR-15 Open; map M2,
-   [flagship L3031-3036](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3031)), and a
+   [flagship L3240-3245](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3240)), and a
    separation from the endpoint observers' own records (PR-160 Partial). Journal hops are no ruler: at eight hops from
    donor 48006004 the relaxed electric cost reads [3.679512, 3.784086] at row 48006123 and [2.187728, 2.230821] at row
    48006722, the effective resistance of the enrolled wiring ([relaxed potential](../row_22/RELAXED_POTENTIAL.md)).
@@ -111,16 +111,18 @@ owners of each booked path. Where and size: [row 22](../row_22/README.md) (exten
 12 (link 10), 13 (colour-specific binding), 18 (bound pair against breakup) and 23 (the planted link gives a coupling at
 two scales).
 
-**Ranging and the electric control of step (c).** The complete small spheres supply the ranging that step (c) needs:
-observer 0 reads the range of a source station from the arrival of its light pulse on its own seams, with a held-out
-median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one
-([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
-[declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). The quantized
-electric field of the same construction is the colour-blind control. On the native surface with two directions the
-potential of a static charge is logarithmic in the separation, −(g/4π) ln(1 − cos γ) plus a constant at angle γ
-([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)), so the work
-that separates two opposite charges grows logarithmically. A work-against-separation reading must exclude logarithmic
-growth before it supports a linear colour slope.
+**Ranging and the electric control of step (c).** On the complete small spheres the light of the [declared
+construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) travels at c·tick = h√(3/2)Δ in
+every direction of a regular patch of face spacing Δ, and observer 0's signed pulses change the readings of the
+receiving owners by the predicted amount in 48 paired tests
+([evidence entry E20](https://ldc.floatingpragma.ai/evidence.html#E20)). The ranging that step (c) needs is the
+experiment that reads range and bearing with this light, with a stable angle estimator on the complete sphere. The
+quantized electric field of the same construction is the colour-blind control. Two static strict pairs couple through
+the cross term (Dd_A)ᵀ(DDᵀ)⁺(Dd_B) of the closed graph
+([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)),
+and in the comparison with a flat continuum in two directions the static potential of a charge is logarithmic in the
+separation, so there the work that separates two opposite charges grows logarithmically. A work-against-separation
+reading must exclude logarithmic growth before it supports a linear colour slope.
 
 ## The challenge
 

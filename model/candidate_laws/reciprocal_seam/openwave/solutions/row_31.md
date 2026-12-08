@@ -26,17 +26,17 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
 ## The chain
 
 1. **One public history and the quantum rules.** `thm:confluence` ([flagship
-   L976-982](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L976), journals
-   [L1017-1033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1017); Lean
+   L1021-1027](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1021), journals
+   [L1027-1043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1027); Lean
    [`newman_unique_nf`](../../../../../Lean/ObserverPatchHolography/AbstractRewriting.lean#L97)): each observer holds
    one complete journal under every maximal accepted schedule. `thm:born` ([flagship
-   L1119-1139](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1119)): completed records carry
+   L1151-1171](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1151)): completed records carry
    the weights Tr(ρP) on a declared algebra and state. Between records an isolated system evolves by a unitary generated
    by its Hamiltonian ([register](../../../../../docs/registers/OBSERVABLES.json) row `schroedinger`, Demonstrated; Lean
    [`schroedinger_frame_duality`](../../../../../Lean/EventAlgebra/SchroedingerFrameFlow.lean#L189)). **proved**; the
    algebra and state are **declared**.
 2. **One clock for all lines.** Flagship `sec:cell-clock`
-   ([L1405-1453](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1406); Lean
+   ([L1496-1544](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1496); Lean
    [`Time.ClockComparison`](../../../../../Lean/Time/ClockComparison.lean)): each cell beats at (5 − √5)/2 per booked
    exposure, and the rate calibrated on Level 10 predicts all 32 held click counts of the level-202 region, the ratio of
    the two rates lying between 0.999752 and 1.000186. **measured** ([clock record](../../CLOCKS.md)). Ratios of beats on
@@ -50,7 +50,7 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
    [`sourced_maxwell_solvable_iff`](../../../../../Lean/Screen/SeamChargeContinuity.lean#L463); [camera
    record](../row_20/CAMERA_VOLTAGE.md#reading-voltage-from-signed-contacts)). **proved** and **measured**; the electric
    seam rule is **declared** ([specification](../../SPEC.md#electric-seams)).
-4. **The potential changes the phase of a second charge (first open link; measured for static pairs on the declared
+4. **The potential changes the phase of a second charge (first open link; proved for static pairs on the declared
    construction).** Minimal coupling of a hopping charge
    to the seam field: Lean
    [`monopoleCoupledAction_eq_augmented`](../../../../../Lean/Geometry/PortChargeMinimalCoupling.lean#L360) and
@@ -59,7 +59,7 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
    registered writes return the same matter and collar amplitudes on all 49 sharp input columns for two electric inputs
    ([row 20 record](../row_20/README.md#one-source-and-one-held-receiver)), and no booked source changed a material
    record two or more seams away in 506,475,778 comparisons on Levels 1 to 4 ([flagship
-   L2298-2300](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2298)). **measured**. The exact
+   L2424-2426](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2424)). **measured**. The exact
    test of this premise ([seam field on matter](../premises/seam_field_on_matter/README.md)): under the registered
    material operations and a face step of unit or affine weight, the phase of a mobile charge is the same for every
    sharp incident word, hence at every separation; this is proved for every finite chart and was not run at several
@@ -72,14 +72,15 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
    κ, which fixes the step's implementer up to a phase in each charge sector (Stone and von Neumann), and its electric
    factor is local, which fixes exp(−i(h/κ)E_s²/2) on every seam between two faces; on a bridge seam it stays free. κ
    is declared (18 where a number is printed). Under it the phase record of one strict pair follows the word of another
-   at the Coulomb rate (h/κ)⟨d_G^A, d_G^B⟩, exactly zero until the field's cone joins their seams, for all 21,945
-   connected pairs of pairs on the complete Level 4 sphere ([pair
+   at the Coulomb rate (h/κ)⟨d_G^A, d_G^B⟩, exactly zero until the field's cone joins their seams, χ(n) = 0 for
+   n < r + 2 at ring distance r ([pair
    field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field); [row 20](row_20.md),
-   link 4). **measured** for static pairs on that construction. The strict pairs are static two-state sources: the
+   link 4), and independent Fock controls agree with the reader law below 8 × 10⁻¹⁵ ([evidence entry
+   E09](https://ldc.floatingpragma.ai/evidence.html#E09)). **proved** for static pairs on that construction. The strict pairs are static two-state sources: the
    field dephases each pair and couples two, their word populations stay fixed between birth and reading, and nothing
    scatters. A mobile charge on that construction is not yet run. PR-161 (Open), PR-54 (Partial).
 5. **A light charge that moves, with an inertia: open.** `thm:scalar-limit` ([flagship
-   L1349-1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1349)) gives the Klein–Gordon
+   L1427-1451](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1427)) gives the Klein–Gordon
    equation on a flat chart with three directions for a programmed scalar instrument, **proved** on a **declared**
    instrument. On the law, the exact test of this premise ([free body](../premises/free_body/README.md)): no native
    operation moves a settled single on the complete Level 1 and Level 2 spheres (Lean
@@ -90,14 +91,14 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
    ruler](../premises/clock_and_ruler/README.md)), and on such a chart the potential of link 3 grows as a logarithm
    ([row 20 record](../row_20/README.md#port-chords-and-the-direct-tangent-chart), **proved**; held shells,
    **measured**). The inverse-range law needs a range with a radial profile: `prop:effective-lorentzian` ([flagship
-   L1477-1485](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1477)) with a **declared**
+   L1567-1575](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1567)) with a **declared**
    radial interval, and Lean
    [`RadialFluxData.inverse_square`](../../../../../Lean/Geometry/InverseSquareShellLaw.lean#L128) on shells whose area
-   grows as range squared. PR-87 (Open), PR-29 (Partial); [row 20](row_20.md), link 7. Light of the declared
-   construction measures two directions of space on the complete small spheres, and on its range the static potential
-   of one charge is the logarithm of a closed surface, g/c² = 0.9859 ± 0.0036 on Level 4
-   ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light); [row
-   20](row_20.md), links 5 and 6). No signal along a third direction is shown.
+   grows as range squared. PR-87 (Open), PR-29 (Partial); [row 20](row_20.md), link 7. The field of the declared
+   construction is a free wave sector in two spatial directions on the complete small spheres, where the comparison
+   with a flat continuum gives the static potential of one charge as a logarithm; a potential read on a range of light
+   is the remaining experiment ([row 20](row_20.md), links 5 and 6). A field in three directions needs an additional
+   localization map ([evidence entry E16](https://ldc.floatingpragma.ai/evidence.html#E16)).
 7. **The ladder.** A charge with inertia in an inverse-range potential in three directions has the levels −Ry/n² and the
    gap ratios 27/32 and 5/4. **standard** (Schrödinger 1926; Landau and Lifshitz, Quantum Mechanics, section 36). The
    same reader tells the alternatives apart: an inverse-range potential in two directions gives 25/27, and the
@@ -106,7 +107,7 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
 8. **The bound level on record.** On added exchange circuits two units on adjacent ports at relative phase π lie one
    exchange unit below two free units, measured gap 0.986 (0.857 to 1.180); capture succeeds at distance two in all
    147,456 trials and at distance three in none (flagship `sec:bound-pairs`,
-   [L1879-1896](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1879)). **measured**: one
+   [L2012-2029](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2012)). **measured**: one
    level, by contact, on added apparatus.
 
 ## The premises
@@ -116,15 +117,15 @@ levels crowd toward the threshold. Neither light nor an absolute Rydberg enters 
   sphere, with a reader that resolves a planted loop phase of 2⁻²⁰ of a turn. The specification states the face step on
   sharp values, and the research record calls the unit weight commissioned. The gauge paper states the input: "No
   operation of the law gives the code a phase from either link quantity"
-  ([L1067-1070](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1067)).
+  ([L1267-1270](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1267)).
   On the declared construction the quantization with κ and the locality premise of the electric factor fix that
   phase, and static strict pairs read each other's field (link 4).
 - PR-156 (Open), PR-157 (Partial), a free light charge with an inertia: the free-body test stops one mechanism,
   translation of a settled single by native operations, on Levels 1 and 2.
 - PR-87 (Open), PR-29 (Partial), a range with a radial profile: not yet shown. The exact test of this premise ([field
   directions](../premises/field_directions/README.md)): on gateway-only charts the three gateway readings of every owner
-  sum to its charge reading, which decides nothing about a radial reading. Light of the declared construction measures
-  two directions of space (link 6).
+  sum to its charge reading, which decides nothing about a radial reading. The field of the declared construction is a
+  free wave sector in two spatial directions (link 6).
 - PR-160 (Partial), one clock: the cell clock compares frequencies; ratios need no duration per journal version. PR-15
   (Open): an absolute line in hertz or electronvolts needs the clock and energy calibration.
 - PR-37, PR-38, PR-39 (Open), the absolute Rydberg: the row's wording does not ask for it.
@@ -152,10 +153,10 @@ of the lowest four levels by Ramsey comparison and the threshold on the separate
 count nodes. Comparison: (E₂ − E₁)/(E₃ − E₁) and (E₄ − E₁)/(E₂ − E₁) against 27/32 and 5/4, written down before the
 reading, with one transition held out. Controls that can fail: with a planted inverse-range coupling in three directions
 the reader has to return 27/32; on the surface potential it has to return 0.687 and no threshold; with the source
-removed it has to return no level. The bound states have to span many seams. On the declared construction light
-measures two directions and the static potential is logarithmic (link 6), so the reader is predicted to return the
-surface value 0.687 with no threshold, not 27/32. The prediction stands until the run, which first needs a charge that
-the law moves and its inertia (link 5).
+removed it has to return no level. The bound states have to span many seams. On the declared construction the field
+propagates in two directions, where the flat continuum comparison gives a logarithmic static potential (link 6), so the
+reader is predicted to return the surface value 0.687 with no threshold against the hydrogen value 27/32. The
+prediction stands until the run, which first needs a charge that the law moves and its inertia (link 5).
 
 ## The challenge
 
@@ -164,7 +165,7 @@ Ordinary quantum theory replaced that picture long ago: what is read is a set of
 is no reading. OPH keeps this: the levels are beat frequencies on one observer's clock, and their ratios need no unit
 and no fitted constant. The hydrogen ratios test two properties of the observers' effective description at once: that
 the potential falls as the inverse of the range, and that space has three directions. A surface would show the ratios of
-a logarithm, and the light of the declared construction measures a surface.
+a logarithm, and the light of the declared construction propagates on a surface.
 
 ## Answer to OpenWave
 
@@ -175,8 +176,8 @@ stations; the cell clock carries one frequency calibration from Level 10 to Leve
 one bound level exists by contact on added circuits. With a face step of unit or affine weight the seam value written
 by one charge leaves the phase of another the same at every separation. On the declared construction, which quantizes
 the field with the step's own bracket and one action unit κ, the word of one strict pair changes the phase record of
-another at the Coulomb rate, and light measures a closed surface with two directions, on which the static potential of
-one charge is logarithmic. Not yet shown: a light charge that the law itself moves, and a range with three directions
-on which the potential falls as its inverse. With these the hydrogen ladder is the textbook spectrum of the effective
-description; on the surface that light measures, the ratio test is predicted to return the logarithmic value 0.687
-with no threshold.
+another at the Coulomb rate, and light propagates on a closed surface with two directions, where the flat continuum
+comparison gives one charge a logarithmic static potential. Not yet shown: a light charge that the law itself moves,
+and a range with three directions on which the potential falls as its inverse. With these the hydrogen ladder is the
+textbook spectrum of the effective description; on the surface on which the declared light propagates, the ratio test
+is predicted to return the logarithmic value 0.687 with no threshold.

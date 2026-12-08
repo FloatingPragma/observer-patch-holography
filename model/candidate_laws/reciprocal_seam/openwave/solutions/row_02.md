@@ -35,11 +35,11 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
 ## The chain
 
 1. **proved.** Consensus normal form, `thm:confluence`
-   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977)): one completed
+   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1022)): one completed
    public history per observer, so the contact records of the source are shared records.
 2. **proved.** Quiet-history persistence, [`WeakRelease.lean`](../row_04/WeakRelease.lean#L17), `quiet_with_reference`
-   and `quiet_history` (`sec:particle-stability`, [flagship line 1763](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1763);
-   join "Quiet-history persistence", [line 2970](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2970)).
+   and `quiet_history` (`sec:particle-stability`, [flagship line 1763](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1895);
+   join "Quiet-history persistence", [line 2970](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3178)).
    Consumes a load-one stock and ordinary contacts. Gives: the stock never fires the strict guard and every later
    contact restores it with its reference. The Lean module of
    [the exact test of the free-body premise](../premises/free_body/README.md) proves `services_keep_single`: any finite
@@ -50,7 +50,7 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
    spheres no native instance moves a settled single (0 of 186 and 0 of 789), and the release records 149 and 599
    services with a settled single present, all quiet ([the exact test of this premise](../premises/free_body/README.md)).
 4. **proved.** What a weighing reads (`sec:mass`,
-   [flagship lines 1898 to 1916](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1898)).
+   [flagship lines 1898 to 1916](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2031)).
    [`MassShellKinematics.lean`](../../../../../Lean/Geometry/MassShellKinematics.lean#L99)
    `fourMomentum_time_eq_mass_iff_spatial_zero` (rest condition);
    [`RecordMass.lean`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L34)
@@ -60,7 +60,7 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
    [`NativeMassIdentifiability.lean`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L11):
    `outcome_phase_invisible`, `history_phase_invisible`, `work_difference_invariant`,
    `two_copy_anchor_preserves_additivity` (join "Native mass identifiability",
-   [flagship line 2976](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2976)). Consumes writes
+   [flagship line 2976](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3184)). Consumes writes
    that conserve total load. Gives: a common energy per unit of load changes no native record. Measured: all 904,320
    held-reference probabilities and 339,120 weak-sign correlations agree within 10⁻¹². Every operation in the census
    of [the exact test of the free-body premise](../premises/free_body/README.md) keeps the colour and weak totals on
@@ -68,7 +68,7 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
 6. **measured, on supplied apparatus.** On an added exchange apparatus two independently formed Level 202 charges read
    1.9993 times one (99% interval 1.952 to 2.046), so the weighed quantity adds. The apparatus weighs a compact mode of
    the cell; a native gateway launch has zero projection on it, and an inward swap and projector select it with
-   probability 1/6 per converted end ([flagship lines 1918 to 1933](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1918)).
+   probability 1/6 per converted end ([flagship lines 1918 to 1933](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2022)).
    This object is not the one selected in link 3.
 7. **open (first open link).** A reading on the selected excitation that a common energy per unit of load would
    change: a recoil at two momenta on one shell (`mass_shell_increment`, with `shell_selects_offset` in the Lean module
@@ -104,21 +104,24 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
   read as a defect that a relay of stocks carries, a translation branch is not yet shown: in one primary pass the
   difference stops after at most three hops and no owner changes load twice.
 - **PR-157** (Partial): the plane-wave phase p·x − Et along the translation.
-- **c and ranges** for the recoil: rows 21 and 29 (PR-164 Open; PR-175 and PR-176 Partial). On the complete small
-  spheres the light of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
-  supplies them ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)):
-  one light speed, ranges from arrival steps and bearings from three seam records, with held-out median range errors
-  of 1.4 % on the regular screen and 7.9 % on the registered seed at Level 4. They wait on a translation branch of the
-  selected excitation.
+- **c and ranges** for the recoil: rows 21 and 29 (PR-164 Open; PR-175 and PR-176 Partial). On a regular patch of the
+  complete small spheres the wave of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+  travels at c·tick = h√(3/2)Δ to leading order, the same in every direction, with Δ the face spacing and h = 1/3 the
+  step, and 48 paired pulse tests read the predicted signed response at a receiving seam
+  ([E20](https://ldc.floatingpragma.ai/evidence.html#E20)). For ranges the remaining link is the experiment that reads
+  range and bearing by this light, with a stable angle estimator, on the complete sphere. Both wait on a translation
+  branch of the selected excitation.
 - **Field energy of one charge.** The quantized field of the declared construction gives the strict pair an energy
   and a frequency ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)):
   per field step its phase reader advances by hE/κ, where E = ‖d_G‖²/2 is the Coulomb energy of the pair's link
-  displacement, h = 1/3 the step and κ the action unit. E, the κ-free part of the rate, lies between 2.996 and 4.014 on
-  the 210 pairs of Level 4 off a bridge seam (median 3.369); on a bridge seam the rate is a convention. The strict pair is the two-word record of one birth, not the selected −e single. The field
-  of one charge on the closed sphere follows the logarithmic Green function of a surface (g/c² = 0.9859 ± 0.0036 at
-  Level 4), so its field energy grows with the logarithm of the light range to the compensating charge. The field
-  assigns the single no rest energy independent of that placement and of the level. The free-body result stands: no
-  native operation moves a settled single.
+  displacement, h = 1/3 the step and κ the action unit. The identity ‖d_G‖² = 9R_eff, with R_eff the resistance across
+  the pair's seam, makes E = 9R_eff/2 a property of the pair's place in the chart. On a bridge seam V = 1, and the
+  locality assumption a = 0, which fixes the seam factor that the step leaves free there, gives the rate 9h/(2κ). Fock
+  controls agree with the reader law below 8 × 10⁻¹⁵ ([E09](https://ldc.floatingpragma.ai/evidence.html#E09)). The
+  strict pair is the two-word record of one birth, not the selected −e single. The static field energy of one charge,
+  priced by the same form together with its compensating charge, is proportional to the resistance between their
+  owners and so depends on where the compensating charge sits. The field assigns the single no rest energy independent
+  of that placement. The free-body result stands: no native operation moves a settled single.
 - **Writes conserve total load** (link 5). Confirmed on every operation in the census; on the further booked and
   declared operations of the record (the Level 13 circuit, joined-seam dwells, weighing instruments) not yet shown.
 - **Commissioned weighings** assign an energy to one charged stock ([weighings](../../particles/WEIGHING.md)); their
@@ -160,8 +163,8 @@ at p1, apply the anchor, predict K(p3) and hold it out. Controls: reversed impul
 increment), a changed exchange rate (must move the dispersion). Step 1 read at most 1/25 for a code stock, so the law's
 own primary pass is stopped as that branch on its construction. The routes left are the freely moving object that
 observers track across records (row 21) and a vacuum reference with an independently calibrated supplier. The vacuum
-of the declared field is no such reference for one charge, whose field energy depends on the light range to its
-compensating charge. On a booked branch the reunion comparison of this step has to include the seams of the route or
+of the declared field is no such reference for one charge, whose static field energy depends on where its
+compensating charge sits. On a booked branch the reunion comparison of this step has to include the seams of the route or
 to stay within codes of one charge: the matter-only projector reads 11/25 on a stock that a booked exchange delivered.
 Two procedures for this step are implemented on the collider: a
 [continuation discriminator](https://github.com/muellerberndt/large-defect-collider/blob/99e95f015a4f9751683e4ab60bfeb6d01fac87b4/science/unified_instrument/openwave_followon/continuation_proof.md),
@@ -190,7 +193,8 @@ energy per unit of load changes no native record. Measured: weighing on added ap
 spheres: the law's own primary pass as the translation branch of a code stock with a held reference. Where a load
 difference ends at another owner, a reunion detector accepts that owner's stock with probability at most 1/25, the
 value of an independent stock, and the launch owner's with probability 1. On the declared field construction of the
-complete small spheres light supplies c and ranges, and the strict pair carries an energy and a frequency. Neither
-weighs the selected −e single: the field energy of one charge grows with the logarithm of its light range to the
-compensating charge. Not yet shown: a recoil at two momenta on a translation branch of the selected excitation, which
-fixes the rest energy on a mass shell and lets the anchor predict a held kinetic reading.
+complete small spheres light travels at a speed fixed by the step and the face spacing, the same in every direction,
+and the strict pair carries an energy and a frequency. Neither weighs the selected −e single, whose static field
+energy depends on where its compensating charge sits. The remaining link is a recoil at two momenta on a translation
+branch of the selected excitation, which fixes the rest energy on a mass shell and lets the anchor predict a held
+kinetic reading.

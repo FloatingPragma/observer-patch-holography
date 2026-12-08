@@ -32,25 +32,25 @@ families.
 ## The chain
 
 1. **One public history.** `thm:confluence` ([flagship
-   L976-982](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L976), journals
-   [L1017-1033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1017)), `prop:rs-journal`
+   L1021-1027](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1021), journals
+   [L1027-1043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1027)), `prop:rs-journal`
    ([spacetime paper
    L762-772](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L762));
    Lean [`newman_unique_nf`](../../../../../Lean/ObserverPatchHolography/AbstractRewriting.lean#L97). Consumes journals
    with protected readings, a descending count and commuting appends. Gives each observer one complete journal under
    every maximal accepted schedule. **proved**; **measured**: eight dispatch orders, one set of journals ([flagship
-   L1035-1037](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1035)).
+   L1072-1074](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1072)).
 2. **An agreed order.** `thm:source-causal-precursor` ([flagship
-   L1539-1566](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1539)); Lean
+   L1605-1632](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1605)); Lean
    [`finiteLog_has_separated_forwardCausalPlacement`](../../../../../Lean/Geometry/SourceDerivedSpacetimeCarrier.lean#L500).
    Consumes commits citing supplier, gateway and version. Gives a finite causal set with heights, placed in a carrier
    with one time and three space directions; the height "is no operational clock" ([flagship
-   L1583-1584](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1583)). **proved**.
+   L1596-1597](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1596)). **proved**.
 3. **A record is a cap; no delivery crosses more than one gateway per version.** Lean
    [`holds_iff_graph_ball`](../../../../../Lean/Geometry/ObserverReceiptShells.lean#L59): the record of observer p at
    its version u holds exactly the origins within u enrolled gateways of p. **proved**. A version counts p's own
    records: "the records fix no duration per journal version" ([flagship
-   L1437-1440](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1437); Lean
+   L1527-1530](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1527); Lean
    [`Time.ClockComparison`](../../../../../Lean/Time/ClockComparison.lean)).
 4. **Caps and the Lorentz group (mathematics).** The record of p at version u is read into that of q at version v
    exactly when v − u is at least their separation ([consensus
@@ -59,7 +59,7 @@ families.
    θ is the unit spacelike vector (−cot θ, n/sin θ) of a Minkowski space with one time and three space directions, a
    point of a one-sheeted hyperboloid. One proper cap contains another exactly when the difference of their vectors is
    future causal. The conformal maps of the sphere act as the Lorentz group and keep containment (flagship `eq:lorentz`,
-   [L1518-1525](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1518); Lean
+   [L1608-1615](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1608); Lean
    [`OrientedLorentzEquiv.celestialAction_trans`](../../../../../Lean/Geometry/CelestialSoldering.lean#L63)). The same
    space holds hyperbolic three-space, whose boundary at infinity is the sphere
    ([`Geometry.ObserverFrameHyperboloid`](../../../../../Lean/Geometry/ObserverFrameHyperboloid.lean)). **standard**
@@ -86,11 +86,10 @@ families.
    Neither ruler has a unit of time.
 7. **One limiting speed in every bearing on an observer's clock: open (first open link).**
    `thm:operational-cone-selection` ([spacetime paper, fragment
-   L37-49](../../../../../paper/tex_fragments/OPERATIONAL_CAUSAL_SELECTION.tex#L37); [flagship
-   L1648-1651](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1648)), **proved**: a closed
+   L37-49](../../../../../paper/tex_fragments/OPERATIONAL_CAUSAL_SELECTION.tex#L37)), **proved**: a closed
    convex pointed cone of possible influence that is kept by a finite irreducible rotation group, such as the sixty
    carrier rotations of `thm:rank-three` ([flagship
-   L1262-1274](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262); Lean
+   L1361-1373](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1361); Lean
    [`Screen.PortGramRepairBand`](../../../../../Lean/Screen/PortGramRepairBand.lean)), and by boosts along one axis is
    the cone t ≥ ‖x‖ on an additive clock. It consumes boosts that act on histories, interventions and readouts: "an
    algebraic action on the celestial sphere does not establish it" ([spacetime paper
@@ -101,28 +100,32 @@ families.
    which the hyperboloid of records has two. In the theorem roundness is the conclusion: a round fastest channel on a
    chart with two directions identifies the section of the cone there and discharges neither the rotation hypothesis in
    three directions nor the boost hypothesis. On the [declared
-   construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light is one identified signal
-   with one speed in every bearing of the two directions that observers measure
-   ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)). Every station
-   notes on its own seams the step at which observer 0's pulse reaches half its greatest energy; against the station's
-   angle on the light sky, a coordinate of the analysis that the field's lowest modes define, the notes follow one
-   slope, 0.990 to 0.995 of R/c per radian for a kick of 6 ticks on Levels 4 to 7 and both enrollments (seed scatter
-   0.9942 ± 0.0095 on Level 4) and 0.976 to 0.990 for a kick of 12 ticks. On the registered enrollment the slope spreads
-   over bearings by 4.1 to 6.2 percent, with no harmonic of order 6 among the largest. A pulse launched k ticks later
-   arrives exactly k ticks later (k = 7, bitwise, Levels 3 to 5), so the medium is static on the tick clocks. No reading
-   lies outside the exact cone of the step, one ring of faces per step, and every record of an observer after d versions
-   lies inside the cone of d steps
+   construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light, the wave of the field,
+   is one identified signal. Away from the twelve pentagons a fully enrolled chart is a triangular lattice of face
+   spacing Δ, whose long-wave Laplacian eigenvalue is (3/2)Δ²k²; the step turns a mode of eigenvalue λ by
+   φ = 2 arcsin(h√λ/2), so the wave advances c·tick = h√(3/2)Δ per step to leading order, the same in every direction.
+   Under regular refinement of the icosahedral surface every fixed modal frequency of the step converges to c√μ_j, with
+   μ_j the Laplacian eigenvalues of the surface, a 2+1 limit that keeps the twelve conical vertices ([evidence entry
+   E10](https://ldc.floatingpragma.ai/evidence.html#E10)). With the stationary step a pulse delayed by k updates
+   arrives k updates later at every receiver, and the declared schedule converts updates into records. Observer 0 adds
+   one unit to its first nonbridge seam s, and the two owners of the receiving seam j record −h²(CA⁻¹Cᵀ)_js and its
+   opposite, in all 48 paired tests on Levels 1, 3 and 4
+   ([evidence entry E20](https://ldc.floatingpragma.ai/evidence.html#E20)). No reading lies outside the exact cone of
+   the step, one ring of faces per step, and every record of an observer after d versions lies inside the cone of d
+   steps
    ([field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)); the converse
-   fails. The front of first journal receipts moves at 0.787 to 0.842 of light on the registered spheres and at 1.066
-   to 1.089 on the regular screens, so which channel is first turns on the step and the schedule. The race E21-A
+   fails. Which channel is first turns on the step and the schedule (PR-160 below). The race E21-A
    ([signal race](../experiments/signal_race/README.md)) read the released pulse as one function of the chain range
    on the Level 6 sphere with every gateway enrolled, a roundness that the sixfold wiring supplies, and on its three
-   charts of the registered enrollment as no function of range; its walk chart is unstable at h = 1/3 with unit
-   weight on joined faces and stable with area weights, whose merge rule and additivity the law's own step forces.
-   **measured**;
+   charts of the registered enrollment as no function of range. Its walk chart weighs a joined face 1, a weight under
+   which the largest eigenvalue of CᵀC exceeds 36, the stability threshold of the step at h = 1/3, on 10 of 16 fresh
+   Level 3 charts and on all 16 at Level 4; with area weights, whose merge rule and additivity the law's own step forces, 18A − 2CᵀC = TᵀT holds
+   exactly and the step is stable for every h < 2/3
+   ([evidence entry E18](https://ldc.floatingpragma.ai/evidence.html#E18)). **proved** for the speed and the cone;
+   **measured** for the pulses and the race;
    **declared**: the pentagon weight, the step h = 1/3, one field step per tick and one tick per committed record.
-   Open: the shortest channel on a clock that measures the schedule, a third direction (light measures two) and the
-   boost hypothesis (link 9).
+   Open: the shortest channel on a clock that measures the schedule, range and bearing read with this light on the
+   complete sphere, a third direction (the field has two) and the boost hypothesis (link 9).
    [Register](../../../../../docs/registers/OBSERVABLES.json): PR-160 (Partial); PR-53, PR-74, PR-164 (Open).
 8. **A boost from two free wave trains.** Two free trains of the seam field on a periodic planar screen give a clock and
    a ruler whose transition converges to a Lorentz boost, with error falling as N⁻². At period 512 the held waveform at
@@ -161,8 +164,10 @@ families.
     numbers, and the specification fixes no phase for a superposed field word. On the declared construction the field
     is quantized with the step's own bracket and one action unit κ, and the locality premise of the electric factor
     fixes the phase of the face step; two strict pairs then acquire a conditional phase through the field that is
-    exactly zero until the cone of the step connects their seams ([strict pairs in the
-    field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)). The pairs are
+    exactly zero until the cone of the step connects their seams, χ(n) = 0 for n < r + 2 at ring distance r, and then
+    grows at their Coulomb rate ([strict pairs in the
+    field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field);
+    Fock controls in [evidence entry E09](https://ldc.floatingpragma.ai/evidence.html#E09)). The pairs are
     static; a field value that changes the record of a moving charge: not yet shown. PR-161 (Open). With links 7, 9 and
     10 discharged, the cone theorem and the null tests give A and A′ one limiting speed, the reciprocal Doppler factor
     and the contracted reading.
@@ -170,7 +175,7 @@ families.
 ## The premises
 
 - PR-160 (Partial): the cell clock beats at (5 − √5)/2 per booked exposure on Levels 10, 13 and 202 ([flagship
-  L1408-1420](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1408), measured). A duration per
+  L1498-1510](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1498), measured). A duration per
   journal version: not yet shown. A number of face steps per committed record: not yet shown. The [signal
   race](../experiments/signal_race/README.md) declares one, and the order of its channels turns on that number: above
   1.36 steps per record the round long-wave reading returns before the journal receipt in every pair, below 0.97 after
@@ -181,10 +186,10 @@ families.
   outside a cone of half an owner hop per exchange exposure ([signal cone
   record](../row_21/signal_order/SIGNAL_CONE.md)). In the signal race the long-wave pulse is one function of the chain
   range on the control sphere with every gateway enrolled, at the declared carrier and against the chain ruler; against
-  the first-receipt range the same times carry a sixth harmonic of 6.1 percent. On the registered enrollment light of
-  the declared construction has one speed in every bearing of two directions, and every record lies inside the cone of
-  the step (link 7). A cone shared by all channels on a measured clock: not yet shown. The front of journal deliveries
-  is no reading of a signal speed.
+  the first-receipt range the same times carry a sixth harmonic of 6.1 percent. Light of the declared construction has
+  the analytic speed c·tick = h√(3/2)Δ in every direction of a regular patch, its signed pulses read as predicted in 48
+  paired tests, and every record lies inside the cone of the step (link 7). A cone shared by all channels on a measured
+  clock: not yet shown. The front of journal deliveries is no reading of a signal speed.
 - PR-52 (Partial), PR-16, PR-164 (Open): the consensus reader supplies a chart of the agreed order. Ranges and clock
   readings on the same events: not yet shown.
 - PR-74, PR-156 (Open), PR-157 (Partial): the free-body test stops one mechanism, translation of a settled single by
@@ -195,16 +200,21 @@ families.
   copy reads. It is a candidate for a signal from a commissioned launch choice to later owners, and it carries no
   tagged stock.
 - PR-119 (Open): `thm:conditional-cap-modular` ([spacetime paper
-  L1804-1818](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1804)),
-  the papers' route from caps to boosts as flows of records. In the vacuum of the declared field ([vacuum
-  caps](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum)), the ground state
-  of its conserved form, a cap observer's relative entropy of a kicked vacuum is 2π times the boost energy of the kick
-  near the cap edge: 0.997 ± 0.013 for magnetic kicks on the regular Level 4 sphere, and 0.994 ± 0.010 magnetic and
-  1.007 ± 0.007 electric at a kick width of 12, where a conformal control returns 2π within 1.1 percent. The modular
-  period at the centre of a cap of share s, against a flat disc of equal area, is √(1 − s) times 0.987 to 1.013 on the
-  resolved shares 0.2 to 0.5 of Levels 3 to 5. That discharges the near-edge part of the premise on the declared
-  vacuum. The convergence of the whole modular flow of a cap to its conformal flow is not yet shown, and the cap flows
-  move no body. Register row
+  L2681-2695](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2681)),
+  the papers' route from caps to boosts as flows of records. In the vacuum of the declared field, the ground state of
+  its conserved form, a regional Gaussian comparison on a cap reads differences of q and centred fluxes with a one-face
+  collar and a fixed central flux, and D(ρ‖σ) = Δ⟨K⟩ − ΔS: a Gaussian displacement keeps the regional covariance and
+  entropy, so such a test reads modular energy. The cap boundary on the screen is a length, the Einstein comparison
+  concerns a proper area, and a cap's modular normalization with an equal-area conformal conversion is no proper clock
+  of an observer, so these comparisons fix no boost law. `thm:smooth-realization` ([flagship
+  L1777-1783](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1777)) places every finite
+  strict partial order order-faithfully in a smooth, globally hyperbolic 3+1 spacetime whose scalar curvature at every
+  realized event is −6, 0 or 6, as chosen, and `thm:protocol-realization` ([flagship
+  L1809-1821](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1809)) keeps every complete
+  branch map and every observer's history-conditioned probabilities in such a realization; 1,296 branch matrices from
+  24 public protocols agree with this composition ([evidence entry
+  E14](https://ldc.floatingpragma.ai/evidence.html#E14)). The shared order thus has a 3+1 description whose dimension
+  and curvature are chosen, with no measured boost law. Register row
   `ow-21-lorentz-covariance` (Partial) lists no premises; `lorentz` is Conditional on PR-52, PR-74, PR-119, PR-16,
   PR-164.
 
@@ -225,15 +235,16 @@ of 2.2 percent. J and the first nonzero reading of F return before it and carry 
 (5.8 and 6.0 percent, 2/35 for J), and which channel returns first follows from declared calendar constants and the
 detector floor. On the registered enrollment none of the race's three charts gave F as one function of range: on the
 ring chart 0 of 24 reflectors read A's pulse, a finite obstruction of that chart rule, on the chart of the simple faces
-24 of 24 read it with a misfit of 25 percent, and the walk chart with unit weight on joined faces is unstable at the
-declared step. The controls that test the reader responded: J returned after twice the first-receipt range with 2/35,
-and a planted anisotropy was read. The curl-off check and the reversal of M against F on alternate appointments are
-identities of the update and of the calendar and decide nothing. J carries no bit that A chooses after setup. The race
-ran on the collider's registered modules, with no new collider module and no saved replay. The walk chart with area
-weights, whose merge rule and additivity the law's own step forces, then gave light one speed in every bearing of the
-registered enrollment, at kicks of 6 and 12 ticks (link 7). Next record: a clock comparison that fixes the face steps per committed record, then
-on that clock the two-way time of light on the area-weighted chart against the chain range and against every other
-channel, with no sixth harmonic above random bearings.
+24 of 24 read it with a misfit of 25 percent, and the walk chart weighs a joined face 1, a weight under which the step
+at h = 1/3 exceeds its stability threshold on 10 of 16 fresh Level 3 charts and on all 16 at Level 4 (link 7). The
+controls that test the reader responded: J returned after twice the first-receipt range with 2/35, and a planted
+anisotropy was read. The curl-off check and the reversal of M against F on alternate appointments are identities of the
+update and of the calendar and decide nothing. J carries no bit that A chooses after setup. The race ran on the
+collider's registered modules, with no new collider module and no saved replay. On the walk chart with area weights,
+whose merge rule and additivity the law's own step forces, light has the analytic speed of link 7 in every direction of
+a regular patch, and its signed pulses read as predicted (link 7). Next record: a clock comparison that fixes the face
+steps per committed record, then on that clock the two-way time of light on the area-weighted chart against the chain
+range and against every other channel, with no sixth harmonic above random bearings.
 
 **E21-B, reciprocal Doppler and the contracted reading (link 9; serves rows 02, 03, 30).** Record sought: the boost
 hypothesis of the cone theorem and the transition of the null tests. A mover comes first. Its first step ran on the 136
@@ -258,9 +269,11 @@ mathematics in hand: the records of a spherical screen are caps, their agreed or
 keeps containment of caps is the Lorentz group of a Minkowski space with one time and three space directions. A chart of
 that order places no observer at a chart point and is no description of space. That symmetry of an order of records is
 the row's covariance once an identified signal with a round cone, a clock and a family in motion are read on the same
-events. Light of the declared construction gives a round cone on the two directions that observers measure beyond one
-cell, so the measured part is the group of two directions and time; the third direction is the size of an observer's
-cap under the horizon reading, with no signal along it ([field directions](../premises/field_directions/README.md)).
+events. Light of the declared construction has one analytic speed in every direction of the screen's two directions
+beyond one cell, so the part in hand is the group of two directions and time. A field in a third direction needs an
+additional localization map ([field directions](../premises/field_directions/README.md); [evidence entry
+E16](https://ldc.floatingpragma.ai/evidence.html#E16)), and the smooth 3+1 realization of the shared order chooses its
+dimension and curvature and carries no measured boost law (PR-119).
 
 ## Answer to OpenWave
 
@@ -271,10 +284,12 @@ schedule, the agreed order is a finite causal set, and no journal delivery cross
 the receiver. Measured on Reciprocal Seam: a chart with three directions keeps 90 to 97 percent of the agreed order, and
 Lorentz transformations of the chart keep the chart's own order of every pair; two free wave trains of the declared
 field give a clock and a ruler that converge to a boost. On the declared construction light is one identified signal
-with one speed in every bearing of the two directions that observers measure, static on clocks of one tick per
-committed record, and every record lies inside the cone of the field step; near a cap edge the modular flow of the
-field's vacuum is the boost, at 2π. The tick, the step and the schedule are declared, and which channel returns first
-turns on them. Not yet shown: a clock comparison that measures the schedule, a third direction of space, a freely
+with one analytic speed in every direction of the screen's two directions, a pulse delayed by k updates arrives k
+updates later at every receiver, observers read its signed pulses as predicted, and every record lies inside the cone
+of the field step; reading range and bearing with it is the remaining experiment. The smooth realization theorem and
+the finite protocol realization give the shared order a 3+1 description whose dimension and curvature are chosen, with
+no measured boost law. The tick, the step and the schedule are declared, and which channel returns first turns on
+them. Not yet shown: a clock comparison that measures the schedule, a third direction of space, a freely
 moving body with a clock of its own, and a field value that changes the record of a moving charge. Beyond one cell the
 readings support the group of two directions and time. The six-sided front of journal deliveries is a property of the
 wiring that stores the records and bears on none of these.

@@ -32,7 +32,7 @@ The same observation in an OPH universe has these records:
 ## The chain
 
 1. **An all-left internal representation.**
-   [`thm:matter-image`, flagship L2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2043);
+   [`thm:matter-image`, flagship L2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2121);
    Lean [`OPH.ExteriorSelection.selection_unique`](../../../../../Lean/Screen/ExteriorSelection.lean#L101) and
    [`conj_exchanges_survivors`](../../../../../Lean/Screen/ExteriorSelection.lean#L112): exactly two chiral anomaly-free
    masks exist and conjugation exchanges them. **Proved.** On the tested law the Y⁵ sums read +0.500 (99%: 0.250 to
@@ -46,7 +46,7 @@ The same observation in an OPH universe has these records:
    million weak-doublet measurements, none in singlet controls
    ([Standard Model candidates, line 40](../../particles/standard_model/README.md)). **Measured** (booked pulse).
 3. **Handedness is a separate record.**
-   [Particle paper L241 to L248](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L241):
+   [Particle paper L241 to L248](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L243):
    anomaly cancellation forces one net chiral count k; three generations and two generations plus one mirror both have
    strength 12 and rank 45, and telling them apart requires a handedness-sensitive measurement. **Proved.**
 4. **First open link: a record that changes under reflection.** The open item is whether the complete native law carries
@@ -69,7 +69,8 @@ The same observation in an OPH universe has these records:
    leaves collar and flux records unchanged. The quantized field of the
    [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) adds non-real
    amplitudes: the vacuum overlap and phase advance of a strict pair, which its phase and quadrature readers read
-   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)), and the
+   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field);
+   Fock controls in [evidence entry E09](https://ldc.floatingpragma.ai/evidence.html#E09)), and the
    commissioned phase gate of the pair readers, whose readings are unchanged when every gate is inverted
    ([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census)). With the
    readers' reference phases held, a mirror copy that reflects the owners and reverses every face orientation
@@ -82,7 +83,7 @@ The same observation in an OPH universe has these records:
    change under reflection on a complete sphere, through an unbooked operation of fixed spatial sense or a non-real
    write amplitude, is not yet shown. **Open.**
 5. **The internal grading attached to spacetime spin and handedness.** PR-47 (Open); register `chirality` is
-   Conditional. [`sec:rs-spin`, fragment L337](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L337):
+   Conditional. [`sec:rs-spin`, fragment L337](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L558):
    205 Level 13 pair readings reject the weak axes as spatial spin axes. **Open.**
 6. **An identified neutron.** A neutral three-colour composite with a light-flavour record (rows 13 and 14) in one family
    rate class ([row 11](row_11.md), link 4). The reference substitution control parks a supplied +1 three-colour stock

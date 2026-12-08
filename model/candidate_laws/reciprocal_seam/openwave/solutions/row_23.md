@@ -15,7 +15,7 @@ Exactly three settled colour tags give 82, 55 and 12 admitted collars at 7, 12 a
 Electromagnetism: the fine-structure constant read at zero momentum transfer (electron g − 2, atom-recoil
 interferometry) is about 1/137.036; read from Bhabha and muon-pair cross sections at the Z pole it is about 1/128
 (1/α_em(m_Z) = 127.95,
-[gauge paper L1137-1139](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1137)).
+[gauge paper L1337-1339](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1337)).
 The strong coupling read from hadronic τ decays near 1.8 GeV, from scaling violations in deep inelastic scattering,
 from event shapes and the hadronic Z width at 91 GeV, and from jets at TeV energies falls with the momentum transfer;
 the world average is α_s(m_Z) = 0.1180(9) (same lines). The instruments are luminosity monitors, calorimeters and
@@ -30,12 +30,12 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
 ## The chain
 
 1. **proved** Finite matter image,
-   [flagship `thm:matter-image`, L2042-2062](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2042);
+   [flagship `thm:matter-image`, L2121-2141](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2121);
    Lean [`selection_unique`](../../../../../Lean/Screen/ExteriorSelection.lean#L101). Gives the representation content
    of one generation. On the law the module is **declared** ([row 12](row_12.md), link 1).
 2. **open** Family count: PR-36 (Partial), gauge paper
-   [`prop:generation-window`, L1238](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1238)
-   and [`prop:band-selection`, L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1261).
+   [`prop:generation-window`, L1238](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1515)
+   and [`prop:band-selection`, L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1537).
    The sign in link 3 needs at most eight families, not exactly three.
 3. **standard** One-loop slopes from the representation indices: Lean
    [`representation_indices`](../../../../../Lean/Screen/RGRepresentationFrontier.lean#L46) (per-copy indices 2, 2,
@@ -45,21 +45,21 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
    one-loop formula is imported, as the file header states. b₃ < 0: asymptotic freedom (Gross and Wilczek, Politzer,
    1973). b_Y > 0: the electric coupling grows at short distance by vacuum polarization (Uehling 1935).
 4. **declared** The coupling chain of the gauge paper
-   ([L1133-1154](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1133)):
+   ([L1333-1354](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1333)):
    from 1/α_U = 24.3166 at M_U = 2.4736 × 10¹⁶ GeV with slopes (33/5, 1, −3) it gives α_s(m_Z) = 0.11834,
    sin²θ_W(m_Z) = 0.23074 and 1/α_em(m_Z) = 128.31 against the measured 0.1180(9), 0.23122 and 127.95. The hypercharge
    slope, the factor P^{2/3} in M_U and the collar weights are declared, and "the chain is not derived". Register PR-37
    (Open).
 5. **proved** Edge-sector law,
-   [gauge paper `thm:edge-sector-law`, L1502-1513](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1502):
+   [gauge paper `thm:edge-sector-law`, L1789-1800](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1789):
    on a collar the sector frequencies are p_R = d_R e^{−tλ_R}/Z. With the two-dimensional Yang-Mills identification
    t = g²A/2, an observer reads g²_ent = 2t/A from frequencies on a collar of area A. The Casimir log-gap ratios
    Δ₈/Δ₃ = 9/4 and Δ₆/Δ₃ = 5/2 are parameter-free checks
-   ([L1549-1563](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1549)).
+   ([L1749-1763](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1749)).
    Hypotheses: A1-A3, the fixed-cutoff overlap-gauge realization, a quasi-local local-Gibbs generator, EH-1 (the edge
    generator is the group Laplacian, a declared input) and EH-2 (the one-sided algebra). The S₃ plaquette
    counterexample
-   ([L1568-1584](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1568))
+   ([L1768-1784](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1768))
    shows that gauge symmetry alone does not give EH-1. No Lean module.
 6. **open (first open link)** One interaction of the law whose strength observers read at two calibrated scales.
    What the law's records give: (a) the charge read on a closed cut equals the enclosed charge on every contour
@@ -85,17 +85,18 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
 - PR-54 (Partial): a gauge connection acting on the code. With colour links ([row 22](row_22.md), E22) a Wilson-loop
   coupling at two plaquette scales is a second route.
 - PR-161 (Open): the seam field acts on charged matter, for any electric running by screening. The quantized field of
-  the complete small spheres is one fixed linear step, and its static law between charges is one logarithmic Green
-  function with a single coupling g over all separations (rms residual 0.045 at Level 4;
-  [pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)). The linear
+  the complete small spheres is one fixed linear step, and its static law between two strict pairs is the rate
+  (h/κ)(Dd_A)ᵀ(DDᵀ)⁺(Dd_B), one Green function of the closed graph with the single declared action unit κ at every
+  separation
+  ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)). The linear
   field alone gives a scale-independent electric coupling; an electric running needs matter that the field acts on.
 - PR-37 (Open): conventions of the one-loop chain. PR-36 (Partial): family band.
 - PR-17, PR-15 (Open, calibration): area and energy anchors for the probe scale. For a momentum read as phase across
-  ranged ports, observer 0 on the complete small spheres reads ranges from light arrivals on its own seams, with a
-  held-out median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one
-  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
-  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). These ranges are
-  in light units of its own ticks and fix no physical length anchor.
+  ranged ports, the light of the
+  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) on the complete small
+  spheres has the analytic speed c·tick = h√(3/2)Δ in every direction of a regular patch, and ranging with it, with a
+  stable angle estimator on the complete sphere, is the remaining experiment. Such ranges are in light units of the
+  observer's own ticks and fix no physical length anchor.
 
 ## The experiment
 

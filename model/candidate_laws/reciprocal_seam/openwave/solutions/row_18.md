@@ -21,7 +21,9 @@ record with energy accounting on one meter and timed on A's clock.
 
 1. **measured** Quark-like fillings and the weak pairing: one π/6 port pulse links −1/3 with +2/3 in 561,881 of
    12,582,912 trials on Level 13 and 561,787 at Level 202, never with zero or two weak levels
-   ([flagship L2134-2140](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2134)).
+   ([flagship L2279-2285](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2279)). On the
+   archived Level 2 sphere the sharp charge camera reads 125 final stocks at +e/3 beside 102 at −e and 93 at 0
+   ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
 2. **open (first open link)** A flavour record that separates strange from down on one colour-neutral preparation. The
    [exact test of the family-label premise](../premises/family_label/README.md): on the tested constructions the port
    turns leave only the colour and weak block identities on the code; a strangeness record is not yet shown on single
@@ -33,7 +35,10 @@ record with energy accounting on one meter and timed on A's clock.
    [22](row_22.md)).
 4. **proved** Every native write preserves the colour count N_C and the weak count N_W on all 102 branches of its 49
    write columns, so 6Y = 2N_C − 3N_W
-   ([particle excitations, L198-200](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L198)).
+   ([particle excitations, L330-332](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L330)).
+   A constructed sector reader adds −2 per colour bit and +3 per weak bit into a four-bit pointer modulo 16 and reads
+   all ten nontrivial sectors and the combined singlet sector repeatably and frame-invariantly
+   ([E15](https://ldc.floatingpragma.ai/evidence.html#E15)).
    Under the dictionary of the [quark readings](../../particles/standard_model/QUARKS.md) a quark-antiquark singlet has
    N_C = 3, so Λ⁰ → p + π⁻ raises N_C by 3; on a vacant reference this channel needs colour from a populated
    background, such as a hole read as an antiquark (arithmetic on the dictionary).

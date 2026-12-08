@@ -32,24 +32,27 @@ a charge −e double (load two) beside a vacancy turning into a −e single and 
 
 ## The chain
 
-1. **The herald's clock.** [Cell clock, flagship L1406](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1406):
+1. **The herald's clock.** [Cell clock, flagship L1406](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1496):
    the clock (5 − √5)/2 is read on Levels 10, 13 and 202, and the Level 10 rate predicts all 32 held-out Level 202 click
    counts. **Measured.** Lean
    [`OPH.D1Time.TwoSharedEventComparison.calibration_unique`](../../../../../Lean/Time/ClockComparison.lean#L106): two
    shared events fix the map between two observers' clocks. **Proved.** Journal versions carry no duration
-   ([flagship L1437](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1437)).
+   ([flagship L1437](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1527)).
 2. **First open link: an identified muon.** A charge −1 colour-singlet branch in a rate class distinct from the
    electron's, confirmed at a receiver: [row 11](row_11.md), link 4. The papers' family band and its conditional
    selection are proved
-   ([`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1261);
+   ([`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1537);
    [`family_band_selected`](../../../../../Lean/Screen/A5FamilyBand.lean#L378)); the
    [exact test of the family-label premise](../premises/family_label/README.md) finds the band carried whole by the
    registered whole-stock route with one rate. **Open.**
 3. **A native charged-to-charged-plus-neutral conversion.** The same exact test: the home-load reader separates a charge
    −e double (load two) from a charge −e single (load one), and the strict write converts the double into a −e single and
    a neutral single.
-   [`sec:rs-pair`, fragment L99](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L99);
-   20 of 20 on Level 2 ([flux daughter](../row_09/FLUX_DAUGHTER.md)). **Measured.** The double carries the internal
+   [`sec:rs-pair`, fragment L99](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L100);
+   20 of 20 on Level 2 ([flux daughter](../row_09/FLUX_DAUGHTER.md)). **Measured.** On the Level 2 archive of 320
+   cells the sharp charge camera reads every owner's charge change as the sum of its outward link changes; at 12 of the
+   20 repaired gateways the former double records +e and its peer −e, and at the other 8 both ends record zero
+   ([evidence entry E22](https://ldc.floatingpragma.ai/evidence.html#E22)). The double carries the internal
    numbers of the weak singlet ([Standard Model candidates, line 12](../../particles/standard_model/README.md)), so this
    conversion changes the weak representation and needs a vacancy partner; whether the double is a heavier charged
    lepton is not yet shown, and it needs rest-energy and decay records.

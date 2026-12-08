@@ -36,28 +36,28 @@ The same observation in an OPH universe has these records:
 ## The chain
 
 1. **One charged branch, identified by charge and colour.**
-   [`thm:matter-image`, flagship L2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2043):
+   [`thm:matter-image`, flagship L2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2121):
    the five-level code carries the conjugate pair (d^c, L) that third observers read. **Proved.** The lower weak half
    delivered from 1431127786 to 1431127787 at Level 202 reads −0.99647 (95%: −1.04501 to −0.95114), colour-triplet weight
-   below 0.310% ([fragment L211](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L211),
-   [L308](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L308)). **Measured.** An electron,
+   below 0.310% ([fragment L211](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L343),
+   [L308](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L444)). **Measured.** An electron,
    a muon, a tau and the charged component of a scalar doublet share these readings
-   ([fragment L371](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L371);
-   [flagship L1948](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1948)).
+   ([fragment L371](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L507);
+   [flagship L1948](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2082)).
 2. **The bare stock carries no hidden label.**
-   [`sec:rs-searches`, fragment L362 to L375](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L362):
+   [`sec:rs-searches`, fragment L362 to L375](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L498):
    on the connected twelve-port guide the only protected projectors on the bare weak stock are 0 and the identity; three
    weak copies give nine conserved operators. **Proved** (collider proof on the pre-electric law). The one-stock
    generator is [8D + (D − A)/2] ⊗ I₅ ([flavour transport](../../particles/FLAVOUR_TRANSPORT.md)). **Measured.**
 3. **Three as a selected band, which is also the three directions of the cell.**
-   [`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1261);
+   [`prop:band-selection`, gauge paper L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1537);
    Lean [`OPH.A5FamilyBand.family_band_selected`](../../../../../Lean/Screen/A5FamilyBand.lean#L378). Hypotheses: one
    complete faithful band in the window realizes the family carrier; the lower cost selects. **Proved** (conditional).
    [`OPH.PortGramRepairBand.selected_family_band_is_port_gram`](../../../../../Lean/Screen/PortGramRepairBand.lean#L125):
    it is the same band that
-   [`thm:rank-three`, flagship L1263](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1263)
+   [`thm:rank-three`, flagship L1263](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1299)
    reads as the three directions of the cell and the cell clock reads as its band; the gauge paper's
-   [`sec:carrier-rotations`, L453](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L453)
+   [`sec:carrier-rotations`, L453](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L568)
    keeps the roles distinct. Attachment: PR-36 (Partial).
 4. **First open link: records that separate the family role, with three rate classes that travel with the stock.** The
    [exact test of this premise](../premises/family_label/README.md) gives: one π contact does not carry the band; the
@@ -67,24 +67,24 @@ The same observation in an OPH universe has these records:
    83.419257, 84.949707), as eigenvalues of a declared generator. No receiver clock reading that separates three charged
    branches is on record. **Open.**
 5. **Bound on rates of a symmetric register.** Proposition "Real cyclic averaging forces a repeated eigenvalue"
-   ([particle paper L350](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L350)): a real
+   ([particle paper L350](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L356)): a real
    three-fold symmetric kernel gives at most two values; three need a complex input or a geometry without that symmetry.
-   **Proved.** The flagship ([L2215 to L2233](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2215))
+   **Proved.** The flagship ([L2215 to L2233](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2349))
    poses the same choice on the triple-birth faces 30004293383343 and 79044096602096, where circulants with two or three
    squared rates give identical electrode and flux records.
 6. **From a rate to a rest energy.** Lean
    [`OPH.C1Lorentz.hasDerivAt_restPhase`](../../../../../Lean/Geometry/InternalClockRestFrequency.lean#L81): the rest
    phase advances at the mass parameter. **Proved.**
-   [`thm:rs-mass-identifiability`, fragment L451](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L451):
+   [`thm:rs-mass-identifiability`, fragment L451](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L626):
    a common energy per unit of load is invisible to native records. **Proved.** Differences of rates are therefore
    readable, while the ratios 1 : 207 : 3477 need each rest energy above the vacuum: a recoil
    ([`mass_shell_increment`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L34)) or a
-   vacuum-referenced cost ([flagship `sec:mass`, L1898](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1898)).
+   vacuum-referenced cost ([flagship `sec:mass`, L1898](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1954)).
    **Open** (row 02's premise).
 7. **Precisely three.**
-   [`prop:generation-window`, gauge paper L1239](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1239):
+   [`prop:generation-window`, gauge paper L1239](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1515):
    under the declared CP-capability and weak ultraviolet clauses, 3 ≤ N_g ≤ 5, no count selected;
-   [`cor:declared-completion`, L1302](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1302):
+   [`cor:declared-completion`, L1302](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1588):
    N_g = 3 by declaration. **Proved** (conditional). A bound on the law that excludes a fourth rate class with equal
    charge records: **open**.
 8. **The numbers.** The row names 1, 207 and 3477. The comparison is made once the three classes are weighed on one
@@ -101,7 +101,12 @@ The same observation in an OPH universe has these records:
 | Spin and chirality of the branch | PR-47, Open | Not tested |
 | The numbers | `ow-11-lepton-spectrum`, Open; muon-mass, Open; tau-mass, Partial; koide, Open | Not compared |
 
-Register: [observables](../../../../../docs/registers/OBSERVABLES.json). A rate class counts when a receiver separates
+Register: [observables](../../../../../docs/registers/OBSERVABLES.json). The sharp charge camera of the archived Level 2
+sphere reads final stocks at −e, 0 and +e/3 and whole-unit transfers at the repaired gateways
+([E22](https://ldc.floatingpragma.ai/evidence.html#E22)), and a constructed sector reader reads all ten nontrivial
+sectors and the combined singlet sector repeatably and frame-invariantly
+([E15](https://ldc.floatingpragma.ai/evidence.html#E15)). Spin, chirality, family number and species are measurements
+separate from these charge and sector readings. A rate class counts when a receiver separates
 it independently of the labels of its own apparatus, such as analyser axes or reference indices of a reader. The
 classes become masses only once one energy reference, one inertia comparison and one clock reference serve all three.
 

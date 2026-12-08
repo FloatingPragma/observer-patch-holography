@@ -12,7 +12,8 @@ remaining link at its end. The specification and its general theorems are proved
 \cite{ophmodel}. Every count below is a record of the law's observers in the public
 archive \cite{rsdata} or a replay of the Large Defect Collider, the project's simulator,
 which executes the material operations of the law and reads the electric records of the
-archive \cite{ldc}. Lean files named with the law's folder \cite{rslaw} are standalone
+archive \cite{ldc}; its evidence catalogue lists each exact execution by entry
+\cite{ldcevidence}. Lean files named with the law's folder \cite{rslaw} are standalone
 checks beside the built library, whose modules are named with \cite{ophrepo}.
 
 \subsection{What observers read}
@@ -57,12 +58,17 @@ Section~\ref{sec:finite-supply} at contact angle $\pi/6$.
 \emph{Journal.} At version zero an observer stores its own load. Version $r$ compares its
 catalogue with those of its enrolled neighbours at version $r-1$ and appends every origin
 it lacks, with its value and supplier; the journal is sealed at the first comparison that
-adds nothing. At version $r$ it holds exactly the origins within $r$ enrolled gateways,
-and every maximal accepted schedule gives one complete journal per observer
-\cite{ophconsensus}. A journal carries initial sharp readings, and detector outcomes stay
-with the stations that recorded them. Versions order arrivals and count gateways crossed.
-The law fixes no duration per version; the construction declares one committed record to
-be one tick of its observer's clock, one Planck time.
+adds nothing. At version $r$ it holds exactly the origins within $r$ enrolled gateways
+(Lean, \texttt{catalogue\_eq\_ball} in \texttt{EventAlgebra.ObserverProtocol}
+\cite{ophrepo}), and every maximal accepted schedule gives one complete journal per
+observer \cite{ophconsensus}. A journal carries initial sharp readings, and detector
+outcomes stay with the stations that recorded them. Versions order arrivals and count
+gateways crossed; like scheduler and ballot order, they dispatch the work and carry no
+duration. Each observer sets its clock to zero at its own home record and counts one tick,
+one Planck time by declaration, per committed record. A sealed journal commits nothing
+further, so a longer detector trace runs on the record program of
+Proposition~\ref{prop:rs-record-clock}, and a declared schedule runs one step of the seam
+field per comparison round, with joint readings taken at equal record counts.
 
 The archive holds complete journals for every observer on levels 1 to 4 (80, 320, 1,280
 and 5,120 observers) and the sealed journal of observer 0 on levels 8, 10 and 13. On the
@@ -104,12 +110,70 @@ between their electric labels. Reversing the relative phase changes the opposite
 probabilities to $(0,0,1)$, and a comparison that leaves the flux unread gives
 $(1/2,1/2,1)$, so the material Pauli correlations sum to $-1$, the separable bound. Both
 orientations of the double and the vacancy give the same results in exact arithmetic, and
-the probability at either material endpoint alone is one half \cite{rslaw}. On the
-complete spheres every strict birth is a double facing a vacancy across one gateway, and
-on a declared reader apparatus it obeys the Born rule and the L\"uders update exactly for
-every density matrix: a fresh birth reads $1/2,1/2$ on its link and $1,0$ on its phase,
-$k$ phase gates give $(1+\cos(k\pi/4))/2$, and every named control fails. The census counts 3,
-61 and 218 strict births on levels 1, 3 and 4 \cite{ldcspheres}.
+the probability at either material endpoint alone is one half \cite{rslaw}.
+
+On the complete spheres every strict birth is a double facing a vacancy across one
+gateway. Its written words, $w_0$ with endpoint charges $(-3,0)$ in thirds of $e$ and $w_1$
+with $(0,-3)$ and the seam flux raised by $3$, span the qubit of the pair, born as
+$w_-=(w_0-w_1)/\sqrt2$. A declared reader apparatus, an echo of the strict column with
+blank and link flags, a pointer copied and reset and a private collar coin, makes a link
+read hit with probability $\Tr(\rho P_0)$ and a phase read with $\Tr(\rho P_-)$, for $P_0$
+and $P_-$ the projectors on $w_0$ and $w_-$ and every density matrix $\rho$ of the pair
+with any spectator, and updates the pair by the L\"uders rule. The blank and both words
+share the Gauss values of both endpoints (Lean, \texttt{strict\_birth\_joint\_gauss} in
+\texttt{EventAlgebra.ObserverProtocol} \cite{ophrepo}), so the readers act inside one
+stock--link Gauss sector. A fresh birth reads $1/2,1/2$ on its link and $1,0$ on its phase.
+The read is consequential: in the three-read tree the first link read is followed by a
+second after a hit and by a phase read after a complement, and the final link read hits
+with probability $3/4$; a reader
+with one hidden bit of device memory passes every test on fresh pairs and moves this to
+$1/2$. A wrong strict column, a sign-stripped reader and a premature pointer copy read phase
+$0$, $0$ and $1/2$, and after $k$ phase gates $R(\pi/4)$, each multiplying $w_0$ by
+$e^{-i\pi/4}$, the phase read hits with probability $(1+\cos(k\pi/4))/2$.
+
+\begin{proposition}[Charge along the record clock]
+\label{prop:rs-record-clock}
+Let a finite stored program with a finite record horizon choose each instrument from the
+retained history and apply a phase gate $R(\theta)$ before each read. (a) One
+time-homogeneous completely positive transition on pair, program and record register
+executes the gate, writes exactly one outcome and updates the program; a halted program
+writes no further record, and $R(\theta)$ acts as the modular flow at parameter
+$\theta/\log3$ of the reference $\rho_{\rm ref}=\tfrac34P_0+\tfrac14(I-P_0)$ of the
+three-read tree. (b) A neutral three-bit pointer shifted modulo eight by the stock charge in
+thirds reads the menu $\{0,1,-3\}$ repeatably and gauge invariantly. (c) With the pair
+oriented from the former double $a$ to the former vacancy $b$ and the link read against its
+retained reference, $q_a=-3P_0$, $q_b=-3(I-P_0)$ and $\delta f_{ab}=3(I-P_0)$, and in every
+branch the consecutive records of the two owners give $\Delta q_a=\Delta f_{ab}$,
+$\Delta q_b=-\Delta f_{ab}$ and $\Delta(q_a+q_b)=0$, repeating under every gate.
+\end{proposition}
+
+\begin{proof}
+(a) Compose the Kraus operators of each history's instrument with the gate, the record
+isometry $\ket h\mapsto\ket{ha}$ and the program update; complete instruments and a
+unitary gate make the history blocks one channel, with an identity branch for halted
+blocks. The flow $\rho_{\rm ref}^{iu}(\cdot)\rho_{\rm ref}^{-iu}$ and the gate at
+$u=\theta/\log3$ both multiply the off-diagonal entry of an effect by $e^{iu\log3}$. (b) The
+residues $0$, $1$ and $5$ differ (\texttt{charge\_pointer\_injective}), so each outcome
+selects an orthogonal charge projector, which commutes with every Gauss generator. (c) The
+blank and $w_0$ carry $(q_a,q_b;f)=(-3,0;f)$ and $w_1$ carries $(0,-3;f+3)$. A change that
+keeps the Gauss values $q_a-f$ and $q_b+f$ gives the three differences
+(\texttt{gauss\_continuity}), here between the pre-birth record $(-3,0;0)$ and $(-3,0;0)$ or
+$(0,-3;3)$ (\texttt{strict\_birth\_continuity}), and the three operators commute with $P_0$,
+hence with every gate.
+\end{proof}
+
+An observer's clock advances when it commits a record; the modular parameter calibrates the
+gate and is no second time. Charge and phase need separate protocols: an uncommitted
+coherent copy of the charge, undone, restores every phase prediction, while a retained
+charge record leaves the phase read at $1/2$ even after the known modular phase is undone.
+The registered seed has 3, 61 and 218 strict births on levels 1, 3 and 4 \cite{ldcspheres};
+on level 4 they hold 218 qubits on 436 endpoints, and the other 4,684 cells hold none. An
+exact replay in rational arithmetic, with no sampled shots, runs the apparatus on every
+strict pair of 51 preparations, the registered seed and the sixteen seeds 2026120800 to
+2026120815 on each level: 4,683 pairs with 37,464 adaptive branch records, and 9,366
+alternative charge histories with 56,196 local charge records, peer receipts and a read
+order that depends on the data. Every pair reads phase $1$ at birth, link $1/2$ and third
+read $3/4$ (entry E17 of~\cite{ldcevidence}).
 
 In the archived level-13 runs 57,481,380 strict writes occur \cite{rshistory}. A booking
 carries one half to a third observer: observer 573051 receives the half sent by source
@@ -162,6 +226,74 @@ with probability one under a quiet contact and with probability $1/25$ under a f
 exchange of the independently referenced stocks (Lean, \texttt{zero\_rejection\_forces\_scalar}
 in \texttt{AddressReturn} \cite{rslaw}), so the quiet branch is what keeps the pair where
 it formed.
+
+A formed pair also sits inside the quantized seam field, where its two readers separate
+what persists from what responds. Take the face step of the seam field~\cite{ophmicro},
+with face--seam incidence $C$, owner--seam divergence $D$, face areas $A$, face fluxes
+$\Phi$ and $h=1/3$, quantized with the bracket of the step and a declared action unit
+$\kappa$ ($\kappa=18$ where a number is printed), with vacuum $\ket\Omega$ the ground state
+of the conserved form. A seam factor $e^{-ig_s(E_s)}$ shifts $\Phi_f$ by
+$-\kappa g_s'(E_s)C_{fs}$, so a product of such factors implements the electric half of the
+step exactly when $g_s=\frac h\kappa(E_s^2/2+a_sE_s)$, up to constants, on every seam that
+borders a face, with $Ca=0$; locality declares $a=0$. The birth enters the field as
+$(\ket{w_0}\ket\Omega-\ket{w_1}\mathcal W(d)\ket\Omega)/\sqrt2$, where the charge shift
+$\mathcal W(d)$ moves stock and link together and $d=3e_s$ on the birth seam $s$, outward
+from the double. Split $d=d_G+d_C$ with $Cd_G=0$ and $d_C=C^{\mathsf T}\varphi_d$, and let
+$w_j>0$ and $u_j$ be the nonzero eigenvalues and eigenvectors of
+$A^{-1/2}CC^{\mathsf T}A^{-1/2}$, $\phi_j=2\arcsin(h\sqrt{w_j}/2)$,
+$\Omega_j=\sqrt{w_j(1-h^2w_j/4)}$ and $c_j=u_j^{\mathsf T}A^{-1/2}Cd$.
+
+\begin{theorem}[Reader law of a pair in the field]
+\label{thm:rs-reader-law}
+After $n$ field steps the phase read of the pair hits with probability
+$\tfrac12(1+\mathcal V\cos\Theta)$ and the quadrature read $(I+\sigma_y)/2$ on the two
+words with $\tfrac12(1+\mathcal V\sin\Theta)$, where $g_j=c_j^2/(2w_j\Omega_j)$ and
+\[
+ \mathcal V=e^{-\Gamma},\quad
+ \Gamma=\frac1\kappa\sum_jg_j(1-\cos n\phi_j),\quad
+ \Theta=n\theta_G+\frac1\kappa\sum_jg_j\sin n\phi_j,\quad
+ \theta_G=\frac h{2\kappa}\|d_G\|^2.
+\]
+Equivalently $\Theta(n)=\frac h{2\kappa}\sum_{m<n}\langle d,E_m\rangle$, with $E_m$ the
+classical field after $m$ steps from $E_0=d$ and zero face values, so $\kappa\Theta(1)=3/2$
+for every pair. The endpoint charge probabilities stay $1/2$ and $1/2$ at every $n$.
+\end{theorem}
+
+\begin{proof}
+The field evolves each word separately, so it commutes with $P_0$ and keeps the charge
+probabilities. With $a=0$ the electric factor is $\exp(-\tfrac{ih}{2\kappa}E^{\mathsf T}E)$,
+and $E^{\mathsf T}E=\|E_G\|^2+\|E-E_G\|^2$ with first term fixed in each charge sector,
+which gives $w_1$ the phase $\theta_G$ per step. For the radiated field
+$C^{\mathsf T}\varphi$ set $x_j=u_j^{\mathsf T}A^{1/2}\varphi$ and
+$\pi_j=u_j^{\mathsf T}A^{-1/2}\Phi$; then $[x_j,\pi_k]=i\kappa\delta_{jk}$, the conserved
+form is $\sum_j[(\pi_j-hw_jx_j/2)^2+\Omega_j^2x_j^2]$ plus a static term, and the step
+turns mode $j$ by $\phi_j$. The birth displaces mode $j$ by $x_j=c_j/w_j$ at $\pi_j=0$, a
+coherent amplitude with $|\alpha_j|^2=g_j/\kappa$, so the vacuum-normalized overlap of the
+two branches after $n$ steps is $\prod_j\exp(-|\alpha_j|^2(1-e^{-in\phi_j}))$, of modulus
+$\mathcal V$, and with the static phase the readers read $\mathcal V\cos\Theta$ and
+$\mathcal V\sin\Theta$. For the second form, the share $c_j^2/w_j$ of mode $j$ in
+$\|d_C\|^2$ returns with the factor $f_j(m)=\cos m\phi_j-\tan(\phi_j/2)\sin m\phi_j$, which
+solves the step's recursion of trace $2\cos\phi_j$ from $f_j(0)=1$ and
+$f_j(1)=1-h^2w_j$. Since $\sum_{m<n}f_j(m)=\sin n\phi_j/\sin\phi_j$ and
+$\sin\phi_j=h\Omega_j$, the factor $h/2\kappa$ gives $g_j\sin n\phi_j/\kappa$, $d_G$ gives
+$n\theta_G$, and $n=1$ gives $h\|d\|^2/(2\kappa)=3/(2\kappa)$.
+\end{proof}
+
+In this measurable sense the pair is particle-like: its endpoint charges keep their
+probabilities while its phase reading follows the field, in a finite pure-dephasing model of
+independent bosons with $|\Theta-n\theta_G|\le\sum_jg_j/\kappa$ and
+$e^{-2\sum_jg_j/\kappa}\le\mathcal V\le1$. On a bridge $d_C=0$, so $\mathcal V=1$ and
+$\theta_G=9h/(2\kappa)$; in general $\|d_G\|^2=9R_{\rm eff}$, with $R_{\rm eff}$ the
+resistance across the birth seam. Two pairs $A$ and $B$ in words $a,b\in\{0,1\}$ carry the
+phase $a\Theta_A+b\Theta_B+ab\chi$ with $\chi(n)=\frac h\kappa\sum_{m<n}\langle
+d_A,E^B_m\rangle$, and $\chi(n)/n$ tends to the static cross term $\frac
+h\kappa(Dd_A)^{\mathsf T}(DD^{\mathsf T})^+(Dd_B)$. If the faces of their seams lie $r$
+rings apart, the signal cone of the step~\cite{ophmicro} keeps $E^B_m$ off the seam of $A$
+for $m\le r$, so $\chi(n)=0$ for $n<r+2$: until then each marginal reads its single-pair
+value, while correlations of the prepared vacuum may persist. These static two-state
+sources exchange a retarded conditional phase through the field, and nothing scatters.
+Two-mode Fock controls with 48 levels per mode agree with these formulas below
+$8\times10^{-15}$ (entry E09 of~\cite{ldcevidence}).
 
 Journals and excitations travel differently. A journal entry copies a report about an
 object and carries no charge and no energy, and a changed detector bit at one station
@@ -236,7 +368,12 @@ as $(-1,0,0,0)$, while a changed interaction with the same spectrum gives
 $(0,-\tfrac13,-\tfrac13,-\tfrac13)$ on matched copies. On the complete level-1 sphere gain
 one gives whole units equal to the enclosed charge at all three strict births, gain one
 half gives halves, and gains zero and two give whole units that differ from the enclosed
-material reading \cite{rslaw}.
+material reading \cite{rslaw}. The sharp records of an archived level-2 preparation show the
+local law at every owner. Its 320 observers record final stocks of $-e$ at 102 cells, $0$
+at 93 and $+e/3$ at 125, and at every cell the change of charge equals the sum of the
+changes of its outward link readings. Of the 20 repaired gateways, 12 record $+e$ at the
+former double and $-e$ at its peer and 8 record zero at both ends; all 391 quiet gateways
+record zero, and 69 abstain (entry E22 of~\cite{ldcevidence}).
 
 A charge comparator calibrated on references set to $-1$ and $0$ reads $-1.004$
 $(-1.052,-0.959)$ on the lower weak component and $-0.005$ $(-0.040,+0.032)$ on the upper
@@ -278,20 +415,19 @@ current the field energy changes by $(q/2)\langle E_n+E_{n+1},\mathrm{hop}\rangl
 At the rank-49 contact of the radius-7,904 slice, between the observers at offsets
 1,557,806,150 and 1,557,806,151, both deviations clear with probability 0.499985433 per
 launch. On the clearing branch the observer at 1,557,806,886 reads its seam to
-1,557,806,887 seven times at ticks of a declared field chart with step $1/3$, subtracts the
-held control and recovers $35/408$ squared-field units (certified interval
-$[0.0856404,0.0859244]$), with a first difference of $+e/729$ at the third tick; the branch
+1,557,806,887 after each of seven steps of a declared field chart with step $1/3$,
+subtracts the held control and recovers $35/408$ squared-field units (certified interval
+$[0.0856404,0.0859244]$), with a first difference of $+e/729$ at the third step; the branch
 on which both deviations persist is dark, and incoming circulations of opposite sign at
-equal field energy give $0$ and $35/102$ on the same restored matter. One field step runs
-per journal round, so its ticks are the observers' record ticks. On the four complete archived spheres 161 of 302 strict
-contacts restore both reference charges, and on the radius-24 camera 20 of 37; on matched
-field replays of those 20, fourteen reach a receiver chosen from the geometry within 64
-field ticks \cite{rslaw}. The remaining link is the experiment that balances the matter work
-of the contact against the outgoing field energy in one ledger; it uses the phase that
-locality fixes once the action unit $\kappa$ is declared, $(h/2\kappa)\|d\|^2$ for each
-record of a pair whose seam field is $d$, at the face step $h=1/3$ \cite{ldcspheres}, and
-photon counts and bound conjugate pairs add quantized field modes, spin and an exchange
-sign.
+equal field energy give $0$ and $35/102$ on the same restored matter. Under the declared
+schedule one field step runs per comparison round, and observers compare such readings at
+equal record counts. On the four complete archived spheres 161 of 302 strict contacts
+restore both reference charges, and on the radius-24 camera 20 of 37; on matched field
+replays of those 20, fourteen reach a receiver chosen from the geometry within 64 field
+steps \cite{rslaw}. The remaining link is the experiment that balances the matter work of
+the contact against the outgoing field energy in one ledger; it uses the pair phase of
+Theorem~\ref{thm:rs-reader-law}, and photon counts and bound conjugate pairs add quantized
+field modes, spin and an exchange sign.
 
 \subsection{Neutral daughters}
 \label{sec:rs-neutral}
@@ -668,7 +804,8 @@ spin, a defining field representation or a flavour-selective reaction.
 By Theorem~\ref{thm:defect-particle-classes} the weak stocks of the charged-lepton and
 neutrino leads sit in the centre class of $L$, the single colour stock of the anti-down-type
 lead in the class of $d^c$, and the photon, gluon, $W$ and $Z$ targets in class $0$, so a
-class confirms the representation of a lead and leaves its species open.
+class, like the sector reader of Section~\ref{sec:finite-supply}, confirms the
+representation of a lead and leaves its species open.
 Table~\ref{tab:rs-sm} lists the leads with their basis.
 
 {\footnotesize\setlength{\LTright}{0pt plus 1fill}
@@ -725,8 +862,7 @@ continuation the receiver seam moves by $-e/81$ at step two against field-off wh
 stock keeps $+e/3$; reversible evolution predicts the distant meter on 9 of 9 apertures and
 steps, diffusion and a static field on 0 of 9; three fixed seams tell 206 signed launches
 from a parked control &
-A second transverse polarization at one momentum (one speed on record ticks is measured).
-Tie: a classical reversible field\\
+A second transverse polarization at one momentum. Tie: a classical reversible field\\
 $g$ & Eight source colour contrasts travelling with the source tag &
 The contrasts follow the source tag, and the resident-tag read stays flat; native colour
 holonomy is trivial &

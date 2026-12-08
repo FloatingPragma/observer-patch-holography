@@ -38,23 +38,23 @@ the same normalization of the moment.
 The first open link is link 5.
 
 1. **proved** *Records and a clock.*
-   [Flagship `thm:confluence`, L977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L977) and
-   [`thm:born`, L1119-1139](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1119), with the
-   model's supply in [`tab:joins`, L2947-2954](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2947).
+   [Flagship `thm:confluence`, L977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L996) and
+   [`thm:born`, L1151-1171](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1151), with the
+   model's supply in [`tab:joins`, L3107-3114](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3107).
    R's clock reads (5−√5)/2 in native units on Levels 10, 13 and 202
-   ([L1408-1420](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1408)).
+   ([L1498-1510](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1498)).
 2. **measured, proved** *A charge-identified excitation.* The delivered lower single reads −0.99647 (95%: −1.04501 to
-   −0.95114; [flagship L1831-1832](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1831)).
+   −0.95114; [flagship L1964-1965](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1964)).
    Charge moves between regions in whole units ([`region_residue`](../row_01/fragmentation/Fragmentation.lean#L23))
    and closed cuts read the enclosed unit ([`preserves_budget`](../row_01/seam_field/SeamField.lean#L8)). The unit
    rests on Q = T₃ + Y, **declared**
-   ([gauge paper `thm:charge-quantization`, L943-956](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L943)).
+   ([gauge paper `thm:charge-quantization`, L1152-1165](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1152)).
 3. **declared, proved** *A field that observers read.* On a declared face chart with step h the seam and face values
    obey B′ = B − hCᵀE, E′ = E + hCB′ ([specification, electric seams](../../SPEC.md#electric-seams)), the Maxwell
-   recurrence. [Flagship `thm:maxwell-selection`, L2255-2264](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2255)
+   recurrence. [Flagship `thm:maxwell-selection`, L2332-2341](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2332)
    (Lean [`LocalFaceMaxwellAction`](../../../../../Lean/Screen/LocalFaceMaxwellAction.lean)) selects that action among
    local covariant gauge-invariant ones; it "consumes a gauge-invariant action on seam potentials", an output the law
-   has to produce ([L3002-3004](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3002)).
+   has to produce ([L3210-3212](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3210)).
 4. **proved, measured** *What a resting charge sources.* An exterior seam reads 0, −1/27, −28/243, −427/2187,
    −4226/19683 on five source-free waits; forward and reverse loops give opposite signs and blank gives 0
    ([row 5, L19-25](../row_05/README.md#L19)).
@@ -73,7 +73,7 @@ The first open link is link 5.
    law every write applies its flux shift "in the same term as the matter write with its original amplitude"
    ([specification, L29](../../SPEC.md#L29)), and "No operation of the law gives the code a phase from either link
    quantity"
-   ([gauge paper L1067-1070](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1067)).
+   ([gauge paper L1267-1270](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1267)).
    The [exact test of this premise](../premises/seam_field_on_matter/README.md) finds: under the registered material
    operations matter records are identical for every sharp incident field word, and with face steps the same holds
    for every step that acts on all alternatives alike with a word phase affine in the word, on one cell and on the
@@ -85,11 +85,12 @@ The first open link is link 5.
    construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) that choice is made: the
    field is quantized with the step's own bracket and one action unit `κ`, which fixes the step's implementer up to a
    phase in each charge sector, and the locality premise of its electric factor gives `exp(−i(h/κ)E_s²/2)` on every
-   seam that borders two faces, the electric term with `g = 1/κ`. There the word of one strict pair changes the phase
-   record of another through the field
-   ([strict pairs in the field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)).
-   A charge carried around a face was not run on that construction, so the commutator of R's transports is not yet
-   read.
+   seam that borders two faces, the electric term with `g = 1/κ`. There two strict pairs with words a and b carry the
+   phase aΘ_A + bΘ_B + abχ, so the word of one pair changes the phase record of the other through the field; χ(n)/n
+   tends to (h/κ)⟨d_G^A, d_G^B⟩, and χ(n) = 0 for n < r + 2 field steps, with r the ring distance between the faces of
+   the two seams. Fock controls agree with these formulas below 8 × 10⁻¹⁵
+   ([E09](https://ldc.floatingpragma.ai/evidence.html#E09)). The remaining link is the experiment that carries a charge
+   around a face on that construction and reads the commutator of R's transports.
 6. **open** *A two-valued record that follows R's directions at fixed charge* ([row 06](row_06.md), link 5; PR-47).
    The invariant product σ·Π exists only for such a record: for the sixty rotations of a cell 3 ⊗ 3 holds one
    invariant and 3 ⊗ 3′ none (character table of the icosahedral group), and the weak pair turns in the band 3′.
@@ -125,9 +126,11 @@ Register ids refer to the [register of observables and premises](../../../../../
   value changing a matter record under the registered material operations and a face step with unit or affine word
   phase. Under a declared electric word phase exp(−i g (h/2)|E|²), g > 0, the delayed crossing has the value
   dependence of `exchange_action_difference`. No line of the specification fixes that phase. The declared
-  construction fixes it with `g = 1/κ` through its quantization and the locality premise of the electric factor, and
-  there a strict pair's word changes another pair's phase record through the field; a transported charge was not run
-  on it.
+  construction fixes it with `g = 1/κ` through its quantization and the locality premise of the electric factor.
+  There a strict pair is a static two-state source whose phase reading follows the reader law, and two pairs carry a
+  conditional phase that is exactly zero until the cone of the step connects their seams; on that construction the
+  premise is discharged for static sources, conditional on these declarations. A transported charge was not run on
+  it, and PR-161 stays Open.
 - **PR-203** minimal spin coupling without a separate dipole term: Open, no test. **PR-47** spatial spin attachment:
   Open. The [exact test of this premise](../premises/spin_and_exchange/README.md) finds that on one cell, under the
   declared rechartings, booked moves and the code charge reader, no record of a charge −e stock carries a doublet at
@@ -147,9 +150,9 @@ Register ids refer to the [register of observables and premises](../../../../../
 - **First record: a declaration.** One sentence that fixes the amplitude of a sharp field word under the face step,
   written independently of these rows. No run replaces it, since every run implements one extension. The [declared
   construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) supplies it as a choice of
-  the construction, not of the specification: quantization with the step's own bracket and one action unit `κ`, one
-  factor per seam and per face, which gives the quadratic electric phase with `g = 1/κ` on every seam between two
-  faces.
+  the construction outside the specification: quantization with the step's own bracket and one action unit `κ`, one
+  factor per seam and per face, and the locality assumption of the electric factor, which together give the quadratic
+  electric phase with `g = 1/κ` on every seam between two faces.
 - **Preparation.** The registered one-cell birth: −1 double at port 0, +1 reference at port 5, strict write 0-1, the
   charge heralded at port 1 ([row 5](../row_05/README.md)). S sets face (0, 1, 7) forward, blank or reverse with the
   booked loops of that record.
@@ -219,5 +222,7 @@ step at unit weight, a commissioned choice, the loop phase reads the same at thr
 construction of the quantized field fixes the face step's electric phase with `g = 1/κ`, and there the field changes
 the phase record of a static strict pair; the loop of a carried charge was not run on it. The two-valued spatial
 record has no deciding record: a turn booked as a transport of one cell's stocks, with the code held, supplies none,
-and beyond one cell light measures two directions of space, in which turns have one axis. This account is tracked
+and beyond one cell the declared field is a free wave sector with two spatial directions, in which turns have one
+axis; a field in three directions needs an additional localization map
+([E16](https://ldc.floatingpragma.ai/evidence.html#E16)). This account is tracked
 apart and counts as no result on the literal clause.

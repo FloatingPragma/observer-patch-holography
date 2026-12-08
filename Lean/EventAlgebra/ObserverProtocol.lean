@@ -147,7 +147,7 @@ def threeChains : Three → Three → Prop
   | _, _ => False
 
 /-- **Pairwise agreement is not enough.**  The three chains agree on every
-single shared event and still close a cycle through `a`. -/
+single shared event and close a cycle through `a`. -/
 theorem three_chains_cycle : Relation.TransGen threeChains Three.a Three.a :=
   Relation.TransGen.tail
     (Relation.TransGen.tail
