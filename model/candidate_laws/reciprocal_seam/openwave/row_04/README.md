@@ -10,6 +10,8 @@ OpenWave tests whether a prepared particle persists in free evolution. Its parti
 
 ## Joint phase comparison on the forming seam
 
+On a shared forming and return link, raw chart 26 turns the released two-sign detector into an exact exchange-parity measurement. A separate four-owner instrument routes that parity onto one electric link and returns the pair to its original owners. A held phase reversal distinguishes preservation of the pair from retention of the first reading alone. The circuit uses a commissioned coherent half-exchange and a selective flux read. [Two consecutive parity readings, archive comparison and Lean proof](sequential_exchange/README.md)
+
 The two terms of a strict birth differ in both endpoint signs and seam flux. The joint sign comparison changes the flux by the same amount as the left matter charge, with the opposite change on the right. Each comparison therefore preserves both endpoint Gauss residuals. Following the native repair, the same exact readings apply to both orientations of the double–vacancy pair. [Electric comparison rule](../../electric.py) · [Joint meter and exact replay](flux_phase.py)
 
 | Compared records | Opposite on X | Opposite on Y | Opposite on Z |

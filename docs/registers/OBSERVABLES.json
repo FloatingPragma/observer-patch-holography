@@ -10604,7 +10604,8 @@
     "Lean/EventAlgebra/LuedersPhaseInstrument.lean",
     "Lean/EventAlgebra/SourcePhaseInstrumentOutcomeBridge.lean",
     "Lean/EventAlgebra/SourcePhaseCommonPreparationHull.lean",
-    "Lean/EventAlgebra/FiniteProbeInstrumentSelection.lean"
+    "Lean/EventAlgebra/FiniteProbeInstrumentSelection.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/sequential_exchange/ExchangeParity.lean"
    ],
    "model": [
     "model/experiments/interval_echo_consensus/signed_effects/phase_table/README.md",
@@ -10612,7 +10613,9 @@
     "model/experiments/interval_echo_consensus/signed_effects/phase_table/test_instruments.py",
     "model/experiments/interval_echo_consensus/signed_effects/full_address/README.md",
     "model/experiments/interval_echo_consensus/signed_effects/common_record/results.json",
-    "model/experiments/interval_echo_consensus/signed_effects/common_record/verify.py"
+    "model/experiments/interval_echo_consensus/signed_effects/common_record/verify.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/sequential_exchange/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/sequential_exchange/receipt.json"
    ],
    "papers": [],
    "statement": "A phase-sensitive measurement is given by context- and outcome-indexed completely positive trace-nonincreasing state-update maps whose sum in each context is trace preserving, whose induced effects agree with the declared effect table and whose outcome readback agrees with the recorded public outcome. A matrix effect or a Born table alone is no such instrument.",

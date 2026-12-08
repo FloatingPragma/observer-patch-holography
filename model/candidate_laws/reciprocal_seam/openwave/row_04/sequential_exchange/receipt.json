@@ -1,0 +1,783 @@
+{
+  "protocol_sha256": "3a2957dfaddbcadebe2cecb889eb0e87c9703d0b656add64686a21af8bc718af",
+  "archive_gateways": [
+    [
+      1557806313,
+      1557806315,
+      25,
+      1,
+      4,
+      0
+    ],
+    [
+      1557806313,
+      1557806318,
+      16,
+      24,
+      18,
+      0
+    ],
+    [
+      1557806318,
+      1557806319,
+      17,
+      9,
+      6,
+      0
+    ]
+  ],
+  "joint_order": [
+    "odd/odd",
+    "odd/even",
+    "even/odd",
+    "even/even"
+  ],
+  "one_contact_route": [
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      0
+    ]
+  ],
+  "one_contact_return": [
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "exchange",
+      2
+    ],
+    [
+      "exchange",
+      0
+    ],
+    [
+      "exchange",
+      1
+    ],
+    [
+      "half",
+      0
+    ],
+    [
+      "exchange",
+      0
+    ]
+  ],
+  "arms": {
+    "double_left": {
+      "birth": {
+        "seam": {
+          "idle": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "reverse": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "erase_order": [
+            0.5,
+            0.5,
+            0,
+            0
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "reverse": [
+            0.5,
+            0.5,
+            0,
+            0
+          ],
+          "erase_order": [
+            0.75,
+            0.25,
+            0,
+            0
+          ]
+        }
+      },
+      "reversed": {
+        "seam": {
+          "idle": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "reverse": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "erase_order": [
+            0,
+            0,
+            0.5,
+            0.5
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "reverse": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "erase_order": [
+            0,
+            0,
+            0.25,
+            0.75
+          ]
+        }
+      },
+      "resolved_order": {
+        "seam": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0,
+            0.5,
+            0.5,
+            0
+          ],
+          "erase_order": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "erase_order": [
+            0.375,
+            0.125,
+            0.125,
+            0.375
+          ]
+        }
+      },
+      "dephased": {
+        "seam": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0,
+            0.5,
+            0.5,
+            0
+          ],
+          "erase_order": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "erase_order": [
+            0.375,
+            0.125,
+            0.125,
+            0.375
+          ]
+        }
+      }
+    },
+    "double_right": {
+      "birth": {
+        "seam": {
+          "idle": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "reverse": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "erase_order": [
+            0.5,
+            0.5,
+            0,
+            0
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "reverse": [
+            0.5,
+            0.5,
+            0,
+            0
+          ],
+          "erase_order": [
+            0.75,
+            0.25,
+            0,
+            0
+          ]
+        }
+      },
+      "reversed": {
+        "seam": {
+          "idle": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "reverse": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "erase_order": [
+            0,
+            0,
+            0.5,
+            0.5
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "reverse": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "erase_order": [
+            0,
+            0,
+            0.25,
+            0.75
+          ]
+        }
+      },
+      "resolved_order": {
+        "seam": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0,
+            0.5,
+            0.5,
+            0
+          ],
+          "erase_order": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "erase_order": [
+            0.375,
+            0.125,
+            0.125,
+            0.375
+          ]
+        }
+      },
+      "dephased": {
+        "seam": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0,
+            0.5,
+            0.5,
+            0
+          ],
+          "erase_order": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "resolved_stock": {
+          "idle": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "reverse": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "erase_order": [
+            0.375,
+            0.125,
+            0.125,
+            0.375
+          ]
+        }
+      }
+    }
+  },
+  "held_terminal": {
+    "second_outcomes": [
+      "++",
+      "+-",
+      "-+",
+      "--",
+      "outside_original_pair"
+    ],
+    "trials_per_meter": 4096,
+    "banks": {
+      "coarse_link_only": {
+        "groups": [
+          {
+            "flux": -3,
+            "owner": null,
+            "exact": [
+              0,
+              0.25,
+              0.25,
+              0,
+              0
+            ]
+          },
+          {
+            "flux": 0,
+            "owner": null,
+            "exact": [
+              0.25,
+              0,
+              0,
+              0.25,
+              0
+            ]
+          }
+        ],
+        "counts": [
+          [
+            0,
+            1089,
+            1053,
+            0,
+            0
+          ],
+          [
+            962,
+            0,
+            0,
+            992,
+            0
+          ]
+        ],
+        "example_records": [
+          [
+            0,
+            -3,
+            3,
+            null,
+            "-+"
+          ],
+          [
+            1,
+            0,
+            0,
+            null,
+            "++"
+          ],
+          [
+            2,
+            -3,
+            3,
+            null,
+            "+-"
+          ],
+          [
+            3,
+            0,
+            0,
+            null,
+            "++"
+          ]
+        ],
+        "records_sha256": "582411313ad722843ea65d89a0847cf03da63f57ff81f59c3b18053e0298c5b1"
+      },
+      "fine_charge_location": {
+        "groups": [
+          {
+            "flux": -3,
+            "owner": 1238629,
+            "exact": [
+              0,
+              0.0625,
+              0.0625,
+              0,
+              0.125
+            ]
+          },
+          {
+            "flux": -3,
+            "owner": 1238650,
+            "exact": [
+              0,
+              0.0625,
+              0.0625,
+              0,
+              0.125
+            ]
+          },
+          {
+            "flux": 0,
+            "owner": 1238651,
+            "exact": [
+              0.0625,
+              0,
+              0,
+              0.0625,
+              0.125
+            ]
+          },
+          {
+            "flux": 0,
+            "owner": 1238649,
+            "exact": [
+              0.0625,
+              0,
+              0,
+              0.0625,
+              0.125
+            ]
+          }
+        ],
+        "counts": [
+          [
+            0,
+            260,
+            259,
+            0,
+            527
+          ],
+          [
+            0,
+            274,
+            249,
+            0,
+            464
+          ],
+          [
+            250,
+            0,
+            0,
+            269,
+            542
+          ],
+          [
+            265,
+            0,
+            0,
+            255,
+            482
+          ]
+        ],
+        "example_records": [
+          [
+            0,
+            -3,
+            3,
+            1238650,
+            "outside_original_pair"
+          ],
+          [
+            1,
+            0,
+            0,
+            1238649,
+            "outside_original_pair"
+          ],
+          [
+            2,
+            -3,
+            3,
+            1238629,
+            "+-"
+          ],
+          [
+            3,
+            -3,
+            3,
+            1238629,
+            "outside_original_pair"
+          ]
+        ],
+        "records_sha256": "73a51bdea3a4ba1894da06606c88cf75d2ec6d09c1a74b2c751db9039f8ed3fb"
+      }
+    }
+  }
+}

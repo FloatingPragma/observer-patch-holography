@@ -21,6 +21,8 @@ The [reciprocal flux controls](exchange_clock/FIELD_FEEDBACK.md) recover a signe
 
 ## Exact theorem attachment
 
+The four-owner exchange-parity instrument resolves signed phase on the same returned pair. Two quiet contacts preserve its first parity. A quarter-phase analyzer distinguishes held, driven turns of opposite sign. This supplies a receiver calibration for testing the free phase against a local clock. [Sequential phase comparison and its operating assumptions](../row_04/sequential_exchange/README.md#reuse-on-clocks-stability-and-work)
+
 The observer compares local time readings by identifying common events and testing the rate and offset on held-out events. The positive elapsed interval for a future-unit affine history satisfies
 $\tau^2=Q(\Delta x)$ and is chart independent for the same records and additive on the fitted line. For authenticated timelike increments of a single tagged history, the rest-phase theorem gives
 $\phi_2-\phi_1=(E_{\rm rest}/\hbar)\sum_j\sqrt{Q(\Delta x_j)}$,

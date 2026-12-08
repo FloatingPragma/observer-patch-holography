@@ -1,0 +1,605 @@
+{
+  "exact_and_table": {
+    "chart": 26,
+    "word": [
+      2,
+      6,
+      6,
+      6,
+      2
+    ],
+    "trial": "idle (0)",
+    "arm": "raw",
+    "active_axis": "Z",
+    "held_axis": "X",
+    "weak_bloch_rotation": [
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "born_effect_for_signs_s_t": "(I + s*t*S)/4 on the two birth alternatives",
+    "distinct_links_effect_for_each_sign_pair": "I/4",
+    "opposite_probability_intact_reversed_unread_branch_copy": [
+      "1",
+      "0",
+      "1/2"
+    ],
+    "exact_intact_correlation": -1,
+    "release_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "release_table_intact_correlation": -0.9999999999999992,
+    "release_table_equal_probability_intact": 3.885780586188048e-16,
+    "equal_ballots_out_of_2_to_53_on_intact": 4,
+    "conditional_router_then_terminal_forecast": {
+      "site_order_CABD": [
+        1238629,
+        1238650,
+        1238651,
+        1238649
+      ],
+      "opening": "A vacancy, B double before birth; charge at A heralded after birth",
+      "second_outcomes_in_order": [
+        "++",
+        "+-",
+        "-+",
+        "--",
+        "outside_original_pair"
+      ],
+      "second_scope": "Rebook raw chart 26 with idle trial and Z/X on the returned pair; independently compiled terminal effects. Probabilities include both first and second readings, unconditioned on return.",
+      "rows": {
+        "coarse_link_only": [
+          {
+            "first_parity": "even",
+            "first_middle_flux_at_A_thirds": -3,
+            "first_probability": "1/2",
+            "later_joint_probabilities": {
+              "quiet": [
+                "1/4",
+                "0",
+                "0",
+                "1/4",
+                "0"
+              ],
+              "phase_reversal_at_A": [
+                "0",
+                "1/4",
+                "1/4",
+                "0",
+                "0"
+              ],
+              "unread_A_charge": [
+                "1/8",
+                "1/8",
+                "1/8",
+                "1/8",
+                "0"
+              ]
+            }
+          },
+          {
+            "first_parity": "odd",
+            "first_middle_flux_at_A_thirds": 0,
+            "first_probability": "1/2",
+            "later_joint_probabilities": {
+              "quiet": [
+                "0",
+                "1/4",
+                "1/4",
+                "0",
+                "0"
+              ],
+              "phase_reversal_at_A": [
+                "1/4",
+                "0",
+                "0",
+                "1/4",
+                "0"
+              ],
+              "unread_A_charge": [
+                "1/8",
+                "1/8",
+                "1/8",
+                "1/8",
+                "0"
+              ]
+            }
+          }
+        ],
+        "fine_charge_location": [
+          {
+            "first_parity": "even",
+            "first_middle_flux_at_A_thirds": -3,
+            "first_probability": "1/4",
+            "later_joint_probabilities": {
+              "quiet": [
+                "1/16",
+                "0",
+                "0",
+                "1/16",
+                "1/8"
+              ],
+              "phase_reversal_at_A": [
+                "0",
+                "1/16",
+                "1/16",
+                "0",
+                "1/8"
+              ],
+              "unread_A_charge": [
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/8"
+              ]
+            },
+            "first_charge_owner": 1238629
+          },
+          {
+            "first_parity": "even",
+            "first_middle_flux_at_A_thirds": -3,
+            "first_probability": "1/4",
+            "later_joint_probabilities": {
+              "quiet": [
+                "1/16",
+                "0",
+                "0",
+                "1/16",
+                "1/8"
+              ],
+              "phase_reversal_at_A": [
+                "0",
+                "1/16",
+                "1/16",
+                "0",
+                "1/8"
+              ],
+              "unread_A_charge": [
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/8"
+              ]
+            },
+            "first_charge_owner": 1238650
+          },
+          {
+            "first_parity": "odd",
+            "first_middle_flux_at_A_thirds": 0,
+            "first_probability": "1/4",
+            "later_joint_probabilities": {
+              "quiet": [
+                "0",
+                "1/16",
+                "1/16",
+                "0",
+                "1/8"
+              ],
+              "phase_reversal_at_A": [
+                "1/16",
+                "0",
+                "0",
+                "1/16",
+                "1/8"
+              ],
+              "unread_A_charge": [
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/8"
+              ]
+            },
+            "first_charge_owner": 1238651
+          },
+          {
+            "first_parity": "odd",
+            "first_middle_flux_at_A_thirds": 0,
+            "first_probability": "1/4",
+            "later_joint_probabilities": {
+              "quiet": [
+                "0",
+                "1/16",
+                "1/16",
+                "0",
+                "1/8"
+              ],
+              "phase_reversal_at_A": [
+                "1/16",
+                "0",
+                "0",
+                "1/16",
+                "1/8"
+              ],
+              "unread_A_charge": [
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/32",
+                "1/8"
+              ]
+            },
+            "first_charge_owner": 1238649
+          }
+        ]
+      }
+    }
+  },
+  "original_archive": {
+    "level3": {
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "same_link_granted": 8,
+      "raw_Z_held_X_or_Y": 2,
+      "greatest_absolute_raw_phase_contrast": 0.984187455344,
+      "strongest_archived_reads": [
+        {
+          "owner": 1109,
+          "partner": 1111,
+          "chart": 30,
+          "trial": 28,
+          "held_axis": "X",
+          "raw_sign_bits": [
+            0,
+            1
+          ],
+          "expected_intact_raw_correlation": -0.984187455344
+        }
+      ],
+      "eligible_chart26_rebookings": []
+    },
+    "level8": {
+      "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+      "same_link_granted": 8877,
+      "raw_Z_held_X_or_Y": 1918,
+      "greatest_absolute_raw_phase_contrast": 0.999357446283,
+      "strongest_archived_reads": [
+        {
+          "owner": 7250,
+          "partner": 7251,
+          "chart": 30,
+          "trial": 83,
+          "held_axis": "Y",
+          "raw_sign_bits": [
+            1,
+            0
+          ],
+          "expected_intact_raw_correlation": -0.999357446283
+        },
+        {
+          "owner": 336582,
+          "partner": 336583,
+          "chart": 30,
+          "trial": 83,
+          "held_axis": "Y",
+          "raw_sign_bits": [
+            1,
+            0
+          ],
+          "expected_intact_raw_correlation": -0.999357446283
+        },
+        {
+          "owner": 392805,
+          "partner": 392807,
+          "chart": 30,
+          "trial": 83,
+          "held_axis": "Y",
+          "raw_sign_bits": [
+            0,
+            1
+          ],
+          "expected_intact_raw_correlation": -0.999357446283
+        },
+        {
+          "owner": 520350,
+          "partner": 520351,
+          "chart": 30,
+          "trial": 83,
+          "held_axis": "Y",
+          "raw_sign_bits": [
+            0,
+            1
+          ],
+          "expected_intact_raw_correlation": -0.999357446283
+        },
+        {
+          "owner": 696444,
+          "partner": 696447,
+          "chart": 30,
+          "trial": 83,
+          "held_axis": "Y",
+          "raw_sign_bits": [
+            1,
+            0
+          ],
+          "expected_intact_raw_correlation": -0.999357446283
+        },
+        {
+          "owner": 1238376,
+          "partner": 1238379,
+          "chart": 30,
+          "trial": 83,
+          "held_axis": "Y",
+          "raw_sign_bits": [
+            0,
+            1
+          ],
+          "expected_intact_raw_correlation": -0.999357446283
+        }
+      ],
+      "eligible_chart26_rebookings": [
+        {
+          "owner": 450004,
+          "partner": 450007,
+          "original_trial": 116,
+          "original_axes": [
+            "Y",
+            "Y"
+          ],
+          "original_raw_sign_bits": [
+            1,
+            0
+          ],
+          "local_four_owner_chart": {
+            "owners_CABD": [
+              449960,
+              450004,
+              450007,
+              450005
+            ],
+            "matched_replay_parks_exterior_contacts": true,
+            "native_initial_and_settled_loads": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "separate_sharp_initial_and_settled_charge_thirds": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                -3
+              ],
+              [
+                -3,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "two_neutral_single_spectator_heralds_in_sharp_cohort": false,
+            "edges": [
+              {
+                "endpoints": [
+                  449960,
+                  450004
+                ],
+                "slots": [
+                  0,
+                  2
+                ],
+                "native_ports": [
+                  2,
+                  1
+                ],
+                "primary_receipt_bytes": [
+                  1,
+                  4
+                ],
+                "booking_depth": 15,
+                "separate_sharp_outward_changes_thirds": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "endpoints": [
+                  450004,
+                  450007
+                ],
+                "slots": [
+                  1,
+                  2
+                ],
+                "native_ports": [
+                  3,
+                  1
+                ],
+                "primary_receipt_bytes": [
+                  24,
+                  18
+                ],
+                "booking_depth": 18,
+                "separate_sharp_outward_changes_thirds": [
+                  -3,
+                  3
+                ]
+              },
+              {
+                "endpoints": [
+                  450007,
+                  450005
+                ],
+                "slots": [
+                  0,
+                  1
+                ],
+                "native_ports": [
+                  10,
+                  8
+                ],
+                "primary_receipt_bytes": [
+                  5,
+                  5
+                ],
+                "booking_depth": 22,
+                "separate_sharp_outward_changes_thirds": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "owner": 1238650,
+          "partner": 1238651,
+          "original_trial": 100,
+          "original_axes": [
+            "Y",
+            "X"
+          ],
+          "original_raw_sign_bits": [
+            0,
+            0
+          ],
+          "local_four_owner_chart": {
+            "owners_CABD": [
+              1238629,
+              1238650,
+              1238651,
+              1238649
+            ],
+            "matched_replay_parks_exterior_contacts": true,
+            "native_initial_and_settled_loads": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "separate_sharp_initial_and_settled_charge_thirds": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                -3
+              ],
+              [
+                -3,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "two_neutral_single_spectator_heralds_in_sharp_cohort": true,
+            "edges": [
+              {
+                "endpoints": [
+                  1238629,
+                  1238650
+                ],
+                "slots": [
+                  2,
+                  0
+                ],
+                "native_ports": [
+                  2,
+                  1
+                ],
+                "primary_receipt_bytes": [
+                  1,
+                  4
+                ],
+                "booking_depth": 14,
+                "separate_sharp_outward_changes_thirds": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "endpoints": [
+                  1238650,
+                  1238651
+                ],
+                "slots": [
+                  1,
+                  1
+                ],
+                "native_ports": [
+                  10,
+                  3
+                ],
+                "primary_receipt_bytes": [
+                  24,
+                  18
+                ],
+                "booking_depth": 15,
+                "separate_sharp_outward_changes_thirds": [
+                  -3,
+                  3
+                ]
+              },
+              {
+                "endpoints": [
+                  1238651,
+                  1238649
+                ],
+                "slots": [
+                  0,
+                  1
+                ],
+                "native_ports": [
+                  2,
+                  1
+                ],
+                "primary_receipt_bytes": [
+                  5,
+                  5
+                ],
+                "booking_depth": 31,
+                "separate_sharp_outward_changes_thirds": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

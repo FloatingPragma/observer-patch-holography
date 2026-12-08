@@ -1,0 +1,34 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "cut": "level202-r7904",
+  "owners_C_A_B_D": [1557806315, 1557806313, 1557806318, 1557806319],
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "collider_revision": "72270344937f6e72fa19167626f52f4e65c154ca",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "electric_js_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "electric_pin": "161baf823dbdb809627b254cf5c2020964460dc2",
+  "preparation": "Three isolated enrolled bonds, C and D prepared weak up. All opening flux differences zero. Resolve both native birth collars. Use matched copies for the reversed opening and independently chosen controls.",
+  "route": [["half",0],["half",2],["exchange",1],["adjoint",2],["adjoint",0],["exchange",0],["exchange",1],["exchange",0]],
+  "outer_bond_transfer": [1,0,2,1],
+  "half": "P_even + i P_odd of the electric full swap. Compile both sides and adjoints using this single commissioned exposure at physical edge 0 and native full exchanges.",
+  "first_meter": "Project onto the value of the central electric flux alone (seam), or record the routed down-stock location as well (resolved_stock). Undo the complete route on the conditional output.",
+  "between": ["idle","reverse","erase_order"],
+  "second_meter": "On the same full output, route again and read the central electric flux, independently of the first outcome.",
+  "joint_order": ["odd/odd","odd/even","even/odd","even/even"],
+  "held_bank": {
+    "run": "level8",
+    "owners_C_A_B_D": [1238629,1238650,1238651,1238649],
+    "manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+    "preparation": "A vacant, B double. Resolve A-down on the strict birth, prepare both outer singles weak up, isolate the path, then apply the same compiled circuit.",
+    "second_reader": "Qualify the returned pair by a coherent single flag that both helper stocks are up, then use raw chart 26, idle trial, active Z, held X on the forming seam. Retain flag failures as outside.",
+    "between": "reverse",
+    "seed": "reciprocal-seam/selective-exchange/held-1",
+    "trials_per_meter": 4096
+  },
+  "forecasts_on_resolved_input": {
+    "first_odd": 0.5,
+    "seam_repeat_on_idle_reverse_erase": [1,0,0.5],
+    "resolved_stock_repeat_on_idle_reverse_erase": [1,0.5,0.75]
+  }
+}
