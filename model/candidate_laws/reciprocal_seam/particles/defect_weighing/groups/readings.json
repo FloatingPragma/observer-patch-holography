@@ -1,0 +1,458 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "cuts": [
+    {
+      "run": "level202-r2582",
+      "source_table_sha256": "65df53ef654cca43cd8a0cf3dbd5b0008facea664cfc5d277605c39b072cd550",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "incident_archive_rows_sha256": "7e224a6323cd293a15db43376683d7b5205677844515e3f67accc3ff0d975ac2",
+      "face_id": 4643261487,
+      "birth_ends_in_face_order": [
+        1547753837,
+        1547753834,
+        1547753845,
+        1547753853,
+        1547753850,
+        1547753829
+      ],
+      "energies": {
+        "000": {
+          "contact": "25/2",
+          "field": "1/2"
+        },
+        "001": {
+          "contact": "23/2",
+          "field": "1"
+        },
+        "010": {
+          "contact": "12",
+          "field": "0"
+        },
+        "011": {
+          "contact": "12",
+          "field": "1/2"
+        },
+        "100": {
+          "contact": "12",
+          "field": "1"
+        },
+        "101": {
+          "contact": "12",
+          "field": "3/2"
+        },
+        "110": {
+          "contact": "23/2",
+          "field": "1/2"
+        },
+        "111": {
+          "contact": "25/2",
+          "field": "1"
+        }
+      },
+      "coherent_block": {
+        "orientation_states": 8,
+        "checked_material_matrix_entries": 64,
+        "checked_field_levels": 8,
+        "offdiagonal_per_allowed_birth_flip": "-1/2",
+        "coherent_control_masks": [
+          "000",
+          "010"
+        ],
+        "even_contact_energy": "47/4",
+        "odd_contact_energy": "51/4",
+        "incoherent_contact_energy": "49/4",
+        "same_field_energy": "1/4",
+        "phase_odd_minus_even_contact": "1",
+        "odd_click_probability_middle_birth": {
+          "even": 0,
+          "incoherent": "1/2",
+          "odd": 1
+        }
+      },
+      "three_flip_forecast": {
+        "contact": "25/2",
+        "field": "1"
+      },
+      "portfolio": {
+        "aligned": [
+          "000",
+          "111"
+        ],
+        "middle_reversed": [
+          "010",
+          "101"
+        ],
+        "enrolled_incident_bonds": 9,
+        "tested_interpair_connectors": 2,
+        "enrolled_tested_connectors": 1,
+        "mean_contact_aligned": "25/2",
+        "mean_contact_middle_reversed": "12",
+        "forecast_contact_difference": "1/2",
+        "meter_difference_from_kernel": "1/2",
+        "field_difference": "0",
+        "mean_booked_swaps_difference": "0.0",
+        "copies_per_setting_per_bond": 131072,
+        "odd_counts_per_sorted_archive_row_pair": {
+          "000": [
+            65443,
+            65269,
+            65476,
+            65439,
+            65355,
+            65876,
+            65607,
+            65738,
+            65488
+          ],
+          "111": [
+            65849,
+            65465,
+            65418,
+            65745,
+            65472,
+            65592,
+            65145,
+            65425,
+            65631
+          ],
+          "010": [
+            65475,
+            65343,
+            65673,
+            65602,
+            65546,
+            65636,
+            65650,
+            65442,
+            0
+          ],
+          "101": [
+            65431,
+            65377,
+            65391,
+            65246,
+            65245,
+            65487,
+            65292,
+            65798,
+            0
+          ]
+        },
+        "sampled_contact_difference": 0.5027732849121094,
+        "simultaneous_99_interval": [
+          0.48795366445214694,
+          0.5175929053720718
+        ]
+      }
+    },
+    {
+      "run": "level202-r3000",
+      "source_table_sha256": "3fff8aa8c6682c0610909a9c74576cec04e4cda3be9a5b46e23b991327b15758",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "incident_archive_rows_sha256": "a60efa7afd46668ee6e23a708f7318a660d6e2f8af01e130cdaed4c548f4f1d2",
+      "face_id": 4293383343,
+      "birth_ends_in_face_order": [
+        1431127781,
+        1431127789,
+        1431127786,
+        1431127797,
+        1431127805,
+        1431127802
+      ],
+      "energies": {
+        "000": {
+          "contact": "9/2",
+          "field": "1/2"
+        },
+        "001": {
+          "contact": "7/2",
+          "field": "1"
+        },
+        "010": {
+          "contact": "4",
+          "field": "0"
+        },
+        "011": {
+          "contact": "4",
+          "field": "1/2"
+        },
+        "100": {
+          "contact": "4",
+          "field": "1"
+        },
+        "101": {
+          "contact": "4",
+          "field": "3/2"
+        },
+        "110": {
+          "contact": "9/2",
+          "field": "1/2"
+        },
+        "111": {
+          "contact": "11/2",
+          "field": "1"
+        }
+      },
+      "coherent_block": {
+        "orientation_states": 8,
+        "checked_material_matrix_entries": 64,
+        "checked_field_levels": 8,
+        "offdiagonal_per_allowed_birth_flip": "-1/2",
+        "coherent_control_masks": [
+          "000",
+          "010"
+        ],
+        "even_contact_energy": "15/4",
+        "odd_contact_energy": "19/4",
+        "incoherent_contact_energy": "17/4",
+        "same_field_energy": "1/4",
+        "phase_odd_minus_even_contact": "1",
+        "odd_click_probability_middle_birth": {
+          "even": 0,
+          "incoherent": "1/2",
+          "odd": 1
+        }
+      },
+      "three_flip_forecast": {
+        "contact": "11/2",
+        "field": "1"
+      },
+      "portfolio": {
+        "aligned": [
+          "000",
+          "111"
+        ],
+        "middle_reversed": [
+          "010",
+          "101"
+        ],
+        "enrolled_incident_bonds": 11,
+        "tested_interpair_connectors": 2,
+        "enrolled_tested_connectors": 2,
+        "mean_contact_aligned": "5",
+        "mean_contact_middle_reversed": "4",
+        "forecast_contact_difference": "1",
+        "meter_difference_from_kernel": "1",
+        "field_difference": "0",
+        "mean_booked_swaps_difference": "0.0",
+        "copies_per_setting_per_bond": 131072,
+        "odd_counts_per_sorted_archive_row_pair": {
+          "000": [
+            65459,
+            65440,
+            65621,
+            0,
+            65566,
+            65437,
+            0,
+            65565,
+            65464,
+            65438,
+            65954
+          ],
+          "111": [
+            65583,
+            65309,
+            65498,
+            65698,
+            65287,
+            65485,
+            65366,
+            65499,
+            65461,
+            65847,
+            65573
+          ],
+          "010": [
+            65449,
+            65370,
+            65789,
+            65561,
+            0,
+            65768,
+            0,
+            0,
+            65466,
+            65414,
+            65207
+          ],
+          "101": [
+            65621,
+            65685,
+            65238,
+            0,
+            0,
+            65573,
+            65580,
+            0,
+            65658,
+            65367,
+            65570
+          ]
+        },
+        "sampled_contact_difference": 1.0003433227539062,
+        "simultaneous_99_interval": [
+          0.9839596158868498,
+          1.0167270296209627
+        ]
+      }
+    },
+    {
+      "run": "level202-r7904",
+      "source_table_sha256": "48f20897940a57ce7dce73db9480c217eb872149cdf44ea726fe4dd52425fbec",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "incident_archive_rows_sha256": "393a96daf05ebadb4c273e6e914fef8e56ed71070173bd7ab701f5e6ec36f26a",
+      "face_id": 4096602096,
+      "birth_ends_in_face_order": [
+        1365534032,
+        1365534160,
+        1365534112,
+        1365534480,
+        1365534656,
+        1365534560
+      ],
+      "energies": {
+        "000": {
+          "contact": "27/2",
+          "field": "1"
+        },
+        "001": {
+          "contact": "13",
+          "field": "1/2"
+        },
+        "010": {
+          "contact": "25/2",
+          "field": "3/2"
+        },
+        "011": {
+          "contact": "13",
+          "field": "1"
+        },
+        "100": {
+          "contact": "25/2",
+          "field": "1/2"
+        },
+        "101": {
+          "contact": "13",
+          "field": "0"
+        },
+        "110": {
+          "contact": "25/2",
+          "field": "1"
+        },
+        "111": {
+          "contact": "14",
+          "field": "1/2"
+        }
+      },
+      "coherent_block": {
+        "orientation_states": 8,
+        "checked_material_matrix_entries": 64,
+        "checked_field_levels": 8,
+        "offdiagonal_per_allowed_birth_flip": "-1/2",
+        "coherent_control_masks": [
+          "000",
+          "010"
+        ],
+        "even_contact_energy": "25/2",
+        "odd_contact_energy": "27/2",
+        "incoherent_contact_energy": "13",
+        "same_field_energy": "5/4",
+        "phase_odd_minus_even_contact": "1",
+        "odd_click_probability_middle_birth": {
+          "even": 0,
+          "incoherent": "1/2",
+          "odd": 1
+        }
+      },
+      "three_flip_forecast": {
+        "contact": "14",
+        "field": "1/2"
+      },
+      "portfolio": {
+        "aligned": [
+          "000",
+          "111"
+        ],
+        "middle_reversed": [
+          "010",
+          "101"
+        ],
+        "enrolled_incident_bonds": 12,
+        "tested_interpair_connectors": 2,
+        "enrolled_tested_connectors": 2,
+        "mean_contact_aligned": "55/4",
+        "mean_contact_middle_reversed": "51/4",
+        "forecast_contact_difference": "1",
+        "meter_difference_from_kernel": "1",
+        "field_difference": "0",
+        "mean_booked_swaps_difference": "0.0",
+        "copies_per_setting_per_bond": 131072,
+        "odd_counts_per_sorted_archive_row_pair": {
+          "000": [
+            65261,
+            65747,
+            65743,
+            65254,
+            65644,
+            65464,
+            65689,
+            65400,
+            65612,
+            0,
+            65323,
+            65437
+          ],
+          "111": [
+            65287,
+            65582,
+            65480,
+            66041,
+            65503,
+            65503,
+            65654,
+            65533,
+            65636,
+            65790,
+            65305,
+            65393
+          ],
+          "010": [
+            65406,
+            65481,
+            65477,
+            65685,
+            0,
+            65265,
+            65658,
+            65558,
+            0,
+            0,
+            65479,
+            66012
+          ],
+          "101": [
+            65107,
+            65369,
+            65560,
+            65546,
+            0,
+            65282,
+            65625,
+            65434,
+            0,
+            65661,
+            65542,
+            65648
+          ]
+        },
+        "sampled_contact_difference": 1.0013046264648438,
+        "simultaneous_99_interval": [
+          0.9841924027411489,
+          1.0184168501885384
+        ]
+      }
+    }
+  ],
+  "seed": 202612082231
+}

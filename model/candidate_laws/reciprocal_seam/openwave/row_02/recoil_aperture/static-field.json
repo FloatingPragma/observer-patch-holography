@@ -1,0 +1,767 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "radii": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "unit": "sum squared charge-third flux divided by 18",
+  "charging_contrasts": {
+    "weak-79044312035368": {
+      "contrast_thirds": {
+        "10459718": 0,
+        "10459719": 0
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 36,
+          "enrolled_bonds": 41,
+          "frontier": 13,
+          "normalized_energy_bounds": [
+            "0",
+            "0"
+          ],
+          "survey_sha256": "89d4c30cfaa64eaac954402d592bee46094750da1b9be793054c7f1992191193"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 99,
+          "enrolled_bonds": 116,
+          "frontier": 21,
+          "normalized_energy_bounds": [
+            "0",
+            "0"
+          ],
+          "survey_sha256": "216c628ef5d3cf9e5cd88eec68d65fd99c8a5be60cac6d80231fc3db9a8b0cca"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 400,
+          "enrolled_bonds": 499,
+          "frontier": 48,
+          "normalized_energy_bounds": [
+            "0",
+            "0"
+          ],
+          "survey_sha256": "aa8140bdfb73e022cc0dad2902c6ed59efcc47993f879515936d8008341c7ff5"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1493,
+          "enrolled_bonds": 1940,
+          "frontier": 81,
+          "normalized_energy_bounds": [
+            "0",
+            "0"
+          ],
+          "survey_sha256": "6801dc6057dc018f52e56a90ac0c2de98a21be62da7dbdce64a008fa779e987a"
+        }
+      ]
+    },
+    "weak-79044382025234": {
+      "contrast_thirds": {
+        "25873610": 3,
+        "25873611": -3
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 37,
+          "enrolled_bonds": 44,
+          "frontier": 13,
+          "normalized_energy_bounds": [
+            "37445194740896881/116104565175772424",
+            "7/20"
+          ],
+          "survey_sha256": "242e0dffbd8760bb9de908de49031e0318fc9345a8b61611d0cb6accee744649"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 115,
+          "enrolled_bonds": 142,
+          "frontier": 25,
+          "normalized_energy_bounds": [
+            "19811347383234002/59716350810189353",
+            "30643820908831981/90000000000000000"
+          ],
+          "survey_sha256": "843c314684581de896b69b7a556f18ad4ee57b89abe13e1df7ed97ff6ef24c6a"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 402,
+          "enrolled_bonds": 509,
+          "frontier": 50,
+          "normalized_energy_bounds": [
+            "4038281958575290/12057286200647551",
+            "5055364179940369/15000000000000000"
+          ],
+          "survey_sha256": "5a37dfd0c736638133a63068acd978bb5d127a3b97ff00da8f57ffc07e39db3a"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1506,
+          "enrolled_bonds": 1946,
+          "frontier": 87,
+          "normalized_energy_bounds": [
+            "13518311421286083/40276511351188730",
+            "30255286504187413/90000000000000000"
+          ],
+          "survey_sha256": "a0d2efe6736e42d2569fc78ce4af78b450991780694a69b2dfa2ee0ca600dafa"
+        }
+      ]
+    },
+    "weak-79044422312126": {
+      "contrast_thirds": {
+        "33133998": 3,
+        "33133999": -3
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 30,
+          "enrolled_bonds": 34,
+          "frontier": 9,
+          "normalized_energy_bounds": [
+            "10484120640080025/30717598572818473",
+            "7994396835860251/22500000000000000"
+          ],
+          "survey_sha256": "43a2132ca40b59cf42a2e902f755dd15c717a6c6cd4a6345d9e989ef6ea62c31"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 99,
+          "enrolled_bonds": 120,
+          "frontier": 22,
+          "normalized_energy_bounds": [
+            "8593957754863605/24874986623656508",
+            "31293197421750799/90000000000000000"
+          ],
+          "survey_sha256": "a3658506f373a8d7022f215468bbd25e7ba51b81c284c107aa1d5a4c19896f16"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 394,
+          "enrolled_bonds": 493,
+          "frontier": 50,
+          "normalized_energy_bounds": [
+            "21594431973160818/62345791596139177",
+            "31224241324279727/90000000000000000"
+          ],
+          "survey_sha256": "64fbcd39fc8b89b544b72393d990772c9e5168aafb435c5b8897a0b8f25de0a9"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1535,
+          "enrolled_bonds": 2000,
+          "frontier": 86,
+          "normalized_energy_bounds": [
+            "43238851047774369/124763722113710480",
+            "3120256866713513/9000000000000000"
+          ],
+          "survey_sha256": "be4adf4e4e2729a4ca1f4a4bb2ae2ceb0dd3ead5ee5fe2e4d9381bd83b71d688"
+        }
+      ]
+    },
+    "weak-79044641276783": {
+      "contrast_thirds": {
+        "42033214": 3,
+        "42033216": -3
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 36,
+          "enrolled_bonds": 41,
+          "frontier": 12,
+          "normalized_energy_bounds": [
+            "37832309783037025/116703177140121984",
+            "3518161454050529/10000000000000000"
+          ],
+          "survey_sha256": "98b0b57c0fe933906e707a4adf0595c5c023855566e73d4851ed987c9f15e690"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 110,
+          "enrolled_bonds": 135,
+          "frontier": 23,
+          "normalized_energy_bounds": [
+            "10024512603310144/30036746409187619",
+            "3440061806643993/10000000000000000"
+          ],
+          "survey_sha256": "a398d664305f35ac70acfc5923507aa7c852063637ca20f455743bb1b952df51"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 388,
+          "enrolled_bonds": 487,
+          "frontier": 49,
+          "normalized_energy_bounds": [
+            "40833677982461809/121244068049856166",
+            "31852000490287/93750000000000"
+          ],
+          "survey_sha256": "ae08e0112c979cb5e72e552b17294232a45b62a68170cfd6acf72a40ce02d946"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1526,
+          "enrolled_bonds": 1972,
+          "frontier": 87,
+          "normalized_energy_bounds": [
+            "20529299183128898/60788764120359793",
+            "30452498474245357/90000000000000000"
+          ],
+          "survey_sha256": "ed46e377d8f0cb98588dc608bad90a2b5a89cec7188379987ffd5e034674bf1c"
+        }
+      ]
+    },
+    "rim-lower": {
+      "contrast_thirds": {
+        "40": 4,
+        "228": -4
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 26,
+          "enrolled_bonds": 28,
+          "frontier": 9,
+          "normalized_energy_bounds": [
+            "178449307452023042/268834465615172985",
+            "65882352941176471/90000000000000000"
+          ],
+          "survey_sha256": "f07f629115aad7fb860ff5609f5cac265fe204790fc18a66e77a97eedffa94d9"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 99,
+          "enrolled_bonds": 118,
+          "frontier": 21,
+          "normalized_energy_bounds": [
+            "748706855726945312/1101319711724170665",
+            "20905380161483033/30000000000000000"
+          ],
+          "survey_sha256": "2974e891e38ccf79a7398d92948a0dd1a90400cdddb24df21629e3ba64fddb8f"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 375,
+          "enrolled_bonds": 476,
+          "frontier": 43,
+          "normalized_energy_bounds": [
+            "380644466242488100/555267519728897211",
+            "31036722097339373/45000000000000000"
+          ],
+          "survey_sha256": "dbde51153d2531233a106f5a1756ca714915b7e4cbc7dfaf3a2f7c13da72b4f6"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1481,
+          "enrolled_bonds": 1894,
+          "frontier": 91,
+          "normalized_energy_bounds": [
+            "382260681462896896/556445103316322301",
+            "15478330623752567/22500000000000000"
+          ],
+          "survey_sha256": "937158ce3375e4b821192a0265e907ec22c1ca4351aad0ceebb1a2ae203d404c"
+        }
+      ]
+    },
+    "rim-upper": {
+      "contrast_thirds": {
+        "52": 1,
+        "20": -1
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 31,
+          "enrolled_bonds": 33,
+          "frontier": 11,
+          "normalized_energy_bounds": [
+            "1202516730446329/31209590643571440",
+            "4117647058823531/90000000000000000"
+          ],
+          "survey_sha256": "c1fce5a257a2d8ccd1724b67f90944cdb5c2746c53987e2678b7af8cbd746db8"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 101,
+          "enrolled_bonds": 119,
+          "frontier": 23,
+          "normalized_energy_bounds": [
+            "13528221693882/340523403131069",
+            "611989815350627/15000000000000000"
+          ],
+          "survey_sha256": "33d4bfa528684fa00a3394c2cd3e781fd84745ccb6c091bf041e14f15347a8f7"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 381,
+          "enrolled_bonds": 483,
+          "frontier": 44,
+          "normalized_energy_bounds": [
+            "1302973988886361/32487057697286745",
+            "908356182216889/22500000000000000"
+          ],
+          "survey_sha256": "8993f7d73ec84153ba45aef12227b6f0e355f5316b5a94b834103313f9c25025"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1493,
+          "enrolled_bonds": 1914,
+          "frontier": 86,
+          "normalized_energy_bounds": [
+            "581802813706921/14472353306253166",
+            "603940551668807/15000000000000000"
+          ],
+          "survey_sha256": "2d6bfa32e0962109d6dbbaec8d44aa17d220303a2988e9a3ff5a4a17c53abab1"
+        }
+      ]
+    },
+    "rim-exit": {
+      "contrast_thirds": {
+        "248": -1,
+        "251": 1
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 27,
+          "enrolled_bonds": 29,
+          "frontier": 10,
+          "normalized_energy_bounds": [
+            "5573433377795761/134379775456990038",
+            "4117647058823531/90000000000000000"
+          ],
+          "survey_sha256": "e18afe5cfb4fdbd877f487b1d4b5384c9592bc00f815d355150836648b7b7745"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 97,
+          "enrolled_bonds": 115,
+          "frontier": 21,
+          "normalized_energy_bounds": [
+            "416781199839326/9821154616632279",
+            "3917590007902963/90000000000000000"
+          ],
+          "survey_sha256": "dc18d4edd3b0f89704966bf68bcfa0ed89f6eef686dfad5433bee3161abceb48"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 371,
+          "enrolled_bonds": 467,
+          "frontier": 43,
+          "normalized_energy_bounds": [
+            "329387691112200/7699985971096967",
+            "242381480870531/5625000000000000"
+          ],
+          "survey_sha256": "aa196a342dfd4a36db186b8840522bc319fb9a951d6ddb460961116253280416"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1470,
+          "enrolled_bonds": 1883,
+          "frontier": 86,
+          "normalized_energy_bounds": [
+            "220600261429707/5145097824536152",
+            "77301485083727/1800000000000000"
+          ],
+          "survey_sha256": "cfc6065f468ecd903e06cbff1f507df24d2643ca88ad991c524b6d6753efa199"
+        }
+      ]
+    },
+    "shared-weak-interchange": {
+      "contrast_thirds": {
+        "52": -3,
+        "40": 3
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 29,
+          "enrolled_bonds": 30,
+          "frontier": 11,
+          "normalized_energy_bounds": [
+            "20747232846612608/61110571079208961",
+            "32142857142857143/90000000000000000"
+          ],
+          "survey_sha256": "2ce55e0f096b33df4999e97fc35b9b5fab2a5704be01d0470d35477490eaf098"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 102,
+          "enrolled_bonds": 122,
+          "frontier": 22,
+          "normalized_energy_bounds": [
+            "42530543564046409/123737607932637836",
+            "31214369715370421/90000000000000000"
+          ],
+          "survey_sha256": "33d9916304b3c5a3fa04e0c7c458a3c1eb2ac68f2d3c45fdc9fbeadb85ffb9d4"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 381,
+          "enrolled_bonds": 483,
+          "frontier": 45,
+          "normalized_energy_bounds": [
+            "21420965413794888/62094876983055833",
+            "7780705159534123/22500000000000000"
+          ],
+          "survey_sha256": "3ade19b1eae108c9094bd8cfeb6cf4a5def18fe1ca6f2fa2e87dda3bd9d0c27f"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1494,
+          "enrolled_bonds": 1914,
+          "frontier": 90,
+          "normalized_energy_bounds": [
+            "10730653159165956/31076659845408463",
+            "10365185606301361/30000000000000000"
+          ],
+          "survey_sha256": "0ea766a9fe9e8704c81fbb07ed7fa7807e6dc57a1f5a864de2b05ebf448d7077"
+        }
+      ]
+    },
+    "compensated-lower-return-251": {
+      "contrast_thirds": {
+        "40": -3,
+        "228": 1,
+        "248": 1,
+        "251": 1
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 35,
+          "enrolled_bonds": 38,
+          "frontier": 12,
+          "normalized_energy_bounds": [
+            "453143816106818929/1211687241573277080",
+            "45525651808242221/90000000000000000"
+          ],
+          "survey_sha256": "3e858b2d11fad388c77ae0410496ccbcd3d3057ff4d834355512486e9cdfc321"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 117,
+          "enrolled_bonds": 140,
+          "frontier": 24,
+          "normalized_energy_bounds": [
+            "127035590641275625/320778473079802194",
+            "6452031674639219/15000000000000000"
+          ],
+          "survey_sha256": "42445fbb48769ff312d2348af546320fa2df22f2c28f8495da7c1ec26c8d7495"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 406,
+          "enrolled_bonds": 513,
+          "frontier": 45,
+          "normalized_energy_bounds": [
+            "29653469901873122/73059048584800879",
+            "37312845467630897/90000000000000000"
+          ],
+          "survey_sha256": "163fa4d9626665f7ff798f9b6ba3bc5c25597b2688c79eba18bdc29b767a0daf"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1539,
+          "enrolled_bonds": 1969,
+          "frontier": 89,
+          "normalized_energy_bounds": [
+            "1201708742107122/2941479714686197",
+            "18474961994201137/45000000000000000"
+          ],
+          "survey_sha256": "d4d06bb682fafc60d1c091c2409eea34ec8d98b764836ea31cc5601e00e12114"
+        }
+      ]
+    },
+    "compensated-upper-return-251": {
+      "contrast_thirds": {
+        "52": 0,
+        "20": 1,
+        "200": 1,
+        "251": -2
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 40,
+          "enrolled_bonds": 44,
+          "frontier": 13,
+          "normalized_energy_bounds": [
+            "193903305981609961/792620154196302672",
+            "543640350877193/1875000000000000"
+          ],
+          "survey_sha256": "df0b98b76ee1943baca6698d405b885a2c2205c2889d1866ab8b35229a21567a"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 120,
+          "enrolled_bonds": 143,
+          "frontier": 26,
+          "normalized_energy_bounds": [
+            "51953083238196100/205138970551481211",
+            "2400875616390329/9000000000000000"
+          ],
+          "survey_sha256": "58d67d2df419217fcee1fd4183966d622b30ffb822047e331f1db36978bf3bb5"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 414,
+          "enrolled_bonds": 528,
+          "frontier": 43,
+          "normalized_energy_bounds": [
+            "11905242724704578/46291939757924899",
+            "2934371316838331/11250000000000000"
+          ],
+          "survey_sha256": "376a1bc4a921904ee281e856f23ef0a70a60f1323559651b77e36ac13aaaae61"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1559,
+          "enrolled_bonds": 2001,
+          "frontier": 86,
+          "normalized_energy_bounds": [
+            "216313525529042041/837171320313792312",
+            "23332979404660391/90000000000000000"
+          ],
+          "survey_sha256": "d82f29a1f509b951f69474928639e48794c5f608b0f483e89ec6ae9a9a0aead7"
+        }
+      ]
+    },
+    "compensated-whole-return-251": {
+      "contrast_thirds": {
+        "40": -3,
+        "228": 1,
+        "248": 1,
+        "52": 0,
+        "20": 1,
+        "200": 1,
+        "251": -1
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 44,
+          "enrolled_bonds": 48,
+          "frontier": 15,
+          "normalized_energy_bounds": [
+            "203330415428064800/573929675721731313",
+            "377/900"
+          ],
+          "survey_sha256": "c6a30cb6ba60e5e63cf6c0e42af12092326494de7ec9863f49a2bbc20393962d"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 128,
+          "enrolled_bonds": 153,
+          "frontier": 27,
+          "normalized_energy_bounds": [
+            "12108118041167236/33011068167849883",
+            "4263204374027963/11250000000000000"
+          ],
+          "survey_sha256": "d29df1d362881747b60150783ee90079e1b28719ea3a86ede598386061c243ff"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 427,
+          "enrolled_bonds": 544,
+          "frontier": 45,
+          "normalized_energy_bounds": [
+            "49506131185071289/133499839827010884",
+            "1868642075397493/5000000000000000"
+          ],
+          "survey_sha256": "1cec095eb697c6ceb30fe43234a4435f8e3f386611cbf07c98fcbbc83b0bd975"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1588,
+          "enrolled_bonds": 2035,
+          "frontier": 88,
+          "normalized_energy_bounds": [
+            "448040650247241769/1204845094499032152",
+            "33533477704574281/90000000000000000"
+          ],
+          "survey_sha256": "7f9b031375fca2180b37fc671921472119147425857bfb6b2bd0204a404157b9"
+        }
+      ]
+    },
+    "compensated-lower-return-23": {
+      "contrast_thirds": {
+        "40": -3,
+        "228": 1,
+        "248": 1,
+        "23": 1
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 41,
+          "enrolled_bonds": 44,
+          "frontier": 15,
+          "normalized_energy_bounds": [
+            "11494341417190807/36469980833700465",
+            "843681917211329/2000000000000000"
+          ],
+          "survey_sha256": "a6e2503c8d2cfe3c29a4a969a71c1556423145abd31ede0191ad22909056fbb8"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 121,
+          "enrolled_bonds": 144,
+          "frontier": 25,
+          "normalized_energy_bounds": [
+            "2198727408951432/6631330815345097",
+            "3940433241795367/11250000000000000"
+          ],
+          "survey_sha256": "49e2ae8e277f845d1cb90f68762542bc10112b9d7edb0427bd6fa0738e906718"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 420,
+          "enrolled_bonds": 532,
+          "frontier": 46,
+          "normalized_energy_bounds": [
+            "40899062771517889/121341100542941350",
+            "15348197496204473/45000000000000000"
+          ],
+          "survey_sha256": "75a8ae62a3717390a706aff3c27f3f14016f34f2e61d60c8d8cc398987563e3a"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1575,
+          "enrolled_bonds": 2023,
+          "frontier": 86,
+          "normalized_energy_bounds": [
+            "371192518949092681/1096660275974976078",
+            "1222064173992373/3600000000000000"
+          ],
+          "survey_sha256": "60ac5990ae297c90d3ac3de6fa6a8c9a5a0b711e43335ac22179494306ea9364"
+        }
+      ]
+    },
+    "compensated-upper-return-23": {
+      "contrast_thirds": {
+        "52": 0,
+        "20": 1,
+        "200": 1,
+        "23": -2
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 39,
+          "enrolled_bonds": 45,
+          "frontier": 12,
+          "normalized_energy_bounds": [
+            "106025669397820561/586108493229859308",
+            "3086327806105379/15000000000000000"
+          ],
+          "survey_sha256": "9f543d8206e5632ccf13af396c9502e6c2deaf59a7c2ef419366d890ad4ecb7f"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 112,
+          "enrolled_bonds": 134,
+          "frontier": 23,
+          "normalized_energy_bounds": [
+            "6547863818936178/34330969725988199",
+            "18092274790690441/90000000000000000"
+          ],
+          "survey_sha256": "a2b8f74a5499ace66099b1f35fd4c5f2b7c70be710c2c2d8caa3741c49d8acc6"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 404,
+          "enrolled_bonds": 514,
+          "frontier": 44,
+          "normalized_energy_bounds": [
+            "30523535530639321/157238875408784382",
+            "17733917111695699/90000000000000000"
+          ],
+          "survey_sha256": "da4d685ddbd87788f139dd667137945e31cf46ca47d66815fd77d92a91286773"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1533,
+          "enrolled_bonds": 1971,
+          "frontier": 81,
+          "normalized_energy_bounds": [
+            "3427752731222169/17564103867675655",
+            "17622606898836581/90000000000000000"
+          ],
+          "survey_sha256": "1a8698ac2f11c55ce16b03495b60ebdb89252b4bf94234f79030511c10a64612"
+        }
+      ]
+    },
+    "compensated-whole-return-23": {
+      "contrast_thirds": {
+        "40": -3,
+        "228": 1,
+        "248": 1,
+        "52": 0,
+        "20": 1,
+        "200": 1,
+        "23": -1
+      },
+      "surveys": [
+        {
+          "radius": 4,
+          "reporting_stations_and_frontier": 45,
+          "enrolled_bonds": 51,
+          "frontier": 15,
+          "normalized_energy_bounds": [
+            "52125388063642201/136985910612322522",
+            "41289125547034973/90000000000000000"
+          ],
+          "survey_sha256": "037b031d0cf0a994d02813a4653e60f9af305eda0575385f455375c9d881eb63"
+        },
+        {
+          "radius": 8,
+          "reporting_stations_and_frontier": 125,
+          "enrolled_bonds": 150,
+          "frontier": 25,
+          "normalized_energy_bounds": [
+            "2175712462536928/5442328791620631",
+            "1596781155258871/3750000000000000"
+          ],
+          "survey_sha256": "9c9d109069f44fdabe82605d75df0f41671a927764b5fa6b8b090487e8bf355d"
+        },
+        {
+          "radius": 16,
+          "reporting_stations_and_frontier": 425,
+          "enrolled_bonds": 541,
+          "frontier": 45,
+          "normalized_energy_bounds": [
+            "269816407057574882/661137338851687593",
+            "18676530143865031/45000000000000000"
+          ],
+          "survey_sha256": "984723df45834d4f460e2696d03387ab4f7229a585bcd65015e3ad00fe76d42c"
+        },
+        {
+          "radius": 32,
+          "reporting_stations_and_frontier": 1581,
+          "enrolled_bonds": 2032,
+          "frontier": 83,
+          "normalized_energy_bounds": [
+            "136367076592115161/332351217546196347",
+            "37068315088690553/90000000000000000"
+          ],
+          "survey_sha256": "d859158c668f3717577e59a2ec7d61a2e85397f77ea7832b10cb9f163aaf1ad9"
+        }
+      ]
+    }
+  },
+  "ascending_charged_displacements": [
+    "weak-79044382025234",
+    "weak-79044641276783",
+    "weak-79044422312126"
+  ],
+  "largest_to_smallest_electric_ratio_bounds": [
+    "48643707428746165125000000000000/47184526973489167279498234277353",
+    "12567306111081138648804090430849/12166480279157474700000000000000"
+  ]
+}

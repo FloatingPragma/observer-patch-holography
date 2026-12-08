@@ -1,5 +1,7 @@
 # Best-supported Standard Model candidates in Reciprocal Seam
 
+The new balance follows the actual charged shortlist and both paths of the fractional-charge rim from preparation to receiver. It also compares material motion and optical timing on a common tagged source and checks which masses the catalogue determines. [Same-source weighing and release-wide lookup](../defect_weighing/README.md)
+
 The three deployed electric Level 202 runs now have exhaustive, run-scoped excitation indices bound to signed discovery and assay records. Every structural class, receiving category and sharp single-stock sector has a native-address representative. The 17-entry particle map states which reading is a charge-compatible lead, which result depends on a separately prepared apparatus, and which physical discriminator remains open. [Current three-run census and Standard Model hypotheses](../../openwave/flux_settling_20261203/excitation_catalogue/README.md)
 
 The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../coupled/ELECTRIC_READERS.md)

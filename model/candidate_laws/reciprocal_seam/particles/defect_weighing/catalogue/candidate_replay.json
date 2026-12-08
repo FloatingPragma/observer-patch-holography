@@ -1,0 +1,855 @@
+{
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "published_input_hashes": {
+    "weak-specimen-ranking": "f8d6189dc6f84fbec48a89fe920bec6d7c6ecbabde59a766977c693d27659e3e",
+    "quark-rims": "117c48aaac7bbd20854e5a93f128ac964b126b829e46bb2798e496226f366311",
+    "weak-two-hop": "eb46716e665c71c0141014043adaa9b30663a5409192c0601cfdad9d7bd99d99",
+    "rim-transfer": "0abde1f0105b666ac84129a22cdb63b3670795d8cbe5b63c1dca825b03175889"
+  },
+  "selected_lower_sources": [
+    {
+      "component_id": 79044312035368,
+      "detail_sha256": "ed6711f86a36df34cb15955ea5cc100d6f51b14d9e43ccc2d6062927b1b8404c",
+      "whole_formation": {
+        "class_id": 1,
+        "edges": 1,
+        "site_work_gaps": 1,
+        "bond_work_half_gaps": 3,
+        "endpoint_load_entropy_change_nats": -0.6931471805599453,
+        "ordered_seam_load_entropy_change_nats": 0.0,
+        "empirical_signed_entropy_nats": -0.0,
+        "information_bits": 0.12676977982300291,
+        "topology_status": "screen_compared"
+      },
+      "strict_links": [
+        {
+          "first_row": 10459718,
+          "second_row": 10459730,
+          "first_primary_flux_thirds": 3,
+          "second_primary_flux_thirds": -3
+        }
+      ],
+      "whole_strict_electric_energy": "1/2",
+      "source_row": 10459718,
+      "receiver_row": 10459719,
+      "partner_row": 10459730,
+      "source_initial_thirds": -3,
+      "source_settled_thirds": 0,
+      "partner_settled_thirds": -3,
+      "source_birth_energy": "1/2",
+      "historical_active_z": 0,
+      "held_z": 1,
+      "formation_rank": 4,
+      "receiver_slot": 1,
+      "source_slot": 1,
+      "matched_one_gate": {
+        "withhold": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "repair": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "exchange": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "0",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        }
+      }
+    },
+    {
+      "component_id": 79044382025234,
+      "detail_sha256": "d2e82add7023cc8e6f20ae13f727044e142c7d806c6f69b7d92c9eb0d741c835",
+      "whole_formation": {
+        "class_id": 3,
+        "edges": 2,
+        "site_work_gaps": 2,
+        "bond_work_half_gaps": 3,
+        "endpoint_load_entropy_change_nats": -0.6931471805599453,
+        "ordered_seam_load_entropy_change_nats": 0.0,
+        "empirical_signed_entropy_nats": -0.0,
+        "information_bits": 4.578194916368513,
+        "topology_status": "screen_compared"
+      },
+      "strict_links": [
+        {
+          "first_row": 25873610,
+          "second_row": 25922509,
+          "first_primary_flux_thirds": 0,
+          "second_primary_flux_thirds": 0
+        },
+        {
+          "first_row": 25922508,
+          "second_row": 25922511,
+          "first_primary_flux_thirds": 3,
+          "second_primary_flux_thirds": -3
+        }
+      ],
+      "whole_strict_electric_energy": "1/2",
+      "source_row": 25873610,
+      "receiver_row": 25873611,
+      "partner_row": 25922509,
+      "source_initial_thirds": -3,
+      "source_settled_thirds": -3,
+      "partner_settled_thirds": 0,
+      "source_birth_energy": "0",
+      "historical_active_z": 0,
+      "held_z": 1,
+      "formation_rank": 8,
+      "receiver_slot": 1,
+      "source_slot": 1,
+      "matched_one_gate": {
+        "withhold": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "repair": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "exchange": {
+          "receiver_charge_thirds": -3,
+          "receiver_vacancy_probe": "0",
+          "booked_link_flux_thirds": 3,
+          "booked_link_electric_energy": "1/2",
+          "inverse_restores_opening": true
+        }
+      }
+    },
+    {
+      "component_id": 79044422312126,
+      "detail_sha256": "611428aca796e7b821d38dacea9948ef096525b60d52071a43ab9c2b2424d314",
+      "whole_formation": {
+        "class_id": 1,
+        "edges": 1,
+        "site_work_gaps": 1,
+        "bond_work_half_gaps": 2,
+        "endpoint_load_entropy_change_nats": -0.6931471805599453,
+        "ordered_seam_load_entropy_change_nats": 0.0,
+        "empirical_signed_entropy_nats": -0.0,
+        "information_bits": 0.12676977982300291,
+        "topology_status": "screen_compared"
+      },
+      "strict_links": [
+        {
+          "first_row": 33133998,
+          "second_row": 33134009,
+          "first_primary_flux_thirds": 0,
+          "second_primary_flux_thirds": 0
+        }
+      ],
+      "whole_strict_electric_energy": "0",
+      "source_row": 33133998,
+      "receiver_row": 33133999,
+      "partner_row": 33134009,
+      "source_initial_thirds": -3,
+      "source_settled_thirds": -3,
+      "partner_settled_thirds": 0,
+      "source_birth_energy": "0",
+      "historical_active_z": 0,
+      "held_z": 1,
+      "formation_rank": 36,
+      "receiver_slot": 1,
+      "source_slot": 1,
+      "matched_one_gate": {
+        "withhold": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "repair": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "exchange": {
+          "receiver_charge_thirds": -3,
+          "receiver_vacancy_probe": "0",
+          "booked_link_flux_thirds": 3,
+          "booked_link_electric_energy": "1/2",
+          "inverse_restores_opening": true
+        }
+      }
+    },
+    {
+      "component_id": 79044641276783,
+      "detail_sha256": "414c9aaad243450df145849dd70b694c24c6c49cad72b9e5ac98ebaa3587f404",
+      "whole_formation": {
+        "class_id": 1,
+        "edges": 1,
+        "site_work_gaps": 1,
+        "bond_work_half_gaps": 1,
+        "endpoint_load_entropy_change_nats": -0.6931471805599453,
+        "ordered_seam_load_entropy_change_nats": 0.0,
+        "empirical_signed_entropy_nats": -0.0,
+        "information_bits": 0.12676977982300291,
+        "topology_status": "screen_compared"
+      },
+      "strict_links": [
+        {
+          "first_row": 42033214,
+          "second_row": 42033222,
+          "first_primary_flux_thirds": -3,
+          "second_primary_flux_thirds": 3
+        }
+      ],
+      "whole_strict_electric_energy": "1/2",
+      "source_row": 42033214,
+      "receiver_row": 42033216,
+      "partner_row": 42033222,
+      "source_initial_thirds": 0,
+      "source_settled_thirds": -3,
+      "partner_settled_thirds": 0,
+      "source_birth_energy": "1/2",
+      "historical_active_z": 0,
+      "held_z": 1,
+      "formation_rank": 32,
+      "receiver_slot": 0,
+      "source_slot": 1,
+      "matched_one_gate": {
+        "withhold": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "repair": {
+          "receiver_charge_thirds": 0,
+          "receiver_vacancy_probe": "1",
+          "booked_link_flux_thirds": 0,
+          "booked_link_electric_energy": "0",
+          "inverse_restores_opening": true
+        },
+        "exchange": {
+          "receiver_charge_thirds": -3,
+          "receiver_vacancy_probe": "0",
+          "booked_link_flux_thirds": 3,
+          "booked_link_electric_energy": "1/2",
+          "inverse_restores_opening": true
+        }
+      },
+      "second_gate_acquisition": {
+        "component_id": 79044641276783,
+        "roles": [
+          "source",
+          "held_partner",
+          "first_receiver",
+          "second_receiver",
+          "first_probe_owner",
+          "second_probe_owner"
+        ],
+        "stations": [
+          {
+            "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357498564901",
+            "offset": 1547092261,
+            "row": 42033214,
+            "initial_load": 0,
+            "settled_load": 1,
+            "payload": 2,
+            "initial_charge_thirds": 0,
+            "settled_charge_thirds": -3
+          },
+          {
+            "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357498564909",
+            "offset": 1547092269,
+            "row": 42033222,
+            "initial_load": 2,
+            "settled_load": 1,
+            "payload": 2,
+            "initial_charge_thirds": -3,
+            "settled_charge_thirds": 0
+          },
+          {
+            "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357498564903",
+            "offset": 1547092263,
+            "row": 42033216,
+            "initial_load": 0,
+            "settled_load": 0,
+            "payload": 0,
+            "initial_charge_thirds": 0,
+            "settled_charge_thirds": 0
+          },
+          {
+            "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357498564902",
+            "offset": 1547092262,
+            "row": 42033215,
+            "initial_load": 0,
+            "settled_load": 0,
+            "payload": 0,
+            "initial_charge_thirds": 0,
+            "settled_charge_thirds": 0
+          },
+          {
+            "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357498564900",
+            "offset": 1547092260,
+            "row": 42033213,
+            "initial_load": 0,
+            "settled_load": 0,
+            "payload": 0,
+            "initial_charge_thirds": 0,
+            "settled_charge_thirds": 0
+          },
+          {
+            "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357498540569",
+            "offset": 1547067929,
+            "row": 42008882,
+            "initial_load": 1,
+            "settled_load": 1,
+            "payload": 1,
+            "initial_charge_thirds": -3,
+            "settled_charge_thirds": -3
+          }
+        ],
+        "original_birth_and_booking": {
+          "component_id": 79044641276783,
+          "class_id": 1,
+          "source_offset": 1547092261,
+          "partner_offset": 1547092269,
+          "receiver_offset": 1547092263,
+          "source_row": 42033214,
+          "partner_row": 42033222,
+          "receiver_row": 42033216,
+          "formation_rank": 32,
+          "source_seam_slot": 0,
+          "source_route_slot": 1,
+          "receiver_slot": 0,
+          "chart": 30,
+          "trial": 0,
+          "active_axis": "Z",
+          "partner_axis": "Z",
+          "raw_active": 0,
+          "raw_partner": 1,
+          "corrected_active": 0,
+          "corrected_partner": 1,
+          "incoming_byte": 16,
+          "booked_primary_thirds": 0,
+          "booked_outward_thirds": 3,
+          "booked_returned_thirds": 0,
+          "receiver_outward_thirds": -3,
+          "receiver_returned_thirds": 0,
+          "first_primary_flux_thirds": -3,
+          "second_primary_flux_thirds": 3,
+          "first_initial_charge_thirds": 0,
+          "first_settled_charge_thirds": -3,
+          "second_initial_charge_thirds": -3,
+          "second_settled_charge_thirds": 0,
+          "first_slot": 0,
+          "second_slot": 2,
+          "source_mouth": 3,
+          "receiver_mouth": 0,
+          "partner_mouth": 8,
+          "source_birth_mouth": 10
+        },
+        "original_electric_stock": "lower_negative",
+        "historical_terminal_z": "lower",
+        "archived_booked_gate": {
+          "first_row": 42033214,
+          "first_slot": 1,
+          "first_port": 3,
+          "second_row": 42033216,
+          "second_slot": 0,
+          "second_port": 0
+        },
+        "commissioned_second_gate": {
+          "first_row": 42033216,
+          "first_slot": 1,
+          "first_port": 2,
+          "second_row": 42033215,
+          "second_slot": 1,
+          "second_port": 1
+        },
+        "commissioned_first_probe": {
+          "first_row": 42033216,
+          "first_slot": 2,
+          "first_port": 8,
+          "second_row": 42033213,
+          "second_slot": 1,
+          "second_port": 10
+        },
+        "commissioned_second_probe": {
+          "first_row": 42033215,
+          "first_slot": 0,
+          "first_port": 3,
+          "second_row": 42008882,
+          "second_slot": 2,
+          "second_port": 0
+        },
+        "condition_probability": "1/2",
+        "calibration": "Sharp birth flux selects this weak word. Both collar coin values give the same route."
+      },
+      "matched_two_gate": {
+        "two_exchanges": {
+          "forward_outward_thirds": [
+            3,
+            3
+          ],
+          "reciprocal_outward_thirds": [
+            -3,
+            -3
+          ],
+          "final_loads": [
+            0,
+            0,
+            1
+          ],
+          "final_charges_thirds": [
+            0,
+            0,
+            -3
+          ],
+          "strict_probe_probability": [
+            "1",
+            "0"
+          ],
+          "returned_loads": [
+            1,
+            0,
+            0
+          ],
+          "returned_outward_thirds": [
+            0,
+            0
+          ]
+        },
+        "park_at_source": {
+          "forward_outward_thirds": [
+            0,
+            0
+          ],
+          "reciprocal_outward_thirds": [
+            0,
+            0
+          ],
+          "final_loads": [
+            1,
+            0,
+            0
+          ],
+          "final_charges_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "strict_probe_probability": [
+            "1",
+            "1"
+          ],
+          "returned_loads": [
+            1,
+            0,
+            0
+          ],
+          "returned_outward_thirds": [
+            0,
+            0
+          ]
+        },
+        "park_at_first_receiver": {
+          "forward_outward_thirds": [
+            3,
+            0
+          ],
+          "reciprocal_outward_thirds": [
+            -3,
+            0
+          ],
+          "final_loads": [
+            0,
+            1,
+            0
+          ],
+          "final_charges_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "strict_probe_probability": [
+            "0",
+            "1"
+          ],
+          "returned_loads": [
+            1,
+            0,
+            0
+          ],
+          "returned_outward_thirds": [
+            0,
+            0
+          ]
+        },
+        "first_gate_ordinary": {
+          "forward_outward_thirds": [
+            0,
+            0
+          ],
+          "reciprocal_outward_thirds": [
+            0,
+            0
+          ],
+          "final_loads": [
+            1,
+            0,
+            0
+          ],
+          "final_charges_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "strict_probe_probability": [
+            "1",
+            "1"
+          ],
+          "returned_loads": [
+            1,
+            0,
+            0
+          ],
+          "returned_outward_thirds": [
+            0,
+            0
+          ]
+        },
+        "second_gate_ordinary": {
+          "forward_outward_thirds": [
+            3,
+            0
+          ],
+          "reciprocal_outward_thirds": [
+            -3,
+            0
+          ],
+          "final_loads": [
+            0,
+            1,
+            0
+          ],
+          "final_charges_thirds": [
+            0,
+            -3,
+            0
+          ],
+          "strict_probe_probability": [
+            "0",
+            "1"
+          ],
+          "returned_loads": [
+            1,
+            0,
+            0
+          ],
+          "returned_outward_thirds": [
+            0,
+            0
+          ]
+        },
+        "both_withheld": {
+          "forward_outward_thirds": [
+            0,
+            0
+          ],
+          "reciprocal_outward_thirds": [
+            0,
+            0
+          ],
+          "final_loads": [
+            1,
+            0,
+            0
+          ],
+          "final_charges_thirds": [
+            -3,
+            0,
+            0
+          ],
+          "strict_probe_probability": [
+            "1",
+            "1"
+          ],
+          "returned_loads": [
+            1,
+            0,
+            0
+          ],
+          "returned_outward_thirds": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "selected_quark_rim": {
+    "component_id": 79044077650042,
+    "detail_sha256": "efa73a415d730c4f7def67f48eb9892ce2fee6943eee0050e9aefcae31cd9d9d",
+    "whole_formation": {
+      "class_id": 1,
+      "edges": 1,
+      "site_work_gaps": 1,
+      "bond_work_half_gaps": 1,
+      "endpoint_load_entropy_change_nats": -0.6931471805599453,
+      "ordered_seam_load_entropy_change_nats": 0.0,
+      "empirical_signed_entropy_nats": null,
+      "information_bits": 0.12676977982300291,
+      "topology_status": "no_delivery"
+    },
+    "strict_links": [
+      {
+        "first_row": 40,
+        "second_row": 52,
+        "first_primary_flux_thirds": -3,
+        "second_primary_flux_thirds": 3
+      }
+    ],
+    "whole_strict_electric_energy": "1/2",
+    "path_charges_thirds": {
+      "lower": {
+        "rows": [
+          40,
+          228,
+          248
+        ],
+        "charges_thirds": [
+          -3,
+          1,
+          1
+        ],
+        "retained_pair_sum_thirds": 2,
+        "three_station_sum_thirds": -1
+      },
+      "upper": {
+        "rows": [
+          52,
+          20,
+          200
+        ],
+        "charges_thirds": [
+          0,
+          1,
+          1
+        ],
+        "retained_pair_sum_thirds": 2,
+        "three_station_sum_thirds": 2
+      }
+    },
+    "face_id": 4077649980,
+    "six_rim_edges": {
+      "internal_lower": [
+        {
+          "first_row": 40,
+          "second_row": 228,
+          "first_primary_thirds": 0,
+          "electric_energy": "0"
+        },
+        {
+          "first_row": 228,
+          "second_row": 248,
+          "first_primary_thirds": 0,
+          "electric_energy": "0"
+        }
+      ],
+      "internal_upper": [
+        {
+          "first_row": 200,
+          "second_row": 20,
+          "first_primary_thirds": 0,
+          "electric_energy": "0"
+        },
+        {
+          "first_row": 20,
+          "second_row": 52,
+          "first_primary_thirds": 0,
+          "electric_energy": "0"
+        }
+      ],
+      "crossing": [
+        {
+          "first_row": 52,
+          "second_row": 40,
+          "first_primary_thirds": 3,
+          "electric_energy": "1/2"
+        },
+        {
+          "first_row": 248,
+          "second_row": 200,
+          "first_primary_thirds": 0,
+          "electric_energy": "0"
+        }
+      ]
+    },
+    "whole_six_rim_electric_energy": "1/2",
+    "matched_reservation": {
+      "component_id": 79044077650042,
+      "face_id": 4077649980,
+      "booked_source_row": 248,
+      "booked_receiver_row": 251,
+      "compatible_basis_and_sweep_orders_per_arm": 162,
+      "arms": {
+        "withhold": [
+          {
+            "sweeps": 0,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              1
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 0,
+            "source_to_receiver_field_thirds": 0
+          },
+          {
+            "sweeps": 1,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              1
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 0,
+            "source_to_receiver_field_thirds": 0
+          },
+          {
+            "sweeps": 2,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              1
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 0,
+            "source_to_receiver_field_thirds": 0
+          }
+        ],
+        "repair": [
+          {
+            "sweeps": 0,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              1
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 0,
+            "source_to_receiver_field_thirds": 0
+          },
+          {
+            "sweeps": 1,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              1
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 0,
+            "source_to_receiver_field_thirds": 0
+          },
+          {
+            "sweeps": 2,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              1
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 0,
+            "source_to_receiver_field_thirds": 0
+          }
+        ],
+        "exchange": [
+          {
+            "sweeps": 0,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              0
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 1,
+            "source_to_receiver_field_thirds": -1
+          },
+          {
+            "sweeps": 1,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              0
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 1,
+            "source_to_receiver_field_thirds": -1
+          },
+          {
+            "sweeps": 2,
+            "lower_weak_near_far_thirds": [
+              -3,
+              1,
+              0
+            ],
+            "upper_weak_near_far_thirds": [
+              0,
+              1,
+              1
+            ],
+            "receiver_charge_thirds": 1,
+            "source_to_receiver_field_thirds": -1
+          }
+        ]
+      },
+      "scope": "Fresh replay of the actual outer-stock reservation, withhold and ordinary-repair controls, then two ordinary sweeps of the six rim seams and the booked exit before the inverse. The four retained stocks range over every compatible sharp colour basis. The six-station aperture measures each original rim charge and the outside receiver."
+    }
+  }
+}

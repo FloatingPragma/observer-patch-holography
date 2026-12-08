@@ -1,0 +1,1086 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "collider_wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "selected_input_hashes": {
+    "weak-specimen-ranking": "f8d6189dc6f84fbec48a89fe920bec6d7c6ecbabde59a766977c693d27659e3e",
+    "rim-transfer": "0abde1f0105b666ac84129a22cdb63b3670795d8cbe5b63c1dca825b03175889"
+  },
+  "bounded_archive_projection_sha256": "428595afe3e920ddded154b652808ff8a858c610bfc53b81153335e04a9c15c5",
+  "shotsPerBank": 131072,
+  "banks": 198,
+  "simultaneous99ProbabilityRadius": 0.00635488926,
+  "conservedCountsByNativeTerms": {
+    "repair": 55,
+    "exchange": 49,
+    "withhold": 49
+  },
+  "oneAnchorOffsetExample": {
+    "anchoredWeakSingle": {
+      "shiftOfElectronAnchor": 0,
+      "shiftOfLowerRim": 0,
+      "shiftOfUpperRim": 0
+    },
+    "oneExtraPerColour": {
+      "shiftOfElectronAnchor": 0,
+      "shiftOfLowerRim": 2,
+      "shiftOfUpperRim": 2
+    }
+  },
+  "conditionalShell": {
+    "trainingReadings": [
+      0.146446609407,
+      0.5
+    ],
+    "fittedIntercept": 0.957106781172,
+    "heldForecast": 0.948685350253,
+    "heldReading": 0.853553390593
+  },
+  "quarkPathInterchange": {
+    "rows": [
+      52,
+      40
+    ],
+    "originalPathsThirds": [
+      2,
+      -1
+    ],
+    "exchangedPathsThirds": [
+      -1,
+      2
+    ],
+    "originalCentralFlux": 3,
+    "exchangedCentralFlux": 0,
+    "restoredCentralFlux": 3,
+    "electricEnergyChange": -0.5,
+    "affectedMaterialBefore": 2.5,
+    "affectedMaterialAfter": 2.5,
+    "incident": [
+      {
+        "rows": [
+          40,
+          52
+        ],
+        "beforeStocks": [
+          5,
+          4
+        ],
+        "afterStocks": [
+          4,
+          5
+        ],
+        "fluxBefore": -3,
+        "fluxAfter": 0,
+        "meanMaterialBefore": 0.5,
+        "meanMaterialAfter": 0.5
+      },
+      {
+        "rows": [
+          52,
+          55
+        ],
+        "beforeStocks": [
+          4,
+          1
+        ],
+        "afterStocks": [
+          5,
+          1
+        ],
+        "fluxBefore": 0,
+        "fluxAfter": 0,
+        "meanMaterialBefore": 0.5,
+        "meanMaterialAfter": 0.5
+      },
+      {
+        "rows": [
+          20,
+          52
+        ],
+        "beforeStocks": [
+          1,
+          4
+        ],
+        "afterStocks": [
+          1,
+          5
+        ],
+        "fluxBefore": 0,
+        "fluxAfter": 0,
+        "meanMaterialBefore": 0.5,
+        "meanMaterialAfter": 0.5
+      },
+      {
+        "rows": [
+          40,
+          228
+        ],
+        "beforeStocks": [
+          5,
+          1
+        ],
+        "afterStocks": [
+          4,
+          1
+        ],
+        "fluxBefore": 0,
+        "fluxAfter": 0,
+        "meanMaterialBefore": 0.5,
+        "meanMaterialAfter": 0.5
+      },
+      {
+        "rows": [
+          40,
+          43
+        ],
+        "beforeStocks": [
+          5,
+          1
+        ],
+        "afterStocks": [
+          4,
+          1
+        ],
+        "fluxBefore": 0,
+        "fluxAfter": 0,
+        "meanMaterialBefore": 0.5,
+        "meanMaterialAfter": 0.5
+      }
+    ],
+    "phaseComparison": {
+      "h": 0.3333333333333333,
+      "kappa": 18,
+      "banks": [
+        {
+          "direction": 1,
+          "ticks": 1,
+          "sineProbability": 0.5416184581,
+          "counts": 71162
+        },
+        {
+          "direction": 1,
+          "ticks": 4,
+          "sineProbability": 0.663597348398,
+          "counts": 87077
+        },
+        {
+          "direction": 1,
+          "ticks": 9,
+          "sineProbability": 0.840819380012,
+          "counts": 110115
+        },
+        {
+          "direction": -1,
+          "ticks": 1,
+          "sineProbability": 0.4583815419,
+          "counts": 59906
+        },
+        {
+          "direction": -1,
+          "ticks": 4,
+          "sineProbability": 0.336402651602,
+          "counts": 43980
+        },
+        {
+          "direction": -1,
+          "ticks": 9,
+          "sineProbability": 0.159180619988,
+          "counts": 20662
+        },
+        {
+          "direction": 0,
+          "ticks": 1,
+          "sineProbability": 0.5,
+          "counts": 65475
+        },
+        {
+          "direction": 0,
+          "ticks": 4,
+          "sineProbability": 0.5,
+          "counts": 65252
+        },
+        {
+          "direction": 0,
+          "ticks": 9,
+          "sineProbability": 0.5,
+          "counts": 65199
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "label": "weak-79044312035368",
+      "source": {
+        "row": 10459718,
+        "stock": 4,
+        "charge": 0,
+        "offset": "1437345122"
+      },
+      "peer": {
+        "row": 10459719,
+        "stock": 0,
+        "charge": 0,
+        "offset": "1437345123"
+      },
+      "birthPeer": {
+        "row": 10459730,
+        "stock": 5,
+        "charge": -3,
+        "offset": "1437345134"
+      },
+      "gate": {
+        "slot": 1,
+        "other": 1,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": 0,
+      "fieldAfterSwapThirds": 0,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65270,
+            65708
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65183,
+            65727
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65357,
+            65453
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65595,
+            65626
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65505,
+            65768
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19226,
+            111754,
+            65799
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19369,
+            111845,
+            65297
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65761,
+            131072,
+            65598
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111907,
+            111922,
+            65230
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 0
+      }
+    },
+    {
+      "label": "weak-79044382025234",
+      "source": {
+        "row": 25873610,
+        "stock": 5,
+        "charge": -3,
+        "offset": "1460675078"
+      },
+      "peer": {
+        "row": 25873611,
+        "stock": 0,
+        "charge": 0,
+        "offset": "1460675079"
+      },
+      "birthPeer": {
+        "row": 25922509,
+        "stock": 4,
+        "charge": 0,
+        "offset": "1460723977"
+      },
+      "gate": {
+        "slot": 1,
+        "other": 1,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": -3,
+      "fieldAfterSwapThirds": 3,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111686,
+            111681,
+            65839
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0.308658283817,
+          "exchangedArrival": 0.961939766256,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            40376,
+            126132,
+            65296
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65200,
+            65501
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0.308658283817,
+          "exchangedArrival": 0.038060233744,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            40681,
+            4903,
+            65247
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.146446609407,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111836,
+            19174,
+            65491
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19111,
+            111732,
+            65560
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19078,
+            111876,
+            65333
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65197,
+            131072,
+            65138
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111899,
+            111949,
+            66096
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 0
+      }
+    },
+    {
+      "label": "weak-79044422312126",
+      "source": {
+        "row": 33133998,
+        "stock": 5,
+        "charge": -3,
+        "offset": "1474104042"
+      },
+      "peer": {
+        "row": 33133999,
+        "stock": 0,
+        "charge": 0,
+        "offset": "1474104043"
+      },
+      "birthPeer": {
+        "row": 33134009,
+        "stock": 4,
+        "charge": 0,
+        "offset": "1474104053"
+      },
+      "gate": {
+        "slot": 1,
+        "other": 1,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": -3,
+      "fieldAfterSwapThirds": 3,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111969,
+            111840,
+            65445
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0.308658283817,
+          "exchangedArrival": 0.961939766256,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            40413,
+            126051,
+            65533
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65720,
+            65627
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0.308658283817,
+          "exchangedArrival": 0.038060233744,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            40316,
+            4955,
+            65645
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.146446609407,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111879,
+            19077,
+            65538
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19288,
+            112072,
+            65671
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19278,
+            111992,
+            65517
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65481,
+            131072,
+            65620
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111995,
+            111830,
+            65316
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 0
+      }
+    },
+    {
+      "label": "weak-79044641276783",
+      "source": {
+        "row": 42033214,
+        "stock": 5,
+        "charge": -3,
+        "offset": "1547092261"
+      },
+      "peer": {
+        "row": 42033216,
+        "stock": 0,
+        "charge": 0,
+        "offset": "1547092263"
+      },
+      "birthPeer": {
+        "row": 42033222,
+        "stock": 4,
+        "charge": 0,
+        "offset": "1547092269"
+      },
+      "gate": {
+        "slot": 1,
+        "other": 0,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": -3,
+      "fieldAfterSwapThirds": 3,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            112050,
+            112028,
+            65505
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0.308658283817,
+          "exchangedArrival": 0.961939766256,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            40584,
+            126094,
+            65858
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65463,
+            65254
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0.308658283817,
+          "exchangedArrival": 0.038060233744,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            40584,
+            4975,
+            65308
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.146446609407,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            112074,
+            19381,
+            65477
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19233,
+            111839,
+            65667
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19196,
+            111801,
+            65221
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65619,
+            131072,
+            65775
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111822,
+            112005,
+            65399
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 0
+      }
+    },
+    {
+      "label": "rim-lower",
+      "source": {
+        "row": 40,
+        "stock": 5,
+        "charge": -3,
+        "offset": "1359216680"
+      },
+      "peer": {
+        "row": 228,
+        "stock": 1,
+        "charge": 1,
+        "offset": "1359216868"
+      },
+      "intactPathChargeThirds": -1,
+      "third": {
+        "row": 248,
+        "stock": 1,
+        "charge": 1,
+        "offset": "1359216888"
+      },
+      "gate": {
+        "slot": 0,
+        "other": 2,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": -4,
+      "fieldAfterSwapThirds": 4,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 1,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            131072,
+            65602,
+            65341
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65693,
+            131072,
+            65471
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65615,
+            65322
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 0,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65573,
+            0,
+            65689
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 1,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            131072,
+            65355,
+            65695
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65458,
+            65588
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19085,
+            112011,
+            65521
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65450,
+            131072,
+            65491
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111751,
+            111711,
+            65464
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 1
+      }
+    },
+    {
+      "label": "rim-upper",
+      "source": {
+        "row": 52,
+        "stock": 4,
+        "charge": 0,
+        "offset": "1359216692"
+      },
+      "peer": {
+        "row": 20,
+        "stock": 1,
+        "charge": 1,
+        "offset": "1359216660"
+      },
+      "intactPathChargeThirds": 2,
+      "third": {
+        "row": 200,
+        "stock": 1,
+        "charge": 1,
+        "offset": "1359216840"
+      },
+      "gate": {
+        "slot": 2,
+        "other": 0,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": -1,
+      "fieldAfterSwapThirds": 1,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19356,
+            111897,
+            65143
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0.038060233744,
+          "exchangedArrival": 0.691341716183,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            5008,
+            90443,
+            65568
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65460,
+            65375
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0.038060233744,
+          "exchangedArrival": 0.308658283817,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            4960,
+            40417,
+            65844
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.146446609407,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19122,
+            19233,
+            65531
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65430,
+            65375
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19160,
+            111869,
+            65411
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65542,
+            131072,
+            65561
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            112074,
+            111927,
+            65427
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 1
+      }
+    },
+    {
+      "label": "rim-exit",
+      "source": {
+        "row": 248,
+        "stock": 1,
+        "charge": 1,
+        "offset": "1359216888"
+      },
+      "peer": {
+        "row": 251,
+        "stock": 4,
+        "charge": 0,
+        "offset": "1359216891"
+      },
+      "component": 79044077650042,
+      "gate": {
+        "slot": 1,
+        "other": 2,
+        "flux": 0,
+        "guard": 0
+      },
+      "transferThirds": 1,
+      "fieldAfterSwapThirds": -1,
+      "reads": {
+        "electric-2": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.146446609407,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19106,
+            19273,
+            65489
+          ]
+        },
+        "electric-1": {
+          "oddEnergy": 0.038060233744,
+          "exchangedArrival": 0.308658283817,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            4949,
+            40736,
+            65622
+          ]
+        },
+        "electric0": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65497,
+            65734
+          ]
+        },
+        "electric1": {
+          "oddEnergy": 0.038060233744,
+          "exchangedArrival": 0.691341716183,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            4882,
+            90505,
+            65603
+          ]
+        },
+        "electric2": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            18929,
+            111883,
+            65651
+          ]
+        },
+        "loadGradient": {
+          "oddEnergy": 0,
+          "exchangedArrival": 0.5,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            0,
+            65479,
+            66011
+          ]
+        },
+        "word1": {
+          "oddEnergy": 0.146446609407,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            19330,
+            112021,
+            65420
+          ]
+        },
+        "word2": {
+          "oddEnergy": 0.5,
+          "exchangedArrival": 1,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            65457,
+            131072,
+            65373
+          ]
+        },
+        "word3": {
+          "oddEnergy": 0.853553390593,
+          "exchangedArrival": 0.853553390593,
+          "ordinaryArrival": 0.5,
+          "counts": [
+            111940,
+            111816,
+            65542
+          ]
+        }
+      },
+      "conservedTotalsOnComparedLink": {
+        "weak": 1,
+        "colour": 1
+      }
+    }
+  ]
+}
