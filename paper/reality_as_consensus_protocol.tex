@@ -98,8 +98,10 @@ strict write, and shared ballots order competing services~\cite{rslaw}. Each obs
 journal: version \(r\) appends every reading an enrolled neighbour held at
 version \(r-1\) and the observer lacked, with origin, value, supplier and
 supplier version, and the journal seals at the first comparison that adds
-nothing. A separate cell clock reads the relative phase of two spatial modes
-of the cell. The state of that
+nothing. One committed record of an observer is one tick of its clock, one
+Planck time, and one face step runs per journal round; a second, material
+clock reads the relative phase of two spatial modes of the cell.
+The state of that
 simulation is no spacetime, and its carrier is hardware of the computation.
 A test of the model compares distributions of admissible observer records
 with what observers in our world record. Observers who inhabit the
@@ -138,7 +140,12 @@ gives each observer one complete public history, suppliers and versions
 included, and one sealed batch of material repairs gives the same receipts
 in every admissible order. The agreed records are orthogonal labels with
 complete outcome sets, so Theorem~\ref{thm:crdt} gives them Born weights,
-L\"uders conditioning and certain rereads. A strict write or a booked reading
+L\"uders conditioning and certain rereads. On a declared reader apparatus
+the strict births of the complete spheres obey Born probabilities and the
+L\"uders update exactly for every density matrix: a fresh birth reads
+\(1/2,1/2\) on its link and \(1,0\) on its phase, three reads leave
+\(\mathrm{diag}(3/4,1/4)\), \(k\) phase gates give
+\((1+\cos(k\pi/4))/2\), and every named control fails~\cite{ldcspheres}. A strict write or a booked reading
 is a complete operation on declared registers, so by
 Proposition~\ref{prop:bipartite-marginal-invariance} it leaves the record law
 of every observer on other registers unchanged. The port generators and the
@@ -737,7 +744,8 @@ spends attempts on empty polls reaches the sealed tuple under the weak
 fairness of Corollary~\ref{cor:adaptive-canonical-public-endpoint}. A
 distributed implementation keeps the conclusion when version checks and the
 one-time seal survive retries. Journal versions count enrolled gateway
-distance; elapsed time comes from the cell clock.
+distance, and each committed record is one tick of its observer's clock, one
+Planck time; the cell clock is a second, material clock.
 
 The distance identity, that version \(r\) holds exactly the origins within
 \(r\) enrolled gateways and that an origin first arrives at the version equal
@@ -3215,11 +3223,22 @@ stored, and the description with three directions of space is their
 holographic reading. The two rulers that observers compile from the agreed
 order, first receipts and chains of reads, miss a flat chart by \(2.5\) to
 \(5.4\) percent on the registered spheres of levels 6 to 8, read chains fit
-a flat chart to \(0.10\) to \(0.21\) percent when every gateway is enrolled, and an
-observer holds its own row of two ranges to each station and no
-bearing~\cite{rslaw}. The remaining link is the experiment that times one
-identified signal on calibrated clocks of the same observers and reads their
-ranges and bearings in three directions of space~\cite{ophEinstein}.
+a flat chart to \(0.10\) to \(0.21\) percent when every gateway is enrolled, and
+these two rulers give an observer its own row of two ranges to each station
+and no bearing~\cite{rslaw}. Light timed on the observers' record ticks gives
+each observer ranges and bearings: on level 4 held-out ranges miss by
+\(1.41\%\) on regular and \(7.91\%\) on registered screens and bearings by
+\(2.77^\circ\) and \(10.27^\circ\). Counting by light gives
+\(KR^2=1.012\pm0.053\) for the curvature \(K\) of a sphere of light radius
+\(R\), and triangles of light with sides of one radian place the curvature at
+the twelve five-fold corners, about \(60^\circ\) each, with a mean excess of
+\(29.9^\circ\pm4.0^\circ\) against the \(28.40^\circ\) of
+\(\mathrm{Area}/R^2\)~\cite{ldcspheres}. Light and the agreed records fill
+two directions of space. Under the horizon reading the third direction of the
+static patch is the size of an observer's cap, and the remaining link is the
+experiment that decides it: a signal timed between two cap observers of
+different shares against \(cT=2R\,\mathrm{artanh}(r/R)\), with \(r\) the
+static radius in a horizon of radius \(R\)~\cite{ophEinstein}.
 
 \paragraph{Character-block coexistence of regional algebras.}
 For every \(n\ge 2\) the full matrix algebra \(M_n(\mathbb C)\) admits no unital complex-algebra homomorphism into the scalars: the matrix
@@ -3265,14 +3284,15 @@ hypothesis~\cite{ophmodel}: each port generator \(H_p=P_p-Q_p\), a
 difference of rank-one projectors on the three-level and two-level parts of
 the five-level code, and the cell clock, two spatial modes with gap
 \((5-\sqrt5)/2\) in native reciprocal-time units, are fixed by their flows
-up to an energy offset, and the flow parameter is no observer's clock.
-Observers read the cell clock from detector clicks, and its hand counts
-booked exposure. On the versioned material archive of the law, which
+up to an energy offset, and the flow parameter is no observer's clock: an
+observer's clock is its count of committed records, one Planck time each.
+Observers read the cell clock, a second, material clock, from detector
+clicks, and its hand counts booked exposure. On the versioned material archive of the law, which
 carries no electric seams, the fitted frequencies on the complete level-10
 sphere contain \((5-\sqrt5)/2=1.381966\), and the rate calibrated there
 predicts all 32 held-out clock counts of the radius-3,000 core of the
 level-202 slice without refitting; the law fixes no duration per journal
-version~\cite{ophObservers}.
+version, and the construction declares it~\cite{ophObservers}.
 
 \input{tex_fragments/QFT_STRUCTURAL_INHERITANCE_STATUS.tex}
 \input{tex_fragments/SOURCE_RESTRICTION_NATURALITY.tex}
@@ -4740,6 +4760,12 @@ Pragma Research,
 \emph{The reciprocal seam law: specification, runs and receipts},
 2026.\\
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
+
+\bibitem{ldcspheres}
+Pragma Research (2026). \emph{Large Defect Collider}: instruments for the complete spheres of
+levels 1, 3 and 4 of the reciprocal seam law (bay census, sphere field, sphere light, sphere vacuum and
+pair field), archive release \nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113}.
+\url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}
 
 \bibitem{ophsynthesis}
 B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, B.~Cassie, P.~Nguyen, J.~Kim, D.~Matscheko, D.~A.~Friedman, J.~Hill, W.~T.~Glynn, M.~A.~Visser, K.~A.~Anirudha, and B.~de La Fourni\`ere,

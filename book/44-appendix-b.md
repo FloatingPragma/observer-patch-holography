@@ -34,7 +34,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Chirality.** Handedness. A pattern with a heading and a spin either turns the way a right-handed screw advances or turns the other way; a mirror swaps the two cases, and the world treats them differently.
 
-**Clock hand.** The clock each simulated cell carries: two of its modes turning against each other, read by counting arrivals at one port. The cell's shape fixes the rate at \((5-\sqrt5)/2\) radians per unit of exposure, and a calibration taken on one simulated sphere predicts the clicks on another.
+**Clock hand.** The second clock each simulated cell carries, beside the record tick: two of its modes turning against each other, read by counting arrivals at one port. The cell's shape fixes the rate at \((5-\sqrt5)/2\) radians per unit of exposure, and a calibration taken on one simulated sphere predicts the clicks on another.
 
 **Collar.** The thin band of patches wrapped around a region's edge, with the region inside it and everything else beyond. When a collar screens, the inside can be rebuilt from the collar alone, and whatever the outside learns about the inside crosses that band.
 
@@ -132,7 +132,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Journal.** What a simulated observer keeps of the readings that reach it. Version 0 holds its own reading, and each later version copies every reading its neighbors' previous versions held and it lacked, with the supplier noted. At version r it holds the readings of exactly the cells within r gateways, and the first comparison that adds nothing seals it.
 
-**Lag record.** A comparison of a field with itself some number of repairs later. Lag records give space its third direction: weighting the longer lags more heavily carries the screen's field inward, the deeper the coordinate the longer the lags, as the exponential of minus the depth times the square root of the screen operator.
+**Lag record.** A comparison of a field with itself some number of repairs later. Lag records give space its third direction: weighting the longer lags more heavily carries the screen's field inward, the deeper the coordinate the longer the lags, as the exponential of minus the depth times the square root of the screen operator. On the complete small spheres the third direction is read as the size of an observer's cap.
 
 **Lagrangian.** A function of configurations and their rates, or a field density, whose action gives equations of motion. It compresses dynamics, and it comes last: every symbol on the Standard Model's line has an account in the structure before the line is written. Different lines can compress the same histories, so the line is a summary and the histories are the evidence.
 
@@ -148,7 +148,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Momentum.** What a pattern carries as it drifts across the seam network, conserved because the laws do not care where you are. Newton listed it second among his definitions and called it the quantity of motion.
 
-**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighboring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed. The observer's clock is a separate instrument: the turning phase of two of its cell's own modes, read from arrivals at one port.
+**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighboring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed, and each committed record is one tick of the observer's clock. Its second clock is a separate instrument: the turning phase of two of its cell's own modes, read from arrivals at one port.
 
 **Natural selection.** Variation, heredity and differential persistence running together. The list closes at three, and nothing on it decides anything. At the bottom it runs on patterns under one static rule: what persists under repair is physics, from conserved totals to stable defects. Self-repairing patterns built from those persist and copy, and the same arithmetic runs on them.
 
@@ -225,6 +225,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 **Symmetry.** A change of description that leaves a named invariant where it was. Finding one deletes a part of your description as unphysical, so it subtracts from the world rather than adding to it.
 
 **Temperature.** The exchange rate between energy and questions, in joules per bit. Three hundred kelvin sets that rate at 2.87 joules divided by ten to the twenty-first, for each yes-or-no question a record settles.
+
+**Tick.** One committed record of an observer, one Planck time. No record fixes that length; the construction declares it.
 
 **Tsirelson ceiling.** The quantum ceiling on the four-question score, 2 times the square root of 2, a winning fraction of about 85.36 percent. Answer sheets, and every written record with its answers fixed on each side, top out at 2, or 75 percent. A world that only forbade signalling would allow scores above the ceiling; non-commuting questions and a state put it at 2√2 exactly.
 

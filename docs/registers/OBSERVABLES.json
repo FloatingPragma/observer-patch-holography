@@ -33,7 +33,8 @@
     "Lean/EventAlgebra/InterlockingContexts.lean",
     "Lean/EventAlgebra/FiniteWebBornNoGo.lean",
     "Lean/QFT/SourceContextTomographyNoGo.lean",
-    "Lean/EventAlgebra/NativePublicEventGrammar.lean"
+    "Lean/EventAlgebra/NativePublicEventGrammar.lean",
+    "Lean/EventAlgebra/StrictBirthReaders.lean"
    ],
    "model": [
     "model/experiments/interval_echo_consensus/COMPLEX_EFFECTS.md",
@@ -48,7 +49,8 @@
     "model/experiments/interval_echo_consensus/public_event_grammar/grammar.py",
     "model/experiments/interval_echo_consensus/public_event_grammar/results.json",
     "model/experiments/interval_echo_consensus/routed_counts/phase_choice/README.md",
-    "model/experiments/interval_echo_consensus/routed_counts/phase_choice/results.json"
+    "model/experiments/interval_echo_consensus/routed_counts/phase_choice/results.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census"
    ],
    "papers": [
     "extra/machine_checked_finite_event_algebras.pdf",
@@ -78,7 +80,8 @@
     "Lean/EventAlgebra/LuedersPhaseInstrument.lean",
     "Lean/EventAlgebra/FiniteProbeInstrumentSelection.lean",
     "Lean/Dynamics/ChoiCPTP.lean",
-    "Lean/EventAlgebra/ComplementaryReturnBound.lean"
+    "Lean/EventAlgebra/ComplementaryReturnBound.lean",
+    "Lean/EventAlgebra/StrictBirthReaders.lean"
    ],
    "model": [
     "code/finite_instrument_calibration/PROOF.md",
@@ -95,7 +98,8 @@
     "model/experiments/interval_echo_consensus/signed_effects/pair_return/OBSERVER_BOUND.md",
     "model/experiments/interval_echo_consensus/signed_effects/pair_return/observer_bound.py",
     "model/experiments/interval_echo_consensus/signed_effects/pair_return/observer_bound.json",
-    "model/experiments/interval_echo_consensus/signed_effects/pair_return/test_observer_bound.py"
+    "model/experiments/interval_echo_consensus/signed_effects/pair_return/test_observer_bound.py",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census"
    ],
    "papers": [
     "extra/machine_checked_finite_event_algebras.pdf",
@@ -312,7 +316,9 @@
     "PR-64",
     "PR-65"
    ],
-   "lean": [],
+   "lean": [
+    "Lean/EventAlgebra/StrictBirthReaders.lean"
+   ],
    "model": [
     "model/experiments/interval_echo_consensus/signed_effects/README.md",
     "model/experiments/interval_echo_consensus/signed_effects/RECORD_TRANSFER.md",
@@ -331,7 +337,8 @@
     "model/experiments/interval_echo_consensus/empty_full/results.json",
     "model/experiments/interval_echo_consensus/empty_single/measure.py",
     "model/experiments/interval_echo_consensus/empty_single/results.json",
-    "model/experiments/interval_echo_consensus/empty_single/README.md"
+    "model/experiments/interval_echo_consensus/empty_single/README.md",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census"
    ],
    "papers": [
     "paper/observers_are_all_you_need.pdf",
@@ -533,7 +540,8 @@
     "model/candidate_laws/interval_echo/SPEC.md",
     "model/experiments/interval_echo_space/result.json",
     "model/experiments/interval_echo_space/forecast.json",
-    "model/experiments/interval_echo_space/station_chart.json"
+    "model/experiments/interval_echo_space/station_chart.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -635,14 +643,17 @@
     "Lean/Geometry/SeamStepSpeedLimit.lean",
     "Lean/Screen/ScaledMaxwellStability.lean",
     "Lean/Geometry/WorldlineHopTransport.lean",
-    "Lean/ObserverPatchHolography/Locality/DependencyCone.lean"
+    "Lean/ObserverPatchHolography/Locality/DependencyCone.lean",
+    "Lean/Screen/FaceStepCone.lean"
    ],
    "model": [
     "model/evaluation/EVIDENCE.md",
     "model/experiments/interval_echo_message/passive_echo/README.md",
     "model/experiments/interval_echo_message/passive_echo/records.json",
     "model/evaluation/observer_criteria.json",
-    "code/cosmology/screen_coherence/observer_zero_information.json"
+    "code/cosmology/screen_coherence/observer_zero_information.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -787,7 +798,8 @@
     "model/candidate_laws/interval_echo/observations.json",
     "model/candidate_laws/interval_echo/patch_records.npz",
     "code/cosmology/release_horizon/background_clock/README.md",
-    "code/cosmology/release_horizon/background_clock/records.json"
+    "code/cosmology/release_horizon/background_clock/records.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
    ],
    "papers": [
     "flagship/from_observer_consensus_to_standard_physics.pdf",
@@ -1267,7 +1279,8 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/ClockPairRecords.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/ReceiverGravity.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/ContactCensus.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceArrival.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceArrival.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/CommonReadingResidual.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -1434,7 +1447,8 @@
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/dust_source_read.json",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/reference_arrival.json",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/reference_bus.json",
-    "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/modular_arrival_flight.json"
+    "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/modular_arrival_flight.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
@@ -2017,7 +2031,9 @@
     "Lean/Screen/TemporalMaxwellEvolution.lean",
     "Lean/Screen/WhitneyMaxwellDynamics.lean",
     "Lean/Screen/SeamMaxwellContinuum.lean",
-    "model/experiments/interval_echo_gauge/temporal_action/ActionBridge.lean"
+    "model/experiments/interval_echo_gauge/temporal_action/ActionBridge.lean",
+    "Lean/Screen/AreaWeightedFaceStep.lean",
+    "Lean/Screen/FaceStepCone.lean"
    ],
    "model": [
     "code/electromagnetism/local_face_maxwell_action.py",
@@ -2027,7 +2043,8 @@
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/README.md",
     "model/experiments/interval_echo_gauge/temporal_action/README.md",
     "model/experiments/interval_echo_gauge/temporal_action/action.py",
-    "model/experiments/interval_echo_gauge/temporal_action/records.json.gz"
+    "model/experiments/interval_echo_gauge/temporal_action/records.json.gz",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field"
    ],
    "papers": [
     "paper/screen_microphysics_and_observer_synchronization.pdf",
@@ -2067,7 +2084,8 @@
     "model/candidate_laws/interval_echo/openwave/row_20_electric/README.md",
     "model/candidate_laws/interval_echo/openwave/row_20_electric/records.json",
     "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/radial_probe/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/field_charge_records/electric_collar/cycle_flux/results.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field"
    ],
    "papers": [
     "paper/screen_microphysics_and_observer_synchronization.pdf"
@@ -2126,12 +2144,15 @@
     "Lean/Screen/WhitneyConeMass.lean",
     "Lean/Screen/WhitneyFrameNaturality.lean",
     "Lean/Screen/WhitneyMassPremiseInstance.lean",
-    "Lean/Screen/CarrierModeOscillators.lean"
+    "Lean/Screen/CarrierModeOscillators.lean",
+    "Lean/Screen/AreaWeightedFaceStep.lean",
+    "Lean/Screen/FaceStepCone.lean"
    ],
    "model": [
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/README.md",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/polarization_channel/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_29_maxwell/results.json"
+    "model/candidate_laws/interval_echo/openwave/row_29_maxwell/results.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field"
    ],
    "papers": [
     "paper/observers_are_all_you_need.pdf",
@@ -3451,7 +3472,9 @@
     "Lean/Screen/SeamMaxwellContinuum.lean",
     "Lean/Screen/Z6Descent.lean",
     "Lean/Screen/ExteriorSelection.lean",
-    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/LiveAperture.lean"
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/LiveAperture.lean",
+    "Lean/Screen/AreaWeightedFaceStep.lean",
+    "Lean/Screen/FaceStepCone.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -3470,7 +3493,8 @@
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/mass/README.md",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/weak/README.md",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/field/live_results.json",
-    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md"
+    "model/candidate_laws/mamenas_visser/openwave/observer_metrology/conserved_charge/README.md",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field"
    ],
    "papers": [
     "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf",
@@ -4676,7 +4700,9 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/README.md",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/sky.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/quiet-gates.json",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/results.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
    ],
    "papers": [
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
@@ -7500,7 +7526,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_20/live_comparison_specimen/records.json",
     "model/candidate_laws/mamenas_visser/openwave/row_20/live_comparison_specimen/__main__.py",
     "model/candidate_laws/mamenas_visser/openwave/row_20/shared_current_pointer/records.json",
-    "model/candidate_laws/mamenas_visser/openwave/row_20/shared_current_pointer/__main__.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_20/shared_current_pointer/__main__.py",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -7554,7 +7581,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/birth-signal.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/journal.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/clock-signal.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/signal-cone.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_21/signal_order/signal-cone.json",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -8284,7 +8312,8 @@
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/measure.py",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/parked.py",
     "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/results.json",
-    "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/test_response.py"
+    "model/candidate_laws/interval_echo/openwave/row_29_maxwell/linear_response/test_response.py",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf",
@@ -8697,7 +8726,9 @@
    ],
    "model": [
     "model/cosmology.py",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
    ],
    "papers": [
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
@@ -8724,7 +8755,9 @@
    ],
    "model": [
     "model/cosmology.py",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum",
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
    ],
    "papers": [
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
@@ -9173,7 +9206,7 @@
     "claims/assumption_dictionary.md",
     "claims/axiom_registry.yaml"
    ],
-   "statement": "Internal modular charge, energy gaps and repair-step counts carry no laboratory units. The attachment to measured clock and energy standards, including conversion to SI units, is an empirical calibration input.",
+   "statement": "The construction declares one committed record of an observer to be one Planck time of its clock. Internal modular charge, energy gaps and repair-step counts carry no laboratory units. The attachment to measured clock and energy standards, including conversion to SI units, is an empirical calibration input.",
    "premise_kind": "calibration"
   },
   {
@@ -13179,7 +13212,7 @@
     "model/experiments/interval_echo_clock/README.md"
    ],
    "papers": [],
-   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two.",
+   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two. One face step runs per journal round, so the step index of a resting observer is its record tick.",
    "premise_kind": "derivable"
   },
   {

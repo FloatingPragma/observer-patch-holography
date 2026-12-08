@@ -122,7 +122,7 @@ lean_lib «OPHScreen» where
     `LightSignalMaxwellComposition, `SeamU1HolonomyClassification,
     `LayeredDiscreteGauss, `DiscreteCoulombGreen, `PositionSpaceMaxwellAction,
     `LocalFaceMaxwellAction, `TemporalMaxwellEvolution,
-    `ScaledMaxwellStability, `CertifiedScaledStepInstrument,
+    `ScaledMaxwellStability, `AreaWeightedFaceStep, `FaceStepCone, `CertifiedScaledStepInstrument,
     `DispersionArmingInterface, `KogutSusskindFiberRateComparison,
     `GaugeOrbitQuotientGap, `LocalEnergyBalance, `CarrierModeOscillators, `CarrierModeEquivariance, `GoldenSectorCharacters, `GoldenSectorIrreducibility, `CarrierEvolutionFlow, `SeamChargeContinuity, `NeutralPairCoupledAction, `NeutralPairJointStationaryWitness, `GoldenSectorComplexIrreducibility, `FieldSectorEnergyInnerProduct, `CurlSectorEigenbasis, `CurlStoneClockBridge, `ActionTimeGram, `SourceActionTime,
     `SMStructureAdequacySurface, `SMStructureComposition,

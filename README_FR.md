@@ -76,7 +76,8 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
   public. C’est un théorème, et huit ordres différents sur 320 observateurs
   donnent des journaux identiques à l’octet près. Les registres complétés
   obéissent aussi aux règles de la mesure quantique : la règle de Born et la
-  borne de Tsirelson sur les corrélations de Bell.
+  borne de Tsirelson sur les corrélations de Bell. Un lecteur déclaré d’une
+  paire qui vient de se former suit exactement les règles de Born et de Lüders.
   [Article sur le consensus](paper/reality_as_consensus_protocol.pdf)
 - **L’espace et le temps sortent des registres.** L’ordre dans lequel les
   nouvelles atteignent l’observateur central de la région de niveau 202 se
@@ -84,7 +85,10 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
   temps, et une seule dimension d’espace est exclue. Chaque cellule a une
   horloge : une horloge calibrée sur une sphère de 21 millions d’observateurs
   prédit les 32 comptes d’horloge réservés de la région de niveau 202, et un
-  rythme décalé de 0,1 % échoue.
+  rythme décalé de 0,1 % échoue. Sur des sphères complètes de 5 120 à
+  327 680 observateurs, la lumière du champ garde une seule vitesse dans toutes
+  les directions, et l’horloge de l’observateur 0 trouve à la sphère de
+  5 120 observateurs un rayon de 25,9 tops.
   [Espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **Le Modèle standard vit dans chaque cellule.** Les douze ports de chaque
   cellule portent douze courants qui se referment exactement sur
@@ -122,8 +126,10 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
 La loi réussit exactement ses tests d’accord et de jauge. Les mesures ouvertes
 sont celles qui refermeraient la boucle vers notre monde : le spin, la
 propagation libre et la pesée sur les mêmes candidats particules, un signal
-lumineux chronométré à deux distances, et un relevé d’aires et de volumes autour
-d’une source fait par les observateurs eux-mêmes. Chaque exécution est publique,
+chronométré entre deux observateurs dont les calottes couvrent des parts
+différentes de la sphère, qui tranche la troisième direction de l’espace, et une
+source dont les longueurs mesurées par la lumière répondent à sa présence.
+Chaque exécution est publique,
 avec ses sommes de contrôle, dans l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
 le [Large Defect Collider](https://ldc.floatingpragma.ai/) est le simulateur
 principal, où la région de niveau 202 et les expériences enregistrées se rejouent,

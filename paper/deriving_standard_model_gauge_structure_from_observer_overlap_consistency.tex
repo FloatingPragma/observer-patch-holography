@@ -1079,7 +1079,8 @@ The reciprocal seam law realizes the order-six kernel on its code exactly
 (Section~\ref{sec:executable-current}), and its records carry two link quantities. The
 electric seam flux is an abelian link field with a Gauss law on the law's records
 (after Theorem~\ref{thm:charge-quantization}), and a declared face chart evolves it
-reversibly; native colour holonomy is trivial. The oriented collars give a second
+reversibly, with the corner areas of Section~\ref{sec:electric-seam-field}, stable for
+\(h<2/3\) on complete spheres; native colour holonomy is trivial. The oriented collars give a second
 candidate source of flux: orient each gateway, assign the committed signed contrast of a
 strict write as \(\pm1\) and \(0\) elsewhere, and sum around each face of the gateway
 graph. At radius 7,904, 7,339,987 of 46,843,056 closed faces carry exactly one strict collar mark and hence a nonzero signed sum. Every isolated mark is a local
@@ -1760,7 +1761,21 @@ polarizations on a supplied three-direction domain under its stated hypotheses. 
 step is declared: on a declared face chart with oriented face boundary \(C\) and step \(h\)
 the updates \(B'=B-hC^{\mathsf T}E\) and then \(E'=E+hCB'\) evolve the seam and face values
 reversibly, with \(DC=0\) preserving the Gauss law, and released pulses obey
-\(E_{n+1}-2E_n+E_{n-1}=-h^2CC^{\mathsf T}E_n\) with \(DE=0\). On a camera of the
+\(E_{n+1}-2E_n+E_{n-1}=-h^2CC^{\mathsf T}E_n\) with \(DE=0\). On a complete
+sphere the declared chart keeps the enrolled gateways of observer~0's enrolled
+component as its seams, joins the two faces of every other gateway and gives
+each face the area \(A_f\) of its corner count over six, \(1\)
+for a hexagon and \(5/6\) for a pentagon. With \(A\) the diagonal matrix of
+these areas, the step \(B'_f=B_f-(h/A_f)(C^{\mathsf T}E)_f\), then
+\(E'=E+hCB'\), is the registered step on elementary hexagons; it is
+reversible and symplectic, keeps \(DE\) and conserves
+\(Q=E^{\mathsf T}E+B^{\mathsf T}AB-h\,B^{\mathsf T}C^{\mathsf T}E\). The
+identity \(18A-2C^{\mathsf T}C=T^{\mathsf T}T\) (Lean
+\texttt{area\_weighted\_identity} in module \texttt{AreaWeightedFaceStep}),
+with \(T\) the count of each
+owner's corners on each face, gives \(C^{\mathsf T}C\le9A\), so the step is
+stable for every \(h<2/3\) on every level, enrollment and
+seed~\cite{ldcspheres}. On a camera of the
 radius-7,904 slice three fixed seams identify all 206 signed circuit launches and a parked
 control within 70 updates, the released pulse reaches 103 of 188 faces, and neutral
 two-contact records predict all 3,504 withheld magnetic readings on two camera openings. On
@@ -1769,8 +1784,9 @@ face mode (\texttt{every\_transverse\_reading\_is\_one\_face\_mode} in \texttt{T
 \cite{rslaw}): the elementary screen carries one transverse channel per momentum, as
 electrodynamics with two space directions does, and on the calendar of one exchange per
 field step directed neutral tags reach squared speeds \(3/4\) and \(9/16\) against the
-wave's \(1/2\). The law's records carry no second transverse reading at one momentum and no
-common limiting speed.
+wave's \(1/2\). The screen carries no second transverse reading at one momentum; on
+complete spheres light keeps one speed on the observers' record ticks, one committed record
+per Planck time~\cite{ldcspheres}.
 
 Closed cuts read the enclosed charge exactly (Section~\ref{sec:matter}). On six
 catalogue-selected level-202 preparations the two-terminal voltage predicted from the charge
@@ -1786,11 +1802,20 @@ while a planted layered graph with exact \(A+B/r\) passes. The field acts locall
 archived runs on levels 1 to 4 no booked pulse changes a material record two or more
 gateways away in 506,475,778 comparisons. Under the registered material
 operations matter records are identical for every sharp incident field word, and the
-coherent face-step phase that would couple the field to matter amplitudes is a declaration
-outside the law's specification \cite{rslaw}. The remaining link is the experiment that
-reads, with that phase declared, the potential acting on a second charge, a second
-transverse response at one momentum, one limiting speed on an observer's clock and ruler,
-and shells whose area grows as the square of an independently calibrated range.
+coherent face-step phase that would couple the field to matter amplitudes rests on a
+declaration outside the law's specification \cite{rslaw}, the action unit \(\kappa\).
+Locality fixes the seam factor of the field on a pair,
+\(\exp(-i(h/\kappa)(E_s^2/2+a_sE_s))\) with \(C^{\mathsf T}a=0\), once \(\kappa\) is
+declared; at \(\kappa=18\) each record of a pair adds the phase \((h/2\kappa)\|d\|^2\),
+with \(d\) the seam field that the pair writes, \(0.0631449\) on level 4. Two pairs \(r\)
+rings apart keep an exactly zero conditional phase before step \(r+2\), for all 1,596 and
+21,945 connected pairs of pairs on levels 3 and 4; the first change arrives at that step
+for 95.93\% and 94.88\% of them, and the coupling falls with chord exponent
+\(-1.946\pm0.014\). The sources are static two-state pairs: the field carries a retarded
+conditional phase between them and nothing scatters~\cite{ldcspheres}. The remaining link
+is the experiment that reads, with that phase fixed, the potential acting on a second
+charge, a second transverse response at one momentum, and shells whose area grows as the
+square of an independently calibrated range.
 
 \input{tex_fragments/STANDARD_MODEL_DERIVATION_SCOPE.tex}
 
@@ -2085,6 +2110,12 @@ data receipts of the reciprocal seam law from law source
 \nolinkurl{161baf823dbdb809627b254cf5c2020964460dc2} on archive release
 \nolinkurl{20261203-electric-seams-v1}. \url{https://ldc.floatingpragma.ai/}; source:
 \url{https://github.com/muellerberndt/large-defect-collider/tree/d3c137f3f228fc22c6beb7ac07f1002f9aed8dab}.
+
+\bibitem{ldcspheres}
+Pragma Research (2026). \emph{Large Defect Collider}: instruments for the complete spheres of
+levels 1, 3 and 4 of the reciprocal seam law (bay census, sphere field, sphere light, sphere vacuum and
+pair field), archive release \nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113}.
+\url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}
 
 \bibitem{wilson1974confinement}
 K.~G.~Wilson,

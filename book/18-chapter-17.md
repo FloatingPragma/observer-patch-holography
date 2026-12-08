@@ -62,7 +62,7 @@ When the interval is positive, the events are separated by more time than distan
 
 Draw the zero case at a single event and it is a cone opening into the future and another into the past. That cone is the **light cone**. Every pair of events in the universe sits inside one, on one, or outside.
 
-All of which runs on a single input, that light comes out at one speed for everybody. Einstein put that in by hand in 1905 and said he was putting it in by hand. A null result in a Cleveland basement eighteen years earlier had said the same thing, and promoting a null result to a law is a way of writing physics down. It is not a way of explaining it.
+All of which runs on a single input, that light comes out at one speed for everybody. Einstein put that in by hand in 1905 and said he was putting it in by hand. A null result in a Cleveland basement eighteen years earlier had said the same thing, and promoting a null result to a law is a way of writing physics down. It is not a way of explaining it. On the simulated spheres the observers measure that one speed.
 
 ## The sky is the data
 

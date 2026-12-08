@@ -73,7 +73,9 @@ law on complete spheres of up to 1.3 billion observers and on regions of
 up to 93.7 million observers on the sphere of $20\cdot4^{202}$ cells
 proposed for our Universe. Four simulated observers can describe their
 shared history and calibrated clocks in one smooth, curved vacuum
-spacetime with three spatial dimensions. Closed boundaries read the charge inside
+spacetime with three spatial dimensions. On complete spheres, light timed on
+the observers' record clocks has one speed in every direction and gives the
+level-4 sphere the radius $R/c=25.91$ ticks. Closed boundaries read the charge inside
 and follow it when it leaves, formed pairs keep their opposite weak
 readings, and a clock calibrated on a small sphere predicts every clock
 count in a region of 13.5 million observers. The cell currents have the
@@ -207,16 +209,24 @@ level-13 sphere seals its journal at the version registered before the run.
 Raising one load by a unit changes exactly one settled load
 (Theorem~\ref{thm:unit}). A clock calibrated on the level-10 sphere predicts
 all $32$ clock counts of the radius-$3{,}000$ cut, and a $0.1\%$ rate shift
-in either direction fails. On level 202 one smooth curved $3+1$ vacuum
+in either direction fails. One committed record is one tick of its
+observer's clock, and on complete spheres light timed on these ticks has one
+speed in every direction and gives the level-4 sphere the radius
+$R/c=25.91$ ticks. On level 202 one smooth curved $3+1$ vacuum
 domain reproduces the joined histories and calibrated clocks of observer
 0 and three neighbours.
 Completed repairs move
 charge only in whole units, while the five-level code carries thirds. Every
 repair keeps Gauss's law on the seams, and closed cuts in the level-202 region
-read the enclosed unit and follow it out. Ordinary quiet contacts preserve a
+read the enclosed unit and follow it out. On complete spheres the
+area-weighted face step keeps Gauss's law, conserves a quadratic form and is
+stable for every step $h<2/3$; locality fixes the phase that the field gives a
+pair once the action unit is declared, and the conditional phase of two pairs
+$r$ rings apart is exactly zero before step $r+2$. Ordinary quiet contacts preserve a
 formed pair and its seam: the birth receipt identifies the partners, their
 material $Z$ readings stay opposite, and a joint reading with the seam flux
-gives the three singlet signs. A source switch changes material transfers
+gives the three singlet signs. On a declared reader apparatus every strict
+birth obeys the Born rule and the L\"uders update exactly. A source switch changes material transfers
 only within two hops, and a boundary theorem bounds what any exterior panel
 of material records can
 learn of it. Every native write conserves total load, so native records
@@ -329,6 +339,16 @@ one de Sitter horizon gives the radius $R=\sqrt{A/(4\pi)}$, the cosmological
 constant $\Lambda=12\pi/A$ and the vacuum rate $H_\Lambda=c/R$. No other
 capacity enters. Section~\ref{sec:cosmology} lists the values and the records
 by which observers on the screen test them.
+
+On the complete spheres light measures the area directly. Timed on the
+observers' record ticks (Section~\ref{sec:signals}), it gives a sphere of $N$
+observers the radius $R$ and the area per observer $a_N=4\pi R^{2}/N$, which
+reads $1.88642$, $1.58392$ and $1.64749$ on levels 1, 3 and 4 and tends to
+$1.633991$ on refinement \cite{ldcspheres}. With one tick one Planck time its
+unit is the Planck area. It lies $0.185\%$ above the calibrated cell area
+$P_\star$ of the level-202 screen, and since $a_N$ scales as $1/h^{2}$ in the
+face step $h=1/3$ (Section~\ref{sec:electric}) the two agree at
+$h=0.333642$. The level-202 values use $P_\star$.
 
 
 \section{The reciprocal seam law}
@@ -469,13 +489,27 @@ preparation \cite{rsmodel}.
 A declared face chart with oriented face boundary $C$ and step $h$ supports
 free evolution of the flux, $B'=B-hC^{\mathsf T}E$ followed by
 $E'=E+hCB'$. Since $DC=0$ for the outward divergence $D$, the step leaves
-$DE$ unchanged, and it runs backwards with $-h$ in reverse order. The chart
-and the step belong to the declared preparation, and a step counts no proper
-time. The charge table and the seam rule are supplied parts of the law. The
-specification fixes no phase that a coherent face step gives a superposition
-of field words; that phase would couple the field to the amplitudes of
-charged matter, it is a declaration outside the specification, and a result
-that uses it names it.
+$DE$ unchanged, and it runs backwards with $-h$ in reverse order. On a
+complete sphere the declared field chart keeps the enrolled gateways of the
+enrolled component of observer~0 as its seams, joins the two faces of every
+other gateway and gives each face the area $A_f$ of its corner count
+over six, $1$ for a hexagon and $5/6$ for a pentagon. With $A$ the diagonal
+matrix of these areas, the step $B'_f=B_f-(h/A_f)(C^{\mathsf T}E)_f$, then
+$E'=E+hCB'$, is the registered step on elementary hexagons; it is reversible
+and symplectic, keeps $DE$ and conserves
+$Q=E^{\mathsf T}E+B^{\mathsf T}AB-h\,B^{\mathsf T}C^{\mathsf T}E$. The identity
+$18A-2C^{\mathsf T}C=T^{\mathsf T}T$ (Lean \texttt{area\_weighted\_identity}
+in module \texttt{AreaWeightedFaceStep}), with $T$ the count of each owner's
+corners on each face, gives $C^{\mathsf T}C\le9A$, so the step is stable for
+every $h<2/3$ on every level, enrollment and seed. After $n$ steps no reading
+changes outside ring $n-1$ of its source (Lean module
+\texttt{FaceStepCone}), on all $154{,}917{,}868$
+owner--seam pairs of the complete spheres, and every agreed record lies inside
+this cone \cite{ldcspheres}. One committed record of an observer is one tick
+of its clock, one Planck time, and one face step runs per journal round. The
+charge table and the seam rule are supplied parts of the law. Locality fixes
+the phase of a coherent face step once the action unit $\kappa$ is declared
+(Section~\ref{sec:four-preparations}).
 
 \subsection{The booked terminal instrument}
 \label{sec:instrument}
@@ -500,8 +534,8 @@ signed port pulse, or an ordered pair of distinct positive pulses.
 \subsection{The cell clock}
 \label{sec:clock}
 
-An observer's clock is a material hand made of two spatial modes of its own
-cell. For one stock in the all-open cell let $u$ be the uniform mode and
+The cell clock is a material hand made of two spatial modes of an observer's
+own cell. For one stock in the all-open cell let $u$ be the uniform mode and
 $v=2P_3\ket{0}$ the bright slow mode at port zero, with $P_3$ the projector
 on the slow triplet. Under $L/2$ the two modes have the gap
 $\Delta=(5-\sqrt5)/2$. Matched cohorts launch $(u+v)/\sqrt2$ and
@@ -514,9 +548,11 @@ p_Y(t)=\tfrac16+\tfrac1{4\sqrt3}\sin(\Delta t)
 in the two cohorts. Booked swaps and current pulses expose the hand to the
 cell's evolution and advance it; the exposure is counted in booked pulses of
 angle $\pi/6$, and staging parks the hand. Cosine and sine come from matched populations; one
-observer's pair of binary outcomes fixes no angle. A journal version counts
-gateways crossed, and an elapsed time needs a hand reading tied to the
-observation.
+observer's pair of binary outcomes fixes no angle. A journal version is one
+committed record of its observer, and one committed record is one tick of
+that observer's clock, one Planck time. The cell clock is a second, material
+clock read beside it: its hand turns at $(5-\sqrt5)/2$ per unit of booked
+exposure and carries one unit from level 10 to level 202.
 
 \subsection{The observer journal}
 \label{sec:journal}
@@ -556,7 +592,12 @@ the material records, the enrollment and the order of services are those of
 the archive, and the added operation, its calibration and its controls are
 declared before the readings are taken. A result with an added instrument is
 a measurement of that instrument on that preparation. A native result is a
-reading of the law alone.
+reading of the law alone. For the complete spheres the construction declares
+six instruments: the reader apparatus of a strict birth (the adjoint of the
+strict write, blank and link flags, pointer copy and reset, none of which the
+released kernel runs), the face chart with its corner areas, one face step per
+journal round, the action unit $\kappa$, the vacuum of the field as the ground
+state of its conserved form, and the record tick.
 
 \subsection{Supplied parts}
 \label{sec:supplied}
@@ -571,7 +612,9 @@ branch; the five-level code with its held reference, the port generators
 \eqref{eq:generator}, the common setting and the contact angle $\pi/6$; the
 electric seam current and the declared face circulation; the booking rules, the trial menu of $157$ words, the detector table and its
 Born sampling; the clock preparations, their exposures and the parking rule;
-the slot-order rule of the journal and its expandable storage; and the seeds.
+the slot-order rule of the journal and its expandable storage; the six
+declared instruments of the complete spheres (Section~\ref{sec:instruments});
+and the seeds.
 
 
 \section{The simulations}
@@ -1096,9 +1139,12 @@ different places and on different spheres run at the same rate? In OPH time
 is no background parameter: an observer's clock is its own calibrated
 record, two clocks are compared on shared events, and any shared time is
 reconstructed from such comparisons on a stated domain \cite{ophobservers}.
-A journal orders arrivals and says nothing about durations; the cell clock
-measures them. In every reading below the hand counts booked exposure, and
-the law fixes no duration per journal version. The level-10 fits and their
+An observer's committed records order its arrivals and count the ticks of its
+clock; the cell clock is a second, material clock read beside them, and in
+every reading below its hand counts booked exposure. No record fixes the
+length of a tick by itself, since one common stretch of every tick leaves
+every record unchanged; the construction declares one committed record to be
+one Planck time of its observer's clock. The level-10 fits and their
 transfer to the radius-$3{,}000$ core use receipts of the archive release
 that precedes the electric seams \cite{rsclockunits}; the beacons are read on
 the radius-$3{,}000$ journal with an added hand instrument.
@@ -1127,9 +1173,10 @@ and phases, and a velocity is a ratio of a length to a time.
 Two clocks are compared on shared events. Two shared readings fix the
 positive affine map between two clocks and a third shared event tests it
 (\path{Lean/Time/ClockReadout.lean}, \path{Lean/Time/ClockComparison.lean}).
-Journal versions obey precedence and fail that test: the readings $(0,1,2)$
-and $(0,1,8)$ agree on two events and disagree on the third. A rate therefore
-needs the hand.
+Precedence alone fails that test: the readings $(0,1,2)$ and $(0,1,8)$ obey
+the same precedence, agree on two events and disagree on the third. Signals
+timed on the record ticks pass it: two pulses sent $k$ ticks apart reach every station
+$k$ ticks apart, exactly, on every level \cite{ldcspheres}.
 
 \paragraph{The cell clock on the complete spheres.}
 On the complete level-10 sphere every granted terminal appointment is read
@@ -1197,7 +1244,9 @@ $0.599584916$~m, to each calibrated pulse and gateway hop preserves every
 preparation, clock angle, click and version and gives a hop-per-pulse signal
 the speed $c$ in both assignments \cite{rsclockunits}. If one booked pulse
 lasts one Planck time, the hand runs at $2.1361594\times10^{42}$~Hz (99\%
-count enclosure $[2.135888,2.136442]\times10^{42}$~Hz).
+count enclosure $[2.135888,2.136442]\times10^{42}$~Hz). With one committed
+record per Planck time the hand rate becomes a measured ratio of two clocks of
+one observer.
 
 \paragraph{A second clock on the same lines.}
 In the effective description an excitation's rest phase is a global phase
@@ -1216,7 +1265,9 @@ reads the energy of the gap with no exposure booked.
 
 The chain establishes one clock unit, the booked pulse, that observers carry
 from the level-10 sphere to the level-202 region without refitting, at a
-precision that rejects a $0.1\%$ shift. The remaining link
+precision that rejects a $0.1\%$ shift. On the record ticks the complete
+level-4 sphere has the light radius $R/c=25.9084$ ticks, and observer~0's own
+seam record gives $25.908435$ (Section~\ref{sec:signals}). The remaining link
 for a rate in seconds is the experiment that records one independently
 identified physical frequency beside the hand.
 
@@ -1239,7 +1290,12 @@ observer 64, so the two catalogues grow outward from different centres. A
 shell index counts handoffs. A proper radius from a clocked light signal needs
 in addition a propagation law and a clock calibration, and at one reception
 time a past light cone can hold many emission times and ranges along one
-bearing.
+bearing. Caps of the screen carry clocks of their own: in the vacuum of the
+field, the ground state of its conserved form, an observer whose cap holds a
+share $s$ of the screen keeps a modular clock that runs at $\sqrt{1-s}$ of the
+centre's, with measured ratios to that rate of $0.987$ to $1.013$ for shares
+$0.2$ to $0.5$ on levels 3 to 5, the identity $q^{2}=1-A_s/A$ of a conformal
+vacuum on small spheres \cite{ldcspheres}.
 
 \subsection{A radial measurement with a prediction}
 
@@ -1337,7 +1393,15 @@ twice that distance from each other, and across six sets of four stations
 the $36$ two-way ranges need at least one range per set changed by $7.18\%$
 or more to fit one flat space. First returns over $1$, $2$ and $4$ gateways
 took $2$, $4$ and $8$ ticks, and the first two predict the third
-\cite{ldcsim}. Native records give no transverse ruler: among the
+\cite{ldcsim}. Light timed on the record ticks (Section~\ref{sec:signals})
+gives each observer ranges and bearings: on level 4 held-out ranges miss by
+$1.41\%$ on regular and $7.91\%$ on registered screens and bearings by
+$2.77^\circ$ and $10.27^\circ$. Counting by light gives $KR^{2}=1.012\pm0.053$
+for the curvature $K$, and triangles of light with sides of one radian place
+the curvature at the twelve five-fold corners, about $60^\circ$ each, with a
+mean excess of $29.9^\circ\pm4.0^\circ$ against the $28.40^\circ$ of
+$\mathrm{Area}/R^{2}$ \cite{ldcspheres}. The booked and journal records give
+no transverse ruler of their own: among the
 $2{,}438{,}364$ bookings of the radius-$3{,}000$ cut and $189{,}952$ of a level-13
 shard no triangle has three booked sides, a closed transverse echo returned
 after six pulses one way and eight the reverse, and in a survey of $344$
@@ -1474,12 +1538,15 @@ duration nor a dimension \cite{rsCosmology}. On the 320-observer sphere the
 $800$-event primary material orders of two controlled preparations embed
 exactly in flat $2+1$ and $3+1$ dimensions with integer coordinates, and
 first arrivals of journal entries are blind to a gap, since a mass term
-leaves the support of a wave unchanged \cite{rsmodel}. The remaining link to
-three space directions is the experiment that reads three calibrated
-bearings in the 19-event interval: the nonplanar placement lifts one source
-by $28.07^\circ$ and predicts the angles $116.44^\circ$, $116.44^\circ$ and
-$119.38^\circ$, and bearings within $2^\circ$ of these exclude every planar
-arrangement.
+leaves the support of a wave unchanged \cite{rsmodel}. Light and the agreed
+records fill two directions of space. Under the horizon reading the third
+direction of the static patch is the size of an observer's cap, and the
+experiment that decides it times a signal between two cap observers of
+different shares against $cT=2R\,\mathrm{artanh}(r/R)$, with $r$ the static
+radius in a horizon of radius $R$ \cite{ldcspheres}. An added bearing reader tests the same direction in the 19-event interval: the
+nonplanar placement lifts one source by $28.07^\circ$ and predicts the angles
+$116.44^\circ$, $116.44^\circ$ and $119.38^\circ$, and bearings within
+$2^\circ$ of these exclude every planar arrangement.
 
 \paragraph{Four histories in one spacetime.}
 Observer 0 and three neighbours each supply their complete credited
@@ -1494,7 +1561,9 @@ nine marks per hand can be realized as proper times on smooth accelerated
 trajectories in the same metric. A flat metric works as well. The spatial
 domain restricts causal paths, and the phase-to-length scale is common
 to the four trajectories. Independent identification of light paths and
-freely moving matter would constrain both choices \cite{ophspacetime}.
+freely moving matter would constrain both choices \cite{ophspacetime}. The
+agreed order fixes a conformal class; light on the record ticks supplies the
+scale (Section~\ref{sec:signals}).
 \href{https://github.com/FloatingPragma/observer-patch-holography/tree/022c3843e0a065638ad882562b300003dbc9883b/model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/shared_order}{Event lists, clock readings and metric construction.}
 
 On a specified electric service, one sender's two signed marks
@@ -1513,6 +1582,7 @@ matched initial radar range would distinguish the examples by pulse spacing.
 \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_27/marked_front}{Signed marks, source and sensitivity controls.}
 
 \subsection{Charts, rulers and signals}
+\label{sec:signals}
 
 In OPH a frame is a family of observers who exchange signals and compare
 clocks, and a boost is the correspondence between the records of two such
@@ -1538,10 +1608,23 @@ A signal race on the level-6 sphere asks which identified signal is fastest
 in every bearing. With every gateway enrolled, a released field pulse at the
 envelope peak of a $16$-record carrier is one function of the chain range,
 with mean misfit $0.70\%$ over $300$ pairs, a roundness that the regular
-wiring supplies. On the registered enrollment no declared face chart gives
-one function of range, and the ring chart reaches $0$ of $24$ reflectors.
-Which channel returns first follows from the declared number of face steps
-per committed record \cite{rsExperiments}. On a periodic planar stencil with
+wiring supplies. On the registered enrollment the ring chart reaches $0$ of
+$24$ reflectors, and which channel returns first follows from the declared
+number of face steps per committed record \cite{rsExperiments}. On the
+area-weighted chart of Section~\ref{sec:electric} light gives one function of
+range on every complete sphere. Observers time light on their record ticks:
+stations at angle $\theta$ from a kick of observer~0 read the half-maximum
+arrival at $t_0+k(R/c)\theta$, with $R$ the light radius of the sphere and
+$k=0.990$ to $0.995$ on levels 4 to 7, and
+the spread over bearings is $0.008$ to $0.019$ on regular screens and $0.041$
+to $0.062$ on registered ones: light has one speed in every direction. At
+$h=1/3$ one tick carries light $D/\sqrt6$, with $D$ the ring spacing, and the
+closed sphere has the radius $R/c=3.4654$, $12.7018$ and $25.9084$ ticks on
+levels 1, 3 and 4; observer~0's own seam record gives $25.908435$ on level 4.
+The front of observer~0's first receipts runs at $0.787$ to $0.842$ of the
+light front on registered spheres and at $1.066$ to $1.089$ on fully enrolled
+screens; every receipt lies inside the cone of the step, which advances one
+ring per tick, $\sqrt6$ times the light speed \cite{ldcspheres}. On a periodic planar stencil with
 the declared face update, two freely evolving wave trains give a clock and a
 ruler whose coordinate map approaches a Lorentz boost, with an error that
 falls as the inverse square of the period; at period $512$ the held
@@ -1550,15 +1633,16 @@ common time. On the same stencil a sharp front runs $\sqrt6$ times faster
 than the long waves, and on the regular screen with one exchange per field
 step directed neutral tags reach squared speeds $3/4$ and $9/16$ against
 the long-wave value $1/2$ \cite{rsOpenwave}. The remaining link for
-covariance is the experiment that times one identified signal in every
-bearing on one observer's own clock and ruler and finds one limiting
-speed.
+covariance is the family of observers in motion: its clocks and rulers on one
+released excitation.
 
 The chain establishes observer-centred shells on the enrolled graph, range
 in one calibrated channel, an echo ruler that is no flat ruler, a causal
 order whose first 19 events embed in flat $2+1$ and $3+1$ dimensions and
 exclude $1+1$, a 379-event history of four observers in one curved $3+1$
-vacuum domain with their clocks, and a boost on a declared planar stencil.
+vacuum domain with their clocks, light with one speed in every direction and
+ranges and bearings on the complete spheres, and a boost on a declared planar
+stencil.
 
 
 \section{Currents and charge}
@@ -1944,6 +2028,21 @@ both readers. This exact finite calculation is reproduced at both birth
 orientations \cite{rsmodel}.
 \end{proof}
 
+Every strict birth on the complete spheres is a double facing a vacancy
+across one gateway; its two-level code holds word 0 at the link reference and
+word 1 with the link moved by one charge unit, and the collar coin stays
+private to the pair. A declared reader apparatus gives a link reader $F$ with
+$FV=VP$ on the code isometry $V$ and a phase reader
+$Q_b=J_b\,\mathrm{blank}\,J_b=\beta\beta^{\mathsf T}+\mathrm{blank}-bb^{\mathsf T}$,
+where $b$ is the blank strict input, $\beta$ its written image, $\mathrm{blank}$
+the projector of the blank flag, and the echo
+$J_b=I-(b-\beta)(b-\beta)^{\mathsf T}$, which exchanges $b$ and $\beta$, is an
+involution exact over $\mathbb Q(\sqrt2)$. Born probabilities and the L\"uders update hold
+exactly for every density matrix: a fresh birth reads $1/2,1/2$ on the link
+and $1,0$ on the phase, three reads leave $\mathrm{diag}(3/4,1/4)$, $k$ phase
+gates give $(1+\cos(k\pi/4))/2$, and every named control fails. The census counts
+$3$, $61$ and $218$ strict births on levels 1, 3 and 4 \cite{ldcspheres}.
+
 For quantum records the finite theorems of the theory give the Born rule and
 the bound $2\sqrt2$ on the Clauser--Horne--Shimony--Holt combination of two
 axes at each end \cite{ophconsensus,chsh1969}.
@@ -2109,6 +2208,11 @@ When one observer's source changes, what do the other observers record? The
 answer separates three kinds of change: a pulse on an existing stock, a
 changed initial load, and a source switched while everything else is held.
 It also fixes what a gravitational response of the model would have to add.
+These responses are repair counts, transfers, probe splits and booked hands.
+Every enrollment of the law is drawn before any material is compared and the
+face step is linear, so every light-measured length, area, range and bearing
+is the same for every preparation \cite{ldcspheres}: a source shows in these
+instruments and in no light-measured area of the registered law.
 
 \paragraph{Pulses stay local.}
 A complete operation on one factor of a product leaves the reduced state of
@@ -2240,7 +2344,9 @@ stress and clocks and releases recover $G_N=1/4$ in its units as
 $0.2500000000$ and $0.2499999999$; the moving-observer curvature, the light
 bending and the radial clock ruler of the theory are read on declared
 constructions of this kind, such as spherical dust, and on no matter of the
-law \cite{ophspacetime}. A measured overlap stress gravitates at the same
+law \cite{ophspacetime}. The equation closes on the clocks of that material;
+that every light-measured length of the law is the same for every preparation
+(above) concerns light-measured lengths only. A measured overlap stress gravitates at the same
 coupling without a new particle species: two preparations with equal
 ordinary stress differ in their Einstein response by $8\pi G_N$ times the
 difference of their overlap stresses, and a positive enclosed active overlap
@@ -2276,9 +2382,17 @@ convention \cite{rsExperiments}. Three colour banks at the shared and the
 private guard of a six-owner source in the radius-$3{,}000$ cut predict
 $11.7342$ to $11.7650$ exchange units for the material energy on its twelve
 bonds, and a separately sampled bond meter reads $11.7513$
-\cite{rsOpenwave}. The remaining link is the experiment that weighs the
-measured overlap record as a positive stress at the ordinary coupling,
-together with a proper boundary area on the same source.
+\cite{rsOpenwave}. Since every light-measured area is the same for every
+preparation, a stationarity condition that asks two preparations with entropy
+responses $s_0$ and $s_1$ to move one such area misses by at least
+$|s_1-s_0|/2$ (Lean module \texttt{CommonReadingResidual}), and the finite
+Einstein implication holds on the law in its vacuum instance \cite{ldcspheres}. The remaining link is the experiment that
+weighs the measured overlap record as a positive stress at the ordinary
+coupling. The proper area that responds to the source requires a construction
+whose enrollment abstains more where the local field energy is larger, with
+its coefficient fixed by $\eta$ and by the response $d\sigma/dp=-3.110\pm0.022$
+of the conductivity $\sigma$ of the enrolled network to its abstention
+probability $p$.
 
 
 \section{Mass and weighing}
@@ -2530,6 +2644,17 @@ horizon (\path{horizon_area_from_shell},
 Observers therefore read $\Lambda$ from a measured lapse on a surveyed shell or
 from two clocked diamonds with surveyed waists.
 
+\paragraph{The horizon of a complete sphere.}
+Read as the observers' horizon, a complete sphere of $N$ observers with the
+light-measured area per observer $a_N$ of Section~\ref{sec:level202} gives
+$\Lambda_N=12\pi/(a_NN)$ and $H=c/R$: $\Lambda=0.249806$, $0.0185947$ and
+$0.00446929$ per $(c\,\mathrm{tick})^{2}$ on levels 1, 3 and 4. The cap
+clocks of the field vacuum follow the shell identity $q^{2}=1-A_s/A$ on these
+spheres (Section~\ref{sec:geometry}). The entropy per boundary seam,
+$0.03179$ on the regular level-4 screen, fixes no Newton constant by itself;
+the Unruh relation holds to $0.997\pm0.013$ and the first law at second order
+\cite{ldcspheres}.
+
 \paragraph{What the level-202 region reads.}
 The records of the level-202 region carry the cell count of the area route
 and leave the horizon identification to a measurement. The beacon hand
@@ -2609,9 +2734,18 @@ that keeps both charges and a withheld contact send no wave energy. Three
 incoming circulations at equal field energy $77/72$ give outgoing energies
 $0$, $35/408$ and $35/102$ on identical matter records, and a commissioned
 material meter reads a decrease of $63/2$ exchange units at the contact
-\cite{rsOpenwave}. The remaining link is the experiment that joins the
-material meter and the remote wave energy in one calibrated ledger, which
-needs the declared phase of a coherent face step.
+\cite{rsOpenwave}. Locality fixes the seam factor of the field on a pair,
+$\exp(-i(h/\kappa)(E_s^{2}/2+a_sE_s))$ with $C^{\mathsf T}a=0$, once the
+action unit $\kappa$ is declared; at $\kappa=18$ each record of a pair adds
+the phase $(h/2\kappa)\|d\|^{2}$, with $d$ the seam field that the pair
+writes, $0.0631449$ on level 4. Two pairs $r$ rings apart keep an exactly
+zero conditional phase before step $r+2$, for all $1{,}596$ and $21{,}945$
+connected pairs of pairs on levels 3 and 4; the first change arrives at that
+step for $95.93\%$ and $94.88\%$ of them, and the coupling falls with chord
+exponent $-1.946\pm0.014$ \cite{ldcspheres}. The remaining link is the
+experiment that joins the material meter and the remote wave energy in one
+calibrated ledger, with the phase of the coherent step fixed by locality at
+the declared $\kappa$.
 
 \paragraph{Released field pulses.}
 Maxwell's equations are the field law that Gauss's law and the local Maxwell
@@ -2639,9 +2773,11 @@ two receiver seams first change at ticks $2$ and $3$, by $-3/81$ and
 $+3/729$ in units of $e/3$; over $3{,}000$ steps the facing observers read
 opposite signs at all $6{,}002$ paired readings, an independent seam-only
 recurrence reconstructs every pair, and with the curl removed both stay at
-zero \cite{pagesforces,lss202data}. The remaining link is the experiment
-that reads a second transverse response at one momentum and one limiting
-speed on a calibrated clock.
+zero \cite{pagesforces,lss202data}. On complete spheres light has one speed
+on the observers' record clocks (Section~\ref{sec:signals}); the screen
+carries one transverse channel per momentum, and the remaining link is the
+third direction of space, the cap size that a signal timed between two cap
+observers of different shares decides (Section~\ref{sec:geometry}).
 
 \paragraph{Matter waves.}
 A Klein--Gordon relation is what observers record as frequency against
@@ -2731,7 +2867,7 @@ Table~\ref{tab:joins} lists the joins of this paper.
 premises, and what follows for the observers.}
 \label{tab:joins}
 \renewcommand{\arraystretch}{1.05}
-\begin{tabular}{@{}L{3.9cm}L{5.4cm}L{5.2cm}@{}}
+\begin{tabular}{@{}L{4.1cm}L{5.75cm}L{5.75cm}@{}}
 \toprule
 Theorem & Records that supply the premise & What follows \\
 \midrule
@@ -2740,14 +2876,16 @@ characterization of the classical seam rule \cite{ophmicro} & strict write and q
 normal form of a finite quotient repair \cite{ophconsensus} & the journal and its four premises (Theorem~\ref{thm:consensus}) & one public history per observer under every maximal schedule \\
 commutative record algebra and certain reread \cite{ophconsensus} & reciprocal sharp receipts and immutable journal versions & Born weights on agreed records; detector outcomes stay with their stations \\
 locality of complete operations \cite{ophconsensus} & services with disjoint supports and route-local pulses & no pulse changes a record two or more gateways away \\
-affine clock comparison on shared events & journal versions and the material hand & versions order arrivals; the hand carries one unit from level 10 to level 202 \\
+affine clock comparison on shared events & journal versions and the material hand & versions order arrivals; the hand carries one unit from level 10 to level 202; pulses $k$ ticks apart arrive $k$ ticks apart \\
 source-derived causal precursor \cite{flagship}; finite causal sets & authenticated journal dependencies & four level-202 histories and 32 calibrated intervals admit one curved $3+1$ vacuum description \\
 gauge Lie-type forcing \cite{flagship,ophgauge} & twelve closed generators with a positive trace form and the sixty rotations & the cell current has the Standard Model Lie type and the group $S(U(3)\times U(2))$ \\
 class rule of the defect classes \cite{ophparticles} & the dual module $V^{*}$ and measured charges $-1$, $0$, $\pm\tfrac13$, $\pm\tfrac23$ & the class rule applies with $k\mapsto-k$ \\
 whole-unit transport (Theorem~\ref{thm:wholeunit}) & residues of $3Q$ on all $49$ columns & native repair moves charge in whole units \\
 seam gain & every owner's Gauss comparison & gain one on every finite graph \\
-Gauss's law (Proposition~\ref{prop:gauss}); seam stability \cite{ophmicro} & flux updates; the face step at $h=1/3$ & closed cuts read enclosed charge; $h^{2}(3+\sqrt5)<4$ \\
+Gauss's law (Proposition~\ref{prop:gauss}); seam stability \cite{ophmicro} & flux updates; the face step at $h=1/3$ & closed cuts read enclosed charge; $h^{2}(3+\sqrt5)<4$ on one cell, $h<2/3$ on complete spheres \\
 local Maxwell selection \cite{flagship} & the seam update and released pulses & the Maxwell recurrence; one transverse channel per momentum on the screen \\
+area-weighted face step \cite{ldcspheres} & released pulses on complete spheres & one light speed; $R/c=25.9084$ ticks on level 4 \\
+Born and L\"uders rules \cite{ldcspheres} & strict births, declared reader & exact; every named control fails \\
 quiet history of the weak pair & quiet restoration of the stocks and their seam at zero current & the opposite $Z$ labels and connected birth phase persist \\
 mass shell and identifiability (Theorem~\ref{thm:mass}) & load-conserving native operations & weighing needs a recoil or a vacuum-referenced preparation cost \\
 entropy stationarity and the Einstein residual \cite{flagship,ophspacetime} & causal order, cell clock, inventory conservation, entropy at fixed arrivals & the Einstein equation with $G_N=1/(4\eta_*)$ once proper area, modular response and stress are read on one source \\
@@ -2793,6 +2931,7 @@ Signed port pulses at chart zero, held code with the electric link discarded & t
 Completed primary services on a region & charge changes by whole units & a sharp third-unit excess \\
 Closed cut around a balanced preparation & outward flux sum equal to the enclosed charge & any other sum \\
 Connected birth reading including the electric link & aligned opposite probabilities $(1,1,1)$, or $(0,0,1)$ on phase reversal & an inconsistent calibrated probability \\
+Phase reader after $k$ gates on a strict birth & $(1+\cos(k\pi/4))/2$ & a reading off this curve \\
 Material endpoint readings after ordinary quiet services & aligned opposite probabilities $(1/2,1/2,1)$ & a calibrated probability excluding the forecast \\
 An isolated strict mark & face sums $+1$ and $-1$ and enclosing sum $0$ & a nonzero enclosing sum \\
 A booked pulse & no material record changes two or more gateways away & a changed remote record \\
@@ -2865,7 +3004,9 @@ constant of $1.070823\times10^{-52}$~m$^{-2}$, a vacuum rate of
 $55.26745$~km\,s$^{-1}$\,Mpc$^{-1}$ and, with the measured matter fraction, an
 expansion rate today of $66.79$~km\,s$^{-1}$\,Mpc$^{-1}$ and an age of
 $13.9183$~Gyr. The remaining links are experiments: a lapse on a surveyed
-shell for the horizon, the weighing of the overlap record as a stress for
+shell for the horizon, a signal timed between two cap observers of different
+shares for the third direction, an enrollment that responds to field energy
+for the sourced equation, the weighing of the overlap record as a stress for
 the extra gravity, and a recoil, a spatial rotation and a free flight on one
 released excitation for the particle content.
 
@@ -3055,6 +3196,12 @@ law at revision 161baf82, archive release 20261203-electric-seams-v1.
 Pragma Research (2026). \emph{Large Defect Collider}: excitation catalogue
 of the three level-202 cuts, by formation, native station and measurement.
 \url{https://ldc.floatingpragma.ai/catalogue.html}
+
+\bibitem{ldcspheres}
+Pragma Research (2026). \emph{Large Defect Collider}: instruments for the complete spheres of
+levels 1, 3 and 4 of the reciprocal seam law (bay census, sphere field, sphere light, sphere vacuum and
+pair field), archive release \nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113}.
+\url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}
 
 \bibitem{rsfamilyslice}
 FloatingPragma (2026). Electric and colour readings of prepared fillings on

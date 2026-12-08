@@ -42,6 +42,7 @@ import EventAlgebra.OperationalPhaseAttainment
 import EventAlgebra.OperationalAdditivityBoundary
 import EventAlgebra.CubicRefinementTest
 import EventAlgebra.LuedersPhaseInstrument
+import EventAlgebra.StrictBirthReaders
 import EventAlgebra.InstrumentSelectionByCertainStates
 import EventAlgebra.SourceBoundInstrumentInterface
 import EventAlgebra.SourcePhaseSelection

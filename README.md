@@ -67,14 +67,18 @@ a round brings nothing new.
   comparisons happen in, every observer ends with the same public record. That
   is a theorem, and eight different orders on 320 observers give byte-identical
   journals. The completed records also obey the rules of quantum measurement:
-  the Born rule and Tsirelson's bound on Bell correlations.
+  the Born rule and Tsirelson's bound on Bell correlations. A declared reader
+  of a freshly formed pair obeys the Born and Lüders rules exactly.
   [Consensus paper](paper/reality_as_consensus_protocol.pdf)
 - **Space and time come out of the records.** The order in which news reaches
   the central observer of the level-202 region fits exactly into a spacetime
   with three dimensions of space and one of time, and a single dimension of
   space is ruled out. Every cell has a clock: a clock calibrated on a sphere of
   21 million observers predicts all 32 held-out clock counts in the level-202
-  region, and a rate off by 0.1% fails.
+  region, and a rate off by 0.1% fails. On complete spheres of 5,120 to 327,680
+  observers, light from the field keeps one speed in every direction, and
+  observer 0's own clock finds the sphere of 5,120 observers 25.9 ticks in
+  radius.
   [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **The Standard Model lives in every cell.** The twelve ports of each cell
   carry twelve currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra
@@ -108,8 +112,9 @@ a round brings nothing new.
 
 The law passes its agreement and gauge tests exactly. The open measurements are
 the ones that would close the loop to our world: spin, free travel and weighing
-on the same particle candidates, a light signal timed at two distances, and a
-survey of areas and volumes around a source made by the observers themselves.
+on the same particle candidates, a signal timed between two observers whose caps
+hold different shares of the sphere, which decides the third direction of
+space, and a source whose light-measured lengths respond to it.
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
 the [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main

@@ -13,6 +13,19 @@ Release `20261203-electric-seams-v1` records the electric rule in the [OpenWave 
 
 A sharp reading uses integer thirds of the elementary charge. On a strict repair both endpoints read the same transferred charge with opposite outward signs. The prepared seam flux is the reference for all changes. The booked idle cohort reads the outgoing change and the change after the inverse exchange. These measurements use fresh matched preparations. A charge-balanced initial reference is needed to infer the absolute enclosed charge. [Electric rule](SPEC.md#electric-seams) · [Example electric row](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level2/observers/1?round=2)
 
+## Complete small spheres
+
+The Large Defect Collider reads the complete spheres of levels 1, 3 and 4, with 80, 1,280 and 5,120 observers, from release `20261203-electric-seams-v1` and seed `2026120113`; the light instrument also reads levels 5 to 8. Its instruments give the strict births and their declared readers, the face step of the declared chart and its cone, light timed on the record ticks, the field vacuum with its cap clocks, and the phase of a formed pair. Each instrument directory holds its notes and its `results.json`. From the collider checkout at `a8956f0`, the two drivers write and verify the census and the field step:
+
+```sh
+node tools/bay-census.mjs --out science/bay_census/results.json
+node tools/sphere-field.mjs --out science/sphere_field/results.json
+node tools/verify-bay-census.mjs
+node tools/verify-sphere-field.mjs
+```
+
+The light, vacuum and pair instruments run from the Python readers in their directories, as their notes give. [Bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census) · [Sphere field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field) · [Sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Sphere vacuum](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum) · [Pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)
+
 ## Level 13 complete sphere
 
 The material record covers every native owner. The enrollment census, directly executed journal prefix and full selected journal have different coverage. In a component of size S, every observer receives exactly the S recorded origins through closure. Summing S² across the measured components gives the certified count of final owner–origin memberships. Observer 0 supplies the recorded versions and forwarding witnesses for a full individual history. [Complete sphere manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level13/manifest.json) · [Observer 0 receipt](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level13/level13-observer0.json) · [Sphere-wide comparison receipt](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level13/all-observers-prefix.json)
