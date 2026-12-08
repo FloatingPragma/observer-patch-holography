@@ -1,0 +1,375 @@
+{
+  "law": "Reciprocal Seam v3",
+  "sphere_level": 1,
+  "seed": 2026120113,
+  "input_sha256": "81b4fd71fe848f60c6c093c2c1a1e569bb08cec6e8d54d75f4b9d56f7259eaae",
+  "source_word_reader": 13,
+  "source_word_order": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "portfolios": [
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      6,
+      2,
+      2,
+      6
+    ]
+  ],
+  "pairs": [
+    {
+      "observers": [
+        3,
+        66
+      ],
+      "service_bits_by_source_word": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "partners_by_source_word": [
+        [
+          null,
+          25
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          null
+        ]
+      ],
+      "individual_stock_changes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "total_local_units_moved": {
+        "by_source_word": [
+          1,
+          0,
+          2,
+          1
+        ],
+        "fair_mean": "1",
+        "correlated_mean": "1",
+        "contrast": "0",
+        "fair_variance": "1/2",
+        "correlated_variance": "1/4",
+        "four_word_interaction": 0
+      },
+      "signed_stock_change": {
+        "by_source_word": [
+          1,
+          0,
+          2,
+          1
+        ],
+        "fair_mean": "1",
+        "correlated_mean": "1",
+        "contrast": "0",
+        "fair_variance": "1/2",
+        "correlated_variance": "1/4",
+        "four_word_interaction": 0
+      },
+      "at_least_one_service": {
+        "by_source_word": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "fair_mean": "3/4",
+        "correlated_mean": "7/8",
+        "contrast": "1/8",
+        "fair_variance": "3/16",
+        "correlated_variance": "7/64",
+        "four_word_interaction": 1
+      },
+      "both_services": {
+        "by_source_word": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fair_mean": "1/4",
+        "correlated_mean": "1/8",
+        "contrast": "-1/8",
+        "fair_variance": "3/16",
+        "correlated_variance": "7/64",
+        "four_word_interaction": -1
+      },
+      "frozen_modular_contrasts": [
+        {
+          "reference_counts": [
+            6,
+            2,
+            2,
+            6
+          ],
+          "odds_inverse": "1/9",
+          "score_by_source_word_nats": [
+            -0.4054651081081644,
+            0.6931471805599453,
+            0.6931471805599453,
+            -0.4054651081081644
+          ],
+          "contrast_nats": -0.2746530721670274
+        },
+        {
+          "reference_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "odds_inverse": "1",
+          "score_by_source_word_nats": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "contrast_nats": 0.0
+        },
+        {
+          "reference_counts": [
+            2,
+            6,
+            6,
+            2
+          ],
+          "odds_inverse": "9",
+          "score_by_source_word_nats": [
+            0.6931471805599453,
+            -0.4054651081081644,
+            -0.4054651081081644,
+            0.6931471805599453
+          ],
+          "contrast_nats": 0.2746530721670274
+        }
+      ]
+    },
+    {
+      "observers": [
+        12,
+        66
+      ],
+      "service_bits_by_source_word": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "partners_by_source_word": [
+        [
+          null,
+          25
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          16,
+          null
+        ]
+      ],
+      "individual_stock_changes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "total_local_units_moved": {
+        "by_source_word": [
+          1,
+          0,
+          2,
+          1
+        ],
+        "fair_mean": "1",
+        "correlated_mean": "1",
+        "contrast": "0",
+        "fair_variance": "1/2",
+        "correlated_variance": "1/4",
+        "four_word_interaction": 0
+      },
+      "signed_stock_change": {
+        "by_source_word": [
+          1,
+          0,
+          0,
+          -1
+        ],
+        "fair_mean": "0",
+        "correlated_mean": "0",
+        "contrast": "0",
+        "fair_variance": "1/2",
+        "correlated_variance": "3/4",
+        "four_word_interaction": 0
+      },
+      "at_least_one_service": {
+        "by_source_word": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "fair_mean": "3/4",
+        "correlated_mean": "7/8",
+        "contrast": "1/8",
+        "fair_variance": "3/16",
+        "correlated_variance": "7/64",
+        "four_word_interaction": 1
+      },
+      "both_services": {
+        "by_source_word": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "fair_mean": "1/4",
+        "correlated_mean": "1/8",
+        "contrast": "-1/8",
+        "fair_variance": "3/16",
+        "correlated_variance": "7/64",
+        "four_word_interaction": -1
+      },
+      "frozen_modular_contrasts": [
+        {
+          "reference_counts": [
+            6,
+            2,
+            2,
+            6
+          ],
+          "odds_inverse": "1/9",
+          "score_by_source_word_nats": [
+            -0.4054651081081644,
+            0.6931471805599453,
+            0.6931471805599453,
+            -0.4054651081081644
+          ],
+          "contrast_nats": -0.2746530721670274
+        },
+        {
+          "reference_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "odds_inverse": "1",
+          "score_by_source_word_nats": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "contrast_nats": 0.0
+        },
+        {
+          "reference_counts": [
+            2,
+            6,
+            6,
+            2
+          ],
+          "odds_inverse": "9",
+          "score_by_source_word_nats": [
+            0.6931471805599453,
+            -0.4054651081081644,
+            -0.4054651081081644,
+            0.6931471805599453
+          ],
+          "contrast_nats": 0.2746530721670274
+        }
+      ]
+    }
+  ],
+  "physical_work_calibration": null,
+  "scope": "Finite matched portfolio comparisons of two observed, disjoint strict-service bits and local stock changes. The native stock unit and dimensionless modular score are separately reported."
+}

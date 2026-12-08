@@ -1,0 +1,76 @@
+{
+ "source": "model/candidate_laws/reciprocal_seam/openwave/experiments/modular_shell_response/result.json",
+ "source_sha256": "15b2b64c45327e2e7caf82b7c312ad02229dd94aa039cb8a5bffe8b761f487ae",
+ "release": "20261203-electric-seams-v1",
+ "run_manifests": {
+  "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+ },
+ "guard_owners": [
+  1597173357,
+  1597173370
+ ],
+ "rows": "load of the shared guard 0, 1, 2",
+ "columns": "load of the private guard 0, 1, 2",
+ "prepared_words": 132,
+ "reference_counts": [
+  [
+   1,
+   5,
+   0
+  ],
+  [
+   10,
+   100,
+   10
+  ],
+  [
+   0,
+   5,
+   1
+  ]
+ ],
+ "positive_counts": [
+  [
+   0,
+   6,
+   0
+  ],
+  [
+   11,
+   98,
+   11
+  ],
+  [
+   0,
+   6,
+   0
+  ]
+ ],
+ "negative_counts": [
+  [
+   2,
+   4,
+   0
+  ],
+  [
+   9,
+   102,
+   9
+  ],
+  [
+   0,
+   4,
+   2
+  ]
+ ],
+ "charge_in_units_log2": "1/66",
+ "sharp_range_in_units_log2": [
+  "-1/22",
+  "1/66"
+ ],
+ "sharp_field_and_collar_law_equal": true,
+ "touching_material_energy_contrast": 0,
+ "two_independent_charge_in_log2": "1/33",
+ "level2_manifest": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+}
