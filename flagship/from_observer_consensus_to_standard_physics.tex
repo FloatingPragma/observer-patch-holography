@@ -271,7 +271,9 @@ computation. It holds some local state, reads the boundary it shares
 with its neighbours, keeps records and uses them to choose its next
 operation. It can be simple; the definition asks for no awareness. In
 the executable model each cell is one observer, and its ports and
-gateways are its interfaces.
+gateways are its interfaces. Such an observer is \emph{native}; a
+\emph{composite} observer is a patch of many cells that acts as one
+(Section~\ref{sec:observer-layers}).
 \item[Record.] The written outcome of a reading, which later events do
 not erase. A record is \emph{public} when every authorized comparison
 with neighbouring observers preserves it. No single observer owns it.
@@ -567,6 +569,39 @@ The theorem library calls the interpretation clause of this condition A2.
 The basis reference distinguishes the closure hypothesis, agreement,
 adopted selection/endogeneity principles and executable specification, with
 the library's premise statements and their dictionary \cite{ophbasis}.
+
+\subsection{Two layers of observers}
+\label{sec:observer-layers}
+
+The executable model holds one \emph{native} observer per cell. A native
+observer compares loads with three neighbours, repairs and extends its
+journal by a rule that refers to no dimension of space and to no
+particle. The settlement runs the same whether or not any cell forms a
+geometric description of what it records. The laws of physics are the
+regularities of the settled records of this first layer, and two of
+them carry a second layer. Every finite record history places into a
+$1{+}3$-dimensional Lorentzian carrier with its order respected
+(Theorem~\ref{thm:source-causal-precursor}), and the history that four
+observers agree on fits one smooth, curved $3{+}1$-dimensional spacetime
+together with their clocks (Section~\ref{sec:three-directions}). The
+$3{+}1$ description is therefore valid for the observers who compare
+those records, whichever description any of them holds. Strict repairs
+leave pairs that survive every later quiet service
+(Section~\ref{sec:particle-stability}).
+
+The observers of the closure hypothesis, who infer a specification and
+build hardware, are \emph{composite}. A composite observer is a patch of
+many cells that forms from stable pairs under the law and that reads,
+acts on what it reads and keeps records as one observer. It overlaps
+other patches and agrees with them where they overlap. The
+\emph{composite-observer conjecture} states that composite observers
+which persist and copy describe their shared records as a
+$3{+}1$-dimensional spacetime with gravity. The theorems of this paper
+establish that this description is valid. None of them uses the
+conjecture, and none asserts that an observer of either layer selects
+the description. Deciding the conjecture requires spheres far larger
+than those executed, a rule by which composite observers vary and copy,
+and a comparison of their descendants on fresh records.
 
 \subsection{An entry point without a starting point}
 
