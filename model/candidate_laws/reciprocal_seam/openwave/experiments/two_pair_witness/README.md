@@ -4,7 +4,7 @@ The end-0 owner of each selected birth would record one sign from a phase, quadr
 
 At Level 4 the selector gives **A (0, 256)** and **B (1, 3)**, at one enrolled hop and **94 records per reading owner**. End-0 tips are 95 and 94. All 216 spectators are unread. The fixed witness gives **+0.247118694** with the supplied tensor reader. A replay of the finite-count rule on a probability-draw control gives an ideal upper bound of **+0.267254041**, so the fixed witness is inconclusive at this comparison. The calculated partial-transpose minimum is **−0.196411082**, which establishes entanglement for the conditional encoded state. The registered two-owner measurement is unresolved. The source supplies no calibrated two-bay implementation of the dressing inverse and this study has no native sign bank.
 
-[Protocol](protocol.json) · [Receipt](receipt.json) · [Gaussian computation](study.py) · [Pointer replay](pointer.py) · [Read-only verifier and scorer](verify.py)
+[Protocol](protocol.json) · [Receipt](receipt.json) · [Gaussian computation](study.py) · [Pointer replay](pointer.py) · [Held verifier and scorer](verify_held.py)
 
 ## Source and comparison
 
@@ -81,7 +81,7 @@ python3 -B "$P/study.py" pilot --ldc-root "$LDC_ROOT" --data "$PAIR_WORK/dev"
 git cat-file -e 251058e969fefa2ed82d38c910b3c899a4755b3c:"$P/protocol.json"
 node "$LDC_ROOT/science/pair_field/export_pairs.mjs" "$PAIR_WORK/held" 4 --seed 2026120113
 python3 -B "$P/study.py" confirm --ldc-root "$LDC_ROOT" --data "$PAIR_WORK/held" --protocol "$P/protocol.json" --output "$PAIR_WORK/level4-result.json"
-python3 -B "$P/verify.py" --ldc-root "$LDC_ROOT" --receipt "$P/receipt.json"
+python3 -B "$P/verify_held.py" --ldc-root "$LDC_ROOT" --receipt "$P/receipt.json"
 python3 -B -m pytest -q -W error "$P"
 python3 -B -m model evaluate --check
 python3 -B tools/check_observables.py
@@ -92,4 +92,8 @@ OPH_BASE=e001d5aa867d6a8c5fb39e68f5dd3a8e2e823def
 git diff --check "$OPH_BASE"...HEAD
 ```
 
-The read-only verifier makes temporary exports, independently selects the held pair from enrolled darts, rebuilds joint pointer probabilities and inverts the table to check the B-transpose diagnostic. It replays the pilot, the synthetic draw and all numerical decisions and leaves the deposited receipt untouched. A field-free scorer takes `--score-banks bank.json` with the shape of the statistical control's `rows` and `protocol_sha256`. For `--score-trials logs.json`, supply `protocol_sha256`, `D` and arrays `A`, `B` of entries with integer `id`, `axis`, integer local `count` and `sign` equal to 1, −1, `"refused"` or `"invalid"`. Trial IDs start at zero and follow the frozen bank order. Both scorers compute the ideal upper bound from the signed outcomes and attempted counts alone.
+The held verifier makes temporary exports, independently selects the held pair from enrolled darts, rebuilds joint pointer probabilities and inverts the table to check the B-transpose diagnostic. It replays the pilot, the synthetic draw and all numerical decisions. For each of the held prediction and the mutual-phase-off control, it also recomputes the maximum absolute difference between the Gaussian and pointer tables. The deposited difference must be nonnegative and agree with the replay to absolute tolerance $10^{-12}$. The deposited receipt and the computation committed at the protocol freeze retain their original bytes. Preserve the freeze commit in the history when integrating the branch.
+
+To score two held trial logs, add `--score-trials logs.json` to the held-verification command above. The scorer takes the required $D=94$ from the verified Level 4 receipt. It rejects a submitted count of 48 before joining or scoring any of those trials. The JSON supplies `protocol_sha256`, `D` and arrays `A`, `B` of entries with integer `id`, `axis`, integer local `count` and `sign` equal to 1, −1, `"refused"` or `"invalid"`. Trial IDs start at zero and follow the frozen bank order. Both owners' local counts must equal the verified $D$ on every attempt. The arithmetic result is an ideal bound for the submitted logs. Source acquisition and native calibration are independent qualifications.
+
+The frozen `verify.py --score-banks bank.json` command reduces synthetic banks with the shape of the statistical control's `rows` and `protocol_sha256`. Those aggregated banks carry no trial clocks. The frozen generic `--score-trials` entry point checks internal clock agreement. Use `verify_held.py` for attribution to this held comparison.
