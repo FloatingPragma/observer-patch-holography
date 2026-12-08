@@ -1,0 +1,593 @@
+{
+  "schema": "oph.reference_clock.scoring.v1",
+  "cohorts": [
+    {
+      "id": "00d4d17376a5",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "rate_control",
+      "preparation": "owner:66/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "03af81ee0abf",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "uncoupled_null",
+      "preparation": "owner:1/flux:-3/coupling:0",
+      "flux_thirds": -3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "11aa585fe2db",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:1/flux:-6/coupling:1",
+      "flux_thirds": -6,
+      "coupling": 1,
+      "lambda": 1.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "124341193a0c",
+      "owner": 1,
+      "suite": "wrap",
+      "kind": "uncoupled",
+      "preparation": "owner:1/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        5,
+        3
+      ]
+    },
+    {
+      "id": "28080dcb253c",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:66/flux:-6/coupling:1",
+      "flux_thirds": -6,
+      "coupling": 1,
+      "lambda": -2.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "425ccd01ce56",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "rate_control",
+      "preparation": "owner:1/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "49282b06034a",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:1/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "4d5ed6501146",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "zero_exposure",
+      "preparation": "owner:1/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "552f6e39e011",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:1/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "5884552c60a2",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "zero_exposure",
+      "preparation": "owner:66/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "6260b95d1f1f",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "rate_control",
+      "preparation": "owner:66/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "69f2af3cb69d",
+      "owner": 66,
+      "suite": "wrap",
+      "kind": "uncoupled",
+      "preparation": "owner:66/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "74f33baf0ee2",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:66/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "79398dc95f4f",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "zero_exposure",
+      "preparation": "owner:1/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "7b328b196380",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:66/flux:6/coupling:1",
+      "flux_thirds": 6,
+      "coupling": 1,
+      "lambda": 1.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "7d9c1d4c4e96",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:1/flux:6/coupling:1",
+      "flux_thirds": 6,
+      "coupling": 1,
+      "lambda": -2.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "7db58a534325",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:1/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "89709a53ca0d",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:1/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "899226c5dce0",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "rate_control",
+      "preparation": "owner:66/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "92229cfb3c51",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "reference",
+      "preparation": "owner:1/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "92eb236ba70d",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "rate_control",
+      "preparation": "owner:1/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "951557e42e73",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:66/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "968e18e0a8d9",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:1/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "9e714553d6fc",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:66/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "a43d2761557c",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:66/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "a6562fad2ebc",
+      "owner": 66,
+      "suite": "wrap",
+      "kind": "uncoupled",
+      "preparation": "owner:66/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        5,
+        3
+      ]
+    },
+    {
+      "id": "ab6c956bf81a",
+      "owner": 66,
+      "suite": "wrap",
+      "kind": "uncoupled",
+      "preparation": "owner:66/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        7,
+        3
+      ]
+    },
+    {
+      "id": "ad1306d0e37c",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:66/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "ae2cfa5727f6",
+      "owner": 1,
+      "suite": "wrap",
+      "kind": "uncoupled",
+      "preparation": "owner:1/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        7,
+        3
+      ]
+    },
+    {
+      "id": "b3c5d0691445",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "uncoupled_null",
+      "preparation": "owner:66/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b7dfd98fe80f",
+      "owner": 1,
+      "suite": "wrap",
+      "kind": "uncoupled",
+      "preparation": "owner:1/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "b93f87a7173f",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "zero_exposure",
+      "preparation": "owner:66/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "bb3976d7870e",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "reference",
+      "preparation": "owner:66/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "c01f294b3192",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "uncoupled_null",
+      "preparation": "owner:66/flux:-3/coupling:0",
+      "flux_thirds": -3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "c60af357b67c",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:1/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": -1.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ce43137064d5",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:66/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "ce9d697a0be7",
+      "owner": 66,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:66/flux:3/coupling:1",
+      "flux_thirds": 3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "d5a4e57f2fcf",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "rate_control",
+      "preparation": "owner:1/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "ee323a939ba4",
+      "owner": 1,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:1/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "f07651bcaf6b",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "source",
+      "preparation": "owner:1/flux:-3/coupling:1",
+      "flux_thirds": -3,
+      "coupling": 1,
+      "lambda": 0.5,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "f94437edd856",
+      "owner": 66,
+      "suite": "crossed",
+      "kind": "scheduled",
+      "preparation": "owner:66/flux:0/coupling:1",
+      "flux_thirds": 0,
+      "coupling": 1,
+      "lambda": -0.5,
+      "exposure_over_pi": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "fb557f3913e0",
+      "owner": 1,
+      "suite": "archive",
+      "kind": "uncoupled_null",
+      "preparation": "owner:1/flux:3/coupling:0",
+      "flux_thirds": 3,
+      "coupling": 0,
+      "lambda": 0,
+      "exposure_over_pi": [
+        1,
+        2
+      ]
+    }
+  ]
+}

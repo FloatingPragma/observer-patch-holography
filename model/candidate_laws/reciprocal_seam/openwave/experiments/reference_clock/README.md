@@ -44,6 +44,8 @@ Rows served: 27 (link 9 and the control of experiment D), 26 (gate G1) and 19 (t
 
 ## Reproduce
 
+The [two-query reconstruction](../../row_27/clock_reconstruction/README.md) infers the signed coefficient of this generator without its exposure or link setting. It tests that coefficient on twelve withheld singlet readings at the same two owners.
+
 In a checkout of the Large Defect Collider at the commit above:
 
 ```sh

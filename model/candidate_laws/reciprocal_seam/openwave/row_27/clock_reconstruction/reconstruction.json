@@ -1,0 +1,678 @@
+{
+  "schema": "oph.row27.clock-reconstruction.v1",
+  "input_sha256": {
+    "observations.json": "ccd771dba399f4d3933a40f8d7b96fff6560a6140ccf4c3eebff99db9ec7ace3",
+    "scoring.json": "6023409cde5a06c0d539df465d49a873dcef18d637223b9c2b7fef6ee198716b"
+  },
+  "readings": {
+    "00d4d17376a5": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50416227,
+        -0.49654595
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.13934172,
+          0.14010759
+        ]
+      ]
+    },
+    "03af81ee0abf": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00080065,
+        0.00080065
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.24987267,
+          0.25006377
+        ]
+      ]
+    },
+    "11aa585fe2db": {
+      "status": "resolved",
+      "coefficient": [
+        1.4976743,
+        1.50333694
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.44726505,
+          0.45467006
+        ]
+      ]
+    },
+    "124341193a0c": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00160257,
+        0.00160257
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.83325959,
+          0.8334804
+        ]
+      ]
+    },
+    "28080dcb253c": {
+      "status": "resolved",
+      "coefficient": [
+        -2.51393143,
+        -2.49111889
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.67007055,
+          0.67578123
+        ]
+      ]
+    },
+    "425ccd01ce56": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50416227,
+        -0.49654595
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.13934172,
+          0.14010759
+        ]
+      ]
+    },
+    "49282b06034a": {
+      "status": "resolved",
+      "coefficient": [
+        -1.50339194,
+        -1.49763904
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.56029187,
+          0.56609813
+        ]
+      ]
+    },
+    "4d5ed6501146": {
+      "status": "unresolved flux displacement"
+    },
+    "552f6e39e011": {
+      "status": "resolved",
+      "coefficient": [
+        -1.50496639,
+        -1.49653629
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.29932775,
+          0.30169159
+        ]
+      ]
+    },
+    "5884552c60a2": {
+      "status": "unresolved flux displacement"
+    },
+    "6260b95d1f1f": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50077797,
+        -0.49935435
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.55826478,
+          0.55988847
+        ]
+      ]
+    },
+    "69f2af3cb69d": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00160257,
+        0.00160257
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.1665196,
+          0.16674041
+        ]
+      ]
+    },
+    "74f33baf0ee2": {
+      "status": "resolved",
+      "coefficient": [
+        -1.50333694,
+        -1.4976743
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.44726505,
+          0.45467006
+        ]
+      ]
+    },
+    "79398dc95f4f": {
+      "status": "unresolved flux displacement"
+    },
+    "7b328b196380": {
+      "status": "resolved",
+      "coefficient": [
+        1.4976743,
+        1.50333694
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.44726505,
+          0.45467006
+        ]
+      ]
+    },
+    "7d9c1d4c4e96": {
+      "status": "resolved",
+      "coefficient": [
+        -2.51393143,
+        -2.49111889
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.67007055,
+          0.67578123
+        ]
+      ]
+    },
+    "7db58a534325": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50246082,
+        -0.49795459
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.18599402,
+          0.18663365
+        ]
+      ]
+    },
+    "89709a53ca0d": {
+      "status": "resolved",
+      "coefficient": [
+        0.49921189,
+        0.50094764
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.34899391,
+          0.34971979
+        ]
+      ]
+    },
+    "899226c5dce0": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50318723,
+        -0.49735725
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.83820507,
+          0.8388989
+        ]
+      ]
+    },
+    "92229cfb3c51": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50126789,
+        -0.4989453
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.27918505,
+          0.2797843
+        ]
+      ]
+    },
+    "92eb236ba70d": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50318723,
+        -0.49735725
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.83820507,
+          0.8388989
+        ]
+      ]
+    },
+    "951557e42e73": {
+      "status": "resolved",
+      "coefficient": [
+        0.49921189,
+        0.50094764
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.34899391,
+          0.34971979
+        ]
+      ]
+    },
+    "968e18e0a8d9": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50094764,
+        -0.49921189
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.34899391,
+          0.34971979
+        ]
+      ]
+    },
+    "9e714553d6fc": {
+      "status": "resolved",
+      "coefficient": [
+        -1.50339194,
+        -1.49763904
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.56029187,
+          0.56609813
+        ]
+      ]
+    },
+    "a43d2761557c": {
+      "status": "resolved",
+      "coefficient": [
+        0.49795459,
+        0.50246082
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.18599402,
+          0.18663365
+        ]
+      ]
+    },
+    "a6562fad2ebc": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00160257,
+        0.00160257
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.83325959,
+          0.8334804
+        ]
+      ]
+    },
+    "ab6c956bf81a": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00160257,
+        0.00160257
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.1665196,
+          0.16674041
+        ]
+      ]
+    },
+    "ad1306d0e37c": {
+      "status": "resolved",
+      "coefficient": [
+        -1.50496639,
+        -1.49653629
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.29932775,
+          0.30169159
+        ]
+      ]
+    },
+    "ae2cfa5727f6": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00160257,
+        0.00160257
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.1665196,
+          0.16674041
+        ]
+      ]
+    },
+    "b3c5d0691445": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00080065,
+        0.00080065
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.24987267,
+          0.25006377
+        ]
+      ]
+    },
+    "b7dfd98fe80f": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00160257,
+        0.00160257
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.1665196,
+          0.16674041
+        ]
+      ]
+    },
+    "b93f87a7173f": {
+      "status": "unresolved flux displacement"
+    },
+    "bb3976d7870e": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50126789,
+        -0.4989453
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.27918505,
+          0.2797843
+        ]
+      ]
+    },
+    "c01f294b3192": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00080065,
+        0.00080065
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.24987267,
+          0.25006377
+        ]
+      ]
+    },
+    "c60af357b67c": {
+      "status": "resolved",
+      "coefficient": [
+        -1.50333694,
+        -1.4976743
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.44726505,
+          0.45467006
+        ]
+      ]
+    },
+    "ce43137064d5": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50094764,
+        -0.49921189
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.34899391,
+          0.34971979
+        ]
+      ]
+    },
+    "ce9d697a0be7": {
+      "status": "resolved",
+      "coefficient": [
+        0.4989453,
+        0.50126789
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.27918505,
+          0.2797843
+        ]
+      ]
+    },
+    "d5a4e57f2fcf": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50077797,
+        -0.49935435
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.55826478,
+          0.55988847
+        ]
+      ]
+    },
+    "ee323a939ba4": {
+      "status": "resolved",
+      "coefficient": [
+        0.49795459,
+        0.50246082
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.18599402,
+          0.18663365
+        ]
+      ]
+    },
+    "f07651bcaf6b": {
+      "status": "resolved",
+      "coefficient": [
+        0.4989453,
+        0.50126789
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.27918505,
+          0.2797843
+        ]
+      ]
+    },
+    "f94437edd856": {
+      "status": "resolved",
+      "coefficient": [
+        -0.50246082,
+        -0.49795459
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.18599402,
+          0.18663365
+        ]
+      ]
+    },
+    "fb557f3913e0": {
+      "status": "resolved",
+      "coefficient": [
+        -0.00080065,
+        0.00080065
+      ],
+      "phase_turns_mod_one": [
+        [
+          0.24987267,
+          0.25006377
+        ]
+      ]
+    }
+  },
+  "resolved": 38,
+  "unresolved": 4,
+  "largest_coefficient_interval_width": 0.02281254,
+  "largest_phase_set_width_in_turns": 0.00740501,
+  "minimum_short_exposure_drop_lower_bound": 0.20141201,
+  "held_out_singlet_forecasts": [
+    {
+      "id": "49282b06034a",
+      "training_id": "c60af357b67c",
+      "predicted": [
+        0.05502693,
+        0.05800088
+      ],
+      "withheld_singlet": 0.05651269836611211,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.29515869,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "552f6e39e011",
+      "training_id": "c60af357b67c",
+      "predicted": [
+        0.19610787,
+        0.1985504
+      ],
+      "withheld_singlet": 0.19728168502962173,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.2013123,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "7db58a534325",
+      "training_id": "92229cfb3c51",
+      "predicted": [
+        0.37727264,
+        0.37853974
+      ],
+      "withheld_singlet": 0.3778825278999099,
+      "reference_excluded": false,
+      "lower_gap_to_reference": 0.0,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "89709a53ca0d",
+      "training_id": "f07651bcaf6b",
+      "predicted": [
+        0.8158633,
+        0.81803534
+      ],
+      "withheld_singlet": 0.8169317050270696,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.63326311,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "951557e42e73",
+      "training_id": "ce9d697a0be7",
+      "predicted": [
+        0.8158633,
+        0.81803534
+      ],
+      "withheld_singlet": 0.8169317050270696,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.63326311,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "968e18e0a8d9",
+      "training_id": "92229cfb3c51",
+      "predicted": [
+        0.18196466,
+        0.1841367
+      ],
+      "withheld_singlet": 0.18306829497285743,
+      "reference_excluded": false,
+      "lower_gap_to_reference": 0.0,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "9e714553d6fc",
+      "training_id": "74f33baf0ee2",
+      "predicted": [
+        0.05502693,
+        0.05800088
+      ],
+      "withheld_singlet": 0.05651269836611211,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.29515869,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "a43d2761557c",
+      "training_id": "ce9d697a0be7",
+      "predicted": [
+        0.62146026,
+        0.62272736
+      ],
+      "withheld_singlet": 0.622117472100192,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.24363491,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "ad1306d0e37c",
+      "training_id": "74f33baf0ee2",
+      "predicted": [
+        0.19610787,
+        0.1985504
+      ],
+      "withheld_singlet": 0.19728168502962173,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.2013123,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "ce43137064d5",
+      "training_id": "bb3976d7870e",
+      "predicted": [
+        0.18196466,
+        0.1841367
+      ],
+      "withheld_singlet": 0.18306829497285743,
+      "reference_excluded": false,
+      "lower_gap_to_reference": 0.0,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "ee323a939ba4",
+      "training_id": "f07651bcaf6b",
+      "predicted": [
+        0.62146026,
+        0.62272736
+      ],
+      "withheld_singlet": 0.622117472100192,
+      "reference_excluded": true,
+      "lower_gap_to_reference": 0.24363491,
+      "observed_center_in_forecast": true
+    },
+    {
+      "id": "f94437edd856",
+      "training_id": "bb3976d7870e",
+      "predicted": [
+        0.37727264,
+        0.37853974
+      ],
+      "withheld_singlet": 0.3778825278999099,
+      "reference_excluded": false,
+      "lower_gap_to_reference": 0.0,
+      "observed_center_in_forecast": true
+    }
+  ],
+  "winding_controls": {
+    "1": {
+      "first": "b7dfd98fe80f",
+      "reflected": "124341193a0c",
+      "extra_turn": "ae2cfa5727f6"
+    },
+    "66": {
+      "first": "69f2af3cb69d",
+      "reflected": "a6562fad2ebc",
+      "extra_turn": "ab6c956bf81a"
+    }
+  }
+}
