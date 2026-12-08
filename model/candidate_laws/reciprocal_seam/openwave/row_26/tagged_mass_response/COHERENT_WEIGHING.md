@@ -40,6 +40,27 @@ The neutral seam also measures the energy change of a sharp move independently o
 
 For the move to \(b\) the local reader gives \([-35.1120,-30.8035]\), containing the fully counted \(-33\). Via the sharp-source relation this predicts a remote \(R\) contrast of 21.8191–24.8710; the two receivers give \(187/8\). The side-move intervals contain zero. Halving the load term on the same aperture gives \([-18.7598,-15.5256]\), containing the altered work of \(-17\). The 16 sample banks use \(2^{24}\) copies each; the four independent reference banks use \(2^{28}\) each. These clocks measure exchange action. Assigning a proper-time unit to the release requires another comparison. [Clock and parity counts](ramsey.json) · [Finite-error derivation](ramsey.py)
 
+## One charge receiver at a finite exposure for every four-word source
+
+The birthplace observer can recover the same five quantities in the local energy balance from binary arrivals of the lower charge. On fresh copies ask for the birth population, the parked population and each of the three odd exchange probabilities in turn. To select a seam's odd probability, give the occupied leaf a commissioned phase of $+\pi/2$, then book that spoke for exchange action $\pi/2$. The common load phase on the two active words is $e^{-4\pi i}=1$. The row of the resulting unitary at the parked owner is a common phase times $(1,-1)/\sqrt2$ on the two ends of the spoke. A full neutral swap puts that marked population at birth. For a sharp population, only the routing is needed.
+
+After this selection, choose one of four stock-conditioned sign masks and one of three cyclic permutations of the unmarked positions uniformly and independently on each copy. The four masks are the rows of the four-dimensional Walsh matrix. Averaging cancels every off-diagonal entry. The cycle sends each unmarked word equally often to each unmarked position and fixes the marked word. The charge reader receives its usual binary arrival alone. For any original density matrix and selected weight $w$, its click probability is exactly
+\[
+   p=(1-w)p_{\rm rest}+w p_{\rm birth}.
+\]
+This identity holds for any common subsequent release and charge effect. It follows before specifying any finite exposure or discarding any charge outcomes. The addressed phases, swaps and random choices are part of the apparatus. Its calibration uses two independent banks on sharp birth and uniformly mixed unmarked inputs. Both conditions must have distinguishable arrival rates. [Exact operator identity and seven-bank decoder](finite_balance.py)
+
+A held mixture of two different complex superpositions has original material energy $232/3$, or about 77.3333 contact units. Recording the neutral positions before the basis change would give 77.75. Both apparatus settings below resolve that difference. Each setting uses two calibration banks and five source banks.
+
+| Contacts released after encoding | Copies per bank | Energy from charge arrivals | Certified absolute error for any four-word input |
+|---|---:|---:|---:|
+| All material contacts at action $1/128$ | $2^{56}$ | 77.12553–77.51333 | 0.19523 |
+| Six enrolled contacts at action $1/2$ | $2^{28}$ | 77.24851–77.42034 | 0.08609 |
+
+In the six-contact chamber, the birth arrival probability is 0.058030 on the marked input and 0.006483 on the uniform remainder. Following every dressed exchange closes the chamber on 42 words. Rational propagation checks all 28 sharp charge probabilities against the published seven-owner readout. For both settings the source energy being inferred uses every original material contact before encoding. The chamber changes the sensitivity of the subsequent charge measurement. [Chamber propagation and error bound](chamber_calibration.py) · [Calibration, held counts and energy intervals](finite-balance.json)
+
+For each seven-bank experiment let $d$ be the observed difference between the two calibration rates, and $\delta$ the common probability error including propagation and count sampling. On the simultaneous coverage event, the affine identity bounds each recovered weight's error by $2\delta/d$. The coefficients in the energy balance have absolute sum 37. The worst-case errors in the table use an independently certified lower bound on $d$ and apply to any fixed input supplied to that experiment. The two sets of seven intervals together have coverage at least $1-28 e^{-8}>0.99$ for independent simulated copies. The decoder rejects an unresolved calibration. It measures the original source with the specified preparation controls and a calibrated distant charge reader.
+
 ## Can an exterior electric clock distinguish the same sources?
 
 Take the aligned and reversed preparations whose material energies differ by $\sqrt3$. On separate copies, send their original charged stock around the same enrolled six-edge rim by full dressed exchanges. Only the booked bond is active during each exchange. The tour visits the same vacancies for every neutral alternative and returns every stock to its original owner. Each travelled edge acquires three oriented flux units. The electric field energy changes from $23/18$ to $77/18$ in both sources. A reversed circuit supplies an opposite current with equal work. A six-step out-and-back circuit supplies the sham.
@@ -56,7 +77,7 @@ From the OPH root, use the retained fragment for the experiments. To verify the 
 
 ~~~sh
 pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response
-for reader in coherent parity_balance ramsey remote_fringe field_control; do
+for reader in coherent parity_balance ramsey remote_fringe finite_balance field_control; do
     python -B -m "$pkg.$reader" --verify
 done
 python -B -m unittest "$pkg.test_readers"

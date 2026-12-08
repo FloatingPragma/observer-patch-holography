@@ -1,6 +1,6 @@
 # Fixed-volume gravity test at observer 13
 
-Three charge receivers can weigh every coherent preparation on the four registered Level 202 neutral-partner words. Two sources with identical unrouted arrival coefficients have energies 85.5 and 86.5 contact units. Routing the neutral partner separates them; a local parity meter independently reads the term that the unrouted charge comparison misses. [Energy from routed and local records](tagged_mass_response/COHERENT_WEIGHING.md)
+One charge receiver can weigh every coherent preparation on the four registered Level 202 neutral-partner words at a finite exposure. Five neutral preparation settings send the missing energy information to that receiver. Its seven-owner chamber bounds the original material energy within 0.08609 contact units. Two sources with identical unrouted arrival coefficients have energies 85.5 and 86.5. [Energy from routed and local records](tagged_mass_response/COHERENT_WEIGHING.md)
 
 Two bystanders can weigh a relative change in the complete material energy of a tagged group from the direction in which the charge moves. Reciprocal Seam preserves the independent electric probe’s arrival on those same source settings. In the separate dust construction a known added weight permits prediction in both directions between enclosed mass and proper exterior clocks. [Tagged source and held mixture](tagged_mass_response/README.md) · [Two-way dust balance](../../particles/defect_weighing/gravity/README.md#weighing-in-both-directions)
 

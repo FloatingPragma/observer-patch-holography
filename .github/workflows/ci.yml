@@ -290,7 +290,7 @@ jobs:
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response
           python -B -W error -m "$pkg.source_patch" .ci/row27-collider/docs/LSS/data/player-electric/face.json
-          for reader in coherent parity_balance ramsey remote_fringe field_control; do
+          for reader in coherent parity_balance ramsey remote_fringe finite_balance field_control; do
             python -B -W error -m "$pkg.$reader" --verify
           done
           python -B -W error -m unittest "$pkg.test_readers"

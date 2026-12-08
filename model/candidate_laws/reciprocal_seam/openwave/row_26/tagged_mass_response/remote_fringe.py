@@ -24,6 +24,36 @@ def sqrt_upper(value):
     return Q(isqrt(squared.numerator // squared.denominator) + 1, scale)
 
 
+def certified_probability(squares, squared_scale, terminal_norm2, action):
+    """Enclose one receiver probability for a normalized real source at positive action."""
+    if action <= 0 or terminal_norm2 < 0 or squared_scale <= 0:
+        raise ValueError("Invalid scale or action for the receiver enclosure")
+    # K=H-135/2. For a real opening the cosine and sine remainders start at
+    # degrees eight and seven. terminal_norm2 is the squared norm of K^6 psi.
+    bound = sqrt_upper(terminal_norm2)
+    errors = [bound * ramsey.CENTER**(k-DEGREE) * action**k / factorial(k)
+              for k in (8, 7)]
+    parts = [Q(s, squared_scale) for s in squares]
+    centre = sum(parts)
+    radius = sum(e*(2*sqrt_upper(p)+e) for p,e in zip(parts,errors,strict=True))
+    if not 0 < centre-radius <= centre+radius < 1:
+        raise ArithmeticError("Invalid certified receiver probability")
+    return centre, radius
+
+
+def sharp_port(acts, opening, receiver, action):
+    """Return the rational Taylor centre and absolute probability error for a sharp word."""
+    vectors = ramsey.powers(acts, opening, Q(1), DEGREE)
+    scale, amplitudes = ramsey.amplitudes(vectors, action)
+    norm2 = Q(sum(coefficient**2 for coefficient in vectors[-1].values()), 4**DEGREE)
+    squares = [0, 0]
+    for (positions, _), (real, imag) in amplitudes.items():
+        if positions[4] == receiver:
+            squares[0] += real**2
+            squares[1] += imag**2
+    return certified_probability(squares, scale**2, norm2, action)
+
+
 def port_banks(acts, parked, moved, receiver):
     """Certified joint-release probabilities after routing the two arms to park and birth."""
     a = ramsey.powers(acts, parked, Q(1), DEGREE)
@@ -35,23 +65,13 @@ def port_banks(acts, parked, moved, receiver):
     for sign in (-1, 1):
         norm2 = Q(sum((a[-1].get(w, 0) + sign*b[-1].get(w, 0))**2 for w in terminal),
                   2 * 4**DEGREE)
-        # A real opening lets the cosine and sine remainders be bounded separately.
-        # The K^6 norm above is for K=H-135/2 and the normalized parity arm.
-        bound = sqrt_upper(norm2)
-        errors = [bound * ramsey.CENTER**(k-DEGREE) * ACTION**k / factorial(k)
-                  for k in (8, 7)]
         squares = [0, 0]
         for w in left.keys() | right.keys():
             if w[0][4] == receiver:
                 x, y = left.get(w, (0, 0)), right.get(w, (0, 0))
                 for i in range(2):
                     squares[i] += (x[i] + sign*y[i])**2
-        parts = [Q(s, 2*scale**2) for s in squares]
-        centre = sum(parts)
-        radius = sum(e*(2*sqrt_upper(p)+e) for p,e in zip(parts,errors,strict=True))
-        if not 0 < centre-radius <= centre+radius < 1:
-            raise ArithmeticError("Invalid certified receiver probability")
-        result[sign] = (centre, radius)
+        result[sign] = certified_probability(squares, 2*scale**2, norm2, ACTION)
     return result
 
 

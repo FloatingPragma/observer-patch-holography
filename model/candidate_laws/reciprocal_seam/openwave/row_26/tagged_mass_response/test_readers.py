@@ -7,7 +7,9 @@ import unittest
 import numpy as np
 from scipy.linalg import expm
 
-from model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response import ramsey, remote_fringe
+from model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response import (
+    chamber_calibration, finite_balance, ramsey, remote_fringe, source_patch,
+)
 
 
 class RamseyReaderTest(unittest.TestCase):
@@ -72,6 +74,29 @@ class RamseyReaderTest(unittest.TestCase):
 
 
 class RemoteReaderTest(unittest.TestCase):
+    def test_finite_balance_calibration_and_weight_signs(self):
+        copies = 2**40
+        # Two sharp endpoints and five target probabilities. The anonymous
+        # banks are remote arrivals, not direct observations of those weights.
+        weights = [Q(1, 4), Q(1, 2), 0, Q(1, 8), Q(3, 8)]
+        rates = [Q(1, 16), Q(3, 16), *(Q(1, 16) + w/8 for w in weights)]
+        counts = [int(copies*p) for p in rates]
+        energy, error = finite_balance.read_energy(counts, copies, Q(1, 4), 0)
+        self.assertEqual(energy, Q(309, 4))
+        self.assertLess(error, Q(1, 8))
+        with self.assertRaisesRegex(ValueError, "resolve the marker"):
+            finite_balance.read_energy([counts[0], counts[0], *counts[2:]], copies, Q(1, 4), 0)
+        with self.assertRaisesRegex(ValueError, "incompatible"):
+            finite_balance.read_energy([*counts[:-1], copies], copies, Q(1, 4), 0)
+
+    def test_chamber_requires_every_original_dressed_word(self):
+        graph, variants, receivers = source_patch.load_sources()
+        words = list(variants.values())
+        positions, field = words[0]
+        self.assertTrue(field)
+        with self.assertRaisesRegex(ValueError, "original field-dressed"):
+            chamber_calibration.sharp_banks(graph, [(positions, ()), *words[1:]], receivers[0])
+
     def test_matched_and_degenerate_calibration(self):
         copies = 2**40
         # A real equal-population mixture with even parity on seven of eight copies.
