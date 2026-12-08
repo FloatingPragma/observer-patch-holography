@@ -1,0 +1,215 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "neutral_home": 1597149967,
+  "neutral_alternative": 1597149965,
+  "lower_charge": 1597149962,
+  "colour_stock": 1,
+  "launch_from": 1597149957,
+  "launch_to": 1597150002,
+  "detector": 1597149957,
+  "sites": [
+    1597149962,
+    1597149965,
+    1597149963,
+    1597150009,
+    1597149967,
+    1597149964,
+    1597149966,
+    1597149957,
+    1597150002
+  ],
+  "dressed_columns": 504,
+  "columns_sha256": "24430fb5985c31dfbfde11ed1f903b04794586011f4be19f8658a74597af227e",
+  "source_phase_order": [
+    "+i",
+    "-i"
+  ],
+  "local_quarter_turn_birth_probabilities": [
+    1,
+    0
+  ],
+  "original_material_mean": "139/2",
+  "after_launch_material_mean": "377/4",
+  "electric_launch_work": "1/18",
+  "booked_contact_action": 2,
+  "shots_per_bank": 536870912,
+  "seed": 26080931,
+  "readings": {
+    "native": {
+      "load_gain": 8,
+      "source_probe_contact": true,
+      "first_current_coefficient": [
+        5,
+        "1/12"
+      ],
+      "degree": 228,
+      "probability_bounds": [
+        [
+          0.00949700205,
+          0.00949700206
+        ],
+        [
+          0.00934966481,
+          0.00934966482
+        ]
+      ],
+      "count_error_upper": 2.158913e-05,
+      "arrived": [
+        5102978,
+        5019506
+      ],
+      "other": [
+        531767934,
+        531851406
+      ],
+      "signed_fraction": [
+        0.00011230047,
+        0.00019865696
+      ],
+      "predicted_contrast": [
+        0.00014733724,
+        0.00014733725
+      ]
+    },
+    "shutter": {
+      "load_gain": 8,
+      "source_probe_contact": false,
+      "first_current_coefficient": null,
+      "degree": 203,
+      "probability_bounds": [
+        [
+          0.70807341827,
+          0.70807341828
+        ],
+        [
+          0.70807341827,
+          0.70807341828
+        ]
+      ],
+      "count_error_upper": 0.00017264343,
+      "arrived": [
+        380172665,
+        380130101
+      ],
+      "other": [
+        156698247,
+        156740811
+      ],
+      "signed_fraction": [
+        -0.00026600523,
+        0.00042456848
+      ],
+      "predicted_contrast": [
+        -1e-11,
+        1e-11
+      ]
+    },
+    "half_load": {
+      "load_gain": 4,
+      "source_probe_contact": true,
+      "first_current_coefficient": [
+        5,
+        "1/24"
+      ],
+      "degree": 140,
+      "probability_bounds": [
+        [
+          0.03977079196,
+          0.03977079197
+        ],
+        [
+          0.03952399494,
+          0.03952399495
+        ]
+      ],
+      "count_error_upper": 4.316831e-05,
+      "arrived": [
+        21352918,
+        21217577
+      ],
+      "other": [
+        515517994,
+        515653335
+      ],
+      "signed_fraction": [
+        0.00016575564,
+        0.00033842888
+      ],
+      "predicted_contrast": [
+        0.00024679702,
+        0.00024679703
+      ]
+    }
+  },
+  "real_equal_work_mixtures": {
+    "other_neutral_site": 1597149964,
+    "original_material_mean": "311/4",
+    "after_launch_material_mean": "787/8",
+    "shots_per_bank": 2147483648,
+    "probability_bounds": [
+      [
+        0.00867577337,
+        0.00867577338
+      ],
+      [
+        0.00862760007,
+        0.00862760008
+      ]
+    ],
+    "arrived": [
+      18643150,
+      18530412
+    ],
+    "other": [
+      2128840498,
+      2128953236
+    ],
+    "signed_fraction": [
+      3.091356e-05,
+      7.408188e-05
+    ],
+    "predicted_contrast": [
+      4.81733e-05,
+      4.817331e-05
+    ],
+    "shutter_clock_arrived": [
+      1520561967,
+      1520616506
+    ],
+    "shutter_clock_other": [
+      626921681,
+      626867142
+    ],
+    "shutter_clock_actions": [
+      [
+        1.999795,
+        2.000176
+      ],
+      [
+        1.999851,
+        2.000232
+      ]
+    ],
+    "independent_clock_contrast": [
+      2.729865e-05,
+      6.904796e-05
+    ]
+  },
+  "shutter_clock_actions": [
+    [
+      1.999737,
+      2.000498
+    ],
+    [
+      1.999563,
+      2.000323
+    ]
+  ],
+  "independent_clock_contrast": [
+    9.92632e-05,
+    0.00019541129
+  ]
+}
